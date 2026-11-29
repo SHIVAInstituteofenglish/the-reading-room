@@ -2350,5 +2350,17 @@ footer {
 })();
 </script>
 
+
+<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/b4399176-c721-4651-ba14-96c7b4f83616/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "b4399176-c721-4651-ba14-96c7b4f83616" })
+    )
+    .catch((error) => console.error("SREE chat could not be loaded:", error));
+</script>
+
 </body>
 </html>
