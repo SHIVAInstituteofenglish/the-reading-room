@@ -14,7 +14,7 @@ header{background:linear-gradient(125deg,#542034,#853c55);color:white;padding:48
 <header><div class="wrap"><div class="eyebrow">The Reading Room · Verbal Reasoning</div><h1>GRE Vocabulary &amp; Verbal Masterclass</h1><p>A structured, searchable vocabulary companion covering word formation, high-frequency vocabulary, idioms, phrasal verbs and precise idiomatic usage.</p><a class="back" href="index.html">← Back to The Reading Room</a></div></header>
 <main>
 <div class="toolbar"><input id="search" type="search" placeholder="Search a word, root, idiom, phrasal verb or meaning…" aria-label="Search vocabulary"><button id="clear">Clear search</button></div>
-<nav class="tabs" aria-label="Vocabulary sections"><button class="active" data-target="daily">Word of the Day</button><button data-target="roots">Roots &amp; Affixes</button><button data-target="idioms">Idioms</button><button data-target="phrasals">Phrasal Verbs</button><button data-target="usage">Idiomatic Usage</button><button data-target="highfreq">High-Frequency Words</button></nav>
+<nav class="tabs" aria-label="Vocabulary sections"><button class="active" data-target="daily">Word of the Day</button><button data-target="roots">Roots &amp; Affixes</button><button data-target="idioms">Idioms</button><button data-target="phrasals">Phrasal Verbs</button><button data-target="usage">Idiomatic Usage</button><button data-target="highfreq">High-Frequency Words</button><button data-target="synant">Synonyms &amp; Antonyms A–Z</button></nav>
 <section id="daily" class="section">
 <div class="panel wordday"><div class="eyebrow" style="color:#98713b">Word of the Day</div><div class="word">Sagacious</div><p><strong>Part of speech:</strong> adjective</p><p><strong>Meaning:</strong> Having or showing good judgement; wise; perceptive.</p><p><strong>Example:</strong> The sagacious critic recognised the poem's complexity.</p><p><strong>Synonyms:</strong> astute, discerning, judicious, prudent, perceptive.</p><p><strong>GRE usage:</strong> Often describes a person, decision or observation marked by sound judgement.</p></div>
 <div class="panel"><h2>How to study vocabulary</h2><p class="lead">Learn each word through meaning, context, word family, collocations and contrast. Do not memorise a definition in isolation: identify the tone and implication of the word in a sentence.</p><div class="notice"><strong>Daily practice:</strong> Begin with 15–20 words, write an original sentence for each, revise older words through spaced repetition and practise using them in context.</div></div>
@@ -23,7 +23,28 @@ header{background:linear-gradient(125deg,#542034,#853c55);color:white;padding:48
 <section id="idioms" class="section hidden"><div class="panel"><h2>Idioms and expressions</h2><p class="lead">An idiom is an established expression whose overall meaning is not simply the sum of its individual words.</p><div id="idiomlist" class="grid"></div></div></section>
 <section id="phrasals" class="section hidden"><div class="panel"><h2>Phrasal verbs</h2><p class="lead">A phrasal verb combines a verb with one or more particles. Meaning and grammar can change with the particle and context.</p><div id="phrasallist" class="grid"></div></div></section>
 <section id="usage" class="section hidden"><div class="panel"><h2>Idiomatic usage and collocations</h2><p class="lead">These patterns test the natural grammatical relationship between words, including prepositions, verb patterns, conjunctions and comparisons.</p><div id="usagelist" class="grid"></div></div></section>
-<section id="highfreq" class="section hidden"><div class="panel"><h2>High-frequency vocabulary: A</h2><p class="lead">The following is the A-section excerpt supplied for this resource. Further alphabetical entries can be added as the list is expanded; this is not presented as a complete 1,000-word list.</p><div id="wordlist" class="grid"></div></div></section>
+<section id="highfreq" class="section hidden"><div class="panel"><h2>High-frequency vocabulary: A–Z</h2><p class="lead">Browse the vocabulary list alphabetically or search for a word and its meaning.</p><div id="wordlist" class="grid"></div></div></section>
+<section id="synant" class="section hidden">
+<div class="panel">
+<h2>Synonyms &amp; Antonyms: A–Z</h2>
+<p class="lead">Choose any word from the high-frequency vocabulary list. Synonyms and antonyms are displayed in two separate study boxes, alphabetically sorted. Results are retrieved word-by-word so that the lists remain relevant to the selected word.</p>
+<div class="toolbar" style="position:static;border:0;padding:8px 0">
+<input id="synantSearch" type="search" list="vocabSuggestions" placeholder="Type a vocabulary word…" aria-label="Choose a vocabulary word">
+<datalist id="vocabSuggestions"></datalist>
+<button id="synantLoad" type="button">Find words</button>
+</div>
+<p id="synantStatus" class="count" aria-live="polite">Select or type a word, then choose “Find words”.</p>
+<div class="grid">
+<div class="panel" style="margin:0;border-top:4px solid #38765d">
+<h3>Synonyms</h3><p class="lead">Words with similar meanings</p><ol id="synonymResults"><li>Choose a word to begin.</li></ol>
+</div>
+<div class="panel" style="margin:0;border-top:4px solid #9b5261">
+<h3>Antonyms</h3><p class="lead">Words with opposite or contrasting meanings</p><ol id="antonymResults"><li>Choose a word to begin.</li></ol>
+</div>
+</div>
+<p class="notice">Accuracy note: not every English word has ten genuine, commonly accepted antonyms. The tool displays up to ten available matches and does not invent opposites where reliable matches are unavailable. Check the example sentence and part of speech before memorising a match.</p>
+</div>
+</section>
 <p class="count" id="status" aria-live="polite"></p>
 </main><footer>The Reading Room · GRE Verbal Preparation</footer>
 <script>
@@ -81,7 +102,39 @@ render('rootlist',roots,(a,b,c)=>card(a,b,'Examples: '+c));
 render('idiomlist',idioms,(a,b,c)=>card(a,b,c));
 render('phrasallist',phrasals,(a,b)=>card(a,b));
 render('usagelist',usage,(a,b)=>card(a,b));
-render('wordlist',words.concat(additionalWords,finalWords),(a,b)=>card(a,b));
+const allVocabulary=words.concat(additionalWords,finalWords);
+render('wordlist',allVocabulary,(a,b)=>card(a,b));
+const synantWords=[...new Set(allVocabulary.map(x=>x[0]).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+const synantInput=document.getElementById('synantSearch');
+const synantDatalist=document.getElementById('vocabSuggestions');
+synantDatalist.innerHTML=synantWords.map(w=>'<option value="'+w.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"></option>').join('');
+const synonymResults=document.getElementById('synonymResults'),antonymResults=document.getElementById('antonymResults'),synantStatus=document.getElementById('synantStatus');
+function safeText(s){return String(s).replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));}
+async function getRelations(word,relation){
+ const url='https://api.datamuse.com/words?rel_'+relation+'='+encodeURIComponent(word)+'&max=30';
+ const response=await fetch(url);
+ if(!response.ok) throw new Error('The vocabulary service is temporarily unavailable.');
+ const data=await response.json();
+ return [...new Set(data.map(x=>x.word).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).slice(0,10);
+}
+function showRelationList(el,items,empty){el.innerHTML=items.length?items.map(w=>'<li>'+safeText(w)+'</li>').join(''):'<li>'+empty+'</li>';}
+async function loadSynAnt(){
+ const word=synantInput.value.trim();
+ if(!word){synantStatus.textContent='Please type or select a word first.';return;}
+ synantStatus.textContent='Finding synonyms and antonyms for “'+word+'”…';
+ synonymResults.innerHTML='<li>Loading…</li>';antonymResults.innerHTML='<li>Loading…</li>';
+ try{
+  const [syn,ant]=await Promise.all([getRelations(word,'syn'),getRelations(word,'ant')]);
+  showRelationList(synonymResults,syn,'No reliable synonym matches were returned for this word.');
+  showRelationList(antonymResults,ant,'No reliable antonym matches were returned for this word.');
+  synantStatus.textContent='Results for “'+word+'”: '+syn.length+' synonyms and '+ant.length+' antonyms available. Lists are alphabetically sorted.';
+ }catch(err){
+  synonymResults.innerHTML='<li>Could not load results.</li>';antonymResults.innerHTML='<li>Could not load results.</li>';
+  synantStatus.textContent=err.message+' Please check your internet connection and try again.';
+ }
+}
+document.getElementById('synantLoad').addEventListener('click',loadSynAnt);
+synantInput.addEventListener('keydown',e=>{if(e.key==='Enter')loadSynAnt();});
 const search=document.getElementById('search'),status=document.getElementById('status');
 function filter(){const q=search.value.trim().toLowerCase();let n=0;document.querySelectorAll('.section:not(.hidden) .entry').forEach(el=>{const show=!q||el.dataset.search.includes(q);el.classList.toggle('hidden',!show);if(show)n++});status.textContent=q?(n+' matching entries in the selected section.'):'Search within the selected section or choose another category.'}
 search.addEventListener('input',filter);document.getElementById('clear').addEventListener('click',()=>{search.value='';filter();search.focus()});
