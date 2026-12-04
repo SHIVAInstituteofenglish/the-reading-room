@@ -2517,14 +2517,14 @@ footer {
 
 
   <script>
-  /* One shared thought for each local clock-hour. */
+  /* A new literary thought every thirty minutes. */
   (function () {
     const quoteNode = document.getElementById("hourly-thought-quote");
     const authorNode = document.getElementById("hourly-thought-author");
     const countdownNode = document.getElementById("hourly-thought-countdown");
     if (!quoteNode || !authorNode || !countdownNode) return;
 
-    const thoughts = [
+    const fallbackThoughts = [
       ["Well begun is half done.", "Traditional proverb"],
       ["Actions speak louder than words.", "English proverb"],
       ["Fortune favours the bold.", "Latin proverb"],
@@ -2541,7 +2541,7 @@ footer {
       ["Fools rush in where angels fear to tread.", "Alexander Pope, An Essay on Criticism"],
       ["A little learning is a dangerous thing.", "Alexander Pope, An Essay on Criticism"],
       ["Reading maketh a full man.", "Francis Bacon, Of Studies"],
-      ["There is nothing either good or bad, but thinking makes it so.", "William Shakespeare, Hamlet"],
+      ["There is nothing either good or bad but thinking makes it so.", "William Shakespeare, Hamlet"],
       ["Our doubts are traitors.", "William Shakespeare, Measure for Measure"],
       ["The course of true love never did run smooth.", "William Shakespeare, A Midsummer Night's Dream"],
       ["All that glisters is not gold.", "William Shakespeare, The Merchant of Venice"],
@@ -2551,25 +2551,29 @@ footer {
       ["Slow and steady wins the race.", "Aesop's fable tradition"]
     ];
 
-    function hourIndex(now) {
+    const thoughts = Array.isArray(window.READING_ROOM_QUOTES) && window.READING_ROOM_QUOTES.length
+      ? window.READING_ROOM_QUOTES : fallbackThoughts;
+
+    function halfHourIndex(now) {
       const dayNumber = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
-      return (dayNumber * 24 + now.getHours()) % thoughts.length;
+      const slotOfDay = now.getHours() * 2 + (now.getMinutes() >= 30 ? 1 : 0);
+      return (dayNumber * 48 + slotOfDay) % thoughts.length;
     }
 
     function refresh() {
       const now = new Date();
-      const thought = thoughts[hourIndex(now)];
-      quoteNode.textContent = "“" + thought[0] + "”";
-      authorNode.textContent = "— " + thought[1];
+      const thought = thoughts[halfHourIndex(now)];
+      const quote = Array.isArray(thought) ? thought[0] : thought.quote;
+      const attribution = Array.isArray(thought) ? thought[1] : [thought.author, thought.work, thought.translator ? "trans. " + thought.translator : ""].filter(Boolean).join(", ");
+      quoteNode.textContent = "“" + quote + "”";
+      authorNode.textContent = "— " + attribution;
 
-      const nextHour = new Date(now);
-      nextHour.setHours(now.getHours() + 1, 0, 0, 0);
-      const remaining = Math.max(0, nextHour.getTime() - now.getTime());
-      const hours = Math.floor(remaining / 3600000);
-      const minutes = Math.floor((remaining % 3600000) / 60000);
+      const nextHalfHour = new Date(now);
+      nextHalfHour.setMinutes(now.getMinutes() < 30 ? 30 : 60, 0, 0);
+      const remaining = Math.max(0, nextHalfHour.getTime() - now.getTime());
+      const minutes = Math.floor(remaining / 60000);
       const seconds = Math.floor((remaining % 60000) / 1000);
       countdownNode.textContent = "Next thought in " +
-        String(hours).padStart(2, "0") + ":" +
         String(minutes).padStart(2, "0") + ":" +
         String(seconds).padStart(2, "0");
     }
@@ -2578,6 +2582,5 @@ footer {
     window.setInterval(refresh, 1000);
   })();
   </script>
-
   <script src="assets/visitor-tracking.js?v=1" defer></script>\n</body>
 </html>
