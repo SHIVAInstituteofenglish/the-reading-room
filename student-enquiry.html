@@ -128,14 +128,14 @@
         <p class="sub">Scan the QR code using your preferred UPI app.</p>
         <div class="qr-wrap">
           <img
-            src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&amp;data=upi%3A%2F%2Fpay%3Fpa%3D9692119187%40ybl%26pn%3DSHIVA%2520Institute%2520of%2520English%26cu%3DINR"
-            alt="UPI payment QR code for 9692119187@ybl"
+            src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&amp;data=upi%3A%2F%2Fpay%3Fpa%3Dnayak.sibabrata1%40ybl%26pn%3DSHIVA%2520Institute%2520of%2520English%26cu%3DINR"
+            alt="UPI payment QR code for nayak.sibabrata1@ybl"
             width="420" height="420">
         </div>
-        <div class="upi">9692119187@ybl</div>
-        <p class="pay-number">UPI number: 9692119187</p>
+        <div class="upi">nayak.sibabrata1@ybl</div>
+        <p class="pay-number">Payment / contact number: 9692119187</p>
         <div class="pay-actions">
-          <a class="pay-primary" href="upi://pay?pa=9692119187%40ybl&amp;pn=SHIVA%20Institute%20of%20English&amp;cu=INR">Open UPI payment app</a>
+          <a class="pay-primary" href="upi://pay?pa=nayak.sibabrata1%40ybl&amp;pn=SHIVA%20Institute%20of%20English&amp;cu=INR">Open UPI payment app</a>
           <a class="pay-secondary" href="#" id="copyUpi">Copy UPI ID</a>
         </div>
         <p class="payment-note">Before confirming a payment, verify that the recipient name shown in your UPI app is correct. Enter the amount yourself; no fixed amount is set in this QR code.</p>
@@ -158,10 +158,10 @@
     document.getElementById('copyUpi').addEventListener('click', async function(event) {
       event.preventDefault();
       try {
-        await navigator.clipboard.writeText('9692119187@ybl');
+        await navigator.clipboard.writeText('nayak.sibabrata1@ybl');
         this.textContent = 'UPI ID copied';
       } catch (error) {
-        this.textContent = 'UPI ID: 9692119187@ybl';
+        this.textContent = 'UPI ID: nayak.sibabrata1@ybl';
       }
     });
   </script>
