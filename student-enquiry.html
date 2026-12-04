@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Student enquiry and registration for SHIVA Institute of English and The Reading Room.">
+  <title>Student Enquiry & Registration | The Reading Room</title>
+  <link rel="stylesheet" href="assets/editorial.css?v=1">
+  <style>
+    :root{--enquiry-blue:#245b91;--enquiry-ink:#202833;--enquiry-muted:#667384;--enquiry-line:#dce3eb;--enquiry-bg:#f5f8fc}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--enquiry-bg);color:var(--enquiry-ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    .page-wrap{width:min(1080px,92%);margin:auto}
+    .site-head{background:#fff;border-bottom:1px solid var(--enquiry-line)}
+    .head-inner{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:800;letter-spacing:.04em;color:#202833;text-decoration:none}
+    .brand span{display:block;font-size:11px;font-weight:500;letter-spacing:.13em;color:var(--enquiry-muted)}
+    .back-link{color:var(--enquiry-blue);font-size:14px;text-decoration:none;font-weight:700}
+    .hero{padding:54px 0 30px}
+    .eyebrow{color:var(--enquiry-blue);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(34px,5vw,52px);line-height:1.12;letter-spacing:-.04em;margin:10px 0;color:#1d2733}
+    .intro{max-width:700px;color:var(--enquiry-muted);font-size:17px;margin:0}
+    .layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.8fr);gap:24px;align-items:start;padding:18px 0 64px}
+    .panel{background:#fff;border:1px solid var(--enquiry-line);border-radius:16px;padding:clamp(20px,3vw,32px);box-shadow:0 8px 28px rgba(25,45,70,.05)}
+    .panel h2{font-size:23px;margin:0 0 6px;color:#202b38}
+    .sub{font-size:14px;color:var(--enquiry-muted);margin:0 0 22px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    .field{display:flex;flex-direction:column;gap:7px;min-width:0}
+    .field.full{grid-column:1/-1}
+    label{font-size:13px;font-weight:700;color:#344254}
+    input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:8px;padding:12px 13px;font:15px Arial,sans-serif;color:#202833;background:#fff;min-height:46px}
+    textarea{min-height:112px;resize:vertical}
+    input:focus,select:focus,textarea:focus{outline:3px solid rgba(36,91,145,.14);border-color:var(--enquiry-blue)}
+    .required{color:#b42318}
+    .submit{margin-top:20px;border:0;border-radius:8px;background:var(--enquiry-blue);color:white;padding:14px 20px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
+    .submit:hover{background:#19466f}
+    .privacy{font-size:12px;color:var(--enquiry-muted);margin:12px 0 0}
+    .payment-panel{position:sticky;top:18px}
+    .payment-tag{display:inline-block;background:#eaf2fb;color:#245b91;border-radius:99px;padding:5px 10px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+    .qr-wrap{background:#fff;border:1px solid var(--enquiry-line);border-radius:12px;padding:15px;text-align:center;margin:18px auto;max-width:260px}
+    .qr-wrap img{display:block;width:100%;height:auto;image-rendering:pixelated}
+    .upi{font-size:17px;font-weight:800;overflow-wrap:anywhere;color:#202833;text-align:center}
+    .pay-number{text-align:center;color:var(--enquiry-muted);font-size:14px;margin:5px 0 15px}
+    .pay-actions{display:grid;gap:9px}
+    .pay-actions a{display:block;text-align:center;text-decoration:none;border-radius:8px;padding:12px;font-size:14px;font-weight:800}
+    .pay-primary{background:#245b91;color:#fff}
+    .pay-secondary{border:1px solid var(--enquiry-line);color:#245b91;background:#fff}
+    .payment-note{font-size:12px;color:var(--enquiry-muted);margin:15px 0 0}
+    .steps{margin:18px 0 0;padding-left:19px;color:#536173;font-size:13px}
+    footer{border-top:1px solid var(--enquiry-line);background:#fff;padding:20px 0;color:var(--enquiry-muted);font-size:13px;text-align:center}
+    @media(max-width:780px){.layout{grid-template-columns:1fr}.payment-panel{position:static}.payment-panel{order:-1}}
+    @media(max-width:560px){.head-inner{align-items:flex-start;flex-direction:column;padding:14px 0}.hero{padding:38px 0 18px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:20px}}
+  </style>
+</head>
+<body>
+  <header class="site-head">
+    <div class="page-wrap head-inner">
+      <a class="brand" href="index.html">THE READING ROOM<span>SHIVA INSTITUTE OF ENGLISH</span></a>
+      <a class="back-link" href="index.html">← Back to The Reading Room</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero page-wrap">
+      <div class="eyebrow">Student services · Enquiry desk</div>
+      <h1>Student Enquiry &amp; Registration</h1>
+      <p class="intro">Interested in a course, class, academic programme or learning resource? Share your details and your enquiry. We will get back to you.</p>
+    </section>
+    <div class="page-wrap layout">
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Enquiry Form</h2>
+        <p class="sub">Please complete the fields below. Fields marked <span class="required">*</span> are required.</p>
+        <form id="studentEnquiry">
+          <div class="form-grid">
+            <div class="field">
+              <label for="studentName">Full name <span class="required">*</span></label>
+              <input id="studentName" name="Name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="studentPhone">Phone number <span class="required">*</span></label>
+              <input id="studentPhone" name="Phone" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9+() -]{7,18}" required>
+            </div>
+            <div class="field full">
+              <label for="studentEmail">Email address <span class="required">*</span></label>
+              <input id="studentEmail" name="Email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="education">Education / Qualification <span class="required">*</span></label>
+              <select id="education" name="Education" required>
+                <option value="">Select your education</option>
+                <option>Class 10</option><option>Class 12</option><option>Undergraduate</option>
+                <option>Postgraduate</option><option>Graduate / Postgraduate</option>
+                <option>Research Scholar / PhD</option><option>Working Professional</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="course">Course / Enquiry <span class="required">*</span></label>
+              <select id="course" name="Enquiry" required>
+                <option value="">Choose an area</option>
+                <option>UGC NET English</option><option>UGC NET Paper 1</option>
+                <option>English Literature</option><option>Literary Theory &amp; Criticism</option>
+                <option>GRE / Vocabulary</option><option>CAT VARC</option>
+                <option>Spoken English / Communication Skills</option><option>Other academic enquiry</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="address">Full address <span class="required">*</span></label>
+              <textarea id="address" name="Address" autocomplete="street-address" required></textarea>
+            </div>
+            <div class="field full">
+              <label for="other">Any other information</label>
+              <textarea id="other" name="Other information" placeholder="Please mention your question, preferred schedule or any additional details."></textarea>
+            </div>
+            <div class="field full">
+              <label for="paymentMode">Preferred payment mode</label>
+              <select id="paymentMode" name="Payment mode">
+                <option value="">Select if applicable</option>
+                <option>PhonePe</option><option>Google Pay</option><option>Other UPI</option><option>Not applicable yet</option>
+              </select>
+            </div>
+          </div>
+          <button class="submit" type="submit">Submit Enquiry by Email</button>
+          <p class="privacy">Your email application will open with your enquiry details prepared. Please review and press Send to submit it.</p>
+        </form>
+      </section>
+      <aside class="panel payment-panel" aria-labelledby="payment-title">
+        <span class="payment-tag">UPI payments</span>
+        <h2 id="payment-title">Pay by PhonePe or Google Pay</h2>
+        <p class="sub">Scan the QR code using your preferred UPI app.</p>
+        <div class="qr-wrap">
+          <img
+            src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&amp;data=upi%3A%2F%2Fpay%3Fpa%3D9692119187%40ybl%26pn%3DSHIVA%2520Institute%2520of%2520English%26cu%3DINR"
+            alt="UPI payment QR code for 9692119187@ybl"
+            width="420" height="420">
+        </div>
+        <div class="upi">9692119187@ybl</div>
+        <p class="pay-number">UPI number: 9692119187</p>
+        <div class="pay-actions">
+          <a class="pay-primary" href="upi://pay?pa=9692119187%40ybl&amp;pn=SHIVA%20Institute%20of%20English&amp;cu=INR">Open UPI payment app</a>
+          <a class="pay-secondary" href="#" id="copyUpi">Copy UPI ID</a>
+        </div>
+        <p class="payment-note">Before confirming a payment, verify that the recipient name shown in your UPI app is correct. Enter the amount yourself; no fixed amount is set in this QR code.</p>
+        <ol class="steps"><li>Open PhonePe or Google Pay.</li><li>Choose Scan QR and scan the code above.</li><li>Check the recipient details and enter the agreed amount.</li><li>Complete payment only after verifying the details.</li></ol>
+      </aside>
+    </div>
+  </main>
+  <footer><div class="page-wrap">© SHIVA Institute of English · The Reading Room</div></footer>
+  <script>
+    document.getElementById('studentEnquiry').addEventListener('submit', function(event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+      const data = new FormData(this);
+      const lines = ['Student Enquiry - The Reading Room', ''];
+      for (const [key, value] of data.entries()) lines.push(key + ': ' + value);
+      const subject = encodeURIComponent('Student Enquiry - ' + data.get('Name'));
+      const body = encodeURIComponent(lines.join('\n'));
+      window.location.href = 'mailto:lecture.in.english@gmail.com?subject=' + subject + '&body=' + body;
+    });
+    document.getElementById('copyUpi').addEventListener('click', async function(event) {
+      event.preventDefault();
+      try {
+        await navigator.clipboard.writeText('9692119187@ybl');
+        this.textContent = 'UPI ID copied';
+      } catch (error) {
+        this.textContent = 'UPI ID: 9692119187@ybl';
+      }
+    });
+  </script>
+</body>
+</html>
