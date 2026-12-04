@@ -220,4 +220,5 @@ function filter(){const q=search.value.trim().toLowerCase();let n=0;document.que
 search.addEventListener('input',filter);document.getElementById('clear').addEventListener('click',()=>{search.value='';filter();search.focus()});
 document.querySelectorAll('.tabs button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b===btn));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('hidden',s.id!==btn.dataset.target));filter()}));
 filter();
-</script></body></html>
+</script>  <script src="assets/visitor-tracking.js?v=1" defer></script>
+</body></html>
