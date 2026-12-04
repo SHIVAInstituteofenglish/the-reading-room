@@ -1,0 +1,75 @@
+/* The Reading Room — Modern Editorial Design System
+   White / charcoal / editorial blue. This stylesheet is additive:
+   existing content, page structure and JavaScript interactions are preserved. */
+:root{
+  --rr-ink:#202938;--rr-charcoal:#17212f;--rr-muted:#647184;--rr-blue:#2457c5;
+  --rr-blue-dark:#173f9a;--rr-blue-soft:#edf3ff;--rr-line:#e2e7ef;
+  --rr-paper:#ffffff;--rr-wash:#f5f7fb;--rr-radius:16px;
+  --rr-shadow:0 12px 34px rgba(25,42,70,.07);
+  --rr-shadow-sm:0 4px 16px rgba(25,42,70,.06);
+}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--rr-wash)!important;color:var(--rr-ink)!important;
+ font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+ font-size:16px;line-height:1.68;letter-spacing:.005em;-webkit-font-smoothing:antialiased}
+body *{box-sizing:border-box}
+h1,h2,h3,h4,h5,h6{color:var(--rr-charcoal);font-family:Inter,ui-sans-serif,system-ui,sans-serif;
+ line-height:1.2;letter-spacing:-.025em;font-weight:750}
+h1{font-size:clamp(2.25rem,5vw,4.2rem);line-height:1.05}
+h2{font-size:clamp(1.65rem,3vw,2.5rem)}
+h3{font-size:clamp(1.15rem,2vw,1.5rem)}
+p,li{line-height:1.72}
+a{color:var(--rr-blue);text-underline-offset:3px}
+a:hover{color:var(--rr-blue-dark)}
+img{max-width:100%;height:auto}
+header,nav,.navbar,.site-header{z-index:100}
+header{backdrop-filter:saturate(150%) blur(14px)}
+nav a,.navbar a{transition:color .18s ease,background .18s ease}
+button,.btn,.button,[role=button],input[type=submit]{border-radius:10px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+button:hover,.btn:hover,.button:hover,input[type=submit]:hover{transform:translateY(-1px)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(36,87,197,.28);outline-offset:3px}
+section{scroll-margin-top:88px}
+.card,.book-card,.resource-card,.test-card,.feature-card,.paper-card,.vocab-card,
+[class*="card"],[class*="tile"]{border-radius:var(--rr-radius)}
+.card,.book-card,.resource-card,.test-card,.feature-card,.paper-card{box-shadow:var(--rr-shadow-sm)}
+input,select,textarea{max-width:100%;border:1px solid var(--rr-line)!important;border-radius:10px!important;
+ background:#fff!important;color:var(--rr-ink)!important;padding:.72rem .9rem!important}
+table{border-collapse:separate;border-spacing:0;width:100%;max-width:100%;overflow:hidden;border-radius:12px}
+th{background:#edf2fa;color:#24334a;font-weight:700}
+td,th{padding:.75rem .85rem;border-bottom:1px solid var(--rr-line);text-align:left}
+tr:last-child td{border-bottom:0}
+pre,code{max-width:100%;overflow-x:auto}
+hr{border:0;border-top:1px solid var(--rr-line);margin:2rem 0}
+footer{color:#dce4f1}
+::selection{background:#dce8ff;color:#173f9a}
+/* Consistent editorial container rhythm */
+main{width:min(1200px,calc(100% - 40px));margin-inline:auto}
+section{padding-block:clamp(2.5rem,5vw,5rem)}
+/* Common hero treatments without changing their content */
+.hero,.page-hero,.intro,.masthead,[class*="hero"]{border-radius:22px}
+.hero h1,.page-hero h1{max-width:900px}
+.badge,.tag,.pill{letter-spacing:.04em}
+/* Vocabulary and chronology reading surfaces */
+.word,.vocab-entry,.timeline-item,.chronology-item{border-bottom:1px solid var(--rr-line)}
+.word:hover,.vocab-entry:hover{background:#f7f9fd}
+.search-box,.search-container{max-width:100%}
+/* Mobile-first refinements */
+@media(max-width:760px){
+ body{font-size:15px}
+ main{width:min(100% - 28px,1200px)}
+ section{padding-block:2.25rem}
+ header{position:sticky;top:0}
+ nav{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+ nav a{white-space:nowrap}
+ table{display:block;overflow-x:auto;white-space:nowrap}
+ .grid,.cards,.card-grid,[class*="grid"]{grid-template-columns:1fr!important}
+ .hero,.page-hero,.intro,.masthead,[class*="hero"]{border-radius:16px}
+ button,.btn,.button,input[type=submit]{min-height:42px}
+}
+@media(min-width:761px) and (max-width:1050px){
+ main{width:min(100% - 36px,1200px)}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important;animation:none!important}
+}
