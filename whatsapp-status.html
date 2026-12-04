@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6d2638">
+<title>SHIVA Status Studio | The Reading Room</title>
+<style>
+:root{--wine:#6d2638;--gold:#b38a45;--paper:#f7f1e6;--ink:#272321;--muted:#6d625b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+header{background:linear-gradient(120deg,#542034,#853c55);color:white;padding:28px 18px;text-align:center}
+header img{width:62px;height:62px;object-fit:contain}h1{font:600 clamp(1.8rem,5vw,2.8rem) Georgia,serif;margin:8px 0}header p{margin:0;color:#f4e9ed}
+main{max-width:980px;margin:28px auto;padding:0 16px 60px}.intro{color:var(--muted);text-align:center;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.panel{background:#fffdf8;border:1px solid #dfd2bd;border-radius:16px;padding:18px;box-shadow:0 8px 25px #39222a0c}
+.panel h2{font:600 1.35rem Georgia,serif;color:var(--wine);margin:0 0 5px}.hint{font-size:.9rem;color:var(--muted);margin:0 0 14px}
+.preview{width:100%;aspect-ratio:9/16;max-height:590px;border-radius:12px;background:#1d2738;display:block;object-fit:contain}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
+button,.back{border:0;border-radius:9px;padding:12px 15px;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+.primary{background:var(--wine);color:white}.secondary{background:#eee5d8;color:var(--wine)}
+.status{min-height:24px;color:var(--muted);font-size:.88rem;margin-top:9px}
+footer{text-align:center;color:var(--muted);padding:24px}
+.hidden-frame{position:absolute;width:1px;height:1px;left:-10000px;top:-10000px;border:0}
+@media(max-width:700px){.grid{grid-template-columns:1fr}main{margin-top:18px}.panel{padding:14px}}
+</style>
+</head>
+<body>
+<header><img src="SHIVA.png" alt="SHIVA Institute of English"><div style="letter-spacing:.16em;font-size:.75rem;font-weight:700">THE READING ROOM</div><h1>SHIVA WhatsApp Status Studio</h1><p>Literary thought + GRE vocabulary · Two shareable status cards</p></header>
+<main>
+<p class="intro">Your current website thought and a GRE word are prepared as separate portrait cards. Tap Share and choose WhatsApp → My Status.</p>
+<div class="grid">
+<section class="panel"><h2>Literary Thought</h2><p class="hint">Synchronized with the thought currently displayed on the home page.</p><canvas class="preview" id="quoteCanvas" width="1080" height="1920"></canvas><div class="actions"><button class="primary" id="shareQuote">Share thought</button><button class="secondary" id="downloadQuote">Save image</button></div><p class="status" id="quoteStatus" aria-live="polite">Preparing your card…</p></section>
+<section class="panel"><h2>GRE Word</h2><p class="hint">One word selected for the current hour from your GRE vocabulary collection.</p><canvas class="preview" id="wordCanvas" width="1080" height="1920"></canvas><div class="actions"><button class="primary" id="shareWord">Share GRE word</button><button class="secondary" id="downloadWord">Save image</button></div><p class="status" id="wordStatus" aria-live="polite">Preparing your card…</p></section>
+</div>
+<p style="text-align:center;margin:25px 0 0"><a class="back" style="background:#eee5d8;color:#6d2638" href="index.html">← Back to The Reading Room</a></p>
+</main>
+<footer>SHIVA Institute of English · The Reading Room</footer>
+<iframe class="hidden-frame" id="homeSource" src="index.html" title="Current literary thought"></iframe>
+<iframe class="hidden-frame" id="greSource" src="gre-vocabulary.html" title="GRE vocabulary data"></iframe>
+<script>
+const palette={wine:"#6d2638",gold:"#d5b477",cream:"#f7f1e6",white:"#fffdf8",muted:"#e4d9ca"};
+function wrapText(ctx,text,maxWidth){const words=String(text).split(/\s+/),lines=[];let line="";for(const word of words){const test=line?line+" "+word:word;if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=word}else line=test}if(line)lines.push(line);return lines}
+function drawCard(canvas,kind,title,body,credit,extra){const c=canvas.getContext("2d"),w=canvas.width,h=canvas.height;
+c.fillStyle="#1d2738";c.fillRect(0,0,w,h);
+const grad=c.createLinearGradient(0,0,w,h);grad.addColorStop(0,"#24364b");grad.addColorStop(1,"#111b2a");c.fillStyle=grad;c.fillRect(28,28,w-56,h-56);
+c.strokeStyle=palette.gold;c.lineWidth=4;c.strokeRect(58,58,w-116,h-116);
+c.textAlign="center";c.fillStyle=palette.gold;c.font="700 34px Arial";c.fillText("SHIVA INSTITUTE OF ENGLISH",w/2,190);
+c.fillStyle=palette.muted;c.font="600 30px Arial";c.fillText("THE READING ROOM",w/2,250);
+c.fillStyle=palette.gold;c.font="700 31px Arial";c.fillText(kind.toUpperCase(),w/2,440);
+c.fillStyle=palette.white;c.font=kind==="GRE WORD"?"700 82px Georgia":"italic 62px Georgia";
+const lines=wrapText(c,body,850);const lineH=kind==="GRE WORD"?110:92;let y=kind==="GRE WORD"?760:700;
+lines.forEach(line=>{c.fillText(line,w/2,y);y+=lineH});
+if(extra){c.fillStyle="#eadfce";c.font="38px Arial";wrapText(c,extra,850).forEach(line=>{c.fillText(line,w/2,y+35);y+=52})}
+if(credit){c.fillStyle=palette.gold;c.font="42px Georgia";wrapText(c,credit,850).forEach(line=>{c.fillText(line,w/2,y+75);y+=55})}
+c.fillStyle=palette.muted;c.font="30px Arial";c.fillText("LEARN · REFLECT · EXCEL",w/2,1650);
+c.fillStyle="#d5b477";c.font="28px Arial";c.fillText("shivainstituteofenglish.github.io/the-reading-room",w/2,1730);
+}
+function hourIndex(){const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),d.getHours())/3600000)}
+function download(canvas,name){const a=document.createElement("a");a.download=name;a.href=canvas.toDataURL("image/png");a.click()}
+async function share(canvas,name,statusId){const status=document.getElementById(statusId);try{const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/png"));if(!blob)throw new Error("Image creation failed");const file=new File([blob],name,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[file]})&&navigator.share){await navigator.share({files:[file],title:"SHIVA Institute of English"});status.textContent="Share sheet opened. Choose WhatsApp, then My Status."}else{download(canvas,name);status.textContent="Image saved/downloaded. Open WhatsApp → Updates → Add Status and select the image."}}catch(e){if(e.name!=="AbortError"){download(canvas,name);status.textContent="Image saved. Open WhatsApp → Updates → Add Status."}}}
+function setQuote(){const frame=document.getElementById("homeSource");try{const doc=frame.contentDocument;const q=doc.getElementById("hourly-thought-quote")?.textContent||"Well begun is half done.";const a=doc.getElementById("hourly-thought-author")?.textContent||"— Traditional proverb";drawCard(document.getElementById("quoteCanvas"),"Thought for the hour",q,a);document.getElementById("quoteStatus").textContent="Ready · refreshed with the home-page thought."; }catch(e){drawCard(document.getElementById("quoteCanvas"),"Thought for the hour","Well begun is half done.","— Traditional proverb");document.getElementById("quoteStatus").textContent="Using a sample thought; reload if the home page has not finished loading."}}
+function setWord(){const frame=document.getElementById("greSource");try{const list=frame.contentWindow.SHIVA_GRE_WORDS||[];if(!list.length)throw new Error("GRE list not ready");const item=list[hourIndex()%list.length];const example="In context, this word describes: "+item.meaning.charAt(0).toLowerCase()+item.meaning.slice(1);drawCard(document.getElementById("wordCanvas"),"GRE word",item.word,item.meaning,"Example · "+example);document.getElementById("wordStatus").textContent="Ready · "+item.word+" · changes with the hour."}catch(e){drawCard(document.getElementById("wordCanvas"),"GRE word","Sagacious","Having keen judgement and wisdom.","Example · The sagacious critic recognised the poem’s complexity.");document.getElementById("wordStatus").textContent="Using a sample word while the GRE list loads."}}
+document.getElementById("homeSource").addEventListener("load",setQuote);document.getElementById("greSource").addEventListener("load",setWord);
+document.getElementById("shareQuote").addEventListener("click",()=>share(document.getElementById("quoteCanvas"),"SHIVA-literary-thought.png","quoteStatus"));
+document.getElementById("shareWord").addEventListener("click",()=>share(document.getElementById("wordCanvas"),"SHIVA-GRE-word.png","wordStatus"));
+document.getElementById("downloadQuote").addEventListener("click",()=>download(document.getElementById("quoteCanvas"),"SHIVA-literary-thought.png"));
+document.getElementById("downloadWord").addEventListener("click",()=>download(document.getElementById("wordCanvas"),"SHIVA-GRE-word.png"));
+setTimeout(()=>{setQuote();setWord()},1800);
+setInterval(()=>{setQuote();setWord()},60000);
+</script>
+</body></html>
