@@ -2477,6 +2477,19 @@ footer {
       </figure>
     </div></div></div>
 
+    <!-- THE READING ROOM: HOURLY ADAGE, APHORISM & MAXIM -->
+    <section class="big-screen-stage" id="hourly-thought" aria-labelledby="hourly-thought-title">
+      <div class="big-screen-card" aria-live="polite">
+        <div class="big-screen-header">
+          <span class="big-screen-tag" id="hourly-thought-title">THE THOUGHT FOR THE HOUR</span>
+          <span class="big-screen-countdown" id="hourly-thought-countdown">A new thought every hour</span>
+        </div>
+        <p class="big-screen-quote" id="hourly-thought-quote">Well begun is half done.</p>
+        <p class="big-screen-author" id="hourly-thought-author">— Traditional proverb</p>
+        <p style="margin:22px 0 0;color:#cbd5e1;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;">ADAGE · APHORISM · MAXIM</p>
+      </div>
+    </section>
+
     <!-- CENTRED SITE IDENTITY BELOW COLLEGE MEMORIES -->
     <div id="site-footer-brand" class="footer-brand" style="margin:34px auto 8px;">
       <img src="SHIVA.png" alt="SHIVA Institute of English logo" class="footer-logo">
@@ -2501,6 +2514,70 @@ footer {
   </div>
 </footer>
 
+
+
+  <script>
+  /* One shared thought for each local clock-hour. */
+  (function () {
+    const quoteNode = document.getElementById("hourly-thought-quote");
+    const authorNode = document.getElementById("hourly-thought-author");
+    const countdownNode = document.getElementById("hourly-thought-countdown");
+    if (!quoteNode || !authorNode || !countdownNode) return;
+
+    const thoughts = [
+      ["Well begun is half done.", "Traditional proverb"],
+      ["Actions speak louder than words.", "English proverb"],
+      ["Fortune favours the bold.", "Latin proverb"],
+      ["A stitch in time saves nine.", "English proverb"],
+      ["Time and tide wait for no man.", "English proverb"],
+      ["Knowledge is power.", "Francis Bacon, Meditationes Sacrae"],
+      ["Brevity is the soul of wit.", "William Shakespeare, Hamlet"],
+      ["The pen is mightier than the sword.", "Edward Bulwer-Lytton, Richelieu"],
+      ["To thine own self be true.", "William Shakespeare, Hamlet"],
+      ["The unexamined life is not worth living.", "Plato, Apology"],
+      ["I think, therefore I am.", "René Descartes"],
+      ["No man is an island.", "John Donne, Meditation XVII"],
+      ["Hope springs eternal in the human breast.", "Alexander Pope, An Essay on Man"],
+      ["Fools rush in where angels fear to tread.", "Alexander Pope, An Essay on Criticism"],
+      ["A little learning is a dangerous thing.", "Alexander Pope, An Essay on Criticism"],
+      ["Reading maketh a full man.", "Francis Bacon, Of Studies"],
+      ["There is nothing either good or bad, but thinking makes it so.", "William Shakespeare, Hamlet"],
+      ["Our doubts are traitors.", "William Shakespeare, Measure for Measure"],
+      ["The course of true love never did run smooth.", "William Shakespeare, A Midsummer Night's Dream"],
+      ["All that glisters is not gold.", "William Shakespeare, The Merchant of Venice"],
+      ["Better late than never.", "Traditional proverb"],
+      ["Practice makes perfect.", "Traditional proverb"],
+      ["Where there is a will, there is a way.", "Traditional proverb"],
+      ["Slow and steady wins the race.", "Aesop's fable tradition"]
+    ];
+
+    function hourIndex(now) {
+      const dayNumber = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+      return (dayNumber * 24 + now.getHours()) % thoughts.length;
+    }
+
+    function refresh() {
+      const now = new Date();
+      const thought = thoughts[hourIndex(now)];
+      quoteNode.textContent = "“" + thought[0] + "”";
+      authorNode.textContent = "— " + thought[1];
+
+      const nextHour = new Date(now);
+      nextHour.setHours(now.getHours() + 1, 0, 0, 0);
+      const remaining = Math.max(0, nextHour.getTime() - now.getTime());
+      const hours = Math.floor(remaining / 3600000);
+      const minutes = Math.floor((remaining % 3600000) / 60000);
+      const seconds = Math.floor((remaining % 60000) / 1000);
+      countdownNode.textContent = "Next thought in " +
+        String(hours).padStart(2, "0") + ":" +
+        String(minutes).padStart(2, "0") + ":" +
+        String(seconds).padStart(2, "0");
+    }
+
+    refresh();
+    window.setInterval(refresh, 1000);
+  })();
+  </script>
 
   <script src="assets/visitor-tracking.js?v=1" defer></script>\n</body>
 </html>
