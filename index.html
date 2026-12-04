@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
 <meta name="description" content="The Reading Room by SHIVA Institute of English: UGC NET English study resources, online tests, video lectures and academic resources.">
 <title>The Reading Room | SHIVA Institute of English</title>
 <style>
@@ -642,6 +646,170 @@ footer {
 @media(max-width:600px){.practice-topic-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.practice-topic-card{animation:none}}
 
+
+/* =========================================================
+   READING ROOM — EDITORIAL REDESIGN
+   Clear hierarchy, refined typography and responsive rhythm
+   ========================================================= */
+:root{
+  --ink:#24252b;
+  --muted:#68707a;
+  --paper:#f7f6f2;
+  --card:#ffffff;
+  --wine:#57283b;
+  --gold:#b28a50;
+  --line:#e7e1d9;
+  --accent-blue:#315d73;
+  --shadow:0 12px 34px rgba(39,31,35,.07);
+}
+html{scroll-behavior:smooth;scroll-padding-top:125px}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"DM Sans",Arial,sans-serif;
+  font-size:16px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:min(1180px,91%);margin-inline:auto}
+header{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid rgba(87,40,59,.12);
+  box-shadow:0 5px 22px rgba(34,28,31,.045);
+  backdrop-filter:blur(14px);
+}
+.top{gap:24px;padding:12px 0;align-items:center}
+.brand-area{gap:12px;flex-shrink:0}
+.brand-logo{width:54px;height:54px}
+.brand{
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:19px;letter-spacing:.035em;line-height:1.2;color:var(--wine)
+}
+.brand small{
+  margin-top:5px;font-family:"DM Sans",Arial,sans-serif;
+  font-size:10px;letter-spacing:.13em;text-transform:uppercase
+}
+.colour-nav{
+  display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;
+  margin-left:auto;max-width:850px
+}
+.colour-nav a{
+  padding:8px 10px;border-radius:7px;
+  background:transparent!important;color:#4b4650!important;
+  font:600 11px/1.2 "DM Sans",Arial,sans-serif;
+  letter-spacing:.015em;border:1px solid transparent;
+  transition:background .2s,border-color .2s,color .2s
+}
+.colour-nav a:hover{
+  background:#f5edf0!important;border-color:#eadce2;color:var(--wine)!important;
+  transform:none;opacity:1
+}
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(58px,8vw,104px) 0;
+  background:
+   radial-gradient(ellipse at 85% 20%,rgba(178,138,80,.16),transparent 34%),
+   linear-gradient(125deg,#f4eee8 0%,#fbfaf7 58%,#eee7e1 100%);
+  border-bottom:1px solid var(--line)
+}
+.hero-layout{grid-template-columns:minmax(0,1fr) 250px;gap:clamp(28px,5vw,70px)}
+.hero .eyebrow,.section-head .eyebrow{
+  color:#98713d;font:700 10px/1.5 "DM Sans",Arial,sans-serif;
+  letter-spacing:.17em;text-transform:uppercase
+}
+h1{
+  max-width:820px;margin:16px 0 20px;
+  color:var(--wine);
+  font:600 clamp(42px,6vw,72px)/1.08 "Playfair Display",Georgia,serif;
+  letter-spacing:-.035em
+}
+.lead{max-width:720px;color:#62636b;font-size:clamp(16px,1.5vw,19px);line-height:1.8}
+.hero-actions{gap:10px;margin-top:30px}
+.btn{
+  padding:12px 18px;border-radius:7px;
+  background:var(--wine);border-color:var(--wine);
+  font:600 12px "DM Sans",Arial,sans-serif;letter-spacing:.01em
+}
+.btn:hover{background:#3f1b2a}
+.btn.secondary{background:rgba(255,255,255,.55);border-color:#d8c9cd;color:var(--wine)}
+.hero-image img{border:5px solid white;border-radius:16px;box-shadow:var(--shadow)}
+.faculty-profile{font-family:"DM Sans",Arial,sans-serif;color:var(--wine)}
+main>section:not(.hero){padding:clamp(42px,5.5vw,72px) 0}
+main>section:nth-of-type(even):not(.hero){background:#fff}
+.section-head{margin-bottom:30px}
+.section-head h2{
+  margin:7px 0 10px;color:var(--wine);
+  font:600 clamp(27px,3.2vw,38px)/1.2 "Playfair Display",Georgia,serif;
+  letter-spacing:-.02em
+}
+.section-head p{max-width:790px;color:var(--muted);font-size:15px;line-height:1.75}
+.card,.test-card,.paper,.audio-card,.practice article{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:12px;box-shadow:0 3px 14px rgba(39,31,35,.025)
+}
+.card{padding:24px;min-height:190px;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.test-card:hover{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9c7ce
+}
+.num,.test-number{font:700 10px "DM Sans",Arial,sans-serif;letter-spacing:.13em;color:#a17a45}
+.card h3,.test-card h3,.paper h3,.practice h3,.audio-card h3{
+  color:var(--wine);font-family:"Playfair Display",Georgia,serif;
+  font-weight:600;line-height:1.35
+}
+.card h3{font-size:20px}
+.card p,.test-card p{font-size:14px;line-height:1.7;color:var(--muted)}
+.grid{gap:18px}
+.test-grid{gap:18px}
+.test-card{padding:24px;min-height:215px}
+.test-card h3{font-size:20px}
+.paper{padding:clamp(16px,2.5vw,26px);margin-bottom:22px}
+.paper h3{font-size:21px}
+.note,.test-note{
+  background:#f5f0e8;border-left:3px solid var(--gold);
+  border-radius:0 9px 9px 0;color:#554b45
+}
+.connect-section{background:#f1ece7;padding:68px 0}
+.connect-card{border-radius:12px;box-shadow:0 4px 18px rgba(65,35,45,.045)}
+.connect-card:hover{transform:translateY(-4px)}
+.connect-info h3{font-family:"DM Sans",Arial,sans-serif;font-weight:700}
+.connect-info p{font-family:"DM Sans",Arial,sans-serif}
+.academic-gallery{background:#f7f4ef}
+.big-screen-stage{margin:36px auto}
+.big-screen-card{border-radius:18px}
+footer{background:#29252a}
+:focus-visible{outline:3px solid #b28a50;outline-offset:3px}
+@media(max-width:900px){
+  .top{align-items:flex-start;flex-direction:column;gap:12px}
+  .colour-nav{justify-content:flex-start;max-width:none;margin:0}
+  header{position:relative}
+}
+@media(max-width:650px){
+  body{font-size:15px}
+  .wrap{width:min(100% - 30px,1180px)}
+  .top{padding:12px 0}
+  .brand-logo{width:46px;height:46px}
+  .brand{font-size:17px}
+  .colour-nav{display:flex;gap:5px}
+  .colour-nav a{padding:7px 9px;font-size:10px}
+  .hero{padding:48px 0}
+  .hero-layout{grid-template-columns:1fr;gap:25px}
+  .hero-image{justify-self:start;max-width:180px}
+  .hero-image img{height:220px}
+  .hero-actions .btn{width:100%;text-align:center}
+  main>section:not(.hero){padding:42px 0}
+  .grid,.practice,.test-grid,.connect-grid,.audio-grid{grid-template-columns:1fr}
+  .card{min-height:0;padding:20px}
+  .section-head{margin-bottom:22px}
+  .section-head h2{font-size:29px}
+  .paper iframe,#papers .paper iframe{height:390px}
+  .big-screen-header{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
 </style>
   <link rel="stylesheet" href="assets/editorial.css?v=1">\n</head>
 
@@ -658,20 +826,19 @@ footer {
 </div>
 
     <nav aria-label="Main navigation" class="colour-nav">
-  <a href="#shelves" class="nav-shelves">Study Shelves</a>
+  <a href="#shelves" class="nav-shelves">Literary Library</a>
   <a href="master-chronology.html" class="nav-method">Master Chronology</a>
-  <a href="#tests" class="nav-tests">Online Tests</a>
-  <a href="#competitive-exams" class="nav-exams">Competitive Exams</a>
-  <a href="#videos" class="nav-videos">Video Lectures</a>
-  <a href="#audio-library" class="nav-videos">Audio Library</a>
+  <a href="#tests" class="nav-tests">UGC NET Tests</a>
   <a href="#papers" class="nav-papers">Solved Papers</a>
-  <a href="cat-varc.html" class="nav-cat">CAT Previous Papers</a>
-  <a href="#spreadsheet" class="nav-spreadsheet">Spreadsheet</a>
-  <a href="#method" class="nav-method">How to Study</a>
+  <a href="#competitive-exams" class="nav-exams">Other Exams</a>
+  <a href="#cat" class="nav-cat">CAT Resources</a>
+  <a href="#videos" class="nav-videos">Video Classroom</a>
+  <a href="#audio-library" class="nav-videos">Audio Library</a>
+  <a href="#spreadsheet" class="nav-spreadsheet">Study Spreadsheet</a>
+  <a href="#method" class="nav-method">Study Guide</a>
   <a href="student-enquiry.html" class="nav-connect">Student Enquiry</a>
-  <a href="#connect" class="nav-connect">Connect</a>
-  <a href="https://shiva-institute-of-english.yolasite.com/"
-     target="_blank" rel="noopener noreferrer" class="nav-shiva">SHIVA Institute</a>
+  <a href="#connect" class="nav-connect">Contact</a>
+  <a href="https://shiva-institute-of-english.yolasite.com/" target="_blank" rel="noopener noreferrer" class="nav-shiva">Institute</a>
 </nav>
   </div>
 </header>
@@ -2588,5 +2755,19 @@ footer {
     window.setInterval(refresh, 1000);
   })();
   </script>
-  <script src="assets/visitor-tracking.js?v=1" defer></script>\n</body>
+  <script src="assets/visitor-tracking.js?v=1" defer></script>\n
+<script>
+/* Editorial reading order: place the UGC NET solved-paper archive immediately after UGC NET practice. */
+document.addEventListener("DOMContentLoaded", function () {
+  const main = document.querySelector("main");
+  const solvedPapers = document.getElementById("papers");
+  const spreadsheet = document.getElementById("spreadsheet");
+  const competitive = document.getElementById("competitive-exams");
+  if (main && solvedPapers && spreadsheet && competitive && solvedPapers.parentElement === main && spreadsheet.parentElement === main && competitive.parentElement === main) {
+    main.insertBefore(solvedPapers, competitive);
+    main.insertBefore(spreadsheet, competitive);
+  }
+});
+</script>
+</body>
 </html>
