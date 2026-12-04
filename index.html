@@ -628,6 +628,19 @@ footer {
 .retrieve-content li{margin:7px 0}
 
 
+
+
+/* PRACTICE TOPIC BOXES — gentle blinking highlight */
+.practice-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 22px}
+.practice-topic-card{display:flex;flex-direction:column;gap:6px;min-height:116px;padding:17px 19px;background:#fffaf0;border:2px solid #c7a66b;border-radius:10px;text-decoration:none;color:var(--ink);box-shadow:0 3px 10px rgba(70,42,35,.07);animation:topicGlow 2.2s ease-in-out infinite;transition:transform .2s,box-shadow .2s}
+.practice-topic-card:hover,.practice-topic-card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 20px rgba(109,38,56,.16);outline:2px solid var(--wine);outline-offset:2px}
+.practice-topic-card strong{font-size:18px;line-height:1.35;color:var(--wine);font-weight:normal}
+.practice-topic-card>span:last-child{font:12px Arial,sans-serif;color:var(--muted)}
+.practice-topic-number{font:10px Arial,sans-serif;letter-spacing:.15em;font-weight:bold;color:#98723a}
+@keyframes topicGlow{0%,100%{border-color:#c7a66b;box-shadow:0 3px 10px rgba(70,42,35,.06)}50%{border-color:#8b344b;box-shadow:0 0 0 3px rgba(139,52,75,.12),0 5px 16px rgba(109,38,56,.12)}}
+@media(max-width:600px){.practice-topic-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.practice-topic-card{animation:none}}
+
 </style>
 </head>
 
@@ -904,18 +917,18 @@ footer {
       official previous-year questions. Attempt each question before opening its answer.
     </div>
 
-    <div class="paper">
+    <div class="paper practice-topic-panel">
       <h3 style="color:var(--wine);font-weight:normal;margin-top:0;">Choose a topic</h3>
-      <ol>
-        <li><a href="tests/british-literary-history.html">British Literary History — 50 questions · 30-minute test</a></li>
-        <li><a href="tests/literary-criticism-theory.html">Literary Criticism and Theory — 50 questions · 30-minute test</a></li>
-        <li><a href="tests/poetry-prosody.html">Poetry and Prosody — 50 questions · 30-minute test</a></li>
-        <li><a href="tests/drama-theatre.html">Drama and Theatre — 50 questions · 30-minute test</a></li>
-        <li><a href="tests/fiction-prose.html">Fiction and Prose — 50 questions · 30-minute test</a></li>
-        <li><a href="tests/indian-world-literature.html">Indian and World Literature — 50 questions · 30-minute test</a></li>
-        <li><a href="tests/linguistics-language.html">Linguistics and Language — 50 questions · 30-minute test</a></li>
-        <li><a href="tests/literary-chronology-matching.html">Literary Chronology and Matching — 50 questions · 30-minute test</a></li>
-      </ol>
+      <div class="practice-topic-grid">
+        <a class="practice-topic-card" href="tests/british-literary-history.html"><span class="practice-topic-number">TOPIC 01</span><strong>British Literary History</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/literary-criticism-theory.html"><span class="practice-topic-number">TOPIC 02</span><strong>Literary Criticism and Theory</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/poetry-prosody.html"><span class="practice-topic-number">TOPIC 03</span><strong>Poetry and Prosody</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/drama-theatre.html"><span class="practice-topic-number">TOPIC 04</span><strong>Drama and Theatre</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/fiction-prose.html"><span class="practice-topic-number">TOPIC 05</span><strong>Fiction and Prose</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/indian-world-literature.html"><span class="practice-topic-number">TOPIC 06</span><strong>Indian and World Literature</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/linguistics-language.html"><span class="practice-topic-number">TOPIC 07</span><strong>Linguistics and Language</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/literary-chronology-matching.html"><span class="practice-topic-number">TOPIC 08</span><strong>Literary Chronology and Matching</strong><span>50 questions · 30-minute test</span></a>
+      </div>
       <p style="color:var(--muted);font-size:14px;margin-bottom:0;">
         Select a topic to open its separate test page. Each test contains 50 questions and
         a single 30-minute countdown. Submit your answers before time expires to see your
