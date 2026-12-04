@@ -526,9 +526,11 @@ footer {
 }
 .gallery-grid {
   display: flex;
+  flex-wrap: wrap;
   gap: 24px;
-  width: max-content;
-  animation: gallery-scroll 35s linear infinite;
+  width: 100%;
+  animation: none;
+  justify-content: flex-start;
 }
 .gallery-grid:hover {
   animation-play-state: paused;
@@ -732,6 +734,7 @@ footer {
 
     <nav aria-label="Main navigation" class="colour-nav">
   <a href="#shelves" class="nav-shelves">Study Shelves</a>
+  <a href="master-chronology.html" class="nav-method">Master Chronology</a>
   <a href="#tests" class="nav-tests">Online Tests</a>
   <a href="#competitive-exams" class="nav-exams">Competitive Exams</a>
   <a href="#videos" class="nav-videos">Video Lectures</a>
@@ -784,6 +787,61 @@ footer {
   </a>
 </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMIC & PROFESSIONAL GALLERY -->
+<section class="academic-gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Academic &amp; professional moments</div>
+      <h2>Photographs &amp; Certificates</h2>
+      <p class="section-subtitle">A selection of academic certificates, guest-lecture photographs and professional moments.</p>
+    </div>
+
+    <h3 class="gallery-category">Certificates &amp; Learning</h3>
+    <div class="gallery-grid">
+      <figure class="gallery-card">
+        <img src="cert-academic-writing.png" alt="Certificate in Academic Writing" loading="lazy">
+        <figcaption>Academic Writing — Certificate</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="cert-communication-skills.png" alt="Certificate in Communication Skills" loading="lazy">
+        <figcaption>Communication Skills — Certificate</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="cert-investor-awareness.png" alt="Investor Awareness certificate" loading="lazy">
+        <figcaption>Investor Awareness — Certificate</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="gallery-category">Lectures &amp; Academic Moments</h3>
+    <div class="gallery-grid">
+      <figure class="gallery-card">
+        <img src="guest-lecture-banner.png" alt="Guest lecture banner" loading="lazy">
+        <figcaption>Guest Lecture</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="guest-lecture-group.jpg" alt="Guest lecture group photograph" loading="lazy">
+        <figcaption>Guest Lecture — Group Photograph</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="guest-lecture-handshake.png" alt="Guest lecture professional interaction" loading="lazy">
+        <figcaption>Guest Lecture — Academic Interaction</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="gallery-category">College Memories</h3>
+    <div class="gallery-grid">
+      <figure class="gallery-card">
+        <img src="farewell-speech-1.jpg" alt="Farewell speech photograph" loading="lazy">
+        <figcaption>Farewell — Academic Moment</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="farewell-speech-2.jpg" alt="Farewell speech photograph" loading="lazy">
+        <figcaption>Farewell — Academic Moment</figcaption>
+      </figure>
     </div>
   </div>
 </section>
