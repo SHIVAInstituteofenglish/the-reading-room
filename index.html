@@ -2536,8 +2536,7 @@ footer{background:#29252a}
     .then(({ webchat }) => {
       VdkEdgeWebchat.mount({
         ...webchat,
-        mode: "embedded",
-        container: "#shiva-chat-container",
+        mode: "bubble",
         baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
         botId: "b4399176-c721-4651-ba14-96c7b4f83616"
       });
@@ -2545,10 +2544,9 @@ footer{background:#29252a}
     })
     .catch((error) => console.error("SHIVA chat could not be loaded:", error));
 </script>
-<div id="shiva-chat-container" aria-live="polite"></div>
 <div id="shiva-mascot-label">Ask SHIVA · Chat with me!</div>
 <button id="shiva-mascot-launcher" type="button" aria-label="Open SHIVA chatbot">
-  <img src="https://raw.githubusercontent.com/SHIVAInstituteofenglish/the-reading-room/main/assets/shiva-chat-mascot.png" alt="Dancing SHIVA chatbot mascot" />
+  <img src="https://raw.githubusercontent.com/SHIVAInstituteofenglish/the-reading-room/main/assets/shiva-chat-mascot.svg" alt="Dancing SHIVA chatbot mascot" />
 </button>
 <script>
   document.addEventListener("DOMContentLoaded", () => {
