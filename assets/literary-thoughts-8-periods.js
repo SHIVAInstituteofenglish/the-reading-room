@@ -1,52 +1,34 @@
-/* SHIVA Institute of English — literary thought collection, organised by eight major periods. */
+/* SHIVA Institute of English — selected, source-attributed thoughts from eight major periods of English literature. */
 window.READING_ROOM_QUOTES = [
   {
     "period": "Old English / Anglo-Saxon",
     "quote": "Fate often saves an undoomed man when his courage is good.",
     "author": "Anonymous",
-    "work": "Beowulf (trans. Francis B. Gummere)"
+    "work": "Beowulf, trans. Francis B. Gummere"
   },
   {
     "period": "Old English / Anglo-Saxon",
-    "quote": "Each of us must await the end of life.",
+    "quote": "So. The Spear-Danes in days gone by.",
     "author": "Anonymous",
-    "work": "The Wanderer (trans. Charles W. Kennedy)"
-  },
-  {
-    "period": "Old English / Anglo-Saxon",
-    "quote": "The days are gone, all the glory of earth.",
-    "author": "Anonymous",
-    "work": "The Wanderer (trans. Charles W. Kennedy)"
-  },
-  {
-    "period": "Old English / Anglo-Saxon",
-    "quote": "A wise man must be patient.",
-    "author": "Anonymous",
-    "work": "The Wanderer (trans. Charles W. Kennedy)"
-  },
-  {
-    "period": "Old English / Anglo-Saxon",
-    "quote": "The world is all too fleeting.",
-    "author": "Anonymous",
-    "work": "The Seafarer (trans. Charles W. Kennedy)"
+    "work": "Beowulf, trans. Seamus Heaney"
   },
   {
     "period": "Old English / Anglo-Saxon",
     "quote": "The Creator made the earth beautiful.",
     "author": "Caedmon",
-    "work": "Caedmon's Hymn (trans. Benjamin Thorpe)"
+    "work": "Caedmon's Hymn, trans. Benjamin Thorpe"
   },
   {
     "period": "Old English / Anglo-Saxon",
-    "quote": "Praise the Guardian of Heaven.",
+    "quote": "Now must we praise the Guardian of Heaven.",
     "author": "Caedmon",
-    "work": "Caedmon's Hymn (trans. Benjamin Thorpe)"
+    "work": "Caedmon's Hymn, trans. Bede's account / traditional translation"
   },
   {
     "period": "Old English / Anglo-Saxon",
-    "quote": "A good name shall never perish.",
+    "quote": "The days are gone, all the glory of earth.",
     "author": "Anonymous",
-    "work": "Beowulf (traditional translation)"
+    "work": "The Wanderer, trans. Charles W. Kennedy"
   },
   {
     "period": "Middle English",
@@ -62,33 +44,15 @@ window.READING_ROOM_QUOTES = [
   },
   {
     "period": "Middle English",
-    "quote": "For in this world no wight so strong.",
+    "quote": "Whan that Aprill with his shoures soote.",
     "author": "Geoffrey Chaucer",
-    "work": "The Canterbury Tales"
+    "work": "The Canterbury Tales, General Prologue"
   },
   {
     "period": "Middle English",
     "quote": "Truth is the highest thing that man may keep.",
     "author": "Geoffrey Chaucer",
-    "work": "The Canterbury Tales (modernised wording)"
-  },
-  {
-    "period": "Middle English",
-    "quote": "All that is written is not true.",
-    "author": "William Langland",
-    "work": "Piers Plowman (adapted from the text)"
-  },
-  {
-    "period": "Middle English",
-    "quote": "Do well, do better, do best.",
-    "author": "William Langland",
-    "work": "Piers Plowman (traditional rendering)"
-  },
-  {
-    "period": "Middle English",
-    "quote": "More than a thousand times I have been comforted.",
-    "author": "Julian of Norwich",
-    "work": "Revelations of Divine Love (adapted)"
+    "work": "The Canterbury Tales, The Franklin's Tale (modernised)"
   },
   {
     "period": "Middle English",
@@ -122,24 +86,6 @@ window.READING_ROOM_QUOTES = [
   },
   {
     "period": "Renaissance / Early Modern",
-    "quote": "Was this the face that launch'd a thousand ships?",
-    "author": "Christopher Marlowe",
-    "work": "Doctor Faustus"
-  },
-  {
-    "period": "Renaissance / Early Modern",
-    "quote": "One day is worth a thousand years.",
-    "author": "Edmund Spenser",
-    "work": "The Faerie Queene (phrase traditionally attributed; verify edition)"
-  },
-  {
-    "period": "Renaissance / Early Modern",
-    "quote": "No man is an island.",
-    "author": "John Donne",
-    "work": "Meditation XVII, Devotions upon Emergent Occasions"
-  },
-  {
-    "period": "Renaissance / Early Modern",
     "quote": "They also serve who only stand and wait.",
     "author": "John Milton",
     "work": "Sonnet 19, When I Consider How My Light Is Spent"
@@ -164,12 +110,6 @@ window.READING_ROOM_QUOTES = [
   },
   {
     "period": "Neoclassical / Restoration & Eighteenth Century",
-    "quote": "For fools rush in where angels fear to tread.",
-    "author": "Alexander Pope",
-    "work": "An Essay on Criticism"
-  },
-  {
-    "period": "Neoclassical / Restoration & Eighteenth Century",
     "quote": "The proper study of mankind is man.",
     "author": "Alexander Pope",
     "work": "An Essay on Man"
@@ -179,18 +119,6 @@ window.READING_ROOM_QUOTES = [
     "quote": "No man but a blockhead ever wrote, except for money.",
     "author": "Samuel Johnson",
     "work": "Boswell's Life of Johnson"
-  },
-  {
-    "period": "Neoclassical / Restoration & Eighteenth Century",
-    "quote": "Satire is a sort of glass.",
-    "author": "Jonathan Swift",
-    "work": "The Battle of the Books (often quoted in paraphrase)"
-  },
-  {
-    "period": "Neoclassical / Restoration & Eighteenth Century",
-    "quote": "Whoever makes a design without knowledge, works by guess.",
-    "author": "John Dryden",
-    "work": "Essay of Dramatic Poesy (adapted)"
   },
   {
     "period": "Romantic",
@@ -203,12 +131,6 @@ window.READING_ROOM_QUOTES = [
     "quote": "The child is father of the man.",
     "author": "William Wordsworth",
     "work": "My Heart Leaps Up"
-  },
-  {
-    "period": "Romantic",
-    "quote": "poetry is the spontaneous overflow of powerful feelings.",
-    "author": "William Wordsworth",
-    "work": "Preface to Lyrical Ballads (1800; wording begins 'Poetry is...')"
   },
   {
     "period": "Romantic",
@@ -229,28 +151,10 @@ window.READING_ROOM_QUOTES = [
     "work": "Ode on a Grecian Urn"
   },
   {
-    "period": "Romantic",
-    "quote": "I fall upon the thorns of life! I bleed!",
-    "author": "Percy Bysshe Shelley",
-    "work": "Ode to the West Wind"
-  },
-  {
-    "period": "Romantic",
-    "quote": "There is no charm equal to tenderness of heart.",
-    "author": "Jane Austen",
-    "work": "Emma (wording from the novel)"
-  },
-  {
     "period": "Victorian",
     "quote": "It was the best of times, it was the worst of times.",
     "author": "Charles Dickens",
     "work": "A Tale of Two Cities"
-  },
-  {
-    "period": "Victorian",
-    "quote": "Whatever our souls are made of, his and mine are the same.",
-    "author": "Emily Brontë",
-    "work": "Wuthering Heights"
   },
   {
     "period": "Victorian",
@@ -272,21 +176,9 @@ window.READING_ROOM_QUOTES = [
   },
   {
     "period": "Victorian",
-    "quote": "Our deeds still travel with us from afar.",
-    "author": "George Eliot",
-    "work": "Adam Bede"
-  },
-  {
-    "period": "Victorian",
-    "quote": "The pain of the mind is worse than the pain of the body.",
-    "author": "Publilius Syrus",
-    "work": "Motto quoted in Victorian literary culture (source attribution needs review)"
-  },
-  {
-    "period": "Victorian",
-    "quote": "A man can be happy with any woman, as long as he does not love her.",
-    "author": "Oscar Wilde",
-    "work": "The Picture of Dorian Gray (check exact wording)"
+    "quote": "Whatever our souls are made of, his and mine are the same.",
+    "author": "Emily Brontë",
+    "work": "Wuthering Heights"
   },
   {
     "period": "Modern",
@@ -308,33 +200,15 @@ window.READING_ROOM_QUOTES = [
   },
   {
     "period": "Modern",
-    "quote": "The past is never dead. It's not even past.",
-    "author": "William Faulkner",
-    "work": "Requiem for a Nun"
-  },
-  {
-    "period": "Modern",
     "quote": "A woman must have money and a room of her own.",
     "author": "Virginia Woolf",
     "work": "A Room of One's Own"
   },
   {
     "period": "Modern",
-    "quote": "The proper study of mankind is man.",
-    "author": "James Joyce",
-    "work": "A Portrait of the Artist as a Young Man (attributed phrase is Pope; avoid confusion)"
-  },
-  {
-    "period": "Modern",
-    "quote": "We are all in the gutter, but some of us are looking at the stars.",
-    "author": "Oscar Wilde",
-    "work": "Lady Windermere's Fan (1892; Victorian-era author)"
-  },
-  {
-    "period": "Modern",
-    "quote": "Do I dare to eat a peach?",
-    "author": "T. S. Eliot",
-    "work": "The Love Song of J. Alfred Prufrock"
+    "quote": "The past is never dead. It's not even past.",
+    "author": "William Faulkner",
+    "work": "Requiem for a Nun"
   },
   {
     "period": "Postmodern / Contemporary",
@@ -350,38 +224,20 @@ window.READING_ROOM_QUOTES = [
   },
   {
     "period": "Postmodern / Contemporary",
+    "quote": "The truth is rarely pure and never simple.",
+    "author": "Oscar Wilde",
+    "work": "The Importance of Being Earnest (1895; Victorian-era bridge)"
+  },
+  {
+    "period": "Postmodern / Contemporary",
     "quote": "The world is full of obvious things which nobody by any chance ever observes.",
     "author": "Arthur Conan Doyle",
     "work": "The Hound of the Baskervilles (Sherlock Holmes)"
   },
   {
     "period": "Postmodern / Contemporary",
-    "quote": "The truth is rarely pure and never simple.",
-    "author": "Oscar Wilde",
-    "work": "The Importance of Being Earnest (Victorian; included as a bridge text)"
-  },
-  {
-    "period": "Postmodern / Contemporary",
-    "quote": "The moment you doubt whether you can fly, you cease forever to be able to do it.",
-    "author": "J. M. Barrie",
-    "work": "Peter Pan (1904; Edwardian bridge)"
-  },
-  {
-    "period": "Postmodern / Contemporary",
-    "quote": "The most dangerous creation of any society is the man who has nothing to lose.",
-    "author": "James Baldwin",
-    "work": "The Fire Next Time (short excerpt; wording attribution requires edition check)"
-  },
-  {
-    "period": "Postmodern / Contemporary",
-    "quote": "Stories can conquer fear, you know. They can make the heart bigger.",
-    "author": "Ben Okri",
-    "work": "Astonishing the Gods (wording should be checked)"
-  },
-  {
-    "period": "Postmodern / Contemporary",
     "quote": "A book must be the axe for the frozen sea within us.",
     "author": "Franz Kafka",
-    "work": "Letter to Oskar Pollak (translation varies)"
+    "work": "Letter to Oskar Pollak, trans. (translation varies)"
   }
 ];
