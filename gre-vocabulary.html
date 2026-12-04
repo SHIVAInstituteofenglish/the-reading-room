@@ -96,6 +96,7 @@ const finalWords = [
 ["Yearn","To long or desire deeply."],["Yeoman","A farmer who owns and works a small piece of land; historically, a respected commoner."],["Yield","To produce, provide or give way."],["Yoke","A device joining animals for work; also, to unite or constrain."],["Yokel","An unsophisticated person from the countryside."],["Yore","A time long past."],
 ["Zany","Amusingly eccentric or foolish."],["Zealot","A fanatical supporter of a cause or belief."],["Zenith","The highest point or peak."],["Zephyr","A gentle, light breeze."],["Zest","Great enthusiasm or enjoyment."],["Zoology","The scientific study of animals."]
 ];
+window.SHIVA_GRE_WORDS = words.map(([word, meaning]) => ({ word, meaning }));
 function card(title,meaning,example){return '<article class="entry" data-search="'+(title+' '+meaning+' '+(example||'')).toLowerCase().replace(/"/g,'&quot;')+'"><strong>'+title+'</strong><p>'+meaning+'</p>'+(example?'<p class="example">'+example+'</p>':'')+'</article>'}
 function render(id,data,fn){document.getElementById(id).innerHTML=data.map(x=>fn(...x)).join('')}
 const rootHeadwords=[
