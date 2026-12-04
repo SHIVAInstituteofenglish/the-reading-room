@@ -628,38 +628,6 @@ footer {
 .retrieve-content li{margin:7px 0}
 
 
-/* PRACTICE QUESTION BANK */
-.practice-bank-index{padding:14px 18px;margin:16px 0;border:1px solid var(--line);border-radius:10px}
-.practice-bank-index li{margin:6px 0}
-.practice-topic{padding:18px 0;border-top:1px solid var(--line);scroll-margin-top:90px}
-.practice-topic h4{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.practice-topic h4 span{font-size:.78em;font-weight:600;opacity:.75}
-.practice-questions>li{padding:8px 0;line-height:1.55}
-.practice-questions details{display:inline-block;margin-left:8px}
-.practice-questions summary,.practice-answer-key summary{cursor:pointer;color:var(--wine);font-weight:600}
-.practice-questions details p{margin:5px 0 0}
-.practice-answer-key{margin:16px 0;padding:12px 16px;border:1px solid var(--line);border-radius:9px}
-.practice-answer-key ol{columns:2;column-gap:32px}
-.practice-answer-key li{break-inside:avoid;margin:5px 0}
-.practice-note{padding:14px;border-left:3px solid var(--wine);background:rgba(128,0,32,.045)}
-@media(max-width:600px){.practice-answer-key ol{columns:1}}
-
-
-/* TWO-CHOICE 60-minute PRACTICE QUIZ */
-.practice-questions>li.timed-question{list-style:decimal;padding:13px 14px;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.timed-question-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
-.question-prompt{flex:1;min-width:0;font-weight:600}
-.question-timer{flex:0 0 62px;display:flex;align-items:center;justify-content:center;gap:4px;padding:7px 6px;border:1px solid var(--wine);border-radius:8px;color:var(--wine);font-variant-numeric:tabular-nums}
-.question-timer strong{font-size:1.25rem;line-height:1}.question-timer small{font-size:.72rem}
-.question-timer.is-low{background:#fff0e8;border-color:#b94a28;color:#9c321b}
-.practice-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
-.practice-choice{display:flex;align-items:center;gap:9px;text-align:left;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;cursor:pointer;font:inherit;line-height:1.4;min-width:0}
-.practice-choice:hover:not(:disabled){border-color:var(--wine);background:rgba(128,0,32,.05)}
-.choice-letter{display:inline-grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border-radius:50%;background:rgba(128,0,32,.08);color:var(--wine);font-weight:700;font-size:.82rem}
-.practice-choice.is-correct{border-color:#287447;background:#eaf5ee;color:#185b35}.practice-choice.is-wrong{border-color:#b94a28;background:#fff0e8;color:#8d2e1b}.practice-choice:disabled{cursor:default;opacity:1}
-.practice-feedback{font-size:.88rem;margin:7px 0;color:var(--muted)}
-.practice-reveal{padding:9px 11px;border-left:3px solid var(--wine);background:rgba(128,0,32,.055);margin-top:8px}
-@media(max-width:600px){.practice-options{grid-template-columns:1fr}.question-timer{flex-basis:58px}}
 </style>
 </head>
 
@@ -792,7 +760,7 @@ footer {
       <article class="card">
         <span class="num">SHELF 09</span>
         <h3>Previous-Year Practice</h3>
-        <p>Attempt year-labelled questions under timed conditions, review the key and maintain an error log.</p>
+        <p>Attempt year-labelled questions under timed conditions and review the answer key.</p>
       </article>
     </div>
   </div>
@@ -919,6 +887,42 @@ footer {
 
     </div>
     </div>
+</section>
+
+<!-- 03 — PRACTISE QUESTIONS -->
+<section id="practise-questions">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">UGC NET English · Online practice</div>
+      <h2>03 — Practise Questions</h2>
+      <p>Attempt online tests and previous-year questions without looking at the answer key.</p>
+    </div>
+
+    <div class="note">
+      <strong>Practice bank:</strong> 8 topic-wise sets × 50 questions = 400 questions.
+      These are original UGC NET–style practice questions for revision, not reproduced
+      official previous-year questions. Attempt each question before opening its answer.
+    </div>
+
+    <div class="paper">
+      <h3 style="color:var(--wine);font-weight:normal;margin-top:0;">Choose a topic</h3>
+      <ol>
+        <li><a href="tests/british-literary-history.html">British Literary History — 50 questions · 30-minute test</a></li>
+        <li><a href="tests/literary-criticism-theory.html">Literary Criticism and Theory — 50 questions · 30-minute test</a></li>
+        <li><a href="tests/poetry-prosody.html">Poetry and Prosody — 50 questions · 30-minute test</a></li>
+        <li><a href="tests/drama-theatre.html">Drama and Theatre — 50 questions · 30-minute test</a></li>
+        <li><a href="tests/fiction-prose.html">Fiction and Prose — 50 questions · 30-minute test</a></li>
+        <li><a href="tests/indian-world-literature.html">Indian and World Literature — 50 questions · 30-minute test</a></li>
+        <li><a href="tests/linguistics-language.html">Linguistics and Language — 50 questions · 30-minute test</a></li>
+        <li><a href="tests/literary-chronology-matching.html">Literary Chronology and Matching — 50 questions · 30-minute test</a></li>
+      </ol>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:0;">
+        Select a topic to open its separate test page. Each test contains 50 questions and
+        a single 30-minute countdown. Submit your answers before time expires to see your
+        score and the correct answers.
+      </p>
+    </div>
+  </div>
 </section>
 
 <!-- COMPETITIVE EXAMS SECTION -->
@@ -2322,54 +2326,7 @@ footer {
 </script>
 
 
-<script>
-(function(){
-  if(window.__readingRoomTimedQuiz) return;
-  window.__readingRoomTimedQuiz=true;
-  const questions=[...document.querySelectorAll('.timed-question')];
-  const reveal=(card,chosen,expired)=>{
-    if(card.dataset.done==='true') return;
-    card.dataset.done='true';
-    clearInterval(card._quizTimer);
-    const correct=card.querySelector('.practice-choice[data-correct="true"]');
-    card.querySelectorAll('.practice-choice').forEach(btn=>{
-      btn.disabled=true;
-      if(btn===correct) btn.classList.add('is-correct');
-      if(btn===chosen && btn!==correct) btn.classList.add('is-wrong');
-    });
-    card.querySelectorAll('.practice-choice').forEach(btn=>btn.setAttribute('aria-pressed',btn===chosen?'true':'false'));
-    const feedback=card.querySelector('.practice-feedback');
-    feedback.textContent=expired?'Time is up. The correct answer is shown below.':(chosen===correct?'Correct!':'Not quite. The correct answer is shown below.');
-    card.querySelector('.practice-reveal').hidden=false;
-    const timer=card.querySelector('.question-timer');
-    timer.innerHTML='<strong>✓</strong><small>done</small>';
-    timer.classList.remove('is-low');
-  };
-  const start=card=>{
-    if(card.dataset.started==='true'||card.dataset.done==='true') return;
-    card.dataset.started='true';
-    let remaining=60;
-    const timer=card.querySelector('.question-timer');
-    const draw=()=>{timer.innerHTML='<strong>'+remaining+'</strong><small>min</small>';if(remaining<=5)timer.classList.add('is-low');};
-    draw();
-    card._quizTimer=setInterval(()=>{
-      remaining--;
-      draw();
-      if(remaining<=0) reveal(card,null,true);
-    },60000);
-  };
-  questions.forEach(card=>card.querySelectorAll('.practice-choice').forEach(btn=>btn.addEventListener('click',()=>{
-    start(card);
-    reveal(card,btn,false);
-  })));
-  if('IntersectionObserver' in window){
-    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
-      if(entry.isIntersecting){start(entry.target);observer.unobserve(entry.target);}
-    }),{threshold:0.35});
-    questions.forEach(card=>observer.observe(card));
-  }else{questions.forEach(start);}
-})();
-</script>
+
 <!-- ACADEMIC & PROFESSIONAL GALLERY -->
 <section class="academic-gallery" id="gallery">
   <div class="wrap">
