@@ -119,7 +119,7 @@
             </div>
           </div>
           <button class="submit" type="submit">Submit Enquiry by Email</button>
-          <p class="privacy">Your email application will open with your enquiry details prepared. Please review and press Send to submit it.</p>
+          <p class="privacy">Your enquiry will be submitted to SHIVA Institute of English. Your details will be used only to respond to your enquiry.</p>
         </form>
       </section>
       <aside class="panel payment-panel" aria-labelledby="payment-title">
@@ -145,15 +145,35 @@
   </main>
   <footer><div class="page-wrap">© SHIVA Institute of English · The Reading Room</div></footer>
   <script>
-    document.getElementById('studentEnquiry').addEventListener('submit', function(event) {
+    const NOTIFICATION_ENDPOINT = 'https://script.google.com/macros/s/AKfycbw4DfLxo6JFFUsHvJKrJMdgON0GTTxwA1L9Smv6_1qY6Tiv6VoRg92a2I_FMisjMLLo/exec';
+    document.getElementById('studentEnquiry').addEventListener('submit', async function(event) {
       event.preventDefault();
       if (!this.reportValidity()) return;
+      const button = this.querySelector('button[type="submit"]');
+      const originalText = button.textContent;
+      button.disabled = true;
+      button.textContent = 'Submitting enquiry…';
       const data = new FormData(this);
-      const lines = ['Student Enquiry - The Reading Room', ''];
-      for (const [key, value] of data.entries()) lines.push(key + ': ' + value);
-      const subject = encodeURIComponent('Student Enquiry - ' + data.get('Name'));
-      const body = encodeURIComponent(lines.join('\n'));
-      window.location.href = 'mailto:lecture.in.english@gmail.com?subject=' + subject + '&body=' + body;
+      const payload = new URLSearchParams({
+        name: data.get('Name') || '', phone: data.get('Phone') || '',
+        email: data.get('Email') || '', education: data.get('Education') || '',
+        course: data.get('Enquiry') || '', address: data.get('Address') || '',
+        other: data.get('Other information') || '', paymentMode: data.get('Payment mode') || ''
+      });
+      try {
+        await fetch(NOTIFICATION_ENDPOINT, {
+          method: 'POST', mode: 'no-cors',
+          headers: {'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'},
+          body: payload.toString()
+        });
+        this.reset();
+        button.textContent = 'Enquiry submitted';
+        this.querySelector('.privacy').textContent = 'Thank you. Your enquiry has been sent. We will contact you soon.';
+      } catch (error) {
+        button.disabled = false;
+        button.textContent = originalText;
+        this.querySelector('.privacy').textContent = 'We could not send your enquiry. Please check your connection and try again.';
+      }
     });
     document.getElementById('copyUpi').addEventListener('click', async function(event) {
       event.preventDefault();
@@ -165,5 +185,6 @@
       }
     });
   </script>
+  <script src="assets/visitor-tracking.js?v=1" defer></script>
 </body>
 </html>
