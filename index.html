@@ -3308,39 +3308,40 @@ footer {
   </div>
 </footer>
 <script>
-  (function () {
+(function () {
   if (window.__shivaBigScreenQuoteInitialized) return;
   window.__shivaBigScreenQuoteInitialized = true;
 
-  const VISIBLE_MS = 10000; // 10 seconds
+  const DISPLAY_MS = 60 * 60 * 1000; // one hour
   const FADE_MS = 700;
-  const VANISH_PERMANENTLY = true;
 
+  // A mixed collection: aphorisms, adages, maxims, GRE vocabulary,
+  // useful phrases and proverbs. Each item appears for one hour.
   const screenQuotes = [
-    {
-      form: "Aphorism",
-      quote: "Style is the dress of thoughts.",
-      author: "Lord Chesterfield",
-      role: "Essayist & Statesman"
-    },
-    {
-      form: "Maxim",
-      quote: "Brevity is the soul of wit.",
-      author: "William Shakespeare",
-      role: "Playwright & Poet"
-    },
-    {
-      form: "Adage",
-      quote: "A little learning is a dangerous thing.",
-      author: "Alexander Pope",
-      role: "Augustan Poet & Satirist"
-    },
-    {
-      form: "Essay Quote",
-      quote: "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
-      author: "Francis Bacon",
-      role: "Renaissance Essayist"
-    }
+    {form:"Aphorism",quote:"Style is the dress of thoughts.",author:"Lord Chesterfield",role:"Essayist & Statesman"},
+    {form:"Maxim",quote:"Brevity is the soul of wit.",author:"William Shakespeare",role:"Playwright & Poet"},
+    {form:"Adage",quote:"A little learning is a dangerous thing.",author:"Alexander Pope",role:"Augustan Poet & Satirist"},
+    {form:"Aphorism",quote:"Reading maketh a full man; conference a ready man; and writing an exact man.",author:"Francis Bacon",role:"Renaissance Essayist"},
+    {form:"Proverb",quote:"A stitch in time saves nine.",author:"Traditional proverb",role:"English proverb"},
+    {form:"Proverb",quote:"Where there is a will, there is a way.",author:"Traditional proverb",role:"English proverb"},
+    {form:"Maxim",quote:"The unexamined life is not worth living.",author:"Socrates",role:"Greek Philosopher"},
+    {form:"GRE Word · Ephemeral",quote:"Lasting for a very short time; transient.",author:"Meaning",role:"Example: The beauty of the sunset was ephemeral."},
+    {form:"GRE Word · Ubiquitous",quote:"Present, appearing or found everywhere.",author:"Meaning",role:"Example: Smartphones have become ubiquitous."},
+    {form:"GRE Word · Obfuscate",quote:"To make something unclear or difficult to understand.",author:"Meaning",role:"Example: The jargon only served to obfuscate the argument."},
+    {form:"GRE Word · Pragmatic",quote:"Dealing with problems practically rather than theoretically.",author:"Meaning",role:"Example: We need a pragmatic solution."},
+    {form:"GRE Word · Pernicious",quote:"Having a harmful effect, especially one that is gradual or subtle.",author:"Meaning",role:"Example: The pernicious influence of misinformation."},
+    {form:"GRE Word · Loquacious",quote:"Tending to talk a great deal; talkative.",author:"Meaning",role:"Example: The loquacious speaker held the audience's attention."},
+    {form:"Phrase · At the eleventh hour",quote:"At the last possible moment; just before a deadline.",author:"Meaning",role:"Example: They submitted the application at the eleventh hour."},
+    {form:"Phrase · In a nutshell",quote:"In the fewest possible words; briefly.",author:"Meaning",role:"Example: In a nutshell, the theory explains how language changes."},
+    {form:"Phrase · Read between the lines",quote:"Understand a meaning that is implied rather than directly stated.",author:"Meaning",role:"Example: Readers must read between the lines to detect the irony."},
+    {form:"Proverb",quote:"Actions speak louder than words.",author:"Traditional proverb",role:"English proverb"},
+    {form:"Adage",quote:"Honesty is the best policy.",author:"Traditional adage",role:"English saying"},
+    {form:"GRE Word · Sagacious",quote:"Having or showing good judgement; wise.",author:"Meaning",role:"Example: The sagacious critic recognised the poem's complexity."},
+    {form:"GRE Word · Equivocal",quote:"Open to more than one interpretation; ambiguous.",author:"Meaning",role:"Example: The witness gave an equivocal response."},
+    {form:"Maxim",quote:"Knowledge is power.",author:"Francis Bacon (commonly attributed)",role:"Philosopher & Essayist"},
+    {form:"Phrase · A double-edged sword",quote:"Something that has both advantages and disadvantages.",author:"Meaning",role:"Example: Technology can be a double-edged sword."},
+    {form:"Proverb",quote:"Don't count your chickens before they hatch.",author:"Traditional proverb",role:"English proverb"},
+    {form:"GRE Word · Ameliorate",quote:"To make a bad or difficult situation better.",author:"Meaning",role:"Example: The new policy aims to ameliorate working conditions."}
   ];
 
   const card = document.getElementById("bigScreenQuoteCard");
@@ -3348,58 +3349,58 @@ footer {
   const countdownEl = document.getElementById("bigScreenCountdown");
   const quoteEl = document.getElementById("bigScreenQuote");
   const authorEl = document.getElementById("bigScreenAuthor");
+  if (!card || !tagEl || !countdownEl || !quoteEl || !authorEl || !screenQuotes.length) return;
 
-  if (!card || screenQuotes.length === 0) return;
-
+  let order = [];
   let index = 0;
-  let vanishTimer = null;
+  let nextAt = Date.now() + DISPLAY_MS;
   let tickTimer = null;
+  let changeTimer = null;
 
-  function showQuote(i) {
-    const item = screenQuotes[i];
-    tagEl.textContent = item.form;
-    quoteEl.textContent = `“${item.quote}”`;
-    authorEl.textContent = `— ${item.author}, ${item.role}`;
-
-    card.classList.remove("is-gone", "is-vanishing");
-    card.classList.add("is-flashing-in");
-
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        card.classList.remove("is-flashing-in");
-      });
-    });
-
-    let remaining = Math.round(VISIBLE_MS / 1000);
-    countdownEl.textContent = `Vanishes in ${remaining}s`;
-
-    clearInterval(tickTimer);
-    tickTimer = setInterval(() => {
-      remaining -= 1;
-      if (remaining > 0) {
-        countdownEl.textContent = `Vanishes in ${remaining}s`;
-      } else {
-        clearInterval(tickTimer);
-        countdownEl.textContent = "Vanishing…";
-      }
-    }, 1000);
-
-    clearTimeout(vanishTimer);
-    vanishTimer = setTimeout(() => {
-      card.classList.add("is-vanishing");
-
-      setTimeout(() => {
-        if (VANISH_PERMANENTLY) {
-          card.classList.add("is-gone");
-        } else {
-          index = (index + 1) % screenQuotes.length;
-          showQuote(index);
-        }
-      }, FADE_MS);
-    }, VISIBLE_MS);
+  function shuffleOrder() {
+    order = screenQuotes.map((_, i) => i);
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    index = 0;
   }
 
-  showQuote(index);
+  function updateCountdown() {
+    const remaining = Math.max(0, nextAt - Date.now());
+    const hours = Math.floor(remaining / 3600000);
+    const minutes = Math.floor((remaining % 3600000) / 60000);
+    const seconds = Math.floor((remaining % 60000) / 1000);
+    countdownEl.textContent = "Next in " + String(hours).padStart(2,"0") + ":" +
+      String(minutes).padStart(2,"0") + ":" + String(seconds).padStart(2,"0");
+  }
+
+  function showNext() {
+    const item = screenQuotes[order[index]];
+    tagEl.textContent = item.form;
+    quoteEl.textContent = "“" + item.quote + "”";
+    authorEl.textContent = "— " + item.author + ", " + item.role;
+    card.classList.remove("is-gone", "is-vanishing", "is-flashing-in");
+    card.classList.add("is-flashing-in");
+    requestAnimationFrame(() => requestAnimationFrame(() => card.classList.remove("is-flashing-in")));
+
+    nextAt = Date.now() + DISPLAY_MS;
+    updateCountdown();
+    clearInterval(tickTimer);
+    clearTimeout(changeTimer);
+    tickTimer = setInterval(updateCountdown, 1000);
+    changeTimer = setTimeout(() => {
+      card.classList.add("is-vanishing");
+      setTimeout(() => {
+        index++;
+        if (index >= order.length) shuffleOrder();
+        showNext();
+      }, FADE_MS);
+    }, DISPLAY_MS);
+  }
+
+  shuffleOrder();
+  showNext();
 })();
 </script>
 
