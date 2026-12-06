@@ -2711,6 +2711,144 @@ header .top nav.colour-nav>a{
   };
 </script>
 
+<style id="shiva-profile-gallery-redesign">
+/* SHIVA profile, contact, gallery and literary-thought visual system */
+#connect.connect-section{
+  position:relative;isolation:isolate;overflow:hidden;padding:clamp(64px,8vw,100px) 0;
+  background:radial-gradient(ellipse at 8% 12%,rgba(178,138,80,.16),transparent 32%),
+             radial-gradient(ellipse at 92% 88%,rgba(87,40,59,.10),transparent 34%),
+             linear-gradient(135deg,#f5f0e9 0%,#fffdfa 52%,#f0e9e3 100%);
+  border-block:1px solid #e7ded5;
+}
+#connect .section-head{max-width:760px;margin:0 auto 42px;text-align:center}
+#connect .section-head .eyebrow,#gallery .section-head .eyebrow{
+  display:inline-flex;align-items:center;gap:10px;color:#a17a43;
+  font:700 10px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase
+}
+#connect .section-head .eyebrow:before,#connect .section-head .eyebrow:after{
+  content:"";width:30px;height:1px;background:#c9a66f
+}
+#connect .section-head h2,#gallery .section-head h2{
+  margin:13px 0 12px;color:#54263b;
+  font:600 clamp(30px,4vw,46px)/1.14 "Playfair Display",Georgia,serif;letter-spacing:-.025em
+}
+#connect .section-head p,#gallery .section-head p{
+  max-width:680px;margin:0 auto;color:#716b69;font-size:15px;line-height:1.8
+}
+#connect .connect-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#connect .connect-card{
+  min-width:0;min-height:100px;padding:18px 19px;border:1px solid rgba(109,74,79,.13);
+  border-radius:15px;background:rgba(255,255,255,.88);box-shadow:0 8px 25px rgba(64,42,47,.055);
+  backdrop-filter:blur(8px);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease
+}
+#connect .connect-card:hover{transform:translateY(-5px);border-color:#c9a66f;box-shadow:0 16px 34px rgba(64,42,47,.12)}
+#connect .connect-icon{width:48px;height:48px;min-width:48px;border-radius:14px;font:700 19px/1 "DM Sans",Arial,sans-serif;box-shadow:inset 0 1px 0 #ffffff55}
+#connect .connect-info{min-width:0}
+#connect .connect-info h3{font:600 15px/1.35 "DM Sans",Arial,sans-serif;color:#54263b;margin:0 0 5px}
+#connect .connect-info p{font:12px/1.5 "DM Sans",Arial,sans-serif;color:#777078;overflow-wrap:anywhere}
+#connect .connect-card[href^="mailto:"]{background:linear-gradient(135deg,#fff,#f8f0e9)}
+#connect .connect-card[href^="mailto:"]:last-child{background:rgba(255,255,255,.82)}
+#connect .connect-footer{
+  width:fit-content;max-width:100%;margin:28px auto 0;padding:11px 18px;
+  border:1px solid #e6d8c7;border-radius:99px;background:#fffaf3;color:#65574e;
+  font:600 12px/1.5 "DM Sans",Arial,sans-serif
+}
+#gallery.academic-gallery{
+  padding:clamp(62px,8vw,94px) 0;
+  background:linear-gradient(180deg,#f7f4ef 0%,#eee8e1 100%);
+  border-top:1px solid #e7ded5
+}
+#gallery .section-head{text-align:center;margin-bottom:38px}
+#gallery .section-subtitle{margin:0 auto;color:#716b69;max-width:680px}
+#gallery .gallery-category{
+  display:flex;align-items:center;gap:14px;margin:42px 0 18px;padding:0 0 11px;
+  border:0;color:#54263b;font:600 22px/1.3 "Playfair Display",Georgia,serif
+}
+#gallery .gallery-category:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#c9a66f,transparent)}
+#gallery .gallery-carousel{overflow:visible;padding:0}
+#gallery .gallery-track{display:block;width:100%;animation:none}
+#gallery .gallery-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:0
+}
+#gallery .gallery-grid[aria-hidden="true"]{display:none}
+#gallery .gallery-card{
+  width:auto;min-width:0;min-height:100%;flex:none;margin:0;overflow:hidden;
+  border:1px solid #e6ddd3;border-radius:16px;background:#fff;
+  box-shadow:0 9px 28px rgba(54,39,39,.07);transition:transform .25s ease,box-shadow .25s ease
+}
+#gallery .gallery-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(54,39,39,.13)}
+#gallery .gallery-card img{
+  width:100%;height:235px;object-fit:cover;background:#eee8e1;
+  transition:transform .4s ease
+}
+#gallery .gallery-card:hover img{transform:scale(1.025)}
+#gallery .gallery-card img[src*="cert-"],#gallery .gallery-card img[src*="banner"]{
+  object-fit:contain;padding:17px;background:linear-gradient(135deg,#faf7f1,#eee6dc)
+}
+#gallery .gallery-card figcaption{
+  padding:15px 17px 17px;color:#51454a;
+  font:600 13px/1.55 "DM Sans",Arial,sans-serif;border-top:1px solid #f0ebe5
+}
+#gallery .big-screen-stage{width:100%;margin:58px auto 28px}
+#gallery .big-screen-card{
+  position:relative;overflow:hidden;padding:clamp(28px,5vw,58px);
+  border:1px solid rgba(255,255,255,.18);border-radius:22px;
+  background:radial-gradient(ellipse at 15% 0%,rgba(201,166,111,.2),transparent 38%),
+             linear-gradient(130deg,#211b2c 0%,#42263b 48%,#20364a 100%);
+  box-shadow:0 24px 55px rgba(34,26,38,.2);text-align:center
+}
+#gallery .big-screen-card:before,#gallery .big-screen-card:after{
+  content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff16;border-radius:50%;pointer-events:none
+}
+#gallery .big-screen-card:before{left:-90px;top:-100px}
+#gallery .big-screen-card:after{right:-85px;bottom:-110px}
+#gallery .big-screen-header{position:relative;z-index:1;align-items:center;margin-bottom:28px;gap:16px}
+#gallery .big-screen-tag{
+  padding:8px 13px;border:1px solid #d8bd8a66;background:#d8bd8a18;color:#f2d9ac;
+  font:700 10px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.18em
+}
+#gallery .big-screen-countdown{
+  color:#e5d7c9;font:600 11px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.06em
+}
+#gallery .big-screen-quote{
+  position:relative;z-index:1;max-width:30ch;margin:0 auto 22px;
+  color:#fffaf3;font:500 clamp(25px,4vw,43px)/1.35 "Playfair Display",Georgia,serif;
+  letter-spacing:-.018em
+}
+#gallery .big-screen-author{position:relative;z-index:1;color:#e4c99b;font:600 14px/1.6 "DM Sans",Arial,sans-serif}
+#gallery .big-screen-card>p:last-child{position:relative;z-index:1;margin-top:28px!important;color:#d4c6d0!important;font:700 9px/1.5 "DM Sans",Arial,sans-serif!important;letter-spacing:.22em!important}
+#gallery .wrap>a.btn{border-radius:99px;padding:13px 22px;box-shadow:0 8px 20px #57283b22}
+#gallery #site-footer-brand{margin:55px auto 0!important;padding:26px 30px;max-width:430px;
+  border:1px solid #e4d8cb;border-radius:18px;background:rgba(255,255,255,.72)}
+#gallery #site-footer-brand .footer-logo{width:66px}
+footer#site-footer-brand{
+  padding:45px 0 40px;
+  background:radial-gradient(ellipse at 50% 0%,#593449 0%,transparent 58%),#211c27;
+  border-top:3px solid #b28a50
+}
+footer#site-footer-brand .footer-logo{width:76px;padding:8px;border-radius:50%;background:#fff}
+footer#site-footer-brand address{color:#e9dfe2!important;font:13px/2 "DM Sans",Arial,sans-serif}
+footer#site-footer-brand .footer-brand>div strong{font:600 25px/1.2 "Playfair Display",Georgia,serif!important;color:#fffaf3}
+footer#site-footer-brand .footer-brand>div span{font:11px/1.5 "DM Sans",Arial,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;color:#d9c4b2}
+@media(max-width:900px){
+  #connect .connect-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #gallery .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  #connect .connect-grid,#gallery .gallery-grid{grid-template-columns:1fr}
+  #connect .connect-card{min-height:88px;padding:15px}
+  #gallery .gallery-card img{height:230px}
+  #gallery .big-screen-header{flex-direction:column}
+  #gallery .big-screen-quote{font-size:27px}
+  #gallery .gallery-category{font-size:20px;margin-top:34px}
+  #gallery #site-footer-brand{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  #connect .connect-card,#gallery .gallery-card,#gallery .gallery-card img{transition:none}
+  #connect .connect-card:hover,#gallery .gallery-card:hover{transform:none}
+}
+</style>
+
 <!-- CONNECT WITH THE FOUNDER — SOCIAL PROFILES AND EMAIL CONTACTS -->
 <section class="connect-section" id="connect">
   <div class="wrap">
@@ -2866,21 +3004,14 @@ header .top nav.colour-nav>a{
       <a class="btn" href="whatsapp-status.html" style="display:inline-block;">Create WhatsApp Status Cards · Thought + GRE Word</a>
     </div>
 
-    <!-- CENTRED SITE IDENTITY BELOW COLLEGE MEMORIES -->
-    <div id="site-footer-brand" class="footer-brand" style="margin:34px auto 8px;">
-      <img src="SHIVA.png" alt="SHIVA Institute of English logo" class="footer-logo">
-      <div>
-        <strong style="display:block;font-size:18px;letter-spacing:.04em;">The Reading Room</strong>
-        <span style="display:block;font-size:13px;opacity:.88;">SHIVA Institute of English</span>
-      </div>
-    </div>
+    <!-- The institute identity is presented once in the main footer below. -->
   </div>
 </section>
 
 
 
 
-<footer id="site-footer-brand">
+<footer id="site-footer">
   <div class="wrap footer-brand">
     <img src="SHIVA.png" alt="SHIVA Institute of English logo" class="footer-logo">
     <div>
