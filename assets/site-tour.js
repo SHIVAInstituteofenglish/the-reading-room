@@ -91,5 +91,6 @@ function onKey(e){if(e.key==="Escape")closeTour();if(e.key==="ArrowRight"&&activ
 launch.addEventListener("click",()=>{steps=buildSteps();if(!steps.length)steps=[{title:pageTitle(),desc:firstParagraph(document.querySelector("main")||document.body)}];current=0;openPanel();});
 window.addEventListener("resize",()=>{if(active&&steps[current])highlight(steps[current]);});
 window.addEventListener("scroll",()=>{if(active&&steps[current]){const el=steps[current].element||(steps[current].selector&&document.querySelector(steps[current].selector));if(el){const r=el.getBoundingClientRect();spot.style.left=Math.max(5,r.left-7)+"px";spot.style.top=Math.max(5,r.top-7)+"px";spot.style.width=Math.max(24,r.width+14)+"px";spot.style.height=Math.max(24,r.height+14)+"px";}}},{passive:true});
+if("serviceWorker" in navigator && location.protocol==="https:"){navigator.serviceWorker.register("/the-reading-room/site-tour-sw.js",{scope:"/the-reading-room/"}).catch(function(){});}
 if(isHome()){let seen=false;try{seen=sessionStorage.getItem("srr-tour-welcome-seen")==="1";sessionStorage.setItem("srr-tour-welcome-seen","1");}catch(e){}if(!seen)setTimeout(showWelcome,850);}
 })();
