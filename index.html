@@ -1621,47 +1621,80 @@ header .top nav.colour-nav>a{
       </p>
     </div>
 
-    <div class="test-grid">
-
-      <article class="test-card">
+    <div class="cat-resource-list">
+      <article class="cat-resource-item">
         <h3>CAT Study Material 1</h3>
         <p>Study notes and learning resources.</p>
-        <a class="btn" href="https://docs.google.com/document/d/1aDiXHnDkkzoO5Ws9wS8FIFkWVgxho5yJJCwB1-kNeu8/edit?usp=sharing" target="_blank" rel="noopener">Open Document</a>
+        <p><a href="https://docs.google.com/document/d/1aDiXHnDkkzoO5Ws9wS8FIFkWVgxho5yJJCwB1-kNeu8/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Document</strong></a></p>
       </article>
 
-      <article class="test-card">
+      <article class="cat-resource-item">
         <h3>CAT Presentation</h3>
         <p>Presentation for CAT preparation.</p>
-        <a class="btn" href="https://docs.google.com/presentation/d/1t1MAy__lO1sbagSeYeqz2j5kVOoxhUBeaSX10bqg0Z0/edit?usp=sharing" target="_blank" rel="noopener">Open Presentation</a>
+        <p><a href="https://docs.google.com/presentation/d/1t1MAy__lO1sbagSeYeqz2j5kVOoxhUBeaSX10bqg0Z0/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Presentation</strong></a></p>
       </article>
 
-      <article class="test-card">
+      <article class="cat-resource-item">
         <h3>CAT Study Material 2</h3>
         <p>Additional study notes and resources.</p>
-        <a class="btn" href="https://docs.google.com/document/d/19Z9W-9y3dbiloyCJadj6N7F8lX_qhcYvFKUG6dKuehY/edit?usp=sharing" target="_blank" rel="noopener">Open Document</a>
+        <p><a href="https://docs.google.com/document/d/19Z9W-9y3dbiloyCJadj6N7F8lX_qhcYvFKUG6dKuehY/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Document</strong></a></p>
       </article>
 
-      <article class="test-card">
+      <article class="cat-resource-item">
         <h3>CAT Online Practice Test</h3>
         <p>Attempt the online practice test.</p>
-        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdhjhidP1sPnm6oLAyOUQLPPaYz3QOsf33w0lhgW4o_ISRGrg/viewform?usp=sharing&ouid=113617869607316237540" target="_blank" rel="noopener">Take Test</a>
+        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdhjhidP1sPnm6oLAyOUQLPPaYz3QOsf33w0lhgW4o_ISRGrg/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener"><strong>Take Test</strong></a></p>
       </article>
 
-      <article class="test-card">
+      <article class="cat-resource-item">
         <h3>CAT Study Material 3</h3>
         <p>Further CAT preparation material.</p>
-        <a class="btn" href="https://docs.google.com/document/d/1nvY7HG1MTZ9xoLwQkXxdxpx745hGAlyY4l06-5EPaEM/edit?usp=sharing" target="_blank" rel="noopener">Open Document</a>
+        <p><a href="https://docs.google.com/document/d/1nvY7HG1MTZ9xoLwQkXxdxpx745hGAlyY4l06-5EPaEM/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Document</strong></a></p>
       </article>
 
-      <article class="test-card">
+      <article class="cat-resource-item">
         <h3>CAT Resource Library</h3>
         <p>Explore the complete collection of CAT resources.</p>
-        <a class="btn" href="https://drive.google.com/drive/folders/1-thrkOOL-qrqcMdp76a5dYfoL3W516qJ?usp=sharing" target="_blank" rel="noopener">Open Resource Folder</a>
+        <p><a href="https://drive.google.com/drive/folders/1-thrkOOL-qrqcMdp76a5dYfoL3W516qJ?usp=sharing" target="_blank" rel="noopener"><strong>Open Resource Folder</strong></a></p>
       </article>
-
     </div>
   </div>
 </section>
+
+<style>
+  /* CAT resources: editorial, sequential reading layout */
+  #cat .cat-resource-list {
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  #cat .cat-resource-item {
+    display: block;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(115, 35, 55, 0.18);
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  #cat .cat-resource-item:first-child {
+    border-top: 1px solid rgba(115, 35, 55, 0.18);
+  }
+  #cat .cat-resource-item h3 {
+    margin: 0 0 7px;
+    color: var(--wine, #74243a);
+  }
+  #cat .cat-resource-item p {
+    margin: 5px 0;
+  }
+  #cat .cat-resource-item a {
+    color: var(--wine, #74243a);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  #cat .cat-resource-item a:hover {
+    color: var(--gold, #a78343);
+  }
+</style>
 
 <!-- CAT 2026 SLOT-WISE PERFORMANCE ANALYSIS -->
 <section id="cat-2026-analysis">
