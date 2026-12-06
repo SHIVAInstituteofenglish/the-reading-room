@@ -14,8 +14,8 @@ self.addEventListener("fetch",event=>{
     if(!type.includes("text/html"))return response;
     let html=await response.text();
     if(!html.includes("/the-reading-room/assets/site-tour.js")){
-      const tag='<script src="'+TOUR_SCRIPT+'" defer><\\/script>';
-      if(/<\\/body\\s*>/i.test(html))html=html.replace(/<\\/body\\s*>/i,tag+"</body>");
+      const tag='<script src="'+TOUR_SCRIPT+'" defer></script>';
+      if(/<\/body\s*>/i.test(html))html=html.replace(/<\/body\s*>/i,tag+"</body>");
       else html+=tag;
     }
     const headers=new Headers(response.headers);
