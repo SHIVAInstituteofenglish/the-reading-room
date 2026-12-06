@@ -811,7 +811,7 @@ footer{background:#29252a}
 }
 
 </style>
-  <link rel="stylesheet" href="assets/editorial.css?v=3">
+  <link rel="stylesheet" href="assets/editorial.css?v=4">
 <style id="reading-room-highlighted-navigation">
 /* Persistent highlighted boxes for every primary navigation link */
 header .top nav.colour-nav{display:flex!important;flex-wrap:wrap!important;gap:10px!important;justify-content:flex-end!important;align-items:center!important;overflow:visible!important}
@@ -828,7 +828,25 @@ header .top nav.colour-nav>a:hover,header .top nav.colour-nav>a:focus-visible{
  background:#dfeaff!important;border-color:#315dba!important;color:#173f8a!important;
  box-shadow:0 5px 14px rgba(36,87,197,.18)!important;transform:translateY(-1px)!important;
 }
-@media(max-width:760px){header .top nav.colour-nav{justify-content:flex-start!important;gap:7px!important}header .top nav.colour-nav>a{font-size:12px!important;padding:8px 11px!important}}
+/* Arrange the 16 navigation links in exactly three desktop rows: 6 + 6 + 4. */
+header .top{display:flex!important;flex-wrap:wrap!important;align-items:center!important}
+header .top nav.colour-nav{
+ flex:0 0 100%!important;width:100%!important;max-width:100%!important;
+ display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;
+ gap:9px!important;justify-content:stretch!important;align-items:stretch!important;
+ overflow:visible!important;margin-top:8px!important;
+}
+header .top nav.colour-nav>a{
+ width:100%!important;min-width:0!important;min-height:48px!important;
+ padding:8px 9px!important;text-align:center!important;
+}
+@media(min-width:761px) and (max-width:1050px){
+ header .top nav.colour-nav{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+}
+@media(max-width:760px){
+ header .top nav.colour-nav{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ header .top nav.colour-nav>a{font-size:12px!important;padding:8px 9px!important;min-height:44px!important}
+}
 </style>\n</head>
 
 <body>
