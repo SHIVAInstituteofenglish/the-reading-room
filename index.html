@@ -3135,6 +3135,139 @@ footer#site-footer-brand .footer-brand>div span{font:11px/1.5 "DM Sans",Arial,sa
   #connect .connect-card,#gallery .gallery-card,#gallery .gallery-card img{transition:none}
   #connect .connect-card:hover,#gallery .gallery-card:hover{transform:none}
 }
+
+/* Responsive horizontal presentation: keep every card and label readable */
+#connect .connect-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:14px;
+}
+#connect .connect-card{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:flex-start;
+  gap:13px;
+  width:100%;
+  min-height:104px;
+  box-sizing:border-box;
+}
+#connect .connect-info{flex:1 1 auto;width:0;min-width:0}
+#connect .connect-info h3{
+  display:block;
+  white-space:normal;
+  overflow:visible;
+  text-overflow:clip;
+}
+#connect .connect-info p{
+  display:block;
+  white-space:normal;
+  overflow:visible;
+  text-overflow:clip;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+#gallery .gallery-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+}
+#gallery .gallery-card img{
+  display:block;
+  width:100%;
+  height:clamp(190px,22vw,270px);
+  object-fit:contain;
+  padding:10px;
+  box-sizing:border-box;
+  background:linear-gradient(135deg,#faf7f1,#eee6dc);
+}
+#gallery .gallery-card figcaption{
+  min-height:54px;
+  display:flex;
+  align-items:center;
+}
+#gallery .big-screen-header{
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+footer#site-footer{
+  padding:45px 0 40px;
+  background:radial-gradient(ellipse at 50% 0%,#593449 0%,transparent 58%),#211c27;
+  border-top:3px solid #b28a50;
+}
+footer#site-footer .footer-logo{
+  width:76px;
+  padding:8px;
+  border-radius:50%;
+  background:#fff;
+}
+footer#site-footer address{
+  color:#e9dfe2!important;
+  font:13px/2 "DM Sans",Arial,sans-serif;
+}
+footer#site-footer .footer-brand>div strong{
+  font:600 25px/1.2 "Playfair Display",Georgia,serif!important;
+  color:#fffaf3;
+}
+footer#site-footer .footer-brand>div span{
+  font:11px/1.5 "DM Sans",Arial,sans-serif!important;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#d9c4b2;
+}
+@media(max-width:900px){
+  #connect .connect-grid,
+  #gallery .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  #connect .connect-grid,
+  #gallery .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #connect .connect-card{
+    min-height:120px;
+    padding:13px 11px;
+    gap:9px;
+    align-items:flex-start;
+  }
+  #connect .connect-icon{
+    width:35px;
+    height:35px;
+    min-width:35px;
+    border-radius:11px;
+    font-size:15px;
+  }
+  #connect .connect-info h3{font-size:13px;line-height:1.35}
+  #connect .connect-info p{font-size:10.5px;line-height:1.45}
+  #connect .connect-footer{
+    border-radius:13px;
+    text-align:center;
+    line-height:1.6;
+  }
+  #gallery .gallery-card img{
+    height:clamp(125px,35vw,190px);
+    padding:6px;
+  }
+  #gallery .gallery-card figcaption{
+    min-height:62px;
+    padding:10px;
+    font-size:11px;
+  }
+  #gallery .big-screen-header{
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+  }
+  #gallery .big-screen-tag,
+  #gallery .big-screen-countdown{max-width:100%;text-align:center}
+}
+@media(max-width:360px){
+  #connect .connect-grid,
+  #gallery .gallery-grid{grid-template-columns:1fr}
+  #connect .connect-card{min-height:88px;align-items:center;padding:13px}
+  #gallery .gallery-card img{height:220px}
+}
+
 </style>
 
 <!-- CONNECT WITH THE FOUNDER — SOCIAL PROFILES AND EMAIL CONTACTS -->
