@@ -3397,8 +3397,8 @@ footer#site-footer .footer-brand>div span{
   word-break:normal;
 }
 
-/* Keep the Thought for the Hour label and countdown on one horizontal line where possible. */
-#gallery .big-screen-header{
+/* Keep the actual Thought for the Hour section header and countdown horizontal. */
+#hourly-thought .big-screen-header{
   display:flex;
   flex-direction:row;
   align-items:center;
@@ -3406,8 +3406,18 @@ footer#site-footer .footer-brand>div span{
   flex-wrap:wrap;
   gap:10px 16px;
 }
-#gallery .big-screen-tag,
-#gallery .big-screen-countdown{white-space:normal}
+#hourly-thought .big-screen-tag,
+#hourly-thought .big-screen-countdown{
+  white-space:normal;
+  max-width:100%;
+}
+@media(max-width:600px){
+  #hourly-thought .big-screen-header{
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+  }
+}
 
 /* Correct live footer selector and retain the established institute styling. */
 footer#site-footer{
