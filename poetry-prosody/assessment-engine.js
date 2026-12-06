@@ -1,5 +1,7 @@
 (()=>{'use strict';
-let bank=JSON.parse(document.getElementById('question-bank').textContent);\nfunction shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}\nshuffle(bank);bank.forEach(q=>{const pairs=q.o.map((v,i)=>({v,correct:i===q.a}));shuffle(pairs);q.o=pairs.map(p=>p.v);q.a=pairs.findIndex(p=>p.correct);});
+let bank=JSON.parse(document.getElementById('question-bank').textContent);
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+shuffle(bank);bank.forEach(q=>{const pairs=q.o.map((v,i)=>({v,correct:i===q.a}));shuffle(pairs);q.o=pairs.map(p=>p.v);q.a=pairs.findIndex(p=>p.correct);});
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const state={answers:Array(bank.length).fill(null),marked:Array(bank.length).fill(false),current:0,remaining:1800,submitted:false};let tick=null;
 const fmt=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
