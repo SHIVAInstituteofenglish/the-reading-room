@@ -3301,6 +3301,179 @@ footer#site-footer .footer-brand>div span{
   #gallery .gallery-card img{height:220px}
 }
 
+
+/* CONSISTENT HOMEPAGE CARD LAYOUT — three columns on desktop, two on tablets and phones */
+#tests .test-grid,
+#competitive-exams .test-grid,
+#practise-questions .practice-topic-grid,
+#ugc-resource-bank .resource-bank-grid,
+#cat .cat-resource-list,
+#connect .connect-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:16px;
+}
+#tests .test-card,
+#competitive-exams .test-card,
+#practise-questions .practice-topic-card,
+#ugc-resource-bank .resource-bank-card,
+#cat .cat-resource-item,
+#connect .connect-card {
+  min-width:0;
+  max-width:100%;
+  overflow-wrap:anywhere;
+}
+#tests .test-card,
+#competitive-exams .test-card,
+#practise-questions .practice-topic-card,
+#ugc-resource-bank .resource-bank-card,
+#cat .cat-resource-item {
+  height:100%;
+  box-sizing:border-box;
+}
+#tests .test-card h3,
+#competitive-exams .test-card h3,
+#practise-questions .practice-topic-card strong,
+#ugc-resource-bank .resource-bank-card h3,
+#cat .cat-resource-item h3,
+#tests .test-card p,
+#competitive-exams .test-card p,
+#practise-questions .practice-topic-card span,
+#ugc-resource-bank .resource-bank-card li,
+#cat .cat-resource-item p,
+#cat .cat-resource-item a {
+  overflow-wrap:anywhere;
+  word-break:normal;
+  white-space:normal;
+}
+#cat .cat-resource-list{max-width:none;margin:0}
+#cat .cat-resource-item{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:5px;
+  padding:20px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--card);
+  box-shadow:var(--shadow,0 8px 24px rgba(39,31,35,.05));
+}
+#cat .cat-resource-item:first-child{border-top:1px solid var(--line)}
+#cat .cat-resource-item p:last-child{margin-top:auto;padding-top:8px}
+#ugc-resource-bank .resource-bank-card ul{padding-left:19px}
+#ugc-resource-bank .resource-bank-card li{line-height:1.6}
+#connect .connect-card{height:100%}
+
+/* Gallery uses a true responsive grid so every photograph/certificate is visible together. */
+#gallery .gallery-carousel{overflow:visible;padding:8px 0 18px}
+#gallery .gallery-track{
+  display:block;
+  width:100%;
+  animation:none;
+}
+#gallery .gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  width:100%;
+  padding:0;
+}
+#gallery .gallery-grid[aria-hidden="true"]{display:none}
+#gallery .gallery-card{
+  width:100%;
+  min-width:0;
+  margin:0;
+}
+#gallery .gallery-card img{
+  width:100%;
+  height:clamp(180px,22vw,270px);
+  object-fit:contain;
+  padding:9px;
+}
+#gallery .gallery-card figcaption{
+  min-height:56px;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+
+/* Keep the Thought for the Hour label and countdown on one horizontal line where possible. */
+#gallery .big-screen-header{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px 16px;
+}
+#gallery .big-screen-tag,
+#gallery .big-screen-countdown{white-space:normal}
+
+/* Correct live footer selector and retain the established institute styling. */
+footer#site-footer{
+  padding:45px 0 40px;
+  background:radial-gradient(ellipse at 50% 0%,#593449 0%,transparent 58%),#211c27;
+  border-top:3px solid #b28a50;
+}
+footer#site-footer .footer-logo{
+  width:76px;
+  padding:8px;
+  border-radius:50%;
+  background:#fff;
+}
+footer#site-footer address{
+  color:#e9dfe2!important;
+  font:13px/2 "DM Sans",Arial,sans-serif;
+}
+footer#site-footer .footer-brand>div strong{
+  font:600 25px/1.2 "Playfair Display",Georgia,serif!important;
+  color:#fffaf3;
+}
+footer#site-footer .footer-brand>div span{
+  font:11px/1.5 "DM Sans",Arial,sans-serif!important;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#d9c4b2;
+}
+@media(max-width:900px){
+  #tests .test-grid,
+  #competitive-exams .test-grid,
+  #practise-questions .practice-topic-grid,
+  #ugc-resource-bank .resource-bank-grid,
+  #cat .cat-resource-list,
+  #connect .connect-grid,
+  #gallery .gallery-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media(max-width:600px){
+  #tests .test-card,
+  #competitive-exams .test-card,
+  #practise-questions .practice-topic-card,
+  #ugc-resource-bank .resource-bank-card,
+  #cat .cat-resource-item{padding:14px}
+  #connect .connect-card{
+    min-height:116px;
+    padding:12px 10px;
+    gap:8px;
+    align-items:flex-start;
+  }
+  #connect .connect-icon{
+    width:34px;height:34px;min-width:34px;
+    border-radius:10px;font-size:14px;
+  }
+  #connect .connect-info{width:auto;min-width:0}
+  #connect .connect-info h3{font-size:13px;line-height:1.35}
+  #connect .connect-info p{font-size:10.5px;line-height:1.45}
+  #gallery .gallery-grid{gap:10px}
+  #gallery .gallery-card img{height:clamp(125px,34vw,190px);padding:5px}
+  #gallery .gallery-card figcaption{min-height:62px;padding:9px;font-size:11px}
+  #gallery .big-screen-header{flex-direction:row;justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){
+  #gallery .gallery-track{animation:none}
+}
+
 </style>
 
 <!-- CONNECT WITH THE FOUNDER — SOCIAL PROFILES AND EMAIL CONTACTS -->
