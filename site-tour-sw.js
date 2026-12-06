@@ -1,6 +1,6 @@
 /* Site-wide guided-tour injector for SHIVA Institute of English */
 "use strict";
-const TOUR_SCRIPT="/the-reading-room/assets/site-tour.js?v=2";
+const TOUR_SCRIPT="/the-reading-room/assets/site-tour.js?v=4";
 self.addEventListener("install",event=>{event.waitUntil(self.skipWaiting());});
 self.addEventListener("activate",event=>{event.waitUntil(self.clients.claim());});
 self.addEventListener("fetch",event=>{
