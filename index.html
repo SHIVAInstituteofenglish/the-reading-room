@@ -847,7 +847,295 @@ header .top nav.colour-nav>a{
  header .top nav.colour-nav{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
  header .top nav.colour-nav>a{font-size:12px!important;padding:8px 9px!important;min-height:44px!important}
 }
-</style>\n</head>
+</style>\n
+<!-- SHIVA RESOURCE SECTIONS: EDITORIAL REDESIGN -->
+<style id="shiva-resource-sections-redesign">
+  :root {
+    --resource-wine: #70283b;
+    --resource-wine-deep: #421b2b;
+    --resource-gold: #bd9655;
+    --resource-ink: #202638;
+    --resource-muted: #687080;
+    --resource-paper: #fffdf9;
+    --resource-line: rgba(112,40,59,.13);
+  }
+  #tests, #practise-questions, #competitive-exams, #cat {
+    position: relative;
+    isolation: isolate;
+    padding-top: clamp(54px, 7vw, 92px);
+    padding-bottom: clamp(54px, 7vw, 92px);
+    overflow: hidden;
+  }
+  #tests::before, #practise-questions::before, #competitive-exams::before, #cat::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse at 92% 8%, rgba(189,150,85,.13), transparent 34%),
+      radial-gradient(ellipse at 4% 88%, rgba(112,40,59,.055), transparent 32%);
+  }
+  #tests .section-head, #practise-questions .section-head,
+  #competitive-exams .section-head, #cat .section-head {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    text-align: center;
+  }
+  #tests .section-head .eyebrow, #practise-questions .section-head .eyebrow,
+  #competitive-exams .section-head .eyebrow, #cat .section-head .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--resource-wine);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .19em;
+    text-transform: uppercase;
+  }
+  #tests .section-head .eyebrow::before, #tests .section-head .eyebrow::after,
+  #practise-questions .section-head .eyebrow::before, #practise-questions .section-head .eyebrow::after,
+  #competitive-exams .section-head .eyebrow::before, #competitive-exams .section-head .eyebrow::after,
+  #cat .section-head .eyebrow::before, #cat .section-head .eyebrow::after {
+    content: "";
+    width: 25px;
+    height: 1px;
+    background: var(--resource-gold);
+  }
+  #tests .section-head h2, #practise-questions .section-head h2,
+  #competitive-exams .section-head h2, #cat .section-head h2 {
+    color: var(--resource-wine-deep);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3.15rem);
+    font-weight: 600;
+    letter-spacing: -.035em;
+    line-height: 1.12;
+    margin: 14px 0;
+  }
+  #tests .section-head p, #practise-questions .section-head p,
+  #competitive-exams .section-head p, #cat .section-head p {
+    color: var(--resource-muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  #tests .student-instructions, #practise-questions .note,
+  #competitive-exams .test-note {
+    max-width: 1050px;
+    margin: 0 auto 28px;
+    border: 1px solid rgba(189,150,85,.34);
+    border-left: 4px solid var(--resource-gold);
+    border-radius: 15px;
+    background: linear-gradient(110deg, #fffaf0, #fff);
+    box-shadow: 0 12px 35px rgba(49,31,35,.045);
+    color: #5e5360;
+    line-height: 1.75;
+  }
+  #tests .student-instructions h3 {
+    color: var(--resource-wine);
+    font-family: "Playfair Display", Georgia, serif;
+    margin-top: 0;
+  }
+  #tests .test-grid, #competitive-exams .test-grid, #cat .test-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 19px;
+    align-items: stretch;
+  }
+  #tests .test-card, #competitive-exams .test-card, #cat .test-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    min-height: 225px;
+    padding: 25px 24px 22px;
+    overflow: hidden;
+    border: 1px solid var(--resource-line);
+    border-radius: 18px;
+    background: linear-gradient(150deg, rgba(255,255,255,.99), rgba(255,252,247,.97));
+    box-shadow: 0 9px 26px rgba(42,27,34,.055);
+    transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease;
+  }
+  #tests .test-card::after, #competitive-exams .test-card::after, #cat .test-card::after {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    right: -52px;
+    top: -55px;
+    border: 1px solid rgba(189,150,85,.27);
+    border-radius: 50%;
+    box-shadow: 0 0 0 13px rgba(189,150,85,.045), 0 0 0 27px rgba(189,150,85,.025);
+    pointer-events: none;
+  }
+  #tests .test-card:hover, #competitive-exams .test-card:hover, #cat .test-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(189,150,85,.62);
+    box-shadow: 0 18px 38px rgba(42,27,34,.11);
+  }
+  #tests .test-number, #competitive-exams .test-number {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #946d34;
+    font-size: .68rem;
+    font-weight: 850;
+    letter-spacing: .16em;
+  }
+  #tests .test-card h3, #competitive-exams .test-card h3, #cat .test-card h3 {
+    position: relative;
+    z-index: 1;
+    color: var(--resource-ink);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.24rem;
+    line-height: 1.35;
+    font-weight: 600;
+    margin: 0 0 10px;
+  }
+  #tests .test-card p, #competitive-exams .test-card p, #cat .test-card p {
+    color: var(--resource-muted);
+    font-size: .91rem;
+    line-height: 1.7;
+    margin: 0 0 22px;
+  }
+  #tests .test-card .btn, #competitive-exams .test-card .btn, #cat .test-card .btn {
+    align-self: flex-start;
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 17px;
+    border: 1px solid var(--resource-wine);
+    border-radius: 999px;
+    background: var(--resource-wine);
+    color: #fff !important;
+    font-size: .78rem;
+    font-weight: 750;
+    letter-spacing: .035em;
+    text-decoration: none;
+    box-shadow: 0 5px 13px rgba(112,40,59,.16);
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+  }
+  #tests .test-card .btn:hover, #competitive-exams .test-card .btn:hover, #cat .test-card .btn:hover {
+    background: var(--resource-wine-deep);
+    transform: translateY(-1px);
+  }
+  #practise-questions .practice-topic-panel {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: clamp(22px, 4vw, 38px);
+    border: 1px solid rgba(112,40,59,.12);
+    border-radius: 24px;
+    background: rgba(255,255,255,.88);
+    box-shadow: 0 18px 50px rgba(42,27,34,.07);
+  }
+  #practise-questions .practice-topic-panel h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.55rem;
+    color: var(--resource-wine-deep) !important;
+    margin-bottom: 22px !important;
+  }
+  #practise-questions .practice-topic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+  }
+  #practise-questions .practice-topic-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 145px;
+    padding: 19px 18px;
+    overflow: hidden;
+    border: 1px solid rgba(112,40,59,.13);
+    border-radius: 15px;
+    background: linear-gradient(145deg, #fff, #fffaf5);
+    color: var(--resource-ink);
+    text-decoration: none;
+    transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+  }
+  #practise-questions .practice-topic-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(189,150,85,.7);
+    box-shadow: 0 12px 25px rgba(42,27,34,.08);
+  }
+  #practise-questions .practice-topic-number {
+    color: #9b7137;
+    font-size: .66rem;
+    font-weight: 850;
+    letter-spacing: .16em;
+  }
+  #practise-questions .practice-topic-card strong {
+    color: var(--resource-wine-deep);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.08rem;
+    line-height: 1.35;
+  }
+  #practise-questions .practice-topic-card > span:last-child {
+    margin-top: auto;
+    color: var(--resource-muted);
+    font-size: .76rem;
+    font-weight: 650;
+  }
+  #practise-questions .practice-topic-panel > p {
+    margin-top: 22px !important;
+    padding-top: 17px;
+    border-top: 1px solid rgba(112,40,59,.1);
+    line-height: 1.7;
+  }
+  #competitive-exams .test-card { min-height: 205px; }
+  #competitive-exams .test-card .test-number {
+    padding: 6px 9px;
+    border-radius: 999px;
+    background: rgba(189,150,85,.12);
+    letter-spacing: .12em;
+  }
+  #cat {
+    background: linear-gradient(180deg, #f8f3ed, #fffdf9 70%);
+  }
+  #cat .test-card {
+    min-height: 210px;
+    border-top: 3px solid var(--resource-gold);
+  }
+  #cat .test-card h3::before {
+    content: "RESOURCE";
+    display: block;
+    margin-bottom: 10px;
+    color: #9b7137;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: .62rem;
+    font-weight: 850;
+    letter-spacing: .17em;
+  }
+  #tests .wrap, #practise-questions .wrap, #competitive-exams .wrap, #cat .wrap {
+    position: relative;
+    z-index: 1;
+  }
+  @media (max-width: 900px) {
+    #tests .test-grid, #competitive-exams .test-grid, #cat .test-grid,
+    #practise-questions .practice-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 580px) {
+    #tests .test-grid, #competitive-exams .test-grid, #cat .test-grid,
+    #practise-questions .practice-topic-grid { grid-template-columns: 1fr; }
+    #tests .test-card, #competitive-exams .test-card, #cat .test-card { min-height: 190px; }
+    #practise-questions .practice-topic-card { min-height: 125px; }
+    #tests .section-head h2, #practise-questions .section-head h2,
+    #competitive-exams .section-head h2, #cat .section-head h2 { font-size: 2.05rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #tests .test-card, #competitive-exams .test-card, #cat .test-card,
+    #practise-questions .practice-topic-card { transition: none; }
+    #tests .test-card:hover, #competitive-exams .test-card:hover, #cat .test-card:hover,
+    #practise-questions .practice-topic-card:hover { transform: none; }
+  }
+</style>
+
+</head>
 
 <body>
 
@@ -1124,7 +1412,7 @@ header .top nav.colour-nav>a{
     </div>
 
     <div class="note">
-      <strong>Practice bank:</strong> 8 topic-wise sets × 50 questions = 400 questions.
+      <strong>Practice bank:</strong> 9 topic-wise sets × 50 questions = 450 questions.
       These are original UGC NET–style practice questions for revision, not reproduced
       official previous-year questions. Attempt each question before opening its answer.
     </div>
@@ -1138,9 +1426,9 @@ header .top nav.colour-nav>a{
         <a class="practice-topic-card" href="tests/drama-theatre.html"><span class="practice-topic-number">TOPIC 04</span><strong>Drama and Theatre</strong><span>50 questions · 30-minute test</span></a>
         <a class="practice-topic-card" href="tests/fiction-prose.html"><span class="practice-topic-number">TOPIC 05</span><strong>Fiction and Prose</strong><span>50 questions · 30-minute test</span></a>
         <a class="practice-topic-card" href="tests/indian-world-literature.html"><span class="practice-topic-number">TOPIC 06</span><strong>Indian and World Literature</strong><span>50 questions · 30-minute test</span></a>
-        <a class="practice-topic-card" href="tests/world-literature-postcolonial.html"><span class="practice-topic-number">TOPIC 09</span><strong>World Literature and Postcolonial Studies</strong><span>50 questions · 30-minute test</span></a>
         <a class="practice-topic-card" href="tests/linguistics-language.html"><span class="practice-topic-number">TOPIC 07</span><strong>Linguistics and Language</strong><span>50 questions · 30-minute test</span></a>
         <a class="practice-topic-card" href="tests/literary-chronology-matching.html"><span class="practice-topic-number">TOPIC 08</span><strong>Literary Chronology and Matching</strong><span>50 questions · 30-minute test</span></a>
+        <a class="practice-topic-card" href="tests/world-literature-postcolonial.html"><span class="practice-topic-number">TOPIC 09</span><strong>World Literature and Postcolonial Studies</strong><span>50 questions · 30-minute test</span></a>
       </div>
       <p style="color:var(--muted);font-size:14px;margin-bottom:0;">
         Select a topic to open its separate test page. Each test contains 50 questions and
