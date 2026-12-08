@@ -108,7 +108,9 @@ const questions=[
 {q:"Which pair is correctly matched?",o:["Basavanna — Kannada vachanas","Tukaram — Punjabi kafis","Bulleh Shah — Marathi abhangas","Andal — Urdu ghazals"],a:0,e:"Basavanna is a Kannada vachana poet. The other pairings mix distinct language and form traditions."},
 {q:"Which pair is correctly matched?",o:["Amrita Pritam — Punjabi poetry","Jibanananda Das — Malayalam poetry","Kumaran Asan — Bengali poetry","Mir Taqi Mir — Tamil poetry"],a:0,e:"Amrita Pritam is a major Punjabi poet and prose writer, known for Partition and gender-related writing."},
 {q:"Which statement about translation and transliteration is correct?",o:["Translation conveys meaning across languages; transliteration represents writing in another script","They are interchangeable terms","Transliteration always recreates metre and imagery","Translation changes script but not language"],a:0,e:"Translation transfers meaning and literary effects; transliteration represents the source writing system in another script."}
-];
+]; 
+// Rotate answer positions deterministically so correct options are not all in the same column.
+questions.forEach((q,i)=>{const shift=i%4;q.o=[...q.o.slice(shift),...q.o.slice(0,shift)];q.a=(q.a-shift+4)%4;});
 const quiz=document.getElementById('quiz');
 questions.forEach((q,i)=>{const d=document.createElement('section');d.className='q';d.innerHTML='<h3>'+(i+1)+'. '+q.q+'</h3>'+q.o.map((o,j)=>'<label class="opt"><input type="radio" name="q'+i+'" value="'+j+'"><span>('+String.fromCharCode(65+j)+') '+o+'</span></label>').join('')+'<div class="feedback" id="f'+i+'"></div>';quiz.appendChild(d)});
 let remaining=45*60,interval=null,started=false,submitted=false;
