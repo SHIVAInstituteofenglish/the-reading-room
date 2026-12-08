@@ -810,6 +810,22 @@ footer{background:#29252a}
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 
+
+/* Permanent paired hourly learning panels */
+.hourly-learning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.hourly-learning-grid>.big-screen-card,.hourly-learning-grid>.word-hour-card{min-width:0;height:100%}
+.word-hour-card{background:linear-gradient(145deg,#f7f0e4,#fffdf8);color:#292321;border:1px solid #b38a45;border-radius:16px;padding:clamp(22px,3vw,38px);box-shadow:0 14px 34px rgba(39,28,22,.13);display:flex;flex-direction:column;justify-content:space-between}
+.word-hour-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid #dfd2bd;padding-bottom:14px}
+.word-hour-kicker{font:700 .72rem/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.12em;color:#742b43}
+.word-hour-clock{font:600 .75rem "DM Sans",Arial,sans-serif;color:#766b60;font-variant-numeric:tabular-nums}
+.word-hour-body{padding:20px 0 0}
+.word-hour-index{font:600 .72rem "DM Sans",Arial,sans-serif;letter-spacing:.1em;color:#9b7b49}
+.word-hour-card h2{font:600 clamp(1.8rem,3vw,2.55rem)/1.15 "Playfair Display",Georgia,serif;color:#742b43;overflow-wrap:anywhere;margin:10px 0}
+.word-hour-meaning{font:1.04rem/1.65 Georgia,serif;color:#38302b}
+.word-hour-prompt{font:italic .9rem Georgia,serif;color:#77695c}
+.word-hour-link{display:inline-block;margin-top:12px;color:#742b43;font:700 .84rem "DM Sans",Arial,sans-serif;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.hourly-learning-grid{grid-template-columns:1fr}.hourly-learning-grid>.big-screen-card,.hourly-learning-grid>.word-hour-card{height:auto}}
+
 </style>
   <link rel="stylesheet" href="assets/editorial.css?v=4">
 <style id="reading-room-highlighted-navigation">
@@ -3853,9 +3869,9 @@ footer#site-footer .footer-brand>div span{
       </figure>
     </div></div></div>
 
-    <!-- THE READING ROOM: HOURLY ADAGE, APHORISM & MAXIM -->
-    <section class="big-screen-stage" id="hourly-thought" aria-labelledby="hourly-thought-title">
-      <div class="big-screen-card" aria-live="polite">
+    <!-- HOURLY LITERARY THOUGHT + GRE VOCABULARY -->
+    <section class="big-screen-stage hourly-learning-grid" aria-label="Hourly literary thought and GRE vocabulary">
+      <div class="big-screen-card" id="hourly-thought" aria-live="polite">
         <div class="big-screen-header">
           <span class="big-screen-tag" id="hourly-thought-title">THE THOUGHT FOR THE HOUR</span>
           <span class="big-screen-countdown" id="hourly-thought-countdown">A new thought every hour</span>
@@ -3863,6 +3879,19 @@ footer#site-footer .footer-brand>div span{
         <p class="big-screen-quote" id="hourly-thought-quote">Well begun is half done.</p>
         <p class="big-screen-author" id="hourly-thought-author">— Traditional proverb</p>
         <p style="margin:22px 0 0;color:#cbd5e1;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;">ADAGE · APHORISM · MAXIM</p>
+      </div>
+      <div class="word-hour-card" id="word-hour-home" aria-live="polite">
+        <div class="word-hour-head">
+          <span class="word-hour-kicker">GRE VOCABULARY · THE READING ROOM</span>
+          <span class="word-hour-clock" id="word-hour-countdown">A new word every hour</span>
+        </div>
+        <div class="word-hour-body">
+          <div class="word-hour-index" id="word-hour-index">WORD 01 / 500</div>
+          <h2 id="word-hour-word">EPHEMERAL</h2>
+          <p class="word-hour-meaning" id="word-hour-meaning">Lasting for a very short time; temporary or transitory.</p>
+          <p class="word-hour-prompt">Build a stronger vocabulary, one word at a time.</p>
+          <a class="word-hour-link" href="word-of-hour.html">Explore the word &amp; browse the 500-word archive ↗</a>
+        </div>
       </div>
     </section>
     <div class="wrap" style="text-align:center;margin:-18px auto 28px;">
@@ -3895,6 +3924,8 @@ footer#site-footer .footer-brand>div span{
 
 
 
+  <script src="assets/gre-500.js?v=1"></script>
+  <script src="assets/word-hour.js?v=1"></script>
   <script src="assets/literary-thoughts-8-periods.js?v=1"></script>
   <script>
   /* A new literary thought every thirty minutes. */
