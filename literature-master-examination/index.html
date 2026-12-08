@@ -137,7 +137,7 @@ const raw=[
 ["Application","A literary historian distinguishes between a text's date of composition and the date of its earliest surviving manuscript. This distinction belongs primarily to:","Textual scholarship","Psychoanalytic diagnosis","Stylistic foregrounding","Reader-response theory",0,"Textual scholarship investigates witnesses, transmission, dating and the establishment of texts."],
 ["Application","A critic reads a pastoral poem against the material conditions of rural labour and land ownership. Which approach is most clearly at work?","Marxist / materialist criticism","Purely biographical criticism","Phonetics","Myth criticism only",0,"Materialist criticism relates literary representation to labour, class, property and historical conditions."]
 ];
-const bank=raw.map((x,i)=>({n:i+1,topic:x[0],q:x[1],o:x.slice(2,6),a:x[6],e:x[7]}));
+const quotas={"Literary History":10,"Poetry":18,"Drama":15,"Prose":10,"Indian Writing":10,"Criticism & Theory":15,"World Literature":5,"Chronology":3,"Matching":3,"Assertion–Reason":3,"Application":8};const used={};const selected=raw.filter(x=>{const t=x[0];used[t]=(used[t]||0)+1;return used[t]<=(quotas[t]||0)});const bank=selected.map((x,i)=>({n:i+1,topic:x[0],q:x[1],o:x.slice(2,6),a:x[6],e:x[7]}));
 if(bank.length!==100)throw new Error("Question bank must contain 100; found "+bank.length);
 const letters=["A","B","C","D"];let remaining=5400,started=false,finished=false,tick=null;
 const items=document.getElementById("items"),clock=document.getElementById("clock"),status=document.getElementById("status"),startBtn=document.getElementById("start"),submitBtn=document.getElementById("submit"),fill=document.getElementById("fill"),result=document.getElementById("result");
