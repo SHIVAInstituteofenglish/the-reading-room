@@ -53,7 +53,7 @@ footer{background:#211c27;color:#f7f1e6;text-align:center;padding:22px;font:13px
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="eyebrow">The Reading Room · GRE Verbal Preparation</div><h1>Word of the Hour</h1><p>One carefully selected GRE headword every hour, supported by a searchable 500-word archive for continuous revision. Study meaning, synonyms, antonyms and usage in context.</p><a class="back" href="index.html">← Return to The Reading Room</a></div></header>
+<header><div class="wrap"><div class="eyebrow">The Reading Room · GRE Verbal Preparation</div><h1>Word of the Hour</h1><p>One carefully selected GRE headword every hour, supported by a searchable archive of 1,500 challenging GRE headwords for continuous revision. Study meaning, synonyms, antonyms and usage in context.</p><a class="back" href="index.html">← Return to The Reading Room</a></div></header>
 <main class="wrap">
 <section class="panel current" aria-labelledby="current-word">
  <div class="current-top"><div class="small">Current GRE Word · <span id="current-slot">Loading…</span></div><div class="small" style="margin-top:14px">Explore the meaning</div><h2 id="current-word">Loading…</h2><p id="current-meaning" class="current-meaning">Preparing today's GRE headword…</p></div>
@@ -61,7 +61,7 @@ footer{background:#211c27;color:#f7f1e6;text-align:center;padding:22px;font:13px
  <div class="current-bottom"><span class="countdown" id="next-word">Next word in --:--</span><a class="study-link" href="#archive" id="study-current">Study this word in detail ↓</a></div>
 </section>
 <section class="panel revision"><div class="small">How to revise</div><h2 class="section-title">Learn beyond the definition</h2><p>Compare synonyms carefully: near-synonyms may differ in register, intensity or grammatical use. Antonyms are useful contrasts, not always exact opposites.</p><p class="note">Tone is context-sensitive. A word may sound approving, critical or neutral depending on the sentence, speaker and subject.</p></section>
-<section class="panel" id="archive"><div class="small">500 high-value GRE headwords</div><h2 class="section-title">Search &amp; revise the archive</h2>
+<section class="panel" id="archive"><div class="small">1,500 challenging GRE headwords</div><h2 class="section-title">Search &amp; revise the archive</h2>
  <div class="controls"><input id="search" type="search" placeholder="Enter a GRE word or meaning…" aria-label="Search the GRE word archive"><button id="search-button" type="button">Search</button><button id="clear" type="button">Clear</button></div>
  <div class="letters" id="letters" aria-label="Filter vocabulary by initial letter"></div><p id="result-count" class="note" aria-live="polite"></p><div id="word-list" class="word-list" aria-label="GRE vocabulary words"></div>
 </section>
@@ -72,7 +72,7 @@ footer{background:#211c27;color:#f7f1e6;text-align:center;padding:22px;font:13px
 <script>
 (function(){
 'use strict';
-const words=Array.isArray(window.SHIVA_GRE_1500)?window.SHIVA_GRE_500:[];
+const words=Array.isArray(window.SHIVA_GRE_1500)?window.SHIVA_GRE_1500:[];
 const $=id=>document.getElementById(id);
 const list=$('word-list'),detail=$('detail'),search=$('search'),count=$('result-count'),letters=$('letters');
 let activeLetter='All',selected=-1;
@@ -136,7 +136,6 @@ function renderLetters(){
 function renderList(){
  const q=search.value.trim().toLowerCase();
  let filtered=words.map((w,i)=>({...w,_i:i})).filter(w=>(activeLetter==='All'||w.word.toUpperCase().startsWith(activeLetter))&&(!q||(w.word+' '+w.meaning).toLowerCase().includes(q)));
- if(!q&&activeLetter==='All'&&selected>=0){const start=Math.max(0,Math.min(selected-2,words.length-5));filtered=words.slice(start,start+5).map((w,j)=>({...w,_i:start+j}));}
  count.textContent=filtered.length+' of '+words.length+' words shown.';
  list.innerHTML=filtered.map(w=>'<button type="button" class="word-item" data-index="'+w._i+'" aria-pressed="'+(selected===w._i)+'">'+esc(w.word)+'<small>'+esc(w.meaning)+'</small></button>').join('');
  list.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>selectWord(Number(b.dataset.index),true)));
