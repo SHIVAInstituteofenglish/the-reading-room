@@ -62,17 +62,17 @@ footer{background:#211c27;color:#f7f1e6;text-align:center;padding:22px;font:13px
 </section>
 <section class="panel revision"><div class="small">How to revise</div><h2 class="section-title">Learn beyond the definition</h2><p>Compare synonyms carefully: near-synonyms may differ in register, intensity or grammatical use. Antonyms are useful contrasts, not always exact opposites.</p><p class="note">Tone is context-sensitive. A word may sound approving, critical or neutral depending on the sentence, speaker and subject.</p></section>
 <section class="panel" id="archive"><div class="small">500 high-value GRE headwords</div><h2 class="section-title">Search &amp; revise the archive</h2>
- <div class="controls"><input id="search" type="search" placeholder="Search a word or its meaning…" aria-label="Search the GRE word archive"><button id="clear" type="button">Clear</button></div>
+ <div class="controls"><input id="search" type="search" placeholder="Enter a GRE word or meaning…" aria-label="Search the GRE word archive"><button id="search-button" type="button">Search</button><button id="clear" type="button">Clear</button></div>
  <div class="letters" id="letters" aria-label="Filter vocabulary by initial letter"></div><p id="result-count" class="note" aria-live="polite"></p><div id="word-list" class="word-list" aria-label="GRE vocabulary words"></div>
 </section>
 <article id="detail" class="panel detail" aria-live="polite"><div class="small">GRE vocabulary study</div><h2>Select a headword</h2><p>Choose a word from the archive to explore its definition, word class, synonyms, antonyms and use in context.</p></article>
 </main>
 <footer>The Reading Room · SHIVA Institute of English</footer>
-<script src="assets/gre-500.js"></script>
+<script src="assets/gre-1500.js"></script>
 <script>
 (function(){
 'use strict';
-const words=Array.isArray(window.SHIVA_GRE_500)?window.SHIVA_GRE_500:[];
+const words=Array.isArray(window.SHIVA_GRE_1500)?window.SHIVA_GRE_500:[];
 const $=id=>document.getElementById(id);
 const list=$('word-list'),detail=$('detail'),search=$('search'),count=$('result-count'),letters=$('letters');
 let activeLetter='All',selected=-1;
@@ -179,7 +179,7 @@ function updateHourly(){
  const ms=next-now;$('next-word').textContent='Next word in '+String(Math.floor(ms/60000)).padStart(2,'0')+':'+String(Math.floor(ms%60000/1000)).padStart(2,'0');
  $('study-current').onclick=e=>{e.preventDefault();location.hash='archive';selectWord(idx,true);};
 }
-search.addEventListener('input',()=>{activeLetter='All';renderLetters();renderList();});
+$('search-button').addEventListener('click',()=>{activeLetter='All';renderLetters();renderList();});search.addEventListener('keydown',e=>{if(e.key==='Enter'){$('search-button').click();}});
 $('clear').addEventListener('click',()=>{search.value='';activeLetter='All';renderLetters();renderList();search.focus();});
 renderLetters();updateHourly();window.setInterval(updateHourly,1000);
 if(words.length){const params=new URLSearchParams(location.search),requested=params.get('word');const found=requested?words.findIndex(w=>w.word.toLowerCase()===requested.toLowerCase()):-1;selectWord(found>=0?found:hourlyIndex(),false);renderList();}
