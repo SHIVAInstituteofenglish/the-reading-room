@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The Reading Room's GRE Word of the Hour and searchable 500-word vocabulary archive with meanings, synonyms, antonyms and contextual revision.">
+<title>Word of the Hour | GRE Vocabulary Archive — The Reading Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#742b43;--ink:#292321;--muted:#71665e;--paper:#f7f1e6;--card:#fffdf8;--gold:#b38a45;--line:#dfd2bd}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Georgia,serif}
+.wrap{width:min(1120px,92%);margin:auto}
+header{background:linear-gradient(125deg,#172433,#34465a);color:#fff;padding:42px 0 36px;border-bottom:4px solid var(--gold)}
+.eyebrow{font:700 .72rem "DM Sans",sans-serif;letter-spacing:.15em;color:#e6c98f;text-transform:uppercase}
+h1{font:600 clamp(2rem,5vw,3.35rem)/1.1 "Playfair Display",Georgia,serif;margin:12px 0}
+header p{max-width:780px;color:#e8e1d8}
+.back{color:#f4dca8;font:600 .85rem "DM Sans",sans-serif}
+main{padding:28px 0 56px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);margin:18px 0;box-shadow:0 6px 20px rgba(35,25,20,.05)}
+.hourly{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.hourly-word{background:#f3e9d9;border:1px solid var(--gold);border-radius:12px;padding:22px}
+.hourly-word h2{font:600 clamp(1.8rem,4vw,2.5rem) "Playfair Display",Georgia,serif;color:var(--wine);margin:8px 0}
+.small{font:700 .72rem "DM Sans",sans-serif;letter-spacing:.1em;color:var(--wine);text-transform:uppercase}
+.countdown{font:600 .78rem "DM Sans",sans-serif;color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+input[type=search]{flex:1;min-width:220px;padding:13px;border:1px solid #cbbda9;border-radius:8px;background:white;font:15px "DM Sans",sans-serif}
+button{border:1px solid var(--wine);border-radius:8px;padding:10px 14px;background:white;color:var(--wine);cursor:pointer;font:600 .84rem "DM Sans",sans-serif}
+button.active,button:hover{background:var(--wine);color:white}
+.letters{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.letters button{padding:7px 10px;min-width:34px}
+.archive-layout{display:grid;grid-template-columns:minmax(250px,.85fr) minmax(0,1.5fr);gap:18px;align-items:start}
+.word-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:780px;overflow:auto;padding:2px}
+.word-item{text-align:left;border:1px solid var(--line);border-radius:8px;padding:10px;background:#fffdf9;color:var(--ink);font:600 .88rem "DM Sans",sans-serif}
+.word-item small{display:block;font:12px/1.4 Georgia,serif;color:var(--muted);font-weight:400;margin-top:3px}
+.word-item[aria-pressed=true]{border-color:var(--gold);background:#f4ead8;color:var(--wine)}
+.detail h2{font:600 clamp(1.7rem,4vw,2.35rem) "Playfair Display",Georgia,serif;color:var(--wine);margin:6px 0}
+.detail h3{font:600 1rem "DM Sans",sans-serif;color:var(--wine);margin:20px 0 6px}
+.relation-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.relation-box{background:#f8f2e8;border:1px solid var(--line);border-radius:9px;padding:12px}
+.relation-box ul{margin:6px 0;padding-left:20px}
+.sentence{padding:12px 14px;background:#f8f2e8;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;margin:10px 0}
+.note{color:var(--muted);font-size:.9rem}
+footer{background:#211c27;color:#f7f1e6;text-align:center;padding:24px;font:13px "DM Sans",sans-serif}
+@media(max-width:760px){.hourly,.archive-layout{grid-template-columns:1fr}.word-list{max-height:440px}.relation-grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="eyebrow">The Reading Room · GRE Verbal Preparation</div><h1>Word of the Hour</h1><p>One carefully selected GRE headword every hour, supported by a searchable 500-word archive for continuous revision. Study meaning, synonyms, antonyms and usage in context.</p><a class="back" href="index.html">← Return to The Reading Room</a></div></header>
+<main class="wrap">
+<section class="hourly">
+ <div class="hourly-word"><div class="small">Current GRE Word · <span id="current-slot">Loading…</span></div><h2 id="current-word">EPHEMERAL</h2><p id="current-meaning">Lasting for a very short time; temporary.</p><div class="countdown" id="next-word">A new word every hour</div></div>
+ <div class="panel"><div class="small">How to revise</div><h2 style="font:600 1.5rem 'Playfair Display',Georgia,serif;color:var(--wine)">Learn beyond the definition</h2><p>Compare synonyms carefully: near-synonyms may differ in register, intensity or grammatical use. Antonyms are useful contrasts, not always exact opposites.</p><p class="note">Tone is context-sensitive. A word may sound approving, critical or neutral depending on the sentence, speaker and subject.</p></div>
+</section>
+<section class="panel"><div class="small">500 high-value GRE headwords</div><h2 style="font:600 1.6rem 'Playfair Display',Georgia,serif;color:var(--wine);margin:6px 0">Search &amp; revise the archive</h2><div class="controls"><input id="search" type="search" placeholder="Search a word or its meaning…" aria-label="Search the GRE word archive"><button id="clear">Clear</button></div><div class="letters" id="letters" aria-label="Filter vocabulary by initial letter"></div><p id="result-count" class="note" aria-live="polite"></p><div class="archive-layout"><div id="word-list" class="word-list" aria-label="GRE vocabulary words"></div><article id="detail" class="panel detail" aria-live="polite"><div class="small">Select a word to study</div><h2>Build your vocabulary</h2><p>Choose any headword from the archive to view its meaning, available synonyms and antonyms, and contextual study guidance.</p></article></div></section>
+</main><footer>The Reading Room · SHIVA Institute of English</footer>
+<script src="assets/gre-500.js"></script>
+<script>
+(function(){
+ const words=Array.isArray(window.SHIVA_GRE_500)?window.SHIVA_GRE_500:[];
+ const list=document.getElementById('word-list'),detail=document.getElementById('detail'),search=document.getElementById('search'),count=document.getElementById('result-count'),letters=document.getElementById('letters');
+ let activeLetter='All',selected=null;
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function current(){
+  if(!words.length)return;
+  const now=new Date(),slot=Math.floor(now.getTime()/3600000),idx=((slot%words.length)+words.length)%words.length,w=words[idx];
+  document.getElementById('current-word').textContent=w.word;
+  document.getElementById('current-meaning').textContent=w.meaning;
+  document.getElementById('current-slot').textContent='WORD '+(idx+1)+' / '+words.length;
+  const next=new Date((slot+1)*3600000),ms=next-now;
+  document.getElementById('next-word').textContent='Next word in '+String(Math.floor(ms/60000)).padStart(2,'0')+':'+String(Math.floor(ms%60000/1000)).padStart(2,'0');
+ }
+ function renderLetters(){
+  const chars=['All',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
+  letters.innerHTML=chars.map(ch=>'<button type="button" data-letter="'+ch+'" class="'+(activeLetter===ch?'active':'')+'">'+ch+'</button>').join('');
+  letters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{activeLetter=b.dataset.letter;renderLetters();renderList()}));
+ }
+ function renderList(){
+  const q=search.value.trim().toLowerCase();
+  const filtered=words.map((w,i)=>({...w,_i:i})).filter(w=>(activeLetter==='All'||w.word.toUpperCase().startsWith(activeLetter))&&(!q||(w.word+' '+w.meaning).toLowerCase().includes(q)));
+  count.textContent=filtered.length+' of '+words.length+' words shown.';
+  list.innerHTML=filtered.map(w=>'<button type="button" class="word-item" data-index="'+w._i+'" aria-pressed="'+(selected===w._i)+'">'+esc(w.word)+'<small>'+esc(w.meaning)+'</small></button>').join('');
+  list.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>selectWord(Number(b.dataset.index))));
+ }
+ async function relations(word,rel){
+  const r=await fetch('https://api.datamuse.com/words?rel_'+rel+'='+encodeURIComponent(word)+'&max=20');
+  if(!r.ok)throw new Error('The word-relation service is unavailable.');
+  return [...new Set((await r.json()).map(x=>x.word).filter(Boolean))].slice(0,5);
+ }
+ async function selectWord(i){
+  selected=i;renderList();const w=words[i];
+  detail.innerHTML='<div class="small">GRE VOCABULARY · WORD '+(i+1)+' / '+words.length+'</div><h2>'+esc(w.word)+'</h2><p><strong>Meaning:</strong> '+esc(w.meaning)+'</p><p class="note">Loading available word relationships…</p>';
+  try{
+   const [syn,ant]=await Promise.all([relations(w.word,'syn'),relations(w.word,'ant')]);
+   detail.innerHTML='<div class="small">GRE VOCABULARY · WORD '+(i+1)+' / '+words.length+'</div><h2>'+esc(w.word)+'</h2><p><strong>Meaning:</strong> '+esc(w.meaning)+'</p><div class="relation-grid"><div class="relation-box"><strong>Synonyms · up to five</strong><ul>'+ (syn.length?syn.map(x=>'<li>'+esc(x)+'</li>').join(''):'<li>No reliable matches returned.</li>')+'</ul></div><div class="relation-box"><strong>Antonyms · up to five</strong><ul>'+ (ant.length?ant.map(x=>'<li>'+esc(x)+'</li>').join(''):'<li>No reliable matches returned.</li>')+'</ul></div></div><h3>Denotative meaning</h3><div class="sentence">In its literal sense, <strong>'+esc(w.word)+'</strong> means: '+esc(w.meaning)+'</div><h3>Connotation &amp; tone</h3><p>The emotional colouring of <strong>'+esc(w.word)+'</strong> depends on its context. Consider whether the writer uses it approvingly, critically or neutrally; do not assume that every synonym has the same tone.</p><p class="note">For precise sentence-level connotation, read the word within its full passage and identify the writer’s attitude. The archive’s headword and definition are drawn from the institute’s curated GRE 500 list; synonym and antonym matches are retrieved live and may vary by sense.</p>';
+  }catch(e){detail.innerHTML+='<p class="note">'+esc(e.message)+' Please try again later.</p>'}
+ }
+ search.addEventListener('input',renderList);document.getElementById('clear').addEventListener('click',()=>{search.value='';activeLetter='All';renderLetters();renderList();search.focus()});
+ renderLetters();renderList();current();window.setInterval(current,1000);
+ if(words.length)selectWord(0);
+})();
+</script>
+</body></html>
