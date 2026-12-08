@@ -19,7 +19,7 @@ main{padding:28px 0 56px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);margin:18px 0;box-shadow:0 6px 20px rgba(35,25,20,.05)}
 .hourly{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .word-illustration{min-height:245px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid var(--gold);border-radius:12px;background:linear-gradient(145deg,#f3dfc8,#fff8e9 58%,#e8d6c0);margin:0 0 16px}
-.word-illustration svg{width:min(100%,390px);height:auto;display:block}.illustration-caption{position:absolute;bottom:9px;left:12px;font:700 .68rem 'DM Sans',sans-serif;letter-spacing:.12em;color:var(--wine);text-transform:uppercase}
+.word-illustration svg{width:min(100%,390px);height:auto;display:block}.meaning-scene{width:100%;padding:10px 14px 16px;text-align:center}.meaning-scene svg{width:min(100%,380px);height:auto;display:block;margin:auto}.scene-caption{font:700 .75rem 'DM Sans',sans-serif;letter-spacing:.06em;color:var(--wine);text-transform:uppercase;margin:0 0 7px}.scene-definition{max-width:560px;margin:0 auto;padding:10px 13px;border:1px solid #d8bd8b;border-radius:9px;background:#fffaf0;color:#332821;font: .92rem/1.5 Georgia,serif}.scene-definition strong{color:var(--wine)}
 .study-block{padding:14px 16px;border:1px solid var(--line);border-radius:9px;background:#fffaf1;margin:10px 0}.study-block h3{margin:0 0 6px}.tone-tags{display:flex;gap:7px;flex-wrap:wrap}.tone-tags span{padding:4px 9px;border-radius:99px;background:#efe5d4;color:#65452d;font:600 .75rem 'DM Sans',sans-serif}
 .hourly-word{background:#f3e9d9;border:1px solid var(--gold);border-radius:12px;padding:22px}
 .hourly-word h2{font:600 clamp(1.8rem,4vw,2.5rem) "Playfair Display",Georgia,serif;color:var(--wine);margin:8px 0}
@@ -81,18 +81,52 @@ footer{background:#211c27;color:#f7f1e6;text-align:center;padding:24px;font:13px
   const filtered=words.map((w,i)=>({...w,_i:i})).filter(w=>(activeLetter==='All'||w.word.toUpperCase().startsWith(activeLetter))&&(!q||(w.word+' '+w.meaning).toLowerCase().includes(q)));
   count.textContent=filtered.length+' of '+words.length+' words shown.';
   list.innerHTML=filtered.map(w=>'<button type="button" class="word-item" data-index="'+w._i+'" aria-pressed="'+(selected===w._i)+'">'+esc(w.word)+'<small>'+esc(w.meaning)+'</small></button>').join('');
-  list.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>selectWord(Number(b.dataset.index))));
- }
- async function relations(word,rel){
-  const r=await fetch('https://api.datamuse.com/words?rel_'+rel+'='+encodeURIComponent(word)+'&max=20');
-  if(!r.ok)throw new Error('The word-relation service is unavailable.');
-  return [...new Set((await r.json()).map(x=>x.word).filter(Boolean))].slice(0,5);
- }
- function illustration(word,meaning){
+  list.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>selectWord(N function illustration(word,meaning){
   const t=(word+" "+meaning).toLowerCase();
-  const scenes=[[/ephemeral|fleeting|transient|temporary|momentary/,"⏳","A fleeting moment"],[/water|rain|river|ocean|brackish/,"💧","A flowing idea"],[/grow|burgeon|flourish|abundant/,"🌱","Growth in action"],[/anger|hostile|belligerent|choleric/,"🌋","A heated response"],[/wealth|greed|avarice|money/,"🪙","The desire for riches"],[/secret|covert|conceal|cache/,"🕵️","Hidden from view"],[/praise|award|accolade/,"🏆","Recognition and praise"],[/old|ancient|defunct|decrepit|anachron/,"🏛️","Echoes of the past"],[/difficult|arduous|daunt|challenge/,"🧗","A demanding climb"],[/kind|benevolent|altru|generous/,"💛","Kindness in action"],[/sad|sorrow|disconsolate|crestfallen/,"🌧️","A sombre mood"],[/harm|damage|deleterious|detrimental/,"⚠️","A warning sign"],[/speak|candid|articulat|bombastic/,"🎙️","The power of speech"]];
-  const hit=scenes.find(x=>x[0].test(t)),symbol=hit?hit[1]:"🔎",caption=hit?hit[2]:"Explore the meaning";
-  return '<svg viewBox="0 0 380 245" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="190" cy="117" r="91" fill="#f7e8c9"/><path d="M0 202 Q95 174 190 205 T380 198 V245 H0Z" fill="#d8b98d"/><rect x="44" y="160" width="292" height="13" rx="6" fill="#7b3449"/><rect x="61" y="173" width="12" height="33" fill="#7b3449"/><rect x="307" y="173" width="12" height="33" fill="#7b3449"/><circle cx="190" cy="83" r="33" fill="#d99b70" stroke="#6c3d35" stroke-width="3"/><path d="M157 77 Q159 35 196 45 Q224 51 222 83 Q207 67 192 66 Q176 78 157 77" fill="#49352f"/><circle cx="178" cy="84" r="3.5" fill="#292321"/><circle cx="202" cy="84" r="3.5" fill="#292321"/><path d="M181 99 Q190 108 200 99" fill="none" stroke="#7b3449" stroke-width="3" stroke-linecap="round"/><path d="M155 132 Q190 111 225 132 L238 177 H142Z" fill="#7b3449" stroke="#542638" stroke-width="3"/><path d="M154 144 L120 168 M226 144 L258 168" stroke="#d99b70" stroke-width="12" stroke-linecap="round"/><rect x="157" y="137" width="66" height="36" rx="4" fill="#fff7e8" stroke="#b38a45" stroke-width="3"/><text x="190" y="162" text-anchor="middle" font-size="23">'+symbol+'</text><path d="M92 55 l9 -17 9 17 M278 61 l9 -17 9 17" fill="none" stroke="#b38a45" stroke-width="4" stroke-linecap="round"/></svg><span class="illustration-caption">'+esc(caption)+'</span>';
+  const scenes=[
+   [/abase|belittle|denigrate|degrade|humiliat|disparage/,"🙇","A person being lowered in status"],
+   [/abate|attenuat|ebb|diminish|recede|lessen|decline/,"📉","Something becoming smaller or weaker"],
+   [/abet|condone|wrongdoing|complicit/,"🤝","Helping someone do something wrong"],
+   [/abjure|renounce|relinquish|cede|surrender|defect/,"📜","Formally giving something up"],
+   [/abominable|detestable|egregious|offensive/,"🤢","A reaction to something deeply unpleasant"],
+   [/abridge|condense|concise|compendium|summary/,"✂️","A long text made shorter"],
+   [/abstemious|moderate|restraint|self-restraint/,"🍎","Choosing moderation over excess"],
+   [/abut|boundary|border|adjacent|touch/,"🧱","Two spaces meeting at a boundary"],
+   [/accolade|acclaim|encomium|praise|commend|award/,"🏆","A person receiving recognition"],
+   [/acme|apex|culmination|zenith|peak|summit/,"⛰️","Reaching the highest point"],
+   [/acquit|innocent|not guilty|exonerat/,"⚖️","A judge clearing an accused person"],
+   [/acumen|insight|judgement|discern|shrewd/,"💡","A sharp mind spotting the right answer"],
+   [/admonish|reprimand|censure|castigat|rebuke|warn/,"☝️","A firm warning being given"],
+   [/aegis|protection|sponsor|safeguard|guidance/,"🛡️","Someone protected by a shield"],
+   [/alacrity|eager|readiness|brisk|enthusiasm/,"🏃","Someone responding with eager energy"],
+   [/altru|benevolent|kind|generous|goodwill/,"💛","Helping another person selflessly"],
+   [/anachron|antediluvian|ancient|old-fashioned|historical period/,"⌛","An object appearing in the wrong era"],
+   [/apathy|ennui|boredom|listless|indifferent/,"🥱","A person showing no interest"],
+   [/arduous|daunt|difficult|demanding|effort|challeng/,"🧗","A difficult climb requiring effort"],
+   [/avarice|greed|wealth|covet|money/,"🪙","A person clutching coins greedily"],
+   [/belligerent|hostile|aggress|choleric|anger|fight/,"🥊","Two figures confronting each other"],
+   [/benevol|camaraderie|convivial|companion|friendship/,"🤗","People showing warmth and goodwill"],
+   [/brackish|salty|salt water/,"🌊","Fresh water mixing with seawater"],
+   [/burgeon|grow|flourish|develop rapidly/,"🌱","A small plant growing quickly"],
+   [/cache|covert|conceal|secret|hidden|dissemble|divulg/,"🕵️","A secret being hidden or revealed"],
+   [/chasm|fissure|gap|divide|difference/,"🕳️","A deep gap separating two sides"],
+   [/citadel|fortress|stronghold|aegis/,"🏰","A fortified place offering protection"],
+   [/copious|abundant|plentiful|profuse/,"🌾","A plentiful harvest"],
+   [/crestfallen|disconsolate|dolorous|sorrow|sad|mourn/,"🌧️","A disappointed person under a raincloud"],
+   [/decipher|elucidate|clarify|explain|enigmatic|conundrum|puzzl/,"🔍","A mystery being worked out"],
+   [/deleterious|detrimental|harm|damage|malign/,"⚠️","A warning sign beside a damaged object"],
+   [/digress|depart from the main topic|tangent/,"↗️","A path wandering away from the main road"],
+   [/effervesc|bubble|liveliness|elated|cheerful/,"🫧","Bubbles rising with lively energy"],
+   [/emancipat|liberat|free from|restriction/,"🕊️","A bird flying out of an open cage"],
+   [/ephemeral|fleeting|transient|temporary|momentary|short time/,"⏳","A brief moment slipping through an hourglass"],
+   [/equivocal|ambiguous|uncertain|multiple meanings/,"❓","A sign pointing in two directions"],
+   [/articulat|eloquent|bombastic|candid|speak|language/,"🎙️","A speaker communicating an idea"],
+   [/apocalyptic|debacle|disaster|catastroph|destruction/,"🌋","A dramatic scene of upheaval"],
+   [/edifice|building|structure|colossus|enormous/,"🏛️","An imposing structure towering above people"]
+  ];
+  const hit=scenes.find(x=>x[0].test(t)),symbol=hit?hit[1]:"🔎",caption=hit?hit[2]:"A visual clue to the word's meaning";
+  const shortMeaning=meaning.length>112?meaning.slice(0,109).replace(/[;, ]+$/,"")+"…":meaning;
+  return '<div class="meaning-scene"><svg viewBox="0 0 380 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="190" cy="88" r="77" fill="#f7e8c9"/><path d="M0 160 Q95 137 190 160 T380 157 V190 H0Z" fill="#d8b98d"/><rect x="42" y="142" width="296" height="10" rx="5" fill="#7b3449"/><rect x="58" y="152" width="11" height="27" fill="#7b3449"/><rect x="311" y="152" width="11" height="27" fill="#7b3449"/><circle cx="190" cy="65" r="27" fill="#d99b70" stroke="#6c3d35" stroke-width="3"/><path d="M164 60 Q166 27 196 33 Q220 38 217 66 Q201 52 190 49 Q178 60 164 60" fill="#49352f"/><circle cx="181" cy="66" r="3" fill="#292321"/><circle cx="200" cy="66" r="3" fill="#292321"/><path d="M182 79 Q190 86 198 79" fill="none" stroke="#7b3449" stroke-width="2.5" stroke-linecap="round"/><path d="M158 111 Q190 91 222 111 L234 151 H146Z" fill="#7b3449" stroke="#542638" stroke-width="3"/><path d="M158 119 L126 143 M222 119 L254 143" stroke="#d99b70" stroke-width="11" stroke-linecap="round"/><circle cx="190" cy="121" r="24" fill="#fff8e9" stroke="#b38a45" stroke-width="3"/><text x="190" y="132" text-anchor="middle" font-size="31">'+symbol+'</text><path d="M84 42 l8 -15 8 15 M280 44 l8 -15 8 15" fill="none" stroke="#b38a45" stroke-width="3.5" stroke-linecap="round"/></svg><div class="scene-caption">'+esc(caption)+'</div><div class="scene-definition"><strong>'+esc(word)+':</strong> '+esc(shortMeaning)+'</div></div>';
  }
  function toneAssessment(meaning){
   const m=meaning.toLowerCase();
