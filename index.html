@@ -1283,10 +1283,32 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
 @media(prefers-reduced-motion:reduce){
   header .top nav.colour-nav *{transition:none!important}
 }
+
+/* Accessibility: keyboard skip link and unmistakable navigation focus. */
+.skip-link{
+  position:absolute;top:8px;left:8px;z-index:2000;
+  transform:translateY(-160%);
+  padding:10px 14px;border-radius:7px;
+  background:#57283b;color:#fff;
+  font:700 14px/1.4 "DM Sans",Arial,sans-serif;
+  text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18);
+}
+.skip-link:focus{
+  transform:translateY(0);
+  outline:3px solid #bd9655;outline-offset:3px;
+}
+header .top nav.colour-nav .nav-menu>summary:focus-visible{
+  outline:2px solid #57283b;outline-offset:3px;
+}
+header .top nav.colour-nav .nav-dropdown a:focus-visible{
+  outline:2px solid #57283b;outline-offset:1px;
+}
+#main-content:focus{outline:none}
 </style>
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <header>
   <div class="top wrap">
@@ -1339,7 +1361,7 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
   </div>
 </header>
 
-<main>
+<main id="main-content" tabindex="-1">
 
 <!-- HERO -->
 <section class="hero">
