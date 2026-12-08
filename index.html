@@ -1135,6 +1135,139 @@ header .top nav.colour-nav>a{
   }
 </style>
 
+
+<style id="reading-room-responsive-navigation">
+/* Clean, grouped navigation: desktop dropdowns and touch-friendly mobile panels. */
+header .top{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:14px 22px!important;
+}
+header .top nav.colour-nav{
+  display:flex!important;
+  flex:1 1 680px!important;
+  width:auto!important;
+  max-width:none!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-end!important;
+  align-items:center!important;
+  gap:8px!important;
+  margin:0 0 0 auto!important;
+  overflow:visible!important;
+}
+header .top nav.colour-nav .nav-menu{
+  position:relative;
+  min-width:0;
+  font-family:"DM Sans",Arial,sans-serif;
+}
+header .top nav.colour-nav .nav-menu>summary{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:43px;
+  padding:10px 14px;
+  border:1px solid #e4d9dc;
+  border-radius:9px;
+  background:#fbf7f5;
+  color:#57283b;
+  cursor:pointer;
+  list-style:none;
+  font:700 12px/1.25 "DM Sans",Arial,sans-serif;
+  letter-spacing:.01em;
+  transition:background .18s,border-color .18s,box-shadow .18s;
+}
+header .top nav.colour-nav .nav-menu>summary::-webkit-details-marker{display:none}
+header .top nav.colour-nav .nav-menu>summary::marker{content:""}
+header .top nav.colour-nav .nav-menu>summary:hover,
+header .top nav.colour-nav .nav-menu[open]>summary,
+header .top nav.colour-nav .nav-menu>summary:focus-visible{
+  background:#f1e7eb;
+  border-color:#c9aeb9;
+  box-shadow:0 3px 10px rgba(87,40,59,.08);
+  outline-offset:3px;
+}
+header .top nav.colour-nav .nav-dropdown{
+  position:absolute;
+  z-index:1100;
+  top:calc(100% + 8px);
+  left:0;
+  display:grid;
+  grid-template-columns:minmax(190px,1fr);
+  gap:3px;
+  min-width:230px;
+  padding:9px;
+  border:1px solid #e8dfe1;
+  border-radius:12px;
+  background:#fff;
+  box-shadow:0 16px 34px rgba(38,25,31,.16);
+}
+header .top nav.colour-nav .nav-dropdown-end{left:auto;right:0}
+header .top nav.colour-nav .nav-dropdown a{
+  display:block;
+  width:100%;
+  min-height:0;
+  padding:10px 12px;
+  border:0;
+  border-radius:7px;
+  background:transparent;
+  color:#40363d;
+  text-align:left;
+  text-decoration:none;
+  white-space:normal;
+  font:600 12px/1.45 "DM Sans",Arial,sans-serif;
+}
+header .top nav.colour-nav .nav-dropdown a:hover,
+header .top nav.colour-nav .nav-dropdown a:focus-visible{
+  background:#f6eef1;
+  color:#57283b;
+  outline-offset:1px;
+}
+@media(max-width:900px){
+  header .top{align-items:flex-start!important}
+  header .top nav.colour-nav{
+    flex:1 1 100%!important;
+    justify-content:flex-start!important;
+    margin:2px 0 0!important;
+  }
+}
+@media(max-width:600px){
+  header .top{gap:10px!important;padding:10px 0!important}
+  header .top .brand-area{gap:10px}
+  header .top nav.colour-nav{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:7px!important;
+    width:100%!important;
+  }
+  header .top nav.colour-nav .nav-menu{width:100%}
+  header .top nav.colour-nav .nav-menu>summary{
+    width:100%;
+    min-height:46px;
+    justify-content:space-between;
+    padding:10px 12px;
+    font-size:12px;
+  }
+  header .top nav.colour-nav .nav-dropdown,
+  header .top nav.colour-nav .nav-dropdown-end{
+    position:static;
+    min-width:0;
+    width:100%;
+    margin-top:6px;
+    padding:6px;
+    box-shadow:0 5px 14px rgba(38,25,31,.08);
+  }
+  header .top nav.colour-nav .nav-dropdown a{
+    padding:9px 10px;
+    font-size:12px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  header .top nav.colour-nav *{transition:none!important}
+}
+</style>
 </head>
 
 <body>
@@ -1150,23 +1283,43 @@ header .top nav.colour-nav>a{
 </div>
 
     <nav aria-label="Main navigation" class="colour-nav">
-  <a href="#shelves" class="nav-shelves">Literary Library</a>
-  <a href="master-chronology.html" class="nav-method">Master Chronology</a>
-  <a href="literary-history/index.html" class="nav-method">Literary History (450–Present)</a>
-  <a href="literary-criticism/index.html" class="nav-method">Literary Critics</a>
-  <a href="#tests" class="nav-tests">UGC NET Tests</a>
-      <a href="#ugc-resource-bank" class="nav-papers">Resource Bank</a>
-  <a href="#papers" class="nav-papers">Solved Papers</a>
-  <a href="#competitive-exams" class="nav-exams">Other Exams</a>
-  <a href="#cat" class="nav-cat">CAT Resources</a>
-  <a href="#videos" class="nav-videos">Video Classroom</a>
-  <a href="#audio-library" class="nav-videos">Audio Library</a>
-  <a href="#spreadsheet" class="nav-spreadsheet">Study Spreadsheet</a>
-  <a href="#method" class="nav-method">Study Guide</a>
-  <a href="student-enquiry.html" class="nav-connect">Student Enquiry</a>
-  <a href="#connect" class="nav-connect">Contact</a>
-  <a href="https://shiva-institute-of-english.yolasite.com/" target="_blank" rel="noopener noreferrer" class="nav-shiva">Institute</a>
-</nav>
+      <details class="nav-menu">
+        <summary>Explore Literature <span aria-hidden="true">⌄</span></summary>
+        <div class="nav-dropdown">
+          <a href="#shelves">Literary Library</a>
+          <a href="master-chronology.html">Master Chronology</a>
+          <a href="literary-history/index.html">Literary History (450–Present)</a>
+          <a href="literary-criticism/index.html">Literary Critics</a>
+        </div>
+      </details>
+      <details class="nav-menu">
+        <summary>Tests &amp; Exams <span aria-hidden="true">⌄</span></summary>
+        <div class="nav-dropdown">
+          <a href="#tests">UGC NET Tests</a>
+          <a href="#ugc-resource-bank">Resource Bank</a>
+          <a href="#papers">Solved Papers</a>
+          <a href="#competitive-exams">Other Exams</a>
+          <a href="#cat">CAT Resources</a>
+        </div>
+      </details>
+      <details class="nav-menu">
+        <summary>Learning Resources <span aria-hidden="true">⌄</span></summary>
+        <div class="nav-dropdown">
+          <a href="#videos">Video Classroom</a>
+          <a href="#audio-library">Audio Library</a>
+          <a href="#spreadsheet">Study Spreadsheet</a>
+          <a href="#method">Study Guide</a>
+        </div>
+      </details>
+      <details class="nav-menu">
+        <summary>Connect <span aria-hidden="true">⌄</span></summary>
+        <div class="nav-dropdown nav-dropdown-end">
+          <a href="student-enquiry.html">Student Enquiry</a>
+          <a href="#connect">Contact</a>
+          <a href="https://shiva-institute-of-english.yolasite.com/" target="_blank" rel="noopener noreferrer">Institute</a>
+        </div>
+      </details>
+    </nav>
   </div>
 </header>
 
