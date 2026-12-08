@@ -61,11 +61,11 @@ footer{background:#211c27;color:#f7f1e6;text-align:center;padding:24px;font:13px
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function current(){
   if(!words.length)return;
-  const now=new Date(),slot=Math.floor(now.getTime()/3600000),idx=((slot%words.length)+words.length)%words.length,w=words[idx];
+  const now=new Date(),day=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000),slot=day*24+now.getHours(),idx=((slot%words.length)+words.length)%words.length,w=words[idx];
   document.getElementById('current-word').textContent=w.word;
   document.getElementById('current-meaning').textContent=w.meaning;
   document.getElementById('current-slot').textContent='WORD '+(idx+1)+' / '+words.length;
-  const next=new Date((slot+1)*3600000),ms=next-now;
+  const next=new Date(now);next.setHours(now.getHours()+1,0,0,0);const ms=next-now;
   document.getElementById('next-word').textContent='Next word in '+String(Math.floor(ms/60000)).padStart(2,'0')+':'+String(Math.floor(ms%60000/1000)).padStart(2,'0');
  }
  function renderLetters(){
@@ -89,8 +89,17 @@ footer{background:#211c27;color:#f7f1e6;text-align:center;padding:24px;font:13px
   selected=i;renderList();const w=words[i];
   detail.innerHTML='<div class="small">GRE VOCABULARY · WORD '+(i+1)+' / '+words.length+'</div><h2>'+esc(w.word)+'</h2><p><strong>Meaning:</strong> '+esc(w.meaning)+'</p><p class="note">Loading available word relationships…</p>';
   try{
-   const [syn,ant]=await Promise.all([relations(w.word,'syn'),relations(w.word,'ant')]);
-   detail.innerHTML='<div class="small">GRE VOCABULARY · WORD '+(i+1)+' / '+words.length+'</div><h2>'+esc(w.word)+'</h2><p><strong>Meaning:</strong> '+esc(w.meaning)+'</p><div class="relation-grid"><div class="relation-box"><strong>Synonyms · up to five</strong><ul>'+ (syn.length?syn.map(x=>'<li>'+esc(x)+'</li>').join(''):'<li>No reliable matches returned.</li>')+'</ul></div><div class="relation-box"><strong>Antonyms · up to five</strong><ul>'+ (ant.length?ant.map(x=>'<li>'+esc(x)+'</li>').join(''):'<li>No reliable matches returned.</li>')+'</ul></div></div><h3>Denotative meaning</h3><div class="sentence">In its literal sense, <strong>'+esc(w.word)+'</strong> means: '+esc(w.meaning)+'</div><h3>Connotation &amp; tone</h3><p>The emotional colouring of <strong>'+esc(w.word)+'</strong> depends on its context. Consider whether the writer uses it approvingly, critically or neutrally; do not assume that every synonym has the same tone.</p><p class="note">For precise sentence-level connotation, read the word within its full passage and identify the writer’s attitude. The archive’s headword and definition are drawn from the institute’s curated GRE 500 list; synonym and antonym matches are retrieved live and may vary by sense.</p>';
+   const [syn,ant,dict]=await Promise.all([
+    relations(w.word,'syn'),relations(w.word,'ant'),
+    fetch('https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(w.word)).then(r=>r.ok?r.json():[]).catch(()=>[])
+   ]);
+   const entry=Array.isArray(dict)&&dict.length?dict[0]:null;
+   const meanings=entry&&Array.isArray(entry.meanings)?entry.meanings:[];
+   const pos=meanings[0]?.partOfSpeech||'Check in context';
+   const defs=meanings.flatMap(m=>(m.definitions||[]).map(d=>({pos:m.partOfSpeech,definition:d.definition,example:d.example})));
+   const examples=defs.filter(d=>d.example).slice(0,2);
+   const denotative=examples.length?examples.map(d=>'<div class="sentence"><strong>'+esc(d.pos)+':</strong> '+esc(d.example)+'</div>').join(''):'<div class="sentence">In its literal sense, <strong>'+esc(w.word)+'</strong> denotes '+esc(w.meaning.toLowerCase())+'.</div>';
+   detail.innerHTML='<div class="small">GRE VOCABULARY · WORD '+(i+1)+' / '+words.length+'</div><h2>'+esc(w.word)+'</h2><p><strong>Meaning:</strong> '+esc(w.meaning)+'</p><p class="note"><strong>Part of speech:</strong> '+esc(pos)+'</p><div class="relation-grid"><div class="relation-box"><strong>Synonyms · up to five</strong><ul>'+ (syn.length?syn.map(x=>'<li>'+esc(x)+'</li>').join(''):'<li>No reliable matches returned.</li>')+'</ul></div><div class="relation-box"><strong>Antonyms · up to five</strong><ul>'+ (ant.length?ant.map(x=>'<li>'+esc(x)+'</li>').join(''):'<li>No reliable matches returned.</li>')+'</ul></div></div><h3>Denotative sentence / literal use</h3>'+denotative+'<h3>Connotative sentence / implied attitude</h3><div class="sentence">When a writer chooses the word <strong>'+esc(w.word)+'</strong>, its connotation may add an approving, critical or neutral shade to the literal meaning, depending on the surrounding sentence.</div><h3>Tone check</h3><p>Positive, negative or neutral tone cannot be assigned reliably from the headword alone. Examine the writer’s attitude, nearby evaluative words and the situation before deciding.</p><p class="note">Dictionary examples appear when the reference service supplies them. The curated GRE 500 list supplies the headword and study definition; live synonym and antonym matches may vary by sense and grammatical use.</p>';
   }catch(e){detail.innerHTML+='<p class="note">'+esc(e.message)+' Please try again later.</p>'}
  }
  search.addEventListener('input',renderList);document.getElementById('clear').addEventListener('click',()=>{search.value='';activeLetter='All';renderLetters();renderList();search.focus()});
