@@ -64,10 +64,7 @@ const data = [
 ["ABDICATE : AUTHORITY","relinquish : control","usurp : power","delegate : responsibility","renounce : claim","surrender : throne","A","To ABDICATE is to give up authority; to RELINQUISH is to surrender control."],
 ["ABASE : DIGNITY","humiliate : pride","degrade : status","exalt : esteem","demean : stature","lower : rank","A","To ABASE is to lower or humiliate; to HUMILIATE is to injure someone's pride or dignity."],
 ["ABHOR : DISGUST","loathe : revulsion","admire : esteem","abominate : detestation","detest : aversion","despise : contempt","A","To ABHOR is to regard with disgust; to LOATHE is to feel intense revulsion."],
-["ABSTEMIOUS : INDULGENCE","temperate : excess","ascetic : luxury","profligate : restraint","sober : intoxication","moderate : excess","A","ABSTEMIOUS means self-restrained, especially in eating or drinking; TEMPERATE means moderate and avoiding excess."],
-["ADROIT : SKILL","dexterous : proficiency","inept : incompetence","astute : judgment","nimble : agility","skilful : expertise","A","ADROIT means skilful and clever; DEXTEROUS means skilful, especially in handling tasks."],
-["AFFABLE : APPROACHABILITY","genial : friendliness","aloof : distance","amiable : agreeableness","gregarious : sociability","friendly : warmth","A","AFFABLE means friendly and easy to talk to; GENIAL means warm and friendly."]
-];
+["ABSTEMIOUS : INDULGENCE","temperate : excess","ascetic : luxury","profligate : restraint","sober : intoxication","moderate : excess","A","ABSTEMIOUS means self-restrained, especially in eating or drinking; TEMPERATE means moderate and avoiding excess."],];
 const letters=["A","B","C","D","E"];let started=false,done=false,remaining=1800,clock=null;
 const root=document.getElementById("questions");
 data.forEach((q,i)=>{const box=document.createElement("article");box.className="q";box.id="q"+i;let html='<small>QUESTION '+String(i+1).padStart(2,"0")+'</small><div class="stem">'+q[0]+' is related in the same way as:</div>';for(let j=1;j<=5;j++)html+='<label class="opt"><input type="radio" name="q'+i+'" value="'+letters[j-1]+'"><span><b>'+letters[j-1]+'.</b> '+q[j]+'</span></label>';html+='<div class="explain" id="e'+i+'"></div>';box.innerHTML=html;root.append(box)});
