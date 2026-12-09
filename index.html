@@ -1305,6 +1305,47 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
 }
 #main-content:focus{outline:none}
 </style>
+
+<style id="reading-room-homepage-discovery">
+/* Homepage discovery: search, featured shelves and verified recent updates. */
+.home-discovery{padding:34px 0 48px;background:linear-gradient(135deg,#f1e9e4 0%,#faf8f4 52%,#eee8df 100%);border-bottom:1px solid var(--line)}
+.home-discovery .section-head{margin-bottom:18px}
+.home-discovery .section-head h2{font-size:clamp(26px,3.4vw,34px)}
+.discovery-search{display:flex;gap:10px;align-items:stretch;max-width:820px;margin:0 0 12px}
+.discovery-search input{flex:1;min-width:0;padding:15px 17px;border:1px solid #d7c9c4;border-radius:10px;background:#fff;color:#27232a;font:500 15px "DM Sans",Arial,sans-serif;box-shadow:0 4px 14px rgba(45,32,38,.05)}
+.discovery-search input:focus{outline:3px solid rgba(109,38,56,.2);border-color:#6d2638}
+.discovery-search button{border:1px solid #6d2638;border-radius:10px;background:#6d2638;color:#fff;padding:0 19px;font:700 13px "DM Sans",Arial,sans-serif;cursor:pointer}
+.discovery-search button:hover{background:#4d1928}
+.discovery-hint{margin:0 0 14px;color:var(--muted);font:12px "DM Sans",Arial,sans-serif}
+.discovery-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0 0 28px}
+.discovery-result{display:block;padding:13px 15px;border:1px solid #e4d9d3;border-radius:9px;background:rgba(255,255,255,.88);color:#302932;text-decoration:none;transition:transform .16s,border-color .16s,box-shadow .16s}
+.discovery-result:hover,.discovery-result:focus-visible{transform:translateY(-2px);border-color:#b88d98;box-shadow:0 7px 18px rgba(55,36,42,.08);outline:2px solid #6d2638;outline-offset:2px}
+.discovery-result strong{display:block;color:#57283b;font:700 14px/1.35 "DM Sans",Arial,sans-serif}
+.discovery-result span{display:block;margin-top:4px;color:#6d625b;font:12px/1.5 "DM Sans",Arial,sans-serif}
+.discovery-empty{grid-column:1/-1;padding:16px;border:1px dashed #cbb9b2;border-radius:9px;color:#62575a;background:#fffaf6;font:13px/1.6 "DM Sans",Arial,sans-serif}
+.discovery-subhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:26px 0 13px}
+.discovery-subhead h3{margin:0;color:#57283b;font:600 21px "Playfair Display",Georgia,serif}
+.discovery-subhead p{margin:0;color:#766c69;font:11px "DM Sans",Arial,sans-serif}
+.featured-shelves,.recent-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.featured-shelf,.recent-resource{min-width:0;padding:17px 18px;border:1px solid #e5dad4;border-radius:11px;background:#fff;box-shadow:0 5px 17px rgba(45,32,38,.045)}
+.featured-shelf{display:flex;flex-direction:column;min-height:135px;text-decoration:none;transition:transform .18s,border-color .18s,box-shadow .18s}
+.featured-shelf:hover,.featured-shelf:focus-visible{transform:translateY(-3px);border-color:#c9aeb9;box-shadow:0 10px 22px rgba(55,36,42,.09);outline:2px solid #6d2638;outline-offset:2px}
+.featured-shelf .shelf-number{color:#9b7a4c;font:700 10px "DM Sans",Arial,sans-serif;letter-spacing:.13em}
+.featured-shelf strong{margin:7px 0 5px;color:#57283b;font:600 17px "Playfair Display",Georgia,serif}
+.featured-shelf span:last-child{color:#6d625b;font:12px/1.5 "DM Sans",Arial,sans-serif}
+.recent-resource{position:relative;padding-top:16px}
+.recent-resource .recent-date{color:#927345;font:700 10px "DM Sans",Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.recent-resource h4{margin:7px 0 5px;color:#57283b;font:600 16px/1.35 "Playfair Display",Georgia,serif}
+.recent-resource p{margin:0 0 10px;color:#6d625b;font:12px/1.55 "DM Sans",Arial,sans-serif}
+.recent-resource a{color:#57283b;font:700 12px "DM Sans",Arial,sans-serif;text-underline-offset:3px}
+.discovery-quicklinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.discovery-quicklinks a{display:inline-flex;align-items:center;padding:8px 12px;border:1px solid #d9c9c3;border-radius:999px;background:#fff;color:#57283b;text-decoration:none;font:700 11px "DM Sans",Arial,sans-serif}
+.discovery-quicklinks a:hover,.discovery-quicklinks a:focus-visible{background:#f4e9ed;border-color:#b88d98;outline:2px solid #6d2638;outline-offset:2px}
+@media(max-width:760px){.featured-shelves,.recent-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.discovery-search{flex-direction:column}.discovery-search button{min-height:44px}.discovery-results,.featured-shelves,.recent-resource-grid{grid-template-columns:1fr}.featured-shelf{min-height:0}}
+@media(prefers-reduced-motion:reduce){.discovery-result,.featured-shelf{transition:none}}
+</style>
+
 </head>
 
 <body>
@@ -1399,6 +1440,96 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
 </div>
 
     </div>
+  </div>
+</section>
+
+
+<!-- HOMEPAGE DISCOVERY: SEARCH, FEATURED SHELVES AND RECENTLY UPDATED RESOURCES -->
+<section class="home-discovery" aria-labelledby="discovery-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Find your next lesson</div>
+      <h2 id="discovery-title">Explore the Reading Room</h2>
+      <p>Search across the study shelves, practice centres and learning resources. Choose a subject to begin, or revisit the latest additions.</p>
+    </div>
+
+    <div class="discovery-search" role="search">
+      <input id="home-resource-search" type="search" autocomplete="off" aria-label="Search Reading Room resources" placeholder="Search literature, critics, poetry, linguistics, UGC NET, GRE vocabulary…">
+      <button id="home-search-clear" type="button">Clear search</button>
+    </div>
+    <p class="discovery-hint" id="home-search-hint">Search by author, literary period, subject, exam, resource type or keyword.</p>
+    <div class="discovery-results" id="home-search-results" aria-live="polite" aria-relevant="additions text">
+      <div class="discovery-empty">Start typing to discover matching lessons, tests and study resources.</div>
+    </div>
+
+    <div class="discovery-subhead">
+      <h3>Featured study shelves</h3>
+      <p>Explore a subject in depth</p>
+    </div>
+    <div class="featured-shelves">
+      <a class="featured-shelf" href="literary-history/index.html"><span class="shelf-number">SHELF 01</span><strong>British Literary History</strong><span>Periods, movements, authors and works from 450 AD to the present</span></a>
+      <a class="featured-shelf" href="literary-criticism/index.html"><span class="shelf-number">SHELF 02</span><strong>Literary Criticism &amp; Theory</strong><span>Critics, schools, concepts, comparisons and critical approaches</span></a>
+      <a class="featured-shelf" href="poetry-prosody/index.html"><span class="shelf-number">SHELF 03</span><strong>Poetry &amp; Prosody</strong><span>Poets, forms, metre, close reading and timed practice</span></a>
+      <a class="featured-shelf" href="drama-theatre/index.html"><span class="shelf-number">SHELF 04</span><strong>Drama &amp; Theatre</strong><span>Playwrights, dramatic forms, theatre history and revision</span></a>
+      <a class="featured-shelf" href="fiction-novel/index.html"><span class="shelf-number">SHELF 05</span><strong>Fiction &amp; Prose</strong><span>Novelists, prose traditions, narrative techniques and tests</span></a>
+      <a class="featured-shelf" href="indian-world-literature/index.html"><span class="shelf-number">SHELF 06</span><strong>Indian &amp; World Literature</strong><span>Indian writing, global traditions, translation and postcolonial study</span></a>
+      <a class="featured-shelf" href="linguistics-language/index.html"><span class="shelf-number">SHELF 07</span><strong>Linguistics &amp; Language</strong><span>Language concepts, branches, acquisition and linguistic theory</span></a>
+    </div>
+
+    <div class="discovery-subhead">
+      <h3>Recently updated resources</h3>
+      <p>Repository updates · 8 December 2026</p>
+    </div>
+    <div class="recent-resource-grid">
+      <article class="recent-resource">
+        <span class="recent-date">Updated · 8 Dec 2026</span>
+        <h4>GRE Vocabulary — 1,500-Word Archive</h4>
+        <p>Expanded vocabulary study with meanings, etymology, associations, antonyms and the GRASP PTM learning method.</p>
+        <a href="word-of-hour.html">Explore the GRE vocabulary archive ↗</a>
+      </article>
+      <article class="recent-resource">
+        <span class="recent-date">Added · 8 Dec 2026</span>
+        <h4>Shelf 15 — People, Society &amp; Social Development</h4>
+        <p>Learning units and assessment resources for the UGC NET Paper I social development area.</p>
+        <a href="people-society-social-development.html">Open Shelf 15 ↗</a>
+      </article>
+      <article class="recent-resource">
+        <span class="recent-date">Added · 8 Dec 2026</span>
+        <h4>Shelf 14 — Higher Education System</h4>
+        <p>Structured lessons and timed assessment for higher education institutions, policies and developments.</p>
+        <a href="higher-education-system.html">Open Shelf 14 ↗</a>
+      </article>
+      <article class="recent-resource">
+        <span class="recent-date">Updated · 8 Dec 2026</span>
+        <h4>Indian English Poetry — Topic 33</h4>
+        <p>Advanced unseen-poem close reading, comparative analysis and critical appreciation practice.</p>
+        <a href="poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html">Open Topic 33 assessment ↗</a>
+      </article>
+      <article class="recent-resource">
+        <span class="recent-date">Added · 8 Dec 2026</span>
+        <h4>Paper I — Case-Based Application Challenge</h4>
+        <p>Scenario-based application practice across the UGC NET Paper I syllabus.</p>
+        <a href="ugc-net-paper-one/case-based-application-challenge.html">Attempt the challenge ↗</a>
+      </article>
+    </div>
+
+    <div class="discovery-subhead">
+      <h3>Quick access</h3>
+      <p>Go straight to a learning activity</p>
+    </div>
+    <nav class="discovery-quicklinks" aria-label="Quick access to Reading Room resources">
+      <a href="#tests">Online tests</a>
+      <a href="master-chronology.html">Master chronology</a>
+      <a href="previous-year-practice.html">Previous-year practice</a>
+      <a href="#papers">Solved papers</a>
+      <a href="#ugc-resource-bank">Resource bank</a>
+      <a href="ugc-net-paper-one/index.html">UGC NET Paper I</a>
+      <a href="#videos">Video classroom</a>
+      <a href="#audio-library">Audio library</a>
+      <a href="#spreadsheet">Study spreadsheet</a>
+      <a href="#method">Study guide</a>
+      <a href="word-of-hour.html">GRE vocabulary</a>
+    </nav>
   </div>
 </section>
 
@@ -4031,5 +4162,77 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script src="/the-reading-room/assets/site-tour.js?v=4" defer></script>
+
+<script id="reading-room-homepage-search">
+(function(){
+  const input=document.getElementById("home-resource-search");
+  const clear=document.getElementById("home-search-clear");
+  const results=document.getElementById("home-search-results");
+  const hint=document.getElementById("home-search-hint");
+  if(!input||!clear||!results||!hint)return;
+  const resources=[
+    {title:"British Literary History",href:"literary-history/index.html",category:"Literature",description:"Periods, movements, authors, works and chronology from 450 AD to the present",keywords:"renaissance medieval old english restoration romantic victorian modern british literature"},
+    {title:"Master Chronology",href:"master-chronology.html",category:"Literature",description:"Searchable literary chronology of authors, works, periods and movements",keywords:"dates timeline sequence chronology matching"},
+    {title:"Literary Criticism & Theory",href:"literary-criticism/index.html",category:"Literature",description:"Critics, theorists, schools, concepts and critical approaches",keywords:"aristotle plato marxism feminism formalism structuralism poststructuralism postcolonial"},
+    {title:"Literary Criticism Master Revision Centre",href:"literary-criticism/master-revision-centre.html",category:"Literature",description:"Chronology, searchable concepts, comparisons and timed mock examination",keywords:"criticism revision theory test mock"},
+    {title:"Poetry & Prosody",href:"poetry-prosody/index.html",category:"Literature",description:"Poets, poetic forms, metre, prosody, close reading and practice",keywords:"ode sonnet elegy lyric rhythm metre indian english poetry"},
+    {title:"Indian English Poetry — Topic 33",href:"poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",category:"Tests",description:"Advanced unseen poems, comparative close reading and critical appreciation",keywords:"indian poetry unseen poem comparison analysis assessment"},
+    {title:"Drama & Theatre",href:"drama-theatre/index.html",category:"Literature",description:"Playwrights, dramatic forms, theatre history and timed revision",keywords:"tragedy comedy theatre drama shakespeare beckett"},
+    {title:"Fiction & Prose",href:"fiction-novel/index.html",category:"Literature",description:"Novelists, prose traditions, narrative techniques and assessments",keywords:"novel fiction narrative short story prose"},
+    {title:"Indian & World Literature",href:"indian-world-literature/index.html",category:"Literature",description:"Indian writing, world traditions, translation and postcolonial studies",keywords:"diaspora translation postcolonial global literature"},
+    {title:"Linguistics & Language",href:"linguistics-language/index.html",category:"Literature",description:"Language concepts, branches of linguistics and language acquisition",keywords:"phonetics phonology morphology syntax semantics pragmatics sociolinguistics"},
+    {title:"UGC NET English Online Practice Tests",href:"#tests",category:"Tests",description:"Topic-based online tests for English literature and criticism",keywords:"mcq quiz timed practice exam paper two"},
+    {title:"Previous-Year Practice",href:"previous-year-practice.html",category:"Tests",description:"Year-labelled questions, timed practice and answer review",keywords:"pyq previous year solved papers"},
+    {title:"UGC NET English Solved Papers",href:"#papers",category:"Tests",description:"Historical solved-paper collection and PDF archive",keywords:"question bank 1994 2014 papers answer key"},
+    {title:"UGC NET English Resource Bank",href:"#ugc-resource-bank",category:"Tests",description:"Previous-year papers, author chronology challenges and specialised MCQs",keywords:"resources quizzes forms author based chronology"},
+    {title:"UGC NET Paper I Preparation Centre",href:"ugc-net-paper-one/index.html",category:"Tests",description:"Paper I revision, advanced question formats and mock examinations",keywords:"teaching aptitude research aptitude communication ict environment higher education"},
+    {title:"Paper I Case-Based Application Challenge",href:"ugc-net-paper-one/case-based-application-challenge.html",category:"Tests",description:"Scenario-based application questions with explanations",keywords:"case based scenario application paper one"},
+    {title:"Literature Master Examination",href:"literature-master-examination/index.html",category:"Tests",description:"Mixed question formats, instant scoring and section-wise analysis",keywords:"grand examination mock test"},
+    {title:"UGC NET English Grand Mock Test",href:"ugc-net-grand-mock-test/index.html",category:"Tests",description:"Full mock examination with explanations and unit-wise performance analysis",keywords:"full length grand mock test"},
+    {title:"CAT VARC Study Resources",href:"cat-varc.html",category:"Competitive exams",description:"CAT verbal ability and reading comprehension resources",keywords:"cat varc verbal ability reading comprehension"},
+    {title:"CAT Resources",href:"#cat",category:"Competitive exams",description:"CAT study materials, presentations and practice resources",keywords:"cat exam entrance"},
+    {title:"Video Classroom",href:"#videos",category:"Learning",description:"English literature lectures, explanations and academic discussions",keywords:"video lecture youtube classroom"},
+    {title:"Audio Library",href:"#audio-library",category:"Learning",description:"Audio lessons in linguistics, language teaching and literature",keywords:"audio mp3 listening"},
+    {title:"Study Spreadsheet",href:"#spreadsheet",category:"Learning",description:"Organise study and revision with the Reading Room spreadsheet",keywords:"google sheets tracker revision planner"},
+    {title:"How to Use the Reading Room",href:"#method",category:"Learning",description:"A practical routine for reading, mapping, practising and reviewing",keywords:"study guide method strategy"},
+    {title:"GRE Vocabulary — 1,500-Word Archive",href:"word-of-hour.html",category:"Vocabulary",description:"GRE vocabulary with meanings, roots, associations, antonyms and GRASP PTM",keywords:"gre word of hour grasp ptm synonyms antonyms roots prefix suffix tone mnemonic"},
+    {title:"GRE Vocabulary Archive — 500-Word Collection",href:"gre-vocabulary.html",category:"Vocabulary",description:"Browse the earlier GRE vocabulary collection",keywords:"gre vocabulary word list"},
+    {title:"Shelf 14 — Higher Education System",href:"higher-education-system.html",category:"Paper I",description:"Lessons and timed assessment on higher education",keywords:"ugc net paper one universities institutions policy education"},
+    {title:"Shelf 15 — People, Society & Social Development",href:"people-society-social-development.html",category:"Paper I",description:"Lessons and assessment on people, society and development",keywords:"ugc net paper one social development society"},
+    {title:"Student Enquiry",href:"student-enquiry.html",category:"Connect",description:"Send an enquiry about courses and learning resources",keywords:"contact admission course help"}
+  ];
+  function render(){
+    const query=input.value.trim().toLocaleLowerCase();
+    results.replaceChildren();
+    if(!query){
+      results.innerHTML='<div class="discovery-empty">Start typing to discover matching lessons, tests and study resources.</div>';
+      hint.textContent="Search by author, literary period, subject, exam, resource type or keyword.";
+      return;
+    }
+    const matches=resources.filter(item=>(item.title+" "+item.category+" "+item.description+" "+item.keywords).toLocaleLowerCase().includes(query));
+    const shown=matches.slice(0,8);
+    if(!shown.length){
+      results.innerHTML='<div class="discovery-empty">No exact match found. Try a broader term such as “poetry”, “chronology”, “Paper I” or “GRE”.</div>';
+      hint.textContent="0 resources found";
+      return;
+    }
+    shown.forEach(item=>{
+      const link=document.createElement("a");
+      link.className="discovery-result";
+      link.href=item.href;
+      const title=document.createElement("strong");
+      title.textContent=item.title;
+      const detail=document.createElement("span");
+      detail.textContent=item.category+" · "+item.description;
+      link.append(title,detail);
+      results.append(link);
+    });
+    hint.textContent=matches.length+" resource"+(matches.length===1?"":"s")+" found"+(matches.length>8?" · showing the first 8":"")+".";
+  }
+  input.addEventListener("input",render);
+  clear.addEventListener("click",function(){input.value="";render();input.focus();});
+})();
+</script>
+
 </body>
 </html>
