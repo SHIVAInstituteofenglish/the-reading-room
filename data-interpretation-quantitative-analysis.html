@@ -52,6 +52,16 @@ const state={};
 function fmt(n){return (Math.round(n*10)/10).toFixed(1)}
 function makeQuestion(si,qi){
  const cfg=sections[si],seed=(si+3)*137+qi*29;
+ if(si===5){
+  const x=17+(seed%41),y=23+((seed*3)%47),kind=qi%3;
+  const target=kind===0?"x + y":kind===1?"x":"y";
+  const statementI="Statement I: x = "+x+".";
+  const statementII="Statement II: y = "+y+".";
+  const key=kind===0?2:kind===1?0:1;
+  const options=["Statement I alone is sufficient, but Statement II alone is not.","Statement II alone is sufficient, but Statement I alone is not.","Both statements together are sufficient, but neither alone is sufficient.","Each statement alone is sufficient."];
+  const explanation=kind===0?"Neither statement alone determines x + y. Together, x = "+x+" and y = "+y+", so x + y = "+(x+y)+".":kind===1?"Statement I directly gives x = "+x+". Statement II gives only y and cannot determine x.":"Statement II directly gives y = "+y+". Statement I gives only x and cannot determine y.";
+  return {prompt:"Data sufficiency: What is the value of "+target+"? Decide whether the statements provide enough information. "+statementI+" "+statementII,table:'<div class="lesson-example"><strong>Evaluate separately:</strong><br>'+statementI+'<br>'+statementII+'<br>Test Statement I alone, Statement II alone, and then both together.</div>',options,key,explanation};
+ }
  const vals=[0,1,2,3].map(j=>18+((seed*7+j*31+si*19)%83));
  const labels=cfg.labels;
  const types=["total","difference","mean","share","ratio","change","range","median"];
