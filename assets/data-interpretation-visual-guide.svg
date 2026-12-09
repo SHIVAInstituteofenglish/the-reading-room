@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="t d">
+<title id="t">Data Interpretation visual learning map</title><desc id="d">An editorial illustration combining a table, bar chart, line graph, pie chart and histogram.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4e9db"/><stop offset="1" stop-color="#e7edf0"/></linearGradient><linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6d2c46"/><stop offset="1" stop-color="#a85b70"/></linearGradient></defs>
+<rect width="1200" height="620" rx="34" fill="url(#bg)"/>
+<text x="62" y="76" fill="#61283d" font-family="Georgia,serif" font-size="34" font-weight="bold">READ THE DATA. FIND THE STORY.</text>
+<text x="64" y="112" fill="#665b58" font-family="Arial,sans-serif" font-size="17">A visual toolkit for UGC NET Paper I · Data Interpretation</text>
+<!-- table card -->
+<rect x="60" y="158" width="390" height="385" rx="20" fill="#fffdf9" stroke="#d8c9b8" stroke-width="2"/>
+<text x="88" y="202" fill="#642d43" font-family="Arial" font-size="22" font-weight="bold">DATA TABLE</text>
+<g font-family="Arial" font-size="17" fill="#403a38">
+<rect x="88" y="225" width="330" height="43" rx="6" fill="#f1e7dc"/><text x="105" y="253" font-weight="bold">Quarter</text><text x="300" y="253" font-weight="bold">Sales</text>
+<path d="M88 268H418M88 316H418M88 364H418M88 412H418M88 460H418" stroke="#e5dace" stroke-width="2"/>
+<text x="105" y="300">Q1</text><text x="300" y="300">120</text><text x="105" y="348">Q2</text><text x="300" y="348">150</text><text x="105" y="396">Q3</text><text x="300" y="396">180</text><text x="105" y="444">Q4</text><text x="300" y="444">210</text>
+</g>
+<!-- bar chart -->
+<rect x="480" y="158" width="310" height="185" rx="20" fill="#fffdf9" stroke="#d8c9b8" stroke-width="2"/>
+<text x="508" y="198" fill="#642d43" font-family="Arial" font-size="21" font-weight="bold">BAR CHART</text>
+<path d="M520 304H750M520 220V304" stroke="#93877d" stroke-width="2"/>
+<g fill="url(#wine)"><rect x="540" y="266" width="35" height="38" rx="4"/><rect x="594" y="252" width="35" height="52" rx="4"/><rect x="648" y="238" width="35" height="66" rx="4"/><rect x="702" y="224" width="35" height="80" rx="4"/></g>
+<g fill="#6d625d" font-family="Arial" font-size="12"><text x="546" y="325">Q1</text><text x="600" y="325">Q2</text><text x="654" y="325">Q3</text><text x="708" y="325">Q4</text></g>
+<!-- line chart -->
+<rect x="820" y="158" width="320" height="185" rx="20" fill="#fffdf9" stroke="#d8c9b8" stroke-width="2"/>
+<text x="848" y="198" fill="#642d43" font-family="Arial" font-size="21" font-weight="bold">LINE GRAPH</text>
+<path d="M856 304H1110M856 220V304" stroke="#93877d" stroke-width="2"/>
+<polyline points="870,284 930,264 990,276 1050,235 1100,215" fill="none" stroke="#367b79" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#367b79"><circle cx="870" cy="284" r="6"/><circle cx="930" cy="264" r="6"/><circle cx="990" cy="276" r="6"/><circle cx="1050" cy="235" r="6"/><circle cx="1100" cy="215" r="6"/></g>
+<!-- pie -->
+<rect x="480" y="370" width="310" height="173" rx="20" fill="#fffdf9" stroke="#d8c9b8" stroke-width="2"/>
+<text x="508" y="410" fill="#642d43" font-family="Arial" font-size="21" font-weight="bold">PIE CHART</text>
+<circle cx="590" cy="477" r="49" fill="#d9a85f"/><path d="M590 477L590 428A49 49 0 0 1 636.6 492.2Z" fill="#6d2c46"/><path d="M590 477L636.6 492.2A49 49 0 0 1 552.6 508.8Z" fill="#4c8581"/><path d="M590 477L552.6 508.8A49 49 0 0 1 590 428Z" fill="#8e9eb1"/>
+<g font-family="Arial" font-size="14" fill="#514843"><text x="660" y="455">Parts of a whole</text><text x="660" y="480">Compare shares</text><text x="660" y="505">Total = 100%</text></g>
+<!-- histogram -->
+<rect x="820" y="370" width="320" height="173" rx="20" fill="#fffdf9" stroke="#d8c9b8" stroke-width="2"/>
+<text x="848" y="410" fill="#642d43" font-family="Arial" font-size="21" font-weight="bold">HISTOGRAM</text>
+<path d="M855 510H1110M855 430V510" stroke="#93877d" stroke-width="2"/>
+<g fill="#6b8e91"><rect x="870" y="480" width="42" height="30"/><rect x="912" y="452" width="42" height="58"/><rect x="954" y="430" width="42" height="80"/><rect x="996" y="460" width="42" height="50"/><rect x="1038" y="488" width="42" height="22"/></g>
+<g fill="#6d625d" font-family="Arial" font-size="12"><text x="872" y="530">Class intervals →</text></g>
+</svg>
