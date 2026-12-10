@@ -40,25 +40,23 @@
       const category = document.createElement("div"); category.className = "category"; category.textContent = item.category;
       const title = document.createElement("h3"); title.textContent = item.title;
       const description = document.createElement("p"); description.textContent = item.description || "Protected learning resource.";
-      const price = document.createElement("div"); price.className = "price"; price.textContent = item.purchased ? "Purchased · Access included" : "₹5.00 · one-time per resource";
+      const price = document.createElement("div"); price.className = "price"; price.textContent = "₹5.00 for each open or download";
       const actions = document.createElement("div"); actions.className = "resource-actions";
-      const open = document.createElement("button"); open.className = "btn primary"; open.type = "button"; open.textContent = "Open";
-      open.addEventListener("click", () => item.purchased ? openResource(item.id, false) : purchase(item));
-      actions.append(open);
-      if (item.purchased) {
-        const download = document.createElement("button"); download.className = "btn"; download.type = "button"; download.textContent = "Download";
-        download.addEventListener("click", () => openResource(item.id, true)); actions.append(download);
-      }
+      const open = document.createElement("button"); open.className = "btn primary"; open.type = "button"; open.textContent = "Pay ₹5 · Open";
+      open.addEventListener("click", () => purchase(item, "open"));
+      const download = document.createElement("button"); download.className = "btn"; download.type = "button"; download.textContent = "Pay ₹5 · Download";
+      download.addEventListener("click", () => purchase(item, "download"));
+      actions.append(open, download);
       card.append(category, title, description, price, actions); grid.append(card);
     }
   }
-  function openResource(id, download) {
-    window.location.href = "/api/access/" + encodeURIComponent(id) + (download ? "?download=1" : "");
+  function openResource(id, orderId) {
+    window.location.href = "/api/access/" + encodeURIComponent(id) + "?order_id=" + encodeURIComponent(orderId);
   }
-  async function purchase(item) {
+  async function purchase(item, action) {
     catalogueStatus.textContent = "Creating your secure ₹5 payment order…";
     try {
-      const order = await api("/api/payments/order", { method: "POST", body: JSON.stringify({ resource_id: item.id }) });
+      const order = await api("/api/payments/order", { method: "POST", body: JSON.stringify({ resource_id: item.id, action }) });
       if (!window.Razorpay) {
         await new Promise((resolve, reject) => {
           const script = document.createElement("script");
@@ -74,16 +72,16 @@
         handler: async (response) => {
           try {
             await api("/api/payments/verify", { method: "POST", body: JSON.stringify(response) });
-            catalogueStatus.textContent = "Payment verified. Opening your resource…";
-            openResource(item.id, false);
+            catalogueStatus.textContent = "Payment verified. Your one-time access is opening…";
+            openResource(item.id, order.order_id);
           } catch (error) {
-            catalogueStatus.textContent = error.message + " If your bank was charged, please do not pay again; contact the institute with your payment ID.";
+            catalogueStatus.textContent = error.message + " If your bank was charged, do not pay again immediately; contact the institute with order ID " + order.order_id + ".";
           }
         },
         modal: { ondismiss: () => { catalogueStatus.textContent = "Checkout closed. No access has been granted."; } }
       });
       checkout.open();
-      catalogueStatus.textContent = "Complete the payment in the secure checkout window.";
+      catalogueStatus.textContent = "Complete the ₹5 payment in the secure checkout window.";
     } catch (error) { catalogueStatus.textContent = error.message; }
   }
 
