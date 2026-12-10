@@ -44,7 +44,8 @@ Subscribe to the `payment.captured` event. Do not publish live keys in GitHub, H
 ## Routes added
 
 - `/secure-access.html` — student registration, sign-in and catalogue.
-- `/secure-admin.html` — administrator resource upload and listing.
+- `/secure-admin.html` — administrator resource upload, enquiry review and payment/access reports.
+- `/secure-viewer.html` — one-time paid open with an account-linked visible watermark and best-effort capture/shortcut warnings.
 - `POST /api/auth/register`, `POST /api/auth/login`, `POST /api/auth/logout`, `GET /api/auth/me`.
 - `GET /api/resources`.
 - `POST /api/payments/order`, `POST /api/payments/verify`, `POST /api/payments/webhook`.
@@ -66,7 +67,7 @@ Do not treat the whole website as protected until those checks pass. This branch
 
 ## Known limitations / follow-up hardening
 
-- Browser screenshot prevention is not technically enforceable across arbitrary phones and desktops. Client-side shortcut warnings are deterrents only. Add personalised visible watermarks to rendered pages and generated PDF copies; do not claim screenshots are blocked.
+- Browser screenshot prevention is not technically enforceable across arbitrary phones and desktops. The protected viewer adds a visible account-linked watermark and best-effort warnings for common shortcuts, right-click and copy attempts; these are deterrents only and cannot guarantee screenshot blocking. Downloaded source files are not yet stamped with a permanent PDF watermark.
 - Email verification, password reset, rate limiting/abuse controls, payment refunds, GST/tax receipts and a complete admin reporting screen need to be configured before a public commercial launch.
 - The current admin upload limit is 20 MB. Large video/audio content should use a separate authenticated streaming design.
 - Run test-mode payments and security tests before switching to live Razorpay keys.
