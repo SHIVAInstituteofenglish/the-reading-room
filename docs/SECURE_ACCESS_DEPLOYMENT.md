@@ -55,7 +55,7 @@ Subscribe to the `payment.captured` event. Do not publish live keys in GitHub, H
 
 The existing repository has hundreds of public HTML and asset files, and the GitHub Pages URL is a separate public origin. Merely adding a login page or disabling right-click cannot protect those existing files. Before announcing paid access:
 
-1. Inventory every public resource link and decide which pages are free catalogue/preview pages and which are paid resources.
+1. Run `node scripts/audit-reading-room-resources.mjs` in a local checkout to generate `secure-resource-inventory.json`. Review every HTML page, local asset and external URL; decide which pages are free catalogue/preview pages and which are paid resources. The report is an inventory only; it does not migrate or secure files.
 2. Upload each paid source file into the private R2 bucket and create its matching D1 resource record using the admin page or a controlled migration script.
 3. Change the website's resource links to point to the secure catalogue or gated resource IDs.
 4. Disable or redirect the old GitHub Pages public site and remove any public copies of paid documents from public origins. Check direct file URLs, GitHub raw URLs, embedded iframes, audio/video hosts and third-party Drive links.
