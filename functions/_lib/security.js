@@ -105,7 +105,7 @@ export async function requireAdmin(request, env) {
   // ADMIN_EMAIL remains supported for backwards compatibility.
   const configured = env.ADMIN_EMAILS || env.ADMIN_EMAIL || "";
   const allowed = configured
-    .split(/[,;\\s]+/)
+    .split(/[,;\s]+/)
     .map(email => email.trim().toLowerCase())
     .filter(Boolean);
 
