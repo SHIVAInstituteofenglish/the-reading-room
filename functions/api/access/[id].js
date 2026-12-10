@@ -32,7 +32,7 @@ export async function onRequestGet({ request, env, params }) {
   headers.set("x-content-type-options", "nosniff");
   headers.set("x-robots-tag", "noindex, nofollow, noarchive");
   headers.set("referrer-policy", "same-origin");
-  headers.set("content-security-policy", "default-src 'none'; frame-ancestors 'self'; sandbox");
+  headers.set("content-security-policy", "frame-ancestors 'self'");
   if (object.httpEtag) headers.set("etag", object.httpEtag);
 
   await env.SECURE_DB.prepare(
