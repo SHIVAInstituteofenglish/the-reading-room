@@ -3,7 +3,7 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const IGNORE = new Set([".git", "node_modules", ".wrangler", ".dev.vars"]);
-const RESOURCE_EXT = new Set([".html", ".pdf", ".doc", ".docx", ".ppt", ".pptx", ".xls", ".xlsx", ".csv", ".mp3", ".wav", ".m4a", ".mp4", ".webm", ".zip"]);
+const RESOURCE_EXT = new Set([".html", ".pdf", ".doc", ".docx", ".ppt", ".pptx", ".xls", ".xlsx", ".csv", ".mp3", ".wav", ".m4a", ".mp4", ".webm", ".zip", ".js", ".json", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".avif"]);
 const PUBLIC_HTML = new Set(["index.html", "secure-access.html", "secure-admin.html"]);
 
 function walk(dir, output = []) {
@@ -21,7 +21,7 @@ function localPath(raw) {
   if (!value || /^(?:#|mailto:|tel:|javascript:|data:|https?:|\/\/)/i.test(value)) return null;
   const clean = decodeURIComponent(value.split(/[?#]/, 1)[0]);
   if (!clean || clean.startsWith("../")) return null;
-  return clean.startsWith("/") ? clean.slice(1) : clean;
+  return { path: clean.replace(/^\\/+/, ""), root: clean.startsWith("/") };
 }
 
 const allFiles = walk(ROOT);
