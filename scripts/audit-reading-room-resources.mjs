@@ -21,7 +21,8 @@ function localPath(raw) {
   if (!value || /^(?:#|mailto:|tel:|javascript:|data:|https?:|\/\/)/i.test(value)) return null;
   const clean = decodeURIComponent(value.split(/[?#]/, 1)[0]);
   if (!clean || clean.startsWith("../")) return null;
-  return { path: clean.replace(/^\\/+/, ""), root: clean.startsWith("/") };
+  const root = clean.startsWith("/");
+  return { path: root ? clean.slice(1) : clean, root };
 }
 
 const allFiles = walk(ROOT);
