@@ -25,11 +25,7 @@ export async function onRequestPost({ request, env }) {
     "UPDATE payments SET status = 'captured', payment_id = ?, updated_at = datetime('now') WHERE order_id = ?"
   ).bind(entity.id, entity.order_id).run();
   await env.SECURE_DB.prepare(
-    "INSERT OR IGNORE INTO entitlements (id, user_id, resource_id, payment_order_id) VALUES (?, ?, ?, ?)"
-  ).bind(crypto.randomUUID(), paymentRow.user_id, paymentRow.resource_id, entity.order_id).run();
-
-  await env.SECURE_DB.prepare(
-    "INSERT INTO audit_log (id, user_id, action, resource_id, detail) VALUES (?, ?, 'webhook_purchase_confirmed', ?, ?)"
+    "INSERT INTO audit_log (id, user_id, action, resource_id, detail) VALUES (?, ?, 'webhook_payment_confirmed', ?, ?)"
   ).bind(crypto.randomUUID(), paymentRow.user_id, paymentRow.resource_id, entity.id).run();
 
   return json({ received: true });
