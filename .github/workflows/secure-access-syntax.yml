@@ -19,3 +19,4 @@ jobs:
           find functions -type f -name '*.js' -print0 | xargs -0 -n1 node --check
           node --check assets/secure-access.js
           node --check assets/secure-admin.js
+          node --check scripts/audit-reading-room-resources.mjs
