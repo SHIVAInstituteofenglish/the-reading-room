@@ -50,8 +50,9 @@
       card.append(category, title, description, price, actions); grid.append(card);
     }
   }
-  function openResource(id, orderId) {
-    window.location.href = "/api/access/" + encodeURIComponent(id) + "?order_id=" + encodeURIComponent(orderId);
+  function openResource(id, orderId, action) {
+    const access = "/api/access/" + encodeURIComponent(id) + "?order_id=" + encodeURIComponent(orderId);
+    window.location.href = action === "download" ? access : "/secure-viewer.html?id=" + encodeURIComponent(id) + "&order_id=" + encodeURIComponent(orderId);
   }
   async function purchase(item, action) {
     catalogueStatus.textContent = "Creating your secure ₹5 payment order…";
@@ -73,7 +74,7 @@
           try {
             await api("/api/payments/verify", { method: "POST", body: JSON.stringify(response) });
             catalogueStatus.textContent = "Payment verified. Your one-time access is opening…";
-            openResource(item.id, order.order_id);
+            openResource(item.id, order.order_id, action);
           } catch (error) {
             catalogueStatus.textContent = error.message + " If your bank was charged, do not pay again immediately; contact the institute with order ID " + order.order_id + ".";
           }
