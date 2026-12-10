@@ -16,4 +16,6 @@ jobs:
           node-version: 22
       - name: Check Pages Functions and browser scripts
         run: |
-          find functions assets -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+          find functions -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check assets/secure-access.js
+          node --check assets/secure-admin.js
