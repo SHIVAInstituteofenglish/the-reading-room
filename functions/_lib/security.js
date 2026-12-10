@@ -65,7 +65,7 @@ function cookieHeader(value, maxAge) {
 export async function createSession(userId, env) {
   const token = randomHex(32);
   const tokenHash = await sha256(token);
-  const expiresAt = new Date(Date.now() + SESSION_DAYS * 86400000).toISOString();
+  const expiresAt = Math.floor(Date.now() / 1000) + SESSION_DAYS * 86400;
   await env.SECURE_DB.prepare(
     "INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)"
   ).bind(tokenHash, userId, expiresAt).run();
@@ -86,7 +86,7 @@ export async function currentUser(request, env) {
   const row = await env.SECURE_DB.prepare(
     `SELECT u.id, u.name, u.email, u.mobile, u.is_active
      FROM sessions s JOIN users u ON u.id = s.user_id
-     WHERE s.token_hash = ? AND s.expires_at > datetime('now') LIMIT 1`
+     WHERE s.token_hash = ? AND s.expires_at > unixepoch() LIMIT 1`
   ).bind(await sha256(token)).first();
   if (!row || row.is_active !== 1) return null;
   return row;
