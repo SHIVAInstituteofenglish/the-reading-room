@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS users (
 CREATE TABLE IF NOT EXISTS sessions (
   token_hash TEXT PRIMARY KEY,
   user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-  expires_at TEXT NOT NULL,
+  expires_at INTEGER NOT NULL,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id);
@@ -31,6 +31,7 @@ CREATE TABLE IF NOT EXISTS resources (
   description TEXT NOT NULL DEFAULT '',
   category TEXT NOT NULL DEFAULT 'Study Material',
   object_key TEXT NOT NULL UNIQUE,
+  source_path TEXT UNIQUE,
   file_name TEXT NOT NULL,
   content_type TEXT NOT NULL DEFAULT 'application/octet-stream',
   price_paise INTEGER NOT NULL DEFAULT 500 CHECK(price_paise = 500),
@@ -38,6 +39,7 @@ CREATE TABLE IF NOT EXISTS resources (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_resources_active ON resources(is_active, category);
+CREATE INDEX IF NOT EXISTS idx_resources_source_path ON resources(source_path);
 
 CREATE TABLE IF NOT EXISTS payments (
   order_id TEXT PRIMARY KEY,
