@@ -19,6 +19,13 @@ button{border:0;border-radius:7px;padding:10px 15px;background:var(--wine);color
 .result{display:none;background:#f7f3ed;border:1px solid var(--line);border-radius:9px;padding:15px;margin-top:12px}.result h4{color:var(--wine);margin:0 0 5px}
 footer{background:#281e2b;color:#eee;padding:25px 0;text-align:center;font-size:13px}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.links{max-height:68px;overflow:auto}.sectionbar{align-items:flex-start}}
+
+/* SHIVA Reading Room: animated answer review */
+@keyframes rrAnswerGreen{0%,100%{background-color:#dcfce7;border-color:#16a34a;box-shadow:0 0 5px rgba(34,197,94,.35)}50%{background-color:#86efac;border-color:#15803d;box-shadow:0 0 18px rgba(34,197,94,.65)}}
+@keyframes rrAnswerRed{0%,100%{background-color:#fee2e2;border-color:#dc2626;box-shadow:0 0 5px rgba(239,68,68,.35)}50%{background-color:#fca5a5;border-color:#b91c1c;box-shadow:0 0 18px rgba(239,68,68,.6)}}
+.correct,.right,.good{animation:rrAnswerGreen 1s ease-in-out infinite!important;border:2px solid #16a34a!important;border-radius:8px}
+.wrong,.bad{animation:rrAnswerRed 1s ease-in-out infinite!important;border:2px solid #dc2626!important;border-radius:8px}
+@media(prefers-reduced-motion:reduce){.correct,.right,.good,.wrong,.bad{animation:none!important}}
 </style></head><body>
 <header><div class="wrap nav"><a class="brand" href="../index.html">THE READING ROOM · SHIVA</a><nav class="links"><a href="index.html">Paper I Centre</a><a href="revision-quick-reference.html">Quick Revision</a><a href="#ar">Assertion–Reason</a><a href="#match">Matching</a><a href="#multi">Multiple Statements</a></nav></div></header>
 <div class="hero"><div class="wrap"><div class="eyebrow">Advanced practice · Paper I</div><h1>Assertion–Reason,<br>Matching & Multiple Statements</h1><p>Move beyond direct recall. Practise evaluating explanations, identifying precise conceptual relationships, matching thinkers and institutions, and judging combinations of statements across the ten Paper I units.</p><div class="pills"><span>30 advanced questions</span><span>3 independent sections</span><span>15 minutes per section</span><span>Detailed explanations</span></div></div></div>
