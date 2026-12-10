@@ -99,7 +99,17 @@ export async function requireUser(request, env) {
 
 export async function requireAdmin(request, env) {
   const user = await currentUser(request, env);
-  if (!user || !env.ADMIN_EMAIL || user.email.toLowerCase() !== env.ADMIN_EMAIL.toLowerCase()) return null;
+  if (!user) return null;
+
+  // ADMIN_EMAILS accepts a comma- or semicolon-separated allowlist.
+  // ADMIN_EMAIL remains supported for backwards compatibility.
+  const configured = env.ADMIN_EMAILS || env.ADMIN_EMAIL || "";
+  const allowed = configured
+    .split(/[,;\\s]+/)
+    .map(email => email.trim().toLowerCase())
+    .filter(Boolean);
+
+  if (!allowed.includes(user.email.toLowerCase())) return null;
   return user;
 }
 
