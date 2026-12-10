@@ -17,6 +17,13 @@ footer{padding:25px 0 40px;color:var(--muted);font:13px Arial,sans-serif}
 @media(max-width:620px){.practice-options{grid-template-columns:1fr}.exam-bar{align-items:flex-start}.countdown{font-size:22px}}
 
 .historical-portrait-gallery{margin:18px 0 22px;padding:20px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:13px}.historical-portrait-gallery h2{margin:0 0 6px;color:var(--wine);font:700 21px/1.25 Georgia,serif}.historical-portrait-gallery>p{margin:0 0 14px;color:var(--muted);font:13px/1.5 Arial,sans-serif}.historical-portrait-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:13px}.historical-portrait{margin:0;min-width:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fbfaf8}.historical-portrait img{display:block;width:100%;height:160px;object-fit:cover;object-position:center top;background:#eee9e2}.historical-portrait figcaption{display:grid;gap:4px;padding:9px;font:11px/1.4 Arial,sans-serif;color:var(--muted)}.historical-portrait figcaption strong{font:700 13px/1.25 Georgia,serif;color:var(--wine)}.historical-portrait figcaption a{color:var(--wine);font-weight:700;text-decoration:underline}
+
+/* SHIVA Reading Room: animated answer review */
+@keyframes rrAnswerGreen{0%,100%{background-color:#dcfce7;border-color:#16a34a;box-shadow:0 0 5px rgba(34,197,94,.35)}50%{background-color:#86efac;border-color:#15803d;box-shadow:0 0 18px rgba(34,197,94,.65)}}
+@keyframes rrAnswerRed{0%,100%{background-color:#fee2e2;border-color:#dc2626;box-shadow:0 0 5px rgba(239,68,68,.35)}50%{background-color:#fca5a5;border-color:#b91c1c;box-shadow:0 0 18px rgba(239,68,68,.6)}}
+.correct,.right,.good{animation:rrAnswerGreen 1s ease-in-out infinite!important;border:2px solid #16a34a!important;border-radius:8px}
+.wrong,.bad{animation:rrAnswerRed 1s ease-in-out infinite!important;border:2px solid #dc2626!important;border-radius:8px}
+@media(prefers-reduced-motion:reduce){.correct,.right,.good,.wrong,.bad{animation:none!important}}
 </style>  <link rel="stylesheet" href="../assets/editorial.css?v=1">
 </head><body>
 <header><div class="wrap top"><div class="brand">SHIVA Institute of English<small>The Reading Room · UGC NET English Practice</small></div><a href="../index.html#practice">← Back to all topics</a></div></header>
