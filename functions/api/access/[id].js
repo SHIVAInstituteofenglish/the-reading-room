@@ -41,7 +41,12 @@ export async function onRequestGet({ request, env, params }) {
   headers.set("x-content-type-options", "nosniff");
   headers.set("x-robots-tag", "noindex, nofollow, noarchive");
   headers.set("referrer-policy", "same-origin");
-  headers.set("content-security-policy", "frame-ancestors 'self'");
+  const type = String(resource.content_type || "").toLowerCase();
+  if (type.includes("text/html") || type.includes("xhtml") || type.includes("image/svg+xml")) {
+    headers.set("content-security-policy", "sandbox; default-src 'none'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob:; form-action 'none'; base-uri 'none'; frame-ancestors 'self'");
+  } else {
+    headers.set("content-security-policy", "frame-ancestors 'self'");
+  }
   if (object.httpEtag) headers.set("etag", object.httpEtag);
 
   await env.SECURE_DB.prepare(
