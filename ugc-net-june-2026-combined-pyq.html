@@ -25,6 +25,13 @@ table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;bord
 .embed{width:100%;height:760px;border:1px solid var(--line);border-radius:14px;background:white}.pdf{width:100%;height:620px;border:1px solid var(--line);border-radius:14px;background:white}
 footer{text-align:center;padding:35px 0;color:var(--muted);font-size:13px}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.visual{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}.panel{padding:17px}.embed{height:650px}.pdf{height:500px}}
+
+/* SHIVA Reading Room: animated answer review */
+@keyframes rrAnswerGreen{0%,100%{background-color:#dcfce7;border-color:#16a34a;box-shadow:0 0 5px rgba(34,197,94,.35)}50%{background-color:#86efac;border-color:#15803d;box-shadow:0 0 18px rgba(34,197,94,.65)}}
+@keyframes rrAnswerRed{0%,100%{background-color:#fee2e2;border-color:#dc2626;box-shadow:0 0 5px rgba(239,68,68,.35)}50%{background-color:#fca5a5;border-color:#b91c1c;box-shadow:0 0 18px rgba(239,68,68,.6)}}
+.correct,.right,.good{animation:rrAnswerGreen 1s ease-in-out infinite!important;border:2px solid #16a34a!important;border-radius:8px}
+.wrong,.bad{animation:rrAnswerRed 1s ease-in-out infinite!important;border:2px solid #dc2626!important;border-radius:8px}
+@media(prefers-reduced-motion:reduce){.correct,.right,.good,.wrong,.bad{animation:none!important}}
 </style>
 </head>
 <body>
