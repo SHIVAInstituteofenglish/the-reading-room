@@ -1,4 +1,5 @@
 (()=>{'use strict';
+const rrFeedbackCss=document.createElement('link');rrFeedbackCss.rel='stylesheet';rrFeedbackCss.href='/the-reading-room/quiz-feedback.css';document.head.appendChild(rrFeedbackCss);
 let bank=JSON.parse(document.getElementById('question-bank').textContent);
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 shuffle(bank);bank.forEach(q=>{const pairs=q.o.map((v,i)=>({v,correct:i===q.a}));shuffle(pairs);q.o=pairs.map(p=>p.v);q.a=pairs.findIndex(p=>p.correct);});
