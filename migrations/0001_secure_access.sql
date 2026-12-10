@@ -48,21 +48,13 @@ CREATE TABLE IF NOT EXISTS payments (
   amount_paise INTEGER NOT NULL CHECK(amount_paise = 500),
   currency TEXT NOT NULL DEFAULT 'INR',
   status TEXT NOT NULL DEFAULT 'created',
+  action_type TEXT NOT NULL CHECK(action_type IN ('open', 'download')),
   payment_id TEXT UNIQUE,
+  access_used_at TEXT,
   created_at TEXT NOT NULL DEFAULT (datetime('now')),
   updated_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_payments_user ON payments(user_id, created_at);
-
-CREATE TABLE IF NOT EXISTS entitlements (
-  id TEXT PRIMARY KEY,
-  user_id TEXT NOT NULL REFERENCES users(id),
-  resource_id TEXT NOT NULL REFERENCES resources(id),
-  payment_order_id TEXT NOT NULL REFERENCES payments(order_id),
-  created_at TEXT NOT NULL DEFAULT (datetime('now')),
-  UNIQUE(user_id, resource_id)
-);
-CREATE INDEX IF NOT EXISTS idx_entitlements_user ON entitlements(user_id);
 
 CREATE TABLE IF NOT EXISTS enquiry_log (
   id TEXT PRIMARY KEY,
