@@ -11,7 +11,7 @@ This branch introduces a separate Cloudflare Pages Functions access system. It d
 - The access order is atomically marked as used when the protected object is served; reusing or refreshing the URL requires another payment.
 - Payment completion is checked against Razorpay's API and webhook signature; a browser success callback alone does not grant access.
 - Protected objects are served from an R2 binding only after verifying and consuming a matching, captured, single-use payment order.
-- Admin uploads require an account whose email matches the `ADMIN_EMAIL` secret.
+- Admin uploads, enquiry review and payment/access reports require an account whose email appears in the `ADMIN_EMAILS` allowlist (comma- or semicolon-separated). The legacy single-address `ADMIN_EMAIL` secret remains supported.
 
 ## New Cloudflare resources required
 
@@ -29,12 +29,12 @@ In Cloudflare Dashboard → Workers & Pages → `the-reading-room` → Settings 
 - D1 database binding variable: `SECURE_DB` → `reading-room-secure-db`.
 - R2 bucket binding variable: `PRIVATE_RESOURCES` → `reading-room-private-resources`.
 
-Add these encrypted secrets to the Pages project:
+Add these encrypted secrets to the Pages project. Set `ADMIN_EMAILS` to the three addresses you approved, separated by commas; do not put the addresses in repository files or public HTML:
 
 - `RAZORPAY_KEY_ID`
 - `RAZORPAY_KEY_SECRET`
 - `RAZORPAY_WEBHOOK_SECRET`
-- `ADMIN_EMAIL`
+- `ADMIN_EMAILS` (comma-separated allowlist of administrator email addresses; configure all three approved addresses here)
 
 Use Razorpay test-mode keys first. Configure the webhook URL as:
 `https://YOUR-CLOUDFLARE-PAGES-DOMAIN/api/payments/webhook`
