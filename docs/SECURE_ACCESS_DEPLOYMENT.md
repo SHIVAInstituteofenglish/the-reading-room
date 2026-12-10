@@ -6,11 +6,11 @@ This branch introduces a separate Cloudflare Pages Functions access system. It d
 
 - Student registration captures name, email, mobile number and enquiry purpose.
 - Passwords are hashed with PBKDF2-SHA-256; sessions use random bearer tokens stored as SHA-256 hashes in D1 and an HttpOnly, Secure, SameSite=Lax cookie.
-- Each resource has a fixed price of INR 500 paise.
-- A purchase creates one entitlement for one user and one resource.
-- The same purchased resource can be opened or downloaded again without another payment.
+- Each open action and each download action creates a separate INR 500 paise Razorpay order.
+- A successful payment authorises exactly one access action for one user and one resource.
+- The access order is atomically marked as used when the protected object is served; reusing or refreshing the URL requires another payment.
 - Payment completion is checked against Razorpay's API and webhook signature; a browser success callback alone does not grant access.
-- Protected objects are served from an R2 binding only after entitlement verification.
+- Protected objects are served from an R2 binding only after verifying and consuming a matching, captured, single-use payment order.
 - Admin uploads require an account whose email matches the `ADMIN_EMAIL` secret.
 
 ## New Cloudflare resources required
@@ -48,7 +48,7 @@ Subscribe to the `payment.captured` event. Do not publish live keys in GitHub, H
 - `POST /api/auth/register`, `POST /api/auth/login`, `POST /api/auth/logout`, `GET /api/auth/me`.
 - `GET /api/resources`.
 - `POST /api/payments/order`, `POST /api/payments/verify`, `POST /api/payments/webhook`.
-- `GET /api/access/:id` — entitlement-gated open; add `?download=1` for download.
+- `GET /api/access/:id?order_id=...` — one-time paid access; the order's recorded action determines inline open or download.
 - `GET/POST /api/admin/resources`.
 
 ## Important: content migration and public-origin shutdown are still required
