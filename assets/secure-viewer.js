@@ -19,7 +19,7 @@
   document.addEventListener("keydown", event => {
     const key = String(event.key || "").toLowerCase();
     const modified = event.ctrlKey || event.metaKey;
-    if (key === "printscreen" || (modified && ["p","s","c","x","u"].includes(key))) {
+    if (key === "printscreen" || (modified && ["p","s","c","x","u"].includes(key)) || (event.shiftKey && modified && ["3","4","5"].includes(key))) {
       event.preventDefault();
       showWarning();
     }
