@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Library Admin | The Reading Room</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:30px 16px;background:#f7f6f2;color:#25252b;font:15px/1.6 Arial,sans-serif}main{max-width:760px;margin:auto;background:#fff;border:1px solid #e7e1d9;border-radius:14px;padding:28px}h1,h2{color:#57283b}label{display:grid;gap:6px;margin:14px 0;font-weight:600}input,textarea{padding:11px;border:1px solid #d8d1ca;border-radius:7px;font:inherit}button{padding:12px 18px;background:#57283b;color:white;border:0;border-radius:7px;font-weight:700;cursor:pointer}.hint{color:#68707a;font-size:13px}.status{margin:12px 0;white-space:pre-wrap}.resource{padding:12px;border-bottom:1px solid #eee}
+</style></head><body><main>
+<a href="index.html">← The Reading Room</a><h1>Library administrator</h1><p class="hint">Sign in using the account configured as ADMIN_EMAIL in Cloudflare secrets. Uploaded files are stored in the private R2 bucket.</p>
+<form id="uploadForm">
+<label>Resource title<input name="title" required maxlength="180"></label>
+<label>Category<input name="category" value="UGC NET English" maxlength="80"></label>
+<label>Description<textarea name="description" maxlength="1000"></textarea></label>
+<label>File (PDF, DOCX, PPTX, image, etc.; maximum 20 MB)<input name="file" type="file" required></label>
+<button type="submit">Upload protected resource</button>
+</form><div id="status" class="status" role="status"></div><h2>Uploaded resources</h2><div id="resources"></div>
+</main><script src="assets/secure-admin.js" defer></script></body></html>
