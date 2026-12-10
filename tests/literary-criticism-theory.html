@@ -24,6 +24,10 @@ footer{padding:25px 0 40px;color:var(--muted);font:13px Arial,sans-serif}
 .correct,.right,.good{animation:rrAnswerGreen 1s ease-in-out infinite!important;border:2px solid #16a34a!important;border-radius:8px}
 .wrong,.bad{animation:rrAnswerRed 1s ease-in-out infinite!important;border:2px solid #dc2626!important;border-radius:8px}
 @media(prefers-reduced-motion:reduce){.correct,.right,.good,.wrong,.bad{animation:none!important}}
+
+/* Answer option highlights after submission */
+.practice-choice[data-correct="true"].selected{animation:rrAnswerGreen 1s ease-in-out infinite!important;border:2px solid #16a34a!important;background:#dcfce7!important}
+.practice-choice.selected[data-correct="false"]{animation:rrAnswerRed 1s ease-in-out infinite!important;border:2px solid #dc2626!important;background:#fee2e2!important}
 </style>  <link rel="stylesheet" href="../assets/editorial.css?v=1">
 </head><body>
 <header><div class="wrap top"><div class="brand">SHIVA Institute of English<small>The Reading Room · UGC NET English Practice</small></div><a href="../index.html#practice">← Back to all topics</a></div></header>
