@@ -26,6 +26,13 @@ main{padding:28px 0 60px}
 #expanded-author-timeline .rr-search-panel p{margin:8px 0 0;color:var(--muted);font:13px Arial,sans-serif}
 #expanded-author-timeline tr.rr-search-hidden{display:none}
 footer{background:#302725;color:#f7f1e6;padding:20px;text-align:center;font-size:13px}
+
+/* SHIVA Reading Room: animated answer review */
+@keyframes rrAnswerGreen{0%,100%{background-color:#dcfce7;border-color:#16a34a;box-shadow:0 0 5px rgba(34,197,94,.35)}50%{background-color:#86efac;border-color:#15803d;box-shadow:0 0 18px rgba(34,197,94,.65)}}
+@keyframes rrAnswerRed{0%,100%{background-color:#fee2e2;border-color:#dc2626;box-shadow:0 0 5px rgba(239,68,68,.35)}50%{background-color:#fca5a5;border-color:#b91c1c;box-shadow:0 0 18px rgba(239,68,68,.6)}}
+.correct,.right,.good{animation:rrAnswerGreen 1s ease-in-out infinite!important;border:2px solid #16a34a!important;border-radius:8px}
+.wrong,.bad{animation:rrAnswerRed 1s ease-in-out infinite!important;border:2px solid #dc2626!important;border-radius:8px}
+@media(prefers-reduced-motion:reduce){.correct,.right,.good,.wrong,.bad{animation:none!important}}
 </style>  <link rel="stylesheet" href="assets/editorial.css?v=1">\n</head><body>
 <header><div class="wrap"><div class="brand">The Reading Room<small>SHIVA Institute of English</small></div><a class="btn" href="index.html">← Back to the Reading Room</a></div></header>
 <main><section id="expanded-author-timeline" class="additional-open-shelves" style="grid-column:1 / -1;margin-top:26px;">
