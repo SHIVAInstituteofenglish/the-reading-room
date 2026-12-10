@@ -13,16 +13,25 @@ export async function onRequestGet({ request, env, params }) {
   ).bind(params.id).first();
   if (!resource) return json({ error: "Resource not found." }, 404);
 
-  const entitlement = await env.SECURE_DB.prepare(
-    "SELECT id FROM entitlements WHERE user_id = ? AND resource_id = ?"
-  ).bind(user.id, resource.id).first();
-  if (!entitlement) return json({ error: "Payment required. Purchase this resource to unlock it.", payment_required: true }, 402);
+  const url = new URL(request.url);
+  const orderId = url.searchParams.get("order_id") || "";
+  if (!orderId) return json({ error: "A paid access authorisation is required.", payment_required: true }, 402);
+
+  const payment = await env.SECURE_DB.prepare(
+    "SELECT order_id, action_type FROM payments WHERE order_id = ? AND user_id = ? AND resource_id = ? AND status = 'captured' AND access_used_at IS NULL"
+  ).bind(orderId, user.id, resource.id).first();
+  if (!payment) return json({ error: "This access authorisation is missing, expired or already used. Pay ₹5 for another access action.", payment_required: true }, 402);
 
   const object = await env.PRIVATE_RESOURCES.get(resource.object_key);
-  if (!object) return json({ error: "The protected file is temporarily unavailable." }, 404);
+  if (!object) return json({ error: "The protected file is temporarily unavailable. Your payment has not been consumed; please contact the institute." }, 404);
 
-  const url = new URL(request.url);
-  const download = url.searchParams.get("download") === "1";
+  // Atomically consume this paid access action; refreshing/reusing the URL cannot grant another view.
+  const claimed = await env.SECURE_DB.prepare(
+    "UPDATE payments SET access_used_at = datetime('now'), updated_at = datetime('now') WHERE order_id = ? AND user_id = ? AND resource_id = ? AND status = 'captured' AND access_used_at IS NULL"
+  ).bind(orderId, user.id, resource.id).run();
+  if (claimed.meta?.changes !== 1) return json({ error: "This paid access action has already been used. Pay ₹5 for another open or download." }, 402);
+
+  const download = payment.action_type === "download";
   const headers = new Headers();
   object.writeHttpMetadata(headers);
   headers.set("content-type", resource.content_type || "application/octet-stream");
@@ -37,7 +46,7 @@ export async function onRequestGet({ request, env, params }) {
 
   await env.SECURE_DB.prepare(
     "INSERT INTO audit_log (id, user_id, action, resource_id, detail) VALUES (?, ?, ?, ?, ?)"
-  ).bind(crypto.randomUUID(), user.id, download ? "download" : "view", resource.id, resource.file_name).run();
+  ).bind(crypto.randomUUID(), user.id, download ? "paid_download" : "paid_open", resource.id, orderId).run();
 
   return new Response(object.body, { headers });
 }
