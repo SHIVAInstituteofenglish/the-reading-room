@@ -1,0 +1,71 @@
+# The Reading Room — Secure Access Deployment
+
+This branch introduces a separate Cloudflare Pages Functions access system. It does not modify the existing `reading-room-access` Worker or `reading-room-db` database.
+
+## Commercial rules implemented in code
+
+- Student registration captures name, email, mobile number and enquiry purpose.
+- Passwords are hashed with PBKDF2-SHA-256; sessions use random bearer tokens stored as SHA-256 hashes in D1 and an HttpOnly, Secure, SameSite=Lax cookie.
+- Each resource has a fixed price of INR 500 paise.
+- A purchase creates one entitlement for one user and one resource.
+- The same purchased resource can be opened or downloaded again without another payment.
+- Payment completion is checked against Razorpay's API and webhook signature; a browser success callback alone does not grant access.
+- Protected objects are served from an R2 binding only after entitlement verification.
+- Admin uploads require an account whose email matches the `ADMIN_EMAIL` secret.
+
+## New Cloudflare resources required
+
+Create these resources separately; do not reuse the existing database or Worker:
+
+1. D1 database: `reading-room-secure-db`.
+2. R2 bucket: `reading-room-private-resources`.
+
+Apply `migrations/0001_secure_access.sql` to the new D1 database only.
+
+## Pages project bindings
+
+In Cloudflare Dashboard → Workers & Pages → `the-reading-room` → Settings → Functions → Bindings, add:
+
+- D1 database binding variable: `SECURE_DB` → `reading-room-secure-db`.
+- R2 bucket binding variable: `PRIVATE_RESOURCES` → `reading-room-private-resources`.
+
+Add these encrypted secrets to the Pages project:
+
+- `RAZORPAY_KEY_ID`
+- `RAZORPAY_KEY_SECRET`
+- `RAZORPAY_WEBHOOK_SECRET`
+- `ADMIN_EMAIL`
+
+Use Razorpay test-mode keys first. Configure the webhook URL as:
+`https://YOUR-CLOUDFLARE-PAGES-DOMAIN/api/payments/webhook`
+
+Subscribe to the `payment.captured` event. Do not publish live keys in GitHub, HTML or JavaScript. The key ID is intentionally returned to the browser; the key secret and webhook secret must remain server-side.
+
+## Routes added
+
+- `/secure-access.html` — student registration, sign-in and catalogue.
+- `/secure-admin.html` — administrator resource upload and listing.
+- `POST /api/auth/register`, `POST /api/auth/login`, `POST /api/auth/logout`, `GET /api/auth/me`.
+- `GET /api/resources`.
+- `POST /api/payments/order`, `POST /api/payments/verify`, `POST /api/payments/webhook`.
+- `GET /api/access/:id` — entitlement-gated open; add `?download=1` for download.
+- `GET/POST /api/admin/resources`.
+
+## Important: content migration and public-origin shutdown are still required
+
+The existing repository has hundreds of public HTML and asset files, and the GitHub Pages URL is a separate public origin. Merely adding a login page or disabling right-click cannot protect those existing files. Before announcing paid access:
+
+1. Inventory every public resource link and decide which pages are free catalogue/preview pages and which are paid resources.
+2. Upload each paid source file into the private R2 bucket and create its matching D1 resource record using the admin page or a controlled migration script.
+3. Change the website's resource links to point to the secure catalogue or gated resource IDs.
+4. Disable or redirect the old GitHub Pages public site and remove any public copies of paid documents from public origins. Check direct file URLs, GitHub raw URLs, embedded iframes, audio/video hosts and third-party Drive links.
+5. Verify access as a logged-out visitor, a registered unpaid visitor, a purchaser, and an administrator.
+
+Do not treat the whole website as protected until those checks pass. This branch's API protects files uploaded to the new private R2 bucket; it does not retroactively protect the existing public HTML files or third-party links.
+
+## Known limitations / follow-up hardening
+
+- Browser screenshot prevention is not technically enforceable across arbitrary phones and desktops. Client-side shortcut warnings are deterrents only. Add personalised visible watermarks to rendered pages and generated PDF copies; do not claim screenshots are blocked.
+- Email verification, password reset, rate limiting/abuse controls, payment refunds, GST/tax receipts and a complete admin reporting screen need to be configured before a public commercial launch.
+- The current admin upload limit is 20 MB. Large video/audio content should use a separate authenticated streaming design.
+- Run test-mode payments and security tests before switching to live Razorpay keys.
