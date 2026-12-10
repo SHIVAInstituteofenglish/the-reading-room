@@ -35,12 +35,8 @@ export async function onRequestPost({ request, env }) {
     "UPDATE payments SET status = 'captured', payment_id = ?, updated_at = datetime('now') WHERE order_id = ?"
   ).bind(paymentId, orderId).run();
   await env.SECURE_DB.prepare(
-    "INSERT OR IGNORE INTO entitlements (id, user_id, resource_id, payment_order_id) VALUES (?, ?, ?, ?)"
-  ).bind(crypto.randomUUID(), user.id, paymentRow.resource_id, orderId).run();
-
-  await env.SECURE_DB.prepare(
-    "INSERT INTO audit_log (id, user_id, action, resource_id, detail) VALUES (?, ?, 'purchase_confirmed', ?, ?)"
+    "INSERT INTO audit_log (id, user_id, action, resource_id, detail) VALUES (?, ?, 'payment_confirmed', ?, ?)"
   ).bind(crypto.randomUUID(), user.id, paymentRow.resource_id, paymentId).run();
 
-  return json({ ok: true, message: "Payment verified. Your resource is now unlocked.", resource_id: paymentRow.resource_id });
+  return json({ ok: true, message: "Payment verified. One access action is authorised.", resource_id: paymentRow.resource_id, action: paymentRow.action_type, order_id: orderId });
 }
