@@ -8,15 +8,11 @@ export async function onRequestPost({ request, env }) {
 
   const body = await readJson(request);
   const resourceId = String(body.resource_id || "");
+  const actionType = body.action === "download" ? "download" : "open";
   const resource = await env.SECURE_DB.prepare(
     "SELECT id, title, price_paise FROM resources WHERE id = ? AND is_active = 1"
   ).bind(resourceId).first();
   if (!resource) return json({ error: "This resource is unavailable." }, 404);
-
-  const owned = await env.SECURE_DB.prepare(
-    "SELECT id FROM entitlements WHERE user_id = ? AND resource_id = ?"
-  ).bind(user.id, resource.id).first();
-  if (owned) return json({ error: "You have already purchased this resource.", already_purchased: true }, 409);
 
   const receipt = ("rr" + crypto.randomUUID().replace(/-/g, "")).slice(0, 40);
   const auth = btoa(env.RAZORPAY_KEY_ID + ":" + env.RAZORPAY_KEY_SECRET);
@@ -25,7 +21,7 @@ export async function onRequestPost({ request, env }) {
     headers: { "authorization": "Basic " + auth, "content-type": "application/json" },
     body: JSON.stringify({
       amount: 500, currency: "INR", receipt,
-      notes: { user_id: user.id, resource_id: resource.id, resource_title: resource.title }
+      notes: { user_id: user.id, resource_id: resource.id, action: actionType, resource_title: resource.title }
     })
   });
   const order = await response.json().catch(() => ({}));
@@ -34,8 +30,8 @@ export async function onRequestPost({ request, env }) {
   }
 
   await env.SECURE_DB.prepare(
-    "INSERT INTO payments (order_id, user_id, resource_id, amount_paise, currency, status) VALUES (?, ?, ?, 500, 'INR', 'created')"
-  ).bind(order.id, user.id, resource.id).run();
+    "INSERT INTO payments (order_id, user_id, resource_id, amount_paise, currency, status, action_type) VALUES (?, ?, ?, 500, 'INR', 'created', ?)"
+  ).bind(order.id, user.id, resource.id, actionType).run();
 
   return json({
     key_id: env.RAZORPAY_KEY_ID,
@@ -43,7 +39,8 @@ export async function onRequestPost({ request, env }) {
     amount: 500,
     currency: "INR",
     name: "SHIVA Institute of English",
-    description: resource.title,
+    description: (actionType === 'download' ? 'Download: ' : 'Open: ') + resource.title,
+    action: actionType,
     prefill: { name: user.name, email: user.email, contact: user.mobile }
   });
 }
