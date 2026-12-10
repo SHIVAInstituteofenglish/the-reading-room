@@ -1,0 +1,43 @@
+/* SHIVA Institute of English — shared quiz answer feedback standard
+   Include this file in every quiz page:
+   <link rel="stylesheet" href="/the-reading-room/quiz-feedback.css">
+*/
+:root {
+  --rr-correct: #16833b;
+  --rr-correct-bg: #e8f8ed;
+  --rr-incorrect: #c62828;
+  --rr-incorrect-bg: #fff0f0;
+}
+@keyframes rrAnswerGreen {
+  0%,100% { box-shadow: 0 0 0 2px rgba(22,131,59,.18), 0 0 0 0 rgba(22,131,59,0); }
+  50% { box-shadow: 0 0 0 3px rgba(22,131,59,.35), 0 0 14px 3px rgba(22,131,59,.22); }
+}
+@keyframes rrAnswerRed {
+  0%,100% { box-shadow: 0 0 0 2px rgba(198,40,40,.16), 0 0 0 0 rgba(198,40,40,0); }
+  50% { box-shadow: 0 0 0 3px rgba(198,40,40,.34), 0 0 14px 3px rgba(198,40,40,.2); }
+}
+/* Shared semantic classes supported by quiz engines. */
+.correct, .right, .good, [data-correct="true"].selected, [data-correct="true"].is-selected {
+  border-color: var(--rr-correct) !important;
+  background-color: var(--rr-correct-bg) !important;
+  animation: rrAnswerGreen 1.15s ease-in-out infinite;
+}
+.wrong, .bad, [data-correct="false"].selected, [data-correct="false"].is-selected {
+  border-color: var(--rr-incorrect) !important;
+  background-color: var(--rr-incorrect-bg) !important;
+  animation: rrAnswerRed 1.15s ease-in-out infinite;
+}
+/* Option controls and labels: preserve readability while highlighting the whole choice. */
+.choice.correct, .option.correct, .answer-option.correct, .practice-choice.correct,
+.choice.wrong, .option.wrong, .answer-option.wrong, .practice-choice.wrong {
+  border: 2px solid currentColor !important;
+  border-radius: 9px;
+  padding: .55rem .75rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .correct, .right, .good, .wrong, .bad,
+  [data-correct="true"].selected, [data-correct="false"].selected,
+  [data-correct="true"].is-selected, [data-correct="false"].is-selected {
+    animation: none !important;
+  }
+}
