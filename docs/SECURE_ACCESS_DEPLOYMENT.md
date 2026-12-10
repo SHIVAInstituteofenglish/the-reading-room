@@ -50,6 +50,7 @@ Subscribe to the `payment.captured` event. Do not publish live keys in GitHub, H
 - `POST /api/payments/order`, `POST /api/payments/verify`, `POST /api/payments/webhook`.
 - `GET /api/access/:id?order_id=...` — one-time paid access; the order's recorded action determines inline open or download.
 - `GET/POST /api/admin/resources`.
+- `GET /api/admin/enquiries` and `GET /api/admin/payments` — administrator-only enquiry and payment/access reports.
 
 ## Important: content migration and public-origin shutdown are still required
 
