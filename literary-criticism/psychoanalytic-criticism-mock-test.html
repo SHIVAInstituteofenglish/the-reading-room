@@ -14,11 +14,7 @@ const FACTS=[["Which thinker founded psychoanalysis?","Sigmund Freud",["Carl Jun
 function shuffleOptions(correct,wrong,slot){const arr=[];let w=0;for(let i=0;i<4;i++)arr.push(i===slot?correct:wrong[w++]);return arr}
 const QUESTIONS=FACTS.map((f,i)=>{const slot=i%4;return {id:i+1,q:f[0],opts:shuffleOptions(f[1],f[2],slot),a:slot,why:f[3]}});
 ;
-function shuffleOptions(correct,wrong,slot){const arr=[];let w=0;for(let i=0;i<4;i++)arr.push(i===slot?correct:wrong[w++]);return arr}
-const QUESTIONS=FACTS.map((f,i)=>{const slot=i%4;return {id:i+1,q:f[0],opts:shuffleOptions(f[1],f[2],slot),a:slot,why:f[3]}});
 ;
-function shuffleOptions(correct,wrong,slot){const arr=[];let w=0;for(let i=0;i<4;i++)arr.push(i===slot?correct:wrong[w++]);return arr}
-const QUESTIONS=FACTS.map((f,i)=>{const slot=i%4;return {id:i+1,q:f[0],opts:shuffleOptions(f[1],f[2],slot),a:slot,why:f[3]}});
 let answers=Array(100).fill(null),current=0,remaining=1800,clock=null,finished=false;
 const $=id=>document.getElementById(id);
 function render(){const q=QUESTIONS[current];$("currentLabel").textContent=(current+1)+" / 100";$("answered").textContent=answers.filter(x=>x!==null).length+" / 100";$("progressBar").style.width=(answers.filter(x=>x!==null).length)+"%";$("questionCard").innerHTML='<div class="qtop"><span>QUESTION '+(current+1)+'</span><span>1 mark</span></div><h2>'+q.q+'</h2>'+q.opts.map((o,i)=>'<label class="option '+(answers[current]===i?'selected':'')+'"><input type="radio" name="answer" '+(answers[current]===i?'checked':'')+' value="'+i+'"><span><strong>'+String.fromCharCode(65+i)+'.</strong> '+o+'</span></label>').join('');$("questionCard").querySelectorAll('input').forEach(el=>el.addEventListener('change',()=>{answers[current]=Number(el.value);renderNav();$("answered").textContent=answers.filter(x=>x!==null).length+" / 100";$("progressBar").style.width=answers.filter(x=>x!==null).length+"%"}));$("prevBtn").disabled=current===0;$("nextBtn").disabled=current===99;renderNav()}
