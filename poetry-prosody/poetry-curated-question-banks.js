@@ -167,3 +167,8 @@ window.CURATED_POETRY_BANKS["the-flea"].push.apply(window.CURATED_POETRY_BANKS["
 ["What is the principal source of comic disproportion in the poem?","A tiny insect is assigned the significance of marriage, religion and honour","A king is compared to a flea","A battle is described in domestic language","A serious sermon ends in a tragedy","The flea’s trivial physical act is inflated into grand claims about union and sacrilege.","wit"],
 ["Which statement best describes the woman’s agency?","Her decisive action punctures the speaker’s verbal control","She remains physically passive throughout","She accepts the speaker’s logic without resistance","She narrates the speaker’s motives","By killing the flea she disrupts the speaker’s argument and forces him to improvise.","character"]
 ]));
+
+/* Keep each published challenge at the advertised fifty-question length. */
+window.CURATED_POETRY_BANKS["ozymandias"].length = 50;
+window.CURATED_POETRY_BANKS["the-tyger"].length = 50;
+window.CURATED_POETRY_BANKS["the-flea"].length = 50;
