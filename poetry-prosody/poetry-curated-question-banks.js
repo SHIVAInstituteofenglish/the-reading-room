@@ -1354,7 +1354,608 @@ window.CURATED_POETRY_BANKS["palanquin-bearers"] = [
   }
 ];
 
-window.CURATED_POETRY_BANKS["in-the-bazaars-of-hyderabad"] = [{"prompt":"What structure organises the poem?","correct":"Questions and answers","options":["Questions and answers","Soliloquy","Chronological narrative","Debate between rulers"],"explain":"The poem questions different bazaar workers and records their replies.","kind":"structure"},{"prompt":"Who is addressed first?","correct":"Merchants","options":["Merchants","Goldsmiths","Musicians","Flower-girls"],"explain":"The opening asks merchants what they sell.","kind":"text"},{"prompt":"What do merchants display?","correct":"Turbans, tunics, mirrors and daggers","options":["Turbans, tunics, mirrors and daggers","Books and clocks","Ships and horses","Crops and tools"],"explain":"The first stanza catalogues textiles, mirrors and daggers.","kind":"text"},{"prompt":"Which colours appear at the opening?","correct":"Crimson, silver, purple and amber","options":["Crimson, silver, purple and amber","Green, black, orange and white","Gold, grey, pink and brown","Blue, yellow and violet"],"explain":"The first stanza uses vivid colour terms.","kind":"imagery"},{"prompt":"The catalogue creates","correct":"Abundance and variety","options":["Abundance and variety","Focus on one object","Interruption","Abstraction"],"explain":"The inventory recreates the marketplace's visual richness.","kind":"structure"},{"prompt":"What do vendors weigh?","correct":"Saffron, lentil and rice","options":["Saffron, lentil and rice","Gold, silver and pearls","Cotton, silk and wool","Sandalwood and spice"],"explain":"The second stanza begins with foodstuffs.","kind":"text"},{"prompt":"What do maidens grind?","correct":"Sandalwood, henna and spice","options":["Sandalwood, henna and spice","Saffron and rice","Citron and plum","Ivory and jade"],"explain":"The poem associates maidens with fragrant substances.","kind":"text"},{"prompt":"What do peddlers call?","correct":"Chessmen and ivory dice","options":["Chessmen and ivory dice","Bells and anklets","Turbans and tunics","Flowers and garlands"],"explain":"The peddlers call chessmen and ivory dice.","kind":"text"},{"prompt":"Who make wristlets, anklets and rings?","correct":"Goldsmiths","options":["Goldsmiths","Merchants","Vendors","Musicians"],"explain":"The third stanza addresses goldsmiths.","kind":"text"},{"prompt":"For whom are tiny bells made?","correct":"The feet of blue pigeons","options":["The feet of blue pigeons","Horses","Temple doors","Dancers' wrists"],"explain":"The poem imagines bells for blue pigeons' feet.","kind":"text"},{"prompt":"The pigeon bells are","correct":"Frail as a dragonfly's wing","options":["Frail as a dragonfly's wing","Heavy as stone","Bright as the sun","Sharp as a dagger"],"explain":"The simile stresses delicacy.","kind":"simile"},{"prompt":"What do goldsmiths make for dancers?","correct":"Girdles of gold","options":["Girdles of gold","Silver mirrors","Ivory dice","Saffron garlands"],"explain":"Gold girdles appear in their list.","kind":"text"},{"prompt":"What do they make for the king?","correct":"Scabbards of gold","options":["Scabbards of gold","Flower crowns","Silk palanquins","Silver flutes"],"explain":"The stanza ends with golden scabbards.","kind":"text"},{"prompt":"Which fruits do fruitmen cry?","correct":"Citron, pomegranate and plum","options":["Citron, pomegranate and plum","Mango, banana and guava","Apple, pear and grape","Orange, lemon and fig"],"explain":"The poem names citron, pomegranate and plum.","kind":"text"},{"prompt":"What do musicians play?","correct":"Cithar, sarangi and drum","options":["Cithar, sarangi and drum","Spells for the aeons to come","Chessmen and ivory dice","Saffron, lentil and rice"],"explain":"The original text names the cithar, sarangi and drum as the musicians’ instruments.","kind":"text"},{"prompt":"Who weave crowns and chaplets?","correct":"Flower-girls","options":["Flower-girls","Merchants","Goldsmiths","Fruitmen"],"explain":"The final stanza addresses flower-girls.","kind":"text"},{"prompt":"For whom are crowns woven?","correct":"The brow of a bridegroom","options":["The brow of a bridegroom","A king","Blue pigeons","A temple door"],"explain":"The flower-girls weave crowns for a bridegroom.","kind":"text"},{"prompt":"What is the final use of white blossoms?","correct":"To perfume the sleep of the dead","options":["To perfume the sleep of the dead","To decorate a palace","To crown a soldier","To adorn stalls"],"explain":"The final image associates blossoms with funeral rites.","kind":"text"},{"prompt":"What contrast appears at the end?","correct":"Wedding and death","options":["Wedding and death","Childhood and age","War and peace","Poverty and wealth"],"explain":"Bridal crowns and funeral flowers juxtapose marriage and mortality.","kind":"contrast"},{"prompt":"The setting is","correct":"An Indian bazaar","options":["An Indian bazaar","A battlefield","A European garden","A school"],"explain":"The voices, goods and crafts evoke an Indian marketplace.","kind":"setting"},{"prompt":"Which senses are engaged?","correct":"Sight, sound and smell","options":["Sight, sound and smell","Touch alone","Taste alone","Hearing alone"],"explain":"Colours, calls, spices and blossoms evoke several senses.","kind":"imagery"},{"prompt":"Repeated questions create","correct":"A lively call-and-response pattern","options":["A lively call-and-response pattern","A confession","A suspense plot","A cross-examination"],"explain":"The questions reproduce market exchange.","kind":"structure"},{"prompt":"“O ye” creates","correct":"A public, performative address","options":["A public, performative address","Diary intimacy","A detached report","A silent scene"],"explain":"The vocative addresses groups of workers.","kind":"style"},{"prompt":"The form is best described as","correct":"A lyric in short question-and-answer stanzas","options":["A lyric in short question-and-answer stanzas","A sonnet","A blank-verse monologue","An epic"],"explain":"The poem uses compact lyric stanzas.","kind":"form"},{"prompt":"The marketplace represents","correct":"Cultural and ceremonial life","options":["Cultural and ceremonial life","A place without relationships","Industrial alienation only","Military conquest"],"explain":"Goods reveal crafts, customs, celebration and mourning.","kind":"interpretation"},{"prompt":"What does the opening question establish?","correct":"A direct exchange with the merchants","options":["A direct exchange with the merchants","A private memory","A royal proclamation","A traveller's complaint"],"explain":"The question-and-answer pattern begins with merchants.","kind":"structure"},{"prompt":"What is the effect of naming occupational groups?","correct":"It gives the bazaar a many-voiced social texture","options":["It gives the bazaar a many-voiced social texture","It limits the scene to one family","It creates one speaker","It removes human activity"],"explain":"Different workers animate the marketplace.","kind":"structure"},{"prompt":"What do mirrors contribute to the display?","correct":"Reflective objects among the wares","options":["Reflective objects among the wares","A character's vanity","A palace interior","A supernatural event"],"explain":"Mirrors are part of the merchants' varied goods.","kind":"text"},{"prompt":"What do silver and crimson details create?","correct":"A vivid visual palette","options":["A vivid visual palette","A soundscape","A chronology","A comic portrait"],"explain":"The colour words make the marketplace visually rich.","kind":"imagery"},{"prompt":"What does brocade suggest?","correct":"Richly patterned luxurious fabric","options":["Richly patterned luxurious fabric","A fruit","A rhythm","A metal"],"explain":"Brocade is a decorative woven fabric.","kind":"vocabulary"},{"prompt":"Why are spices and fragrant substances important?","correct":"They bring smell into the sensory world","options":["They bring smell into the sensory world","They establish a battle","They describe architecture","They identify rulers"],"explain":"Sandalwood, henna and spice create olfactory detail.","kind":"imagery"},{"prompt":"What does the weighing of foodstuffs suggest?","correct":"Everyday commercial activity","options":["Everyday commercial activity","A sermon","A coronation","A funeral"],"explain":"The vendors' work grounds the bazaar in ordinary trade.","kind":"context"},{"prompt":"How do peddlers' wares differ from goldsmiths' wares?","correct":"They offer games rather than jewellery","options":["They offer games rather than jewellery","They sell only food","They weave funeral cloth","They sell music"],"explain":"Chessmen and ivory dice contrast with gold ornaments.","kind":"contrast"},{"prompt":"What is the effect of the goldsmith stanza?","correct":"It highlights skilled craft and precious ornament","options":["It highlights skilled craft and precious ornament","It introduces farming","It describes a parade","It shifts to court"],"explain":"The goldsmiths' work displays specialised craftsmanship.","kind":"theme"},{"prompt":"What does the pigeon-bell simile reveal?","correct":"The delicacy of the tiny ornament","options":["The delicacy of the tiny ornament","The danger of the market","The size of birds","The weight of metal"],"explain":"The dragonfly-wing comparison emphasises fineness.","kind":"simile"},{"prompt":"Why include the king's golden scabbards?","correct":"They extend the range from everyday adornment to royal objects","options":["They extend the range from everyday adornment to royal objects","They begin a battle","They condemn monarchy","They identify the speaker"],"explain":"The bazaar supplies objects for different social uses.","kind":"interpretation"},{"prompt":"What do the fruitmen's cries add?","correct":"Colour and sound to the marketplace","options":["Colour and sound to the marketplace","Silence","A storm","A funeral"],"explain":"The fruit list is presented as a public market call.","kind":"sound"},{"prompt":"Which item is associated with the fruitmen?","correct":"Pomegranate","options":["Pomegranate","Jade-handled dagger","Ivory dice","Gold scabbard"],"explain":"Pomegranate appears in the fruitmen's list.","kind":"text"},{"prompt":"What does the magicians’ reference to eons suggest?","correct":"Their spells are imagined as extending beyond ordinary time","options":["Their spells are imagined as extending beyond ordinary time","The bazaar has no ritual traditions","The instruments are ancient relics","The poem rejects the present"],"explain":"The magicians’ answer links their spells with an immense span of time.","kind":"interpretation"},{"prompt":"What is the significance of flower-girls at the end?","correct":"Their wares connect the bazaar to ritual and life events","options":["Their wares connect the bazaar to ritual and life events","They replace all workers","They create a comic ending","They sell weapons"],"explain":"Their flowers serve ceremonial and funerary purposes.","kind":"structure"},{"prompt":"How does the final stanza broaden the subject?","correct":"It links commerce with marriage and death","options":["It links commerce with marriage and death","It turns to war","It leaves for a forest","It introduces a foreign court"],"explain":"Flowers serve celebratory and mourning functions.","kind":"interpretation"},{"prompt":"What does the bridal and funeral juxtaposition suggest?","correct":"The marketplace serves the cycle of human life","options":["The marketplace serves the cycle of human life","It sells only luxury goods","It rejects ritual","The groups never meet"],"explain":"The ending places marriage and death in one cultural world.","kind":"theme"},{"prompt":"What is the effect of repeated questions?","correct":"A guided tour through the market's trades","options":["A guided tour through the market's trades","A confession","A murder mystery","A fable"],"explain":"Each question directs attention to another group and its goods.","kind":"structure"},{"prompt":"What does sensory detail achieve?","correct":"It makes the bazaar vivid and immediate","options":["It makes the bazaar vivid and immediate","It removes setting","It makes the poem abstract","It creates one symbol only"],"explain":"Colour, sound, scent and objects build an immersive scene.","kind":"imagery"},{"prompt":"Which reading of the bazaar is balanced?","correct":"It is both a place of trade and cultural life","options":["It is both a place of trade and cultural life","It is only political protest","It is an empty landscape","It is solely royal luxury"],"explain":"The poem presents crafts, exchange and customs together.","kind":"interpretation"},{"prompt":"What do occupational call-outs preserve?","correct":"The social variety of the marketplace","options":["The social variety of the marketplace","The erasure of crafts","One unified seller","A private conversation"],"explain":"Distinct groups have their own place in the sequence.","kind":"voice"},{"prompt":"What does the inventory celebrate?","correct":"Indigenous crafts, goods and cultural practices","options":["Indigenous crafts, goods and cultural practices","Foreign military technology","Mass production","A dynasty"],"explain":"The inventory foregrounds local craftsmanship and customs.","kind":"theme"},{"prompt":"What mood does the abundance create?","correct":"Festive and lively","options":["Festive and lively","Bleak","Threatening","Tragic throughout"],"explain":"Variety and colour make the market animated and celebratory.","kind":"tone"},{"prompt":"Why is Hyderabad significant in the title?","correct":"It locates the lyric in an Indian urban marketplace","options":["It locates the lyric in an Indian urban marketplace","It names a fictional kingdom","It identifies a family","It describes a harvest"],"explain":"The bazaar is the poem's organising setting.","kind":"setting"},{"prompt":"What does the final image leave with the reader?","correct":"Beauty and ritual accompany life and death","options":["Beauty and ritual accompany life and death","A price list","A political speech","An empty street"],"explain":"The flowers unite celebration, remembrance and mortality.","kind":"ending"}];
+window.CURATED_POETRY_BANKS["in-the-bazaars-of-hyderabad"] = [
+  {
+    "prompt": "What structure organises the poem?",
+    "correct": "Questions and answers",
+    "options": [
+      "Questions and answers",
+      "Soliloquy",
+      "Chronological narrative",
+      "Debate between rulers"
+    ],
+    "explain": "The poem questions different bazaar workers and records their replies.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "Who is addressed first?",
+    "correct": "Merchants",
+    "options": [
+      "Merchants",
+      "Goldsmiths",
+      "Musicians",
+      "Flower-girls"
+    ],
+    "explain": "The opening asks merchants what they sell.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do merchants display?",
+    "correct": "Turbans, tunics, mirrors and daggers",
+    "options": [
+      "Turbans, tunics, mirrors and daggers",
+      "Books and clocks",
+      "Ships and horses",
+      "Crops and tools"
+    ],
+    "explain": "The first stanza catalogues textiles, mirrors and daggers.",
+    "kind": "text"
+  },
+  {
+    "prompt": "Which colours appear at the opening?",
+    "correct": "Crimson, silver, purple and amber",
+    "options": [
+      "Crimson, silver, purple and amber",
+      "Green, black, orange and white",
+      "Gold, grey, pink and brown",
+      "Blue, yellow and violet"
+    ],
+    "explain": "The first stanza uses vivid colour terms.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "The catalogue creates",
+    "correct": "Abundance and variety",
+    "options": [
+      "Abundance and variety",
+      "Focus on one object",
+      "Interruption",
+      "Abstraction"
+    ],
+    "explain": "The inventory recreates the marketplace's visual richness.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What do vendors weigh?",
+    "correct": "Saffron, lentil and rice",
+    "options": [
+      "Saffron, lentil and rice",
+      "Gold, silver and pearls",
+      "Cotton, silk and wool",
+      "Sandalwood and spice"
+    ],
+    "explain": "The second stanza begins with foodstuffs.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do maidens grind?",
+    "correct": "Sandalwood, henna and spice",
+    "options": [
+      "Sandalwood, henna and spice",
+      "Saffron and rice",
+      "Citron and plum",
+      "Ivory and jade"
+    ],
+    "explain": "The poem associates maidens with fragrant substances.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do peddlers call?",
+    "correct": "Chessmen and ivory dice",
+    "options": [
+      "Chessmen and ivory dice",
+      "Bells and anklets",
+      "Turbans and tunics",
+      "Flowers and garlands"
+    ],
+    "explain": "The peddlers call chessmen and ivory dice.",
+    "kind": "text"
+  },
+  {
+    "prompt": "Who make wristlets, anklets and rings?",
+    "correct": "Goldsmiths",
+    "options": [
+      "Goldsmiths",
+      "Merchants",
+      "Vendors",
+      "Musicians"
+    ],
+    "explain": "The third stanza addresses goldsmiths.",
+    "kind": "text"
+  },
+  {
+    "prompt": "For whom are tiny bells made?",
+    "correct": "The feet of blue pigeons",
+    "options": [
+      "The feet of blue pigeons",
+      "Horses",
+      "Temple doors",
+      "Dancers' wrists"
+    ],
+    "explain": "The poem imagines bells for blue pigeons' feet.",
+    "kind": "text"
+  },
+  {
+    "prompt": "The pigeon bells are",
+    "correct": "Frail as a dragonfly's wing",
+    "options": [
+      "Frail as a dragonfly's wing",
+      "Heavy as stone",
+      "Bright as the sun",
+      "Sharp as a dagger"
+    ],
+    "explain": "The simile stresses delicacy.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "What do goldsmiths make for dancers?",
+    "correct": "Girdles of gold",
+    "options": [
+      "Girdles of gold",
+      "Silver mirrors",
+      "Ivory dice",
+      "Saffron garlands"
+    ],
+    "explain": "Gold girdles appear in their list.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do they make for the king?",
+    "correct": "Scabbards of gold",
+    "options": [
+      "Scabbards of gold",
+      "Flower crowns",
+      "Silk palanquins",
+      "Silver flutes"
+    ],
+    "explain": "The stanza ends with golden scabbards.",
+    "kind": "text"
+  },
+  {
+    "prompt": "Which fruits do fruitmen cry?",
+    "correct": "Citron, pomegranate and plum",
+    "options": [
+      "Citron, pomegranate and plum",
+      "Mango, banana and guava",
+      "Apple, pear and grape",
+      "Orange, lemon and fig"
+    ],
+    "explain": "The poem names citron, pomegranate and plum.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do musicians play?",
+    "correct": "Cithar, sarangi and drum",
+    "options": [
+      "Cithar, sarangi and drum",
+      "Spells for the aeons to come",
+      "Chessmen and ivory dice",
+      "Saffron, lentil and rice"
+    ],
+    "explain": "The original text names the cithar, sarangi and drum as the musicians’ instruments.",
+    "kind": "text"
+  },
+  {
+    "prompt": "Who weave crowns and chaplets?",
+    "correct": "Flower-girls",
+    "options": [
+      "Flower-girls",
+      "Merchants",
+      "Goldsmiths",
+      "Fruitmen"
+    ],
+    "explain": "The final stanza addresses flower-girls.",
+    "kind": "text"
+  },
+  {
+    "prompt": "For whom are crowns woven?",
+    "correct": "The brow of a bridegroom",
+    "options": [
+      "The brow of a bridegroom",
+      "A king",
+      "Blue pigeons",
+      "A temple door"
+    ],
+    "explain": "The flower-girls weave crowns for a bridegroom.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What is the final use of white blossoms?",
+    "correct": "To perfume the sleep of the dead",
+    "options": [
+      "To perfume the sleep of the dead",
+      "To decorate a palace",
+      "To crown a soldier",
+      "To adorn stalls"
+    ],
+    "explain": "The final image associates blossoms with funeral rites.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What contrast appears at the end?",
+    "correct": "Wedding and death",
+    "options": [
+      "Wedding and death",
+      "Childhood and age",
+      "War and peace",
+      "Poverty and wealth"
+    ],
+    "explain": "Bridal crowns and funeral flowers juxtapose marriage and mortality.",
+    "kind": "contrast"
+  },
+  {
+    "prompt": "The setting is",
+    "correct": "An Indian bazaar",
+    "options": [
+      "An Indian bazaar",
+      "A battlefield",
+      "A European garden",
+      "A school"
+    ],
+    "explain": "The voices, goods and crafts evoke an Indian marketplace.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "Which senses are engaged?",
+    "correct": "Sight, sound and smell",
+    "options": [
+      "Sight, sound and smell",
+      "Touch alone",
+      "Taste alone",
+      "Hearing alone"
+    ],
+    "explain": "Colours, calls, spices and blossoms evoke several senses.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "Repeated questions create",
+    "correct": "A lively call-and-response pattern",
+    "options": [
+      "A lively call-and-response pattern",
+      "A confession",
+      "A suspense plot",
+      "A cross-examination"
+    ],
+    "explain": "The questions reproduce market exchange.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "“O ye” creates",
+    "correct": "A public, performative address",
+    "options": [
+      "A public, performative address",
+      "Diary intimacy",
+      "A detached report",
+      "A silent scene"
+    ],
+    "explain": "The vocative addresses groups of workers.",
+    "kind": "style"
+  },
+  {
+    "prompt": "The form is best described as",
+    "correct": "A lyric in short question-and-answer stanzas",
+    "options": [
+      "A lyric in short question-and-answer stanzas",
+      "A sonnet",
+      "A blank-verse monologue",
+      "An epic"
+    ],
+    "explain": "The poem uses compact lyric stanzas.",
+    "kind": "form"
+  },
+  {
+    "prompt": "The marketplace represents",
+    "correct": "Cultural and ceremonial life",
+    "options": [
+      "Cultural and ceremonial life",
+      "A place without relationships",
+      "Industrial alienation only",
+      "Military conquest"
+    ],
+    "explain": "Goods reveal crafts, customs, celebration and mourning.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "What does the opening question establish?",
+    "correct": "A direct exchange with the merchants",
+    "options": [
+      "A direct exchange with the merchants",
+      "A private memory",
+      "A royal proclamation",
+      "A traveller's complaint"
+    ],
+    "explain": "The question-and-answer pattern begins with merchants.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What is the effect of naming occupational groups?",
+    "correct": "It gives the bazaar a many-voiced social texture",
+    "options": [
+      "It gives the bazaar a many-voiced social texture",
+      "It limits the scene to one family",
+      "It creates one speaker",
+      "It removes human activity"
+    ],
+    "explain": "Different workers animate the marketplace.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What do mirrors contribute to the display?",
+    "correct": "Reflective objects among the wares",
+    "options": [
+      "Reflective objects among the wares",
+      "A character's vanity",
+      "A palace interior",
+      "A supernatural event"
+    ],
+    "explain": "Mirrors are part of the merchants' varied goods.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do silver and crimson details create?",
+    "correct": "A vivid visual palette",
+    "options": [
+      "A vivid visual palette",
+      "A soundscape",
+      "A chronology",
+      "A comic portrait"
+    ],
+    "explain": "The colour words make the marketplace visually rich.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What does brocade suggest?",
+    "correct": "Richly patterned luxurious fabric",
+    "options": [
+      "Richly patterned luxurious fabric",
+      "A fruit",
+      "A rhythm",
+      "A metal"
+    ],
+    "explain": "Brocade is a decorative woven fabric.",
+    "kind": "vocabulary"
+  },
+  {
+    "prompt": "Why are spices and fragrant substances important?",
+    "correct": "They bring smell into the sensory world",
+    "options": [
+      "They bring smell into the sensory world",
+      "They establish a battle",
+      "They describe architecture",
+      "They identify rulers"
+    ],
+    "explain": "Sandalwood, henna and spice create olfactory detail.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What does the weighing of foodstuffs suggest?",
+    "correct": "Everyday commercial activity",
+    "options": [
+      "Everyday commercial activity",
+      "A sermon",
+      "A coronation",
+      "A funeral"
+    ],
+    "explain": "The vendors' work grounds the bazaar in ordinary trade.",
+    "kind": "context"
+  },
+  {
+    "prompt": "How do peddlers' wares differ from goldsmiths' wares?",
+    "correct": "They offer games rather than jewellery",
+    "options": [
+      "They offer games rather than jewellery",
+      "They sell only food",
+      "They weave funeral cloth",
+      "They sell music"
+    ],
+    "explain": "Chessmen and ivory dice contrast with gold ornaments.",
+    "kind": "contrast"
+  },
+  {
+    "prompt": "What is the effect of the goldsmith stanza?",
+    "correct": "It highlights skilled craft and precious ornament",
+    "options": [
+      "It highlights skilled craft and precious ornament",
+      "It introduces farming",
+      "It describes a parade",
+      "It shifts to court"
+    ],
+    "explain": "The goldsmiths' work displays specialised craftsmanship.",
+    "kind": "theme"
+  },
+  {
+    "prompt": "How many stanzas make up “In the Bazaars of Hyderabad”?",
+    "correct": "Five stanzas",
+    "options": [
+      "Five stanzas",
+      "Three stanzas",
+      "Four stanzas",
+      "Six stanzas"
+    ],
+    "explain": "The poem is arranged in five six-line stanzas, each moving to another group of workers and their wares.",
+    "kind": "form"
+  },
+  {
+    "prompt": "How many lines are in the poem?",
+    "correct": "Thirty lines",
+    "options": [
+      "Thirty lines",
+      "Twenty-four lines",
+      "Thirty-six lines",
+      "Forty lines"
+    ],
+    "explain": "Five stanzas of six lines each give the poem thirty lines in the 1912 text.",
+    "kind": "form"
+  },
+  {
+    "prompt": "Which description best captures the recurring rhyme pattern?",
+    "correct": "The second, fourth and sixth lines rhyme in each stanza",
+    "options": [
+      "The second, fourth and sixth lines rhyme in each stanza",
+      "Every line rhymes with the next",
+      "The first and last lines alone rhyme",
+      "The poem uses a single rhyme throughout"
+    ],
+    "explain": "Across the five sestets, the second, fourth and sixth lines form the recurring rhyme; the intervening lines do not form a regular matching pair. The opening stanza, for example, rhymes “displayed,” “brocade” and “jade.”",
+    "kind": "rhyme"
+  },
+  {
+    "prompt": "How is each stanza generally organised?",
+    "correct": "A question to a group of workers is followed by a catalogue of their goods",
+    "options": [
+      "A question to a group of workers is followed by a catalogue of their goods",
+      "A narrative episode is followed by a moral proverb",
+      "A speaker's confession is answered by a chorus",
+      "A description is followed by a repeated refrain"
+    ],
+    "explain": "The question-and-answer design is the poem’s organising principle: each occupational group is addressed and its goods are named.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What does the archaic vocative “O ye” mean?",
+    "correct": "O you",
+    "options": [
+      "O you",
+      "O they",
+      "O we",
+      "O those"
+    ],
+    "explain": "“Ye” is an archaic plural form of “you.” The repeated vocative gives the speaker’s address a public, performative quality.",
+    "kind": "diction"
+  },
+  {
+    "prompt": "What is the function of the recurring direct questions?",
+    "correct": "They create a rhythmic sequence of exchanges with different tradespeople",
+    "options": [
+      "They create a rhythmic sequence of exchanges with different tradespeople",
+      "They turn the poem into a private monologue",
+      "They interrupt the poem’s setting with unrelated questions",
+      "They make the workers appear silent"
+    ],
+    "explain": "Each question shifts the reader’s attention to another group in the bazaar and gives the lyric a call-and-response movement.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What does the word “scabbards” refer to?",
+    "correct": "Covers or sheaths for swords",
+    "options": [
+      "Covers or sheaths for swords",
+      "Decorative handles for daggers",
+      "Belts worn by dancers",
+      "Small bells for animals"
+    ],
+    "explain": "A scabbard is a sheath that holds a sword. The goldsmiths’ list ranges from ornaments to objects associated with royal display.",
+    "kind": "vocabulary"
+  },
+  {
+    "prompt": "In the goldsmiths’ stanza, what does “girdles” mean?",
+    "correct": "Belts or ornamental bands worn around the waist",
+    "options": [
+      "Belts or ornamental bands worn around the waist",
+      "Necklaces worn around the throat",
+      "Covers for swords",
+      "Bells tied to birds’ feet"
+    ],
+    "explain": "Girdles are belts or bands worn around the waist. The poem places them among the goldsmiths’ crafted ornaments for dancers.",
+    "kind": "vocabulary"
+  },
+  {
+    "prompt": "What is the effect of the sequence of occupational groups?",
+    "correct": "It gives the marketplace a many-voiced social character",
+    "options": [
+      "It gives the marketplace a many-voiced social character",
+      "It presents the bazaar as owned by one merchant",
+      "It turns the poem into a single family history",
+      "It ranks the workers by wealth"
+    ],
+    "explain": "Merchants, vendors, maidens, peddlers, goldsmiths, fruitmen, musicians, magicians and flower-girls create a varied social soundscape.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "Why is the reference to “Cithar, sarangi and drum” significant?",
+    "correct": "It adds musical instruments to the bazaar’s catalogue of goods and performances",
+    "options": [
+      "It adds musical instruments to the bazaar’s catalogue of goods and performances",
+      "It identifies the instruments used by the goldsmiths",
+      "It changes the setting to a royal battlefield",
+      "It introduces a new speaker who rejects the market"
+    ],
+    "explain": "The musicians’ instruments widen the catalogue beyond objects for sale to the sounds and performances associated with the marketplace.",
+    "kind": "textual detail"
+  },
+  {
+    "prompt": "What is the effect of “Spells for aeons to come”?",
+    "correct": "It gives the magicians’ claims an extravagant reach across vast time",
+    "options": [
+      "It gives the magicians’ claims an extravagant reach across vast time",
+      "It states that the bazaar will close after one day",
+      "It records a precise historical prediction",
+      "It describes the age of the flower-girls"
+    ],
+    "explain": "“Aeons” suggests immense stretches of time. The phrase adds a playful or theatrical grandness to the magicians’ response.",
+    "kind": "diction"
+  },
+  {
+    "prompt": "What does the flower-girls’ catalogue include for a bridegroom?",
+    "correct": "Crowns for his brow and chaplets for his bed",
+    "options": [
+      "Crowns for his brow and chaplets for his bed",
+      "Scabbards and girdles",
+      "Turbans and brocade",
+      "Saffron and sandalwood"
+    ],
+    "explain": "The final stanza names crowns for the bridegroom and chaplets to garland his bed, linking flowers with wedding ritual.",
+    "kind": "textual detail"
+  },
+  {
+    "prompt": "What is the significance of “new-garnered” in the final stanza?",
+    "correct": "It suggests freshly gathered blossoms prepared for a ceremonial purpose",
+    "options": [
+      "It suggests freshly gathered blossoms prepared for a ceremonial purpose",
+      "It means the flowers have been stored for many years",
+      "It describes flowers made from metal",
+      "It refers to fruit harvested for the vendors"
+    ],
+    "explain": "The word presents the white blossoms as freshly gathered. Their use is associated with the sleep of the dead, not ordinary decoration alone.",
+    "kind": "diction"
+  },
+  {
+    "prompt": "How does the final stanza complicate the poem’s festive atmosphere?",
+    "correct": "It places bridal celebration beside funeral ritual",
+    "options": [
+      "It places bridal celebration beside funeral ritual",
+      "It replaces the bazaar with a battlefield",
+      "It introduces a comic argument among merchants",
+      "It ends with a celebration of royal victory"
+    ],
+    "explain": "The crowns and chaplets for a bridegroom are followed by white blossoms for the dead. The contrast brings mortality into the colourful market scene.",
+    "kind": "contrast"
+  },
+  {
+    "prompt": "Which statement best describes the poem’s treatment of commerce?",
+    "correct": "Trade is shown alongside craft, music and ceremonial custom",
+    "options": [
+      "Trade is shown alongside craft, music and ceremonial custom",
+      "Trade is presented only as a source of greed",
+      "The bazaar is described as a place without cultural life",
+      "All goods are shown as imported luxury objects"
+    ],
+    "explain": "The catalogue includes food, jewellery, musical instruments, spells and flowers for rituals. The bazaar is more than a site of buying and selling.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "Which bibliographical statement is correct?",
+    "correct": "The poem appears in Naidu’s 1912 collection The Bird of Time",
+    "options": [
+      "The poem appears in Naidu’s 1912 collection The Bird of Time",
+      "It first appeared in The Golden Threshold in 1905",
+      "It was first published in The Broken Wing in 1917",
+      "It was published in a posthumous collection in 1961"
+    ],
+    "explain": "The poem belongs to “Songs of My City” in The Bird of Time (1912), not The Golden Threshold (1905).",
+    "kind": "publication"
+  }
+];
 
 
 /* Legacy question extensions are applied after all base banks are initialised. */
