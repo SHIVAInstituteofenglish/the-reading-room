@@ -27,15 +27,55 @@ The test checks the 30 library cards against their slug-matched banks and valida
 
 ## Scholarly review progress
 
-Batches 1–3 reviewed the first 15 distinct poem banks (750 questions). Batch 4 reviewed four additional distinct works—“Dover Beach,” “Ulysses,” Sidney’s Sonnet XXXI, and “The Pulley”—plus a second/variant bank for “The Nymph’s Reply to the Shepherd,” which is already represented in the earlier batch. This brings the reviewed corpus to 19 distinct poems (950 distinct poem-specific questions), with the duplicate/variant 50-question bank also checked.
+Four batches have reviewed the first 20 distinct poem banks in the actual library display order: 1,000 of the 1,500 linked questions.
+
+- Batch 1: poems 1–5 (250 questions).
+- Batch 2: poems 6–10 (250 questions).
+- Batch 3: poems 11–15 (250 questions).
+- Batch 4: poems 16–20 (250 questions).
 
 Reports:
 - `POETRY-EDITORIAL-REVIEW-BATCH-1.md`
 - `POETRY-EDITORIAL-REVIEW-BATCH-2.md`
 - `POETRY-EDITORIAL-REVIEW-BATCH-3.md`
-- `POETRY-EDITORIAL-REVIEW-BATCH-4.md`
+- This master audit includes the Batch 4 report below.
 
-Batch 3 corrected three textual details in “To Autumn” and qualified the traditional attribution of “The Nymph’s Reply to the Shepherd.” Batch 4 corrected two “Dover Beach” questions, added formal prosody and structural items to Sidney’s Sonnet XXXI, corrected a textual-detail question in “The Pulley,” and repaired a malformed final question record. The current library inventory remains 30 displayed poem cards and 1,500 linked questions (50 per poem). Structural validation must remain separate from scholarly certification.
+### Batch 4 — poems 16–20
+
+16. Matthew Arnold, “Dover Beach”
+17. Alfred, Lord Tennyson, “Ulysses”
+18. Sir Philip Sidney, *Astrophil and Stella* XXXI, “With how sad steps, O Moon”
+19. George Herbert, “The Pulley”
+20. Henry Vaughan, “The World”
+
+Six entries were corrected in `poetry-prosody/poetry-curated-question-banks.js` (commit `0bba97277bd3b05c5cb74937d52eed86048c313e`):
+
+- **Ulysses Q19–20:** Removed an invented weaving scene and clarified that Tennyson mentions only an “aged wife”; Penelope is not named and no weaving is described in the poem.
+- **The World Q6:** Made the “darksome statesman” explanation reflect the poem's explicit catalogue of corrupt conduct, accusing witnesses, perjury and blood.
+- **The World Q8–9:** Removed the unsupported idea of a seductive personified World offering gifts or addressing suitors; questions now address “the world / And all her train” and the catalogue of worldly attachments.
+- **Astrophil and Stella XXXI Q38:** Replaced a repetitive, overly broad “pathetic fallacy” item with the specific allusion to Cupid as the “busy archer.”
+
+The remaining three banks were reviewed without a confirmed answer-key correction in this pass:
+
+- **Dover Beach:** The 1867 first-edition text supports the 37-line count and four irregular verse paragraphs (14, 6, 8 and 9 lines), the Sophocles allusion, the withdrawing Sea of Faith metaphor and the final darkling-plain image. The poem's composition draft predates its 1867 publication by many years. The appeal to mutual fidelity should not be made into a guaranteed solution to the larger crisis.
+- **The Pulley:** The 1633 *Temple* text has 20 lines in four quintains, each with an ABABA rhyme scheme. The glass of blessings, withheld rest and final weariness form the theological conceit. The poem's account of divine purpose can be discussed alongside the unsettling question of human freedom and dependence.
+- **Astrophil and Stella XXXI:** The 1591 text has the rhyme scheme ABBAABBA CDCD EE; the octave/sestet division and predominantly iambic-pentameter description are sound.
+
+### Batch 4 source register
+
+- University of Toronto, Representative Poetry Online, “Dover Beach”: https://rpo.library.utoronto.ca/content/dover-beach
+- University of Virginia, Literature in Context, “Dover Beach”: https://anthology.lib.virginia.edu/work/Arnold/arnold-dover-beach
+- George P. Landow, Victorian Web, “Ulysses”: https://victorianweb.org/authors/tennyson/ulysses.html
+- Victorian Web, “Ulysses” full text: https://victorianweb.org/authors/tennyson/ulyssestext.html
+- Jayne Thomas, “‘All experience is an arch’: Tennyson’s ‘Ulysses’ and the Revision of Wordsworth,” Oxford Academic (2019): https://academic.oup.com/edinburgh-scholarship-online/book/30976/chapter-abstract/263942850
+- University of Toronto, Representative Poetry Online, “Astrophel and Stella XXXI”: https://rpo.library.utoronto.ca/content/astrophel-and-stella-xxxi
+- Cambridge University Press, *Songs of Ourselves*, Sidney glossary and text: https://ebooks.papacambridge.com/directories/CAIE/CAIE-ebooks/upload/songs%20of%20ourselves%20volume%201%20sample.pdf
+- University of Toronto, Representative Poetry Online, “The Pulley”: https://rpo.library.utoronto.ca/content/pulley
+- University of Toronto, Representative Poetry Online, “The World”: https://rpo.library.utoronto.ca/content/world
+- Oxford Academic, Philip West, *Henry Vaughan’s Silex Scintillans: Scripture Uses* (2001): https://academic.oup.com/book/9763/chapter-abstract/156956641
+- White Rose eTheses, “Materiality and Devotion in the Poetry of George Herbert”: https://etheses.whiterose.ac.uk/27148/1/Cioni_thesis_final.pdf
+
+**Scope status after Batch 4:** 20 of 30 distinct poems reviewed; 1,000 of 1,500 questions examined. This remains an editorial review in progress, not a certification that every question is error-free or a verification of the live GitHub Pages deployment.
 
 ## Editorial review still required
 
