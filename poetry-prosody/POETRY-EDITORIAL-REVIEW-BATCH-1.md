@@ -1,7 +1,7 @@
 # Poetry Challenge Editorial Review — Batch 1
 
 Review date: 12 December 2026  
-Scope: the first five poem cards in display order and their linked 50-question banks.
+Scope: the first five poem cards in display order and their linked question banks.
 
 ## Poems reviewed
 
@@ -16,28 +16,28 @@ Scope: the first five poem cards in display order and their linked 50-question b
 ### 1. “I Wandered Lonely as a Cloud”
 
 - The Reading Room displays the familiar four-stanza text associated with Wordsworth’s 1815 revision.
-- The question bank’s references to the lakeside setting, daffodils, dancing waves, the inward eye, memory, and the restorative effect of recollection are supported by the displayed text.
+- The questions about the lakeside setting, daffodils, dancing waves, the inward eye, memory, and the restorative effect of recollection are supported by the displayed text.
 - Editorial safeguard: distinguish the 1807 first publication (three stanzas) from the expanded 1815 text (four stanzas). Any question about stanza count must name the version being tested.
-- The displayed text should retain its 1815-version label in the source note; do not silently combine the 1807 and 1815 versions.
+- Keep the 1815-version label in the source note; do not silently combine the 1807 and 1815 versions.
 
 ### 2. “My Heart Leaps Up”
 
 - The nine-line text is consistent with the commonly printed lyric.
-- The question bank’s treatment of the rainbow, continuity from childhood through adulthood to old age, the paradox “The Child is father of the Man,” and “natural piety” is supported by the poem.
+- The questions about the rainbow, continuity from childhood through adulthood to old age, the paradox “The Child is father of the Man,” and “natural piety” are supported by the poem.
 - Editorial safeguard: avoid treating “natural piety” as a simple synonym for nature-worship alone. The phrase also conveys reverential continuity and an enduring bond between human feeling and the natural world.
 
 ### 3. “Ozymandias”
 
 - The bank correctly identifies the framed narration, ruined statue, sculptor’s preserved representation, ironic inscription, and desert setting.
-- The question specifying the rhyme scheme ABABACDCEDEFEF is supported by standard analyses of the poem’s interwoven and deliberately non-standard sonnet pattern.
+- The rhyme-scheme answer ABABACDCEDEFEF is supported by standard analyses of the poem’s interwoven and deliberately non-standard sonnet pattern.
 - The poem is a fourteen-line sonnet, generally in iambic pentameter, but its rhyme pattern should not be described as a conventional Petrarchan or Shakespearean scheme.
 - No confirmed factual correction was required in this batch.
 
 ### 4. “The Tyger”
 
-- The bank correctly identifies the poem’s six quatrains, recurring paired rhymes, repeated rhetorical questions, forge imagery, and unresolved question about the creator who made both the Lamb and the tiger.
-- Its account of the tiger as a figure combining beauty, power and terror is a defensible interpretation, not a single exclusive answer.
-- Prosody should remain qualified: the poem has a strongly stressed, song-like measure with variations. Some editorial references describe it as “Long Hymnal Measure”; avoid presenting one simplified metrical label as uncontested.
+- The bank correctly identifies the six quatrains, recurring paired rhymes, repeated rhetorical questions, forge imagery, and unresolved question about the creator who made both the Lamb and the tiger.
+- The tiger as a figure combining beauty, power and terror is a defensible interpretation, not a single exclusive answer.
+- Prosody should remain qualified: the poem has a strongly stressed, song-like measure with variations. Representative Poetry Online describes its form as “Long Hymnal Measure”; avoid presenting one simplified metrical label as uncontested.
 
 ### 5. “The Flea”
 
@@ -56,7 +56,8 @@ No question-bank wording was changed in this batch. The comparison did not estab
 - University of Toronto, Representative Poetry Online, “The Tyger”: text, publication year, rhyme and form. https://rpo.library.utoronto.ca/content/tyger
 - University of Toronto, Representative Poetry Online, “The Flea”: Gardner-edition text, nine-line stanzas and rhyme. https://rpo.library.utoronto.ca/content/flea
 - University of Virginia, Literature in Context, “The Flea”: transcription based on the 1633 edition and editorial statement. https://anthology.lib.virginia.edu/work/Donne/donne-flea
-- University of California? Do not use as an authority for Ozymandias rhyme. For this batch, the rhyme pattern was cross-checked against the scholarly and teaching references linked in the review notes: https://www.sparknotes.com/poetry/shelley/section2/ and https://www.litcharts.com/poetry/percy-bysshe-shelley/ozymandias
+- SparkNotes, Shelley’s “Ozymandias,” including its interwoven rhyme scheme: https://www.sparknotes.com/poetry/shelley/section2/
+- LitCharts, “Ozymandias,” including the fourteen-line sonnet form, meter and rhyme pattern: https://www.litcharts.com/poetry/percy-bysshe-shelley/ozymandias
 
 ## Editorial status
 
