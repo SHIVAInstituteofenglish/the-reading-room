@@ -27,7 +27,7 @@ a{color:#205d87}.foot{font: .85rem Arial,sans-serif;color:var(--muted);margin:25
 <header><div class="wrap"><div class="small" style="color:#d5dfE8">SHIVA INSTITUTE OF ENGLISH · READING ROOM</div><h1>Poetry Close-Reading Challenge Centre</h1><p>Twenty-five poem-specific UGC NET English practice tests. Each challenge contains 50 questions and a 30-minute timer, combining textual extracts, interpretation, literary form, poetic technique and context.</p></div></header>
 <main>
 <section class="panel" id="chooser">
-<h2>Choose your poem</h2><p class="small">Every poem has its own 50-question challenge. Questions are generated from the poem text, its catalogue metadata and the close-reading notes in the Poetry Text Library.</p>
+<h2>Choose your poem</h2><p class="small">Each poem has a 50-question challenge. Individually authored banks are being added in reviewed batches; poems not yet upgraded continue to use the clearly provisional generated practice set.</p>
 <label for="poemSelect">Poem / challenge</label><select id="poemSelect"><option>Loading the 25 poem texts…</option></select>
 <div class="stats"><span class="stat">50 questions</span><span class="stat">30 minutes</span><span class="stat">+1 per correct answer</span><span class="stat">No negative marking</span></div>
 <div class="actions"><button id="startBtn" disabled>Start 30-minute challenge</button><a class="secondary" style="display:inline-block;text-decoration:none;padding:12px;border-radius:9px" href="poetry-text-library.html">Return to Poetry Text Library</a></div>
@@ -42,6 +42,7 @@ a{color:#205d87}.foot{font: .85rem Arial,sans-serif;color:var(--muted);margin:25
 <section class="panel" id="result" hidden><h2>Challenge result</h2><div class="score" id="score"></div><p id="resultSummary"></p><div id="review"></div><div class="actions"><button id="retryBtn">Retake this challenge</button><button class="secondary" id="chooseBtn">Choose another poem</button></div></section>
 <p class="foot">Study note: the close-reading questions are based on the text and study anchors shown in the Poetry Text Library. Always consult the linked source edition for textual variants and lineation.</p>
 </main>
+<script src="poetry-curated-question-banks.js"></script>
 <script>
 (function(){
 "use strict";
@@ -161,15 +162,15 @@ function load(){
   var select=$("poemSelect");select.innerHTML="";
   poems.forEach(function(p){var o=document.createElement("option");o.value=p.slug;o.textContent=p.title+" — "+p.author;select.appendChild(o);});
   $("startBtn").disabled=poems.length!==25;
-  $("loadStatus").textContent=poems.length+" poem entries loaded. Each has a 50-question challenge.";
+  $("loadStatus").textContent=poems.length+" poems loaded. "+(window.CURATED_POETRY_BANKS?Object.keys(window.CURATED_POETRY_BANKS).length:0)+" individually authored bank(s) available; other poems use provisional generated sets.";
   var requested=new URLSearchParams(location.search).get("poem");if(requested&&poems.some(function(p){return p.slug===requested;}))select.value=requested;
  }).catch(function(e){$("loadStatus").textContent=e.message+" Open the Poetry Text Library and try again.";});
 }
 function start(){
  current=poems.find(function(p){return p.slug===$("poemSelect").value;});if(!current)return;
- questions=buildQuestions(current,poems);answers={};remaining=1800;submitted=false;
+ var curated=window.CURATED_POETRY_BANKS&&window.CURATED_POETRY_BANKS[current.slug];questions=curated?curated.map(function(q){return {prompt:q.prompt,correct:q.correct,options:q.options.slice(),explain:q.explain,kind:q.kind};}):buildQuestions(current,poems);answers={};remaining=1800;submitted=false;
  $("chooser").hidden=true;$("result").hidden=true;$("testArea").hidden=false;
- $("testTitle").textContent=current.title;$("testPoet").textContent=current.author+" · "+current.period+" · "+current.form;
+ $("testTitle").textContent=current.title;$("testPoet").textContent=current.author+" · "+current.period+" · "+current.form+(curated?" · INDIVIDUALLY AUTHORED BANK":" · PROVISIONAL GENERATED BANK");
  renderQuestions();updateProgress();updateTimer();if(tickHandle)clearInterval(tickHandle);tickHandle=setInterval(function(){remaining--;updateTimer();if(remaining<=0)submit(true);},1000);
  window.scrollTo({top:0,behavior:"smooth"});
 }
