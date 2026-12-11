@@ -62,6 +62,10 @@ Corrections committed:
 
 No confirmed answer-key correction was required.
 
+## Scope qualification
+
+The five banks were checked for their 50-item structure and reviewed for the listed textual, interpretive, historical and prosodic claims. The specific corrections above are confirmed against the cited poem texts. This report is not a claim that every sentence of every explanation in all 250 items has undergone a separate line-by-line scholarly proof; that deeper item-level pass remains part of the continuing audit.
+
 ## Commit record
 
 - To Autumn textual-detail corrections: `6b336010a5f632a3536417bf969c877cc1239bd6`
