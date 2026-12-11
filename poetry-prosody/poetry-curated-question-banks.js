@@ -471,3 +471,7 @@ window.CURATED_POETRY_BANKS["london"] = [
 {prompt:"In “London”, which full line includes the opening words “But most thro’ midnight”?",correct:"But most thro’ midnight streets I hear",options:["But most thro’ midnight streets I hear","Save that from yonder ivy-mantled tower","And all that beauty, all that wealth e’er gave,","To serve therewith my Maker, and present"],explain:"The line containing “thro’ midnight streets I” belongs to the poem. Its placement and language should be interpreted in relation to the stanza’s argument, imagery and tone.",kind:"extract"},
 {prompt:"Which option correctly identifies the complete line containing “youthful Harlots curse” in “London”?",correct:"How the youthful Harlots curse",options:["How the youthful Harlots curse","Either man’s work or his own gifts. Who best","Of such, as wandering near her secret bower,","The paths of glory lead but to the grave."],explain:"The line containing “the youthful Harlots curse” belongs to the poem. Its placement and language should be interpreted in relation to the stanza’s argument, imagery and tone.",kind:"extract"}
 ];
+
+/* Keep the historic 50-question limit and map the displayed Palanquin title to its curated bank. */
+window.CURATED_POETRY_BANKS["i-wandered-lonely-as-a-cloud"] = window.CURATED_POETRY_BANKS["i-wandered-lonely-as-a-cloud"].slice(0, 50);
+window.CURATED_POETRY_BANKS["the-palanquin-bearers"] = window.CURATED_POETRY_BANKS["palanquin-bearers"];
