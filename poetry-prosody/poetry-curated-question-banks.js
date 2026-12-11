@@ -258,3 +258,16 @@ window.CURATED_POETRY_BANKS["the-flea"] = curatedRows([
 ["Which is the best description of the poem’s ending?","A clever but ethically questionable conclusion based on the flea’s harmless death","A tragic lament for the lost insect","A sincere confession of defeat","A moral sermon against desire","The speaker turns the flea’s death into a final, manipulative argument for consent.","ending"],
 ["What is the most defensible overall interpretation?","The poem dramatizes a witty seduction attempt and exposes its rhetorical manipulation","The poem celebrates the flea as a sacred deity","The poem offers a biological account of parasites","The poem condemns all forms of physical intimacy","The poem’s conceit, mock-sacred language and shifting logic stage a persuasive erotic performance.","summary"]
 ]);
+
+
+window.CURATED_POETRY_BANKS["ozymandias"].push.apply(window.CURATED_POETRY_BANKS["ozymandias"],curatedRows([
+["Which effect is created by placing the inscription after the description of the broken statue?","The reader encounters the boast in a setting that already undermines it","The reader is led to believe the empire still flourishes","The inscription becomes a separate speaker’s poem","The statue is restored before its words are read","The placement makes the boast immediately vulnerable to the evidence of ruin already described.","structure"],
+["What does the traveller’s phrase “two vast and trunkless legs” emphasise?","The fragmentary survival of a once monumental figure","The complete preservation of the king’s body","The statue’s delicate and miniature scale","The presence of two living guards","The image gives the ruin a colossal scale while stressing its incompleteness.","image"]
+]));
+window.CURATED_POETRY_BANKS["the-tyger"].push.apply(window.CURATED_POETRY_BANKS["the-tyger"],curatedRows([
+["Which question about the creator recurs through the poem?","What kind of being could conceive and fashion such a creature?","Which king ordered the tiger to be captured?","Where does the tiger sleep in winter?","Who taught the tiger to hunt?","The poem repeatedly asks about the identity, power and audacity of the tiger’s maker.","rhetoric"]
+]));
+window.CURATED_POETRY_BANKS["the-flea"].push.apply(window.CURATED_POETRY_BANKS["the-flea"],curatedRows([
+["What is the principal source of comic disproportion in the poem?","A tiny insect is assigned the significance of marriage, religion and honour","A king is compared to a flea","A battle is described in domestic language","A serious sermon ends in a tragedy","The flea’s trivial physical act is inflated into grand claims about union and sacrilege.","wit"],
+["Which statement best describes the woman’s agency?","Her decisive action punctures the speaker’s verbal control","She remains physically passive throughout","She accepts the speaker’s logic without resistance","She narrates the speaker’s motives","By killing the flea she disrupts the speaker’s argument and forces him to improvise.","character"]
+]));
