@@ -88,3 +88,23 @@ The five banks were checked for their 50-item structure and reviewed for the lis
 ## Editorial status
 
 Batch 3 reviewed and corrections committed. The findings distinguish demonstrable textual errors from historical qualifications and interpretive questions. They do not claim that all critical readings are exclusive or uncontested.
+
+
+## Supplemental verification and further corrections — 12 December 2026
+
+A further question-by-question pass across all five banks identified six additional edits, now verified in the current question-bank file (commit `82d62ce3ed825a3382123c43b5015a101a37e99d`):
+
+- **Marlowe Q14:** Corrected the belt ornament answer to “Coral clasps and amber studs”; the poem does not mention a buckle.
+- **Marlowe Q33:** Made the six-stanza `England’s Helicon` (1600) version explicit. The four-stanza 1599 `The Passionate Pilgrim` printing and the six-stanza 1600 text must not be conflated.
+- **Donne Q12:** Removed the inaccurate “lowly agents” characterization of fate, chance, kings and desperate men; the argument is that Death is subordinate.
+- **Donne Q13:** Clarified that poison, war and sickness are circumstances or means through which death occurs, undermining Death’s apparent autonomy.
+- **Keats Q12:** Corrected the interpretation of Autumn’s hair as personification, not a comparison with a reaper’s hair.
+- **Keats Q38:** Replaced a blended quotation with the exact line, “And still more, later flowers for the bees.”
+
+The Folger Shakespeare Library’s Catalogue of English Literary Manuscripts and the University of Toronto’s Representative Poetry Online confirm the Marlowe/Ralegh textual history: Marlowe’s lyric appeared in a four-stanza form in 1599 and a six-stanza form in 1600; one stanza of Ralegh’s reply appeared in 1599 and the complete reply in 1600, initially anonymously. The explicit Ralegh attribution is recorded in 1653. The Toronto Donne edition confirms the 1633 printed text, the Italian-sonnet-variant classification and the rhyme sequence `ABBAABBA CDDCEE`.
+
+### Final scope and qualification
+
+Across this batch, all 250 linked questions have been examined; the original review and this supplemental pass together record corrections to the Raleigh attribution note, three earlier Keats textual details, and the six additional entries listed above. The Shelley bank’s formal account remains sound in this pass. The banks are complete at 50 questions each, but a substantial number of items still test basic recall or paraphrase. They should not yet be described as uniformly advanced UGC NET-level questions. A separate difficulty-and-distractor pass should replace repetitive low-order items with closer analysis of language, syntax, argument, prosody, textual history and plausible critical alternatives.
+
+**Verified current status:** 15 of 30 poems reviewed; 750 of 1,500 linked questions examined across three batches. This is not a certification that the entire 1,500-question collection is error-free, and GitHub file commits do not by themselves verify the live Pages deployment.
