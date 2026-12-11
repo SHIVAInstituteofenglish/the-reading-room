@@ -27,12 +27,15 @@ The test checks the 30 library cards against their slug-matched banks and valida
 
 ## Scholarly review progress
 
-The first three editorial batches have now reviewed poems 1–15 and their linked banks: 750 poem-specific questions. See:
+Batches 1–3 reviewed the first 15 distinct poem banks (750 questions). Batch 4 reviewed four additional distinct works—“Dover Beach,” “Ulysses,” Sidney’s Sonnet XXXI, and “The Pulley”—plus a second/variant bank for “The Nymph’s Reply to the Shepherd,” which is already represented in the earlier batch. This brings the reviewed corpus to 19 distinct poems (950 distinct poem-specific questions), with the duplicate/variant 50-question bank also checked.
+
+Reports:
 - `POETRY-EDITORIAL-REVIEW-BATCH-1.md`
 - `POETRY-EDITORIAL-REVIEW-BATCH-2.md`
 - `POETRY-EDITORIAL-REVIEW-BATCH-3.md`
+- `POETRY-EDITORIAL-REVIEW-BATCH-4.md`
 
-Batch 3 committed three textual-detail corrections in “To Autumn” and qualified the traditional attribution of “The Nymph’s Reply to the Shepherd.” The current repository inventory contains 30 displayed poem cards and 1,500 linked questions (50 per poem), not 25 cards/1,250 questions. Continue the editorial pass through poems 16–30; structural validation must remain separate from scholarly certification.
+Batch 3 corrected three textual details in “To Autumn” and qualified the traditional attribution of “The Nymph’s Reply to the Shepherd.” Batch 4 corrected two “Dover Beach” questions, added formal prosody and structural items to Sidney’s Sonnet XXXI, corrected a textual-detail question in “The Pulley,” and repaired a malformed final question record. The current library inventory remains 30 displayed poem cards and 1,500 linked questions (50 per poem). Structural validation must remain separate from scholarly certification.
 
 ## Editorial review still required
 
