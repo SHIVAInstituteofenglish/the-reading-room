@@ -25,6 +25,15 @@ node tests/poetry-question-bank-audit.js
 
 The test checks the 30 library cards against their slug-matched banks and validates the 50-question count, prompt, answer, four unique options, answer-key membership, explanation, and duplicate prompts.
 
+## Scholarly review progress
+
+The first three editorial batches have now reviewed poems 1–15 and their linked banks: 750 poem-specific questions. See:
+- `POETRY-EDITORIAL-REVIEW-BATCH-1.md`
+- `POETRY-EDITORIAL-REVIEW-BATCH-2.md`
+- `POETRY-EDITORIAL-REVIEW-BATCH-3.md`
+
+Batch 3 committed three textual-detail corrections in “To Autumn” and qualified the traditional attribution of “The Nymph’s Reply to the Shepherd.” The current repository inventory contains 30 displayed poem cards and 1,500 linked questions (50 per poem), not 25 cards/1,250 questions. Continue the editorial pass through poems 16–30; structural validation must remain separate from scholarly certification.
+
 ## Editorial review still required
 
 Structural correctness is not proof of scholarly accuracy. The automated test deliberately does not claim to verify:
