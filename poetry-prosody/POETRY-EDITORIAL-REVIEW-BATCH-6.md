@@ -69,7 +69,7 @@ Both were repaired in commit `2175b1660ec0c532feb6674f27ac5f286af0c8cb`. A fresh
 
 A GitHub Actions workflow was added at `.github/workflows/poetry-question-bank-audit.yml` to run the repository’s actual Node regression script on pushes and pull requests to `main`, and on manual dispatch. The workflow run status should be checked after the final report and audit commits.
 
-**Execution distinction:** The complete test logic was run against the live fetched source in the available JavaScript runtime. A local shell execution of `node tests/poetry-question-bank-audit.js` was not possible in this session because a repository checkout could not be cloned from GitHub. The new Actions workflow is intended to provide that native Node execution in GitHub.
+**Execution distinction:** The complete test logic was first run against the live fetched source in the available JavaScript runtime. The new GitHub Actions workflow then executed the repository’s exact Node command, `node tests/poetry-question-bank-audit.js`, successfully: run 48857635329 completed with conclusion `success` on commit `bdfe96ae6728f43e59df772ec6f8ed5ccb93562c`. The workflow run is available at https://github.com/SHIVAInstituteofenglish/the-reading-room/actions/runs/48857635329.
 
 ## Commit record
 
