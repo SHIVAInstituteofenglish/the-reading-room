@@ -172,3 +172,28 @@ window.CURATED_POETRY_BANKS["the-flea"].push.apply(window.CURATED_POETRY_BANKS["
 window.CURATED_POETRY_BANKS["ozymandias"].length = 50;
 window.CURATED_POETRY_BANKS["the-tyger"].length = 50;
 window.CURATED_POETRY_BANKS["the-flea"].length = 50;
+
+/* Clarify recurring generic stems so each prompt is poem-specific. */
+(function(q){if(q){q.prompt="Who speaks in The Nymph's Reply to the Shepherd?";}})(window.CURATED_POETRY_BANKS["the-nymph-s-reply-to-the-shepherd"].find(q=>q.prompt==="Who is the speaker?"));
+(function(q){if(q){q.prompt="How is the argument of To His Coy Mistress organised?";}})(window.CURATED_POETRY_BANKS["to-his-coy-mistress"].find(q=>q.prompt==="Which structure best describes the poem?"));
+(function(q){if(q){q.prompt="What tone emerges from the ruined monument and its inscription in Ozymandias?";}})(window.CURATED_POETRY_BANKS["ozymandias"].find(q=>q.prompt==="What is the poem’s dominant tone?"));
+(function(q){if(q){q.prompt="Which tonal mixture characterises Donne's persuasive flea-speaker?";}})(window.CURATED_POETRY_BANKS["the-flea"].find(q=>q.prompt==="What is the poem’s dominant tone?"));
+(function(q){if(q){q.prompt="Which claim about the creator does The Tyger leave unresolved?";}})(window.CURATED_POETRY_BANKS["the-tyger"].find(q=>q.prompt==="Which statement is not supported by the poem?"));
+(function(q){if(q){q.prompt="What sustains Ulysses' aspiration despite age and limitation?";}})(window.CURATED_POETRY_BANKS["ulysses"].find(q=>q.prompt==="Which theme is most central to the poem?"));
+(function(q){if(q){q.prompt="Which sonnet form frames the cityscape in Composed upon Westminster Bridge?";}})(window.CURATED_POETRY_BANKS["composed-upon-westminster-bridge-september-3-1802"].find(q=>q.prompt==="Which description best fits the poem’s genre?"));
+(function(q){if(q){q.prompt="How does Shelley frame Ode to the West Wind as a poem?";}})(window.CURATED_POETRY_BANKS["ode-to-the-west-wind"].find(q=>q.prompt==="Which description best fits the poem’s genre?"));
+(function(q){if(q){q.prompt="How does Vaughan's The World use an extended conceit?";}})(window.CURATED_POETRY_BANKS["the-world"].find(q=>q.prompt==="What is a metaphysical conceit?"));
+(function(q){if(q){q.prompt="What metre predominates in Marlowe's pastoral invitation?";}})(window.CURATED_POETRY_BANKS["the-passionate-shepherd-to-his-love"].find(q=>q.prompt==="Which metre is commonly associated with the poem?"));
+(function(q){if(q){q.prompt="Which power relation governs Browning's dramatic monologue?";}})(window.CURATED_POETRY_BANKS["my-last-duchess"].find(q=>q.prompt==="Which theme is most central?"));
+(function(q){if(q){q.prompt="What ideal of love does Marlowe's shepherd construct?";}})(window.CURATED_POETRY_BANKS["the-passionate-shepherd-to-his-love"].find(q=>q.prompt==="Which theme is most central?"));
+(function(q){if(q){q.prompt="How many lines form Donne's Death, be not proud?";}})(window.CURATED_POETRY_BANKS["death-be-not-proud"].find(q=>q.prompt==="How many lines does the poem contain?"));
+(function(q){if(q){q.prompt="What rhyme scheme governs the octave of Rossetti's Remember?";}})(window.CURATED_POETRY_BANKS["remember"].find(q=>q.prompt==="What is the rhyme scheme of the octave?"));
+(function(q){if(q){q.prompt="How does the speaker address the future mourner in Remember?";}})(window.CURATED_POETRY_BANKS["remember"].find(q=>q.prompt==="What is the role of the beloved in the poem?"));
+(function(q){if(q){q.prompt="What tone links the speaker's childhood response to the rainbow with adult devotion?";}})(window.CURATED_POETRY_BANKS["my-heart-leaps-up"].find(q=>q.prompt==="What is the poem’s dominant tone?"));
+(function(q){if(q){q.prompt="What lyric mode does Blake use to frame the questions in The Tyger?";}})(window.CURATED_POETRY_BANKS["the-tyger"].find(q=>q.prompt==="Which description best fits the poem’s genre?"));
+(function(q){if(q){q.prompt="How many lines make up Wordsworth's Westminster Bridge sonnet?";}})(window.CURATED_POETRY_BANKS["composed-upon-westminster-bridge-september-3-1802"].find(q=>q.prompt==="How many lines does the poem contain?"));
+(function(q){if(q){q.prompt="How many lines make up each stanza of Marlowe's invitation?";}})(window.CURATED_POETRY_BANKS["the-passionate-shepherd-to-his-love"].find(q=>q.prompt==="How many lines are in each stanza?"));
+(function(q){if(q){q.prompt="How many lines form each of Keats's three stanzas in To Autumn?";}})(window.CURATED_POETRY_BANKS["to-autumn"].find(q=>q.prompt==="How many lines are in each stanza?"));
+(function(q){if(q){q.prompt="Which rhetorical gesture opens Donne's attack on Death?";}})(window.CURATED_POETRY_BANKS["death-be-not-proud"].find(q=>q.prompt==="How does the poem begin?"));
+(function(q){if(q){q.prompt="Which apostrophic invocation opens Shelley's Ode to the West Wind?";}})(window.CURATED_POETRY_BANKS["ode-to-the-west-wind"].find(q=>q.prompt==="How does the poem begin?"));
+(function(q){if(q){q.options=["The pulley conceit makes restless longing an instrument of divine attraction rather than merely a failure.","Human longing may become the means through which grace draws the soul","Longing always proves divine rejection","Grace eliminates every human desire"];q.explain="Herbert presents restlessness as a divine means of drawing the soul towards God; the pulley metaphor turns an apparent limitation into spiritual attraction.";q.kind="interpretation";}})(window.CURATED_POETRY_BANKS["the-pulley"].find(q=>q.prompt==="What does the poem suggest about the relation between longing and grace?"));
