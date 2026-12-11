@@ -14,20 +14,20 @@ label{font:600 .9rem Arial,sans-serif;display:block;margin-bottom:8px}select,but
 button{cursor:pointer;background:#193b56;color:white;border:0}button:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#eef2f5;color:var(--ink);border:1px solid var(--line)}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.stat{background:#f0f3f5;border-radius:9px;padding:8px 12px;font:600 .9rem Arial,sans-serif}
 #testArea[hidden],#result[hidden]{display:none}.testhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.timer{font:700 1.25rem Arial,sans-serif;color:var(--blue);font-variant-numeric:tabular-nums}.progress{height:8px;background:#e8ecef;border-radius:20px;overflow:hidden;margin:12px 0}.progress>div{height:100%;width:0;background:var(--gold);transition:width .2s}
-.question{border:1px solid var(--line);border-radius:12px;padding:17px;margin:14px 0;background:#fff}.qno{font:700 .75rem Arial,sans-serif;letter-spacing:.1em;color:var(--gold)}.qtext{font-weight:700;margin:8px 0 13px;font-size:1.06rem}
+.question{border:1px solid var(--line);border-radius:12px;padding:17px;margin:14px 0;background:#fff;scroll-margin-top:18px}.question-nav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:12px 0 18px}.qnav{padding:8px 0;background:#f4f6f8;color:var(--ink);border:1px solid var(--line);font-size:.82rem}.qnav.answered{background:#e1f5e8;border:1px solid #16834b;color:#105d35}.qnav:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.qno{font:700 .75rem Arial,sans-serif;letter-spacing:.1em;color:var(--gold)}.qtext{font-weight:700;margin:8px 0 13px;font-size:1.06rem}
 .option{display:block;width:100%;text-align:left;margin:8px 0;background:#f7f8f9;color:var(--ink);border:1px solid #e0e5e8;font-weight:500;line-height:1.4}.option:hover{background:#edf2f6}.option.correct{background:#e1f5e8;border:2px solid #16834b;color:#105d35;animation:blinkGreen .75s ease 2}.option.wrong{background:#fde7e9;border:2px solid #c12b3a;color:#8d1825;animation:blinkRed .75s ease 2}
 @keyframes blinkGreen{50%{background:#a9e7bd}}@keyframes blinkRed{50%{background:#f4aab2}}
 .feedback{margin-top:12px;padding:11px;border-radius:8px;background:#f2f5f7;font-size:.95rem}.feedback strong{display:block;margin-bottom:4px}.explanation{color:#33414d}.question.answered .option{cursor:default}
 .small{font: .88rem/1.5 Arial,sans-serif;color:var(--muted)}.score{font:700 2rem Arial,sans-serif}.result-row{border-bottom:1px solid var(--line);padding:12px 0}.result-row:last-child{border:0}
 a{color:#205d87}.foot{font: .85rem Arial,sans-serif;color:var(--muted);margin:25px 0}
-@media(max-width:600px){.panel{padding:15px}.testhead{align-items:flex-start}.question{padding:13px}}
+@media(max-width:600px){.panel{padding:15px}.testhead{align-items:flex-start}.question{padding:13px}.question-nav{grid-template-columns:repeat(5,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><div class="small" style="color:#d5dfE8">SHIVA INSTITUTE OF ENGLISH · READING ROOM</div><h1>Poetry Close-Reading Challenge Centre</h1><p>Twenty-five poem-specific UGC NET English practice tests. Each challenge contains 50 questions and a 30-minute timer, combining textual extracts, interpretation, literary form, poetic technique and context.</p></div></header>
 <main>
 <section class="panel" id="chooser">
-<h2>Choose your poem</h2><p class="small">Each poem has a 50-question challenge. Individually authored banks are being added in reviewed batches; poems not yet upgraded continue to use the clearly provisional generated practice set.</p>
+<h2>Choose your poem</h2><p class="small">All 25 poems now have individually authored 50-question banks, with poem-specific extracts, interpretation, form, technique and context.</p>
 <label for="poemSelect">Poem / challenge</label><select id="poemSelect"><option>Loading the 25 poem texts…</option></select>
 <div class="stats"><span class="stat">50 questions</span><span class="stat">30 minutes</span><span class="stat">+1 per correct answer</span><span class="stat">No negative marking</span></div>
 <div class="actions"><button id="startBtn" disabled>Start 30-minute challenge</button><a class="secondary" style="display:inline-block;text-decoration:none;padding:12px;border-radius:9px" href="poetry-text-library.html">Return to Poetry Text Library</a></div>
@@ -36,6 +36,7 @@ a{color:#205d87}.foot{font: .85rem Arial,sans-serif;color:var(--muted);margin:25
 <section class="panel" id="testArea" hidden>
 <div class="testhead"><div><div class="small" id="testPoet"></div><h2 id="testTitle"></h2></div><div class="timer" id="timer" aria-live="off">30:00</div></div>
 <div class="progress"><div id="progressBar"></div></div><div class="small" id="progressText">0 of 50 answered</div>
+<nav id="questionNav" class="question-nav" aria-label="Jump to a question"></nav>
 <div id="questions"></div>
 <div class="actions"><button id="submitBtn">Submit challenge</button><button class="secondary" id="backBtn">Choose another poem</button></div>
 </section>
@@ -175,8 +176,9 @@ function start(){
  window.scrollTo({top:0,behavior:"smooth"});
 }
 function renderQuestions(){
- var root=$("questions");root.innerHTML="";
+ var root=$("questions");root.innerHTML="";var nav=$("questionNav");nav.innerHTML="";
  questions.forEach(function(q,i){
+  var jump=document.createElement("button");jump.type="button";jump.className="qnav";jump.textContent=String(i+1);jump.setAttribute("aria-label","Go to question "+(i+1));jump.addEventListener("click",function(){document.getElementById("question-"+i).scrollIntoView({behavior:"smooth",block:"start"});});nav.appendChild(jump);
   var card=document.createElement("article");card.className="question";card.id="question-"+i;
   var no=document.createElement("div");no.className="qno";no.textContent="QUESTION "+String(i+1).padStart(2,"0")+" · "+q.kind.toUpperCase();
   var prompt=document.createElement("div");prompt.className="qtext";prompt.textContent=q.prompt;card.append(no,prompt);
@@ -190,10 +192,10 @@ function choose(i,j){
  buttons.forEach(function(b,k){if(k===correct)b.classList.add("correct");if(k===j&&j!==correct)b.classList.add("wrong");b.disabled=true;});
  var fb=$("feedback-"+i);fb.hidden=false;
  var right=j===correct;fb.innerHTML="<strong>"+(right?"Correct. +1 mark.":"Not quite. The correct answer is "+String.fromCharCode(65+correct)+".")+"</strong><span class='explanation'></span>";
- fb.querySelector(".explanation").textContent=q.explain+" The other choices are distractors drawn from the other poems in this collection; compare their authorship, form, themes or wording before ruling them out.";
+ fb.querySelector(".explanation").textContent=q.explain+" Compare the other options carefully: check their wording, context, form and relevance to this poem before ruling them out.";
  card.classList.add("answered");updateProgress();
 }
-function updateProgress(){var n=Object.keys(answers).length;$("progressText").textContent=n+" of 50 answered";$("progressBar").style.width=(n/50*100)+"%";}
+function updateProgress(){var n=Object.keys(answers).length;$("progressText").textContent=n+" of 50 answered";$("progressBar").style.width=(n/50*100)+"%";$("questionNav").querySelectorAll(".qnav").forEach(function(b,i){var done=answers[i]!==undefined;b.classList.toggle("answered",done);b.setAttribute("aria-pressed",done?"true":"false");});}
 function updateTimer(){var m=Math.floor(remaining/60),s=remaining%60;$("timer").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");}
 function submit(auto){
  if(submitted)return;submitted=true;if(tickHandle)clearInterval(tickHandle);
