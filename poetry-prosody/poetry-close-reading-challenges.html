@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poetry Close-Reading Challenge Centre | SHIVA Reading Room</title>
+<meta name="description" content="Twenty-five poem-specific UGC NET English close-reading challenges. Fifty questions per poem, thirty-minute timer, extracts, explanations and scoring.">
+<style>
+:root{--ink:#202a35;--muted:#65717e;--line:#dfe4e8;--paper:#fbfaf7;--gold:#9b743e;--green:#167a45;--red:#b42332;--blue:#244c70}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,serif}
+header{background:#172b3d;color:#fff;padding:30px 18px}header .wrap,main{max-width:1000px;margin:auto}header p{color:#e1e8ef;max-width:760px}
+h1,h2,h3{font-family:Arial,sans-serif;line-height:1.2}h1{font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 10px}h2{font-size:1.35rem}
+main{padding:22px 16px 60px}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0;box-shadow:0 5px 20px #172b3d0a}
+label{font:600 .9rem Arial,sans-serif;display:block;margin-bottom:8px}select,button{font:600 1rem Arial,sans-serif;border-radius:9px;padding:12px;border:1px solid var(--line)}select{width:100%;background:white;color:var(--ink)}
+button{cursor:pointer;background:#193b56;color:white;border:0}button:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#eef2f5;color:var(--ink);border:1px solid var(--line)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.stat{background:#f0f3f5;border-radius:9px;padding:8px 12px;font:600 .9rem Arial,sans-serif}
+#testArea[hidden],#result[hidden]{display:none}.testhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.timer{font:700 1.25rem Arial,sans-serif;color:var(--blue);font-variant-numeric:tabular-nums}.progress{height:8px;background:#e8ecef;border-radius:20px;overflow:hidden;margin:12px 0}.progress>div{height:100%;width:0;background:var(--gold);transition:width .2s}
+.question{border:1px solid var(--line);border-radius:12px;padding:17px;margin:14px 0;background:#fff}.qno{font:700 .75rem Arial,sans-serif;letter-spacing:.1em;color:var(--gold)}.qtext{font-weight:700;margin:8px 0 13px;font-size:1.06rem}
+.option{display:block;width:100%;text-align:left;margin:8px 0;background:#f7f8f9;color:var(--ink);border:1px solid #e0e5e8;font-weight:500;line-height:1.4}.option:hover{background:#edf2f6}.option.correct{background:#e1f5e8;border:2px solid #16834b;color:#105d35;animation:blinkGreen .75s ease 2}.option.wrong{background:#fde7e9;border:2px solid #c12b3a;color:#8d1825;animation:blinkRed .75s ease 2}
+@keyframes blinkGreen{50%{background:#a9e7bd}}@keyframes blinkRed{50%{background:#f4aab2}}
+.feedback{margin-top:12px;padding:11px;border-radius:8px;background:#f2f5f7;font-size:.95rem}.feedback strong{display:block;margin-bottom:4px}.explanation{color:#33414d}.question.answered .option{cursor:default}
+.small{font: .88rem/1.5 Arial,sans-serif;color:var(--muted)}.score{font:700 2rem Arial,sans-serif}.result-row{border-bottom:1px solid var(--line);padding:12px 0}.result-row:last-child{border:0}
+a{color:#205d87}.foot{font: .85rem Arial,sans-serif;color:var(--muted);margin:25px 0}
+@media(max-width:600px){.panel{padding:15px}.testhead{align-items:flex-start}.question{padding:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="small" style="color:#d5dfE8">SHIVA INSTITUTE OF ENGLISH · READING ROOM</div><h1>Poetry Close-Reading Challenge Centre</h1><p>Twenty-five poem-specific UGC NET English practice tests. Each challenge contains 50 questions and a 30-minute timer, combining textual extracts, interpretation, literary form, poetic technique and context.</p></div></header>
+<main>
+<section class="panel" id="chooser">
+<h2>Choose your poem</h2><p class="small">Every poem has its own 50-question challenge. Questions are generated from the poem text, its catalogue metadata and the close-reading notes in the Poetry Text Library.</p>
+<label for="poemSelect">Poem / challenge</label><select id="poemSelect"><option>Loading the 25 poem texts…</option></select>
+<div class="stats"><span class="stat">50 questions</span><span class="stat">30 minutes</span><span class="stat">+1 per correct answer</span><span class="stat">No negative marking</span></div>
+<div class="actions"><button id="startBtn" disabled>Start 30-minute challenge</button><a class="secondary" style="display:inline-block;text-decoration:none;padding:12px;border-radius:9px" href="poetry-text-library.html">Return to Poetry Text Library</a></div>
+<p id="loadStatus" class="small" aria-live="polite">Loading the published poem collection…</p>
+</section>
+<section class="panel" id="testArea" hidden>
+<div class="testhead"><div><div class="small" id="testPoet"></div><h2 id="testTitle"></h2></div><div class="timer" id="timer" aria-live="off">30:00</div></div>
+<div class="progress"><div id="progressBar"></div></div><div class="small" id="progressText">0 of 50 answered</div>
+<div id="questions"></div>
+<div class="actions"><button id="submitBtn">Submit challenge</button><button class="secondary" id="backBtn">Choose another poem</button></div>
+</section>
+<section class="panel" id="result" hidden><h2>Challenge result</h2><div class="score" id="score"></div><p id="resultSummary"></p><div id="review"></div><div class="actions"><button id="retryBtn">Retake this challenge</button><button class="secondary" id="chooseBtn">Choose another poem</button></div></section>
+<p class="foot">Study note: the close-reading questions are based on the text and study anchors shown in the Poetry Text Library. Always consult the linked source edition for textual variants and lineation.</p>
+</main>
+<script>
+(function(){
+"use strict";
+var poems=[],current=null,questions=[],answers={},remaining=1800,tickHandle=null,submitted=false;
+var $=function(id){return document.getElementById(id);};
+function clean(s){return (s||"").replace(/\s+/g," ").trim();}
+function slug(s){return clean(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+function shuffle(a,seed){var x=seed>>>0;var b=a.slice();for(var i=b.length-1;i>0;i--){x=(x*1664525+1013904223)>>>0;var j=x%(i+1);var t=b[i];b[i]=b[j];b[j]=t;}return b;}
+function uniq(a){return Array.from(new Set(a.filter(Boolean)));}
+function parseCards(html){
+ var doc=new DOMParser().parseFromString(html,"text/html");
+ return Array.from(doc.querySelectorAll("article.card")).map(function(el){
+  var title=clean(el.querySelector("h2")&&el.querySelector("h2").textContent);
+  var eyebrow=clean(el.querySelector(".eyebrow")&&el.querySelector(".eyebrow").textContent);
+  var meta=clean(el.querySelector(".meta")&&el.querySelector(".meta").textContent);
+  var poem=clean(el.querySelector(".poem")&&el.querySelector(".poem").textContent);
+  var analysis=el.querySelector(".analysis");
+  var bullets=analysis?Array.from(analysis.querySelectorAll("ul li")).map(function(li){return clean(li.textContent);}):[];
+  var tags=Array.from(el.querySelectorAll(".tag")).map(function(t){return clean(t.textContent);});
+  var parts=eyebrow.split("·").map(clean);
+  var author=meta.replace(/\s*\([^)]*\)\s*$/,"").trim();
+  var year=(eyebrow.match(/\b(?:c\.\s*)?(?:published\s*)?(\d{4})\b/)||[])[1]||"";
+  return {title:title,author:author,period:parts[0]||"",form:parts[1]||"",year:year,tags:tags,bullets:bullets,poem:poem,slug:slug(title)};
+ }).filter(function(p){return p.title&&p.poem;});
+}
+function makeOptions(correct,pool,seed){
+ var candidates=uniq(pool).filter(function(x){return x!==correct;});
+ var picks=shuffle(candidates,seed).slice(0,3);
+ while(picks.length<3){picks.push("None of the other statements");}
+ return shuffle([correct].concat(picks),seed+7919);
+}
+function addQuestion(list,prompt,correct,pool,explain,kind,seed){
+ if(!correct)return;
+ var opts=makeOptions(correct,pool,seed);
+ list.push({prompt:prompt,correct:correct,options:opts,explain:explain,kind:kind});
+}
+function buildQuestions(p,all){
+ var list=[],others=all.filter(function(x){return x.title!==p.title;});
+ var authorPool=others.map(function(x){return x.author;});
+ var periodPool=others.map(function(x){return x.period;});
+ var formPool=others.map(function(x){return x.form;});
+ var yearPool=others.map(function(x){return x.year;}).filter(Boolean);
+ var tagPool=others.reduce(function(a,x){return a.concat(x.tags);},[]);
+ var bulletPool=others.reduce(function(a,x){return a.concat(x.bullets);},[]);
+ var linePool=others.reduce(function(a,x){return a.concat(x.poem.split(/\n+/).map(clean));},[]);
+ var base=all.indexOf(p)*1000;
+ var meta=[
+  ["Who is the author of “"+p.title+"”?","author",p.author,authorPool],
+  ["“"+p.title+"” is attributed to which poet?","author",p.author,authorPool],
+  ["Which writer should be associated with this poem?","author",p.author,authorPool],
+  ["In the Poetry Text Library, which literary period is assigned to “"+p.title+"”?","period",p.period,periodPool],
+  ["Which period provides the most appropriate literary-historical context for this poem?","period",p.period,periodPool],
+  ["The catalogue classifies “"+p.title+"” as which poetic form or genre?","form",p.form,formPool],
+  ["Which formal description best matches “"+p.title+"”?","form",p.form,formPool],
+  ["What publication or composition date is given in the catalogue for this poem?","date",p.year,yearPool],
+  ["Which date is associated with this poem in the Reading Room entry?","date",p.year,yearPool]
+ ];
+ meta.forEach(function(m,i){var pool=m[1]==="author"?authorPool:m[1]==="period"?periodPool:m[1]==="form"?formPool:yearPool;addQuestion(list,m[0],m[2],pool,"The Poetry Text Library identifies "+p.title+" as a work by "+p.author+", classified as "+p.period+" "+p.form+(p.year?", dated "+p.year:"")+".",m[1],base+i);});
+ p.tags.forEach(function(tag,i){
+  var prompts=[
+   "Which concept is explicitly tagged as a close-reading focus for “"+p.title+"”?",
+   "Which of the following is one of the catalogue's key study tags for this poem?",
+   "A student revising “"+p.title+"” should particularly recognise which of these concepts?"
+  ];
+  for(var k=0;k<3;k++)addQuestion(list,prompts[k],tag,tagPool,"The poem entry specifically lists “"+tag+"” among its study tags. Use the poem's wording and close-reading notes to explain how the concept operates.", "theme",base+20+i*3+k);
+ });
+ p.bullets.slice(0,3).forEach(function(b,i){
+  var prompts=[
+   "Which statement most accurately expresses a close-reading point about “"+p.title+"”?",
+   "Which observation is supported by the poem's study notes?",
+   "For a close reading of “"+p.title+"”, which interpretation should a student retain?"
+  ];
+  for(var k=0;k<5;k++)addQuestion(list,prompts[k%3],b,bulletPool,"This point is taken from the close-reading anchors attached to the poem. Return to the relevant lines and test how the language, structure or imagery supports it.","interpretation",base+40+i*5+k);
+ });
+ var words=p.poem.split(/\s+/).filter(Boolean);
+ var phrases=[];
+ for(var i=0;i+5<=words.length;i+=3){var phrase=words.slice(i,i+5).join(" ").replace(/[“”]/g,'"');if(phrase.length>14&&phrase.length<65)phrases.push(phrase);}
+ phrases=uniq(phrases);
+ var quotePrompts=[
+  "Which phrase below occurs verbatim in the text of “"+p.title+"”?",
+  "Identify the exact five-word extract drawn from “"+p.title+"”.",
+  "Which option reproduces a phrase from the poem rather than a phrase from another text?",
+  "Select the textual extract that belongs to “"+p.title+"”.",
+  "Which of these short extracts can be located in the prescribed poem?"
+ ];
+ var globalPhrases=all.filter(function(x){return x.title!==p.title;}).reduce(function(a,x){var w=x.poem.split(/\s+/).filter(Boolean);for(var j=0;j+5<=w.length;j+=4){var ph=w.slice(j,j+5).join(" ").replace(/[“”]/g,'"');if(ph.length>14&&ph.length<65)a.push(ph);}return a;},[]);
+ var targetCount=50-list.length;
+ for(var q=0;q<targetCount;q++){
+  var phrase=phrases[q%phrases.length]||p.poem.slice(0,50);
+  var lineDistractors=globalPhrases.filter(function(x){return x!==phrase;});
+  addQuestion(list,quotePrompts[q%quotePrompts.length],phrase,lineDistractors,"This is an exact extract from the text of “"+p.title+"”. Re-read the surrounding stanza to understand its speaker, image and contribution to the poem's movement.","extract",base+100+q);
+ }
+ return list.slice(0,50).map(function(q,i){q.number=i+1;return q;});
+}
+function load(){
+ fetch("poetry-text-library.html").then(function(r){if(!r.ok)throw new Error("Could not load the Poetry Text Library.");return r.text();}).then(function(html){
+  poems=parseCards(html);
+  var select=$("poemSelect");select.innerHTML="";
+  poems.forEach(function(p){var o=document.createElement("option");o.value=p.slug;o.textContent=p.title+" — "+p.author;select.appendChild(o);});
+  $("startBtn").disabled=poems.length!==25;
+  $("loadStatus").textContent=poems.length+" poem entries loaded. Each has a 50-question challenge.";
+  var requested=new URLSearchParams(location.search).get("poem");if(requested&&poems.some(function(p){return p.slug===requested;}))select.value=requested;
+ }).catch(function(e){$("loadStatus").textContent=e.message+" Open the Poetry Text Library and try again.";});
+}
+function start(){
+ current=poems.find(function(p){return p.slug===$("poemSelect").value;});if(!current)return;
+ questions=buildQuestions(current,poems);answers={};remaining=1800;submitted=false;
+ $("chooser").hidden=true;$("result").hidden=true;$("testArea").hidden=false;
+ $("testTitle").textContent=current.title;$("testPoet").textContent=current.author+" · "+current.period+" · "+current.form;
+ renderQuestions();updateProgress();updateTimer();if(tickHandle)clearInterval(tickHandle);tickHandle=setInterval(function(){remaining--;updateTimer();if(remaining<=0)submit(true);},1000);
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function renderQuestions(){
+ var root=$("questions");root.innerHTML="";
+ questions.forEach(function(q,i){
+  var card=document.createElement("article");card.className="question";card.id="question-"+i;
+  var no=document.createElement("div");no.className="qno";no.textContent="QUESTION "+String(i+1).padStart(2,"0")+" · "+q.kind.toUpperCase();
+  var prompt=document.createElement("div");prompt.className="qtext";prompt.textContent=q.prompt;card.append(no,prompt);
+  q.options.forEach(function(opt,j){var b=document.createElement("button");b.type="button";b.className="option";b.textContent=String.fromCharCode(65+j)+". "+opt;b.addEventListener("click",function(){choose(i,j);});card.appendChild(b);});
+  var feedback=document.createElement("div");feedback.className="feedback";feedback.hidden=true;feedback.id="feedback-"+i;card.appendChild(feedback);root.appendChild(card);
+ });
+}
+function choose(i,j){
+ if(submitted||answers[i]!==undefined)return;
+ answers[i]=j;var q=questions[i],card=$("question-"+i),buttons=card.querySelectorAll(".option"),correct=q.options.indexOf(q.correct);
+ buttons.forEach(function(b,k){if(k===correct)b.classList.add("correct");if(k===j&&j!==correct)b.classList.add("wrong");b.disabled=true;});
+ var fb=$("feedback-"+i);fb.hidden=false;
+ var right=j===correct;fb.innerHTML="<strong>"+(right?"Correct. +1 mark.":"Not quite. The correct answer is "+String.fromCharCode(65+correct)+".")+"</strong><span class='explanation'></span>";
+ fb.querySelector(".explanation").textContent=q.explain+" The other choices are distractors drawn from the other poems in this collection; compare their authorship, form, themes or wording before ruling them out.";
+ card.classList.add("answered");updateProgress();
+}
+function updateProgress(){var n=Object.keys(answers).length;$("progressText").textContent=n+" of 50 answered";$("progressBar").style.width=(n/50*100)+"%";}
+function updateTimer(){var m=Math.floor(remaining/60),s=remaining%60;$("timer").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");}
+function submit(auto){
+ if(submitted)return;submitted=true;if(tickHandle)clearInterval(tickHandle);
+ var score=0;questions.forEach(function(q,i){if(answers[i]!==undefined&&q.options[answers[i]]===q.correct)score++;});
+ $("testArea").hidden=true;$("result").hidden=false;
+ $("score").textContent=score+" / 50 ("+Math.round(score/50*100)+"%)";
+ $("resultSummary").textContent=(auto?"Time is up. ":"Challenge submitted. ")+Object.keys(answers).length+" questions answered; "+(50-Object.keys(answers).length)+" unanswered. Each correct answer earns one mark; there is no negative marking.";
+ var review=$("review");review.innerHTML="";
+ questions.forEach(function(q,i){var row=document.createElement("div");row.className="result-row";var chosen=answers[i]===undefined?"Not answered":q.options[answers[i]];var correct=q.correct;var head=document.createElement("strong");head.textContent="Q"+(i+1)+". "+q.prompt;var answer=document.createElement("div");answer.className="small";answer.textContent="Your answer: "+chosen+" | Correct answer: "+correct;var exp=document.createElement("p");exp.className="explanation";exp.textContent=q.explain;row.append(head,answer,exp);review.appendChild(row);});
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function chooseAnother(){if(tickHandle)clearInterval(tickHandle);$("result").hidden=true;$("testArea").hidden=true;$("chooser").hidden=false;window.scrollTo({top:0,behavior:"smooth"});}
+$("startBtn").addEventListener("click",start);$("submitBtn").addEventListener("click",function(){submit(false);});$("backBtn").addEventListener("click",chooseAnother);$("chooseBtn").addEventListener("click",chooseAnother);$("retryBtn").addEventListener("click",start);
+load();
+})();
+</script>
+</body></html>
