@@ -197,3 +197,8 @@ window.CURATED_POETRY_BANKS["the-flea"].length = 50;
 (function(q){if(q){q.prompt="Which rhetorical gesture opens Donne's attack on Death?";}})(window.CURATED_POETRY_BANKS["death-be-not-proud"].find(q=>q.prompt==="How does the poem begin?"));
 (function(q){if(q){q.prompt="Which apostrophic invocation opens Shelley's Ode to the West Wind?";}})(window.CURATED_POETRY_BANKS["ode-to-the-west-wind"].find(q=>q.prompt==="How does the poem begin?"));
 (function(q){if(q){q.options=["The pulley conceit makes restless longing an instrument of divine attraction rather than merely a failure.","Human longing may become the means through which grace draws the soul","Longing always proves divine rejection","Grace eliminates every human desire"];q.explain="Herbert presents restlessness as a divine means of drawing the soul towards God; the pulley metaphor turns an apparent limitation into spiritual attraction.";q.kind="interpretation";}})(window.CURATED_POETRY_BANKS["the-pulley"].find(q=>q.prompt==="What does the poem suggest about the relation between longing and grace?"));
+
+/* Final de-duplication of generic stems across poem banks. */
+window.CURATED_POETRY_BANKS["the-tyger"].find(q=>q.prompt==="Which statement is NOT supported by the poem?").prompt="Which assumption about the creator is left unproven by Blake's The Tyger?";
+window.CURATED_POETRY_BANKS["the-passionate-shepherd-to-his-love"].find(q=>q.prompt==="What is the tone of the poem?").prompt="What tone characterises the shepherd's invitation to his beloved?";
+window.CURATED_POETRY_BANKS["the-world"].find(q=>q.prompt==="What is the tone of the poem?").prompt="What tone shapes Vaughan's meditation on worldly vanity in The World?";
