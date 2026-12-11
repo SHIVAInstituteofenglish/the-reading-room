@@ -40,18 +40,18 @@ No answer-key correction was required in this pass. The form and rhythm claims w
 
 ### 4. Toru Dutt, “Our Casuarina Tree”
 
-The bank’s reading of the creeper, baboon, kokilas, tank, water-lilies, childhood companions, dirge-like murmur, distant European shores and final appeal to Love is consistent with the poem. The source text confirms the 55-line poem’s five stanzas of eleven lines each.
+The bank’s reading of the creeper, baboon, kokilas, tank, water-lilies, childhood companions, dirge-like murmur, distant European shores and final appeal to Love is consistent with the poem. The text has 55 lines; however, the available source edition does not justify imposing five equal eleven-line stanzas. The bank now asks only for the verified total line count.
 
 Correction/addition committed:
 - Replaced a broad, repetitive genre item with a question on the exact structure: **five stanzas of eleven lines each**.
 
-The poem’s “sweet companions” are identified in the RPO notes as Toru’s brother Abju and sister Aru. The poem’s allusion to Wordsworth’s “Yew-trees” and its movement from remembered childhood to elegiac dedication are useful contextual points for future expansion.
+The poem’s “sweet companions” are identified in the RPO notes as Toru’s brother Abju and sister Aru. The poem’s allusion to Wordsworth’s “Yew-trees” and its movement from remembered childhood to elegiac dedication are useful contextual points for future expansion. Avoid describing the poem as five equal eleven-line stanzas unless a particular edition’s lineation is cited.
 
 ### 5. Sarojini Naidu, “Palanquin Bearers”
 
 The bank correctly identifies the collective voice of the bearers, the woman’s delicate movement, the sequence of similes, the repeated pearl-on-a-string line, and the two six-line stanzas. The rhyme pattern is AABBCC in each stanza. The second stanza’s tear image adds tenderness and possible pathos; the bank appropriately frames this as a possible emotional implication, not proof of a biographical event.
 
-No confirmed answer-key correction was required in this pass. The key `the-palanquin-bearers` is an alias to `palanquin-bearers`, not an additional poem bank.
+The earlier editorial pass corrected the collective speaking-voice question and removed the unsupported assumption that the carried woman is literally a bride. A subsequent full regression scan found that the keyed answer to the tear-simile question was absent from its options; the options have now been repaired so the correct interpretation is selectable. The key `the-palanquin-bearers` is an alias to `palanquin-bearers`, not an additional poem bank.
 
 ## Structural verification
 
@@ -82,4 +82,4 @@ This is a targeted scholarly and structural review of the five banks, not a clai
 
 ## Editorial status
 
-Batch 5 is committed to `main`; the five distinct banks pass the stated structural verification. Continue with the remaining unique poem entries in repository order, distinguishing true works from compatibility aliases.
+Batch 5 is committed to `main`; the five distinct banks pass the stated structural verification. These are poems 20–24 in the displayed library order. The next batch begins with poem 25, “In the Bazaars of Hyderabad.”
