@@ -24,11 +24,11 @@ a{color:#205d87}.foot{font: .85rem Arial,sans-serif;color:var(--muted);margin:25
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="small" style="color:#d5dfE8">SHIVA INSTITUTE OF ENGLISH · READING ROOM</div><h1>Poetry Close-Reading Challenge Centre</h1><p>Twenty-five poem-specific UGC NET English practice tests. Each challenge contains 50 questions and a 30-minute timer, combining textual extracts, interpretation, literary form, poetic technique and context.</p></div></header>
+<header><div class="wrap"><div class="small" style="color:#d5dfE8">SHIVA INSTITUTE OF ENGLISH · READING ROOM</div><h1>Poetry Close-Reading Challenge Centre</h1><p>Thirty poem-specific UGC NET English practice tests. Each challenge contains 50 questions and a 30-minute timer, combining textual extracts, interpretation, literary form, poetic technique and context.</p></div></header>
 <main>
 <section class="panel" id="chooser">
-<h2>Choose your poem</h2><p class="small">All 25 poems now have individually authored 50-question banks, with poem-specific extracts, interpretation, form, technique and context.</p>
-<label for="poemSelect">Poem / challenge</label><select id="poemSelect"><option>Loading the 25 poem texts…</option></select>
+<h2>Choose your poem</h2><p class="small">All 30 poems now have individually authored 50-question banks, with poem-specific extracts, interpretation, form, technique and context.</p>
+<label for="poemSelect">Poem / challenge</label><select id="poemSelect"><option>Loading the 30 poem texts…</option></select>
 <div class="stats"><span class="stat">50 questions</span><span class="stat">30 minutes</span><span class="stat">+1 per correct answer</span><span class="stat">No negative marking</span></div>
 <div class="actions"><button id="startBtn" disabled>Start 30-minute challenge</button><a class="secondary" style="display:inline-block;text-decoration:none;padding:12px;border-radius:9px" href="poetry-text-library.html">Return to Poetry Text Library</a></div>
 <p id="loadStatus" class="small" aria-live="polite">Loading the published poem collection…</p>
@@ -162,9 +162,9 @@ function load(){
   poems=parseCards(html);
   var select=$("poemSelect");select.innerHTML="";
   poems.forEach(function(p){var o=document.createElement("option");o.value=p.slug;o.textContent=p.title+" — "+p.author;select.appendChild(o);});
-  $("startBtn").disabled=poems.length!==25;
+  $("startBtn").disabled=poems.length!==30;
   var curatedCount=poems.filter(function(p){var b=window.CURATED_POETRY_BANKS&&window.CURATED_POETRY_BANKS[p.slug];return Array.isArray(b)&&b.length===50;}).length;
-  $("loadStatus").textContent=poems.length+" poems loaded. "+curatedCount+" of "+poems.length+" have dedicated 50-question banks; any remaining poems use provisional generated sets.";
+  $("loadStatus").textContent=poems.length+" poems loaded. "+curatedCount+" of "+poems.length+" have dedicated 50-question banks.";
   var requested=new URLSearchParams(location.search).get("poem");if(requested&&poems.some(function(p){return p.slug===requested;}))select.value=requested;
  }).catch(function(e){$("loadStatus").textContent=e.message+" Open the Poetry Text Library and try again.";});
 }
