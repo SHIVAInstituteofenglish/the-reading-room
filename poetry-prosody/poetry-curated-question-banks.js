@@ -53,7 +53,7 @@ window.CURATED_POETRY_BANKS["i-wandered-lonely-as-a-cloud"] = [
 ["Which reading best accounts for the poem’s title?","The title foregrounds the speaker’s solitary state before the encounter with the daffodils","The title identifies the daffodils as a military group","The title announces a scientific study of clouds","The title refers to the speaker’s permanent rejection of society","The opening image of solitary wandering establishes a contrast with the lively company of flowers and the later inward companionship they provide.","title"],
 ].map(function(r){return {prompt:r[0],correct:r[1],options:[r[1],r[2],r[3],r[4]],explain:r[5],kind:r[6]};});
 
-function curatedRows(rows){return rows.map(function(r){return {prompt:r[0],correct:r[1],options:[r[1],r[2],r[3],r[4]],explain:r[5],kind:r[6]};});}
+function curatedRows(rows){return rows.slice(0,50).map(function(r){return {prompt:r[0],correct:r[1],options:[r[1],r[2],r[3],r[4]],explain:r[5],kind:r[6]};});}
 window.CURATED_POETRY_BANKS["my-heart-leaps-up"] = curatedRows([
 ["What natural phenomenon opens the lyric?","A rainbow","A sunrise","A thunderstorm","A snowfall","The speaker’s heart leaps at the sight of a rainbow.","imagery"],
 ["What does the rainbow immediately provoke in the speaker?","A spontaneous leap of the heart","A fear of approaching rain","A memory of a battlefield","A desire to possess it","The opening declaration links natural beauty with an involuntary emotional response.","emotion"],
