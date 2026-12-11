@@ -27,18 +27,19 @@ The test checks the 30 library cards against their slug-matched banks and valida
 
 ## Scholarly review progress
 
-Four batches have reviewed the first 20 distinct poem banks in the actual library display order: 1,000 of the 1,500 linked questions.
+Five batches have reviewed the first 25 distinct poem banks in the actual library display order: 1,250 of the 1,500 linked questions.
 
 - Batch 1: poems 1–5 (250 questions).
 - Batch 2: poems 6–10 (250 questions).
 - Batch 3: poems 11–15 (250 questions).
 - Batch 4: poems 16–20 (250 questions).
+- Batch 5: poems 21–25 (250 questions).
 
 Reports:
 - `POETRY-EDITORIAL-REVIEW-BATCH-1.md`
 - `POETRY-EDITORIAL-REVIEW-BATCH-2.md`
 - `POETRY-EDITORIAL-REVIEW-BATCH-3.md`
-- This master audit includes the Batch 4 report below.
+- This master audit includes the Batch 4 and Batch 5 reports below.
 
 ### Batch 4 — poems 16–20
 
@@ -76,6 +77,45 @@ The remaining three banks were reviewed without a confirmed answer-key correctio
 - White Rose eTheses, “Materiality and Devotion in the Poetry of George Herbert”: https://etheses.whiterose.ac.uk/27148/1/Cioni_thesis_final.pdf
 
 **Scope status after Batch 4:** 20 of 30 distinct poems reviewed; 1,000 of 1,500 questions examined. This remains an editorial review in progress, not a certification that every question is error-free or a verification of the live GitHub Pages deployment.
+
+### Batch 5 — poems 21–25
+
+21. Christina Rossetti, “Remember”
+22. Gerard Manley Hopkins, “Pied Beauty”
+23. Toru Dutt, “Our Casuarina Tree”
+24. Sarojini Naidu, “Palanquin-Bearers”
+25. Sarojini Naidu, “In the Bazaars of Hyderabad”
+
+All five banks were examined against the displayed poem texts and identified historical/source editions. Each bank contains 50 questions (250 questions in this batch).
+
+Four entries were corrected in `poetry-prosody/poetry-curated-question-banks.js` (commit `4033f5bf4c8ffb751b2ac1d0d0f3b9f5714c0cdb`):
+
+- **Our Casuarina Tree Q1:** Clarified that the creeper—not the tree—is compared to a huge python in the opening simile.
+- **Our Casuarina Tree Q41:** Removed the unsupported claim that the poem consists of five equal eleven-line stanzas. The poem has 55 lines; the identified 1882 text does not justify that equal-stanza description.
+- **Palanquin-Bearers Q1:** Recast the fragmentary prompt as a clear question about the collective speaking voice.
+- **Palanquin-Bearers Q25:** Removed the assumption that the woman being carried is literally a bride. The poem compares her tear to one from a bride's eyes; that simile introduces pathos but does not establish her identity.
+
+The other three banks were reviewed without a confirmed answer-key correction in this pass:
+
+- **“Remember”:** The Representative Poetry Online text records the 1862 publication in *Goblin Market and Other Poems* and the rhyme scheme ABBAABBA CDDECE. The octave/sestet movement is accurately represented: the initial plea for remembrance is qualified by the preference that the beloved forget rather than grieve. The bank's description of the final ethical turn is sound.
+- **“Pied Beauty”:** Hopkins's own heading identifies it as a “Curtal Sonnet” in “sprung paeonic rhythm,” dated Summer 1877; it was published posthumously in the 1918 collection edited by Robert Bridges. The ten-and-a-half-line form, dappled catalogue, compounds, contrasts and final doxology are accurately treated. Avoid reducing sprung rhythm to a simple fixed syllable-count metre.
+- **“In the Bazaars of Hyderabad”:** The 1912 *Bird of Time* text supports the five six-line stanzas, occupational sequence, goods, instruments (“Cithar, sarangi, and drum”), magicians' spells for the æons, and final juxtaposition of bridal and funerary flowers. The bank's key details are sound. This poem belongs to *The Bird of Time* (1912), not *The Golden Threshold* (1905).
+
+**Edition and date caution:** The bibliographical record for *Ancient Ballads and Legends of Hindustan* is sometimes given as 1882; the accessible Project Gutenberg scan is a later 1885 edition. Do not mistake the scan's title-page date for the collection's first publication date. Use a bibliographic source when dating the poem or collection.
+
+### Batch 5 source register
+
+- University of Toronto, Representative Poetry Online, Christina Rossetti, “Remember” (original text, 1862 publication and rhyme): https://rpo.library.utoronto.ca/content/remember
+- Project Gutenberg, *Goblin Market and Other Poems* (1862): https://www.gutenberg.org/cache/epub/16950/pg16950.html
+- Project Gutenberg, Gerard Manley Hopkins, *Poems* (1918), “Pied Beauty” and editorial note identifying its manuscript heading and date: https://www.gutenberg.org/cache/epub/22403/pg22403.html
+- Academy of American Poets, Toru Dutt, “Our Casuarina Tree” (text, 55-line text and contextual note): https://poets.org/poem/our-casuarina-tree/print
+- Project Gutenberg, Toru Dutt, *Ancient Ballads and Legends of Hindustan*, 1885 edition scan, “Our Casuarina Tree”: https://www.gutenberg.org/cache/epub/23245/pg23245-images.html
+- Cambridge University Press, *A History of Indian Poetry in English*, bibliography recording *Ancient Ballads and Legends of Hindustan* (1882): https://www.cambridge.org/core/books/abs/history-of-indian-poetry-in-english/bibliography/61E450408A9A4C9540805348089BEC1C
+- Project Gutenberg, Sarojini Naidu, *The Golden Threshold* (1905), “Palanquin Bearers”: https://www.gutenberg.org/cache/epub/680/pg680.html. The source text supports the two six-line stanzas, recurring pearl refrain and “eyes of a bride” simile.
+- University of Warwick, “In the Bazaars of Hyderabad,” text excerpt from *The Bird of Time* (1912): https://warwick.ac.uk/fac/arts/english/currentstudents/undergraduates/modules/fulllist/special/asiaandthevictorians/aurobindonaorojinaidu.pdf
+- Laurel Poetry, Sarojini Naidu, “In the Bazaars of Hyderabad,” 1912 text and formal analysis: https://laurelpoetry.com/poem/naidu-bird-of-time/songs-of-my-city-ii-in-the-bazaars-of-hyderabad.html
+
+**Scope status after Batch 5:** 25 of 30 distinct poems reviewed; 1,250 of 1,500 questions examined. This remains an editorial review in progress, not a certification that every question is error-free or a verification of the live GitHub Pages deployment.
 
 ## Editorial review still required
 
