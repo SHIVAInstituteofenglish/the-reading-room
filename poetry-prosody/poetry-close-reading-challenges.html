@@ -163,7 +163,8 @@ function load(){
   var select=$("poemSelect");select.innerHTML="";
   poems.forEach(function(p){var o=document.createElement("option");o.value=p.slug;o.textContent=p.title+" — "+p.author;select.appendChild(o);});
   $("startBtn").disabled=poems.length!==25;
-  $("loadStatus").textContent=poems.length+" poems loaded. "+(window.CURATED_POETRY_BANKS?Object.keys(window.CURATED_POETRY_BANKS).length:0)+" individually authored bank(s) available; other poems use provisional generated sets.";
+  var curatedCount=poems.filter(function(p){var b=window.CURATED_POETRY_BANKS&&window.CURATED_POETRY_BANKS[p.slug];return Array.isArray(b)&&b.length===50;}).length;
+  $("loadStatus").textContent=poems.length+" poems loaded. "+curatedCount+" of "+poems.length+" have dedicated 50-question banks; any remaining poems use provisional generated sets.";
   var requested=new URLSearchParams(location.search).get("poem");if(requested&&poems.some(function(p){return p.slug===requested;}))select.value=requested;
  }).catch(function(e){$("loadStatus").textContent=e.message+" Open the Poetry Text Library and try again.";});
 }
