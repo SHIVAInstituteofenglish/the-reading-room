@@ -108,6 +108,25 @@ function buildQuestions(p,all){
   ];
   for(var k=0;k<3;k++)addQuestion(list,prompts[k],tag,tagPool,"The poem entry specifically lists “"+tag+"” among its study tags. Use the poem's wording and close-reading notes to explain how the concept operates.", "theme",base+20+i*3+k);
  });
+ var vocabulary={
+  "jocund":"cheerful and lively","piety":"devotion or reverence","visage":"face or facial appearance","sinews":"tendons or cords of the body","maidenhead":"virginity","coyness":"shy or reserved reluctance","lees":"sediment or dregs at the bottom of a liquid","kirtle":"a woman's dress or skirt","posies":"small bunches of flowers","wanton":"playful or unrestrained","wan":"pale or sickly-looking","languish'd":"appeared weak or drooping","descries":"sees or discovers","cloistered":"enclosed or secluded","repining":"feeling discontent or regret","darksome":"dark or gloomy","dappled":"marked with contrasting patches","brinded":"streaked or brindled","casement":"a window, especially one hinged at the side","crest":"the top or highest part","darkling":"in the dark","girdles":"belts or bands around the waist","scabbards":"protective sheaths for blades","brocade":"rich fabric woven with raised patterns","peddlers":"travelling sellers","saffron":"an aromatic spice from a crocus","henna":"a reddish-brown dye","mellow":"soft, ripe or pleasantly gentle","winnowing":"separating grain from chaff","cadence":"a rhythmic flow or sequence of sounds","tremulous":"shaking or quivering","gyre":"a circular or spiral movement","anarchy":"absence of order; disorder","chasm":"a deep opening or gap","sinuous":"having smooth, winding curves","azure":"bright blue","clarion":"a clear, ringing trumpet","visage":"face or facial appearance","sceptre":"a decorated staff symbolising royal authority","mortal":"subject to death","mutability":"the quality of being liable to change","transience":"the state of lasting only a short time","apostrophe":"a direct address to an absent person or personified thing","conceit":"an elaborate or surprising comparison","refrain":"a repeated line or phrase in a poem"
+ };
+ var vocabEntries=Object.keys(vocabulary).filter(function(w){return p.poem.toLowerCase().indexOf(w.toLowerCase())>=0;}).slice(0,5);
+ var definitions=Object.keys(vocabulary).map(function(w){return vocabulary[w];});
+ vocabEntries.forEach(function(word,i){
+  addQuestion(list,"In the context of “"+p.title+"”, what does the word “"+word+"” most nearly mean?",vocabulary[word],definitions,"The word “"+word+"” is used in the poem. Its contextual meaning is “"+vocabulary[word]+"”. Read the complete line rather than relying on a modern or unrelated sense.","vocabulary",base+30+i);
+ });
+ var techniquePrompts=[
+  "Which listed literary feature should guide a close reading of this poem?",
+  "Which concept from the poem's study tags is most relevant to analysing its language?",
+  "A question about the poem's poetic technique could validly focus on which feature?",
+  "Which term is explicitly associated with the poem's craft or mode of expression?",
+  "Which of these concepts belongs in a focused discussion of the poem's technique?"
+ ];
+ for(var t=0;t<5;t++){
+  var feature=p.tags[t%p.tags.length];
+  addQuestion(list,techniquePrompts[t],feature,tagPool,"The catalogue lists “"+feature+"” as a key feature of this poem. Support the answer by identifying the relevant language or structural pattern in the text.","technique",base+35+t);
+ }
  p.bullets.slice(0,3).forEach(function(b,i){
   var prompts=[
    "Which statement most accurately expresses a close-reading point about “"+p.title+"”?",
