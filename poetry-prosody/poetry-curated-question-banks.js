@@ -633,10 +633,10 @@ window.CURATED_POETRY_BANKS["our-casuarina-tree"] = [
     "prompt": "How many lines does “Our Casuarina Tree” contain?",
     "correct": "Fifty-five lines",
     "options": [
-      "Five stanzas of eleven lines each",
-      "Five stanzas of ten lines each",
-      "Four stanzas of fourteen lines each",
-      "A single stanza of fifty-five lines"
+      "Fifty-five lines",
+      "Fifty lines",
+      "Forty-four lines",
+      "Sixty lines"
     ],
     "explain": "The poem contains 55 lines. The 1882 text does not support the claim that it is arranged in five equal eleven-line stanzas; stanza divisions should not be imposed without an identified edition that prints them.",
     "kind": "form"
@@ -1044,7 +1044,7 @@ window.CURATED_POETRY_BANKS["palanquin-bearers"] = [
     "prompt": "What emotional effect does the simile “She falls like a tear from the eyes of a bride” introduce?",
     "correct": "A tender note of possible sorrow within the lilting song",
     "options": [
-      "A transition with mixed feelings",
+      "A tender note of possible sorrow within the lilting song",
       "Physical injury",
       "Anger at bearers",
       "A failed ceremony"
