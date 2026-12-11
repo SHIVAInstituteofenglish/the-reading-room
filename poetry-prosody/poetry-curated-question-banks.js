@@ -148,9 +148,1211 @@ window.CURATED_POETRY_BANKS["remember"] = [{"prompt":"Who wrote “Remember”?"
 
 window.CURATED_POETRY_BANKS["pied-beauty"] = [{"prompt":"Opening “Glory be to God” establishes","correct":"Devotional praise","options":["Devotional praise","Complaint","Scientific classification","Political argument"],"explain":"The poem opens as a hymn of gratitude.","kind":"theme"},{"prompt":"The poem praises","correct":"Dappled and varied things","options":["Dappled and varied things","Uniform objects","Only flowers","Colourless objects"],"explain":"It celebrates pattern, contrast and variety.","kind":"theme"},{"prompt":"“Dappled” means","correct":"Marked with spots or varied patches","options":["Marked with spots or varied patches","Colourless","Symmetrical","Smooth"],"explain":"The word describes irregular patterns and colours.","kind":"vocabulary"},{"prompt":"A curtal sonnet is","correct":"A shortened sonnet form","options":["A shortened sonnet form","A sonnet without a turn","Fourteen couplets","A prose poem"],"explain":"Hopkins names this compressed form a curtal sonnet.","kind":"form"},{"prompt":"The poem contains","correct":"Ten and a half lines","options":["Ten and a half lines","Fourteen lines","Twelve lines","Eight lines"],"explain":"The curtal sonnet has ten and a half lines.","kind":"form"},{"prompt":"What rhythm does Hopkins specify for “Pied Beauty” in its manuscript heading?","correct":"Sprung paeonic rhythm","options":["Sprung paeonic rhythm","Strict iambic pentameter","Trochaic tetrameter","Anapaestic trimeter"],"explain":"Hopkins labels “Pied Beauty” a curtal sonnet in sprung paeonic rhythm. Sprung rhythm is organised around strong stresses rather than a fixed number of unstressed syllables.","kind":"prosody"},{"prompt":"“Couple-colour” suggests","correct":"Two colours together","options":["Two colours together","One colour","No colour","Night colour"],"explain":"The compound evokes paired or combined colours.","kind":"diction"},{"prompt":"“Fresh-firecoal chestnut-falls” evokes","correct":"Chestnuts with fiery colouring","options":["Chestnuts with fiery colouring","A forest fire","A winter storm","A metal tool"],"explain":"The compound fuses freshness, fire-like colour and chestnut form.","kind":"imagery"},{"prompt":"“Landscape plotted and pieced” suggests","correct":"A patchwork of fields","options":["A patchwork of fields","Untouched wilderness","An imaginary map","Erosion"],"explain":"The phrase evokes divided and patterned cultivated land.","kind":"imagery"},{"prompt":"“Counter, original, spare, strange” celebrates","correct":"Difference and unusual forms","options":["Difference and unusual forms","Mass production","Identical objects","Lost individuality"],"explain":"The list values singularity and contrast.","kind":"theme"},{"prompt":"“Counter” here means","correct":"Contrasting or contrary","options":["Contrasting or contrary","Commercial exchange","A total","Military attack"],"explain":"It belongs to a catalogue of contrasting qualities.","kind":"vocabulary"},{"prompt":"“Swift, slow” is","correct":"A juxtaposition of opposites","options":["A juxtaposition of opposites","A route","A chronology","A rejection of movement"],"explain":"The pair celebrates variety in creation.","kind":"contrast"},{"prompt":"“Sweet, sour” exemplifies","correct":"Antithesis","options":["Antithesis","Apostrophe","Euphemism","Litotes"],"explain":"Contrasting tastes are placed side by side.","kind":"figure"},{"prompt":"“Adazzle, dim” contrasts","correct":"Brilliance and subdued light","options":["Brilliance and subdued light","Sound and silence","Youth and age","Land and sea"],"explain":"The phrase extends the visual opposites.","kind":"imagery"},{"prompt":"“Fresh-firecoal” prominently uses","correct":"Alliteration","options":["Alliteration","Onomatopoeia","Internal rhyme","Irony"],"explain":"The repeated initial f binds the compound.","kind":"sound"},{"prompt":"Unusual compounds help","correct":"Compress sensory detail","options":["Compress sensory detail","Imitate legal language","Avoid imagery","Create a plot"],"explain":"Compounds make several qualities register at once.","kind":"style"},{"prompt":"“Fickle, freckled” evokes","correct":"Changeable and speckled qualities","options":["Changeable and speckled qualities","Smooth stability","Sound without pitch","Colourlessness"],"explain":"The adjectives extend the celebration of irregularity.","kind":"diction"},{"prompt":"The creator is invoked by","correct":"“He fathers-forth”","options":["“He fathers-forth”","“Landscape plotted”","“Chestnut-falls”","“Things counter”"],"explain":"The closing movement names God as source of creation.","kind":"text"},{"prompt":"“Fathers-forth” conveys","correct":"God actively brings creation into being","options":["God actively brings creation into being","A family reunion","Nature creates God","A farmer plants seeds"],"explain":"The coined verb presents divine generation as active.","kind":"diction"},{"prompt":"“Whose beauty is past change” means","correct":"Divine beauty is beyond alteration","options":["Divine beauty is beyond alteration","Creation never changes","Beauty follows fashion","Faith is rejected"],"explain":"The ending contrasts the creator's permanence with created change.","kind":"interpretation"},{"prompt":"The dominant tone is","correct":"Joyful and reverent","options":["Joyful and reverent","Bitter","Clinical","Despairing"],"explain":"The catalogue culminates in devotional praise.","kind":"tone"},{"prompt":"The catalogue achieves","correct":"Accumulation of creation's variety","options":["Accumulation of creation's variety","A multi-character plot","A debate","A chronology"],"explain":"The argument develops through accumulating examples.","kind":"structure"},{"prompt":"The poem's attitude to irregularity is","correct":"Difference can be beautiful","options":["Difference can be beautiful","Only symmetry is beautiful","Imperfection must be removed","Beauty is immaterial"],"explain":"The poem praises variety rather than uniformity.","kind":"interpretation"},{"prompt":"What does Hopkins's critical term “inscape” refer to?","correct":"The distinctive inner pattern or individual identity of a created thing","options":["The distinctive inner pattern or individual identity of a created thing","The outward landscape in which a poem is set","A fixed pattern of end-rhyme","A metrical foot with four unstressed syllables"],"explain":"In Hopkins's poetics, inscape names the distinctive pattern or identity that makes a particular thing itself; it is a useful contextual concept for his attention to particularity and variety.","kind":"critical concept"},{"prompt":"The poem's genre is","correct":"Devotional lyric","options":["Devotional lyric","Dramatic monologue","Mock epic","Pastoral elegy"],"explain":"It is a compact lyric of praise addressed to God.","kind":"genre"},{"prompt":"Which natural feature is described as skies of couple-colour?","correct":"Skies displaying more than one colour","options":["Skies displaying more than one colour","A cloudless night sky","A single-coloured sunset","A painted ceiling"],"explain":"The phrase introduces the catalogue of variegated natural phenomena.","kind":"text"},{"prompt":"What is the effect of rose-moles all in stipple?","correct":"It evokes spotted markings on a trout","options":["It evokes spotted markings on a trout","It describes a rose garden","It refers to a skin disease","It depicts a portrait"],"explain":"The image transfers stippling to the trout's markings.","kind":"imagery"},{"prompt":"Which creature is explicitly named?","correct":"Trout","options":["Trout","Nightingale","Lamb","Eagle"],"explain":"The trout is a concrete example of dappled creation.","kind":"text"},{"prompt":"What does brinded mean?","correct":"Brindled or streaked with colour","options":["Brindled or streaked with colour","Completely white","Without texture","Artificially polished"],"explain":"The adjective describes a striped or streaked appearance.","kind":"vocabulary"},{"prompt":"Which phrase describes the chestnut?","correct":"Fresh-firecoal chestnut-falls","options":["Fresh-firecoal chestnut-falls","A golden apple","A silver leaf","A frozen berry"],"explain":"Hopkins uses a compound image for the chestnut's vivid colour.","kind":"text"},{"prompt":"What is the effect of plotted and pieced?","correct":"It suggests a patterned patchwork landscape","options":["It suggests a patterned patchwork landscape","It suggests a smooth sea","It describes a written poem","It suggests an empty plain"],"explain":"The paired verbs evoke a landscape divided into varied plots.","kind":"imagery"},{"prompt":"Which quality is praised in fold, fallow, and plough?","correct":"Varied patterns of cultivated land","options":["Varied patterns of cultivated land","Uniformity of a city","Violence of a storm","Passage of a river"],"explain":"The terms evoke different states of agricultural land.","kind":"text"},{"prompt":"What does gear mean in all trades, their gear and tackle and trim?","correct":"Tools and equipment associated with occupations","options":["Tools and equipment associated with occupations","Court clothing","Musical instruments only","A ship's crew"],"explain":"The line extends praise to human crafts and their implements.","kind":"vocabulary"},{"prompt":"Which human activity enters the catalogue?","correct":"Trades and their equipment","options":["Trades and their equipment","Warfare and conquest","Courtship and marriage","Travel and exploration"],"explain":"The poem includes human work alongside natural examples.","kind":"theme"},{"prompt":"What does all things counter, original imply?","correct":"Creation's forms are varied and individual","options":["Creation's forms are varied and individual","All things are identical","Only old things matter","Creation lacks order"],"explain":"The phrase values difference and originality.","kind":"interpretation"},{"prompt":"Which pair is an example of contrasting qualities?","correct":"Swift and slow","options":["Swift and slow","Fresh and green","Gold and silver","Bird and bee"],"explain":"Swift and slow form an explicit contrasting pair.","kind":"text"},{"prompt":"What is the effect of repeated for in the opening?","correct":"It introduces a series of reasons for praise","options":["It introduces a series of reasons for praise","It marks direct speech","It begins a narrative sequence","It signals a new speaker"],"explain":"The repeated preposition accumulates examples under the opening blessing.","kind":"structure"},{"prompt":"How does the poem move from nature to theology?","correct":"The catalogue culminates in naming the creator","options":["The catalogue culminates in naming the creator","It changes to dramatic dialogue","It abandons the natural world","It introduces a mythic battle"],"explain":"The final lines identify God as source of created variety.","kind":"structure"},{"prompt":"What is the relation between changing things and the creator?","correct":"Created things vary; divine beauty remains unchanged","options":["Created things vary; divine beauty remains unchanged","Both creator and creation are fickle","Creation is independent of God","The creator is changing"],"explain":"The ending contrasts varied creation with God's unchanging beauty.","kind":"interpretation"},{"prompt":"Which description fits the speaker's stance?","correct":"A worshipper attentive to nature","options":["A worshipper attentive to nature","A detached botanist","A sceptical politician","A comic storyteller"],"explain":"The speaker reads natural variety as a reason for praise.","kind":"speaker"},{"prompt":"What does the compressed form achieve?","correct":"It concentrates examples into a brief act of praise","options":["It concentrates examples into a brief act of praise","It allows a complex plot","It creates a dramatic cast","It reproduces a long conversation"],"explain":"The short curtal sonnet compresses catalogue and conclusion.","kind":"form"},{"prompt":"In “counter, original, spare, strange,” what does “spare” most nearly suggest?","correct":"Uncommon, scant or sparsely occurring","options":["Uncommon, scant or sparsely occurring","Overly decorated and elaborate","Regularly repeated and predictable","Loud and sharply resonant"],"explain":"“Spare” contributes to the catalogue of unusual and contrasting qualities, suggesting something scant, rare or not abundant.","kind":"diction"},{"prompt":"Which phrase suggests irregular visual patterning?","correct":"Fickle, freckled","options":["Fickle, freckled","Past change","He fathers-forth","Glory be"],"explain":"The paired adjectives evoke varied and speckled surfaces.","kind":"imagery"},{"prompt":"Why are opposites placed together?","correct":"To show contrasting qualities belong within creation","options":["To show contrasting qualities belong within creation","To prove one quality defeats another","To establish chronology","To create a comic argument"],"explain":"The poem embraces contrasts as part of created variety.","kind":"interpretation"},{"prompt":"Which term describes the speaker's address to God?","correct":"Prayerful praise","options":["Prayerful praise","Satirical accusation","Courtly complaint","Mocking banter"],"explain":"The opening blessing and closing reference frame a devotional lyric.","kind":"genre"},{"prompt":"What does the final exclamation mark reinforce?","correct":"The intensity of concluding praise","options":["The intensity of concluding praise","An interruption in dialogue","A comic punchline","An unanswered question"],"explain":"The poem ends emphatically on divine permanence.","kind":"style"},{"prompt":"Which aspect of Hopkins's style is visible?","correct":"Inventive compounds and compressed diction","options":["Inventive compounds and compressed diction","Journalistic prose","Extended dialogue","Narrative realism"],"explain":"Unusual compounds are a hallmark of Hopkins's verbal invention.","kind":"style"},{"prompt":"What is the central paradox?","correct":"A changing world points towards unchanging divine beauty","options":["A changing world points towards unchanging divine beauty","Nature is absent and present","Only uniformity is beautiful","God is mortal"],"explain":"The poem holds mutable creation and immutable divinity together.","kind":"interpretation"},{"prompt":"Which statement captures the poem's attention to human and natural worlds?","correct":"It notices beauty in wild and cultivated forms","options":["It notices beauty in wild and cultivated forms","It rejects human work as ugly","It values only wilderness","Nature is decorative only"],"explain":"The catalogue includes natural forms and human trades and tools.","kind":"theme"},{"prompt":"What does Glory be to God function as?","correct":"A doxology or formula of praise","options":["A doxology or formula of praise","A question to merchants","A lament","A folk-ballad refrain"],"explain":"The phrase is a conventional expression of praise to God.","kind":"form"}];
 
-window.CURATED_POETRY_BANKS["our-casuarina-tree"] = [{"prompt":"Opening image","correct":"A huge python winding round the trunk","options":["A huge python winding round the trunk","A ship","A tower","A river"],"explain":"The creeper is compared to a huge python.","kind":"imagery"},{"prompt":"What climbs around the tree?","correct":"A creeper","options":["A creeper","A rose bush","Birds","A stream"],"explain":"The creeper winds around the trunk and climbs upward.","kind":"text"},{"prompt":"The tree wears like a scarf","correct":"The creeper","options":["The creeper","Snow","Woven cloth","Paper garland"],"explain":"The creeper's embrace is figured as a scarf.","kind":"simile"},{"prompt":"What gathers on the boughs?","correct":"Bird and bee","options":["Bird and bee","Eagles only","Peacocks only","Owls only"],"explain":"The opening stanza mentions birds and bees.","kind":"text"},{"prompt":"What sound fills the garden at night?","correct":"A sweet song without apparent end","options":["A sweet song without apparent end","Metallic ringing","Conversation","Thunder"],"explain":"The nocturnal song seems to have no close.","kind":"sound"},{"prompt":"Where does the speaker view the tree at dawn?","correct":"An open casement","options":["An open casement","A palace balcony","A boat","A hilltop"],"explain":"The second stanza begins with the casement opening.","kind":"setting"},{"prompt":"Which animal sits on the crest?","correct":"A grey baboon","options":["A grey baboon","A tiger","A deer","A peacock"],"explain":"A grey baboon sits statue-like on the tree.","kind":"text"},{"prompt":"What do the baboon's young do?","correct":"Leap and play on lower boughs","options":["Leap and play on lower boughs","Sleep under roots","Chase cows","Hide in the tank"],"explain":"The offspring play on lower branches.","kind":"text"},{"prompt":"What do kokilas do?","correct":"Hail the day","options":["Hail the day","Build nests in the tank","Chase baboons","Sing only at midnight"],"explain":"Their calls participate in the dawn scene.","kind":"text"},{"prompt":"What lies in the tree's shadow?","correct":"A broad tank with water-lilies","options":["A broad tank with water-lilies","A dry well","A road","A wheat field"],"explain":"The tree shades a tank where lilies spring.","kind":"setting"},{"prompt":"Water-lilies are compared to","correct":"Snow en masse","options":["Snow en masse","Stars","Flames","Birds"],"explain":"The lilies are compared to a mass of snow.","kind":"simile"},{"prompt":"Why is the tree dear?","correct":"It recalls childhood companions","options":["It recalls childhood companions","It is tallest","It provides timber","It marks an estate"],"explain":"Its emotional value exceeds its magnificence.","kind":"theme"},{"prompt":"What happened beneath the tree?","correct":"The speaker and companions played","options":["The speaker and companions played","A battle","A royal court","A school"],"explain":"Childhood play makes the tree dear.","kind":"memory"},{"prompt":"“Sweet companions” refers to","correct":"The speaker's lost loved ones","options":["The speaker's lost loved ones","Birds","Farmers","Tree planters"],"explain":"The address recalls companions who have died.","kind":"speaker"},{"prompt":"The tree becomes in memory","correct":"An emblem of childhood and lost loved ones","options":["An emblem of childhood and lost loved ones","Political authority","Commercial success","Urban progress"],"explain":"It is inseparable from beloved companions.","kind":"symbolism"},{"prompt":"“Hot tears” reveal","correct":"Grief and remembrance","options":["Grief and remembrance","Anger","Relief","Amusement"],"explain":"The phrase reveals the pain of memory.","kind":"tone"},{"prompt":"“Dirge-like murmur” suggests","correct":"A funeral lament","options":["A funeral lament","A dance tune","A command","A comic refrain"],"explain":"A dirge is a song of mourning.","kind":"sound"},{"prompt":"The murmur is compared to","correct":"The sea breaking on a shingle-beach","options":["The sea breaking on a shingle-beach","Desert wind","Rain","A river"],"explain":"The speaker compares the sound to breaking waves.","kind":"simile"},{"prompt":"The speaker interprets the murmur as","correct":"The tree's lament","options":["The tree's lament","A storm warning","A bird call","A celebration"],"explain":"The sound is imagined as an eerie lament.","kind":"personification"},{"prompt":"Where is a similar sound heard abroad?","correct":"By sheltered bays in distant lands","options":["By sheltered bays in distant lands","A market","A battlefield","An Indian cave"],"explain":"The sound recalls distant shores.","kind":"setting"},{"prompt":"Which countries are named?","correct":"France and Italy","options":["France and Italy","Greece and Egypt","England and Ireland","Spain and Portugal"],"explain":"The poem names the classic shores of France or Italy.","kind":"text"},{"prompt":"“Eye of faith” suggests","correct":"A spiritual apprehension of the unknown","options":["A spiritual apprehension of the unknown","A telescope","A literal eye","Forgotten memory"],"explain":"Faith makes the unknown spiritually familiar.","kind":"interpretation"},{"prompt":"What rises in the inner vision?","correct":"The tree in its remembered native setting","options":["The tree in its remembered native setting","A baboon portrait","A ship","A city"],"explain":"The sound summons the tree's remembered form.","kind":"memory"},{"prompt":"“Native clime” identifies","correct":"The speaker's homeland","options":["The speaker's homeland","A holiday destination","A mythical island","Classical Greece"],"explain":"The phrase contrasts home with distant Europe.","kind":"setting"},{"prompt":"The poem's dominant mode is","correct":"Elegiac meditation on memory and loss","options":["Elegiac meditation on memory and loss","Comic satire","Religious debate","Political ballad"],"explain":"Nature description becomes meditation on loss.","kind":"genre"},{"prompt":"What does the creeper's python-like form emphasise?","correct":"Its thick embrace around the trunk","options":["Its thick embrace around the trunk","Delicate petals","Movement through water","Resemblance to a bird"],"explain":"The simile makes the creeper seem massive and tightly wound.","kind":"simile"},{"prompt":"What does the tree's giant-like appearance suggest?","correct":"Its imposing height and presence","options":["Its imposing height and presence","Human speech","Weakness","Artificial construction"],"explain":"The tree dominates the speaker's childhood landscape.","kind":"imagery"},{"prompt":"What does the baboon's statue-like pose convey?","correct":"Stillness and watchfulness","options":["Stillness and watchfulness","Fury and attack","Fear of the tree","A comic dance"],"explain":"The simile captures a poised, motionless animal.","kind":"simile"},{"prompt":"What is the contrast between the baboon and its young?","correct":"The adult is still while the young are playful","options":["The adult is still while the young are playful","Both are asleep","The young are solemn","Both are hidden"],"explain":"The stanza contrasts the adult's stillness with the young baboons' activity.","kind":"contrast"},{"prompt":"What role do the kokilas play?","correct":"They provide a natural sound at dawn","options":["They provide a natural sound at dawn","They damage the tree","They carry the speaker away","They silence the garden"],"explain":"Their calls animate the early-morning setting.","kind":"sound"},{"prompt":"What does the tank add to the setting?","correct":"A reflective water scene with lilies","options":["A reflective water scene with lilies","A marketplace","A barren landscape","A mountain path"],"explain":"The lilies and tank create a scene beneath the tree.","kind":"setting"},{"prompt":"Why describe several animals and plants?","correct":"To recreate the living richness of childhood","options":["To recreate the living richness of childhood","To provide a scientific inventory","To distract from the tree","To introduce a fable"],"explain":"The natural details make the remembered setting vivid.","kind":"structure"},{"prompt":"What changes when the poem turns to companions?","correct":"Description becomes personal remembrance","options":["Description becomes personal remembrance","The poem becomes comic","The tree disappears","The setting moves to battle"],"explain":"The tree's significance is explained through childhood memories.","kind":"structure"},{"prompt":"What does the speaker's grief reveal?","correct":"The companions are lost through death","options":["The companions are lost through death","They moved village","They dislike the tree","They are fictional animals"],"explain":"The elegiac language makes their loss central.","kind":"interpretation"},{"prompt":"How does the tree function as a memorial?","correct":"It keeps the past emotionally present","options":["It keeps the past emotionally present","It records dates","It replaces the companions","It erases childhood"],"explain":"The tree acts as a living reminder of those who are gone.","kind":"symbolism"},{"prompt":"What is the effect of later sound imagery?","correct":"It carries memory across geographical distance","options":["It carries memory across geographical distance","It creates a battle","It interrupts the mood","It removes the speaker from the past"],"explain":"The remembered murmur links the distant speaker to the tree.","kind":"sound"},{"prompt":"Why mention distant European shores?","correct":"They contrast present distance with remembered home","options":["They contrast present distance with remembered home","They establish an itinerary","They identify botanical origin","They introduce political conflict"],"explain":"The foreign setting intensifies homesickness and remembrance.","kind":"setting"},{"prompt":"What does the sea sound evoke?","correct":"The murmur associated with the beloved tree","options":["The murmur associated with the beloved tree","A shipwreck","A festival","A childhood argument"],"explain":"The sound becomes a trigger for memory.","kind":"association"},{"prompt":"What does addressing the tree directly achieve?","correct":"It creates intimacy and immediacy","options":["It creates intimacy and immediacy","It makes a comic character","It introduces a human speaker","It turns the poem into debate"],"explain":"Direct address expresses affection for the tree.","kind":"apostrophe"},{"prompt":"What does the dedication accomplish?","correct":"It honours the tree through poetic remembrance","options":["It honours the tree through poetic remembrance","It asks readers to plant a forest","It explains an experiment","It condemns nature"],"explain":"The poem becomes an offering to the beloved tree.","kind":"ending"},{"prompt":"How is “Our Casuarina Tree” structured?","correct":"Five stanzas of eleven lines each","options":["Five stanzas of eleven lines each","Five stanzas of ten lines each","Four stanzas of fourteen lines each","A single stanza of fifty-five lines"],"explain":"The poem has fifty-five lines arranged in five eleven-line stanzas, as confirmed by the text and the Academy of American Poets’ presentation.","kind":"form"},{"prompt":"What is the significance of childhood?","correct":"It provides the emotional foundation of attachment","options":["It provides the emotional foundation of attachment","It is merely chronological","It is presented as shameful","It is unrelated to the tree"],"explain":"Childhood memory gives the tree its personal meaning.","kind":"theme"},{"prompt":"What does our in the title suggest?","correct":"Shared family memory and belonging","options":["Shared family memory and belonging","Legal ownership","A scientific name","Anonymity"],"explain":"The possessive conveys belonging and intimate association.","kind":"diction"},{"prompt":"How does the poem balance description and emotion?","correct":"Observation gradually opens into grief and dedication","options":["Observation gradually opens into grief and dedication","Emotion is absent","It alternates comic episodes","Description is scientific only"],"explain":"The movement from scene to memory gives the poem its arc.","kind":"structure"},{"prompt":"What does the remembered tree represent to an exile?","correct":"A continuing bond with home","options":["A continuing bond with home","A rejection of childhood","Wealth abroad","Political office"],"explain":"The tree connects the speaker to home while away.","kind":"symbolism"},{"prompt":"Why is this not simply nature description?","correct":"The tree is inseparable from personal loss and memory","options":["The tree is inseparable from personal loss and memory","It contains no natural imagery","It describes only Europe","It has no emotional speaker"],"explain":"The natural subject becomes a memorial for loved ones.","kind":"interpretation"},{"prompt":"What do repeated natural sounds achieve?","correct":"They make the setting alive and remembered","options":["They make the setting alive and remembered","They make it mechanical","They create silence","They turn it into a war song"],"explain":"Birdsong and murmur give the landscape auditory presence.","kind":"sound"},{"prompt":"What does the appeal against oblivion imply?","correct":"Time may erase what is loved","options":["Time may erase what is loved","The speaker wishes to forget","The tree has no link with memory","Poetry is rejected"],"explain":"The closing appeal asks love to preserve the tree from forgetting.","kind":"theme"},{"prompt":"Which quality of the tree matters most?","correct":"Its power to hold shared memories","options":["Its power to hold shared memories","Its timber value","Its rarity","Its boundary function"],"explain":"The poem values emotional association above practical use.","kind":"interpretation"},{"prompt":"What is the poem's final gesture?","correct":"A poetic consecration of the tree","options":["A poetic consecration of the tree","A farewell to nature","A return to childhood play","A scientific conclusion"],"explain":"The speaker dedicates the poem as an enduring tribute.","kind":"ending"}];
+window.CURATED_POETRY_BANKS["our-casuarina-tree"] = [
+  {
+    "prompt": "What is the creeper compared to in the opening image?",
+    "correct": "A huge python winding round the trunk",
+    "options": [
+      "A huge python winding round the trunk",
+      "A ship",
+      "A tower",
+      "A river"
+    ],
+    "explain": "The creeper is compared to a huge python.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What climbs around the tree?",
+    "correct": "A creeper",
+    "options": [
+      "A creeper",
+      "A rose bush",
+      "Birds",
+      "A stream"
+    ],
+    "explain": "The creeper winds around the trunk and climbs upward.",
+    "kind": "text"
+  },
+  {
+    "prompt": "The tree wears like a scarf",
+    "correct": "The creeper",
+    "options": [
+      "The creeper",
+      "Snow",
+      "Woven cloth",
+      "Paper garland"
+    ],
+    "explain": "The creeper's embrace is figured as a scarf.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "What gathers on the boughs?",
+    "correct": "Bird and bee",
+    "options": [
+      "Bird and bee",
+      "Eagles only",
+      "Peacocks only",
+      "Owls only"
+    ],
+    "explain": "The opening stanza mentions birds and bees.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What sound fills the garden at night?",
+    "correct": "A sweet song without apparent end",
+    "options": [
+      "A sweet song without apparent end",
+      "Metallic ringing",
+      "Conversation",
+      "Thunder"
+    ],
+    "explain": "The nocturnal song seems to have no close.",
+    "kind": "sound"
+  },
+  {
+    "prompt": "Where does the speaker view the tree at dawn?",
+    "correct": "An open casement",
+    "options": [
+      "An open casement",
+      "A palace balcony",
+      "A boat",
+      "A hilltop"
+    ],
+    "explain": "The second stanza begins with the casement opening.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "Which animal sits on the crest?",
+    "correct": "A grey baboon",
+    "options": [
+      "A grey baboon",
+      "A tiger",
+      "A deer",
+      "A peacock"
+    ],
+    "explain": "A grey baboon sits statue-like on the tree.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do the baboon's young do?",
+    "correct": "Leap and play on lower boughs",
+    "options": [
+      "Leap and play on lower boughs",
+      "Sleep under roots",
+      "Chase cows",
+      "Hide in the tank"
+    ],
+    "explain": "The offspring play on lower branches.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What do kokilas do?",
+    "correct": "Hail the day",
+    "options": [
+      "Hail the day",
+      "Build nests in the tank",
+      "Chase baboons",
+      "Sing only at midnight"
+    ],
+    "explain": "Their calls participate in the dawn scene.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What lies in the tree's shadow?",
+    "correct": "A broad tank with water-lilies",
+    "options": [
+      "A broad tank with water-lilies",
+      "A dry well",
+      "A road",
+      "A wheat field"
+    ],
+    "explain": "The tree shades a tank where lilies spring.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "Water-lilies are compared to",
+    "correct": "Snow en masse",
+    "options": [
+      "Snow en masse",
+      "Stars",
+      "Flames",
+      "Birds"
+    ],
+    "explain": "The lilies are compared to a mass of snow.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "Why is the tree dear?",
+    "correct": "It recalls childhood companions",
+    "options": [
+      "It recalls childhood companions",
+      "It is tallest",
+      "It provides timber",
+      "It marks an estate"
+    ],
+    "explain": "Its emotional value exceeds its magnificence.",
+    "kind": "theme"
+  },
+  {
+    "prompt": "What happened beneath the tree?",
+    "correct": "The speaker and companions played",
+    "options": [
+      "The speaker and companions played",
+      "A battle",
+      "A royal court",
+      "A school"
+    ],
+    "explain": "Childhood play makes the tree dear.",
+    "kind": "memory"
+  },
+  {
+    "prompt": "“Sweet companions” refers to",
+    "correct": "The speaker's lost loved ones",
+    "options": [
+      "The speaker's lost loved ones",
+      "Birds",
+      "Farmers",
+      "Tree planters"
+    ],
+    "explain": "The address recalls companions who have died.",
+    "kind": "speaker"
+  },
+  {
+    "prompt": "The tree becomes in memory",
+    "correct": "An emblem of childhood and lost loved ones",
+    "options": [
+      "An emblem of childhood and lost loved ones",
+      "Political authority",
+      "Commercial success",
+      "Urban progress"
+    ],
+    "explain": "It is inseparable from beloved companions.",
+    "kind": "symbolism"
+  },
+  {
+    "prompt": "“Hot tears” reveal",
+    "correct": "Grief and remembrance",
+    "options": [
+      "Grief and remembrance",
+      "Anger",
+      "Relief",
+      "Amusement"
+    ],
+    "explain": "The phrase reveals the pain of memory.",
+    "kind": "tone"
+  },
+  {
+    "prompt": "“Dirge-like murmur” suggests",
+    "correct": "A funeral lament",
+    "options": [
+      "A funeral lament",
+      "A dance tune",
+      "A command",
+      "A comic refrain"
+    ],
+    "explain": "A dirge is a song of mourning.",
+    "kind": "sound"
+  },
+  {
+    "prompt": "The murmur is compared to",
+    "correct": "The sea breaking on a shingle-beach",
+    "options": [
+      "The sea breaking on a shingle-beach",
+      "Desert wind",
+      "Rain",
+      "A river"
+    ],
+    "explain": "The speaker compares the sound to breaking waves.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "The speaker interprets the murmur as",
+    "correct": "The tree's lament",
+    "options": [
+      "The tree's lament",
+      "A storm warning",
+      "A bird call",
+      "A celebration"
+    ],
+    "explain": "The sound is imagined as an eerie lament.",
+    "kind": "personification"
+  },
+  {
+    "prompt": "Where is a similar sound heard abroad?",
+    "correct": "By sheltered bays in distant lands",
+    "options": [
+      "By sheltered bays in distant lands",
+      "A market",
+      "A battlefield",
+      "An Indian cave"
+    ],
+    "explain": "The sound recalls distant shores.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "Which countries are named?",
+    "correct": "France and Italy",
+    "options": [
+      "France and Italy",
+      "Greece and Egypt",
+      "England and Ireland",
+      "Spain and Portugal"
+    ],
+    "explain": "The poem names the classic shores of France or Italy.",
+    "kind": "text"
+  },
+  {
+    "prompt": "“Eye of faith” suggests",
+    "correct": "A spiritual apprehension of the unknown",
+    "options": [
+      "A spiritual apprehension of the unknown",
+      "A telescope",
+      "A literal eye",
+      "Forgotten memory"
+    ],
+    "explain": "Faith makes the unknown spiritually familiar.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "What rises in the inner vision?",
+    "correct": "The tree in its remembered native setting",
+    "options": [
+      "The tree in its remembered native setting",
+      "A baboon portrait",
+      "A ship",
+      "A city"
+    ],
+    "explain": "The sound summons the tree's remembered form.",
+    "kind": "memory"
+  },
+  {
+    "prompt": "“Native clime” identifies",
+    "correct": "The speaker's homeland",
+    "options": [
+      "The speaker's homeland",
+      "A holiday destination",
+      "A mythical island",
+      "Classical Greece"
+    ],
+    "explain": "The phrase contrasts home with distant Europe.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "The poem's dominant mode is",
+    "correct": "Elegiac meditation on memory and loss",
+    "options": [
+      "Elegiac meditation on memory and loss",
+      "Comic satire",
+      "Religious debate",
+      "Political ballad"
+    ],
+    "explain": "Nature description becomes meditation on loss.",
+    "kind": "genre"
+  },
+  {
+    "prompt": "What does the creeper's python-like form emphasise?",
+    "correct": "Its thick embrace around the trunk",
+    "options": [
+      "Its thick embrace around the trunk",
+      "Delicate petals",
+      "Movement through water",
+      "Resemblance to a bird"
+    ],
+    "explain": "The simile makes the creeper seem massive and tightly wound.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "What does the tree's giant-like appearance suggest?",
+    "correct": "Its imposing height and presence",
+    "options": [
+      "Its imposing height and presence",
+      "Human speech",
+      "Weakness",
+      "Artificial construction"
+    ],
+    "explain": "The tree dominates the speaker's childhood landscape.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What does the baboon's statue-like pose convey?",
+    "correct": "Stillness and watchfulness",
+    "options": [
+      "Stillness and watchfulness",
+      "Fury and attack",
+      "Fear of the tree",
+      "A comic dance"
+    ],
+    "explain": "The simile captures a poised, motionless animal.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "What is the contrast between the baboon and its young?",
+    "correct": "The adult is still while the young are playful",
+    "options": [
+      "The adult is still while the young are playful",
+      "Both are asleep",
+      "The young are solemn",
+      "Both are hidden"
+    ],
+    "explain": "The stanza contrasts the adult's stillness with the young baboons' activity.",
+    "kind": "contrast"
+  },
+  {
+    "prompt": "What role do the kokilas play?",
+    "correct": "They provide a natural sound at dawn",
+    "options": [
+      "They provide a natural sound at dawn",
+      "They damage the tree",
+      "They carry the speaker away",
+      "They silence the garden"
+    ],
+    "explain": "Their calls animate the early-morning setting.",
+    "kind": "sound"
+  },
+  {
+    "prompt": "What does the tank add to the setting?",
+    "correct": "A reflective water scene with lilies",
+    "options": [
+      "A reflective water scene with lilies",
+      "A marketplace",
+      "A barren landscape",
+      "A mountain path"
+    ],
+    "explain": "The lilies and tank create a scene beneath the tree.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "Why describe several animals and plants?",
+    "correct": "To recreate the living richness of childhood",
+    "options": [
+      "To recreate the living richness of childhood",
+      "To provide a scientific inventory",
+      "To distract from the tree",
+      "To introduce a fable"
+    ],
+    "explain": "The natural details make the remembered setting vivid.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What changes when the poem turns to companions?",
+    "correct": "Description becomes personal remembrance",
+    "options": [
+      "Description becomes personal remembrance",
+      "The poem becomes comic",
+      "The tree disappears",
+      "The setting moves to battle"
+    ],
+    "explain": "The tree's significance is explained through childhood memories.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What does the speaker's grief reveal?",
+    "correct": "The companions are lost through death",
+    "options": [
+      "The companions are lost through death",
+      "They moved village",
+      "They dislike the tree",
+      "They are fictional animals"
+    ],
+    "explain": "The elegiac language makes their loss central.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "How does the tree function as a memorial?",
+    "correct": "It keeps the past emotionally present",
+    "options": [
+      "It keeps the past emotionally present",
+      "It records dates",
+      "It replaces the companions",
+      "It erases childhood"
+    ],
+    "explain": "The tree acts as a living reminder of those who are gone.",
+    "kind": "symbolism"
+  },
+  {
+    "prompt": "What is the effect of later sound imagery?",
+    "correct": "It carries memory across geographical distance",
+    "options": [
+      "It carries memory across geographical distance",
+      "It creates a battle",
+      "It interrupts the mood",
+      "It removes the speaker from the past"
+    ],
+    "explain": "The remembered murmur links the distant speaker to the tree.",
+    "kind": "sound"
+  },
+  {
+    "prompt": "Why mention distant European shores?",
+    "correct": "They contrast present distance with remembered home",
+    "options": [
+      "They contrast present distance with remembered home",
+      "They establish an itinerary",
+      "They identify botanical origin",
+      "They introduce political conflict"
+    ],
+    "explain": "The foreign setting intensifies homesickness and remembrance.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "What does the sea sound evoke?",
+    "correct": "The murmur associated with the beloved tree",
+    "options": [
+      "The murmur associated with the beloved tree",
+      "A shipwreck",
+      "A festival",
+      "A childhood argument"
+    ],
+    "explain": "The sound becomes a trigger for memory.",
+    "kind": "association"
+  },
+  {
+    "prompt": "What does addressing the tree directly achieve?",
+    "correct": "It creates intimacy and immediacy",
+    "options": [
+      "It creates intimacy and immediacy",
+      "It makes a comic character",
+      "It introduces a human speaker",
+      "It turns the poem into debate"
+    ],
+    "explain": "Direct address expresses affection for the tree.",
+    "kind": "apostrophe"
+  },
+  {
+    "prompt": "What does the dedication accomplish?",
+    "correct": "It honours the tree through poetic remembrance",
+    "options": [
+      "It honours the tree through poetic remembrance",
+      "It asks readers to plant a forest",
+      "It explains an experiment",
+      "It condemns nature"
+    ],
+    "explain": "The poem becomes an offering to the beloved tree.",
+    "kind": "ending"
+  },
+  {
+    "prompt": "How many lines does “Our Casuarina Tree” contain?",
+    "correct": "Fifty-five lines",
+    "options": [
+      "Five stanzas of eleven lines each",
+      "Five stanzas of ten lines each",
+      "Four stanzas of fourteen lines each",
+      "A single stanza of fifty-five lines"
+    ],
+    "explain": "The poem contains 55 lines. The 1882 text does not support the claim that it is arranged in five equal eleven-line stanzas; stanza divisions should not be imposed without an identified edition that prints them.",
+    "kind": "form"
+  },
+  {
+    "prompt": "What is the significance of childhood?",
+    "correct": "It provides the emotional foundation of attachment",
+    "options": [
+      "It provides the emotional foundation of attachment",
+      "It is merely chronological",
+      "It is presented as shameful",
+      "It is unrelated to the tree"
+    ],
+    "explain": "Childhood memory gives the tree its personal meaning.",
+    "kind": "theme"
+  },
+  {
+    "prompt": "What does our in the title suggest?",
+    "correct": "Shared family memory and belonging",
+    "options": [
+      "Shared family memory and belonging",
+      "Legal ownership",
+      "A scientific name",
+      "Anonymity"
+    ],
+    "explain": "The possessive conveys belonging and intimate association.",
+    "kind": "diction"
+  },
+  {
+    "prompt": "How does the poem balance description and emotion?",
+    "correct": "Observation gradually opens into grief and dedication",
+    "options": [
+      "Observation gradually opens into grief and dedication",
+      "Emotion is absent",
+      "It alternates comic episodes",
+      "Description is scientific only"
+    ],
+    "explain": "The movement from scene to memory gives the poem its arc.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "What does the remembered tree represent to an exile?",
+    "correct": "A continuing bond with home",
+    "options": [
+      "A continuing bond with home",
+      "A rejection of childhood",
+      "Wealth abroad",
+      "Political office"
+    ],
+    "explain": "The tree connects the speaker to home while away.",
+    "kind": "symbolism"
+  },
+  {
+    "prompt": "Why is this not simply nature description?",
+    "correct": "The tree is inseparable from personal loss and memory",
+    "options": [
+      "The tree is inseparable from personal loss and memory",
+      "It contains no natural imagery",
+      "It describes only Europe",
+      "It has no emotional speaker"
+    ],
+    "explain": "The natural subject becomes a memorial for loved ones.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "What do repeated natural sounds achieve?",
+    "correct": "They make the setting alive and remembered",
+    "options": [
+      "They make the setting alive and remembered",
+      "They make it mechanical",
+      "They create silence",
+      "They turn it into a war song"
+    ],
+    "explain": "Birdsong and murmur give the landscape auditory presence.",
+    "kind": "sound"
+  },
+  {
+    "prompt": "What does the appeal against oblivion imply?",
+    "correct": "Time may erase what is loved",
+    "options": [
+      "Time may erase what is loved",
+      "The speaker wishes to forget",
+      "The tree has no link with memory",
+      "Poetry is rejected"
+    ],
+    "explain": "The closing appeal asks love to preserve the tree from forgetting.",
+    "kind": "theme"
+  },
+  {
+    "prompt": "Which quality of the tree matters most?",
+    "correct": "Its power to hold shared memories",
+    "options": [
+      "Its power to hold shared memories",
+      "Its timber value",
+      "Its rarity",
+      "Its boundary function"
+    ],
+    "explain": "The poem values emotional association above practical use.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "What is the poem's final gesture?",
+    "correct": "A poetic consecration of the tree",
+    "options": [
+      "A poetic consecration of the tree",
+      "A farewell to nature",
+      "A return to childhood play",
+      "A scientific conclusion"
+    ],
+    "explain": "The speaker dedicates the poem as an enduring tribute.",
+    "kind": "ending"
+  }
+];
 
-window.CURATED_POETRY_BANKS["palanquin-bearers"] = [{"prompt":"Who speaks?","correct":"The palanquin-bearers","options":["The palanquin-bearers","The bride","A guard","A merchant"],"explain":"The lyric gives voice to the bearers.","kind":"speaker"},{"prompt":"What is carried?","correct":"A woman in a palanquin","options":["A woman in a palanquin","A royal chest","A statue","A basket"],"explain":"“We bear her along” establishes the action.","kind":"setting"},{"prompt":"“Lightly, O lightly” emphasises","correct":"Gentle rhythmic movement","options":["Gentle rhythmic movement","Heavy exhaustion","Anger","A halt"],"explain":"Repetition suggests delicate swaying.","kind":"diction"},{"prompt":"First simile for the woman","correct":"A flower in the wind","options":["A flower in the wind","A bird in a cage","A star","A pearl"],"explain":"Her swaying resembles a flower moved by wind.","kind":"simile"},{"prompt":"“She skims like a bird” suggests","correct":"Lightness and grace","options":["Lightness and grace","Fear","Weight","Stillness"],"explain":"The bird simile conveys delicate motion.","kind":"simile"},{"prompt":"She is compared to what in line four?","correct":"A laugh from the lips of a dream","options":["A laugh from the lips of a dream","A storm","A bell","A flame"],"explain":"The image makes her movement dreamlike.","kind":"simile"},{"prompt":"Repeated closing line","correct":"“We bear her along like a pearl on a string”","options":["“We bear her along like a pearl on a string”","“She floats like a laugh”","“Softly, O softly”","“She springs like a beam”"],"explain":"The pearl image closes both stanzas.","kind":"refrain"},{"prompt":"The pearl suggests","correct":"Preciousness and careful adornment","options":["Preciousness and careful adornment","Roughness","Aggression","Neglect"],"explain":"The woman is figured as precious.","kind":"symbolism"},{"prompt":"Second stanza begins with","correct":"Softly","options":["Softly","Sadly","Silently","Swiftly"],"explain":"The second stanza shifts from lightly to softly.","kind":"text"},{"prompt":"Second stanza compares her to","correct":"A star in the dew of the song","options":["A star in the dew of the song","A moon","A flower","A flame"],"explain":"The star image adds luminosity.","kind":"simile"},{"prompt":"“She springs like a beam” evokes","correct":"Brightness and energy","options":["Brightness and energy","Weight","Confinement","A slow procession"],"explain":"The beam suggests bright, lively movement.","kind":"imagery"},{"prompt":"“She falls like a tear” introduces","correct":"Tenderness and possible sorrow","options":["Tenderness and possible sorrow","Anger","Greed","Excitement alone"],"explain":"The tear complicates the cheerful song.","kind":"simile"},{"prompt":"The two stanzas contrast","correct":"Gaiety and lightness with tenderness","options":["Gaiety and lightness with tenderness","Anger and comedy","Night and battle","Two speakers"],"explain":"The mood shifts from buoyancy to tenderness.","kind":"structure"},{"prompt":"The poem's form is","correct":"Two six-line stanzas","options":["Two six-line stanzas","A sonnet","A blank-verse monologue","A long ballad"],"explain":"The lyric consists of two sestets.","kind":"form"},{"prompt":"Each stanza's rhyme scheme is","correct":"AABBCC","options":["AABBCC","ABABCD","ABBA CDDC","AAAAAA"],"explain":"Each stanza uses rhyming couplets.","kind":"rhyme"},{"prompt":"Rhythm imitates","correct":"The palanquin's sway","options":["The palanquin's sway","Marching soldiers","A courtroom","Silence"],"explain":"The lilting rhythm accompanies the bearers' steps.","kind":"prosody"},{"prompt":"The refrain","correct":"Reinforces motion and unifies the song","options":["Reinforces motion and unifies the song","Introduces a plot","Interrupts the scene","Changes the speaker"],"explain":"The repeated line returns to the bearers' movement.","kind":"refrain"},{"prompt":"Musicality comes from","correct":"Repetition and end rhyme","options":["Repetition and end rhyme","Harsh clusters alone","Prose punctuation","No rhyme"],"explain":"Repeated adverbs and rhymes create melody.","kind":"sound"},{"prompt":"“Gaily” suggests","correct":"A cheerful buoyancy","options":["A cheerful buoyancy","Hostility","Mourning","Exhaustion"],"explain":"The word marks the first stanza's joyful tone.","kind":"tone"},{"prompt":"“Foam of a stream” contributes","correct":"Fluidity and lightness","options":["Fluidity and lightness","Dry heat","Mechanical weight","Darkness"],"explain":"The image extends delicate movement.","kind":"imagery"},{"prompt":"Why no direct speech from the woman?","correct":"The scene is filtered through the bearers' song","options":["The scene is filtered through the bearers' song","She is absent","It is a deposition","They cannot see her"],"explain":"The collective voice frames her passage from outside.","kind":"voice"},{"prompt":"“We” establishes","correct":"A shared collective voice","options":["A shared collective voice","A solitary narrator","A dialogue","A group of merchants"],"explain":"The bearers speak together.","kind":"voice"},{"prompt":"A central theme is","correct":"Graceful movement and tender ceremony","options":["Graceful movement and tender ceremony","Industrial exploitation","Political rebellion","Urban loneliness"],"explain":"The lyric dwells on the beauty of carrying the woman.","kind":"theme"},{"prompt":"The cultural practice represented is","correct":"Carrying a woman in a palanquin","options":["Carrying a woman in a palanquin","Harvest dance","Boat race","Royal hunt"],"explain":"The palanquin is the central cultural object.","kind":"context"},{"prompt":"The bride's tear may suggest","correct":"A transition with mixed feelings","options":["A transition with mixed feelings","Physical injury","Anger at bearers","A failed ceremony"],"explain":"The tear introduces sadness alongside celebration.","kind":"interpretation"},{"prompt":"What is the function of the repeated vocative O?","correct":"It gives the song a performative musical quality","options":["It gives the song a performative musical quality","It marks a question","It introduces a narrator","It signals anger"],"explain":"The vocative heightens the song-like address and rhythm.","kind":"style"},{"prompt":"What does the collective we reveal?","correct":"The bearers act and sing as a group","options":["The bearers act and sing as a group","One isolated traveller","The bride's family","Palace musicians"],"explain":"The first-person plural identifies the bearers collectively.","kind":"voice"},{"prompt":"What does sway suggest?","correct":"Gentle side-to-side movement","options":["Gentle side-to-side movement","A sudden fall","A rapid run","A fixed posture"],"explain":"The verb conveys the palanquin's rhythmic motion.","kind":"diction"},{"prompt":"How does the bird image relate to the task?","correct":"It makes the carried woman seem weightless","options":["It makes the carried woman seem weightless","It suggests she is trapped","It depicts hunters","It creates a fable"],"explain":"The bird simile stresses lightness and grace.","kind":"imagery"},{"prompt":"What is implied by comparing her to a flower?","correct":"Delicacy and beauty","options":["Delicacy and beauty","Hardness and age","Authority","Danger"],"explain":"The flower simile presents her as fragile and graceful.","kind":"simile"},{"prompt":"Why is the pearl image effective?","correct":"It combines preciousness with the image of a string carrying it","options":["It combines preciousness with the image of a string carrying it","It describes clothing","It suggests a storm","It names an instrument"],"explain":"The pearl is precious and imagined moving along a string.","kind":"simile"},{"prompt":"What does the short line structure contribute?","correct":"A light, easily carried rhythm","options":["A light, easily carried rhythm","A slow epic narrative","A formal argument","A prose effect"],"explain":"Short lyric lines suit the bearers' rhythmic movement.","kind":"prosody"},{"prompt":"What is the relation between sound and action?","correct":"The cadence accompanies the carrying","options":["The cadence accompanies the carrying","Sound opposes movement","The poem is silent","The bearers stop singing"],"explain":"The lilting rhythm echoes the palanquin's motion.","kind":"prosody"},{"prompt":"Which image is associated with a dream?","correct":"A laugh from the lips of a dream","options":["A laugh from the lips of a dream","A flower in the wind","A pearl on a string","A star in dew"],"explain":"The dream image gives movement an ethereal quality.","kind":"text"},{"prompt":"What does the star image add?","correct":"Radiance and delicacy","options":["Radiance and delicacy","Heaviness","Fear","Anger"],"explain":"The star suggests brightness and delicacy.","kind":"imagery"},{"prompt":"What emotional shade enters through the tear?","correct":"Pathos","options":["Pathos","Mockery","Triumph","Indifference"],"explain":"The tear adds a tender, potentially sorrowful note.","kind":"tone"},{"prompt":"Does the poem narrate the woman's life?","correct":"No; it concentrates on the moment of carrying","options":["No; it concentrates on the moment of carrying","Yes, her childhood","Yes, a war","It is botanical description"],"explain":"The lyric focuses on the visual and rhythmic moment of passage.","kind":"genre"},{"prompt":"What does the repeated closing comparison achieve?","correct":"It gives each stanza a memorable refrain","options":["It gives each stanza a memorable refrain","It introduces a setting","It changes point of view","It gives a moral"],"explain":"The repeated pearl comparison binds the stanzas.","kind":"structure"},{"prompt":"Which description fits the imagery?","correct":"Delicate natural and dreamlike similes","options":["Delicate natural and dreamlike similes","Industrial metaphors","Military weapons","Legal comparisons"],"explain":"Flowers, birds, stars, tears and pearls shape the imagery.","kind":"imagery"},{"prompt":"What is the bearers' attitude?","correct":"Tender and admiring","options":["Tender and admiring","Hostile","Indifferent","Mocking"],"explain":"The careful similes express admiration and tenderness.","kind":"tone"},{"prompt":"What does the palanquin signify?","correct":"A traditional mode of ceremonial transport","options":["A traditional mode of ceremonial transport","A battlefield vehicle","A musical stage","A market stall"],"explain":"The poem centres on a woman carried in a palanquin.","kind":"context"},{"prompt":"Why describe the movement as lightly?","correct":"The bearers emphasise gentleness","options":["The bearers emphasise gentleness","The object is empty","They are racing","They describe a storm"],"explain":"The adverb conveys care and a delicate pace.","kind":"interpretation"},{"prompt":"What is the effect of alternating joy and tears?","correct":"It makes the passage emotionally nuanced","options":["It makes the passage emotionally nuanced","It removes tenderness","It creates comic conflict","It becomes satire"],"explain":"The lyric balances gaiety with a softer emotional note.","kind":"structure"},{"prompt":"Which poetic device is central to the woman's portrayal?","correct":"Simile","options":["Simile","Allegory","Paradox","Pun"],"explain":"Repeated comparisons define her graceful movement.","kind":"figure"},{"prompt":"What does foam contribute to the stream comparison?","correct":"Softness and fluid movement","options":["Softness and fluid movement","Metal and weight","Stillness","Dryness"],"explain":"Foam suggests delicate, flowing movement.","kind":"imagery"},{"prompt":"What kind of lyric is this?","correct":"A song-like lyric voiced by workers","options":["A song-like lyric voiced by workers","A ruler's monologue","A sonnet to a rival","A satirical ode"],"explain":"The bearers' collective song gives the poem its lyric character.","kind":"genre"},{"prompt":"What does the first-person plural imply about labour?","correct":"The task is shared and coordinated","options":["The task is shared and coordinated","Work is solitary","The bride carries the bearers","The task is imaginary"],"explain":"The bearers' shared voice suggests coordinated effort.","kind":"interpretation"},{"prompt":"What makes the poem musical?","correct":"Refrain, rhyme, repetition and lilting cadence","options":["Refrain, rhyme, repetition and lilting cadence","Long prose sentences","Unrhymed argument","Technical vocabulary"],"explain":"The lyric relies on recurring sound patterns.","kind":"sound"},{"prompt":"What is the principal visual impression?","correct":"A graceful, floating passage","options":["A graceful, floating passage","A violent collision","A stationary display","A hurried chase"],"explain":"The images make the movement appear almost weightless.","kind":"imagery"},{"prompt":"Which statement summarises the poem?","correct":"Bearers sing of a woman's delicate, swaying passage","options":["Bearers sing of a woman's delicate, swaying passage","A bride describes her wedding","A merchant advertises a palanquin","A traveller recounts battle"],"explain":"The poem is a musical portrayal of ceremonial carrying.","kind":"theme"}];
+window.CURATED_POETRY_BANKS["palanquin-bearers"] = [
+  {
+    "prompt": "Who speaks in “Palanquin-Bearers”?",
+    "correct": "The palanquin-bearers",
+    "options": [
+      "The palanquin-bearers",
+      "The bride",
+      "A guard",
+      "A merchant"
+    ],
+    "explain": "The lyric gives voice to the bearers.",
+    "kind": "speaker"
+  },
+  {
+    "prompt": "What is carried?",
+    "correct": "A woman in a palanquin",
+    "options": [
+      "A woman in a palanquin",
+      "A royal chest",
+      "A statue",
+      "A basket"
+    ],
+    "explain": "“We bear her along” establishes the action.",
+    "kind": "setting"
+  },
+  {
+    "prompt": "“Lightly, O lightly” emphasises",
+    "correct": "Gentle rhythmic movement",
+    "options": [
+      "Gentle rhythmic movement",
+      "Heavy exhaustion",
+      "Anger",
+      "A halt"
+    ],
+    "explain": "Repetition suggests delicate swaying.",
+    "kind": "diction"
+  },
+  {
+    "prompt": "First simile for the woman",
+    "correct": "A flower in the wind",
+    "options": [
+      "A flower in the wind",
+      "A bird in a cage",
+      "A star",
+      "A pearl"
+    ],
+    "explain": "Her swaying resembles a flower moved by wind.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "“She skims like a bird” suggests",
+    "correct": "Lightness and grace",
+    "options": [
+      "Lightness and grace",
+      "Fear",
+      "Weight",
+      "Stillness"
+    ],
+    "explain": "The bird simile conveys delicate motion.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "She is compared to what in line four?",
+    "correct": "A laugh from the lips of a dream",
+    "options": [
+      "A laugh from the lips of a dream",
+      "A storm",
+      "A bell",
+      "A flame"
+    ],
+    "explain": "The image makes her movement dreamlike.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "Repeated closing line",
+    "correct": "“We bear her along like a pearl on a string”",
+    "options": [
+      "“We bear her along like a pearl on a string”",
+      "“She floats like a laugh”",
+      "“Softly, O softly”",
+      "“She springs like a beam”"
+    ],
+    "explain": "The pearl image closes both stanzas.",
+    "kind": "refrain"
+  },
+  {
+    "prompt": "The pearl suggests",
+    "correct": "Preciousness and careful adornment",
+    "options": [
+      "Preciousness and careful adornment",
+      "Roughness",
+      "Aggression",
+      "Neglect"
+    ],
+    "explain": "The woman is figured as precious.",
+    "kind": "symbolism"
+  },
+  {
+    "prompt": "Second stanza begins with",
+    "correct": "Softly",
+    "options": [
+      "Softly",
+      "Sadly",
+      "Silently",
+      "Swiftly"
+    ],
+    "explain": "The second stanza shifts from lightly to softly.",
+    "kind": "text"
+  },
+  {
+    "prompt": "Second stanza compares her to",
+    "correct": "A star in the dew of the song",
+    "options": [
+      "A star in the dew of the song",
+      "A moon",
+      "A flower",
+      "A flame"
+    ],
+    "explain": "The star image adds luminosity.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "“She springs like a beam” evokes",
+    "correct": "Brightness and energy",
+    "options": [
+      "Brightness and energy",
+      "Weight",
+      "Confinement",
+      "A slow procession"
+    ],
+    "explain": "The beam suggests bright, lively movement.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "“She falls like a tear” introduces",
+    "correct": "Tenderness and possible sorrow",
+    "options": [
+      "Tenderness and possible sorrow",
+      "Anger",
+      "Greed",
+      "Excitement alone"
+    ],
+    "explain": "The tear complicates the cheerful song.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "The two stanzas contrast",
+    "correct": "Gaiety and lightness with tenderness",
+    "options": [
+      "Gaiety and lightness with tenderness",
+      "Anger and comedy",
+      "Night and battle",
+      "Two speakers"
+    ],
+    "explain": "The mood shifts from buoyancy to tenderness.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "The poem's form is",
+    "correct": "Two six-line stanzas",
+    "options": [
+      "Two six-line stanzas",
+      "A sonnet",
+      "A blank-verse monologue",
+      "A long ballad"
+    ],
+    "explain": "The lyric consists of two sestets.",
+    "kind": "form"
+  },
+  {
+    "prompt": "Each stanza's rhyme scheme is",
+    "correct": "AABBCC",
+    "options": [
+      "AABBCC",
+      "ABABCD",
+      "ABBA CDDC",
+      "AAAAAA"
+    ],
+    "explain": "Each stanza uses rhyming couplets.",
+    "kind": "rhyme"
+  },
+  {
+    "prompt": "Rhythm imitates",
+    "correct": "The palanquin's sway",
+    "options": [
+      "The palanquin's sway",
+      "Marching soldiers",
+      "A courtroom",
+      "Silence"
+    ],
+    "explain": "The lilting rhythm accompanies the bearers' steps.",
+    "kind": "prosody"
+  },
+  {
+    "prompt": "The refrain",
+    "correct": "Reinforces motion and unifies the song",
+    "options": [
+      "Reinforces motion and unifies the song",
+      "Introduces a plot",
+      "Interrupts the scene",
+      "Changes the speaker"
+    ],
+    "explain": "The repeated line returns to the bearers' movement.",
+    "kind": "refrain"
+  },
+  {
+    "prompt": "Musicality comes from",
+    "correct": "Repetition and end rhyme",
+    "options": [
+      "Repetition and end rhyme",
+      "Harsh clusters alone",
+      "Prose punctuation",
+      "No rhyme"
+    ],
+    "explain": "Repeated adverbs and rhymes create melody.",
+    "kind": "sound"
+  },
+  {
+    "prompt": "“Gaily” suggests",
+    "correct": "A cheerful buoyancy",
+    "options": [
+      "A cheerful buoyancy",
+      "Hostility",
+      "Mourning",
+      "Exhaustion"
+    ],
+    "explain": "The word marks the first stanza's joyful tone.",
+    "kind": "tone"
+  },
+  {
+    "prompt": "“Foam of a stream” contributes",
+    "correct": "Fluidity and lightness",
+    "options": [
+      "Fluidity and lightness",
+      "Dry heat",
+      "Mechanical weight",
+      "Darkness"
+    ],
+    "explain": "The image extends delicate movement.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "Why no direct speech from the woman?",
+    "correct": "The scene is filtered through the bearers' song",
+    "options": [
+      "The scene is filtered through the bearers' song",
+      "She is absent",
+      "It is a deposition",
+      "They cannot see her"
+    ],
+    "explain": "The collective voice frames her passage from outside.",
+    "kind": "voice"
+  },
+  {
+    "prompt": "“We” establishes",
+    "correct": "A shared collective voice",
+    "options": [
+      "A shared collective voice",
+      "A solitary narrator",
+      "A dialogue",
+      "A group of merchants"
+    ],
+    "explain": "The bearers speak together.",
+    "kind": "voice"
+  },
+  {
+    "prompt": "A central theme is",
+    "correct": "Graceful movement and tender ceremony",
+    "options": [
+      "Graceful movement and tender ceremony",
+      "Industrial exploitation",
+      "Political rebellion",
+      "Urban loneliness"
+    ],
+    "explain": "The lyric dwells on the beauty of carrying the woman.",
+    "kind": "theme"
+  },
+  {
+    "prompt": "The cultural practice represented is",
+    "correct": "Carrying a woman in a palanquin",
+    "options": [
+      "Carrying a woman in a palanquin",
+      "Harvest dance",
+      "Boat race",
+      "Royal hunt"
+    ],
+    "explain": "The palanquin is the central cultural object.",
+    "kind": "context"
+  },
+  {
+    "prompt": "What emotional effect does the simile “She falls like a tear from the eyes of a bride” introduce?",
+    "correct": "A tender note of possible sorrow within the lilting song",
+    "options": [
+      "A transition with mixed feelings",
+      "Physical injury",
+      "Anger at bearers",
+      "A failed ceremony"
+    ],
+    "explain": "The tear image introduces pathos and qualifies the song’s buoyancy. The line compares her to a tear from a bride’s eyes; it does not by itself establish that the carried woman is literally a bride.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "What is the function of the repeated vocative O?",
+    "correct": "It gives the song a performative musical quality",
+    "options": [
+      "It gives the song a performative musical quality",
+      "It marks a question",
+      "It introduces a narrator",
+      "It signals anger"
+    ],
+    "explain": "The vocative heightens the song-like address and rhythm.",
+    "kind": "style"
+  },
+  {
+    "prompt": "What does the collective we reveal?",
+    "correct": "The bearers act and sing as a group",
+    "options": [
+      "The bearers act and sing as a group",
+      "One isolated traveller",
+      "The bride's family",
+      "Palace musicians"
+    ],
+    "explain": "The first-person plural identifies the bearers collectively.",
+    "kind": "voice"
+  },
+  {
+    "prompt": "What does sway suggest?",
+    "correct": "Gentle side-to-side movement",
+    "options": [
+      "Gentle side-to-side movement",
+      "A sudden fall",
+      "A rapid run",
+      "A fixed posture"
+    ],
+    "explain": "The verb conveys the palanquin's rhythmic motion.",
+    "kind": "diction"
+  },
+  {
+    "prompt": "How does the bird image relate to the task?",
+    "correct": "It makes the carried woman seem weightless",
+    "options": [
+      "It makes the carried woman seem weightless",
+      "It suggests she is trapped",
+      "It depicts hunters",
+      "It creates a fable"
+    ],
+    "explain": "The bird simile stresses lightness and grace.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What is implied by comparing her to a flower?",
+    "correct": "Delicacy and beauty",
+    "options": [
+      "Delicacy and beauty",
+      "Hardness and age",
+      "Authority",
+      "Danger"
+    ],
+    "explain": "The flower simile presents her as fragile and graceful.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "Why is the pearl image effective?",
+    "correct": "It combines preciousness with the image of a string carrying it",
+    "options": [
+      "It combines preciousness with the image of a string carrying it",
+      "It describes clothing",
+      "It suggests a storm",
+      "It names an instrument"
+    ],
+    "explain": "The pearl is precious and imagined moving along a string.",
+    "kind": "simile"
+  },
+  {
+    "prompt": "What does the short line structure contribute?",
+    "correct": "A light, easily carried rhythm",
+    "options": [
+      "A light, easily carried rhythm",
+      "A slow epic narrative",
+      "A formal argument",
+      "A prose effect"
+    ],
+    "explain": "Short lyric lines suit the bearers' rhythmic movement.",
+    "kind": "prosody"
+  },
+  {
+    "prompt": "What is the relation between sound and action?",
+    "correct": "The cadence accompanies the carrying",
+    "options": [
+      "The cadence accompanies the carrying",
+      "Sound opposes movement",
+      "The poem is silent",
+      "The bearers stop singing"
+    ],
+    "explain": "The lilting rhythm echoes the palanquin's motion.",
+    "kind": "prosody"
+  },
+  {
+    "prompt": "Which image is associated with a dream?",
+    "correct": "A laugh from the lips of a dream",
+    "options": [
+      "A laugh from the lips of a dream",
+      "A flower in the wind",
+      "A pearl on a string",
+      "A star in dew"
+    ],
+    "explain": "The dream image gives movement an ethereal quality.",
+    "kind": "text"
+  },
+  {
+    "prompt": "What does the star image add?",
+    "correct": "Radiance and delicacy",
+    "options": [
+      "Radiance and delicacy",
+      "Heaviness",
+      "Fear",
+      "Anger"
+    ],
+    "explain": "The star suggests brightness and delicacy.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What emotional shade enters through the tear?",
+    "correct": "Pathos",
+    "options": [
+      "Pathos",
+      "Mockery",
+      "Triumph",
+      "Indifference"
+    ],
+    "explain": "The tear adds a tender, potentially sorrowful note.",
+    "kind": "tone"
+  },
+  {
+    "prompt": "Does the poem narrate the woman's life?",
+    "correct": "No; it concentrates on the moment of carrying",
+    "options": [
+      "No; it concentrates on the moment of carrying",
+      "Yes, her childhood",
+      "Yes, a war",
+      "It is botanical description"
+    ],
+    "explain": "The lyric focuses on the visual and rhythmic moment of passage.",
+    "kind": "genre"
+  },
+  {
+    "prompt": "What does the repeated closing comparison achieve?",
+    "correct": "It gives each stanza a memorable refrain",
+    "options": [
+      "It gives each stanza a memorable refrain",
+      "It introduces a setting",
+      "It changes point of view",
+      "It gives a moral"
+    ],
+    "explain": "The repeated pearl comparison binds the stanzas.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "Which description fits the imagery?",
+    "correct": "Delicate natural and dreamlike similes",
+    "options": [
+      "Delicate natural and dreamlike similes",
+      "Industrial metaphors",
+      "Military weapons",
+      "Legal comparisons"
+    ],
+    "explain": "Flowers, birds, stars, tears and pearls shape the imagery.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What is the bearers' attitude?",
+    "correct": "Tender and admiring",
+    "options": [
+      "Tender and admiring",
+      "Hostile",
+      "Indifferent",
+      "Mocking"
+    ],
+    "explain": "The careful similes express admiration and tenderness.",
+    "kind": "tone"
+  },
+  {
+    "prompt": "What does the palanquin signify?",
+    "correct": "A traditional mode of ceremonial transport",
+    "options": [
+      "A traditional mode of ceremonial transport",
+      "A battlefield vehicle",
+      "A musical stage",
+      "A market stall"
+    ],
+    "explain": "The poem centres on a woman carried in a palanquin.",
+    "kind": "context"
+  },
+  {
+    "prompt": "Why describe the movement as lightly?",
+    "correct": "The bearers emphasise gentleness",
+    "options": [
+      "The bearers emphasise gentleness",
+      "The object is empty",
+      "They are racing",
+      "They describe a storm"
+    ],
+    "explain": "The adverb conveys care and a delicate pace.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "What is the effect of alternating joy and tears?",
+    "correct": "It makes the passage emotionally nuanced",
+    "options": [
+      "It makes the passage emotionally nuanced",
+      "It removes tenderness",
+      "It creates comic conflict",
+      "It becomes satire"
+    ],
+    "explain": "The lyric balances gaiety with a softer emotional note.",
+    "kind": "structure"
+  },
+  {
+    "prompt": "Which poetic device is central to the woman's portrayal?",
+    "correct": "Simile",
+    "options": [
+      "Simile",
+      "Allegory",
+      "Paradox",
+      "Pun"
+    ],
+    "explain": "Repeated comparisons define her graceful movement.",
+    "kind": "figure"
+  },
+  {
+    "prompt": "What does foam contribute to the stream comparison?",
+    "correct": "Softness and fluid movement",
+    "options": [
+      "Softness and fluid movement",
+      "Metal and weight",
+      "Stillness",
+      "Dryness"
+    ],
+    "explain": "Foam suggests delicate, flowing movement.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "What kind of lyric is this?",
+    "correct": "A song-like lyric voiced by workers",
+    "options": [
+      "A song-like lyric voiced by workers",
+      "A ruler's monologue",
+      "A sonnet to a rival",
+      "A satirical ode"
+    ],
+    "explain": "The bearers' collective song gives the poem its lyric character.",
+    "kind": "genre"
+  },
+  {
+    "prompt": "What does the first-person plural imply about labour?",
+    "correct": "The task is shared and coordinated",
+    "options": [
+      "The task is shared and coordinated",
+      "Work is solitary",
+      "The bride carries the bearers",
+      "The task is imaginary"
+    ],
+    "explain": "The bearers' shared voice suggests coordinated effort.",
+    "kind": "interpretation"
+  },
+  {
+    "prompt": "What makes the poem musical?",
+    "correct": "Refrain, rhyme, repetition and lilting cadence",
+    "options": [
+      "Refrain, rhyme, repetition and lilting cadence",
+      "Long prose sentences",
+      "Unrhymed argument",
+      "Technical vocabulary"
+    ],
+    "explain": "The lyric relies on recurring sound patterns.",
+    "kind": "sound"
+  },
+  {
+    "prompt": "What is the principal visual impression?",
+    "correct": "A graceful, floating passage",
+    "options": [
+      "A graceful, floating passage",
+      "A violent collision",
+      "A stationary display",
+      "A hurried chase"
+    ],
+    "explain": "The images make the movement appear almost weightless.",
+    "kind": "imagery"
+  },
+  {
+    "prompt": "Which statement summarises the poem?",
+    "correct": "Bearers sing of a woman's delicate, swaying passage",
+    "options": [
+      "Bearers sing of a woman's delicate, swaying passage",
+      "A bride describes her wedding",
+      "A merchant advertises a palanquin",
+      "A traveller recounts battle"
+    ],
+    "explain": "The poem is a musical portrayal of ceremonial carrying.",
+    "kind": "theme"
+  }
+];
 
 window.CURATED_POETRY_BANKS["in-the-bazaars-of-hyderabad"] = [{"prompt":"What structure organises the poem?","correct":"Questions and answers","options":["Questions and answers","Soliloquy","Chronological narrative","Debate between rulers"],"explain":"The poem questions different bazaar workers and records their replies.","kind":"structure"},{"prompt":"Who is addressed first?","correct":"Merchants","options":["Merchants","Goldsmiths","Musicians","Flower-girls"],"explain":"The opening asks merchants what they sell.","kind":"text"},{"prompt":"What do merchants display?","correct":"Turbans, tunics, mirrors and daggers","options":["Turbans, tunics, mirrors and daggers","Books and clocks","Ships and horses","Crops and tools"],"explain":"The first stanza catalogues textiles, mirrors and daggers.","kind":"text"},{"prompt":"Which colours appear at the opening?","correct":"Crimson, silver, purple and amber","options":["Crimson, silver, purple and amber","Green, black, orange and white","Gold, grey, pink and brown","Blue, yellow and violet"],"explain":"The first stanza uses vivid colour terms.","kind":"imagery"},{"prompt":"The catalogue creates","correct":"Abundance and variety","options":["Abundance and variety","Focus on one object","Interruption","Abstraction"],"explain":"The inventory recreates the marketplace's visual richness.","kind":"structure"},{"prompt":"What do vendors weigh?","correct":"Saffron, lentil and rice","options":["Saffron, lentil and rice","Gold, silver and pearls","Cotton, silk and wool","Sandalwood and spice"],"explain":"The second stanza begins with foodstuffs.","kind":"text"},{"prompt":"What do maidens grind?","correct":"Sandalwood, henna and spice","options":["Sandalwood, henna and spice","Saffron and rice","Citron and plum","Ivory and jade"],"explain":"The poem associates maidens with fragrant substances.","kind":"text"},{"prompt":"What do peddlers call?","correct":"Chessmen and ivory dice","options":["Chessmen and ivory dice","Bells and anklets","Turbans and tunics","Flowers and garlands"],"explain":"The peddlers call chessmen and ivory dice.","kind":"text"},{"prompt":"Who make wristlets, anklets and rings?","correct":"Goldsmiths","options":["Goldsmiths","Merchants","Vendors","Musicians"],"explain":"The third stanza addresses goldsmiths.","kind":"text"},{"prompt":"For whom are tiny bells made?","correct":"The feet of blue pigeons","options":["The feet of blue pigeons","Horses","Temple doors","Dancers' wrists"],"explain":"The poem imagines bells for blue pigeons' feet.","kind":"text"},{"prompt":"The pigeon bells are","correct":"Frail as a dragonfly's wing","options":["Frail as a dragonfly's wing","Heavy as stone","Bright as the sun","Sharp as a dagger"],"explain":"The simile stresses delicacy.","kind":"simile"},{"prompt":"What do goldsmiths make for dancers?","correct":"Girdles of gold","options":["Girdles of gold","Silver mirrors","Ivory dice","Saffron garlands"],"explain":"Gold girdles appear in their list.","kind":"text"},{"prompt":"What do they make for the king?","correct":"Scabbards of gold","options":["Scabbards of gold","Flower crowns","Silk palanquins","Silver flutes"],"explain":"The stanza ends with golden scabbards.","kind":"text"},{"prompt":"Which fruits do fruitmen cry?","correct":"Citron, pomegranate and plum","options":["Citron, pomegranate and plum","Mango, banana and guava","Apple, pear and grape","Orange, lemon and fig"],"explain":"The poem names citron, pomegranate and plum.","kind":"text"},{"prompt":"What do musicians play?","correct":"Cithar, sarangi and drum","options":["Cithar, sarangi and drum","Spells for the aeons to come","Chessmen and ivory dice","Saffron, lentil and rice"],"explain":"The original text names the cithar, sarangi and drum as the musicians’ instruments.","kind":"text"},{"prompt":"Who weave crowns and chaplets?","correct":"Flower-girls","options":["Flower-girls","Merchants","Goldsmiths","Fruitmen"],"explain":"The final stanza addresses flower-girls.","kind":"text"},{"prompt":"For whom are crowns woven?","correct":"The brow of a bridegroom","options":["The brow of a bridegroom","A king","Blue pigeons","A temple door"],"explain":"The flower-girls weave crowns for a bridegroom.","kind":"text"},{"prompt":"What is the final use of white blossoms?","correct":"To perfume the sleep of the dead","options":["To perfume the sleep of the dead","To decorate a palace","To crown a soldier","To adorn stalls"],"explain":"The final image associates blossoms with funeral rites.","kind":"text"},{"prompt":"What contrast appears at the end?","correct":"Wedding and death","options":["Wedding and death","Childhood and age","War and peace","Poverty and wealth"],"explain":"Bridal crowns and funeral flowers juxtapose marriage and mortality.","kind":"contrast"},{"prompt":"The setting is","correct":"An Indian bazaar","options":["An Indian bazaar","A battlefield","A European garden","A school"],"explain":"The voices, goods and crafts evoke an Indian marketplace.","kind":"setting"},{"prompt":"Which senses are engaged?","correct":"Sight, sound and smell","options":["Sight, sound and smell","Touch alone","Taste alone","Hearing alone"],"explain":"Colours, calls, spices and blossoms evoke several senses.","kind":"imagery"},{"prompt":"Repeated questions create","correct":"A lively call-and-response pattern","options":["A lively call-and-response pattern","A confession","A suspense plot","A cross-examination"],"explain":"The questions reproduce market exchange.","kind":"structure"},{"prompt":"“O ye” creates","correct":"A public, performative address","options":["A public, performative address","Diary intimacy","A detached report","A silent scene"],"explain":"The vocative addresses groups of workers.","kind":"style"},{"prompt":"The form is best described as","correct":"A lyric in short question-and-answer stanzas","options":["A lyric in short question-and-answer stanzas","A sonnet","A blank-verse monologue","An epic"],"explain":"The poem uses compact lyric stanzas.","kind":"form"},{"prompt":"The marketplace represents","correct":"Cultural and ceremonial life","options":["Cultural and ceremonial life","A place without relationships","Industrial alienation only","Military conquest"],"explain":"Goods reveal crafts, customs, celebration and mourning.","kind":"interpretation"},{"prompt":"What does the opening question establish?","correct":"A direct exchange with the merchants","options":["A direct exchange with the merchants","A private memory","A royal proclamation","A traveller's complaint"],"explain":"The question-and-answer pattern begins with merchants.","kind":"structure"},{"prompt":"What is the effect of naming occupational groups?","correct":"It gives the bazaar a many-voiced social texture","options":["It gives the bazaar a many-voiced social texture","It limits the scene to one family","It creates one speaker","It removes human activity"],"explain":"Different workers animate the marketplace.","kind":"structure"},{"prompt":"What do mirrors contribute to the display?","correct":"Reflective objects among the wares","options":["Reflective objects among the wares","A character's vanity","A palace interior","A supernatural event"],"explain":"Mirrors are part of the merchants' varied goods.","kind":"text"},{"prompt":"What do silver and crimson details create?","correct":"A vivid visual palette","options":["A vivid visual palette","A soundscape","A chronology","A comic portrait"],"explain":"The colour words make the marketplace visually rich.","kind":"imagery"},{"prompt":"What does brocade suggest?","correct":"Richly patterned luxurious fabric","options":["Richly patterned luxurious fabric","A fruit","A rhythm","A metal"],"explain":"Brocade is a decorative woven fabric.","kind":"vocabulary"},{"prompt":"Why are spices and fragrant substances important?","correct":"They bring smell into the sensory world","options":["They bring smell into the sensory world","They establish a battle","They describe architecture","They identify rulers"],"explain":"Sandalwood, henna and spice create olfactory detail.","kind":"imagery"},{"prompt":"What does the weighing of foodstuffs suggest?","correct":"Everyday commercial activity","options":["Everyday commercial activity","A sermon","A coronation","A funeral"],"explain":"The vendors' work grounds the bazaar in ordinary trade.","kind":"context"},{"prompt":"How do peddlers' wares differ from goldsmiths' wares?","correct":"They offer games rather than jewellery","options":["They offer games rather than jewellery","They sell only food","They weave funeral cloth","They sell music"],"explain":"Chessmen and ivory dice contrast with gold ornaments.","kind":"contrast"},{"prompt":"What is the effect of the goldsmith stanza?","correct":"It highlights skilled craft and precious ornament","options":["It highlights skilled craft and precious ornament","It introduces farming","It describes a parade","It shifts to court"],"explain":"The goldsmiths' work displays specialised craftsmanship.","kind":"theme"},{"prompt":"What does the pigeon-bell simile reveal?","correct":"The delicacy of the tiny ornament","options":["The delicacy of the tiny ornament","The danger of the market","The size of birds","The weight of metal"],"explain":"The dragonfly-wing comparison emphasises fineness.","kind":"simile"},{"prompt":"Why include the king's golden scabbards?","correct":"They extend the range from everyday adornment to royal objects","options":["They extend the range from everyday adornment to royal objects","They begin a battle","They condemn monarchy","They identify the speaker"],"explain":"The bazaar supplies objects for different social uses.","kind":"interpretation"},{"prompt":"What do the fruitmen's cries add?","correct":"Colour and sound to the marketplace","options":["Colour and sound to the marketplace","Silence","A storm","A funeral"],"explain":"The fruit list is presented as a public market call.","kind":"sound"},{"prompt":"Which item is associated with the fruitmen?","correct":"Pomegranate","options":["Pomegranate","Jade-handled dagger","Ivory dice","Gold scabbard"],"explain":"Pomegranate appears in the fruitmen's list.","kind":"text"},{"prompt":"What does the magicians’ reference to eons suggest?","correct":"Their spells are imagined as extending beyond ordinary time","options":["Their spells are imagined as extending beyond ordinary time","The bazaar has no ritual traditions","The instruments are ancient relics","The poem rejects the present"],"explain":"The magicians’ answer links their spells with an immense span of time.","kind":"interpretation"},{"prompt":"What is the significance of flower-girls at the end?","correct":"Their wares connect the bazaar to ritual and life events","options":["Their wares connect the bazaar to ritual and life events","They replace all workers","They create a comic ending","They sell weapons"],"explain":"Their flowers serve ceremonial and funerary purposes.","kind":"structure"},{"prompt":"How does the final stanza broaden the subject?","correct":"It links commerce with marriage and death","options":["It links commerce with marriage and death","It turns to war","It leaves for a forest","It introduces a foreign court"],"explain":"Flowers serve celebratory and mourning functions.","kind":"interpretation"},{"prompt":"What does the bridal and funeral juxtaposition suggest?","correct":"The marketplace serves the cycle of human life","options":["The marketplace serves the cycle of human life","It sells only luxury goods","It rejects ritual","The groups never meet"],"explain":"The ending places marriage and death in one cultural world.","kind":"theme"},{"prompt":"What is the effect of repeated questions?","correct":"A guided tour through the market's trades","options":["A guided tour through the market's trades","A confession","A murder mystery","A fable"],"explain":"Each question directs attention to another group and its goods.","kind":"structure"},{"prompt":"What does sensory detail achieve?","correct":"It makes the bazaar vivid and immediate","options":["It makes the bazaar vivid and immediate","It removes setting","It makes the poem abstract","It creates one symbol only"],"explain":"Colour, sound, scent and objects build an immersive scene.","kind":"imagery"},{"prompt":"Which reading of the bazaar is balanced?","correct":"It is both a place of trade and cultural life","options":["It is both a place of trade and cultural life","It is only political protest","It is an empty landscape","It is solely royal luxury"],"explain":"The poem presents crafts, exchange and customs together.","kind":"interpretation"},{"prompt":"What do occupational call-outs preserve?","correct":"The social variety of the marketplace","options":["The social variety of the marketplace","The erasure of crafts","One unified seller","A private conversation"],"explain":"Distinct groups have their own place in the sequence.","kind":"voice"},{"prompt":"What does the inventory celebrate?","correct":"Indigenous crafts, goods and cultural practices","options":["Indigenous crafts, goods and cultural practices","Foreign military technology","Mass production","A dynasty"],"explain":"The inventory foregrounds local craftsmanship and customs.","kind":"theme"},{"prompt":"What mood does the abundance create?","correct":"Festive and lively","options":["Festive and lively","Bleak","Threatening","Tragic throughout"],"explain":"Variety and colour make the market animated and celebratory.","kind":"tone"},{"prompt":"Why is Hyderabad significant in the title?","correct":"It locates the lyric in an Indian urban marketplace","options":["It locates the lyric in an Indian urban marketplace","It names a fictional kingdom","It identifies a family","It describes a harvest"],"explain":"The bazaar is the poem's organising setting.","kind":"setting"},{"prompt":"What does the final image leave with the reader?","correct":"Beauty and ritual accompany life and death","options":["Beauty and ritual accompany life and death","A price list","A political speech","An empty street"],"explain":"The flowers unite celebration, remembrance and mortality.","kind":"ending"}];
 
