@@ -81,6 +81,29 @@ The repository’s Node test is `tests/poetry-question-bank-audit.js`. A GitHub 
 
 **Scholarly scope:** Completion of all six batches means all 30 banks have a documented targeted review, not that every interpretive claim is universally settled or that the collection has received external peer certification. The automated regression test verifies structure, not literary truth.
 
+## Phase 2 — deeper scholarly quality assurance
+
+The second, more demanding pass is now underway. **Batch 1 covers poems 1–5 and all 250 linked questions.** It checks question wording, keyed answers, distractors and explanations against the displayed poem texts and specialist/institutional references.
+
+The first five banks yielded eight targeted question-record corrections:
+- “I Wandered Lonely as a Cloud” Q21–22: identify the displayed four-stanza text as the 1815 revision, distinguishing it from the three-stanza 1807 first edition.
+- “My Heart Leaps Up” Q7 and Q35: give “natural piety” a fuller account as reverent continuity of feeling linking human life and nature.
+- “Ozymandias” Q25: remove the inaccurate description of “colossal Wreck” as a strict oxymoron.
+- “Ozymandias” Q28: acknowledge the debated referent of “the heart that fed” rather than asserting one interpretation as fact.
+- “The Tyger” Q28: correct the quoted line containing “twist” to “Could twist the sinews of thy heart”.
+- “The Flea” Q20: classify “This flea is you and I” as metaphorical identification within the central conceit, not personification.
+
+The Poetry Text Library now explicitly identifies the 1815 version of “I Wandered Lonely as a Cloud” and distinguishes the modernised “The Flea” text from the University of Virginia’s transcription of the 1633 printing.
+
+Detailed report: `poetry-prosody/POETRY-EDITORIAL-REVIEW-BATCH-1.md`.
+
+Relevant commits:
+- Question-bank corrections: `5af9d9d273ed3f20968a810cf0688b8883655338`
+- Text-edition notes: `9344e9868384a1944f4f22768ca965dfb4df448a`
+- Expanded Batch 1 report: `3edd309e4c83d190bc1fb9bd3cba6c8cab8078d5`
+
+The remaining 25 poems are not yet through this deeper Phase 2 pass. Continue in five-poem batches, preserving a clear distinction between confirmed textual/factual errors and defensible interpretive alternatives. Rerun the structural regression test after each set of edits.
+
 ## Editorial review still required
 
 Structural correctness is not proof of scholarly accuracy. The automated test deliberately does not claim to verify:
