@@ -98,11 +98,11 @@ The Poetry Text Library now explicitly identifies the 1815 version of “I Wande
 Detailed report: `poetry-prosody/POETRY-EDITORIAL-REVIEW-BATCH-1.md`.
 
 Relevant commits:
-- Question-bank corrections: `5af9d9d273ed3f20968a810cf0688b8883655338`
+- Question-bank corrections and syntax repair: `f0d88a4ea3b171b651d249fcb7e121e3abc260e5`
 - Text-edition notes: `9344e9868384a1944f4f22768ca965dfb4df448a`
 - Expanded Batch 1 report: `3edd309e4c83d190bc1fb9bd3cba6c8cab8078d5`
 
-The remaining 25 poems are not yet through this deeper Phase 2 pass. Continue in five-poem batches, preserving a clear distinction between confirmed textual/factual errors and defensible interpretive alternatives. Rerun the structural regression test after each set of edits.
+The remaining 25 poems are not yet through this deeper Phase 2 pass. The corrected bank passed GitHub Actions run 48925266229 (30 cards, 30 banks, 1,500 questions): https://github.com/SHIVAInstituteofenglish/the-reading-room/actions/runs/48925266229. Continue in five-poem batches, preserving a clear distinction between confirmed textual/factual errors and defensible interpretive alternatives. Rerun the structural regression test after each set of edits.
 
 ## Editorial review still required
 
