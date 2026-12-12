@@ -6,6 +6,13 @@ on:
     paths:
       - "**/*.html"
       - "**/*.js"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "**/*.js"
+      - "scripts/facebook-publisher.js"
+      - ".github/workflows/facebook-question-publishing.yml"
   workflow_dispatch:
 
 permissions:
@@ -16,6 +23,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request code
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate parser and supported question-bank formats
+        run: node scripts/facebook-publisher.js self-test
+
   publish:
     if: github.event_name == 'push' && github.run_attempt == 1
     runs-on: ubuntu-latest
