@@ -5,13 +5,14 @@ on:
     branches: [main]
     paths:
       - "**/*.html"
+      - "**/*.js"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: facebook-question-publishing-${{ github.ref }
+  group: facebook-question-publishing-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -28,13 +29,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Detect newly added questions in DATA question banks
-        run: node scripts/facebook-publisher.js extract "${{ github.event.before }" "${{ github.sha }"
+      - name: Detect new questions across supported HTML and JS banks
+        run: node scripts/facebook-publisher.js extract "${{ github.event.before }}" "${{ github.sha }}"
       - name: Check publishing credentials
         id: credentials
         env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
         run: |
           if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
             echo "::warning::Add FB_PAGE_ID and FB_PAGE_ACCESS_TOKEN in repository Settings > Secrets and variables > Actions. No Facebook post was made."
@@ -45,8 +46,8 @@ jobs:
       - name: Publish new questions to the Facebook Page immediately
         if: steps.credentials.outputs.ready == 'true'
         env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
         run: node scripts/facebook-publisher.js publish-questions
       - name: Wait four hours
         if: steps.credentials.outputs.ready == 'true'
@@ -54,6 +55,6 @@ jobs:
       - name: Publish correct answers and explanations
         if: steps.credentials.outputs.ready == 'true'
         env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
         run: node scripts/facebook-publisher.js publish-answers
