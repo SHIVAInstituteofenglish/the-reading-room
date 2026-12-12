@@ -1,95 +1,15 @@
-const fs = require("node:fs");
-const { execFileSync } = require("node:child_process");
-const crypto = require("node:crypto");
-const [mode, base, head] = process.argv.slice(2);
-const OUT = "facebook-new-questions.json";
-
-function extractData(source) {
-  const match = source.match(/\b(?:const|let|var)\s+DATA\s*=\s*/);
-  if (!match) return [];
-  let i = match.index + match[0].length;
-  while (/\s/.test(source[i] || "")) i++;
-  if (source[i] !== "[") return [];
-  const start = i;
-  let depth = 0, quote = null, escaped = false, lineComment = false, blockComment = false;
-  for (; i < source.length; i++) {
-    const c = source[i], n = source[i + 1];
-    if (lineComment) { if (c === "\n") lineComment = false; continue; }
-    if (blockComment) { if (c === "*" && n === "/") { blockComment = false; i++; } continue; }
-    if (quote) {
-      if (escaped) { escaped = false; continue; }
-      if (c === "\\") { escaped = true; continue; }
-      if (c === quote) quote = null;
-      continue;
-    }
-    if (c === "/" && n === "/") { lineComment = true; i++; continue; }
-    if (c === "/" && n === "*") { blockComment = true; i++; continue; }
-    if (c === '"' || c === "'" || c === "\`") { quote = c; continue; }
-    if (c === "[") depth++;
-    if (c === "]" && --depth === 0) {
-      try { const parsed = JSON.parse(source.slice(start, i + 1)); return Array.isArray(parsed) ? parsed : []; }
-      catch { return []; }
-    }
-  }
-  return [];
-}
-function readAt(ref, path) {
-  try { return execFileSync("git", ["show", ref + ":" + path], { encoding: "utf8", maxBuffer: 20 * 1024 * 1024 }); }
-  catch { return ""; }
-}
-function fingerprint(q) {
-  return crypto.createHash("sha256").update(JSON.stringify({ q: q.q, o: q.o })).digest("hex");
-}
-if (mode === "extract") {
-  const changed = execFileSync("git", ["diff", "--name-only", "--diff-filter=AM", base, head], { encoding: "utf8" })
-    .split("\n").filter(p => p.endsWith(".html") && p && !p.startsWith(".github/"));
-  const found = [];
-  for (const path of changed) {
-    const current = extractData(readAt(head, path));
-    const previous = extractData(readAt(base, path));
-    const old = new Set(previous.map(fingerprint));
-    current.forEach((q, index) => {
-      if (!q || typeof q.q !== "string" || !Array.isArray(q.o) || q.o.length < 2) return;
-      if (old.has(fingerprint(q))) return;
-      const answerIndex = Number(q.a);
-      if (!Number.isInteger(answerIndex) || answerIndex < 0 || answerIndex >= q.o.length) return;
-      found.push({ id: fingerprint(q), file: path, number: index + 1, question: q.q,
-        options: q.o, answerIndex, explanation: typeof q.e === "string" ? q.e : "",
-        topic: typeof q.topic === "string" ? q.topic : "" });
-    });
-  }
-  fs.writeFileSync(OUT, JSON.stringify(found, null, 2));
-  console.log("New supported questions found:", found.length);
-  console.log("Changed HTML files scanned:", changed.length);
-  process.exit(0);
-}
-async function postToPage(message) {
-  const pageId = process.env.FB_PAGE_ID, token = process.env.FB_PAGE_ACCESS_TOKEN;
-  if (!pageId || !token) throw new Error("Missing Facebook Page publishing secrets.");
-  const body = new URLSearchParams({ message, access_token: token });
-  const response = await fetch("https://graph.facebook.com/v27.0/" + encodeURIComponent(pageId) + "/feed", {
-    method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body
-  });
-  const result = await response.json();
-  if (!response.ok || result.error) throw new Error(JSON.stringify(result.error || result));
-  console.log("Published Page post:", result.id);
-}
-(async () => {
-  const questions = JSON.parse(fs.readFileSync(OUT, "utf8"));
-  if (!questions.length) { console.log("No new supported questions; nothing to publish."); return; }
-  for (const q of questions) {
-    const link = "https://shivainstituteofenglish.github.io/the-reading-room/" + q.file;
-    if (mode === "publish-questions") {
-      const options = q.options.map((v, i) => String.fromCharCode(65 + i) + ". " + v).join("\n");
-      await postToPage("SHIVA INSTITUTE OF ENGLISH · THE READING ROOM\n\nUGC NET ENGLISH CHALLENGE\n\n" +
-        q.question + "\n\n" + options + "\n\nComment your answer below. The correct answer with an explanation will be published in 4 hours.\n\nPractise more: " + link +
-        "\n\n#UGCNETEnglish #EnglishLiterature #SHIVAInstitute");
-    } else if (mode === "publish-answers") {
-      const letter = String.fromCharCode(65 + q.answerIndex);
-      await postToPage("SHIVA INSTITUTE OF ENGLISH · THE READING ROOM\n\nANSWER & EXPLANATION\n\n" +
-        q.question + "\n\nCorrect answer: " + letter + ". " + q.options[q.answerIndex] +
-        (q.explanation ? "\n\nExplanation: " + q.explanation : "") +
-        "\n\nRead and practise: " + link + "\n\n#UGCNETEnglish #EnglishLiterature #SHIVAInstitute");
-    }
-  }
-})().catch(error => { console.error(error); process.exit(1); });
+const fs=require("node:fs"),{execFileSync}=require("node:child_process"),crypto=require("node:crypto");
+const [mode,base,head]=process.argv.slice(2),OUT="facebook-new-questions.json";
+function readAt(ref,path){try{return execFileSync("git",["show",ref+":"+path],{encoding:"utf8",maxBuffer:30*1024*1024});}catch{return "";}}
+function balanced(source,start){let depth=0,quote=null,escaped=false,line=false,block=false;for(let i=start;i<source.length;i++){const c=source[i],n=source[i+1];if(line){if(c==="\n")line=false;continue;}if(block){if(c==="*"&&n==="/"){block=false;i++;}continue;}if(quote){if(escaped){escaped=false;continue;}if(c==="\\"){escaped=true;continue;}if(c===quote)quote=null;continue;}if(c==="/"&&n==="/"){line=true;i++;continue;}if(c==="/"&&n==="*"){block=true;i++;continue;}if(c==='"'||c==="'"||c==="\`"){quote=c;continue;}if(c==="[")depth++;if(c==="]"&&--depth===0)return source.slice(start,i+1);}return "";}
+function parseArray(source,start){const raw=balanced(source,start);if(!raw)return null;try{const v=JSON.parse(raw);return Array.isArray(v)?v:null;}catch{return null;}}
+function banks(source){const out=[];let m;const scripts=/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi;while((m=scripts.exec(source))){if(/\btype\s*=\s*["']application\/json["']/i.test(m[1])){try{const a=JSON.parse(m[2].trim());if(Array.isArray(a))out.push({name:"embedded-json",items:a});}catch{}}}
+const re=/(?:\b(?:const|let|var)\s+([A-Za-z_$][\w$]*)|(?:window\.)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*))\s*=\s*/g;while((m=re.exec(source))){const name=m[1]||m[2]||"";if(!/^(DATA|data|bank|questions|questionBank|questionData|quizData|items|CURATED_POETRY_BANKS)(\.|$)/i.test(name))continue;let i=re.lastIndex;while(/\s/.test(source[i]||""))i++;if(source[i]!=="[")continue;const a=parseArray(source,i);if(a)out.push({name,items:a});}return out;}
+function idx(v){if(Number.isInteger(v))return v;if(typeof v==="string"){const s=v.trim().toUpperCase();if(/^[A-Z]$/.test(s))return s.charCodeAt(0)-65;if(/^\d+$/.test(s))return +s;}return -1;}
+function normal(x){if(x&&!Array.isArray(x)&&typeof x==="object"){const q=x.q??x.question??x.prompt??x.text,o=x.o??x.options??x.choices??x.answers,a=idx(x.a??x.answerIndex??x.correctIndex??x.correctAnswer??x.answer);if(typeof q==="string"&&Array.isArray(o)&&o.length>=2&&o.every(v=>typeof v==="string")&&a>=0&&a<o.length)return{question:q,options:o,answerIndex:a,explanation:String(x.e??x.explanation??x.feedback??""),topic:String(x.topic??x.t??x.category??"")};return null;}
+if(Array.isArray(x)&&x.length>=4&&Array.isArray(x[0])&&Array.isArray(x[1])&&Number.isInteger(x[2])&&typeof x[3]==="string"){const words=x[0],pairs=x[1];if(words.every(v=>typeof v==="string")&&pairs.every(v=>typeof v==="string"&&/^[a-z]-[a-z]$/i.test(v))){const options=pairs.map(p=>p.split("-").map(l=>words[l.toLowerCase().charCodeAt(0)-97]).join(" — "));if(x[2]>=0&&x[2]<options.length&&options.every(v=>!v.includes("undefined")))return{question:"Which pair of words is synonymous? Word set: "+words.join(", ")+".",options,answerIndex:x[2],explanation:x[3],topic:"Vocabulary · synonym pairs"};}}return null;}
+function fp(q){return crypto.createHash("sha256").update(JSON.stringify({q:q.question,o:q.options})).digest("hex");}
+function extract(src){const all=[];for(const b of banks(src))b.items.forEach((item,i)=>{const q=normal(item);if(q)all.push({...q,sourceIndex:i});});const unique=new Map();for(const q of all)if(!unique.has(fp(q)))unique.set(fp(q),q);return[...unique.values()];}
+if(mode==="extract"){const changed=execFileSync("git",["diff","--name-only","--diff-filter=AM",base,head],{encoding:"utf8"}).split("\n").filter(p=>/\.(html|js)$/i.test(p)&&p&&!p.startsWith(".github/")&&!p.startsWith("scripts/"));const found=[],skipped=[];for(const path of changed){const now=extract(readAt(head,path)),old=new Set(extract(readAt(base,path)).map(fp));now.forEach(q=>{const id=fp(q);if(!old.has(id))found.push({id,file:path,number:q.sourceIndex+1,question:q.question,options:q.options,answerIndex:q.answerIndex,explanation:q.explanation,topic:q.topic});});if(!now.length&&/question|quiz|practice|challenge|pyq|poetry/i.test(path))skipped.push(path);}fs.writeFileSync(OUT,JSON.stringify(found,null,2));console.log("New supported questions:",found.length);console.log("Changed HTML/JS files scanned:",changed.length);if(skipped.length)console.log("Unrecognised or non-answer-keyed banks skipped:",skipped.join(", "));process.exit(0);}
+async function post(message){const id=process.env.FB_PAGE_ID,token=process.env.FB_PAGE_ACCESS_TOKEN;if(!id||!token)throw Error("Missing Facebook Page secrets.");const body=new URLSearchParams({message,access_token:token}),r=await fetch("https://graph.facebook.com/v27.0/"+encodeURIComponent(id)+"/feed",{method:"POST",headers:{"content-type":"application/x-www-form-urlencoded"},body}),data=await r.json();if(!r.ok||data.error)throw Error(JSON.stringify(data.error||data));console.log("Published Page post:",data.id);}
+(async()=>{const qs=JSON.parse(fs.readFileSync(OUT,"utf8"));if(!qs.length){console.log("No new supported questions.");return;}for(const q of qs){const url="https://shivainstituteofenglish.github.io/the-reading-room/"+q.file;if(mode==="publish-questions"){const opts=q.options.map((v,i)=>String.fromCharCode(65+i)+". "+v).join("\n");await post("SHIVA INSTITUTE OF ENGLISH · THE READING ROOM\n\nUGC NET ENGLISH CHALLENGE\n\n"+q.question+"\n\n"+opts+"\n\nComment your answer below. The correct answer with an explanation will be published in 4 hours.\n\nPractise more: "+url+"\n\n#UGCNETEnglish #EnglishLiterature #SHIVAInstitute");}else if(mode==="publish-answers"){await post("SHIVA INSTITUTE OF ENGLISH · THE READING ROOM\n\nANSWER & EXPLANATION\n\n"+q.question+"\n\nCorrect answer: "+String.fromCharCode(65+q.answerIndex)+". "+q.options[q.answerIndex]+(q.explanation?"\n\nExplanation: "+q.explanation:"")+"\n\nRead and practise: "+url+"\n\n#UGCNETEnglish #EnglishLiterature #SHIVAInstitute");}}})().catch(e=>{console.error(e);process.exit(1);});
