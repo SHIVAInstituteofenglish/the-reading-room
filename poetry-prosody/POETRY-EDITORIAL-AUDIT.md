@@ -104,6 +104,27 @@ Relevant commits:
 
 The remaining 25 poems are not yet through this deeper Phase 2 pass. The corrected bank passed GitHub Actions run 48925266229 (30 cards, 30 banks, 1,500 questions): https://github.com/SHIVAInstituteofenglish/the-reading-room/actions/runs/48925266229. Continue in five-poem batches, preserving a clear distinction between confirmed textual/factual errors and defensible interpretive alternatives. Rerun the structural regression test after each set of edits.
 
+## Phase 2 — scholarly quality assurance: Batch 2
+
+**Batch 2 covers poems 6–10 and all 250 linked questions.** The review examined prompts, keyed answers, distractors and explanations against the displayed texts and specialist or institutional references.
+
+Nine question records were refined:
+- “To His Coy Mistress” Q3: the Ganges/Humber geography now includes the Humber’s local resonance in Marvell’s Yorkshire world.
+- “The Second Coming” Q18: the rough beast is described as an ominous new historical dispensation, without fixing its identity as a definitive “anti-Christian power”.
+- “Kubla Khan” Q3, Q14, Q30, Q42 and Q44: clarified Alph as a visionary river; distinguished “momently” from “half-intermitted”; clarified the “Fragment” subtitle and Coleridge’s own preface; and avoided over-specifying the “sunless sea”.
+- “Composed upon Westminster Bridge” Q23 and Q26: qualified the sonnet’s volta and the poem’s flexible iambic pentameter.
+
+No question-key changes were necessary in “My Last Duchess”. Its first publication as “Italy” in 1842 and adoption of the familiar title in 1849 are now documented in the library source note. The library source notes for all five poems now link to stronger textual, manuscript, publication or scholarly sources.
+
+Detailed report: `poetry-prosody/POETRY-EDITORIAL-REVIEW-BATCH-2.md`.
+
+Commits:
+- Question-bank refinements: `3cda55b826fbbd3e86da7491e78fa6be3055f8b6`
+- Text-library source notes: `f91e803dcd2c25cf065e2b341e386fbd4084a79a`
+- Batch 2 report: `d382261d1ab867f70bda0c2c039f3c86317a49de`
+
+The structural regression test must be rerun after this batch. The remaining 20 distinct poems are not yet through Phase 2.
+
 ## Editorial review still required
 
 Structural correctness is not proof of scholarly accuracy. The automated test deliberately does not claim to verify:
