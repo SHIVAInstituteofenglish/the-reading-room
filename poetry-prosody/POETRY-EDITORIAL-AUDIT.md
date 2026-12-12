@@ -123,7 +123,7 @@ Commits:
 - Text-library source notes: `f91e803dcd2c25cf065e2b341e386fbd4084a79a`
 - Batch 2 report: `d382261d1ab867f70bda0c2c039f3c86317a49de`
 
-The structural regression test must be rerun after this batch. The remaining 20 distinct poems are not yet through Phase 2.
+The corrected bank passed GitHub Actions run 48957317352 (30 cards, 30 banks, 1,500 questions): https://github.com/SHIVAInstituteofenglish/the-reading-room/actions/runs/48957317352. A brief syntax issue caused by the automated array rewrite was repaired in commit `240e95d8cb6b8a69ef798dd5efb89277ec5670c3` before the successful run. The remaining 20 distinct poems are not yet through Phase 2.
 
 ## Editorial review still required
 
