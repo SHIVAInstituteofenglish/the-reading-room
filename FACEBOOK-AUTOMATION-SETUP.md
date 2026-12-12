@@ -39,7 +39,7 @@ Never put access tokens in HTML, JavaScript shipped to the browser, source contr
 
 ## Meta setup
 
-Configure a Meta developer app and obtain a Page access token for the target Page. The person authorising the token must have a Page task that permits content creation. The integration needs the relevant Page publishing permissions, including `pages_manage_posts`; the exact permission set and app-review requirements depend on the Meta app and its use.
+Configure a Meta developer app and obtain a Page access token for the target Page. The person authorising the token must have a Page task that permits content creation. For the Page Feed publishing flow, Meta lists a Page access token, the Page `CREATE_CONTENT` task, and the `pages_manage_posts`, `pages_read_engagement`, and `pages_show_list` permissions. App review or business verification may be required depending on the app and who will use it.
 
 Official reference: https://developers.facebook.com/docs/graph-api/reference/page/feed/
 
