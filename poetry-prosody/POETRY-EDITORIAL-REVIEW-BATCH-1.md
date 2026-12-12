@@ -77,6 +77,17 @@ Eight question records were revised across the five banks. No changes were made 
 - Herbert J. C. Grierson, *The Poems of John Donne*, Vol. I: textual variants and editorial discussion of “The Flea”. https://www.gutenberg.org/files/48688/48688-h/48688-h.htm
 - Joseph Glicksohn and Chanita Goodblatt, “Discordia Concors and Bidirectionality: Embodied Cognition in John Donne’s Songs and Sonnets”, *Poetics Today* 38.1: discussion of the flea as a metaphorical vehicle. https://www.degruyterbrill.com/document/doi/10.1515/9783110645958/pdf
 
+
+
+## Regression verification
+
+After the corrections, GitHub Actions ran the repository’s Node regression test successfully on the corrected question-bank source. The run checked all **30 poem cards, 30 dedicated banks and 1,500 questions** for the required structural fields and answer-option consistency.
+
+- Corrected question-bank commit: `f0d88a4ea3b171b651d249fcb7e121e3abc260e5`
+- Successful regression run: https://github.com/SHIVAInstituteofenglish/the-reading-room/actions/runs/48925266229
+
+This test confirms structural integrity; it does not independently verify literary interpretation.
+
 ## Editorial status
 
 **Batch 1: reviewed and corrected.** All 250 question records across the first five poem banks were examined. The eight changes above address confirmed textual, terminological, version-specific or interpretive-qualification issues. This is a source-based editorial review, not a claim that every literary interpretation is beyond scholarly dispute. The structural regression test must be rerun after these edits.
