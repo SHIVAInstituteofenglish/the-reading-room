@@ -18,12 +18,13 @@ on:
   workflow_dispatch:
     inputs:
       base_sha:
-        description: "Commit SHA immediately before the new question was added"
-        required: true
+        description: "Use ALL to scan the entire current Reading Room repository"
+        required: false
+        default: "ALL"
         type: string
       head_sha:
-        description: "Commit SHA containing the new question"
-        required: true
+        description: "Commit SHA to scan (normally leave the default branch head)"
+        required: false
         type: string
 
 permissions:
@@ -66,7 +67,7 @@ jobs:
         run: node scripts/facebook-publisher.js self-test
       - name: Detect new questions across supported HTML and JS banks
         env:
-          BASE_SHA: ${{ github.event_name == 'push' && github.event.before || inputs.base_sha }}
+          BASE_SHA: ${{ github.event_name == 'push' && github.event.before || inputs.base_sha || 'ALL' }}
           HEAD_SHA: ${{ github.event_name == 'push' && github.sha || inputs.head_sha }}
           FB_MAX_QUESTIONS: '0'
         run: node scripts/facebook-publisher.js extract "$BASE_SHA" "$HEAD_SHA"
