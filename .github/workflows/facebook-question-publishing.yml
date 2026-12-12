@@ -100,7 +100,7 @@ jobs:
             git add facebook-queue
             git commit -m "Queue delayed Facebook answers"
             for attempt in 1 2 3 4 5; do
-              git pull --rebase origin main && git push origin HEAD:main && break
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
               if [ "$attempt" -eq 5 ]; then exit 1; fi
               sleep 2
             done
@@ -132,7 +132,7 @@ jobs:
             git add -A facebook-queue
             git commit -m "Remove published Facebook answer queue items"
             for attempt in 1 2 3 4 5; do
-              git pull --rebase origin main && git push origin HEAD:main && break
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
               if [ "$attempt" -eq 5 ]; then exit 1; fi
               sleep 2
             done
