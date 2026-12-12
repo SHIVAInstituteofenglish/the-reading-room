@@ -14,6 +14,15 @@ on:
       - "scripts/facebook-publisher.js"
       - ".github/workflows/facebook-question-publishing.yml"
   workflow_dispatch:
+    inputs:
+      base_sha:
+        description: "Commit SHA immediately before the new question was added"
+        required: true
+        type: string
+      head_sha:
+        description: "Commit SHA containing the new question"
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -37,13 +46,14 @@ jobs:
         run: node scripts/facebook-publisher.js self-test
 
   publish:
-    if: github.event_name == 'push' && github.run_attempt == 1
+    if: (github.event_name == 'push' && github.run_attempt == 1) || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
       - name: Check out repository history
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.head_sha || github.sha }}
           fetch-depth: 0
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -52,7 +62,11 @@ jobs:
       - name: Validate parser and supported question-bank formats
         run: node scripts/facebook-publisher.js self-test
       - name: Detect new questions across supported HTML and JS banks
-        run: node scripts/facebook-publisher.js extract "${{ github.event.before }}" "${{ github.sha }}"
+        env:
+          BASE_SHA: ${{ github.event_name == 'push' && github.event.before || inputs.base_sha }}
+          HEAD_SHA: ${{ github.event_name == 'push' && github.sha || inputs.head_sha }}
+          FB_MAX_QUESTIONS: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: node scripts/facebook-publisher.js extract "$BASE_SHA" "$HEAD_SHA"
       - name: Check publishing credentials
         id: credentials
         env:
