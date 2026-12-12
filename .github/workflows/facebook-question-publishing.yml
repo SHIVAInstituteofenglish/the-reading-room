@@ -68,7 +68,7 @@ jobs:
         env:
           BASE_SHA: ${{ github.event_name == 'push' && github.event.before || inputs.base_sha }}
           HEAD_SHA: ${{ github.event_name == 'push' && github.sha || inputs.head_sha }}
-          FB_MAX_QUESTIONS: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          FB_MAX_QUESTIONS: '0'
         run: node scripts/facebook-publisher.js extract "$BASE_SHA" "$HEAD_SHA"
       - name: Check publishing credentials
         id: credentials
@@ -82,15 +82,9 @@ jobs:
           else
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Publish new questions to the Facebook Page immediately
+      - name: Queue questions at 30-minute intervals
         if: steps.credentials.outputs.ready == 'true'
-        env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
-        run: node scripts/facebook-publisher.js publish-questions
-      - name: Queue answers for publication in four hours
-        if: steps.credentials.outputs.ready == 'true'
-        run: node scripts/facebook-publisher.js enqueue
+        run: node scripts/facebook-scheduler.js enqueue
       - name: Save delayed-answer queue
         if: steps.credentials.outputs.ready == 'true'
         run: |
@@ -123,7 +117,7 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
-        run: node scripts/facebook-publisher.js publish-due
+        run: node scripts/facebook-scheduler.js publish-due
       - name: Save queue updates
         run: |
           if [ -n "$(git status --porcelain facebook-queue)" ]; then
