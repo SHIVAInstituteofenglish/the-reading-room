@@ -71,7 +71,7 @@ jobs:
       - name: Detect new questions across supported HTML and JS banks
         env:
           BASE_SHA: ${{ github.event_name == 'push' && github.event.before || inputs.base_sha || 'ALL' }}
-          HEAD_SHA: ${{ github.event_name == 'push' && github.sha || inputs.head_sha }}
+          HEAD_SHA: ${{ github.event_name == 'push' && github.sha || inputs.head_sha || github.sha }}
           FB_MAX_QUESTIONS: '0'
         run: node scripts/facebook-publisher.js extract "$BASE_SHA" "$HEAD_SHA"
       - name: Check publishing credentials
