@@ -13,6 +13,8 @@ on:
       - "**/*.js"
       - "scripts/facebook-publisher.js"
       - ".github/workflows/facebook-question-publishing.yml"
+  schedule:
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       base_sha:
@@ -25,11 +27,11 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   # Give each push its own run so a later push cannot replace a queued publishing run.
-  group: facebook-question-publishing-${{ github.run_id }}
+  group: facebook-question-publishing
   cancel-in-progress: false
 
 jobs:
@@ -49,7 +51,7 @@ jobs:
   publish:
     if: (github.event_name == 'push' && github.run_attempt == 1) || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 15
     steps:
       - name: Check out repository history
         uses: actions/checkout@v4
@@ -86,12 +88,52 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
         run: node scripts/facebook-publisher.js publish-questions
-      - name: Wait four hours
+      - name: Queue answers for publication in four hours
         if: steps.credentials.outputs.ready == 'true'
-        run: sleep 14400
-      - name: Publish correct answers and explanations
+        run: node scripts/facebook-publisher.js enqueue
+      - name: Save delayed-answer queue
         if: steps.credentials.outputs.ready == 'true'
+        run: |
+          if [ -d facebook-queue ] && [ -n "$(git status --porcelain facebook-queue)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add facebook-queue
+            git commit -m "Queue delayed Facebook answers"
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
+
+  publish-due-answers:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out queue
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish answers whose four-hour delay has elapsed
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
-        run: node scripts/facebook-publisher.js publish-answers
+        run: node scripts/facebook-publisher.js publish-due
+      - name: Save queue updates
+        run: |
+          if [ -n "$(git status --porcelain facebook-queue)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A facebook-queue
+            git commit -m "Remove published Facebook answer queue items"
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
