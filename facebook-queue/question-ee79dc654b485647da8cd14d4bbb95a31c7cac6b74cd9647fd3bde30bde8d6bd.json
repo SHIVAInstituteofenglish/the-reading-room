@@ -1,0 +1,17 @@
+{
+  "id": "ee79dc654b485647da8cd14d4bbb95a31c7cac6b74cd9647fd3bde30bde8d6bd",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 45,
+  "question": "Ubi sunt conventionally asks",
+  "options": [
+    "where are those who once lived or flourished, stressing transience",
+    "who speaks at dawn",
+    "which foot is used",
+    "why is the ending concealed"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ubi sunt, meaning where are they, meditates on vanished people, power and worldly splendour.",
+  "topic": "U",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T04:28:18.626Z"
+}

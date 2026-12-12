@@ -1,0 +1,17 @@
+{
+  "id": "0b6e6191f6510024b81dd9a94988d9e3aa2ab67d4284459a00f7955f1dd5431d",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 39,
+  "question": "Men and Women (1855) is a collection by:",
+  "options": [
+    "Alfred Tennyson",
+    "Robert Browning",
+    "Matthew Arnold",
+    "Arthur Hugh Clough"
+  ],
+  "answerIndex": 1,
+  "explanation": "Browning’s Men and Women includes many of his major dramatic monologues.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T00:58:18.626Z"
+}

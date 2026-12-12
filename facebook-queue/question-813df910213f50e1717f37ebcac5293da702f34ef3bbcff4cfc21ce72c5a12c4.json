@@ -1,0 +1,17 @@
+{
+  "id": "813df910213f50e1717f37ebcac5293da702f34ef3bbcff4cfc21ce72c5a12c4",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 37,
+  "question": "Auden’s New Year Letter was published in the United States as",
+  "options": [
+    "The Double Man",
+    "Another Time",
+    "The Orators",
+    "Nones"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Double Man was the American title of the book published in Britain as New Year Letter.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T01:58:18.626Z"
+}

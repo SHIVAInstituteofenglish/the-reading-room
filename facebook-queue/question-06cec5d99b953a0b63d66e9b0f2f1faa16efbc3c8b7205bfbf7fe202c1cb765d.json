@@ -1,0 +1,17 @@
+{
+  "id": "06cec5d99b953a0b63d66e9b0f2f1faa16efbc3c8b7205bfbf7fe202c1cb765d",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 37,
+  "question": "Who wrote Death Fugue (Todesfuge)?",
+  "options": [
+    "Paul Celan",
+    "Anna Akhmatova",
+    "Wisława Szymborska",
+    "Czesław Miłosz"
+  ],
+  "answerIndex": 0,
+  "explanation": "Celan’s Death Fugue confronts the Holocaust through musical structure, repetition and the image of black milk.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T15:28:18.626Z"
+}

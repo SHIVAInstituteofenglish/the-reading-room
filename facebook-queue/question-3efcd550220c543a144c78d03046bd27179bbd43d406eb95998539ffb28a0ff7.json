@@ -1,0 +1,17 @@
+{
+  "id": "3efcd550220c543a144c78d03046bd27179bbd43d406eb95998539ffb28a0ff7",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 12,
+  "question": "Lyrical Ballads (1798)",
+  "options": [
+    "Blake and Byron",
+    "Shelley and Keats",
+    "Scott and Southey",
+    "William Wordsworth and Samuel Taylor Coleridge"
+  ],
+  "answerIndex": 3,
+  "explanation": "Wordsworth and Coleridge's Lyrical Ballads is a landmark in British Romanticism.",
+  "topic": "Neoclassical & pre-Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T18:28:18.626Z"
+}

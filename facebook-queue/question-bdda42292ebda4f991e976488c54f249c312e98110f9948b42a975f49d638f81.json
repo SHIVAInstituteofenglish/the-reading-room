@@ -1,0 +1,17 @@
+{
+  "id": "bdda42292ebda4f991e976488c54f249c312e98110f9948b42a975f49d638f81",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 3,
+  "question": "UNSEEN POEM 1: The Closed Platform\nAt dawn the platform holds its breath;\nA paper cup rolls past the rail.\nThe clock keeps all its little deaths,\nWhile one green signal lifts its veil.\n\nThe rolling paper cup chiefly functions to:",
+  "options": [
+    "Prove the speaker is travelling",
+    "Introduce a second speaker",
+    "Make the still scene dynamic through one small motion",
+    "Turn the poem into dialogue"
+  ],
+  "answerIndex": 2,
+  "explanation": "The platform holds its breath while the cup moves. This small motion sharpens the stillness and gives the scene visual focus. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Closed Platform · Contrast",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T16:58:18.626Z"
+}

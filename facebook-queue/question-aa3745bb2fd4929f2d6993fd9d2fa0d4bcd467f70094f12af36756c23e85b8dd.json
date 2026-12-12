@@ -1,0 +1,17 @@
+{
+  "id": "aa3745bb2fd4929f2d6993fd9d2fa0d4bcd467f70094f12af36756c23e85b8dd",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 12,
+  "question": "Donne's extended intellectual comparisons are called",
+  "options": [
+    "Objective correlatives",
+    "Metaphysical conceits",
+    "Pathetic fallacies",
+    "Sprung rhythms"
+  ],
+  "answerIndex": 1,
+  "explanation": "A metaphysical conceit links unlike domains through ingenious comparison.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T04:28:18.626Z"
+}

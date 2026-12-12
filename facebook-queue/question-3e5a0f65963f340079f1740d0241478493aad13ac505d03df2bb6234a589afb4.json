@@ -1,0 +1,17 @@
+{
+  "id": "3e5a0f65963f340079f1740d0241478493aad13ac505d03df2bb6234a589afb4",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 31,
+  "question": "Who wrote Naqsh-e-Faryadi?",
+  "options": [
+    "Federico García Lorca",
+    "Rainer Maria Rilke",
+    "Faiz Ahmad Faiz",
+    "Paul Celan"
+  ],
+  "answerIndex": 2,
+  "explanation": "Faiz fuses romantic lyric idioms with progressive politics and resistance to oppression.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T12:28:18.626Z"
+}

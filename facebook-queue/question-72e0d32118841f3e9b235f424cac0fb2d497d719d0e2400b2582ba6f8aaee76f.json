@@ -1,0 +1,17 @@
+{
+  "id": "72e0d32118841f3e9b235f424cac0fb2d497d719d0e2400b2582ba6f8aaee76f",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 22,
+  "question": "Which pair of words is synonymous? Word set: imminent, impending, remote, retrospective.",
+  "options": [
+    "imminent — remote",
+    "imminent — impending",
+    "impending — retrospective",
+    "remote — retrospective"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both mean about to happen.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T21:28:18.626Z"
+}

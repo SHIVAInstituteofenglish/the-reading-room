@@ -1,0 +1,17 @@
+{
+  "id": "70db0baaf63d098d6fdf52e1222a570e48678d19a9ed5a216d6d2a5a39849c06",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 32,
+  "question": "Which line is associated with Spain 1937?",
+  "options": [
+    "To-day the struggle",
+    "April is the cruellest month",
+    "Things fall apart",
+    "I wandered lonely as a cloud"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘To-day the struggle’ is a key phrase in Auden’s poem on Spain and historical commitment.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T23:28:18.626Z"
+}

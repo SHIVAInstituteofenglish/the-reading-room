@@ -1,0 +1,17 @@
+{
+  "id": "68d5861db1bc7df5785adcd241b11a674b38a051cf9ace0b212d3f6075b48ad2",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 49,
+  "question": "‘The Metaphysical Poets’ essay appeared in:",
+  "options": [
+    "1921",
+    "1917",
+    "1925",
+    "1933"
+  ],
+  "answerIndex": 0,
+  "explanation": "The essay appeared in 1921 and renewed attention to metaphysical poetry.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T04:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ccecfe8be06438b26d0c1aa16971f9e790faeafe1045e165a5d8b08de4776b8d",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 49,
+  "question": "THEORY PASSAGE 10: The Last Orchard\nThe orchard ends where engines start;\na blackbird nests inside a sign.\nThe road is straight upon the plan;\nthe roots keep crossing every line.\n\nWhich approach would most directly analyse how literature represents the nonhuman world and environmental crisis?",
+  "options": [
+    "Psychoanalysis",
+    "Formalism alone",
+    "Reader-response criticism",
+    "Ecocriticism"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ecocriticism examines literature's representations of environments, nonhuman life and ecological relations. The orchard, bird, engines and roots make these concerns central. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Last Orchard · Critical approach",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T02:58:18.626Z"
+}

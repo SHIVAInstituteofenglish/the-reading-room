@@ -1,0 +1,17 @@
+{
+  "id": "304726805e90887f5a4ef5954b64aaeada31cf30e3e57edb9ac484b24ccd4ab8",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 40,
+  "question": "The ghazal in English-language poetry is notable for",
+  "options": [
+    "requiring only unrhymed blank verse",
+    "being identical to the Shakespearean sonnet",
+    "having no relation to lyric traditions",
+    "adapting a lyric form with autonomous couplets, refrain and rhyme"
+  ],
+  "answerIndex": 3,
+  "explanation": "English-language ghazals adapt conventions including couplet autonomy, refrain (radif) and rhyme (qaafiya), with variation across poets.",
+  "topic": "Contemporary",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T23:58:18.626Z"
+}

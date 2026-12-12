@@ -1,0 +1,17 @@
+{
+  "id": "05a700dad7b96f96e658d6fd7ebe554ad49e041b8a6ff3a4aaf4a752bc893915",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 26,
+  "question": "Affliction (I) primarily presents",
+  "options": [
+    "Spiritual suffering and divine testing",
+    "Military triumph",
+    "Comic marriage",
+    "A pastoral contest"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem dramatizes suffering and the struggle to understand God's dealings.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T05:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "55bc6d153370fa0423adfb283ebdfd044661e3e2e60c67f53cb0fdde931a320c",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 52,
+  "question": "A null hypothesis usually states",
+  "options": [
+    "A significant effect exists",
+    "No effect or relationship exists",
+    "The sample is biased",
+    "Theory is proven"
+  ],
+  "answerIndex": 1,
+  "explanation": "The null represents no effect, difference or association.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T05:28:18.626Z"
+}

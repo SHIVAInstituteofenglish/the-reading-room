@@ -1,0 +1,17 @@
+{
+  "id": "adfe2b90ee342ec3af2f875734b7342e26fc59d876639a7380d13a8885fb4057",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 27,
+  "question": "[No Ledger for the Sea]\nThe sea keeps no ledger\nOf the boats that fail to return;\nThe harbour counts its lights at dusk,\nBut cannot count the names.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "Folded names beneath travel tickets join personal identity to the documents of mobility.",
+    "The seed and roots turn ecological growth into an argument against the finished urban surface.",
+    "Countable harbour lights contrast with the uncountable names of the missing.",
+    "The mirror and reflected face stage the conflict between self-perception and imposed identity."
+  ],
+  "answerIndex": 2,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: Countable harbour lights contrast with the uncountable names of the missing. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in No Ledger for the Sea. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "No Ledger for the Sea · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T05:28:18.626Z"
+}

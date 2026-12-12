@@ -1,0 +1,17 @@
+{
+  "id": "759133a87f437adc97c832915f6510f4b17ae632a11b10baf2b5f1caf767a3f3",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 42,
+  "question": "The multiple perspectives in The Ring and the Book chiefly demonstrate:",
+  "options": [
+    "How testimony, rhetoric and perspective shape competing versions of truth",
+    "That all narrators agree on every fact",
+    "That legal documents are unnecessary",
+    "That the poet avoids questions of judgement"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem’s shifting speakers make readers evaluate partial testimony, self-interest and the difficulty of reaching truth.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T19:58:18.626Z"
+}

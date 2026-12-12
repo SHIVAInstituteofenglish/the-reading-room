@@ -1,0 +1,17 @@
+{
+  "id": "1cbd92afcfd48d910aca038ba085fa86a14196b89935f41f49d31b61b770e750",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 41,
+  "question": "Which poet's first English collection The Striders appeared in 1966?",
+  "options": [
+    "Nissim Ezekiel",
+    "Dom Moraes",
+    "Jayanta Mahapatra",
+    "A. K. Ramanujan"
+  ],
+  "answerIndex": 3,
+  "explanation": "A. K. Ramanujan is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d8064ff31ae40a4172a1b8740e2a4765d2fc8afe46e481419e85429a540af126",
+  "file": "research-aptitude.html",
+  "number": 6,
+  "question": "A defensible research gap emerges from",
+  "options": [
+    "Guesswork",
+    "Critical analysis of scholarship",
+    "Claiming nobody studied it",
+    "One textbook"
+  ],
+  "answerIndex": 1,
+  "explanation": "A gap must be justified by existing research.",
+  "topic": "Foundations",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T15:28:18.626Z"
+}

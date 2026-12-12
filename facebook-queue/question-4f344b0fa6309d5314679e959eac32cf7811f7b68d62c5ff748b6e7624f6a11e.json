@@ -1,0 +1,17 @@
+{
+  "id": "4f344b0fa6309d5314679e959eac32cf7811f7b68d62c5ff748b6e7624f6a11e",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 19,
+  "question": "A heroic couplet is",
+  "options": [
+    "Two unrhymed tetrameters",
+    "Three interlocking tercets",
+    "Two rhyming iambic pentameter lines",
+    "A fourteen-line lyric"
+  ],
+  "answerIndex": 2,
+  "explanation": "The heroic couplet is a pair of rhyming iambic pentameter lines, often with syntactic balance and closure.",
+  "topic": "Prosody",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T14:58:18.626Z"
+}

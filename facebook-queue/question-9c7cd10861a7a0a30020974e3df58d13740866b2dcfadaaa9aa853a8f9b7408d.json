@@ -1,0 +1,17 @@
+{
+  "id": "9c7cd10861a7a0a30020974e3df58d13740866b2dcfadaaa9aa853a8f9b7408d",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 15,
+  "question": "Which woman inspired many Yeats love poems?",
+  "options": [
+    "Lady Gregory",
+    "Georgie Hyde-Lees",
+    "Maud Gonne",
+    "Constance Markievicz"
+  ],
+  "answerIndex": 2,
+  "explanation": "Maud Gonne, Irish nationalist and actress, inspired many of Yeats’s poems.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T13:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "34b9bf951852b9786c7ffe03bdf7ad3d104ce5de72198d9f9d648496120939c9",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 29,
+  "question": "The Natyashastra concerns",
+  "options": [
+    "Drama, performance, dance, music and aesthetics",
+    "Only Sanskrit grammar",
+    "Temple architecture alone",
+    "Persian lyric history"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Natyashastra covers theatre, acting, movement, music and aesthetic experience.",
+  "topic": "Natyashastra",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T08:58:18.626Z"
+}

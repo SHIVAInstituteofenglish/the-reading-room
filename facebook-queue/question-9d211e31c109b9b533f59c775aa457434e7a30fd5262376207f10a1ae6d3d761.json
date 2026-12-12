@@ -1,0 +1,17 @@
+{
+  "id": "9d211e31c109b9b533f59c775aa457434e7a30fd5262376207f10a1ae6d3d761",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 30,
+  "question": "Grail source acknowledged in The Waste Land?",
+  "options": [
+    "The Golden Bowl",
+    "From Ritual to Romance",
+    "Vita Nuova",
+    "Culture and Anarchy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Jessie L. Weston’s study of Grail legend is an important source.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T18:58:18.626Z"
+}

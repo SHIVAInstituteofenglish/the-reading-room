@@ -1,0 +1,17 @@
+{
+  "id": "df912c3710738eea946da1412853f24d8c83b5b79e163be59c1b20d3ca783e3c",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 12,
+  "question": "Which pair of words is synonymous? Word set: hodgepodge, jumble, paragon, paradigm.",
+  "options": [
+    "paragon — paradigm",
+    "hodgepodge — paragon",
+    "jumble — paradigm",
+    "hodgepodge — jumble"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both mean a confused mixture.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T16:28:18.626Z"
+}

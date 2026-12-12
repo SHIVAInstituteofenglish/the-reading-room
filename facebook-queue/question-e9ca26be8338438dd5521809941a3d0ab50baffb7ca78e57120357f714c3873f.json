@@ -1,0 +1,17 @@
+{
+  "id": "e9ca26be8338438dd5521809941a3d0ab50baffb7ca78e57120357f714c3873f",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 19,
+  "question": "The Proverbs of Hell are found in:",
+  "options": [
+    "The Book of Thel",
+    "The Marriage of Heaven and Hell",
+    "Visions of the Daughters of Albion",
+    "The Four Zoas"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Proverbs of Hell form a central section of The Marriage of Heaven and Hell, using paradoxical aphorisms to unsettle conventional wisdom.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T17:58:18.626Z"
+}

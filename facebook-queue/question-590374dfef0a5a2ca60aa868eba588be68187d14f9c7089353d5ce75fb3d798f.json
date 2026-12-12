@@ -1,0 +1,17 @@
+{
+  "id": "590374dfef0a5a2ca60aa868eba588be68187d14f9c7089353d5ce75fb3d798f",
+  "file": "research-aptitude.html",
+  "number": 28,
+  "question": "Snowball sampling is useful when",
+  "options": [
+    "Population fully listed",
+    "Participants refer eligible participants",
+    "Equal probability required",
+    "Population stratified"
+  ],
+  "answerIndex": 1,
+  "explanation": "Referral chains can reach hidden populations.",
+  "topic": "Sampling",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T02:28:18.626Z"
+}

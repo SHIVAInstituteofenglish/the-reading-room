@@ -1,0 +1,17 @@
+{
+  "id": "22e0202ee3de605e40ca6d5795f5e357855bb939124b69da538c01a70c438355",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 7,
+  "question": "Milton's first major period of private study after Cambridge was spent chiefly at",
+  "options": [
+    "Horton in Buckinghamshire",
+    "Nun Appleton in Yorkshire",
+    "Bemerton in Wiltshire",
+    "Bath in Somerset"
+  ],
+  "answerIndex": 0,
+  "explanation": "After Cambridge, Milton pursued an extended programme of private study at Horton, preparing for a literary career.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T04:58:18.626Z"
+}

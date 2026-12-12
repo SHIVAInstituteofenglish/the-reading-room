@@ -1,0 +1,17 @@
+{
+  "id": "3056c315cb544868a860714767c3c9767d45e8cf621cb26e0ea07ab203cd59af",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 27,
+  "question": "In which year was Frankenstein first published (or conventionally dated)?",
+  "options": [
+    "1818",
+    "1828",
+    "1808",
+    "1843"
+  ],
+  "answerIndex": 0,
+  "explanation": "Frankenstein is conventionally dated to 1818. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T13:28:18.626Z"
+}

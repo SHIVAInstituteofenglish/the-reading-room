@@ -1,0 +1,17 @@
+{
+  "id": "bc954ad3776e65f380e6adfa2e31b714bb841c0e52c90acc0c910577ed2bb22f",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 28,
+  "question": "Alexander Pope’s The Rape of the Lock is conventionally classified as:",
+  "options": [
+    "mock-epic",
+    "pastoral elegy",
+    "revenge tragedy",
+    "verse autobiography"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pope uses epic conventions on a miniature scale to satirise fashionable society and the trivialisation of a social dispute.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T09:28:18.626Z"
+}

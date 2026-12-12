@@ -1,0 +1,17 @@
+{
+  "id": "3b4107f18430837c559f1afbca9e5c1c3a95141b63b7970b7033c8ebc151b2ff",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 21,
+  "question": "The opening scene of ‘Dover Beach’ is set beside:",
+  "options": [
+    "The English Channel at Dover",
+    "The River Thames at Oxford",
+    "Lake Geneva",
+    "The Mediterranean near Florence"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem begins with a view across the Channel from the English coast, establishing a calm surface that gives way to troubling reflection.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T16:58:18.626Z"
+}

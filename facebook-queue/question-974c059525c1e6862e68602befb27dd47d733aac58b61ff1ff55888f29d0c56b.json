@@ -1,0 +1,17 @@
+{
+  "id": "974c059525c1e6862e68602befb27dd47d733aac58b61ff1ff55888f29d0c56b",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 14,
+  "question": "In Memoriam engages most directly with the impact of:",
+  "options": [
+    "The Norman Conquest",
+    "Geological and evolutionary thought, religious doubt and suffering",
+    "The English Civil War",
+    "The French Revolution alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem registers how scientific thought and geological deep time challenged inherited religious assurances, while wrestling with grief and faith.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T15:58:18.626Z"
+}

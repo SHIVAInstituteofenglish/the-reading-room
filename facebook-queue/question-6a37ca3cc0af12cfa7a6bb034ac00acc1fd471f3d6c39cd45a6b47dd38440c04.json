@@ -1,0 +1,17 @@
+{
+  "id": "6a37ca3cc0af12cfa7a6bb034ac00acc1fd471f3d6c39cd45a6b47dd38440c04",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 7,
+  "question": "Which rhyme scheme is associated with the Shakespearean sonnet?",
+  "options": [
+    "ABBAABBA CDECDE",
+    "ABAB BCBC CDCD EE",
+    "ABAB CDCD EFEF GG",
+    "AABB CCDD EEFF GG"
+  ],
+  "answerIndex": 2,
+  "explanation": "Its standard scheme is ABAB CDCD EFEF GG.",
+  "topic": "Sonnet",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T14:58:18.626Z"
+}

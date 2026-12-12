@@ -1,0 +1,17 @@
+{
+  "id": "4ed06feaa5ef871b97b8a6bec2d2b39b1efacb420b777a20da587a59e3f3287b",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 15,
+  "question": "Which quality most clearly characterised Derozio’s teaching method?",
+  "options": [
+    "Rote memorisation and obedience",
+    "Exclusive reliance on classical Sanskrit",
+    "Free inquiry, questioning and debate",
+    "Avoidance of contemporary issues"
+  ],
+  "answerIndex": 2,
+  "explanation": "Derozio encouraged students to question received ideas and engage actively with literature, philosophy and public questions.",
+  "topic": "Teaching philosophy",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T01:58:18.626Z"
+}

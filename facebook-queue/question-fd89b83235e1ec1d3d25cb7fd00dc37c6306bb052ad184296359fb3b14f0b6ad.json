@@ -1,0 +1,17 @@
+{
+  "id": "fd89b83235e1ec1d3d25cb7fd00dc37c6306bb052ad184296359fb3b14f0b6ad",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 19,
+  "question": "[The Blue Cup]\nMy mother kept the cracked blue cup\nBeside the window facing east.\nIt held no water after the fall,\nYet every dawn it caught the light.\n\nWhich critical approach would most directly illuminate the poem's social or conceptual problem?",
+  "options": [
+    "Marxist criticism examining labour, wage relations and the organisation of production.",
+    "Ecocritical and memory studies approaches attentive to material environment and the limits of archives.",
+    "Material-culture or affect-oriented criticism attentive to objects, memory and domestic life.",
+    "Bakhtinian or diaspora criticism attentive to competing social languages and migration."
+  ],
+  "answerIndex": 2,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: Material-culture or affect-oriented criticism attentive to objects, memory and domestic life. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The Blue Cup. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The Blue Cup · critical lens",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T01:28:18.626Z"
+}

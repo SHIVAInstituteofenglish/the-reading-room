@@ -1,0 +1,17 @@
+{
+  "id": "3144ecc6c82043c2b6a1561b640520cfff5704379d6b380a5f0b502a44370732",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 23,
+  "question": "Who wrote Spring View?",
+  "options": [
+    "Matsuo Bashō",
+    "Hafez",
+    "Du Fu",
+    "Mirza Ghalib"
+  ],
+  "answerIndex": 2,
+  "explanation": "Du Fu, the Poet Sage, is known for moral seriousness, historical consciousness and technical mastery.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T08:28:18.626Z"
+}

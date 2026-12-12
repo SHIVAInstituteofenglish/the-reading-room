@@ -1,0 +1,17 @@
+{
+  "id": "a7fa342cd20a3c91220281be7747e2672c455ec25296924c4faaa08fd748dd8e",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 5,
+  "question": "Which is the correct pattern for a dactyl?",
+  "options": [
+    "/ x x",
+    "x x /",
+    "/ / x",
+    "x / x"
+  ],
+  "answerIndex": 0,
+  "explanation": "A dactyl has one stressed syllable followed by two unstressed syllables.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T00:28:18.626Z"
+}

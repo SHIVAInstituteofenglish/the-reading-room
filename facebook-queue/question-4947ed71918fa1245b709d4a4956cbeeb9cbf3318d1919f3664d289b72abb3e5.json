@@ -1,0 +1,17 @@
+{
+  "id": "4947ed71918fa1245b709d4a4956cbeeb9cbf3318d1919f3664d289b72abb3e5",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 44,
+  "question": "Who received the Sahitya Akademi Award in 1981 for Relationship?",
+  "options": [
+    "Keki N. Daruwalla",
+    "Nissim Ezekiel",
+    "A. K. Ramanujan",
+    "Jayanta Mahapatra"
+  ],
+  "answerIndex": 3,
+  "explanation": "Jayanta Mahapatra is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T01:58:18.626Z"
+}

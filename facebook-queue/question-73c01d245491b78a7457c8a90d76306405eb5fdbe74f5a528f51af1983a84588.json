@@ -1,0 +1,17 @@
+{
+  "id": "73c01d245491b78a7457c8a90d76306405eb5fdbe74f5a528f51af1983a84588",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 34,
+  "question": "“Or does it explode?” suggests",
+  "options": [
+    "cheerful resolution",
+    "sudden destructive release",
+    "pastoral calm",
+    "literal similes"
+  ],
+  "answerIndex": 1,
+  "explanation": "The explosive ending intensifies social and political pressure.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T03:28:18.626Z"
+}

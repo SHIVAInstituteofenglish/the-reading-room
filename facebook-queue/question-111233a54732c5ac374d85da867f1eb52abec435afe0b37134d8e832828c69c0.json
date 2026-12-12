@@ -1,0 +1,17 @@
+{
+  "id": "111233a54732c5ac374d85da867f1eb52abec435afe0b37134d8e832828c69c0",
+  "file": "chronology-400-american-literature.html",
+  "number": 20,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Moby-Dick; Leaves of Grass; Adventures of Huckleberry Finn; The Great Gatsby",
+  "options": [
+    "Moby-Dick (1851) → Leaves of Grass (1855) → Adventures of Huckleberry Finn (1884) → The Great Gatsby (1925)",
+    "The Great Gatsby (1925) → Adventures of Huckleberry Finn (1884) → Leaves of Grass (1855) → Moby-Dick (1851)",
+    "Leaves of Grass (1855) → Moby-Dick (1851) → Adventures of Huckleberry Finn (1884) → The Great Gatsby (1925)",
+    "Moby-Dick (1851) → Adventures of Huckleberry Finn (1884) → Leaves of Grass (1855) → The Great Gatsby (1925)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Moby-Dick (1851) → Leaves of Grass (1855) → Adventures of Huckleberry Finn (1884) → The Great Gatsby (1925). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-21T11:58:18.626Z"
+}

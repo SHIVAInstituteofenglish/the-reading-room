@@ -1,0 +1,17 @@
+{
+  "id": "cba5076ee2902dc74d0c4f4dce1c99ed1daa53257617d2ed490cbd77e749f777",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 26,
+  "question": "Which literary tradition or movement is most closely associated with Aimé Césaire in this context?",
+  "options": [
+    "Russian poetry under Stalinism",
+    "Negritude",
+    "German-language modern poetry",
+    "Holocaust poetry"
+  ],
+  "answerIndex": 1,
+  "explanation": "Césaire’s 1939 long poem is foundational to Negritude and confronts colonialism and Black identity.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T10:58:18.626Z"
+}

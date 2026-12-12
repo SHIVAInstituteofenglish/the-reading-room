@@ -1,0 +1,17 @@
+{
+  "id": "d9a2fcf7b571913bc8e5438514ea1ec3af97e645f8ff9310907f6b9f9e4cf200",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 34,
+  "question": "The ottava rima ending couplet in Don Juan often serves to:",
+  "options": [
+    "Deliver a witty turn, punchline or satirical closure",
+    "Introduce a new sonnet octave",
+    "Mark a change to blank verse",
+    "Signal a chorus response"
+  ],
+  "answerIndex": 0,
+  "explanation": "The final couplet often sharpens the stanza’s irony or delivers a comic reversal.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T21:28:18.626Z"
+}

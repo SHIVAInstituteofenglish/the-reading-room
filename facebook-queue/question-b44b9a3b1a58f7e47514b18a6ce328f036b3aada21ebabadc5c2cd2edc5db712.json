@@ -1,0 +1,17 @@
+{
+  "id": "b44b9a3b1a58f7e47514b18a6ce328f036b3aada21ebabadc5c2cd2edc5db712",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 12,
+  "question": "A Rain of Rites was published in:",
+  "options": [
+    "1971",
+    "1980",
+    "1992",
+    "1976"
+  ],
+  "answerIndex": 3,
+  "explanation": "A Rain of Rites appeared in 1976 and became one of his widely discussed collections.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T03:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "10f187dd99610b66e7473ea5851c7e1c40aff80e9dffa1216c82aae13ef217c8",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 38,
+  "question": "COMPARATIVE PASSAGE 8: The City and the Village\nThe city writes its speed in glass;\nthe village keeps a slower drum.\nOne sells the field to build a road;\none waits to hear the harvest come.\n\nThe village 'waits to hear the harvest come' uses sound to represent:",
+  "options": [
+    "A purely individual psychological state",
+    "An abstract mathematical sequence",
+    "Seasonal labour and agricultural dependence",
+    "A rejection of community"
+  ],
+  "answerIndex": 2,
+  "explanation": "The harvest is anticipated as sound, linking the village's time to agricultural cycles and collective work. This counters the city's measured speed with seasonal dependence. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The City and the Village · Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T12:28:18.626Z"
+}

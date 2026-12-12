@@ -1,0 +1,17 @@
+{
+  "id": "fd2d1c7120bbaa27a13e5f757557985acaf815b638a92301830a771568193544",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 39,
+  "question": "Pope's heroic couplet typically consists of:",
+  "options": [
+    "Two rhyming iambic pentameter lines",
+    "Two unrhymed tetrameter lines",
+    "Four lines of alternating rhyme",
+    "A fourteen-line stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "The heroic couplet is a pair of rhyming iambic pentameter lines, often organised as a syntactically and rhetorically complete unit.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T03:28:18.626Z"
+}

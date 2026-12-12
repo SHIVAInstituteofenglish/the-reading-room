@@ -1,0 +1,17 @@
+{
+  "id": "55923e0fda107870a4b0068596144dbc151adf7471be05ebf827156f7cd73ed2",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 33,
+  "question": "A lyric shifts from I to we. Most important question",
+  "options": [
+    "How identity, authority and inclusion are redistributed",
+    "Whether the poet changed editors",
+    "Whether it becomes an epic",
+    "Whether rhyme is invalid"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pronoun shifts may transform private utterance into collective speech; the implied community and exclusions matter.",
+  "topic": "Pronouns and identity",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T06:58:18.626Z"
+}

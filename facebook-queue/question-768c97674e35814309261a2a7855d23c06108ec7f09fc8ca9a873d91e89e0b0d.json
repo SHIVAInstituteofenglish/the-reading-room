@@ -1,0 +1,17 @@
+{
+  "id": "768c97674e35814309261a2a7855d23c06108ec7f09fc8ca9a873d91e89e0b0d",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 24,
+  "question": "Ending a line before a key word that appears at the start of the next line may",
+  "options": [
+    "Remove all rhythmic effects",
+    "Turn the poem automatically into prose",
+    "Establish a fixed number of stresses per line",
+    "Foreground the delayed word and intensify continuity across the break"
+  ],
+  "answerIndex": 3,
+  "explanation": "The line break suspends expectation; the carried-over word can receive emphasis while syntax continues.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T01:28:18.626Z"
+}

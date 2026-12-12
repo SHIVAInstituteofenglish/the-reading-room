@@ -1,0 +1,17 @@
+{
+  "id": "732387e123df1388d40a15bcfe4945f50d47f34b9f06b718c77a729634990409",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 22,
+  "question": "What does the Muse advise at the close of Sonnet 1?",
+  "options": [
+    "Look in thy heart and write",
+    "Read Petrarch again",
+    "Abandon verse for prose",
+    "Praise Stella without speaking"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Muse redirects the poet from borrowed models towards inward feeling.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T13:58:18.626Z"
+}

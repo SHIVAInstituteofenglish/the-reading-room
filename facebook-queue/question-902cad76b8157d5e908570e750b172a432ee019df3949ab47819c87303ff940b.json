@@ -1,0 +1,17 @@
+{
+  "id": "902cad76b8157d5e908570e750b172a432ee019df3949ab47819c87303ff940b",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 40,
+  "question": "THEORY PASSAGE 8: The Market of Signs\nA red flag means a summer sale;\na red flag means the workers' call.\nThe colour stays; the meanings move\naccording to who owns the wall.\n\nA structuralist reading would investigate:",
+  "options": [
+    "Only the poet's biography",
+    "The relations and oppositions through which the flag's meanings operate",
+    "The reader's mood without textual analysis",
+    "The poem as an unstructured confession"
+  ],
+  "answerIndex": 1,
+  "explanation": "Structuralism studies systems of relations. Sale and protest form contrasting codes through which the same sign is interpreted, rather than meanings arising in isolation. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Market of Signs · Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T22:28:18.626Z"
+}

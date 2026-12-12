@@ -1,0 +1,17 @@
+{
+  "id": "eb7420edd5d2b64effa589294e9e546a6457f38e9b5bd9a1bded3fa69224b994",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 27,
+  "question": "Bogland was first collected in which volume?",
+  "options": [
+    "Death of a Naturalist",
+    "Wintering Out",
+    "Door into the Dark",
+    "North"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bogland appeared in Door into the Dark (1969), presenting the bog as a layered archive of Irish history and identity.",
+  "topic": "Bog poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T15:28:18.626Z"
+}

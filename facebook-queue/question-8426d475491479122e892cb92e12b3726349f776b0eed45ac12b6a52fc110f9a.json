@@ -1,0 +1,17 @@
+{
+  "id": "8426d475491479122e892cb92e12b3726349f776b0eed45ac12b6a52fc110f9a",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 41,
+  "question": "Which book appeared in 1992?",
+  "options": [
+    "A Whiteness of Bone",
+    "Waiting",
+    "The False Start",
+    "A Father's Hours"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Whiteness of Bone was published in 1992, after Burden of Waves and Fruit and The Temple.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T17:58:18.626Z"
+}

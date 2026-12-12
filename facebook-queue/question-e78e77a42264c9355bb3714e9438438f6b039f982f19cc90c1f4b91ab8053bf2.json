@@ -1,0 +1,17 @@
+{
+  "id": "e78e77a42264c9355bb3714e9438438f6b039f982f19cc90c1f4b91ab8053bf2",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 48,
+  "question": "Which statement best describes the relationship between Daruwalla's IPS career and his poetry?",
+  "options": [
+    "His poetry is unrelated to observation of public life",
+    "It supplied experience of institutions and social realities, though poems cannot be reduced to biography",
+    "His poems are official police reports in verse",
+    "His career prevented him from writing about violence"
+  ],
+  "answerIndex": 1,
+  "explanation": "Biography may illuminate his attention to institutions, but poems remain crafted literary works.",
+  "topic": "Critical interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T03:28:18.626Z"
+}

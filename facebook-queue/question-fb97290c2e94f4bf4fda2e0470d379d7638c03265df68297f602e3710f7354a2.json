@@ -1,0 +1,17 @@
+{
+  "id": "fb97290c2e94f4bf4fda2e0470d379d7638c03265df68297f602e3710f7354a2",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 35,
+  "question": "The Shield of Achilles contrasts Thetis’s expectations with",
+  "options": [
+    "A pastoral golden age",
+    "A comic domestic scene",
+    "A medieval court",
+    "A bleak modern landscape and mass violence"
+  ],
+  "answerIndex": 3,
+  "explanation": "Auden juxtaposes Thetis’s hoped-for heroic images with scenes of dehumanised modern suffering.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T00:58:18.626Z"
+}

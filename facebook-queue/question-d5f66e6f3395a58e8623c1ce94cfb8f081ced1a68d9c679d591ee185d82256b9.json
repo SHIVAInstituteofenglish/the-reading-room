@@ -1,0 +1,17 @@
+{
+  "id": "d5f66e6f3395a58e8623c1ce94cfb8f081ced1a68d9c679d591ee185d82256b9",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 1,
+  "question": "Aristotle calls plot the soul of tragedy. Reason: tragedy imitates action rather than a static portrait of character.",
+  "options": [
+    "Both true; Reason explains Assertion",
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Plot is central because tragedy imitates action; character is disclosed through action.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T16:58:18.626Z"
+}

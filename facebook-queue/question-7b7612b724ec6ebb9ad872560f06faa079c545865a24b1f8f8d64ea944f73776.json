@@ -1,0 +1,17 @@
+{
+  "id": "7b7612b724ec6ebb9ad872560f06faa079c545865a24b1f8f8d64ea944f73776",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 41,
+  "question": "Which pair of words is synonymous? Word set: inculcate, instil, eradicate, obliterate.",
+  "options": [
+    "inculcate — instil",
+    "inculcate — eradicate",
+    "instil — eradicate",
+    "eradicate — obliterate"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean to implant an idea or habit through teaching.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T06:58:18.626Z"
+}

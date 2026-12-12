@@ -1,0 +1,17 @@
+{
+  "id": "9c46a4992c8750fb0146fb9929e192320166c8944a817af78360786a6a3abc04",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 17,
+  "question": "Which formal description best fits To His Coy Mistress?",
+  "options": [
+    "A 46-line lyric in rhyming couplets",
+    "A 14-line Petrarchan sonnet",
+    "A 100-line unrhymed ode",
+    "A ballad in quatrains"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem has 46 lines, arranged in rhyming couplets, with a strong argumentative progression.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T18:28:18.626Z"
+}

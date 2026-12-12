@@ -1,0 +1,17 @@
+{
+  "id": "44b28cf956f215d59ddfce7a5cdb6d0240b5cb61c6bc6d64aac45701d21b1856",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 5,
+  "question": "Which school did Derozio attend in Calcutta?",
+  "options": [
+    "Dharmatala Academy",
+    "Hare School",
+    "Hindu College",
+    "Fort William College"
+  ],
+  "answerIndex": 0,
+  "explanation": "He was educated at Dharmatala Academy, run by the Scottish freethinker and teacher David Drummond.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T20:58:18.626Z"
+}

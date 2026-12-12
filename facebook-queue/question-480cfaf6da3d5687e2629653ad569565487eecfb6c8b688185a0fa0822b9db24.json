@@ -1,0 +1,17 @@
+{
+  "id": "480cfaf6da3d5687e2629653ad569565487eecfb6c8b688185a0fa0822b9db24",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 6,
+  "question": "The Defence of Poesy is generally believed to respond to which work?",
+  "options": [
+    "Gosson's The School of Abuse",
+    "Ascham's The Scholemaster",
+    "Puttenham's The Arte of English Poesie",
+    "Spenser's The Shepheardes Calender"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stephen Gosson's 1579 attack on poetry and the stage forms an important context for Sidney's reply.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T05:58:18.626Z"
+}

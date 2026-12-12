@@ -1,0 +1,17 @@
+{
+  "id": "8179e75394fab12398186587029a566f30f2a510ea7e860e9a3cef64b88ebd21",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 27,
+  "question": "Urizen is often interpreted as a figure of:",
+  "options": [
+    "Restrictive reason, law and abstract system",
+    "Unbounded imaginative energy alone",
+    "Innocent childhood",
+    "The natural world without human interference"
+  ],
+  "answerIndex": 0,
+  "explanation": "Urizen embodies constraining rationalism and imposed law within Blake's mythic system, though his symbolism is complex and changes across works.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T21:58:18.626Z"
+}

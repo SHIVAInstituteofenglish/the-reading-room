@@ -1,0 +1,17 @@
+{
+  "id": "cb6c947f3f565702bc3b3b219e139ab2d3e43fe855a3b801b00845f14a6b27dd",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 8,
+  "question": "Who arranged publication of The Temple after Herbert's death?",
+  "options": [
+    "Nicholas Ferrar",
+    "John Donne",
+    "Izaak Walton",
+    "Henry Vaughan"
+  ],
+  "answerIndex": 0,
+  "explanation": "Herbert entrusted the manuscript to Nicholas Ferrar, who arranged publication.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T20:28:18.626Z"
+}

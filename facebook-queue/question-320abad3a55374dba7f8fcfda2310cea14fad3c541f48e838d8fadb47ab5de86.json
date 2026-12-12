@@ -1,0 +1,17 @@
+{
+  "id": "320abad3a55374dba7f8fcfda2310cea14fad3c541f48e838d8fadb47ab5de86",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 8,
+  "question": "The Rape of the Lock was first published in 1712 as:",
+  "options": [
+    "A five-canto epic",
+    "A two-canto poem",
+    "A prose satire",
+    "A verse drama"
+  ],
+  "answerIndex": 1,
+  "explanation": "The 1712 version had two cantos; Pope expanded it to five cantos in the 1714 edition.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T11:58:18.626Z"
+}

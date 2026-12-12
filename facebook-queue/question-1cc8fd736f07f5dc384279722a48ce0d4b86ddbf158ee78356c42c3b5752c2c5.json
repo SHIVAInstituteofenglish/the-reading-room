@@ -1,0 +1,17 @@
+{
+  "id": "1cc8fd736f07f5dc384279722a48ce0d4b86ddbf158ee78356c42c3b5752c2c5",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 34,
+  "question": "‘Rabbi Ben Ezra’ opens with the famous imperative:",
+  "options": [
+    "‘Grow old along with me!’",
+    "‘Come live with me and be my love’",
+    "‘O wild West Wind’",
+    "‘My heart aches’"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘Rabbi Ben Ezra’ begins ‘Grow old along with me! / The best is yet to be’, expressing a spiritual view of ageing and fulfilment.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T15:58:18.626Z"
+}

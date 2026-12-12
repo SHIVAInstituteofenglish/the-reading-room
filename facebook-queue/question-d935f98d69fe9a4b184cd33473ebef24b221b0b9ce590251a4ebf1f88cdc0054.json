@@ -1,0 +1,17 @@
+{
+  "id": "d935f98d69fe9a4b184cd33473ebef24b221b0b9ce590251a4ebf1f88cdc0054",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 31,
+  "question": "In the 1800 edition of Lyrical Ballads, the Preface was written by:",
+  "options": [
+    "Samuel Taylor Coleridge",
+    "William Wordsworth",
+    "Robert Southey",
+    "William Blake"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wordsworth’s Preface, substantially expanded for the 1800 edition, articulates influential principles about poetic language and the poet.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T10:58:18.626Z"
+}

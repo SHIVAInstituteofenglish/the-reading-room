@@ -1,0 +1,17 @@
+{
+  "id": "87355ac604bdded1feeea4f04924c4cb34950e1e45174323617c78bff9b7b4d6",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 9,
+  "question": "Who described poetry as the spontaneous overflow of powerful feelings recollected in tranquillity?",
+  "options": [
+    "William Wordsworth",
+    "S. T. Coleridge",
+    "P. B. Shelley",
+    "Matthew Arnold"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth’s famous formulation links poetic composition to powerful feeling recollected and shaped in tranquillity.",
+  "topic": "Romantic poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T05:58:18.626Z"
+}

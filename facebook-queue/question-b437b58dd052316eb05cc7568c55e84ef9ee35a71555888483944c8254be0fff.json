@@ -1,0 +1,17 @@
+{
+  "id": "b437b58dd052316eb05cc7568c55e84ef9ee35a71555888483944c8254be0fff",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 34,
+  "question": "Which poem in Field Work is an elegy for the poet’s cousin Colum McCartney?",
+  "options": [
+    "The Harvest Bow",
+    "The Strand at Lough Beg",
+    "The Skunk",
+    "The Railway Children"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Strand at Lough Beg commemorates Colum McCartney and connects personal grief with the violence of the Troubles.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T18:58:18.626Z"
+}

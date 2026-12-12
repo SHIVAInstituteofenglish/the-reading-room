@@ -1,0 +1,17 @@
+{
+  "id": "318a8a6286465224d7165b030737c47e3bcd9b90afe93d539ad27175d16f78a9",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 4,
+  "question": "Who published A Time to Change in 1952?",
+  "options": [
+    "Nissim Ezekiel",
+    "A. K. Ramanujan",
+    "Jayanta Mahapatra",
+    "Keki N. Daruwalla"
+  ],
+  "answerIndex": 0,
+  "explanation": "Nissim Ezekiel is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T05:58:18.626Z"
+}

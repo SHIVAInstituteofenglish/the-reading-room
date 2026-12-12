@@ -1,0 +1,17 @@
+{
+  "id": "68500ce3d74bdaec45843a5d25ee9ca29aa49835260b12eeb9a7004f9124707c",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 19,
+  "question": "What was the reported cause of Derozio’s death?",
+  "options": [
+    "Tuberculosis",
+    "Malaria",
+    "Cholera",
+    "Smallpox"
+  ],
+  "answerIndex": 2,
+  "explanation": "Biographical records report that Derozio died of cholera in Calcutta in December 1831.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T03:58:18.626Z"
+}

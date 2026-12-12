@@ -1,0 +1,17 @@
+{
+  "id": "7e8812d4a31ce34fd959faa7b0832556bf3d9540814be7fb44a0978d53dbafbd",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 32,
+  "question": "‘Self-Portrait’ explores:",
+  "options": [
+    "Heroic public identity",
+    "Uncertain identity and estrangement from the self",
+    "Pastoral childhood idyll",
+    "Historical battle"
+  ],
+  "answerIndex": 1,
+  "explanation": "The mirror image presents a speaker who sees a stranger rather than a stable self.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T20:58:18.626Z"
+}

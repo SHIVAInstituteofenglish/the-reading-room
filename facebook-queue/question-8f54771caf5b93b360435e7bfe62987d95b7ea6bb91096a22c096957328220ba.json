@@ -1,0 +1,17 @@
+{
+  "id": "8f54771caf5b93b360435e7bfe62987d95b7ea6bb91096a22c096957328220ba",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 46,
+  "question": "Hyperbaton broadly denotes",
+  "options": [
+    "The use of sound imitation",
+    "An unusual separation or rearrangement of words from their expected syntactic order",
+    "A part-for-whole relation",
+    "A repeated vowel sound"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hyperbaton is a broad term for disrupted or unusual word order; anastrophe is often treated as a specific inversion.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bc7edcde262fe5e6039bddea54599220cf80a677cb022589b2c76cfa5b8db5fc",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 30,
+  "question": "Increase from 240 to 300 is",
+  "options": [
+    "20 percent",
+    "25 percent",
+    "30 percent",
+    "60 percent"
+  ],
+  "answerIndex": 1,
+  "explanation": "60 divided by 240 multiplied by 100 is 25 percent.",
+  "topic": "Data interpretation",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T07:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "41425a8c5720be42dfe43cd775832334c0124e15aa4bffd7012e77547cd07e04",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 18,
+  "question": "Who wrote The Rime of the Ancient Mariner?",
+  "options": [
+    "William Shakespeare",
+    "Samuel Taylor Coleridge",
+    "Percy Bysshe Shelley",
+    "John Keats"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Rime of the Ancient Mariner is a major poem by Samuel Taylor Coleridge.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T11:58:18.626Z"
+}

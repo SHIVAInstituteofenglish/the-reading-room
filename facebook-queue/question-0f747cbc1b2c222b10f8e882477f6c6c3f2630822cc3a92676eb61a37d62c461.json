@@ -1,0 +1,17 @@
+{
+  "id": "0f747cbc1b2c222b10f8e882477f6c6c3f2630822cc3a92676eb61a37d62c461",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 36,
+  "question": "What is the central argument of Sonnet 55?",
+  "options": [
+    "Poetry will preserve the beloved beyond monuments and war",
+    "Love must be hidden from public view",
+    "Beauty inevitably fades without descendants",
+    "The poet rejects memory and fame"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sonnet 55 claims the beloved will live in the poem beyond stone monuments and destructive conflict.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T04:28:18.626Z"
+}

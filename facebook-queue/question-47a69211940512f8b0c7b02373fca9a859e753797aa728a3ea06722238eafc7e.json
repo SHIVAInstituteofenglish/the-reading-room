@@ -1,0 +1,17 @@
+{
+  "id": "47a69211940512f8b0c7b02373fca9a859e753797aa728a3ea06722238eafc7e",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 46,
+  "question": "“Musée des Beaux Arts” reflects that",
+  "options": [
+    "everyone attends equally to pain",
+    "suffering may occur while ordinary life continues",
+    "art always centres victims",
+    "art offers no insight"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem explores uneven attention to catastrophe.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T09:28:18.626Z"
+}

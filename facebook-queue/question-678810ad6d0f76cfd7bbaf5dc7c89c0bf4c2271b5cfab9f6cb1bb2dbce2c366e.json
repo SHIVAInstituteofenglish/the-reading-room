@@ -1,0 +1,17 @@
+{
+  "id": "678810ad6d0f76cfd7bbaf5dc7c89c0bf4c2271b5cfab9f6cb1bb2dbce2c366e",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 37,
+  "question": "The Conquest of Granada is an example of?",
+  "options": [
+    "Heroic drama",
+    "Domestic tragedy",
+    "Sentimental comedy",
+    "Pastoral masque"
+  ],
+  "answerIndex": 0,
+  "explanation": "The play is a major example of Restoration heroic drama.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T17:58:18.626Z"
+}

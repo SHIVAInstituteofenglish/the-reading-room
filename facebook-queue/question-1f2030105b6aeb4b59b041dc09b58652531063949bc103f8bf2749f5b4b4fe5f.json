@@ -1,0 +1,17 @@
+{
+  "id": "1f2030105b6aeb4b59b041dc09b58652531063949bc103f8bf2749f5b4b4fe5f",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 30,
+  "question": "Which phrase from Adonais expresses Shelley’s vision of the dead poet’s transformation into enduring nature?",
+  "options": [
+    "“He is made one with Nature”",
+    "“The child is father of the man”",
+    "“Beauty is truth, truth beauty”",
+    "“The old order changeth”"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley imagines Keats as absorbed into the enduring life of nature and the universe.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T23:28:18.626Z"
+}

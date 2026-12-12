@@ -1,0 +1,17 @@
+{
+  "id": "6ec3445e763acdde5265110dc9862a11ec95ad95a97b11d630377bb123ed9881",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 45,
+  "question": "Which statement about The Half-Inch Himalayas is correct?",
+  "options": [
+    "It is a 1987 poetry collection",
+    "It is his 2003 posthumous ghazal book",
+    "It is his 1986 critical study",
+    "It is the title of his Faiz translation"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Half-Inch Himalayas was published in 1987 and is one of his major early collections.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T05:28:18.626Z"
+}

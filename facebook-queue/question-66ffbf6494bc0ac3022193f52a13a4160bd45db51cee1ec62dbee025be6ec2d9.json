@@ -1,0 +1,17 @@
+{
+  "id": "66ffbf6494bc0ac3022193f52a13a4160bd45db51cee1ec62dbee025be6ec2d9",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 34,
+  "question": "Which device is prominent in Sonnet 18's comparison between summer and the beloved?",
+  "options": [
+    "Extended seasonal imagery and personification",
+    "Onomatopoeia alone",
+    "A sustained legal metaphor",
+    "A dramatic soliloquy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem develops a comparison with summer and personifies its roughness and changing course.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T03:28:18.626Z"
+}

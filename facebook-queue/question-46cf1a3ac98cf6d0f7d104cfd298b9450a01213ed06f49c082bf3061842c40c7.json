@@ -1,0 +1,17 @@
+{
+  "id": "46cf1a3ac98cf6d0f7d104cfd298b9450a01213ed06f49c082bf3061842c40c7",
+  "file": "chronology-400-literary-movements.html",
+  "number": 25,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Oliver Twist; Thérèse Raquin; The Afternoon of a Faun; In a Station of the Metro",
+  "options": [
+    "Oliver Twist (1837) → Thérèse Raquin (1867) → The Afternoon of a Faun (1876) → In a Station of the Metro (1913)",
+    "In a Station of the Metro (1913) → The Afternoon of a Faun (1876) → Thérèse Raquin (1867) → Oliver Twist (1837)",
+    "Thérèse Raquin (1867) → Oliver Twist (1837) → The Afternoon of a Faun (1876) → In a Station of the Metro (1913)",
+    "Oliver Twist (1837) → The Afternoon of a Faun (1876) → Thérèse Raquin (1867) → In a Station of the Metro (1913)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Oliver Twist (1837) → Thérèse Raquin (1867) → The Afternoon of a Faun (1876) → In a Station of the Metro (1913). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T02:58:18.626Z"
+}

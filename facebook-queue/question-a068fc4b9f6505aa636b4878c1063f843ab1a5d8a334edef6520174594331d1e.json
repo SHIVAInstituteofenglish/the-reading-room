@@ -1,0 +1,17 @@
+{
+  "id": "a068fc4b9f6505aa636b4878c1063f843ab1a5d8a334edef6520174594331d1e",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 47,
+  "question": "Which work is an edited anthology rather than a single-author collection?",
+  "options": [
+    "The Beloved Witness",
+    "The Half-Inch Himalayas",
+    "Ravishing Disunities: Real Ghazals in English",
+    "Bone Sculpture"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ravishing Disunities is an anthology of English-language ghazals edited by Ali.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T06:28:18.626Z"
+}

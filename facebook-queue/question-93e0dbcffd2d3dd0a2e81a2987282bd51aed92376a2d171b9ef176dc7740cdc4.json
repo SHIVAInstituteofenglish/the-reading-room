@@ -1,0 +1,17 @@
+{
+  "id": "93e0dbcffd2d3dd0a2e81a2987282bd51aed92376a2d171b9ef176dc7740cdc4",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 45,
+  "question": "Milton’s Paradise Lost is written predominantly in",
+  "options": [
+    "Spenserian stanzas",
+    "terza rima",
+    "heroic couplets",
+    "unrhymed iambic pentameter"
+  ],
+  "answerIndex": 3,
+  "explanation": "Milton’s epic uses blank verse, which he defended as suitable for sustained English epic.",
+  "topic": "Seventeenth century",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T18:28:18.626Z"
+}

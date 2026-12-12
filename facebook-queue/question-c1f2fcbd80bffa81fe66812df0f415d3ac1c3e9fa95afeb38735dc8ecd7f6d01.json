@@ -1,0 +1,17 @@
+{
+  "id": "c1f2fcbd80bffa81fe66812df0f415d3ac1c3e9fa95afeb38735dc8ecd7f6d01",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 42,
+  "question": "Classical Chinese regulated shi poetry is associated with",
+  "options": [
+    "English heroic couplets",
+    "Tonal patterning and parallelism",
+    "Japanese 5–7–5 haiku",
+    "Sanskrit stagecraft"
+  ],
+  "answerIndex": 1,
+  "explanation": "Regulated shi developed formal patterns including tonal patterning and parallelism.",
+  "topic": "Chinese poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T15:28:18.626Z"
+}

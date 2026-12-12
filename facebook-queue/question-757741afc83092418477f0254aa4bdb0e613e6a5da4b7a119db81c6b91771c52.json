@@ -1,0 +1,17 @@
+{
+  "id": "757741afc83092418477f0254aa4bdb0e613e6a5da4b7a119db81c6b91771c52",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 47,
+  "question": "The Study of Celtic Literature was published in:",
+  "options": [
+    "1867",
+    "1855",
+    "1873",
+    "1888"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Study of Celtic Literature (1867) grew out of Arnold’s lectures and examines Celtic influence and characteristics in literature.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T05:58:18.626Z"
+}

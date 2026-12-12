@@ -1,0 +1,17 @@
+{
+  "id": "22fec7c4a4a6dc303dc178eb6a6edcdf4cc2b490061cf9bb2f23a91e2bd1849d",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 13,
+  "question": "Fragmented syntax appears within regular stanzas. This contrast may:",
+  "options": [
+    "Contain or intensify disrupted thought",
+    "Prove poor editing",
+    "Eliminate ambiguity",
+    "Show that fragmentation requires free verse"
+  ],
+  "answerIndex": 0,
+  "explanation": "Different formal systems can work in tension. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Form",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T02:58:18.626Z"
+}

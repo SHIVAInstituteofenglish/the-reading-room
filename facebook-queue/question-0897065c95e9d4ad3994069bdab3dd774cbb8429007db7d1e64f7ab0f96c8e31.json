@@ -1,0 +1,15 @@
+{
+  "id": "0897065c95e9d4ad3994069bdab3dd774cbb8429007db7d1e64f7ab0f96c8e31",
+  "file": "tests/poetry-prosody.html",
+  "number": 48,
+  "question": "The final two lines of a Shakespearean sonnet?",
+  "options": [
+    "Petrarchan sonnet",
+    "Closing couplet"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-02T19:58:18.626Z"
+}

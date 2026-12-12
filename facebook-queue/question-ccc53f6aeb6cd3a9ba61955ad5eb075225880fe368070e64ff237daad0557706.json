@@ -1,0 +1,17 @@
+{
+  "id": "ccc53f6aeb6cd3a9ba61955ad5eb075225880fe368070e64ff237daad0557706",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 20,
+  "question": "Which poem by Marvell explores contemplative withdrawal and the mind's imaginative power?",
+  "options": [
+    "The Character of Holland",
+    "The Garden",
+    "The Loyal Scot",
+    "Last Instructions to a Painter"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Garden explores retreat from public ambition and the inward, imaginative life.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T19:58:18.626Z"
+}

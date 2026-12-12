@@ -1,0 +1,17 @@
+{
+  "id": "b52b90ebca66959e614f627ca69e3f0eafc83d75c9ff30908d3283bdf0df337a",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 3,
+  "question": "Which statement correctly identifies place and date of death?",
+  "options": [
+    "Mumbai, 1 November 2004",
+    "Kolhapur, 2005",
+    "Pune, 25 September 2004",
+    "Delhi, 15 August 2004"
+  ],
+  "answerIndex": 2,
+  "explanation": "The correct answer is Pune, 25 September 2004. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T12:28:18.626Z"
+}

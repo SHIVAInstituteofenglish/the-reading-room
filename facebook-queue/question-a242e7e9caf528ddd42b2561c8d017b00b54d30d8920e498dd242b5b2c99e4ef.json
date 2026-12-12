@@ -1,0 +1,17 @@
+{
+  "id": "a242e7e9caf528ddd42b2561c8d017b00b54d30d8920e498dd242b5b2c99e4ef",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 4,
+  "question": "At Oxford, Auden studied at",
+  "options": [
+    "Magdalen College",
+    "Balliol College",
+    "Merton College",
+    "Christ Church"
+  ],
+  "answerIndex": 3,
+  "explanation": "Auden was educated at Christ Church, Oxford, where he formed important literary friendships.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T09:28:18.626Z"
+}

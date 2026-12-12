@@ -1,0 +1,17 @@
+{
+  "id": "9bbd286becbf57e6d3ff0d66a8a4c33eb381a1872644be9e2d5db5d7211119c8",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 33,
+  "question": "‘Caliban upon Setebos’ reimagines a character from:",
+  "options": [
+    "Shakespeare’s The Tempest",
+    "Marlowe’s Doctor Faustus",
+    "Milton’s Paradise Lost",
+    "Spenser’s The Faerie Queene"
+  ],
+  "answerIndex": 0,
+  "explanation": "Browning’s poem gives Caliban a speculative theology shaped by fear, power and his limited understanding of the world.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T15:28:18.626Z"
+}

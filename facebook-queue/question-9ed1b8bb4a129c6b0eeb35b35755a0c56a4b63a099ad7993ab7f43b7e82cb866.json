@@ -1,0 +1,17 @@
+{
+  "id": "9ed1b8bb4a129c6b0eeb35b35755a0c56a4b63a099ad7993ab7f43b7e82cb866",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 25,
+  "question": "The magic mirror that reveals Artegall to Britomart is associated with:",
+  "options": [
+    "Merlin",
+    "Archimago",
+    "The Palmer",
+    "Ate"
+  ],
+  "answerIndex": 0,
+  "explanation": "Britomart consults Merlin, who explains the vision of Artegall in the enchanted mirror.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T01:58:18.626Z"
+}

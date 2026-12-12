@@ -1,0 +1,17 @@
+{
+  "id": "0625b637dda7639b95bfaf0bc05eacd543c3f43b34341def4006b8b459065709",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 36,
+  "question": "Paradise Regained focuses chiefly on",
+  "options": [
+    "Christ's temptation in the wilderness",
+    "the building of Solomon's Temple",
+    "the conquest of Troy",
+    "the conversion of Constantine"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem centres on Christ's resistance to Satan's temptations, drawing especially on the Gospel account in Luke.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T19:28:18.626Z"
+}

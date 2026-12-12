@@ -1,0 +1,17 @@
+{
+  "id": "2f539bce913a231d211a900f47b6c8e90c15b852939c5c46106ba10cb359d752",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 50,
+  "question": "Blake's 1809 exhibition at his brother's hosiery shop displayed primarily:",
+  "options": [
+    "His paintings and designs, accompanied by a Descriptive Catalogue",
+    "A collection of Shakespeare's First Folios",
+    "The original manuscripts of Songs of Innocence",
+    "Portraits commissioned by the Royal Academy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake held an exhibition of his works in 1809 and published a Descriptive Catalogue to explain his highly individual artistic vision.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T09:28:18.626Z"
+}

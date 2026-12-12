@@ -1,0 +1,17 @@
+{
+  "id": "03412116b37edf989a934fd5bace60d4760129aad819bf57702c4d550e644ee9",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 38,
+  "question": "A poem praises silence while filling its lines with sound imagery. How can this be understood?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 1,
+  "explanation": "The paradox exposes tension between the ideal of silence and poetic expression.",
+  "topic": "Paradox",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T16:28:18.626Z"
+}

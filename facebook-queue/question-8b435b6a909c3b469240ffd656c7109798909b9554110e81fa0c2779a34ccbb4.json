@@ -1,0 +1,17 @@
+{
+  "id": "8b435b6a909c3b469240ffd656c7109798909b9554110e81fa0c2779a34ccbb4",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 42,
+  "question": "‘Dover Beach’ is a poem by:",
+  "options": [
+    "Alfred Tennyson",
+    "Matthew Arnold",
+    "Robert Browning",
+    "Thomas Hardy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Arnold’s ‘Dover Beach’ is often read in relation to religious doubt, the retreat of faith and modern uncertainty.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T16:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7e989389beb3aef67862b5684964a3a502d8ffef42001be5bd22bc2e92f6bf38",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 25,
+  "question": "Bharata’s rasa-sutra identifies which three elements as central to rasa?",
+  "options": [
+    "Artha, shabda and lakshana",
+    "Vibhava, anubhava and vyabhichari-bhava",
+    "Dhvani, vakrokti and aucitya",
+    "Alankara, riti and guna"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bharata’s formula describes determinants, consequents and transitory states interacting with a durable emotion.",
+  "topic": "Rasa",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T04:58:18.626Z"
+}

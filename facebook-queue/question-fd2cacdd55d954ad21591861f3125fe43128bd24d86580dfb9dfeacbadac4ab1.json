@@ -1,0 +1,17 @@
+{
+  "id": "fd2cacdd55d954ad21591861f3125fe43128bd24d86580dfb9dfeacbadac4ab1",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 3,
+  "question": "Community?",
+  "options": [
+    "Cochin Jews",
+    "Baghdadi Jews",
+    "Bene Israel",
+    "Parsi"
+  ],
+  "answerIndex": 2,
+  "explanation": "His parents belonged to the Bene Israel community, one of India’s historic Jewish communities.",
+  "topic": "Identity",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T08:58:18.626Z"
+}

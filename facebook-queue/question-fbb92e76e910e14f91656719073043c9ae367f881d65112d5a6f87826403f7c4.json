@@ -1,0 +1,15 @@
+{
+  "id": "fbb92e76e910e14f91656719073043c9ae367f881d65112d5a6f87826403f7c4",
+  "file": "tests/poetry-prosody.html",
+  "number": 32,
+  "question": "A poem whose speaker addresses an absent person or thing?",
+  "options": [
+    "Free verse",
+    "Apostrophic lyric"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-02T11:58:18.626Z"
+}

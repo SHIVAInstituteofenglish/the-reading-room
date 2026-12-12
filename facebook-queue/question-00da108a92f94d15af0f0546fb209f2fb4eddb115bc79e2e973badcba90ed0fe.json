@@ -1,0 +1,17 @@
+{
+  "id": "00da108a92f94d15af0f0546fb209f2fb4eddb115bc79e2e973badcba90ed0fe",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 11,
+  "question": "“To strive, to seek, to find, and not to yield” concludes:",
+  "options": [
+    "Tennyson’s “Ulysses”",
+    "Browning’s “Rabbi Ben Ezra”",
+    "Arnold’s “Empedocles on Etna”",
+    "Clough’s “Say Not the Struggle Nought Availeth”"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tennyson’s “Ulysses” ends with the aged hero’s resolve to continue striving.",
+  "topic": "Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T07:28:18.626Z"
+}

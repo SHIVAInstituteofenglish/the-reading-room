@@ -1,0 +1,17 @@
+{
+  "id": "5934a92a1c18d880d95b2ad3b24961d1ea5651f18b3530e57921143c9e16e900",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 2,
+  "question": "Which pair of words is synonymous? Word set: hackneyed, stale, novel, pristine.",
+  "options": [
+    "hackneyed — novel",
+    "hackneyed — stale",
+    "stale — pristine",
+    "novel — pristine"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both mean overused and lacking freshness.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T11:28:18.626Z"
+}

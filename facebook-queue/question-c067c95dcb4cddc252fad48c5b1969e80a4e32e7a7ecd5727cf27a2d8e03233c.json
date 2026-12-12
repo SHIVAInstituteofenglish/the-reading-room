@@ -1,0 +1,17 @@
+{
+  "id": "c067c95dcb4cddc252fad48c5b1969e80a4e32e7a7ecd5727cf27a2d8e03233c",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 41,
+  "question": "Who wrote View with a Grain of Sand?",
+  "options": [
+    "Wisława Szymborska",
+    "Czesław Miłosz",
+    "Vladimir Mayakovsky",
+    "Tomas Tranströmer"
+  ],
+  "answerIndex": 0,
+  "explanation": "Szymborska received the 1996 Nobel Prize for poetry marked by precision, irony and philosophical inquiry.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c959e2e068d1c4d70530f5551d88a1afc9d3eb06ed1aa5e6fab9c330c5c447f6",
+  "file": "advanced-psychoanalysis-literary-theory-50-question-challenge.html",
+  "number": 5,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: the interacting agencies in Freud's structural model of the psyche?",
+  "options": [
+    "id, ego and superego",
+    "signifier and signified",
+    "langue and parole",
+    "binary oppositions"
+  ],
+  "answerIndex": 0,
+  "explanation": "Use id, ego and superego, associated with Sigmund Freud. The id is driven by instinctual demands; the ego mediates reality; the superego internalises prohibitions and ideals.",
+  "topic": "id, ego and superego",
+  "kind": "question",
+  "scheduledAt": "2026-12-17T17:58:18.626Z"
+}

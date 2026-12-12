@@ -1,0 +1,17 @@
+{
+  "id": "6bdb26e0075cf8e04c06d73397ca598e0b1b8791e57bc5b1e9cd64ada3bfdc93",
+  "file": "people-development-environment.html",
+  "number": 6,
+  "question": "How many Sustainable Development Goals are there?",
+  "options": [
+    "8",
+    "12",
+    "17",
+    "21"
+  ],
+  "answerIndex": 2,
+  "explanation": "The 2030 Agenda contains 17 SDGs.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T06:58:18.626Z"
+}

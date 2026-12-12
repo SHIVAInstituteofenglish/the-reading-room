@@ -1,0 +1,17 @@
+{
+  "id": "fd84e6ceefd40fbdf11ca2aea7f6549ee67e80e459618e6a805584199160cce4",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 22,
+  "question": "Manfred (1817) is most accurately classified as a:",
+  "options": [
+    "Dramatic poem",
+    "Novel in prose",
+    "Spenserian romance",
+    "Collection of sonnets"
+  ],
+  "answerIndex": 0,
+  "explanation": "Manfred is a dramatic poem, often discussed in relation to Gothic and Faustian traditions.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T15:28:18.626Z"
+}

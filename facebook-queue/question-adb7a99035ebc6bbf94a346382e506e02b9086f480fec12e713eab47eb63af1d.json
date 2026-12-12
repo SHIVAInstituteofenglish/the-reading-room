@@ -1,0 +1,17 @@
+{
+  "id": "adb7a99035ebc6bbf94a346382e506e02b9086f480fec12e713eab47eb63af1d",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 35,
+  "question": "Which poet’s influence is especially relevant to Byron’s use of ottava rima in Don Juan?",
+  "options": [
+    "Ludovico Ariosto",
+    "Geoffrey Chaucer alone",
+    "John Milton alone",
+    "William Langland"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ariosto’s Orlando Furioso is a major precedent for the ironic, digressive use of ottava rima.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T21:58:18.626Z"
+}

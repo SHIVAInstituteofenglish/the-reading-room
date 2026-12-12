@@ -1,0 +1,17 @@
+{
+  "id": "497bfc93af9bd4c268fd4330bb0197dc168f2afb73f4a7e2fe268da00bae7df6",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 31,
+  "question": "Who is associated with dialogism and the concept of heteroglossia?",
+  "options": [
+    "Northrop Frye",
+    "Roman Jakobson",
+    "Mikhail Bakhtin",
+    "Viktor Shklovsky"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bakhtin describes the plurality of social languages and discourses interacting within the novel and other forms.",
+  "topic": "Bakhtin",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T16:58:18.626Z"
+}

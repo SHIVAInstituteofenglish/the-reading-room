@@ -1,0 +1,17 @@
+{
+  "id": "2a7dcbfedb650b92d4adbcd05273d8e17d3bcc18d4c63018df6c50e2eaf565e9",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 20,
+  "question": "Who wrote The Tyger?",
+  "options": [
+    "William Shakespeare",
+    "Percy Bysshe Shelley",
+    "John Keats",
+    "William Blake"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Tyger is a major poem by William Blake.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T12:58:18.626Z"
+}

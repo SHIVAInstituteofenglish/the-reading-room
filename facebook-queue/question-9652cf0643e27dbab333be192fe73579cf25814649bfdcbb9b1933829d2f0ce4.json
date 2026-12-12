@@ -1,0 +1,17 @@
+{
+  "id": "9652cf0643e27dbab333be192fe73579cf25814649bfdcbb9b1933829d2f0ce4",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 34,
+  "question": "Who wrote On His Blindness?",
+  "options": [
+    "William Shakespeare",
+    "John Milton",
+    "Percy Bysshe Shelley",
+    "John Keats"
+  ],
+  "answerIndex": 1,
+  "explanation": "On His Blindness is a major poem by John Milton.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T19:58:18.626Z"
+}

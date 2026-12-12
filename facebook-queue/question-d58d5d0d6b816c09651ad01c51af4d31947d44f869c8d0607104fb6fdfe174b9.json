@@ -1,0 +1,17 @@
+{
+  "id": "d58d5d0d6b816c09651ad01c51af4d31947d44f869c8d0607104fb6fdfe174b9",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 10,
+  "question": "The metre and stanza form of In Memoriam are commonly called:",
+  "options": [
+    "Spenserian stanza",
+    "In Memoriam stanza",
+    "Ottava rima",
+    "Rhyme royal"
+  ],
+  "answerIndex": 1,
+  "explanation": "The In Memoriam stanza is a quatrain of iambic tetrameter lines rhyming abba, also known as envelope rhyme.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T13:58:18.626Z"
+}

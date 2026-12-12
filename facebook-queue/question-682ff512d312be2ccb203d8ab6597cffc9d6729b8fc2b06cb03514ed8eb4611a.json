@@ -1,0 +1,17 @@
+{
+  "id": "682ff512d312be2ccb203d8ab6597cffc9d6729b8fc2b06cb03514ed8eb4611a",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 34,
+  "question": "Which character’s adultery with Lancelot is central to the disintegration of Arthur’s fellowship?",
+  "options": [
+    "Enid",
+    "Guinevere",
+    "Elaine of Astolat",
+    "Lynette"
+  ],
+  "answerIndex": 1,
+  "explanation": "Guinevere’s relationship with Lancelot is a major cause and symbol of the moral crisis undermining Arthur’s kingdom.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T01:58:18.626Z"
+}

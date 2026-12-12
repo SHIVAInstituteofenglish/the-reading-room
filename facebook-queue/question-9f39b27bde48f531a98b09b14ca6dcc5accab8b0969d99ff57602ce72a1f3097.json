@@ -1,0 +1,17 @@
+{
+  "id": "9f39b27bde48f531a98b09b14ca6dcc5accab8b0969d99ff57602ce72a1f3097",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 26,
+  "question": "A meal is described in detail while the speaker avoids naming a death. What technique may operate?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 1,
+  "explanation": "Displacement allows ordinary material details to carry unspoken grief.",
+  "topic": "Implication",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T10:28:18.626Z"
+}

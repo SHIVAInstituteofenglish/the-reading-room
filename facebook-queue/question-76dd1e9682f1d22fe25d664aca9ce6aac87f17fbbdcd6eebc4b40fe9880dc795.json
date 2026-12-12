@@ -1,0 +1,17 @@
+{
+  "id": "76dd1e9682f1d22fe25d664aca9ce6aac87f17fbbdcd6eebc4b40fe9880dc795",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 46,
+  "question": "Which book title is shared by Heaney’s 1995 Oxford lectures on poetry?",
+  "options": [
+    "The Dyer’s Hand",
+    "The Redress of Poetry",
+    "The Sacred Wood",
+    "The Mirror and the Lamp"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Redress of Poetry collects Heaney’s Oxford lectures and explores poetry’s relation to historical, ethical and imaginative life.",
+  "topic": "Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T00:58:18.626Z"
+}

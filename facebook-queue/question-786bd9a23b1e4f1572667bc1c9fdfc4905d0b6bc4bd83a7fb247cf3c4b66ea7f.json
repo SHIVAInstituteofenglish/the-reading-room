@@ -1,0 +1,17 @@
+{
+  "id": "786bd9a23b1e4f1572667bc1c9fdfc4905d0b6bc4bd83a7fb247cf3c4b66ea7f",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 35,
+  "question": "Which sister’s death informs an elegiac reading of the poem?",
+  "options": [
+    "Aru’s daughter",
+    "Kshetramoni",
+    "Aru",
+    "A cousin"
+  ],
+  "answerIndex": 2,
+  "explanation": "Aru died in 1874, a loss relevant to the poem’s emotional register.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T22:28:18.626Z"
+}

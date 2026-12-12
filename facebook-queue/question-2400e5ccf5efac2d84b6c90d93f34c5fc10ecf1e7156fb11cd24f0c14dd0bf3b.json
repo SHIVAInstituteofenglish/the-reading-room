@@ -1,0 +1,17 @@
+{
+  "id": "2400e5ccf5efac2d84b6c90d93f34c5fc10ecf1e7156fb11cd24f0c14dd0bf3b",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 48,
+  "question": "A recurring water image shifts from purification to threat. What method is strongest?",
+  "options": [
+    "Assign one universal meaning mechanically.",
+    "Count occurrences without context.",
+    "Treat recurrence as accidental.",
+    "Trace the motif across contexts and examine its changing associations."
+  ],
+  "answerIndex": 3,
+  "explanation": "A motif’s significance develops through recurrence and contextual variation.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T16:28:18.626Z"
+}

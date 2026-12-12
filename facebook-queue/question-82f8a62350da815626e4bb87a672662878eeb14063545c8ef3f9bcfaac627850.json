@@ -1,0 +1,17 @@
+{
+  "id": "82f8a62350da815626e4bb87a672662878eeb14063545c8ef3f9bcfaac627850",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 24,
+  "question": "‘Coromandel Fishers’ begins with an appeal to:",
+  "options": [
+    "Leave the fishing boats",
+    "Return from the sea",
+    "Sleep beneath the stars",
+    "Rise and greet the morning"
+  ],
+  "answerIndex": 3,
+  "explanation": "It opens with ‘Rise, brothers, rise’, summoning fishers to the morning sea.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T12:58:18.626Z"
+}

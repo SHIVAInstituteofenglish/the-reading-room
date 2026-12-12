@@ -1,0 +1,17 @@
+{
+  "id": "e81169ae424822e78a6ee92c372e372faf8f3886aebee860a787e452fa71a3b4",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 47,
+  "question": "What helped shape Sidney's posthumous reputation?",
+  "options": [
+    "His early death and idealised image as a Renaissance courtier-poet",
+    "A long career as Poet Laureate",
+    "His completion of twelve books of Arcadia",
+    "His eighteenth-century theatrical fame"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney died at 31; his writings and exemplary public image shaped his enduring reputation.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T02:28:18.626Z"
+}

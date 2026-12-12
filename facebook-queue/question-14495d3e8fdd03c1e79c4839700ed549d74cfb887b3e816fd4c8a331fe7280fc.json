@@ -1,0 +1,17 @@
+{
+  "id": "14495d3e8fdd03c1e79c4839700ed549d74cfb887b3e816fd4c8a331fe7280fc",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 28,
+  "question": "Georgian poets",
+  "options": [
+    "Radical French Symbolism alone",
+    "Harlem Renaissance",
+    "American Beat movement",
+    "Early twentieth-century British lyric poetry, often pastoral and traditional"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Georgian anthologies beginning in 1912 featured poets such as Rupert Brooke and Walter de la Mare.",
+  "topic": "Romanticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T02:28:18.626Z"
+}

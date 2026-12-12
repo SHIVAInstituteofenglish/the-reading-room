@@ -1,0 +1,17 @@
+{
+  "id": "4871236d9d95a6cf94780100a918daa73e50769220bc59d161c969054db16cf3",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 45,
+  "question": "Which work is a sequence of poems by Auden published in 1940?",
+  "options": [
+    "The Orators",
+    "Another Time",
+    "The Age of Anxiety",
+    "The Shield of Achilles"
+  ],
+  "answerIndex": 1,
+  "explanation": "Another Time, published in 1940, includes several of Auden’s best-known poems.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T05:58:18.626Z"
+}

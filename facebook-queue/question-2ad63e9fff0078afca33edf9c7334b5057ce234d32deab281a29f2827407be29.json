@@ -1,0 +1,17 @@
+{
+  "id": "2ad63e9fff0078afca33edf9c7334b5057ce234d32deab281a29f2827407be29",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 35,
+  "question": "The Canterbury Tales",
+  "options": [
+    "Contains exactly 120 completed tales",
+    "Is Latin prose",
+    "Survives unfinished and uses a frame pilgrimage narrative",
+    "Was first printed in 1476"
+  ],
+  "answerIndex": 2,
+  "explanation": "Chaucer’s work is unfinished; its frame brings pilgrims travelling to Canterbury into a tale-telling contest.",
+  "topic": "Middle English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T22:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "887cbc991ab796710e9c7fa8c3bc810ab1679b57e05ecfba84e838eef681685e",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 38,
+  "question": "Wordsworth became Poet Laureate in:",
+  "options": [
+    "1832",
+    "1837",
+    "1843",
+    "1850"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wordsworth was appointed Poet Laureate in 1843, succeeding Robert Southey, and held the office until his death in 1850.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T06:28:18.626Z"
+}

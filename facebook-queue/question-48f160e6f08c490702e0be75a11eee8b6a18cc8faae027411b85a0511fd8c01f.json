@@ -1,0 +1,17 @@
+{
+  "id": "48f160e6f08c490702e0be75a11eee8b6a18cc8faae027411b85a0511fd8c01f",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 35,
+  "question": "Blake's important early patron and supporter among artists was:",
+  "options": [
+    "John Flaxman",
+    "Samuel Johnson",
+    "Thomas Gray",
+    "Richard Steele"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sculptor John Flaxman was an important early supporter and helped Blake secure publication of Poetical Sketches.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T01:58:18.626Z"
+}

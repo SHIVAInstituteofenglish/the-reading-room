@@ -1,0 +1,17 @@
+{
+  "id": "b4172fbc35cf479a99e24abb823f4cbef9649369103b778f2e631543fcfe770d",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 41,
+  "question": "Assertion: Donne’s Songs and Sonnets appeared posthumously in 1633. Reason: Donne died in 1631.",
+  "options": [
+    "Both true; Reason correctly explains Assertion",
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true, and the reason explains the assertion: Donne died in 1631, two years before publication.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T01:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fa9d0fc3b9a8250ada4ee3ed54469a65925157d6a499b358680349072504596c",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 47,
+  "question": "A comparison of dhvani and symbolism should ask how",
+  "options": [
+    "Both have identical definitions",
+    "Neither involves implication",
+    "Meaning is suggested beyond literal statement while noting distinct histories",
+    "Symbolism is a Sanskrit term"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both may foreground indirect meaning, but dhvani belongs to a specific Sanskrit theory of suggestion and rasa.",
+  "topic": "Comparative aesthetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T17:58:18.626Z"
+}

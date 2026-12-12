@@ -1,0 +1,17 @@
+{
+  "id": "8131c32f5e6b58910e8509d6d41dcec6026d52e201a6bcc0f1a07b7584bc617a",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 23,
+  "question": "Which statement correctly identifies kala ghoda is?",
+  "options": [
+    "A village near Jejuri",
+    "A Himalayan hill station",
+    "An art and heritage precinct in south Mumbai",
+    "A temple in Kolhapur"
+  ],
+  "answerIndex": 2,
+  "explanation": "The correct answer is An art and heritage precinct in south Mumbai. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T22:28:18.626Z"
+}

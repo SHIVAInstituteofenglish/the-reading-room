@@ -1,0 +1,17 @@
+{
+  "id": "c519711d39ffa96d7f84bfb6d5f5711f3579231b7c32215ef2f7f1b15eea59c6",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 8,
+  "question": "What best describes the form of Goblin Market?",
+  "options": [
+    "Sing-Song: A Nursery Rhyme Book",
+    "A Pageant and Other Poems",
+    "Time Flies: A Reading Diary",
+    "A fairy-tale-inflected narrative poem with lyric passages"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem blends narrative, fairy-tale motifs and lyric passages.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T15:58:18.626Z"
+}

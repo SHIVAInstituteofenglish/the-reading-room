@@ -1,0 +1,17 @@
+{
+  "id": "5cf7eeace55855bd218730940654b04321fcf6f05c48cb765b81fd95cb861332",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 43,
+  "question": "Which poem begins “Sunset and evening star”?",
+  "options": [
+    "Crossing the Bar",
+    "Break, Break, Break",
+    "The Eagle",
+    "The Charge of the Light Brigade"
+  ],
+  "answerIndex": 0,
+  "explanation": "Crossing the Bar begins “Sunset and evening star” and uses the sea crossing as an image of death and passage.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T06:28:18.626Z"
+}

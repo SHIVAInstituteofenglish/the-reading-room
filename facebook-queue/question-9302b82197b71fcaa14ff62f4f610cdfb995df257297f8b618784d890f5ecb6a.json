@@ -1,0 +1,17 @@
+{
+  "id": "9302b82197b71fcaa14ff62f4f610cdfb995df257297f8b618784d890f5ecb6a",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 46,
+  "question": "PASSAGE 10: The Translation Room\nA word arrives without its rain;\na rhythm waits outside the door.\nThe translator changes one small beat;\nthe poem becomes, but not before.\n\nA word arriving 'without its rain' suggests translation may lose:",
+  "options": [
+    "Only punctuation",
+    "Cultural and sensory associations carried by a word",
+    "All grammar",
+    "The translator's identity"
+  ],
+  "answerIndex": 1,
+  "explanation": "The word travels but not all of its sensory and cultural environment does. Rain evokes local associations that a dictionary equivalent may not carry. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Translation Room · Translation",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T15:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3c1544d83b53abcb97d7386f376a1e6691366a8e6a69126ca5110592f1858fd1",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 39,
+  "question": "After leaving Hindu College, Derozio became associated with which newspaper?",
+  "options": [
+    "The Friend of India",
+    "The Bengal Gazette only",
+    "The East Indian",
+    "The Calcutta Journal of Commerce"
+  ],
+  "answerIndex": 2,
+  "explanation": "After his dismissal, Derozio was involved in establishing and editing the daily newspaper The East Indian.",
+  "topic": "Journalism",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T13:58:18.626Z"
+}

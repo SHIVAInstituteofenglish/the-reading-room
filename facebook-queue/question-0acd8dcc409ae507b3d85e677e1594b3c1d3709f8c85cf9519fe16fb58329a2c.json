@@ -1,0 +1,17 @@
+{
+  "id": "0acd8dcc409ae507b3d85e677e1594b3c1d3709f8c85cf9519fe16fb58329a2c",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 18,
+  "question": "Which poem opens “Two roads diverged in a yellow wood”?",
+  "options": [
+    "A. E. Housman’s “Loveliest of Trees”",
+    "Robert Frost’s “The Road Not Taken”",
+    "Frost’s “Birches”",
+    "Edward Thomas’s “Adlestrop”"
+  ],
+  "answerIndex": 1,
+  "explanation": "Frost’s poem examines choice and retrospective self-narration; it is more ironic and ambiguous than a simple celebration of individualism.",
+  "topic": "Modern poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T07:28:18.626Z"
+}

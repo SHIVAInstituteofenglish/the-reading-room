@@ -1,0 +1,17 @@
+{
+  "id": "e27f7ef721e14f4223cd076a671a1f303f035562ee8cbc112b9f5d9c8a56dfa0",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 9,
+  "question": "Graveyard School themes",
+  "options": [
+    "Death, mortality, melancholy and transience",
+    "Industrial progress and urban comedy",
+    "Imperial conquest",
+    "Machine-age speed"
+  ],
+  "answerIndex": 0,
+  "explanation": "Graveyard poetry, including Gray and Young, foregrounds mortality, tombs, night and melancholy.",
+  "topic": "Victorian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T16:58:18.626Z"
+}

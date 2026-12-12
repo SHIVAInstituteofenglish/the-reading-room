@@ -1,0 +1,15 @@
+{
+  "id": "3772896d7ccd6f3b35c9e8c3bffd083d81d269f955285917baedf4efd822d903",
+  "file": "tests/drama-theatre.html",
+  "number": 33,
+  "question": "A speech heard by the audience but not other characters?",
+  "options": [
+    "Aside",
+    "Dialogue"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T07:58:18.626Z"
+}

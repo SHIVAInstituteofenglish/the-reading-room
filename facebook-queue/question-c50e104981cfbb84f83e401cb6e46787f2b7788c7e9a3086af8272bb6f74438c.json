@@ -1,0 +1,17 @@
+{
+  "id": "c50e104981cfbb84f83e401cb6e46787f2b7788c7e9a3086af8272bb6f74438c",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 25,
+  "question": "Onomatopoeia refers to",
+  "options": [
+    "Words that imitate or suggest sounds",
+    "A comparison between unlike things",
+    "An inversion of word order",
+    "A statement with double meaning"
+  ],
+  "answerIndex": 0,
+  "explanation": "Onomatopoeic words imitate or evoke sounds, such as buzz, hiss or clang.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T02:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "be660847525300649bcc1abcdc2d001c2ddb4361a60efdf342ea04e9a20178ce",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 30,
+  "question": "Blake's mythic figure Albion is most closely associated with:",
+  "options": [
+    "A symbolic personification of Britain and humanity",
+    "The historical author of Beowulf",
+    "A Roman emperor in the Dunciad",
+    "The patron of the Scriblerus Club"
+  ],
+  "answerIndex": 0,
+  "explanation": "Albion functions as a complex symbolic figure connected with Britain, humanity and the divided or fallen human condition.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T23:28:18.626Z"
+}

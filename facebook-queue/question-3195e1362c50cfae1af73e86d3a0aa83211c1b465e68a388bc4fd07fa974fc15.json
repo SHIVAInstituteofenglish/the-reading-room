@@ -1,0 +1,17 @@
+{
+  "id": "3195e1362c50cfae1af73e86d3a0aa83211c1b465e68a388bc4fd07fa974fc15",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 11,
+  "question": "The Lake Isle of Innisfree longs for:",
+  "options": [
+    "Political power",
+    "Urban fame",
+    "A quiet, self-sufficient island retreat",
+    "Classical warfare"
+  ],
+  "answerIndex": 2,
+  "explanation": "The speaker imagines a peaceful cabin life amid natural sounds and solitude.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T11:58:18.626Z"
+}

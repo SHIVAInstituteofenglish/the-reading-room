@@ -1,0 +1,17 @@
+{
+  "id": "6a392839452c13e0e049817153a612c352c9fa90fa9d4ba7d7af355a4b4593f7",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 2,
+  "question": "Which statement correctly identifies birthplace?",
+  "options": [
+    "Pune",
+    "Kolhapur, Maharashtra",
+    "Mumbai",
+    "Belgaum"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct answer is Kolhapur, Maharashtra. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Language",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T11:58:18.626Z"
+}

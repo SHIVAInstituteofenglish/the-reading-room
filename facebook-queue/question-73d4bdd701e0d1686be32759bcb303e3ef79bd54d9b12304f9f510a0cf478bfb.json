@@ -1,0 +1,17 @@
+{
+  "id": "73d4bdd701e0d1686be32759bcb303e3ef79bd54d9b12304f9f510a0cf478bfb",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 9,
+  "question": "Which early long poem draws on the Fenian cycle?",
+  "options": [
+    "The Wanderings of Oisin",
+    "The Tower",
+    "The Winding Stair",
+    "Responsibilities"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Wanderings of Oisin (1889) draws on Irish myth and the Fenian cycle.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T10:58:18.626Z"
+}

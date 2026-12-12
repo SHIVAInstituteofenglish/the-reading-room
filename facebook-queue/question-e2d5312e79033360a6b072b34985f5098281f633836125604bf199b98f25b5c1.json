@@ -1,0 +1,17 @@
+{
+  "id": "e2d5312e79033360a6b072b34985f5098281f633836125604bf199b98f25b5c1",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 41,
+  "question": "Which work demonstrates her French-to-English translation practice?",
+  "options": [
+    "A Sheaf Gleaned in French Fields",
+    "The Lotus",
+    "Sita",
+    "Our Casuarina Tree"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Sheaf is the central evidence of her French poetry translation.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T01:28:18.626Z"
+}

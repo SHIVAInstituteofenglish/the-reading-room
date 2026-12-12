@@ -1,0 +1,17 @@
+{
+  "id": "9ace8b727d8904925cb31b8a0a03be3d3848c7503f3b6f3f41f6c037f97b2e76",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 50,
+  "question": "A poem returns to its opening question but leaves it unanswered. What kind of closure results?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 1,
+  "explanation": "Open or circular closure sustains inquiry rather than resolving it.",
+  "topic": "Closure",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T22:28:18.626Z"
+}

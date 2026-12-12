@@ -1,0 +1,17 @@
+{
+  "id": "28c36284df45bf3640e4ac04720354659739634a70049f535e8ce3c687354148",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 15,
+  "question": "Paradise Lost begins its action",
+  "options": [
+    "after Adam and Eve leave Eden",
+    "in medias res, after the war in Heaven",
+    "with the birth of Christ",
+    "during the building of Babel"
+  ],
+  "answerIndex": 1,
+  "explanation": "The epic begins in medias res with Satan and the rebel angels already defeated and cast into Hell.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T08:58:18.626Z"
+}

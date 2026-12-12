@@ -1,0 +1,17 @@
+{
+  "id": "d687bf7a1cbf32b3aae3e0e196a2b755f86126789f76e1ad8fe3c20b7ab74b0f",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 31,
+  "question": "Which television series included Moraes's autobiographical documentary episodes?",
+  "options": [
+    "One Pair of Eyes",
+    "Omnibus",
+    "The Ascent of Man",
+    "Arena"
+  ],
+  "answerIndex": 2,
+  "explanation": "His television work included episodes of the BBC series One Pair of Eyes.",
+  "topic": "Broadcast work",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T05:28:18.626Z"
+}

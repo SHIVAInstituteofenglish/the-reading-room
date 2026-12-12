@@ -1,0 +1,17 @@
+{
+  "id": "736d771743a941d6e37fd3f3afbceb55a85a4393a512513596729aa73b27ff6b",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 18,
+  "question": "Match movement and emphasis: Imagism; Symbolism; Metaphysical poetry; Confessional poetry.",
+  "options": [
+    "Imagism—Personal disclosure; Symbolism—Wit and conceit; Metaphysical—Precise image; Confessional—Suggestive correspondences",
+    "Imagism—Precise image; Symbolism—Suggestive correspondences; Metaphysical—Wit and conceit; Confessional—Personal disclosure",
+    "Imagism—Suggestive correspondences; Symbolism—Precise image; Metaphysical—Personal disclosure; Confessional—Wit and conceit",
+    "Imagism—Wit and conceit; Symbolism—Personal disclosure; Metaphysical—Suggestive correspondences; Confessional—Precise image"
+  ],
+  "answerIndex": 1,
+  "explanation": "Imagism privileges precision of image; Symbolism uses suggestion; Metaphysical poetry develops intellectual conceits; confessional poetry foregrounds personal experience.",
+  "topic": "Match the Following",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T01:28:18.626Z"
+}

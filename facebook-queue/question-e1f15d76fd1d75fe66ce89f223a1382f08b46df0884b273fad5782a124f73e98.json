@@ -1,0 +1,17 @@
+{
+  "id": "e1f15d76fd1d75fe66ce89f223a1382f08b46df0884b273fad5782a124f73e98",
+  "file": "chronology-400-british-literature.html",
+  "number": 4,
+  "question": "Match each author with the correct work: A. Geoffrey Chaucer; B. Thomas More; C. Edmund Spenser; D. William Shakespeare",
+  "options": [
+    "Geoffrey Chaucer — The Canterbury Tales; Thomas More — Utopia; Edmund Spenser — The Faerie Queene; William Shakespeare — Hamlet",
+    "Thomas More — The Canterbury Tales; Geoffrey Chaucer — Utopia; Edmund Spenser — The Faerie Queene; William Shakespeare — Hamlet",
+    "Geoffrey Chaucer — The Faerie Queene; Thomas More — The Canterbury Tales; Edmund Spenser — Utopia; William Shakespeare — Hamlet",
+    "William Shakespeare — Hamlet; Edmund Spenser — The Faerie Queene; Thomas More — Utopia; Geoffrey Chaucer — The Canterbury Tales"
+  ],
+  "answerIndex": 0,
+  "explanation": "Correct matches: Geoffrey Chaucer — The Canterbury Tales; Thomas More — Utopia; Edmund Spenser — The Faerie Queene; William Shakespeare — Hamlet.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T23:28:18.626Z"
+}

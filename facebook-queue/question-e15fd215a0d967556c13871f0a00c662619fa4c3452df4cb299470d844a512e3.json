@@ -1,0 +1,17 @@
+{
+  "id": "e15fd215a0d967556c13871f0a00c662619fa4c3452df4cb299470d844a512e3",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 35,
+  "question": "The quotation “If Winter comes, can Spring be far behind?” is from which poem?",
+  "options": [
+    "To a Skylark",
+    "The Cloud",
+    "Ode to the West Wind",
+    "Adonais"
+  ],
+  "answerIndex": 2,
+  "explanation": "The closing question figures seasonal and political renewal. This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T08:58:18.626Z"
+}

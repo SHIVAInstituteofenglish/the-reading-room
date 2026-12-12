@@ -1,0 +1,17 @@
+{
+  "id": "f599e33c11be6933f022c96bcaed883f40dd7993e2fe51073feb4e90a0ac3f17",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 21,
+  "question": "Which was Derozio’s first collection of poems?",
+  "options": [
+    "Poems",
+    "The Fakeer of Jungheera",
+    "The Harp of India",
+    "The East Indian"
+  ],
+  "answerIndex": 0,
+  "explanation": "His first volume, titled Poems, was published in Calcutta in 1827.",
+  "topic": "Publication chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T04:58:18.626Z"
+}

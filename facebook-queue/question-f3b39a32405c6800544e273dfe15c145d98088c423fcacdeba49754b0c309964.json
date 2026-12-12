@@ -1,0 +1,17 @@
+{
+  "id": "f3b39a32405c6800544e273dfe15c145d98088c423fcacdeba49754b0c309964",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 32,
+  "question": "The central ideal of Arthur’s Round Table is:",
+  "options": [
+    "Personal wealth above duty",
+    "Fellowship ordered by justice, service and moral purity",
+    "Conquest for its own sake",
+    "Rejection of all laws"
+  ],
+  "answerIndex": 1,
+  "explanation": "Arthur’s ideal kingdom is built around fellowship, justice and moral discipline, ideals that become compromised.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T00:58:18.626Z"
+}

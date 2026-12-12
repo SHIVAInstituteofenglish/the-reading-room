@@ -1,0 +1,17 @@
+{
+  "id": "cff6732697dd48b76cd28251fe5f3b33606775bdd8b698e4bd5a69e98a69150a",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 15,
+  "question": "Kabir’s poetry is characteristically associated with",
+  "options": [
+    "Courtly panegyric",
+    "Sanskrit mahakavya",
+    "Nirguna devotion and critique of religious formalism",
+    "English pastoral lyric"
+  ],
+  "answerIndex": 2,
+  "explanation": "Kabir is associated with nirguna bhakti, devotion to the formless divine, and criticism of empty ritual, sectarianism and social divisions.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T03:58:18.626Z"
+}

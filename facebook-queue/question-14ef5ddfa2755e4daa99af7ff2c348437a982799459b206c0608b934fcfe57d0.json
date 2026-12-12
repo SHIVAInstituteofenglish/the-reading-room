@@ -1,0 +1,17 @@
+{
+  "id": "14ef5ddfa2755e4daa99af7ff2c348437a982799459b206c0608b934fcfe57d0",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 12,
+  "question": "Match form and feature: villanelle; sestina; rondeau; ottava rima. I abababcc; II six end-words; III 19 lines/two refrains; IV French refrain form.",
+  "options": [
+    "II, III, I, IV",
+    "I, IV, II, III",
+    "IV, I, III, II",
+    "III, II, IV, I"
+  ],
+  "answerIndex": 3,
+  "explanation": "Villanelle has 19 lines and refrains; sestina rotates six end-words; rondeau uses a refrain; ottava rima is abababcc.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T11:28:18.626Z"
+}

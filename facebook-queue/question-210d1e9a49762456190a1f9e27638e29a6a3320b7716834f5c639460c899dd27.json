@@ -1,0 +1,17 @@
+{
+  "id": "210d1e9a49762456190a1f9e27638e29a6a3320b7716834f5c639460c899dd27",
+  "file": "chronology-matching-practice.html",
+  "number": 2,
+  "question": "Which sequence correctly orders these Renaissance works by publication or first performance, earliest to latest?",
+  "options": [
+    "Utopia → The Faerie Queene (first instalment) → Astrophil and Stella (published) → The Tempest (first performance)",
+    "Astrophil and Stella → Utopia → The Tempest → The Faerie Queene",
+    "The Faerie Queene → Utopia → Astrophil and Stella → The Tempest",
+    "The Tempest → The Faerie Queene → Utopia → Astrophil and Stella"
+  ],
+  "answerIndex": 0,
+  "explanation": "Utopia appeared in 1516; the first instalment of The Faerie Queene in 1590; Astrophil and Stella was published in 1591; The Tempest is generally dated to c. 1611.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T11:28:18.626Z"
+}

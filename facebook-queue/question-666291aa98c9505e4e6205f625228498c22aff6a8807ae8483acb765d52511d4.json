@@ -1,0 +1,17 @@
+{
+  "id": "666291aa98c9505e4e6205f625228498c22aff6a8807ae8483acb765d52511d4",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 1,
+  "question": "Born date?",
+  "options": [
+    "31 March 1934",
+    "31 March 1936",
+    "15 August 1934",
+    "31 May 1934"
+  ],
+  "answerIndex": 0,
+  "explanation": "Born 31 March 1934; the Sahitya Akademi chronology confirms 1934.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T02:58:18.626Z"
+}

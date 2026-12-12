@@ -1,0 +1,17 @@
+{
+  "id": "7eb19790599f8dd8b3f637f57ef08a37ed0a34795b80f3ec4dc4d0684c448c55",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 10,
+  "question": "Auden moved to the United States in",
+  "options": [
+    "1937",
+    "1939",
+    "1941",
+    "1946"
+  ],
+  "answerIndex": 1,
+  "explanation": "Auden moved to the United States in 1939, shortly before the outbreak of the Second World War.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T12:28:18.626Z"
+}

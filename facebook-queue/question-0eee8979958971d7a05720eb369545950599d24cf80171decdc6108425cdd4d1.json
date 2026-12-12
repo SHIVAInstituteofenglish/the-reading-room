@@ -1,0 +1,17 @@
+{
+  "id": "0eee8979958971d7a05720eb369545950599d24cf80171decdc6108425cdd4d1",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 31,
+  "question": "The Spenserian stanza contains:",
+  "options": [
+    "Nine lines",
+    "Eight lines",
+    "Seven lines",
+    "Fourteen lines"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Spenserian stanza has nine lines, with a distinctive final alexandrine.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T04:58:18.626Z"
+}

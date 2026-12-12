@@ -1,0 +1,17 @@
+{
+  "id": "954a41bf5205e9c48f8e4a96b8ff9cd0baa6eb024ceeffc129bf8978ce4355f3",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 45,
+  "question": "The term ‘Renaissance’ in literary history most directly denotes",
+  "options": [
+    "a renewed engagement with classical learning and humanist inquiry",
+    "the rise of post-war confessional verse",
+    "the rejection of all classical texts",
+    "the beginning of English-language poetry"
+  ],
+  "answerIndex": 0,
+  "explanation": "Renaissance humanism renewed classical study and shaped literary, educational and intellectual culture.",
+  "topic": "Historical context",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T02:28:18.626Z"
+}

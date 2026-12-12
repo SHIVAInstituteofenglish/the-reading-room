@@ -1,0 +1,17 @@
+{
+  "id": "5bee164ba2d4d57564e822f4b11866b522391cc96565206e4d8394bfb24be2ee",
+  "file": "teaching-aptitude.html",
+  "number": 44,
+  "question": "Synchronous online learning occurs",
+  "options": [
+    "In real time with participants interacting together",
+    "Only through pre-recorded lessons",
+    "Without any communication",
+    "Only through printed books"
+  ],
+  "answerIndex": 0,
+  "explanation": "Synchronous learning involves real-time interaction.",
+  "topic": "Technology",
+  "kind": "question",
+  "scheduledAt": "2027-03-25T11:28:18.626Z"
+}

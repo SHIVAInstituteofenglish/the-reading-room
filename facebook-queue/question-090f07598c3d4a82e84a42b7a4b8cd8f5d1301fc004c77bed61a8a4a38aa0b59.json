@@ -1,0 +1,17 @@
+{
+  "id": "090f07598c3d4a82e84a42b7a4b8cd8f5d1301fc004c77bed61a8a4a38aa0b59",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 28,
+  "question": "Bulleh Shah is a major poet of",
+  "options": [
+    "Classical Latin",
+    "Old Norse",
+    "Medieval Welsh court verse",
+    "Punjabi Sufi poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bulleh Shah is a major Punjabi Sufi poet whose kafis challenge orthodoxy and express longing for the divine.",
+  "topic": "Sufi poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T10:28:18.626Z"
+}

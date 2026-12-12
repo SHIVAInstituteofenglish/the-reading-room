@@ -1,0 +1,17 @@
+{
+  "id": "ae7a09f908ff4b49f77f121b3bcbe3e94c2291a34f0be3170f51d7bebc653cf0",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 50,
+  "question": "PASSAGE 10: The Translation Room\nA word arrives without its rain;\na rhythm waits outside the door.\nThe translator changes one small beat;\nthe poem becomes, but not before.\n\nA sound method for studying translated poetry would:",
+  "options": [
+    "Rank languages by cultural value",
+    "Compare formal, semantic and cultural effects while acknowledging transformation",
+    "Ignore translator decisions",
+    "Assume target texts have no independent life"
+  ],
+  "answerIndex": 1,
+  "explanation": "A strong method considers rhythm, register, imagery, cultural associations and translator interventions, recognising both source relation and the translated poem's new life. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Translation Room · Method",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T17:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fc931e456b78f9d79dc3ecff0e199e0d7b5785d43e8069c63ca9dbcdc718a563",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 25,
+  "question": "Which poem's title juxtaposes Kashmir and India's capital?",
+  "options": [
+    "I See Kashmir from New Delhi at Midnight",
+    "The Dacca Gauzes",
+    "A Pastoral",
+    "The Season of the Plains"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem stages distance between the poet's location in New Delhi and the homeland he imagines.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T19:28:18.626Z"
+}

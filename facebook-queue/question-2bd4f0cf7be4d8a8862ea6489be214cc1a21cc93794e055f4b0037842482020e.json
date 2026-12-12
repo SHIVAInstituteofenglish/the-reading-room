@@ -1,0 +1,17 @@
+{
+  "id": "2bd4f0cf7be4d8a8862ea6489be214cc1a21cc93794e055f4b0037842482020e",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 8,
+  "question": "Sidney famously describes poetry as what?",
+  "options": [
+    "A speaking picture",
+    "A mirror of nature",
+    "A golden chain",
+    "A school of rhetoric"
+  ],
+  "answerIndex": 0,
+  "explanation": "The phrase 'speaking picture' presents poetry as imaginative representation designed to teach and delight.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T06:58:18.626Z"
+}

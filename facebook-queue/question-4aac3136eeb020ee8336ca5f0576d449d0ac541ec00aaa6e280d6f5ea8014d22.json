@@ -1,0 +1,17 @@
+{
+  "id": "4aac3136eeb020ee8336ca5f0576d449d0ac541ec00aaa6e280d6f5ea8014d22",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 40,
+  "question": "Ozymandias is written as a sonnet whose form:",
+  "options": [
+    "Adapts the sonnet tradition rather than following a rigid Petrarchan or Shakespearean pattern",
+    "Uses only heroic couplets",
+    "Has fourteen lines of blank verse without rhyme",
+    "Follows the Spenserian stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley’s sonnet uses a complex interlocking rhyme pattern and a framed narrative rather than a conventional fixed division.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T04:28:18.626Z"
+}

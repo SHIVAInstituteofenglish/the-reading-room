@@ -1,0 +1,17 @@
+{
+  "id": "1449f9a806bb42ed39196ee12d59a4ce95b306d3e282aec13af5a958e1d6e8f5",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 33,
+  "question": "Hughes’s “Harlem” uses questions and similes to",
+  "options": [
+    "test consequences of deferred aspiration",
+    "offer a diagnosis",
+    "celebrate easy fulfilment",
+    "tell a biography"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem accumulates possible transformations of deferred desire.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T02:58:18.626Z"
+}

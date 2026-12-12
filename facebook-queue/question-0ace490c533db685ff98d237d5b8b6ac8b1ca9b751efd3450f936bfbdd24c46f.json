@@ -1,0 +1,17 @@
+{
+  "id": "0ace490c533db685ff98d237d5b8b6ac8b1ca9b751efd3450f936bfbdd24c46f",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 15,
+  "question": "Sohrab and Rustum (1853) draws on a Persian epic tradition associated with:",
+  "options": [
+    "Ferdowsi’s Shahnameh",
+    "Homer’s Iliad",
+    "Virgil’s Aeneid",
+    "The Nibelungenlied"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold’s narrative poem adapts the tragic father-and-son episode of Sohrab and Rustum from Ferdowsi’s Persian epic, the Shahnameh.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T13:58:18.626Z"
+}

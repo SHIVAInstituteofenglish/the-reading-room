@@ -1,0 +1,17 @@
+{
+  "id": "7697383205a06f9df8aa7af79bdefab9c84fc84fd182ae7f07b3bf818bb209a7",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 9,
+  "question": "Sprung rhythm is best defined as a metre in which:",
+  "options": [
+    "Each foot begins with a stressed syllable and may contain varying numbers of unstressed syllables",
+    "Every line has exactly ten syllables",
+    "Only unstressed syllables are counted",
+    "Every foot is an iamb"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins’s sprung rhythm counts the stresses as the main metrical units, allowing variable numbers of unstressed syllables.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T21:58:18.626Z"
+}

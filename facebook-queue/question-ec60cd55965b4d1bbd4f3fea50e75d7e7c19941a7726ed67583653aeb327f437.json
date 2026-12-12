@@ -1,0 +1,17 @@
+{
+  "id": "ec60cd55965b4d1bbd4f3fea50e75d7e7c19941a7726ed67583653aeb327f437",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 49,
+  "question": "The passage moves from",
+  "options": [
+    "An evening scene towards meditation on absence and memory",
+    "Public celebration to protest",
+    "A dream to comic awakening",
+    "Battle to resolution"
+  ],
+  "answerIndex": 0,
+  "explanation": "It begins with concrete dusk imagery and moves towards the road’s imagined memory of absent travellers.",
+  "topic": "Unseen poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T05:58:18.626Z"
+}

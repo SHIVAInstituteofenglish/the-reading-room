@@ -1,0 +1,17 @@
+{
+  "id": "aa1a0a0d4045f919a647884602490dc1f6ccba2819e8a9f3a3b2c74e18496b9d",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 50,
+  "question": "The poem's overall structure is:",
+  "options": [
+    "Interconnected visions, debates and episodes",
+    "One uninterrupted battle",
+    "Fourteen-line sonnets",
+    "Independent prose essays"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its episodic dream structure revisits recurring figures and questions from changing perspectives.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T10:28:18.626Z"
+}

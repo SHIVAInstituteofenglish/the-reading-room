@@ -1,0 +1,17 @@
+{
+  "id": "94cef45ae5d89f9a998384e5b89f9dfe6d7e0fb0f39956e0138fe81c0050f9ee",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 46,
+  "question": "THEORY PASSAGE 10: The Last Orchard\nThe orchard ends where engines start;\na blackbird nests inside a sign.\nThe road is straight upon the plan;\nthe roots keep crossing every line.\n\nThe orchard ending where engines start creates an opposition between:",
+  "options": [
+    "Two forms of urban transport",
+    "Industrial expansion and living ecological systems",
+    "The speaker's childhood and old age",
+    "A literal road map and a poem"
+  ],
+  "answerIndex": 1,
+  "explanation": "The orchard and engines mark competing forms of land use. The poem places industrial infrastructure beside habitats and roots, foregrounding ecological conflict. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Last Orchard · Ecocritical reading",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T01:28:18.626Z"
+}

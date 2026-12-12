@@ -1,0 +1,17 @@
+{
+  "id": "351d30ccdd5f617544101f27a700611e2ce1fd1fa293ab14c42783685b59aff7",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 49,
+  "question": "Spenser died in:",
+  "options": [
+    "1599",
+    "1579",
+    "1590",
+    "1616"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser died in London in 1599; he was buried in Westminster Abbey.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T13:58:18.626Z"
+}

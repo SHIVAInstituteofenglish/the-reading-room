@@ -1,0 +1,17 @@
+{
+  "id": "2d7f8c87827e44b6f787cb4d4e654badcfd79fc678381344ad44211868cab4b6",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 5,
+  "question": "Which is a recognised rhyme scheme for a Petrarchan sestet?",
+  "options": [
+    "ABABCC",
+    "GGHHII",
+    "CDECDE",
+    "ABBAABBA"
+  ],
+  "answerIndex": 0,
+  "explanation": "CDECDE and CDCDCD are common sestet patterns.",
+  "topic": "Sonnet",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T13:58:18.626Z"
+}

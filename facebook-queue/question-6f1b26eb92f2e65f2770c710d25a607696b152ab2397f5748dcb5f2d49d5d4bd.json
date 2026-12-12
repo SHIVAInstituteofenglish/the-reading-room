@@ -1,0 +1,17 @@
+{
+  "id": "6f1b26eb92f2e65f2770c710d25a607696b152ab2397f5748dcb5f2d49d5d4bd",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 47,
+  "question": "Which statement about Pope and the Augustan age is most accurate?",
+  "options": [
+    "He rejected classical models in favour of medieval romance",
+    "He exemplified neoclassical ideals of decorum, imitation, order and wit",
+    "He founded English Romanticism",
+    "He wrote chiefly in free verse"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope's work is central to Augustan neoclassicism, with its emphasis on classical precedent, formal discipline, decorum and critical judgement.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T07:28:18.626Z"
+}

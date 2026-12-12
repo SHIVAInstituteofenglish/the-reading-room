@@ -1,0 +1,17 @@
+{
+  "id": "bcc6caa6313ea8712fd44015474bd4a4ae3db853a150e1966e83b3466d9126fe",
+  "file": "chronology-400-british-literature.html",
+  "number": 47,
+  "question": "In which year was Nineteen Eighty-Four first published (or conventionally dated)?",
+  "options": [
+    "1949",
+    "1959",
+    "1939",
+    "1974"
+  ],
+  "answerIndex": 0,
+  "explanation": "Nineteen Eighty-Four is conventionally dated to 1949. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T17:58:18.626Z"
+}

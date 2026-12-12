@@ -1,0 +1,17 @@
+{
+  "id": "ee4ca75592ab028562f1f72778c2282057abf198dfb5f30dff8bb8f71e8faefc",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 6,
+  "question": "Which distinction between image and symbol is most accurate?",
+  "options": [
+    "An image must be visual, while a symbol must be auditory",
+    "An image evokes a sensory or mental impression; a symbol gathers further meanings beyond itself",
+    "A symbol has only one fixed meaning, while an image has none",
+    "The terms are interchangeable in every context"
+  ],
+  "answerIndex": 1,
+  "explanation": "An image primarily creates an impression; a symbol may acquire cultural, emotional or conceptual significance beyond its immediate presence.",
+  "topic": "Imagery & sensory language",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T16:28:18.626Z"
+}

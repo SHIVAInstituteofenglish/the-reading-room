@@ -1,0 +1,17 @@
+{
+  "id": "d3afc5b58bf7ba2422bfbfdc899bcbc097c4db0ea0299191985cc377d4177139",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 26,
+  "question": "Poem about a mother stung by a scorpion?",
+  "options": [
+    "The Patriot",
+    "Night of the Scorpion",
+    "Enterprise",
+    "The Professor"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem recounts the family’s ordeal and the mother’s final selfless remark.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T20:28:18.626Z"
+}

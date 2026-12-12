@@ -1,0 +1,17 @@
+{
+  "id": "701e849db1e4beb344bed9cad3a2752ea6e8dd12b2ce3e473f2f0d2a008745e2",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 9,
+  "question": "Who wrote Omeros?",
+  "options": [
+    "Derek Walcott",
+    "Pablo Neruda",
+    "Gabriela Mistral",
+    "Octavio Paz"
+  ],
+  "answerIndex": 0,
+  "explanation": "Omeros reworks Homeric epic through Caribbean history, colonial legacies and St Lucian lives; Walcott won the 1992 Nobel Prize.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T01:58:18.626Z"
+}

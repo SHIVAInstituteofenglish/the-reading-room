@@ -1,0 +1,17 @@
+{
+  "id": "57e38a53a57256dbd621b9fb1bc150ab06527577c357044f476b94a3647d9496",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 3,
+  "question": "Which is the traditional date of Shakespeare's death?",
+  "options": [
+    "23 April 1616",
+    "26 April 1616",
+    "5 September 1616",
+    "1 May 1616"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shakespeare died on 23 April 1616 according to the traditional date; his burial is recorded on 25 April.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T11:58:18.626Z"
+}

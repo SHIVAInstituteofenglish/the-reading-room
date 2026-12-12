@@ -1,0 +1,17 @@
+{
+  "id": "bb18ebf2b48c078980a6ff9bf60f159ab1d5503e3837a81087cbc5a690019214",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 49,
+  "question": "A gap between stanzas contains no transition. What may the gap make meaningful?",
+  "options": [
+    "A precise reading connects the textual feature to a plausible effect in context.",
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage."
+  ],
+  "answerIndex": 0,
+  "explanation": "Omission and discontinuity become part of the reader’s interpretive work.",
+  "topic": "Omission",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T21:58:18.626Z"
+}

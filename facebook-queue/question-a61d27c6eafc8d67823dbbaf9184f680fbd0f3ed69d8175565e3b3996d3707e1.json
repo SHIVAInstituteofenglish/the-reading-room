@@ -1,0 +1,17 @@
+{
+  "id": "a61d27c6eafc8d67823dbbaf9184f680fbd0f3ed69d8175565e3b3996d3707e1",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 47,
+  "question": "Eliot’s impersonal theory claims:",
+  "options": [
+    "Poetry is a diary",
+    "Biography fixes all meaning",
+    "Poetry is not merely personal self-expression",
+    "Emotion is forbidden"
+  ],
+  "answerIndex": 2,
+  "explanation": "Eliot distinguishes artistic creation from the poet’s personal self.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T03:28:18.626Z"
+}

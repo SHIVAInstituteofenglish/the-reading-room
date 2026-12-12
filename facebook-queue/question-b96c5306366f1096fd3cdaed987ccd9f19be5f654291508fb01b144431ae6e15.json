@@ -1,0 +1,17 @@
+{
+  "id": "b96c5306366f1096fd3cdaed987ccd9f19be5f654291508fb01b144431ae6e15",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 34,
+  "question": "A speaker praises a beloved but inadvertently exposes jealousy. What is the strongest dramatic-monologue reading?",
+  "options": [
+    "Treat every utterance as the poet’s autobiography.",
+    "Ignore the silent auditor entirely.",
+    "Separate the speaker’s claims from implications in diction, omissions and implied audience.",
+    "Assume formal control guarantees speaker reliability."
+  ],
+  "answerIndex": 2,
+  "explanation": "Dramatic monologue invites inference from the gap between self-presentation and unintended disclosure.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T09:28:18.626Z"
+}

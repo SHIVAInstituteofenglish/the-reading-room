@@ -1,0 +1,17 @@
+{
+  "id": "dfb1943f981d0ae689924e4d077f5f2b3b287628ae3ecf442a17f8ba35742297",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 3,
+  "question": "Dryden studied at which Cambridge college?",
+  "options": [
+    "Christ's",
+    "Trinity",
+    "King's",
+    "St John's"
+  ],
+  "answerIndex": 1,
+  "explanation": "He studied at Trinity College, Cambridge, graduating in 1654.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T00:58:18.626Z"
+}

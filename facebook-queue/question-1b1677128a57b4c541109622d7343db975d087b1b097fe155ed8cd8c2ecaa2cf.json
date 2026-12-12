@@ -1,0 +1,17 @@
+{
+  "id": "1b1677128a57b4c541109622d7343db975d087b1b097fe155ed8cd8c2ecaa2cf",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 35,
+  "question": "Accentual verse is primarily organised by",
+  "options": [
+    "Equal syllable counts in every line",
+    "Long and short vowels",
+    "The number of stresses, with syllable count less fixed",
+    "A fixed number of feet"
+  ],
+  "answerIndex": 2,
+  "explanation": "Accentual metre counts prominent stresses while allowing variation in the number of unstressed syllables.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T15:28:18.626Z"
+}

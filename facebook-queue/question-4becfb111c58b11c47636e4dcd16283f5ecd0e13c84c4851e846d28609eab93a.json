@@ -1,0 +1,17 @@
+{
+  "id": "4becfb111c58b11c47636e4dcd16283f5ecd0e13c84c4851e846d28609eab93a",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 33,
+  "question": "The final line of a Spenserian stanza is usually:",
+  "options": [
+    "An alexandrine",
+    "A trimeter",
+    "A rhyming couplet",
+    "A refrain"
+  ],
+  "answerIndex": 0,
+  "explanation": "The ninth line is an alexandrine, typically a twelve-syllable line that gives the stanza a deliberate close.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T05:58:18.626Z"
+}

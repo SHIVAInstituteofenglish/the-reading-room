@@ -1,0 +1,17 @@
+{
+  "id": "fb4b3d73e90d7b381a0253b6f603b27f50665abddc58af7c133c344c890b8787",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 6,
+  "question": "Which pair of words is synonymous? Word set: hardy, intrepid, pusillanimous, indolent.",
+  "options": [
+    "hardy — pusillanimous",
+    "hardy — intrepid",
+    "intrepid — indolent",
+    "pusillanimous — indolent"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both suggest bravery and endurance.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T13:28:18.626Z"
+}

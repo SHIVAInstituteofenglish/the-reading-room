@@ -1,0 +1,17 @@
+{
+  "id": "3bb4650c693ce2def08b3026039de7154c1fdff759dfce69434a1eac748c6eda",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 17,
+  "question": "Coleridge distinguishes primary from secondary imagination in",
+  "options": [
+    "Biographia Literaria",
+    "The Defence of Poesy",
+    "An Essay on Criticism",
+    "The Study of Poetry"
+  ],
+  "answerIndex": 0,
+  "explanation": "Biographia Literaria (1817) develops Coleridge’s distinction between primary and secondary imagination.",
+  "topic": "Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T12:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "61ca679e486f1f85dc8fee0e25666c4b9b6dda27a8efd5fe42db491f4c2aae40",
+  "file": "chronology-matching-set-3.html",
+  "number": 15,
+  "question": "Match the theorist and concept: (A) Saussure (B) Barthes (C) Genette (D) Bakhtin",
+  "options": [
+    "A–Signifier/signified; B–Death of the Author; C–Paratext; D–Dialogism",
+    "A–Dialogism; B–Paratext; C–Death of the Author; D–Signifier/signified",
+    "A–Death of the Author; B–Signifier/signified; C–Dialogism; D–Paratext",
+    "A–Signifier/signified; B–Dialogism; C–Death of the Author; D–Paratext"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saussure: signifier/signified; Barthes: Death of the Author; Genette: paratext; Bakhtin: dialogism.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T16:28:18.626Z"
+}

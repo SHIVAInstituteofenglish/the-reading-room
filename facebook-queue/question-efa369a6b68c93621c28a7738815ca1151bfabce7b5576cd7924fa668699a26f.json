@@ -1,0 +1,17 @@
+{
+  "id": "efa369a6b68c93621c28a7738815ca1151bfabce7b5576cd7924fa668699a26f",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 21,
+  "question": "Which character arrives at the castle in Christabel?",
+  "options": [
+    "Geraldine",
+    "Lenore",
+    "Christina",
+    "Isabella"
+  ],
+  "answerIndex": 0,
+  "explanation": "Geraldine appears in the forest and is taken by Christabel to the castle, where the poem's unsettling supernatural ambiguity develops.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T10:28:18.626Z"
+}

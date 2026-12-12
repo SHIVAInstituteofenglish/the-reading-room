@@ -1,0 +1,17 @@
+{
+  "id": "cb7d2ec5cd87a205c435b3be4ad1385f7590aab02f6f3a9dbaef8748cd7083c9",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 7,
+  "question": "Bakhtin: I. Heteroglossia involves social languages. II. Dialogism concerns relations among utterances. III. Polyphony means every character voices the author's final position.",
+  "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "I and II are correct. Polyphony involves relatively autonomous voices.",
+  "topic": "Multiple statements",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T19:58:18.626Z"
+}

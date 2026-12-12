@@ -1,0 +1,17 @@
+{
+  "id": "6a2de4e254ff27f2abf28c76364ee37fff71e10d223ba48591a1ff84a01a1f40",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 40,
+  "question": "Which literary tradition or movement is most closely associated with Anna Akhmatova in this context?",
+  "options": [
+    "Harlem Renaissance",
+    "Negritude",
+    "Caribbean postcolonial epic",
+    "Russian poetry under Stalinism"
+  ],
+  "answerIndex": 3,
+  "explanation": "Requiem bears witness to families’ suffering under Stalinist repression and the experience of prison queues.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T16:58:18.626Z"
+}

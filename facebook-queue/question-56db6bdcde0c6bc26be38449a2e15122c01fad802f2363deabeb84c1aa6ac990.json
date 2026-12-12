@@ -1,0 +1,17 @@
+{
+  "id": "56db6bdcde0c6bc26be38449a2e15122c01fad802f2363deabeb84c1aa6ac990",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 16,
+  "question": "The Redcrosse Knight in Book I represents:",
+  "options": [
+    "Holiness",
+    "Temperance",
+    "Chastity",
+    "Justice"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Redcrosse Knight is the knight of Holiness and undertakes the quest associated with Una.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T21:28:18.626Z"
+}

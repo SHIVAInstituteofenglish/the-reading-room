@@ -1,0 +1,17 @@
+{
+  "id": "81d557c3a8de01a4963c08dbb4d66e414de9c230bdecde392e9d018d27d5ffc9",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 39,
+  "question": "Parallelism is",
+  "options": [
+    "The use of only end-rhyme",
+    "A contradiction in a single phrase",
+    "The repetition of similar grammatical or syntactic structures",
+    "A substitution of a mild expression"
+  ],
+  "answerIndex": 2,
+  "explanation": "Parallelism creates balance and emphasis through repeated syntactic patterns.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T09:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fb9f8b4e7271743ed95d7a27783bbbd8fea06d97b7c1f94a5e3130d0fd99eac2",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 12,
+  "question": "A reference to the Garden of Eden is primarily a",
+  "options": [
+    "Classical epic simile",
+    "Pastoral convention only",
+    "Dramatic monologue",
+    "Biblical allusion"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Garden of Eden belongs to the biblical narrative of Genesis, so the reference invokes biblical associations.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T19:28:18.626Z"
+}

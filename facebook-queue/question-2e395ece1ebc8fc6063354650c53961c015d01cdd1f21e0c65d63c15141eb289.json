@@ -1,0 +1,17 @@
+{
+  "id": "2e395ece1ebc8fc6063354650c53961c015d01cdd1f21e0c65d63c15141eb289",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 49,
+  "question": "Why is it inadequate to describe Ali only as a 'Kashmir poet'?",
+  "options": [
+    "His work also engages transnational identity, American literary life and multiple traditions",
+    "He never wrote about Kashmir",
+    "He wrote only political journalism",
+    "His poems contain no geographical references"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kashmir is central, but his poetry also traverses America, Urdu and Persianate traditions, music, myth and diasporic experience.",
+  "topic": "Critical reading",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T07:28:18.626Z"
+}

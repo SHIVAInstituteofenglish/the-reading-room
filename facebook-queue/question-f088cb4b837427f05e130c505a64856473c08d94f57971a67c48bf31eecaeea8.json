@@ -1,0 +1,17 @@
+{
+  "id": "f088cb4b837427f05e130c505a64856473c08d94f57971a67c48bf31eecaeea8",
+  "file": "chronology-400-american-literature.html",
+  "number": 22,
+  "question": "In which year was Leaves of Grass first published (or conventionally dated)?",
+  "options": [
+    "1855",
+    "1865",
+    "1845",
+    "1880"
+  ],
+  "answerIndex": 0,
+  "explanation": "Leaves of Grass is conventionally dated to 1855. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-21T12:58:18.626Z"
+}

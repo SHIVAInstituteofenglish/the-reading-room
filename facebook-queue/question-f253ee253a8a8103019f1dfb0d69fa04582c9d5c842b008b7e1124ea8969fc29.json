@@ -1,0 +1,17 @@
+{
+  "id": "f253ee253a8a8103019f1dfb0d69fa04582c9d5c842b008b7e1124ea8969fc29",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 21,
+  "question": "Who wrote Tristram Shandy?",
+  "options": [
+    "Henry Fielding",
+    "Laurence Sterne",
+    "Samuel Richardson",
+    "Tobias Smollett"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sterne's experimental novel appeared in nine volumes between 1759 and 1767.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T13:58:18.626Z"
+}

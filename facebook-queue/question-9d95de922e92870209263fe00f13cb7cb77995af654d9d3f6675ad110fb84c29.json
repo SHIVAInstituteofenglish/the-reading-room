@@ -1,0 +1,17 @@
+{
+  "id": "9d95de922e92870209263fe00f13cb7cb77995af654d9d3f6675ad110fb84c29",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 22,
+  "question": "Shelley’s Prometheus Unbound responds most directly to the Prometheus tradition in:",
+  "options": [
+    "Aeschylus’ Prometheus Bound",
+    "Homer’s Odyssey",
+    "Virgil’s Aeneid",
+    "Sophocles’ Antigone"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley reimagines the classical myth, transforming the story of Prometheus’ resistance to Jupiter into a drama of liberation.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T19:28:18.626Z"
+}

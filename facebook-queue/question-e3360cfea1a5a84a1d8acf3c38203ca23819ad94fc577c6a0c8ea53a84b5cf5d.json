@@ -1,0 +1,17 @@
+{
+  "id": "e3360cfea1a5a84a1d8acf3c38203ca23819ad94fc577c6a0c8ea53a84b5cf5d",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 6,
+  "question": "Graduate diploma in Theoretical Linguistics (1958) from:",
+  "options": [
+    "Indiana University",
+    "Maharaja College",
+    "University of Chicago",
+    "Deccan College, Poona"
+  ],
+  "answerIndex": 3,
+  "explanation": "He received the diploma in Theoretical Linguistics from Deccan College in Poona in 1958.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T07:58:18.626Z"
+}

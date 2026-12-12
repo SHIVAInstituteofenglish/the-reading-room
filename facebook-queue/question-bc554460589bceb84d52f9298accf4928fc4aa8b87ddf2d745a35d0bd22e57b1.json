@@ -1,0 +1,17 @@
+{
+  "id": "bc554460589bceb84d52f9298accf4928fc4aa8b87ddf2d745a35d0bd22e57b1",
+  "file": "chronology-matching-set-3.html",
+  "number": 5,
+  "question": "Arrange the feminist works by publication:",
+  "options": [
+    "A Room of One’s Own → The Second Sex → A Literature of Their Own → The Madwoman in the Attic",
+    "The Second Sex → A Room of One’s Own → The Madwoman in the Attic → A Literature of Their Own",
+    "A Literature of Their Own → The Second Sex → A Room of One’s Own → The Madwoman in the Attic",
+    "A Room of One’s Own → The Madwoman in the Attic → The Second Sex → A Literature of Their Own"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Room of One’s Own (1929), The Second Sex (1949), A Literature of Their Own (1977), The Madwoman in the Attic (1979).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T11:28:18.626Z"
+}

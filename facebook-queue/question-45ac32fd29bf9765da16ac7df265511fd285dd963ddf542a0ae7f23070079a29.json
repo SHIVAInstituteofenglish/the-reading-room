@@ -1,0 +1,17 @@
+{
+  "id": "45ac32fd29bf9765da16ac7df265511fd285dd963ddf542a0ae7f23070079a29",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 11,
+  "question": "PASSAGE 3: The River at Puri\nThe tide receives the temple bells;\na hungry child watches the sea.\nThe pilgrim counts the lamps at dusk;\nthe waves keep no account of caste.\n\nTemple bells beside a hungry child create:",
+  "options": [
+    "A simple celebration of pilgrimage",
+    "A critique of devotional spectacle detached from social suffering",
+    "A rejection of coastal imagery",
+    "A claim that hunger is spiritual illusion"
+  ],
+  "answerIndex": 1,
+  "explanation": "The pilgrim counts lamps while a child watches the sea hungry. The juxtaposition asks whether ritual devotion can ignore material deprivation. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The River at Puri · Social criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T22:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f57184b3c9944768601d227a082d82fd91eef7f1a7b8337faab162d4ec923a57",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 44,
+  "question": "A sampling frame is",
+  "options": [
+    "the list or source from which a sample is drawn",
+    "a statistical test",
+    "the final report",
+    "a hypothesis"
+  ],
+  "answerIndex": 0,
+  "explanation": "The frame identifies units available for selection.",
+  "topic": "Research",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T14:28:18.626Z"
+}

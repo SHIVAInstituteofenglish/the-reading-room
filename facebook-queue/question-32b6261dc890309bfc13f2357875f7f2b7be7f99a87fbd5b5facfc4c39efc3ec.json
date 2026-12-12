@@ -1,0 +1,17 @@
+{
+  "id": "32b6261dc890309bfc13f2357875f7f2b7be7f99a87fbd5b5facfc4c39efc3ec",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 36,
+  "question": "All for Love is written chiefly in?",
+  "options": [
+    "Blank verse",
+    "Heroic couplets",
+    "Spenserian stanza",
+    "Ottava rima"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dryden uses blank verse rather than the rhymed couplets of many of his plays.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T17:28:18.626Z"
+}

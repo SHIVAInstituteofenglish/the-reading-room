@@ -1,0 +1,17 @@
+{
+  "id": "ccbe55c899dbc6508c0e54d41eea45f0c740a0fdfbd18f2c13301db9ac6b16f8",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 10,
+  "question": "What is the narrative frame of The Rime of the Ancient Mariner?",
+  "options": [
+    "A knight recounts a tournament",
+    "A mariner detains a wedding guest and tells his sea voyage",
+    "A shepherd describes a pastoral festival",
+    "A traveller narrates a dream to a king"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Ancient Mariner stops one of three wedding guests and compels him to hear the tale of the ship's disastrous voyage.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T04:58:18.626Z"
+}

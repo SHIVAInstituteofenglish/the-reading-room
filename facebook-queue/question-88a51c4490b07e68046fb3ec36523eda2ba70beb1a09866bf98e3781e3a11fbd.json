@@ -1,0 +1,17 @@
+{
+  "id": "88a51c4490b07e68046fb3ec36523eda2ba70beb1a09866bf98e3781e3a11fbd",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 21,
+  "question": "When was A Pageant and Other Poems published?",
+  "options": [
+    "1881",
+    "The Prince’s Progress and Other Poems",
+    "Sing-Song: A Nursery Rhyme Book",
+    "A Pageant and Other Poems"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Pageant and Other Poems appeared in 1881.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T22:28:18.626Z"
+}

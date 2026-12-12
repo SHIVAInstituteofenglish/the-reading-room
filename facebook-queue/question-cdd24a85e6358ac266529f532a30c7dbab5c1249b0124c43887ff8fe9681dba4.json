@@ -1,0 +1,17 @@
+{
+  "id": "cdd24a85e6358ac266529f532a30c7dbab5c1249b0124c43887ff8fe9681dba4",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 46,
+  "question": "The Enlightenment’s influence on eighteenth-century poetry is visible in",
+  "options": [
+    "a rejection of reason and public debate",
+    "confidence in reason, order, satire and public discourse",
+    "exclusive interest in dream vision",
+    "the abandonment of classical models"
+  ],
+  "answerIndex": 1,
+  "explanation": "Enlightenment thought valued reason and public argument, informing neoclassical poetics and satire.",
+  "topic": "Historical context",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T02:58:18.626Z"
+}

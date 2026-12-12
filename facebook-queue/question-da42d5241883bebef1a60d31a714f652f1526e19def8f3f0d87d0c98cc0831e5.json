@@ -1,0 +1,17 @@
+{
+  "id": "da42d5241883bebef1a60d31a714f652f1526e19def8f3f0d87d0c98cc0831e5",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 31,
+  "question": "Who is associated with the distinction between tenor and vehicle in metaphor?",
+  "options": [
+    "Roman Jakobson",
+    "Cleanth Brooks",
+    "I. A. Richards",
+    "Kenneth Burke"
+  ],
+  "answerIndex": 2,
+  "explanation": "Richards develops tenor and vehicle in The Philosophy of Rhetoric to explain the interaction within metaphor.",
+  "topic": "Rhetorical theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T17:28:18.626Z"
+}

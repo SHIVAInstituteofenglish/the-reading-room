@@ -1,0 +1,17 @@
+{
+  "id": "67ba82d3d8cafdb052fc3acc828214750460e80cb121a3a033e6fec212c18fd6",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 8,
+  "question": "[The River on the Map]\nThe map folds where the river bends;\nA village name runs into rain.\nThe surveyor marks a line in ink,\nThe boatman asks whose shore remains.\n\nWhat tension most clearly organises the poem's movement?",
+  "options": [
+    "The speaker inherits a language but cannot claim it as complete or unchanging possession.",
+    "The cup is damaged and practically useless, yet it retains an unexpected capacity to illuminate.",
+    "The clock cannot display time, yet workers remain governed by the factory's temporal system.",
+    "The surveyor's fixed line conflicts with the boatman's question about ownership and belonging."
+  ],
+  "answerIndex": 3,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The surveyor's fixed line conflicts with the boatman's question about ownership and belonging. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The River on the Map. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The River on the Map · tension",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T19:58:18.626Z"
+}

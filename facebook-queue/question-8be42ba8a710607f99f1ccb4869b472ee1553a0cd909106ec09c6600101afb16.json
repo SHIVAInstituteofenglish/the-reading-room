@@ -1,0 +1,17 @@
+{
+  "id": "8be42ba8a710607f99f1ccb4869b472ee1553a0cd909106ec09c6600101afb16",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 33,
+  "question": "The ‘Auden Group’ is associated with",
+  "options": [
+    "W. H. Auden and politically alert poetry of the 1930s",
+    "the Elizabethan sonnet sequence",
+    "the Metaphysical school",
+    "the Oxford Movement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Auden and contemporaries such as Spender, Day-Lewis and MacNeice are linked with 1930s political and social poetry.",
+  "topic": "Modernist",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T20:28:18.626Z"
+}

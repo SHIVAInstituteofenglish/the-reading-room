@@ -1,0 +1,17 @@
+{
+  "id": "66a913422ca63aa6e15e03984e0b5bcbcd26c6b0d98eff20df257da703035845",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 34,
+  "question": "Coleridge's account of the imagination is indebted in part to German philosophy, especially:",
+  "options": [
+    "Kant and Schelling",
+    "Hegel and Marx",
+    "Nietzsche and Freud",
+    "Schopenhauer and Heidegger"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge engaged with German idealist philosophy, particularly Kant and Schelling, while adapting and transforming ideas within his own philosophical system.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T16:58:18.626Z"
+}

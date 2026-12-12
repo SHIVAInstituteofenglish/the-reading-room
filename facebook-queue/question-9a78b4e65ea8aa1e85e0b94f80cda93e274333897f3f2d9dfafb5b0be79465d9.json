@@ -1,0 +1,17 @@
+{
+  "id": "9a78b4e65ea8aa1e85e0b94f80cda93e274333897f3f2d9dfafb5b0be79465d9",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 34,
+  "question": "The Lucy poems are most commonly associated with:",
+  "options": [
+    "An idealised, enigmatic young woman and themes of love, loss and nature",
+    "A historical queen's court",
+    "A comic London character",
+    "A sailor's adventures"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lucy poems form a group of lyrics about an elusive young woman, exploring affection, mortality, nature and the limits of knowledge.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T04:28:18.626Z"
+}

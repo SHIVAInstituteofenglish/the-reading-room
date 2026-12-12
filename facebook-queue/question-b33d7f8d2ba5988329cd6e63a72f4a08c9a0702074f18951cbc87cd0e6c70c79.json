@@ -1,0 +1,17 @@
+{
+  "id": "b33d7f8d2ba5988329cd6e63a72f4a08c9a0702074f18951cbc87cd0e6c70c79",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 29,
+  "question": "The Harp of India is primarily structured around which central metaphor?",
+  "options": [
+    "A silent or neglected harp",
+    "A broken ship",
+    "A ruined palace",
+    "A fallen tree"
+  ],
+  "answerIndex": 0,
+  "explanation": "The harp evokes a once-vibrant poetic tradition that has fallen silent and awaits renewal.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T08:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f0d4cb24078d5bf8bc4a48e8491deb4f85303c5e14dd047bc737e6447e188c6b",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 27,
+  "question": "Which poem is especially relevant to the meanings of Ali's name and the idea of witness?",
+  "options": [
+    "The Dacca Gauzes",
+    "The Season of the Plains",
+    "In Arabic",
+    "A Pastoral"
+  ],
+  "answerIndex": 2,
+  "explanation": "In Arabic reflects on the meanings associated with 'Shahid', including witness and beloved.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T20:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c4125b9e6014c09ecdb3cb10051f3b1f4b8ce31c69c0b071b2bd4d7ff7c59e25",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 28,
+  "question": "Consonance is the repetition of",
+  "options": [
+    "Only initial vowels",
+    "Whole phrases",
+    "Identical syllable counts",
+    "Consonant sounds, often within or at the ends of words"
+  ],
+  "answerIndex": 3,
+  "explanation": "Consonance repeats consonant sounds, particularly in medial or final positions.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T04:28:18.626Z"
+}

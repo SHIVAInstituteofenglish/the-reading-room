@@ -1,0 +1,17 @@
+{
+  "id": "ad519fc27b397270f12e33074ff016703db556cad1ee25b38871b77ae0003872",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 48,
+  "question": "Which formal description fits ‘Remember’?",
+  "options": [
+    "Sing-Song: A Nursery Rhyme Book",
+    "A Pageant and Other Poems",
+    "Time Flies: A Reading Diary",
+    "Sonnet"
+  ],
+  "answerIndex": 3,
+  "explanation": "The sonnet’s turn revises the speaker’s request for remembrance.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T11:58:18.626Z"
+}

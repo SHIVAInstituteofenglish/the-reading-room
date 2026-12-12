@@ -1,0 +1,17 @@
+{
+  "id": "9172b60b0db022e521ae8adc260bd3115d890ddf6e28556745b04a97a589b4c0",
+  "file": "communication-ict-digital-learning.html",
+  "number": 25,
+  "question": "Secure web page transfer commonly uses",
+  "options": [
+    "HTTPS",
+    "SMTP",
+    "Telnet only",
+    "POP3"
+  ],
+  "answerIndex": 0,
+  "explanation": "HTTPS uses TLS to protect browser-server communication.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T07:58:18.626Z"
+}

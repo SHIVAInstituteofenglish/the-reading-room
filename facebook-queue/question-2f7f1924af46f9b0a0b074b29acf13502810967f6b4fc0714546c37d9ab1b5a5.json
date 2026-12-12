@@ -1,0 +1,17 @@
+{
+  "id": "2f7f1924af46f9b0a0b074b29acf13502810967f6b4fc0714546c37d9ab1b5a5",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 19,
+  "question": "‘Pied Beauty’ is an example of a:",
+  "options": [
+    "Curtal sonnet",
+    "Spenserian stanza",
+    "Ottava rima",
+    "Pantoum"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins called it a curtal sonnet, a shortened or ‘curtailed’ sonnet form.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T02:58:18.626Z"
+}

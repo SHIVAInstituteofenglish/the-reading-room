@@ -1,0 +1,17 @@
+{
+  "id": "8ca6bb0a79ff3553ef38d52db0b1c35fc16e7638b34c7ec0b0a37f6459ce927d",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 10,
+  "question": "The first three books of The Faerie Queene appeared in:",
+  "options": [
+    "1590",
+    "1579",
+    "1596",
+    "1609"
+  ],
+  "answerIndex": 0,
+  "explanation": "Books I–III of The Faerie Queene were published in 1590.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T18:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d5ef1908971c6a80fd7572c90e83b8b4fa777a73e53bff64809e2c8927f59d96",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 10,
+  "question": "Correlation alone establishes",
+  "options": [
+    "causation",
+    "association",
+    "random assignment",
+    "validity"
+  ],
+  "answerIndex": 1,
+  "explanation": "Correlation does not establish causation.",
+  "topic": "Research",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T21:28:18.626Z"
+}

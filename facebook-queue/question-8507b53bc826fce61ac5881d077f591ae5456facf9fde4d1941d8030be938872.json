@@ -1,0 +1,17 @@
+{
+  "id": "8507b53bc826fce61ac5881d077f591ae5456facf9fde4d1941d8030be938872",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 21,
+  "question": "‘Soliloquy of the Spanish Cloister’ is notable for its:",
+  "options": [
+    "Bitterly comic exposure of a monk’s envy and hypocrisy",
+    "Celebration of monastic serenity",
+    "Narration of a medieval battle",
+    "Description of a pilgrim’s conversion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker’s obsessive hostility toward Brother Lawrence reveals his own malice and moral corruption.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T09:28:18.626Z"
+}

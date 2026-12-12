@@ -1,0 +1,17 @@
+{
+  "id": "eea53016914d1abea5e26f50331ebe4d8393877a984a2ba51716870d2040e962",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 8,
+  "question": "Selecting every tenth name after a random start is",
+  "options": [
+    "cluster sampling",
+    "systematic sampling",
+    "stratified sampling",
+    "purposive sampling"
+  ],
+  "answerIndex": 1,
+  "explanation": "Systematic sampling uses a fixed interval after a random start.",
+  "topic": "Research",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T20:28:18.626Z"
+}

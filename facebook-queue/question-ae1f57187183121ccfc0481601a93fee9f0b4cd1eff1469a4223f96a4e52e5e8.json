@@ -1,0 +1,17 @@
+{
+  "id": "ae1f57187183121ccfc0481601a93fee9f0b4cd1eff1469a4223f96a4e52e5e8",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 47,
+  "question": "PASSAGE 10: The Translation Room\nA word arrives without its rain;\na rhythm waits outside the door.\nThe translator changes one small beat;\nthe poem becomes, but not before.\n\nChanging one small beat foregrounds:",
+  "options": [
+    "Only lexical equivalence",
+    "Ignoring source form",
+    "Rhythm and prosodic decisions in translation",
+    "Removing ambiguity"
+  ],
+  "answerIndex": 2,
+  "explanation": "A rhythmic change alters emphasis, pace and tone. Translation involves choices about sound, metre and poetic effect as well as semantics. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Translation Room · Prosody and translation",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T16:28:18.626Z"
+}

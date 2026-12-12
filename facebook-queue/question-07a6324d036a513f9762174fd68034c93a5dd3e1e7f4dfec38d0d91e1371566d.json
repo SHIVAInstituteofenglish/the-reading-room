@@ -1,0 +1,17 @@
+{
+  "id": "07a6324d036a513f9762174fd68034c93a5dd3e1e7f4dfec38d0d91e1371566d",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 3,
+  "question": "Who wrote The Weary Blues?",
+  "options": [
+    "Claude McKay",
+    "Aimé Césaire",
+    "Langston Hughes",
+    "Derek Walcott"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hughes’s collection The Weary Blues (1926) is a landmark of the Harlem Renaissance and draws on blues and jazz.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T23:28:18.626Z"
+}

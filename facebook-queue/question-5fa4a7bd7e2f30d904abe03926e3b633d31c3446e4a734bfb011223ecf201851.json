@@ -1,0 +1,17 @@
+{
+  "id": "5fa4a7bd7e2f30d904abe03926e3b633d31c3446e4a734bfb011223ecf201851",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 7,
+  "question": "[The River on the Map]\nThe map folds where the river bends;\nA village name runs into rain.\nThe surveyor marks a line in ink,\nThe boatman asks whose shore remains.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "Keys, doors and weather figure language as a place inhabited and altered by speakers.",
+    "The cracked cup catches dawn light even though it can no longer hold water.",
+    "The folding map and rain-blurred name expose the instability of administrative boundaries.",
+    "The handless clock and regulating whistle embody time as an industrial discipline."
+  ],
+  "answerIndex": 2,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The folding map and rain-blurred name expose the instability of administrative boundaries. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The River on the Map. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The River on the Map · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T19:28:18.626Z"
+}

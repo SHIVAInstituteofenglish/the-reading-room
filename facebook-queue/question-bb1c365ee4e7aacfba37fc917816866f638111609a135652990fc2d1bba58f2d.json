@@ -1,0 +1,17 @@
+{
+  "id": "bb1c365ee4e7aacfba37fc917816866f638111609a135652990fc2d1bba58f2d",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 44,
+  "question": "The ritual and fertility framework Eliot acknowledges for The Waste Land draws especially on",
+  "options": [
+    "Aristotle’s Poetics and Longinus’s On the Sublime",
+    "Plato’s Republic and Augustine’s Confessions",
+    "Sidney’s Defence of Poesy and Dryden’s Essay",
+    "Jessie Weston’s From Ritual to Romance and Frazer’s The Golden Bough"
+  ],
+  "answerIndex": 3,
+  "explanation": "Eliot’s notes point readers toward Weston’s study of Grail legends and Frazer’s comparative account of ritual and fertility myths.",
+  "topic": "Mythic allusion",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T00:58:18.626Z"
+}

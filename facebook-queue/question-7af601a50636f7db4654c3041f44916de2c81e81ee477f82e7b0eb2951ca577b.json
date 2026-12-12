@@ -1,0 +1,17 @@
+{
+  "id": "7af601a50636f7db4654c3041f44916de2c81e81ee477f82e7b0eb2951ca577b",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 23,
+  "question": "Which poet is associated with “Auden’s age of anxiety” as a phrase often used to describe the period?",
+  "options": [
+    "T. S. Eliot",
+    "W. H. Auden",
+    "Louis MacNeice",
+    "Stephen Spender"
+  ],
+  "answerIndex": 1,
+  "explanation": "Auden’s work repeatedly examines public crisis, moral responsibility and the anxieties of modern history; the phrase also has a broader cultural history.",
+  "topic": "Auden",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T13:28:18.626Z"
+}

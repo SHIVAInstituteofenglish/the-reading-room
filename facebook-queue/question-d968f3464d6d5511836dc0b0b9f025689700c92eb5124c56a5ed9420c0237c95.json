@@ -1,0 +1,17 @@
+{
+  "id": "d968f3464d6d5511836dc0b0b9f025689700c92eb5124c56a5ed9420c0237c95",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 18,
+  "question": "Larkin’s professional career was chiefly in?",
+  "options": [
+    "School teaching",
+    "Librarianship",
+    "Journalism",
+    "Diplomacy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Larkin worked as a librarian throughout his professional life, including senior university library posts.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T18:28:18.626Z"
+}

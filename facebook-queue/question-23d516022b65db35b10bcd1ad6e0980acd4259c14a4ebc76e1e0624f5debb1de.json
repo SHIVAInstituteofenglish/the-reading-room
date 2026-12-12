@@ -1,0 +1,17 @@
+{
+  "id": "23d516022b65db35b10bcd1ad6e0980acd4259c14a4ebc76e1e0624f5debb1de",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 49,
+  "question": "Which sequence correctly orders these works by first publication?",
+  "options": [
+    "The Faerie Queene → Lyrical Ballads → The Waste Land",
+    "Lyrical Ballads → The Faerie Queene → The Waste Land",
+    "The Waste Land → The Faerie Queene → Lyrical Ballads",
+    "Lyrical Ballads → The Waste Land → The Faerie Queene"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Faerie Queene appeared in 1590; Lyrical Ballads in 1798; The Waste Land in 1922.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T19:58:18.626Z"
+}

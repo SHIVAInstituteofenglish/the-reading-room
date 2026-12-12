@@ -1,0 +1,17 @@
+{
+  "id": "21d38205a409fc1543e88790b0d4bcfca0f1f5a7d27d876e696d3dc1bb48b839",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 28,
+  "question": "Which classical pastoral elegy is an important model for Adonais?",
+  "options": [
+    "Milton’s Lycidas",
+    "Gray’s Elegy Written in a Country Churchyard",
+    "Pope’s Eloisa to Abelard",
+    "Spenser’s Daphnaïda"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley’s poem consciously participates in the tradition of pastoral elegy, especially Milton’s Lycidas.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T22:28:18.626Z"
+}

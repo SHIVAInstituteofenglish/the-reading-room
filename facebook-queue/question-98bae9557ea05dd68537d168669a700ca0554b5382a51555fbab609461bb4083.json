@@ -1,0 +1,17 @@
+{
+  "id": "98bae9557ea05dd68537d168669a700ca0554b5382a51555fbab609461bb4083",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 45,
+  "question": "Blake's poem The Everlasting Gospel is:",
+  "options": [
+    "A late, unfinished or fragmentary poetic work engaging with Christ and religious institutions",
+    "A 1789 children's song collection",
+    "A mock-epic about London booksellers",
+    "A translation of Homer"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Everlasting Gospel survives in drafts and fragments and presents Blake's heterodox engagement with Jesus and conventional Christianity.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T06:58:18.626Z"
+}

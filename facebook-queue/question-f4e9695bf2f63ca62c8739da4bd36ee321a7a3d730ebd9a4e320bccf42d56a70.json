@@ -1,0 +1,17 @@
+{
+  "id": "f4e9695bf2f63ca62c8739da4bd36ee321a7a3d730ebd9a4e320bccf42d56a70",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 17,
+  "question": "A pastoral landscape contains surveillance cameras and warning signs. What is the likely generic effect?",
+  "options": [
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem revises pastoral refuge through contemporary anxieties about power and privacy.",
+  "topic": "Genre",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T05:58:18.626Z"
+}

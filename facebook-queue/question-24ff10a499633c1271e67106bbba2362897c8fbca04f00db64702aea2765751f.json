@@ -1,0 +1,17 @@
+{
+  "id": "24ff10a499633c1271e67106bbba2362897c8fbca04f00db64702aea2765751f",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 13,
+  "question": "A poem alters a recognisable phrase from an earlier text. This is",
+  "options": [
+    "Intertextual transformation",
+    "Metrical substitution",
+    "Objective correlative by definition",
+    "Stanzaic refrain"
+  ],
+  "answerIndex": 0,
+  "explanation": "Intertextuality concerns relations among texts; allusion may invoke an earlier work while changing its significance.",
+  "topic": "Intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T20:58:18.626Z"
+}

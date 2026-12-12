@@ -1,0 +1,17 @@
+{
+  "id": "419ff35f9fc8937b08ca06ee113e4af7bc8746143953e95d52a627d80499d77f",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 26,
+  "question": "Which pair of words is synonymous? Word set: impassive, unemotional, lachrymose, maudlin.",
+  "options": [
+    "impassive — lachrymose",
+    "impassive — unemotional",
+    "unemotional — maudlin",
+    "lachrymose — maudlin"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both describe a lack of outward emotion.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T23:28:18.626Z"
+}

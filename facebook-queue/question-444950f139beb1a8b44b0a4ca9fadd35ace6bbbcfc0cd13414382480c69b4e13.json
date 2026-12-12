@@ -1,0 +1,17 @@
+{
+  "id": "444950f139beb1a8b44b0a4ca9fadd35ace6bbbcfc0cd13414382480c69b4e13",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 18,
+  "question": "The speaker in ‘Porphyria’s Lover’ narrates:",
+  "options": [
+    "A murder while presenting himself as calm and justified",
+    "A reunion after a long separation",
+    "A failed courtship resolved by marriage",
+    "A dream of an idealised childhood"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker describes strangling Porphyria and then rationalises the act, making the calm voice psychologically disturbing.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T07:58:18.626Z"
+}

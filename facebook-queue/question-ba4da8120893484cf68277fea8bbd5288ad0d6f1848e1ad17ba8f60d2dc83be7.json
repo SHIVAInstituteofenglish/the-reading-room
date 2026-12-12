@@ -1,0 +1,17 @@
+{
+  "id": "ba4da8120893484cf68277fea8bbd5288ad0d6f1848e1ad17ba8f60d2dc83be7",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 9,
+  "question": "UNSEEN POEM 2: The Well\nA rope descends through rings of stone;\nThe bucket returns with borrowed sky.\nNo echo tells the depth alone,\nYet every lowered voice asks why.\n\n'Every lowered voice asks why' shifts towards:",
+  "options": [
+    "A technical account of rope-making",
+    "Village gossip",
+    "A geographical description",
+    "Existential or philosophical inquiry"
+  ],
+  "answerIndex": 3,
+  "explanation": "The lowered voice is both sound and human gesture. The question broadens the well into a figure for uncertainty and inquiry. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Well · Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T19:58:18.626Z"
+}

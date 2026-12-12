@@ -1,0 +1,17 @@
+{
+  "id": "063e66d177052430bd10a72d8976b6f9dc0708b15f289ef44a5f79f31feea8ff",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 40,
+  "question": "Which statement about his poetic beginnings is accurate?",
+  "options": [
+    "He published as a child",
+    "He became a poet before school",
+    "He wrote only after retirement",
+    "He began publishing poetry relatively late, around the age of forty"
+  ],
+  "answerIndex": 3,
+  "explanation": "Mahapatra began publishing poetry in his late thirties; his first collections appeared in 1971.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T17:28:18.626Z"
+}

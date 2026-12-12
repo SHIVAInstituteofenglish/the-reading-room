@@ -1,0 +1,17 @@
+{
+  "id": "89b747681e39ef7c9653bc21c85b7cff25bc265494cc4061ce0869068a366484",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 13,
+  "question": "UNSEEN POEM 3: Monsoon Ledger\nThe roof records the rain in taps;\nThe lane unlearns its dusty name.\nA child folds boats from old maps,\nAnd sends each country out in flame.\n\nThe child's boats made from old maps represent:",
+  "options": [
+    "Imagination transforming inherited geography",
+    "A technical cartography lesson",
+    "Rejection of childhood play",
+    "A literal military campaign"
+  ],
+  "answerIndex": 0,
+  "explanation": "Old maps become boats: fixed representations of territory are converted into objects of play and movement. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Monsoon Ledger · Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T21:58:18.626Z"
+}

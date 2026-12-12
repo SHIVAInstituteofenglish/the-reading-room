@@ -1,0 +1,17 @@
+{
+  "id": "ade2247b8578b8f5f33e7bb46e7aff6e4ba37bcaf4a594e10033986745409e61",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 46,
+  "question": "Which statement about Herbert's Anglican identity is correct?",
+  "options": [
+    "He served as an Anglican priest and rector",
+    "He was a Catholic cardinal",
+    "He founded a Puritan sect",
+    "He ministered in Geneva"
+  ],
+  "answerIndex": 0,
+  "explanation": "He was ordained in the Church of England and served at Bemerton.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T15:28:18.626Z"
+}

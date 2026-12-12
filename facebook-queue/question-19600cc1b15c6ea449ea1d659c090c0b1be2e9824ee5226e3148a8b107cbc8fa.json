@@ -1,0 +1,17 @@
+{
+  "id": "19600cc1b15c6ea449ea1d659c090c0b1be2e9824ee5226e3148a8b107cbc8fa",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 36,
+  "question": "THEORY PASSAGE 8: The Market of Signs\nA red flag means a summer sale;\na red flag means the workers' call.\nThe colour stays; the meanings move\naccording to who owns the wall.\n\nThe red flag's two meanings demonstrate that signs:",
+  "options": [
+    "Have one natural meaning",
+    "Acquire meaning through social codes and contexts",
+    "Are unrelated to power",
+    "Cannot change over time"
+  ],
+  "answerIndex": 1,
+  "explanation": "The same colour can signify a sale or workers' protest. Meaning depends on social codes, context and the interests of those who control public signs. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Market of Signs · Semiotics",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T20:28:18.626Z"
+}

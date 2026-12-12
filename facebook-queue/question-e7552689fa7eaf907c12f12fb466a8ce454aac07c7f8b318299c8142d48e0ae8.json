@@ -1,0 +1,17 @@
+{
+  "id": "e7552689fa7eaf907c12f12fb466a8ce454aac07c7f8b318299c8142d48e0ae8",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 29,
+  "question": "Which pair of words is synonymous? Word set: imperious, domineering, obsequious, servile.",
+  "options": [
+    "imperious — domineering",
+    "imperious — obsequious",
+    "domineering — obsequious",
+    "obsequious — servile"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both describe an overbearing, commanding manner.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T00:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2dba5696cbd98a3290a0db74c140bb6681a0d39264e8b3301106730151cdf751",
+  "file": "chronology-matching-set-3.html",
+  "number": 2,
+  "question": "Arrange these works by publication:",
+  "options": [
+    "A Vindication of the Rights of Woman → Lyrical Ballads → Biographia Literaria → Frankenstein",
+    "Lyrical Ballads → Vindication → Frankenstein → Biographia Literaria",
+    "Frankenstein → Biographia Literaria → Vindication → Lyrical Ballads",
+    "Vindication → Biographia Literaria → Lyrical Ballads → Frankenstein"
+  ],
+  "answerIndex": 0,
+  "explanation": "Vindication (1792), Lyrical Ballads (1798), Biographia Literaria (1817), Frankenstein (1818).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T09:58:18.626Z"
+}

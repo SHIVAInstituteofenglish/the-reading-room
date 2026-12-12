@@ -1,0 +1,17 @@
+{
+  "id": "f98e96b0bd16e51b8938062fec6f03f067e47129c6342ee957df252f82c33b99",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 20,
+  "question": "Sir Guyon is the hero of the book devoted to:",
+  "options": [
+    "Temperance",
+    "Holiness",
+    "Chastity",
+    "Justice"
+  ],
+  "answerIndex": 0,
+  "explanation": "Book II centres on Sir Guyon, the Knight of Temperance.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T23:28:18.626Z"
+}

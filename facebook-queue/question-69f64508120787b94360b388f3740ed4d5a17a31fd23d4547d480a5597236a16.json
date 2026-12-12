@@ -1,0 +1,17 @@
+{
+  "id": "69f64508120787b94360b388f3740ed4d5a17a31fd23d4547d480a5597236a16",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 5,
+  "question": "The Petrarchan conceit typically presents the beloved through",
+  "options": [
+    "idealising comparisons and paradoxes of desire",
+    "documentary realism alone",
+    "industrial imagery",
+    "anti-rhetorical plain speech"
+  ],
+  "answerIndex": 0,
+  "explanation": "Petrarchan convention often idealises the beloved through elaborate praise, paradox and rhetorical artifice.",
+  "topic": "Renaissance",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T06:28:18.626Z"
+}

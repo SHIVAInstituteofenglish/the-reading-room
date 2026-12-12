@@ -1,0 +1,17 @@
+{
+  "id": "46fbc6cfb9f2a57faddb6d52be09288d2bbb3fcf83adaea1f23373b129b1fafc",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 9,
+  "question": "What event led to Dryden losing the laureateship?",
+  "options": [
+    "Glorious Revolution",
+    "Restoration",
+    "Civil War",
+    "Charles II's accession"
+  ],
+  "answerIndex": 0,
+  "explanation": "After 1688 he was deprived of office for refusing the new religious settlement.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T03:58:18.626Z"
+}

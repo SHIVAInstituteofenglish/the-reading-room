@@ -1,0 +1,17 @@
+{
+  "id": "9d09c253dae8d110991b8e62686fc61f5137502c15f62ae0e0dc05b78428be95",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 43,
+  "question": "Which statement about the phrase 'language really used by men' is most accurate?",
+  "options": [
+    "Wordsworth demands verbatim transcription of every conversation",
+    "He advocates a selection of ordinary language shaped by poetic purpose and metre",
+    "He prohibits rural vocabulary",
+    "He rejects all figurative language"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Preface argues against artificial poetic diction, but Wordsworth does not advocate unedited transcription; he speaks of selection and the shaping effects of metre.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T08:58:18.626Z"
+}

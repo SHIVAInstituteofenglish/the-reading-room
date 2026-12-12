@@ -1,0 +1,17 @@
+{
+  "id": "3a259557247e55c339f23d3ef8cde4bcc90781a4293cb7db5bde90b1cfefab52",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 28,
+  "question": "Which pair of princes is central to Arcadia?",
+  "options": [
+    "Pyrocles and Musidorus",
+    "Orlando and Rinaldo",
+    "Arthur and Guyon",
+    "Palamon and Arcite"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pyrocles and Musidorus are the two princes whose adventures and loves structure the romance.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T16:58:18.626Z"
+}

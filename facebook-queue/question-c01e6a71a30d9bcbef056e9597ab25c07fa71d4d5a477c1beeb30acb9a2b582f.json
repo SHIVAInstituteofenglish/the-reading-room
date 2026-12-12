@@ -1,0 +1,17 @@
+{
+  "id": "c01e6a71a30d9bcbef056e9597ab25c07fa71d4d5a477c1beeb30acb9a2b582f",
+  "file": "ugc-net-english-june-2005-paper-ii.html",
+  "number": 8,
+  "question": "Which Jane Austen novel was published posthumously?",
+  "options": [
+    "Sense and Sensibility",
+    "Mansfield Park",
+    "Emma",
+    "Northanger Abbey"
+  ],
+  "answerIndex": 3,
+  "explanation": "Northanger Abbey was published posthumously in 1817, together with Persuasion. Austen had completed it much earlier, initially under the title Susan.",
+  "topic": "Jane Austen",
+  "kind": "question",
+  "scheduledAt": "2027-04-08T15:28:18.626Z"
+}

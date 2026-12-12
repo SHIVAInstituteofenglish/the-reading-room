@@ -1,0 +1,17 @@
+{
+  "id": "58f9e89459cbf0eddaed2673c17ad4e0a5de82923b1e9c509183cab3db70b3a8",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 41,
+  "question": "Coleridge's friendship with William Wordsworth became strained in part after:",
+  "options": [
+    "Personal and literary disagreements, including tensions around Wordsworth's revisions and poetic theories",
+    "Wordsworth moved to America",
+    "Coleridge published The Prelude under his own name",
+    "They jointly wrote Paradise Lost"
+  ],
+  "answerIndex": 0,
+  "explanation": "Their friendship experienced serious strains in the early nineteenth century, involving personal circumstances, differing literary judgments and disagreements about poetry.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T20:28:18.626Z"
+}

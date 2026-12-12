@@ -1,0 +1,17 @@
+{
+  "id": "5a5a10a8660fd90553d987b76ea653e21081ae4ebf716c56fea0c2fa3777375e",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 30,
+  "question": "The first edition of Lyrical Ballads (1798) was jointly associated with:",
+  "options": [
+    "Wordsworth and Coleridge",
+    "Blake and Burns",
+    "Byron and Shelley",
+    "Keats and Hunt"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 1798 collection by Wordsworth and Coleridge is conventionally treated as a landmark in English Romanticism.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T10:28:18.626Z"
+}

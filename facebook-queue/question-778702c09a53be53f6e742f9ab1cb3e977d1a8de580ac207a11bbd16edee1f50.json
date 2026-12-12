@@ -1,0 +1,17 @@
+{
+  "id": "778702c09a53be53f6e742f9ab1cb3e977d1a8de580ac207a11bbd16edee1f50",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 9,
+  "question": "Arun Kolatkar’s Jejuri takes its title and material from",
+  "options": [
+    "A pilgrimage town and temple complex in Maharashtra",
+    "A Sufi court in Delhi",
+    "A colonial hill station",
+    "A Buddhist monastery in Sri Lanka"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jejuri is a sequence rooted in the pilgrimage town in Maharashtra; its poems observe ritual, landscape, faith and scepticism with modernist irony.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T00:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8016130bba7d30911baf1fcac50982943ac227a59fc7298c161d43465a1c7e21",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 43,
+  "question": "COMPARATIVE PASSAGE 9: The Borrowed Epic\nA hero sails beneath our stars,\nbut carries maps from older seas.\nThe singer changes where he lands\nand gives the conquered names their keys.\n\nWhich term describes a text's meaningful relation to earlier texts and genres?",
+  "options": [
+    "Catharsis",
+    "Intertextuality",
+    "Anagnorisis",
+    "Synaesthesia"
+  ],
+  "answerIndex": 1,
+  "explanation": "Intertextuality names the network through which texts echo, revise or transform earlier works and conventions. The poem stages an inherited epic being rewritten. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Borrowed Epic · Theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T14:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0e9a32ef256bac6e47b7d1e3009636c17ba3732684f94bb99fa0ee0c5789ce6d",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 22,
+  "question": "The purple-and-green garment in ‘Indian Weavers’ is woven at:",
+  "options": [
+    "Break of day",
+    "Fall of night",
+    "Evening twilight",
+    "Midnight"
+  ],
+  "answerIndex": 1,
+  "explanation": "The marriage veil is woven in the evening, symbolising the bride’s transition.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T11:58:18.626Z"
+}

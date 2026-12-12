@@ -1,0 +1,17 @@
+{
+  "id": "19fce2c499e3a5f808e562e52baf6a8af062374d9b76e425a418a613e9de8084",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 27,
+  "question": "The Mower poems often contrast",
+  "options": [
+    "urban commerce and sea travel",
+    "classical epic and Christian tragedy",
+    "natural pastoral life with cultivated or artificial forms of desire",
+    "theatre and print culture"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Mower sequence uses pastoral conventions to explore nature, desire, artifice and frustrated love.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T23:28:18.626Z"
+}

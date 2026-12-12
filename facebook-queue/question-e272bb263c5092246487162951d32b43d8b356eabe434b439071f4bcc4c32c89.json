@@ -1,0 +1,17 @@
+{
+  "id": "e272bb263c5092246487162951d32b43d8b356eabe434b439071f4bcc4c32c89",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 30,
+  "question": "Lyric poetry is conventionally centred on",
+  "options": [
+    "multiple plotlines and omniscient narration",
+    "a concentrated utterance of feeling, thought or perception",
+    "mandatory ballad metre",
+    "historical narration only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lyric is a broad mode of concentrated utterance; it need not be autobiographical or fixed in length.",
+  "topic": "L",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T20:58:18.626Z"
+}

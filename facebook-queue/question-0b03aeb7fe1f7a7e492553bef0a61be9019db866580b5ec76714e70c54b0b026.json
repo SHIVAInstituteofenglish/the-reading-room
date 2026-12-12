@@ -1,0 +1,17 @@
+{
+  "id": "0b03aeb7fe1f7a7e492553bef0a61be9019db866580b5ec76714e70c54b0b026",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 16,
+  "question": "Which poem contains “The old order changeth, yielding place to new”?",
+  "options": [
+    "Hopkins’s “God’s Grandeur”",
+    "Tennyson’s “The Passing of Arthur”",
+    "Browning’s “Andrea del Sarto”",
+    "Arnold’s “Dover Beach”"
+  ],
+  "answerIndex": 1,
+  "explanation": "The line occurs in Tennyson’s “The Passing of Arthur,” part of Idylls of the King. This is a recurring UGC NET assessment skill: candidates should identify the precise concept, distinguish it from neighbouring terms and support interpretation with relevant textual or historical evidence.",
+  "topic": "Victorian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T06:28:18.626Z"
+}

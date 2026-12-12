@@ -1,0 +1,17 @@
+{
+  "id": "4ea1a4a27f8c8358b63efd116dcb2f1dfa7cb240a98ac2caeed9697bf4be14d8",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 20,
+  "question": "The Alvars of Tamil literary history were",
+  "options": [
+    "Shaiva architects",
+    "Persian historians",
+    "Buddhist dramatists",
+    "Vaishnava poet-saints"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Alvars were Tamil Vaishnava poet-saints whose hymns were later gathered in the Nalayira Divya Prabandham.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T06:28:18.626Z"
+}

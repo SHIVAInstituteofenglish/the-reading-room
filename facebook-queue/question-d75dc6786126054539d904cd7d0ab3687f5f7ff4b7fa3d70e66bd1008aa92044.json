@@ -1,0 +1,17 @@
+{
+  "id": "d75dc6786126054539d904cd7d0ab3687f5f7ff4b7fa3d70e66bd1008aa92044",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 40,
+  "question": "‘A Hot Noon in Malabar’ evokes chiefly:",
+  "options": [
+    "Industrial growth of Bombay",
+    "A winter journey in Europe",
+    "A courtroom trial",
+    "The sensory intensity of place and remembered life in Malabar"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem draws on heat, sounds and atmosphere to evoke place and memory.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T22:28:18.626Z"
+}

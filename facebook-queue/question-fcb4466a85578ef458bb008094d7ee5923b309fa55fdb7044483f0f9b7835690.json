@@ -1,0 +1,17 @@
+{
+  "id": "fcb4466a85578ef458bb008094d7ee5923b309fa55fdb7044483f0f9b7835690",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 38,
+  "question": "‘The Sunshine Cat’ is often read in relation to:",
+  "options": [
+    "Warrior’s triumph",
+    "Emotional neglect and destructive marital experience",
+    "Harvest celebration",
+    "Discovery of a planet"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its imagery exposes emotional cruelty, neglect and a woman’s vulnerability.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T21:28:18.626Z"
+}

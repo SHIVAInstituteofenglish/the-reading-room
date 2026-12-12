@@ -1,0 +1,17 @@
+{
+  "id": "2e43175e30dc9d0051c9cc60fdadec02e7c9769ab95d618ca958b28d4f07d81c",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 22,
+  "question": "Defamiliarisation aims to",
+  "options": [
+    "Make all literary language transparent",
+    "Make familiar objects strange and renew perception",
+    "Reduce literature to biography",
+    "Remove form from art"
+  ],
+  "answerIndex": 1,
+  "explanation": "Shklovsky’s ostranenie slows perception and renews attention by making familiar objects strange.",
+  "topic": "Russian Formalism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T12:28:18.626Z"
+}

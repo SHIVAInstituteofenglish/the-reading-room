@@ -1,0 +1,17 @@
+{
+  "id": "7366c644b34c44d2afa2ac12d81b63e3738a415fb168cbeead51dfc85e6c76dc",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 3,
+  "question": "POEM 1: The Kitchen Window\nBefore the bell, she measures dawn\nin cups of tea and school-bus time.\nHer name is stitched inside each shirt;\nthe timetable leaves no line for hers.\nAt dusk she opens one small book\nbeside the sink, and reads aloud.\n\nThe timetable 'leaves no line for hers' uses the language of administration to suggest:",
+  "options": [
+    "Her life is fully documented",
+    "Her work is officially rewarded",
+    "She has no personal identity",
+    "Institutional schedules erase her own needs and time"
+  ],
+  "answerIndex": 3,
+  "explanation": "The timetable becomes a metaphor for social organisation. It records school and household routines but omits the person coordinating them, showing how institutions can make care labour structurally invisible. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "The Kitchen Window · Metaphor",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T05:28:18.626Z"
+}

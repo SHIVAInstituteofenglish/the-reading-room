@@ -1,0 +1,17 @@
+{
+  "id": "f8502f8667d50646c84c061e28c01197e59ea3367514b16c07d5342e23d80f7f",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 44,
+  "question": "Auden’s later poetry increasingly engages with",
+  "options": [
+    "Christian theology and religious questions",
+    "The rejection of all ethical inquiry",
+    "Purely nationalist propaganda",
+    "A return to Augustan satire alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "After his move to the United States, Christian belief and theological questions became more prominent in his poetry.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T05:28:18.626Z"
+}

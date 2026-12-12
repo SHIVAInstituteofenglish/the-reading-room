@@ -1,0 +1,17 @@
+{
+  "id": "dceb73f1eab91dc1e26e49c0fd035ebd8070a64e38d69ecf853dbc7c3cba8c0e",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 20,
+  "question": "Who wrote To His Coy Mistress?",
+  "options": [
+    "John Donne",
+    "Andrew Marvell",
+    "Robert Herrick",
+    "Richard Lovelace"
+  ],
+  "answerIndex": 1,
+  "explanation": "Marvell’s lyric uses carpe diem argument, hyperbole and a persuasive movement from delay to present urgency.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T15:28:18.626Z"
+}

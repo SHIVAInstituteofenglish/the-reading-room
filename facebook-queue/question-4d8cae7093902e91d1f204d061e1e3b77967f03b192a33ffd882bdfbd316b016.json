@@ -1,0 +1,17 @@
+{
+  "id": "4d8cae7093902e91d1f204d061e1e3b77967f03b192a33ffd882bdfbd316b016",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 48,
+  "question": "Spenser's prose dialogue on Ireland is titled:",
+  "options": [
+    "A View of the Present State of Ireland",
+    "The Defence of Poesy",
+    "The Advancement of Learning",
+    "The Arte of English Poesie"
+  ],
+  "answerIndex": 0,
+  "explanation": "A View of the Present State of Ireland is Spenser's prose dialogue, published posthumously in 1633.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T13:28:18.626Z"
+}

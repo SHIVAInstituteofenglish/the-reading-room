@@ -1,0 +1,17 @@
+{
+  "id": "195e56b44d1f355a54a16141d6a44aad38c160f60c495af63d71966b75154f96",
+  "file": "chronology-400-world-literature.html",
+  "number": 5,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: The Divine Comedy; Don Quixote; Faust, Part One; War and Peace",
+  "options": [
+    "The Divine Comedy (1320) → Don Quixote (1605) → Faust, Part One (1808) → War and Peace (1869)",
+    "War and Peace (1869) → Faust, Part One (1808) → Don Quixote (1605) → The Divine Comedy (1320)",
+    "Don Quixote (1605) → The Divine Comedy (1320) → Faust, Part One (1808) → War and Peace (1869)",
+    "The Divine Comedy (1320) → Faust, Part One (1808) → Don Quixote (1605) → War and Peace (1869)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is The Divine Comedy (1320) → Don Quixote (1605) → Faust, Part One (1808) → War and Peace (1869). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T14:58:18.626Z"
+}

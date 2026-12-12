@@ -1,0 +1,17 @@
+{
+  "id": "d7c10806ac8653da65ed85d0ddc117d29969c3026fd32e91c1bc3f83693bf000",
+  "file": "chronology-400-world-literature.html",
+  "number": 42,
+  "question": "In which year was One Hundred Years of Solitude first published (or conventionally dated)?",
+  "options": [
+    "1967",
+    "1977",
+    "1957",
+    "1992"
+  ],
+  "answerIndex": 0,
+  "explanation": "One Hundred Years of Solitude is conventionally dated to 1967. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6f5c80211b5df4d12bf685b8aa38a4dc70f4abc24f3eb2ee3aecce6f48b87c09",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 40,
+  "question": "Biathanatos is best described as",
+  "options": [
+    "A defence of murder",
+    "A complex treatise on self-homicide, published posthumously",
+    "Love lyrics",
+    "A 1621 sermon"
+  ],
+  "answerIndex": 1,
+  "explanation": "Written around 1608 and published in 1647, it is a complex theological argument.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T18:28:18.626Z"
+}

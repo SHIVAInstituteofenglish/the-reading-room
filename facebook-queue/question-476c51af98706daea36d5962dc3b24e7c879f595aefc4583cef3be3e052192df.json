@@ -1,0 +1,17 @@
+{
+  "id": "476c51af98706daea36d5962dc3b24e7c879f595aefc4583cef3be3e052192df",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 28,
+  "question": "Which metre is most commonly associated with Shakespeare's sonnets?",
+  "options": [
+    "Iambic pentameter",
+    "Trochaic tetrameter",
+    "Dactylic hexameter",
+    "Anapaestic trimeter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shakespeare's sonnets are predominantly written in iambic pentameter, with expressive variations.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T00:28:18.626Z"
+}

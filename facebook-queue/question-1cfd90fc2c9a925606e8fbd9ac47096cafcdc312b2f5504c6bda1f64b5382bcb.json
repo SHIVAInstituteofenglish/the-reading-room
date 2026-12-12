@@ -1,0 +1,17 @@
+{
+  "id": "1cfd90fc2c9a925606e8fbd9ac47096cafcdc312b2f5504c6bda1f64b5382bcb",
+  "file": "ugc-net-english-december-2005-paper-ii.html",
+  "number": 42,
+  "question": "The statement 'John is six feet tall and weighs 240 lb' is an assertion of:",
+  "options": [
+    "A fact",
+    "A judgement",
+    "An opinion",
+    "An inference"
+  ],
+  "answerIndex": 0,
+  "explanation": "The statement presents measurable, verifiable physical information. It is framed as a factual assertion, not a value judgement or inference.",
+  "topic": "Assertion and evidence",
+  "kind": "question",
+  "scheduledAt": "2027-04-03T16:58:18.626Z"
+}

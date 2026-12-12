@@ -1,0 +1,17 @@
+{
+  "id": "1dd83d4e404539fe4e412942c4474ecb2b9187354383f2e4b9d025f21b16e3ca",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 18,
+  "question": "[The Blue Cup]\nMy mother kept the cracked blue cup\nBeside the window facing east.\nIt held no water after the fall,\nYet every dawn it caught the light.\n\nWhat tension most clearly organises the poem's movement?",
+  "options": [
+    "The clock cannot display time, yet workers remain governed by the factory's temporal system.",
+    "The cup is damaged and practically useless, yet it retains an unexpected capacity to illuminate.",
+    "The harbour can measure visible lights but cannot recover the identities of those lost at sea.",
+    "The loudspeaker's impersonal announcement simplifies a departure burdened by memory and identity."
+  ],
+  "answerIndex": 1,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The cup is damaged and practically useless, yet it retains an unexpected capacity to illuminate. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The Blue Cup. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The Blue Cup · tension",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T00:58:18.626Z"
+}

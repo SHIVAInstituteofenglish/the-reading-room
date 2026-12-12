@@ -1,0 +1,15 @@
+{
+  "id": "41dedd165b91d020adb112228b62d52630a5dfce8de4475a65c571057a4e832c",
+  "file": "tests/drama-theatre.html",
+  "number": 27,
+  "question": "A play exploring a social or ethical issue?",
+  "options": [
+    "Problem play",
+    "Exposition"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T04:58:18.626Z"
+}

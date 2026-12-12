@@ -1,0 +1,17 @@
+{
+  "id": "c51809e2efec5e8c1846b87a3295a20eb7a2ae3bce204a144a3adec5205f685c",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 22,
+  "question": "A 20 percent rise followed by a 20 percent fall gives a net",
+  "options": [
+    "0 percent",
+    "4 percent decrease",
+    "4 percent increase",
+    "8 percent decrease"
+  ],
+  "answerIndex": 1,
+  "explanation": "100 becomes 120, then 96: a 4 percent fall.",
+  "topic": "Mathematical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T03:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d64cdc495a1c5ea73b67df5b55e80d04c917086f203cbc720ab1c0beb2469a03",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 25,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Gulliver's Travels; Frankenstein; Wuthering Heights; Ulysses",
+  "options": [
+    "Gulliver's Travels (1726) → Frankenstein (1818) → Wuthering Heights (1847) → Ulysses (1922)",
+    "Ulysses (1922) → Wuthering Heights (1847) → Frankenstein (1818) → Gulliver's Travels (1726)",
+    "Frankenstein (1818) → Gulliver's Travels (1726) → Wuthering Heights (1847) → Ulysses (1922)",
+    "Gulliver's Travels (1726) → Wuthering Heights (1847) → Frankenstein (1818) → Ulysses (1922)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Gulliver's Travels (1726) → Frankenstein (1818) → Wuthering Heights (1847) → Ulysses (1922). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T12:28:18.626Z"
+}

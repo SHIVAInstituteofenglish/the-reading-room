@@ -1,0 +1,17 @@
+{
+  "id": "307327cdbb7a777d86fc82e5acaf4a4ae7c09871c2a50d6b1a07a5b689634c41",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 29,
+  "question": "‘The Wild Swans at Coole’ explores:",
+  "options": [
+    "Time, ageing, change and apparent permanence",
+    "The Abbey Theatre",
+    "The Easter Rising",
+    "The gyres"
+  ],
+  "answerIndex": 0,
+  "explanation": "The swans’ vitality contrasts with the speaker’s ageing and awareness of change.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8f827c1a0b792f85821a58b4b50626fee0af9558e6c795fa153668805266a087",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 10,
+  "question": "A pastoral garden is juxtaposed with toxic industrial discharge. How should the contrast be read?",
+  "options": [
+    "The feature should be treated as an isolated ornament.",
+    "A precise reading connects the textual feature to a plausible effect in context.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage."
+  ],
+  "answerIndex": 1,
+  "explanation": "Juxtaposition invites an ethical inference about beauty, industry and environmental harm.",
+  "topic": "Juxtaposition",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T02:28:18.626Z"
+}

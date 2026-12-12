@@ -1,0 +1,17 @@
+{
+  "id": "b14fdfd282aee33b0669642aab32143a70d538aefa17968081a2aee995a879d5",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 41,
+  "question": "The Little Black Boy is included in:",
+  "options": [
+    "Songs of Innocence",
+    "Songs of Experience only",
+    "The Marriage of Heaven and Hell",
+    "Jerusalem"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Little Black Boy appears in Songs of Innocence and raises complex questions about race, religion, suffering and the afterlife.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T04:58:18.626Z"
+}

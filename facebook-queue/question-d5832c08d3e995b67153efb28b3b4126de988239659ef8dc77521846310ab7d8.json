@@ -1,0 +1,17 @@
+{
+  "id": "d5832c08d3e995b67153efb28b3b4126de988239659ef8dc77521846310ab7d8",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 41,
+  "question": "Which title is NOT a poetry collection by Daruwalla?",
+  "options": [
+    "Sword and Abyss",
+    "Winter Poems",
+    "Night River",
+    "Landscapes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sword and Abyss is a short-story collection; the other titles are poetry collections.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T23:58:18.626Z"
+}

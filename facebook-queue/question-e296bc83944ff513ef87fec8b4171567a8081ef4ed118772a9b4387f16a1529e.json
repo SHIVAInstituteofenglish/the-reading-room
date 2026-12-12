@@ -1,0 +1,17 @@
+{
+  "id": "e296bc83944ff513ef87fec8b4171567a8081ef4ed118772a9b4387f16a1529e",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 38,
+  "question": "Who wrote Ode on a Grecian Urn?",
+  "options": [
+    "Percy Bysshe Shelley",
+    "William Wordsworth",
+    "John Keats",
+    "William Shakespeare"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ode on a Grecian Urn is a major poem by John Keats. This is a recurring UGC NET assessment skill: candidates should identify the precise concept, distinguish it from neighbouring terms and support interpretation with relevant textual or historical evidence.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T15:28:18.626Z"
+}

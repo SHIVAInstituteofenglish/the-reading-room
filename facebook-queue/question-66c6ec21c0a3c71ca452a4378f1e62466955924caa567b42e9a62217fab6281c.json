@@ -1,0 +1,17 @@
+{
+  "id": "66c6ec21c0a3c71ca452a4378f1e62466955924caa567b42e9a62217fab6281c",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 14,
+  "question": "Lal Ded’s Kashmiri mystical verses are known as",
+  "options": [
+    "Vachanas",
+    "Vakhs",
+    "Dohas",
+    "Padavali"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lal Ded’s vakhs are foundational Kashmiri expressions of mystical and philosophical insight.",
+  "topic": "Regional voices",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T00:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ea5b2f6b41704f2f3d87367f1178c0016ad8948b9ce995c0e6b59a36d5bb2e1c",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 7,
+  "question": "The Shakespearean sonnet generally concludes with:",
+  "options": [
+    "A sestet",
+    "A refrain",
+    "A heroic couplet",
+    "An envoy"
+  ],
+  "answerIndex": 2,
+  "explanation": "The English/Shakespearean sonnet typically has three quatrains followed by a closing couplet.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T06:58:18.626Z"
+}

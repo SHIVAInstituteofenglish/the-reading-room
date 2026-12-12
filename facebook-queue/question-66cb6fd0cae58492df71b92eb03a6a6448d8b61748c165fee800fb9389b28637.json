@@ -1,0 +1,17 @@
+{
+  "id": "66cb6fd0cae58492df71b92eb03a6a6448d8b61748c165fee800fb9389b28637",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 16,
+  "question": "Wordsworth’s Preface to Lyrical Ballads advocates",
+  "options": [
+    "poetic diction modelled exclusively on courtly rhetoric",
+    "the rejection of ordinary rural subjects",
+    "the primacy of inherited classical rules",
+    "ordinary language and humble life as subjects of poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Wordsworth argues for language close to that of ordinary people and for humble, rustic life as poetic material.",
+  "topic": "Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T11:58:18.626Z"
+}

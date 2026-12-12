@@ -1,0 +1,17 @@
+{
+  "id": "a7d18d0de23d4fdb469d7df4bec4dba4bd267a08ded0eddb8f3bb58fae9941e0",
+  "file": "chronology-400-british-literature.html",
+  "number": 24,
+  "question": "Match each author with the correct work: A. John Milton; B. Daniel Defoe; C. Jane Austen; D. Charles Dickens",
+  "options": [
+    "John Milton — Paradise Lost; Daniel Defoe — Robinson Crusoe; Jane Austen — Pride and Prejudice; Charles Dickens — Oliver Twist",
+    "Daniel Defoe — Paradise Lost; John Milton — Robinson Crusoe; Jane Austen — Pride and Prejudice; Charles Dickens — Oliver Twist",
+    "John Milton — Pride and Prejudice; Daniel Defoe — Paradise Lost; Jane Austen — Robinson Crusoe; Charles Dickens — Oliver Twist",
+    "Charles Dickens — Oliver Twist; Jane Austen — Pride and Prejudice; Daniel Defoe — Robinson Crusoe; John Milton — Paradise Lost"
+  ],
+  "answerIndex": 0,
+  "explanation": "Correct matches: John Milton — Paradise Lost; Daniel Defoe — Robinson Crusoe; Jane Austen — Pride and Prejudice; Charles Dickens — Oliver Twist.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T08:28:18.626Z"
+}

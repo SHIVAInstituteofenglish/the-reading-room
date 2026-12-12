@@ -1,0 +1,17 @@
+{
+  "id": "306aaf136c4d681cad3c9212e44a22da31b0ce7dbe6232e6a9112d1c2e451741",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 24,
+  "question": "UNSEEN POEM 5: Night Orchard\nThe moon sifts silver through the leaves;\nAn owl rearranges the dark.\nBelow, the sleeping orchard breathes\nA sweetness no hand can mark.\n\nThe sensory world is best described as:",
+  "options": [
+    "Exclusively visual",
+    "Industrial and mechanical",
+    "Purely auditory",
+    "Multisensory and elusive"
+  ],
+  "answerIndex": 3,
+  "explanation": "Moonlight, leaves, owl and sweetness activate several senses. The final phrase makes the experience felt rather than measurable. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Night Orchard · Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T03:28:18.626Z"
+}

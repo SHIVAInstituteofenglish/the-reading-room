@@ -1,0 +1,17 @@
+{
+  "id": "ca77b617f5c7409ef4d7b1ece64a5b7d41bc1c1ef5cf9ce0954d59ccd7711dd7",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 31,
+  "question": "Men and Women, a major collection by Browning, appeared in:",
+  "options": [
+    "1855",
+    "1842",
+    "1864",
+    "1868"
+  ],
+  "answerIndex": 0,
+  "explanation": "Men and Women (1855) includes many of Browning’s celebrated dramatic monologues.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T14:28:18.626Z"
+}

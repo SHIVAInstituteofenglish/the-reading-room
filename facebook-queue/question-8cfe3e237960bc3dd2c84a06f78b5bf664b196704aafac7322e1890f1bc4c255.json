@@ -1,0 +1,17 @@
+{
+  "id": "8cfe3e237960bc3dd2c84a06f78b5bf664b196704aafac7322e1890f1bc4c255",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 23,
+  "question": "In Prometheus Unbound, the tyrannical power opposed by Prometheus is:",
+  "options": [
+    "Jupiter",
+    "Apollo",
+    "Mercury",
+    "Orcus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jupiter represents oppressive authority and domination; his overthrow enables a transformed order.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T19:58:18.626Z"
+}

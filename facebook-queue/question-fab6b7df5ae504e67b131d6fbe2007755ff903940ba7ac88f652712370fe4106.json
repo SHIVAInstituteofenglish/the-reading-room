@@ -1,0 +1,17 @@
+{
+  "id": "fab6b7df5ae504e67b131d6fbe2007755ff903940ba7ac88f652712370fe4106",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 5,
+  "question": "After graduating, Arnold became professionally associated with:",
+  "options": [
+    "School inspection and educational administration",
+    "The diplomatic service in India",
+    "The Anglican ministry",
+    "The legal profession"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold served as an inspector of schools for much of his career, bringing educational questions into his prose criticism.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T08:58:18.626Z"
+}

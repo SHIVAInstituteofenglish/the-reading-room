@@ -1,0 +1,17 @@
+{
+  "id": "3dacd07afd71f6dd84a63556d28382863deb9e177541f17777cac48e2a691cad",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 23,
+  "question": "A pun depends on",
+  "options": [
+    "A long narrative comparison",
+    "A part standing for the whole",
+    "The multiple meanings or similar sounds of words",
+    "A repeated clause at the end"
+  ],
+  "answerIndex": 2,
+  "explanation": "A pun exploits ambiguity, multiple meanings or sound similarity.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T01:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e3a8a2a25dec6b8bb22ee113fa7781eea907a4ab1cef91e44fee785aa1aa5c28",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 17,
+  "question": "Andal’s major Tamil devotional works include",
+  "options": [
+    "Tiruppavai and Nachiyar Tirumoli",
+    "Gitanjali and The Gardener",
+    "The Golden Threshold and The Bird of Time",
+    "Kavitavali and Vinay Patrika"
+  ],
+  "answerIndex": 0,
+  "explanation": "Andal’s two works are central to Tamil Vaishnava bhakti literature.",
+  "topic": "Regional voices",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T02:28:18.626Z"
+}

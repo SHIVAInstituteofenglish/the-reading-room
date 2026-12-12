@@ -1,0 +1,17 @@
+{
+  "id": "4e4fe8edf5de5d83bd7e39ce5f3d987d0e43fdac04a6d4b070c3635f99f28047",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 27,
+  "question": "The river in ‘A River’ is the:",
+  "options": [
+    "Ganges",
+    "Kaveri",
+    "Vaigai",
+    "Narmada"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem identifies the river as the Vaigai flowing through Madurai, a city of temples and poets.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T18:28:18.626Z"
+}

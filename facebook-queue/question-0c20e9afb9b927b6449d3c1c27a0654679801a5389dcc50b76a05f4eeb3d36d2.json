@@ -1,0 +1,17 @@
+{
+  "id": "0c20e9afb9b927b6449d3c1c27a0654679801a5389dcc50b76a05f4eeb3d36d2",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 20,
+  "question": "Anagnorisis refers to",
+  "options": [
+    "A shift from comedy to satire",
+    "Division into five acts",
+    "Imitation of metre",
+    "A movement from ignorance to knowledge"
+  ],
+  "answerIndex": 3,
+  "explanation": "Anagnorisis is recognition or discovery, often paired with peripeteia in complex tragedy.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T04:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a1c02a2de125d6f45be540faf130fdf5167d519430b4c8233246beca412a4677",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 33,
+  "question": "What stance does the speaker take in ‘No, Thank You, John’?",
+  "options": [
+    "She firmly rejects a suitor",
+    "A mock-epic",
+    "A pastoral elegy",
+    "A heroic couplet sequence"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem gives a woman an assertive voice in refusing unwanted courtship.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T04:28:18.626Z"
+}

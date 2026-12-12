@@ -1,0 +1,17 @@
+{
+  "id": "ff4313a4bc4b804f08b24553ac1eaf22011211eb00336d0be87262271ea2b331",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 14,
+  "question": "Primary and secondary imagination",
+  "options": [
+    "The Prelude",
+    "Biographia Literaria",
+    "A Defence of Poetry",
+    "The Study of Poetry"
+  ],
+  "answerIndex": 1,
+  "explanation": "In Biographia Literaria (1817), Coleridge distinguishes primary and secondary imagination from fancy.",
+  "topic": "Victorian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T19:28:18.626Z"
+}

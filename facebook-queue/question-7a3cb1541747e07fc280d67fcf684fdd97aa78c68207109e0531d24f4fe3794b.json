@@ -1,0 +1,17 @@
+{
+  "id": "7a3cb1541747e07fc280d67fcf684fdd97aa78c68207109e0531d24f4fe3794b",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 2,
+  "question": "Which Toru Dutt collection includes 'Sita' and 'Our Casuarina Tree'?",
+  "options": [
+    "Ancient Ballads and Legends of Hindustan",
+    "A Sheaf Gleaned in French Fields",
+    "The Golden Threshold",
+    "The Bird of Time"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ancient Ballads and Legends of Hindustan is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T04:58:18.626Z"
+}

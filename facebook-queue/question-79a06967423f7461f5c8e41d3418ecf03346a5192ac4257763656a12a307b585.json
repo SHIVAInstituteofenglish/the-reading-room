@@ -1,0 +1,17 @@
+{
+  "id": "79a06967423f7461f5c8e41d3418ecf03346a5192ac4257763656a12a307b585",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 41,
+  "question": "The quotation “Because I could not stop for Death” is from which poem?",
+  "options": [
+    "Because I could not stop for Death",
+    "I heard a Fly buzz",
+    "I felt a Funeral",
+    "There’s a certain Slant of light"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dickinson personifies Death as a courteous carriage companion.",
+  "topic": "Emily Dickinson",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T23:28:18.626Z"
+}

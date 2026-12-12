@@ -1,0 +1,17 @@
+{
+  "id": "99aa89ae8b69f0b658b39da58c621d3aa8478ff180e177c10459607cde79d01c",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 29,
+  "question": "The Summoner is described with?",
+  "options": [
+    "A fiery-red face",
+    "A pale scholarly face",
+    "A scarred forehead",
+    "A silver beard"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Summoner is described with a fiery-red face.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T05:58:18.626Z"
+}

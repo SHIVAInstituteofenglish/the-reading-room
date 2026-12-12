@@ -1,0 +1,17 @@
+{
+  "id": "6abecf234ada00e342c730c4c38f1b36f078cb2255b43ea3c81b8537f90ce599",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 50,
+  "question": "A volta is",
+  "options": [
+    "an opening quotation",
+    "a turn in argument or emotional direction",
+    "a repeated end-word",
+    "a pause in every line"
+  ],
+  "answerIndex": 1,
+  "explanation": "The volta marks a conceptual or rhetorical shift, often visible in sonnets.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T11:28:18.626Z"
+}

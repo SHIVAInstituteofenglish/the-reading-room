@@ -1,0 +1,17 @@
+{
+  "id": "e0eae640341a271990a97b7d3eb85fcba1ed237602e8949b6b5442e6b26229dc",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 36,
+  "question": "Which pair of words is synonymous? Word set: impugn, challenge, vindicate, corroborate.",
+  "options": [
+    "vindicate — corroborate",
+    "impugn — vindicate",
+    "challenge — corroborate",
+    "impugn — challenge"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both can mean to call into question or attack credibility.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T04:28:18.626Z"
+}

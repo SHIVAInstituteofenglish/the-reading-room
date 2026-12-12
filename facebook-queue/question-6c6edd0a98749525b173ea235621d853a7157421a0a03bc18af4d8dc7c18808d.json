@@ -1,0 +1,17 @@
+{
+  "id": "6c6edd0a98749525b173ea235621d853a7157421a0a03bc18af4d8dc7c18808d",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 50,
+  "question": "Which pair correctly matches a collection with its associated distinction?",
+  "options": [
+    "Apparition in April — Sahitya Akademi Award, 1984",
+    "Under Orion — Padma Shri, 2014",
+    "Night River — Uttar Pradesh State Award, 1972",
+    "Landscapes — Commonwealth Poetry Prize for Asia, 1987"
+  ],
+  "answerIndex": 3,
+  "explanation": "Landscapes is associated with the Commonwealth Poetry Prize for Asia in 1987.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T04:28:18.626Z"
+}

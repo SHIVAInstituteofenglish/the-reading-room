@@ -1,0 +1,17 @@
+{
+  "id": "1a211792760a81c34dfd466a693c1f0f33b3de19cd88a09c9324b96a1af43f33",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 16,
+  "question": "An objective correlative is",
+  "options": [
+    "The poet’s private intention",
+    "A reader’s free association alone",
+    "A poem’s metre",
+    "A set of objects, situation or events that evokes a particular emotion"
+  ],
+  "answerIndex": 3,
+  "explanation": "Eliot’s phrase names an external equivalent through which an emotion is artistically embodied and made communicable.",
+  "topic": "Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T09:28:18.626Z"
+}

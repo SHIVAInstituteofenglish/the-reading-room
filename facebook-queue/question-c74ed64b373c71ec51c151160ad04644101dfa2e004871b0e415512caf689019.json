@@ -1,0 +1,17 @@
+{
+  "id": "c74ed64b373c71ec51c151160ad04644101dfa2e004871b0e415512caf689019",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 13,
+  "question": "What distinction did Moraes achieve through the Hawthornden Prize?",
+  "options": [
+    "He was its youngest and first non-British recipient",
+    "He was the first woman recipient",
+    "He was the first Nobel laureate to receive it",
+    "He received it for a novel"
+  ],
+  "answerIndex": 0,
+  "explanation": "At nineteen, Moraes became the youngest and first non-British recipient of the Hawthornden Prize.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T20:28:18.626Z"
+}

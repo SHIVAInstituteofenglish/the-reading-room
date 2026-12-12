@@ -1,0 +1,17 @@
+{
+  "id": "6a29bff9da923d24f5b6a995a49dbb3f6b3effeed63ccc7a217d92166ac42193",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 40,
+  "question": "The matla in a traditional ghazal is",
+  "options": [
+    "The final couplet with the pen name",
+    "A prose commentary",
+    "The metre alone",
+    "The opening couplet establishing rhyme and refrain in both lines"
+  ],
+  "answerIndex": 3,
+  "explanation": "The matla opens the ghazal and establishes qafia and radif in both lines.",
+  "topic": "World forms",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T14:28:18.626Z"
+}

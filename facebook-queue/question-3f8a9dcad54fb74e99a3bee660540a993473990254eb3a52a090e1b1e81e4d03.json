@@ -1,0 +1,17 @@
+{
+  "id": "3f8a9dcad54fb74e99a3bee660540a993473990254eb3a52a090e1b1e81e4d03",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 30,
+  "question": "Name the four speakers in Of Dramatic Poesy.",
+  "options": [
+    "Crites, Eugenius, Lisideius, Neander",
+    "Absalom, Achitophel, David, Zimri",
+    "Hobbes, Locke, Milton, Marvell",
+    "Rochester, Buckingham, Shaftesbury, Monmouth"
+  ],
+  "answerIndex": 0,
+  "explanation": "The four speakers are Crites, Eugenius, Lisideius and Neander.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T14:28:18.626Z"
+}

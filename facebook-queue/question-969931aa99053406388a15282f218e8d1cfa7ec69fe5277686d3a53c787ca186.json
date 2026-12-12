@@ -1,0 +1,17 @@
+{
+  "id": "969931aa99053406388a15282f218e8d1cfa7ec69fe5277686d3a53c787ca186",
+  "file": "research-aptitude.html",
+  "number": 25,
+  "question": "Sampling from defined subgroups is",
+  "options": [
+    "Cluster",
+    "Stratified",
+    "Snowball",
+    "Volunteer"
+  ],
+  "answerIndex": 1,
+  "explanation": "Stratification draws samples from specified strata.",
+  "topic": "Sampling",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T00:58:18.626Z"
+}

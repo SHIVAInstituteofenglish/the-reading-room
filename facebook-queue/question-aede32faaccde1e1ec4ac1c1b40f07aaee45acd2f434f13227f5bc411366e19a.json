@@ -1,0 +1,17 @@
+{
+  "id": "aede32faaccde1e1ec4ac1c1b40f07aaee45acd2f434f13227f5bc411366e19a",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 42,
+  "question": "Which poem title appears in Moraes's later writing and evokes the condition of absence?",
+  "options": [
+    "A Beginning",
+    "John Nobody",
+    "The Brass Serpent",
+    "Absences"
+  ],
+  "answerIndex": 3,
+  "explanation": "Absences is the title of his 1983 poetry volume and a poem associated with silence, loss and absence.",
+  "topic": "Poem study",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T10:28:18.626Z"
+}

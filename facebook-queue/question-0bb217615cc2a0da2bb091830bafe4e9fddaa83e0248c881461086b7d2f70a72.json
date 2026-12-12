@@ -1,0 +1,17 @@
+{
+  "id": "0bb217615cc2a0da2bb091830bafe4e9fddaa83e0248c881461086b7d2f70a72",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 48,
+  "question": "Which statement about her literary and political careers is most accurate?",
+  "options": [
+    "Her poetry was unrelated to public life",
+    "She stopped writing before 1905",
+    "She wrote only after independence",
+    "Political work increasingly limited the time she devoted to publishing new poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "After her collections of 1905, 1912 and 1917, political work increasingly occupied her time.",
+  "topic": "Literary history",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T00:58:18.626Z"
+}

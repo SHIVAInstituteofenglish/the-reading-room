@@ -1,0 +1,17 @@
+{
+  "id": "5910b88d27bec159511638ec52faef4e156684c604c8d103678f77bac4225b63",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 43,
+  "question": "Which statement best distinguishes Daruwalla's poetry from a narrowly confessional mode?",
+  "options": [
+    "It avoids social and political realities",
+    "It is written entirely as personal diary entries",
+    "It frequently turns outward to public events, landscapes and observed lives",
+    "It confines itself to private romantic feeling"
+  ],
+  "answerIndex": 2,
+  "explanation": "His poetry often looks outward to social history, landscapes and sharply observed individuals.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T00:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8d70ff4fc32da4a0d754f5cc4a7a7c8fd60144771a35f0a3ef39dff921b95e4b",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 35,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Wuthering Heights; Ulysses; Waiting for Godot; Disgrace",
+  "options": [
+    "Wuthering Heights (1847) → Ulysses (1922) → Waiting for Godot (1953) → Disgrace (1999)",
+    "Disgrace (1999) → Waiting for Godot (1953) → Ulysses (1922) → Wuthering Heights (1847)",
+    "Ulysses (1922) → Wuthering Heights (1847) → Waiting for Godot (1953) → Disgrace (1999)",
+    "Wuthering Heights (1847) → Waiting for Godot (1953) → Ulysses (1922) → Disgrace (1999)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Wuthering Heights (1847) → Ulysses (1922) → Waiting for Godot (1953) → Disgrace (1999). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T17:28:18.626Z"
+}

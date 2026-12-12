@@ -1,0 +1,17 @@
+{
+  "id": "565c5c688a93b344b5ee2bc99cc2485d2e56283a9cea0f20fc4950f99597d48c",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 12,
+  "question": "Wordsworth describes the poet as which of the following?",
+  "options": [
+    "A legislator above society",
+    "A man speaking to men, with greater sensibility and power of expression",
+    "A detached recorder without feeling",
+    "A priest whose subject must be doctrine"
+  ],
+  "answerIndex": 1,
+  "explanation": "In the Preface, the poet is a man speaking to men, distinguished by more lively sensibility, enthusiasm and tenderness, and greater knowledge of human nature.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T17:28:18.626Z"
+}

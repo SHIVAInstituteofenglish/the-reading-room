@@ -1,0 +1,17 @@
+{
+  "id": "54fbfcb55443a6f9071ccc2e5eeb8912200424296db9ee5c6174c27d9bec1047",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 7,
+  "question": "Arnold’s early collection The Strayed Reveller and Other Poems appeared in:",
+  "options": [
+    "1849",
+    "1833",
+    "1853",
+    "1867"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Strayed Reveller and Other Poems was published in 1849 and included poems such as ‘The Forsaken Merman’.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T09:58:18.626Z"
+}

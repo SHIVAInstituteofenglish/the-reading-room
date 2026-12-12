@@ -1,0 +1,17 @@
+{
+  "id": "d1d1630fd0b81a41fdecd179ebeefd5dbf10f7fc4704d6ea17dbadde1dd58a1f",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 43,
+  "question": "Synecdoche is illustrated by",
+  "options": [
+    "the Crown for monarchy",
+    "the wind whispered",
+    "all hands on deck, where a part stands for the whole person",
+    "not bad"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hands for sailors is part-for-whole substitution; Crown for monarchy is metonymy.",
+  "topic": "S",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T03:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b739679aeae8de77369a3e4bd9470d6d0555f5ced61952140162b35b95b18083",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 4,
+  "question": "An unreliable narrator is not a transparent source of facts. Reason: readers compare claims with contradictions, omissions and textual cues.",
+  "options": [
+    "Both true; Reason explains Assertion",
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Unreliability calls for active interpretation of gaps, irony and contradictions.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T18:28:18.626Z"
+}

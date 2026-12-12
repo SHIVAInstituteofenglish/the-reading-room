@@ -1,0 +1,17 @@
+{
+  "id": "189833b0f3e34a850ec2f14aee28b2557ca0ff7c93e80246779e873eb9b84f21",
+  "file": "research-aptitude.html",
+  "number": 18,
+  "question": "A confounding variable may relate to",
+  "options": [
+    "Only the title",
+    "Both explanatory factor and outcome",
+    "Neither variable",
+    "Reference list"
+  ],
+  "answerIndex": 1,
+  "explanation": "A confound can distort an observed relationship.",
+  "topic": "Variables",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T21:28:18.626Z"
+}

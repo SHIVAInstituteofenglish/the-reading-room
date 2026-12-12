@@ -1,0 +1,17 @@
+{
+  "id": "c44e7755b9efc957f7372c32cf57abab87f460e3bc70d0743058895b7f1db354",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 137,
+  "question": "A morpheme is:",
+  "options": [
+    "The smallest meaningful unit in language",
+    "The smallest contrastive sound unit",
+    "A unit of intonation",
+    "A type of sentence"
+  ],
+  "answerIndex": 0,
+  "explanation": "A morpheme is the smallest unit that carries grammatical or lexical meaning; a phoneme is contrastive but not necessarily meaningful.",
+  "topic": "Linguistics",
+  "kind": "question",
+  "scheduledAt": "2027-01-01T12:58:18.626Z"
+}

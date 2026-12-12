@@ -1,0 +1,17 @@
+{
+  "id": "fab2e344057cbf161a9b5974bb7d001029c7bf81ae15a0e9a6121d60f4c4f941",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 10,
+  "question": "Dryden converted to Roman Catholicism under?",
+  "options": [
+    "Charles I",
+    "Charles II",
+    "James II",
+    "William III"
+  ],
+  "answerIndex": 2,
+  "explanation": "He converted in the mid-1680s during James II's reign.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T04:28:18.626Z"
+}

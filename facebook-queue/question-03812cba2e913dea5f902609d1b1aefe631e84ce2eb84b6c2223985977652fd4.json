@@ -1,0 +1,17 @@
+{
+  "id": "03812cba2e913dea5f902609d1b1aefe631e84ce2eb84b6c2223985977652fd4",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 47,
+  "question": "A leitmotif is",
+  "options": [
+    "A single end-stopped line",
+    "A fixed stanza of four lines",
+    "A recurring image, phrase, theme or musical idea associated with a character or idea",
+    "A type of visual rhyme"
+  ],
+  "answerIndex": 2,
+  "explanation": "A leitmotif recurs and accumulates associations, helping unify a work or mark a character or theme.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T12:58:18.626Z"
+}

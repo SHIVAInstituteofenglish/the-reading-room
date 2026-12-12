@@ -1,0 +1,17 @@
+{
+  "id": "18502dcce11d3844aa9fa3bee3e75e28929c43182278fe5c3fb3862fdafbafca",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 4,
+  "question": "Her first major poetry volume was published in 1862 under which title?",
+  "options": [
+    "Elizabeth Barrett Browning",
+    "1872",
+    "1881",
+    "Goblin Market and Other Poems"
+  ],
+  "answerIndex": 3,
+  "explanation": "The 1862 volume established her reputation.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T13:58:18.626Z"
+}

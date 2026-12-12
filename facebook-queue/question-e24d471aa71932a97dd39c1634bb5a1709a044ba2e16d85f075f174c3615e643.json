@@ -1,0 +1,17 @@
+{
+  "id": "e24d471aa71932a97dd39c1634bb5a1709a044ba2e16d85f075f174c3615e643",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 3,
+  "question": "Assertion (A): Aristotle calls plot the soul of tragedy. Reason (R): Tragedy imitates action, so the arrangement of incidents governs its dramatic structure.",
+  "options": [
+    "Both A and R are true, and R correctly explains A.",
+    "Both A and R are true, but R does not explain A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are accurate. Tragedy imitates action, so the arrangement of incidents governs its dramatic structure. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T17:58:18.626Z"
+}

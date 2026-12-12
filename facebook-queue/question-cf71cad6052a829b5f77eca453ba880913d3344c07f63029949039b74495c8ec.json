@@ -1,0 +1,17 @@
+{
+  "id": "cf71cad6052a829b5f77eca453ba880913d3344c07f63029949039b74495c8ec",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 22,
+  "question": "The ambiguity of La Belle Dame sans Merci chiefly concerns:",
+  "options": [
+    "The interpretation of the fairy lady’s power and the knight’s account",
+    "The identity of a historical king",
+    "The date of a battle",
+    "The authorship of the ballad"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem withholds a definitive explanation; the lady may be read as enchantress, dream figure or projection of desire.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T11:28:18.626Z"
+}

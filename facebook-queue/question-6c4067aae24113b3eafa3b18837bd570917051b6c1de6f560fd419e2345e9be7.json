@@ -1,0 +1,17 @@
+{
+  "id": "6c4067aae24113b3eafa3b18837bd570917051b6c1de6f560fd419e2345e9be7",
+  "file": "research-aptitude.html",
+  "number": 26,
+  "question": "Selecting naturally occurring groups is",
+  "options": [
+    "Cluster",
+    "Systematic",
+    "Quota",
+    "Theoretical"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cluster sampling selects groups or clusters.",
+  "topic": "Sampling",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T01:28:18.626Z"
+}

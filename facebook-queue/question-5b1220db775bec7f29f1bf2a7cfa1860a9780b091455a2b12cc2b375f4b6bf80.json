@@ -1,0 +1,17 @@
+{
+  "id": "5b1220db775bec7f29f1bf2a7cfa1860a9780b091455a2b12cc2b375f4b6bf80",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 31,
+  "question": "The Chinese concept yi-jing generally concerns",
+  "options": [
+    "A fixed syllable count",
+    "Tragic recognition",
+    "The evocative realm or artistic conception created by a poem",
+    "The author’s social class"
+  ],
+  "answerIndex": 2,
+  "explanation": "Yi-jing describes the artistic realm produced through image, feeling and suggestion.",
+  "topic": "Chinese poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T09:58:18.626Z"
+}

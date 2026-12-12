@@ -1,0 +1,17 @@
+{
+  "id": "725748ffced256458b0d1c4511ff638194bc4a76b3f2fb461b2096db3a8af41b",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 28,
+  "question": "Why is ‘confessional’ often applied to her poetry?",
+  "options": [
+    "It avoids personal experience",
+    "It uses anonymous speakers only",
+    "It imitates medieval allegory",
+    "It foregrounds intimate personal and emotional experience"
+  ],
+  "answerIndex": 3,
+  "explanation": "Her poetry speaks candidly about desire, vulnerability, marriage and the female self.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T16:28:18.626Z"
+}

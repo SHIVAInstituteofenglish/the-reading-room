@@ -1,0 +1,17 @@
+{
+  "id": "376f83d6fafcdf413c641a7350caad3b110b9c5f6598c736233965c21f2a61c6",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 48,
+  "question": "Which sequence of Milton's major later works is chronologically accurate?",
+  "options": [
+    "Paradise Lost (1667), Paradise Regained (1671), Samson Agonistes (1671)",
+    "Samson Agonistes (1637), Lycidas (1667), Paradise Lost (1674)",
+    "Areopagitica (1671), Comus (1644), Paradise Regained (1667)",
+    "Paradise Regained (1644), Paradise Lost (1650), Lycidas (1671)"
+  ],
+  "answerIndex": 0,
+  "explanation": "Paradise Lost appeared in 1667; Paradise Regained and Samson Agonistes were published in 1671.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T01:28:18.626Z"
+}

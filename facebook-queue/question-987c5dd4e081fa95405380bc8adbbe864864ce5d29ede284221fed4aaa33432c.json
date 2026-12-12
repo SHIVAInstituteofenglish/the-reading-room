@@ -1,0 +1,17 @@
+{
+  "id": "987c5dd4e081fa95405380bc8adbbe864864ce5d29ede284221fed4aaa33432c",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 2,
+  "question": "Matthew Arnold’s father, Thomas Arnold, is chiefly remembered as:",
+  "options": [
+    "Headmaster of Rugby School and educational reformer",
+    "Master of Balliol College",
+    "Poet Laureate",
+    "Bishop of Oxford"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dr Thomas Arnold was the influential headmaster of Rugby School from 1828 to 1841 and a major figure in Victorian educational culture.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T07:28:18.626Z"
+}

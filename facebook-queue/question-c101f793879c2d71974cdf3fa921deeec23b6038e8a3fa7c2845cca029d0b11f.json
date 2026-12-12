@@ -1,0 +1,17 @@
+{
+  "id": "c101f793879c2d71974cdf3fa921deeec23b6038e8a3fa7c2845cca029d0b11f",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 25,
+  "question": "The term ‘sprung rhythm’ is associated with",
+  "options": [
+    "Gerard Manley Hopkins",
+    "Matthew Arnold",
+    "Alfred Tennyson",
+    "Christina Rossetti"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins devised sprung rhythm to organise lines around stressed syllables and variable unstressed syllables.",
+  "topic": "Victorian",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T16:28:18.626Z"
+}

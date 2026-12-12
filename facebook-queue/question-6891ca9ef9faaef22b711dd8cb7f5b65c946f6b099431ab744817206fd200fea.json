@@ -1,0 +1,17 @@
+{
+  "id": "6891ca9ef9faaef22b711dd8cb7f5b65c946f6b099431ab744817206fd200fea",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 19,
+  "question": "Productive ambiguity is:",
+  "options": [
+    "a meaning impossible to discuss.",
+    "an accidental error.",
+    "multiple coherent readings grounded in the text.",
+    "a symbol with one universal meaning."
+  ],
+  "answerIndex": 2,
+  "explanation": "Ambiguity permits more than one plausible interpretation without making every interpretation equally valid.",
+  "topic": "Ambiguity",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T22:28:18.626Z"
+}

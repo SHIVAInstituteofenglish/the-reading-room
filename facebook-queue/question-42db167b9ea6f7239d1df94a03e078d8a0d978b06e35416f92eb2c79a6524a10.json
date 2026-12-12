@@ -1,0 +1,15 @@
+{
+  "id": "42db167b9ea6f7239d1df94a03e078d8a0d978b06e35416f92eb2c79a6524a10",
+  "file": "tests/literary-criticism-theory.html",
+  "number": 7,
+  "question": "Author of An Essay of Dramatic Poesy?",
+  "options": [
+    "John Dryden",
+    "Samuel Johnson"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-31T22:28:18.626Z"
+}

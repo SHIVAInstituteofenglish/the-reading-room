@@ -1,0 +1,17 @@
+{
+  "id": "8457bcb8ee1a01c82ce9d95becbc4a551d29f052ae9219953d2ead91fb46c077",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 31,
+  "question": "The ageing speaker contrasts with the young country to foreground",
+  "options": [
+    "rural employment",
+    "border disputes",
+    "mortality versus artistic permanence",
+    "rejection of art"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem opposes bodily age to the endurance imagined in artifice.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T01:58:18.626Z"
+}

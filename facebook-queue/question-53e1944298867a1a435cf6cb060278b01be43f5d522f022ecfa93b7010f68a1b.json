@@ -1,0 +1,17 @@
+{
+  "id": "53e1944298867a1a435cf6cb060278b01be43f5d522f022ecfa93b7010f68a1b",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 41,
+  "question": "Which quality is especially associated with Pope's poetic style?",
+  "options": [
+    "Deliberately irregular free verse",
+    "Balance, antithesis, compression and pointed wit",
+    "Unrhymed dramatic blank verse throughout",
+    "Spontaneous folk ballad diction"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope's Augustan style is marked by formal control, rhetorical balance, antithesis, epigrammatic compression and satirical wit.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T04:28:18.626Z"
+}

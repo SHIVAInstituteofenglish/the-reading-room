@@ -1,0 +1,17 @@
+{
+  "id": "37dde097ea2eb84d28a2da1d664969d4d2261990c388dc804c551c451f2f552d",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 8,
+  "question": "Which statement best distinguishes synecdoche from metonymy?",
+  "options": [
+    "Both depend only on sound imitation",
+    "Synecdoche is always ironic",
+    "Metonymy uses a part for the whole exclusively",
+    "Synecdoche uses part-whole relations; metonymy uses association or contiguity"
+  ],
+  "answerIndex": 3,
+  "explanation": "Synecdoche is conventionally part-for-whole or whole-for-part; metonymy substitutes through association.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T18:28:18.626Z"
+}

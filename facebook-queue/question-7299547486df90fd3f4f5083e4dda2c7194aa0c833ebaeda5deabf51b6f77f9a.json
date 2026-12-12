@@ -1,0 +1,17 @@
+{
+  "id": "7299547486df90fd3f4f5083e4dda2c7194aa0c833ebaeda5deabf51b6f77f9a",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 44,
+  "question": "Best description of Dutt’s literary identity?",
+  "options": [
+    "Gupta-era Sanskrit dramatist",
+    "Only Bengali devotional poet",
+    "British poet writing only about India",
+    "Bilingual Indian poet and translator in English and French"
+  ],
+  "answerIndex": 3,
+  "explanation": "Her writing across English and French and engagement with Sanskrit sources make her transnational.",
+  "topic": "Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T02:58:18.626Z"
+}

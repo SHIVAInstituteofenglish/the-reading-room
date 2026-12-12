@@ -1,0 +1,17 @@
+{
+  "id": "e5fc303dcbad48f5e831c3ec07c34cc9fb7b081e53ac3caf2365a7cfde5ae9d6",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 40,
+  "question": "Who wrote To Autumn?",
+  "options": [
+    "Percy Bysshe Shelley",
+    "William Wordsworth",
+    "William Shakespeare",
+    "John Keats"
+  ],
+  "answerIndex": 3,
+  "explanation": "To Autumn is a major poem by John Keats. This is a recurring UGC NET assessment skill: candidates should identify the precise concept, distinguish it from neighbouring terms and support interpretation with relevant textual or historical evidence.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T16:28:18.626Z"
+}

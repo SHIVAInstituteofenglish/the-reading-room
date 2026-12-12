@@ -1,0 +1,17 @@
+{
+  "id": "a9ed72fd9acec5f00708e27776f6fbc0809a3aed6987ea257c05f2a2a9316449",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 2,
+  "question": "Which Tagore collection in English translation was central to his 1913 Nobel recognition?",
+  "options": [
+    "The Golden Threshold",
+    "Gitanjali: Song Offerings",
+    "The Bird of Time",
+    "The Broken Wing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Gitanjali, translated into English by Tagore with an introduction by W. B. Yeats, was central to the 1913 Nobel Prize in Literature awarded to Tagore.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T21:28:18.626Z"
+}

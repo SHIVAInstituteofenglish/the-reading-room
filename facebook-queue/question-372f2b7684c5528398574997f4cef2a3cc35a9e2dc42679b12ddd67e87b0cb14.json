@@ -1,0 +1,17 @@
+{
+  "id": "372f2b7684c5528398574997f4cef2a3cc35a9e2dc42679b12ddd67e87b0cb14",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 37,
+  "question": "The quotation “She walks in beauty, like the night” is from which poem?",
+  "options": [
+    "She Walks in Beauty",
+    "Childe Harold",
+    "Don Juan",
+    "The Prisoner of Chillon"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron balances darkness and light in a lyric of beauty.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T21:28:18.626Z"
+}

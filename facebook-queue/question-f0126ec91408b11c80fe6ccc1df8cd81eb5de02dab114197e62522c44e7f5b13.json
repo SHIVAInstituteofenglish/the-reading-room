@@ -1,0 +1,17 @@
+{
+  "id": "f0126ec91408b11c80fe6ccc1df8cd81eb5de02dab114197e62522c44e7f5b13",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 14,
+  "question": "Yeats’s early poetry draws on:",
+  "options": [
+    "Naturalism alone",
+    "Irish folklore, Romanticism, Symbolism and mysticism",
+    "Augustan satire alone",
+    "Metaphysical poetry alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "His early writing blends Irish myth, Romanticism, Symbolist aesthetics and occult interests.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T13:28:18.626Z"
+}

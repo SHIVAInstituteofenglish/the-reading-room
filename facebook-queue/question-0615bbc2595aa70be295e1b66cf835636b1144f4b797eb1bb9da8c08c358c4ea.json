@@ -1,0 +1,17 @@
+{
+  "id": "0615bbc2595aa70be295e1b66cf835636b1144f4b797eb1bb9da8c08c358c4ea",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 22,
+  "question": "Blackberry-Picking develops from pleasure toward which realisation?",
+  "options": [
+    "The permanence of summer",
+    "The inevitability of decay and disappointment",
+    "The failure of harvest work",
+    "The superiority of urban life"
+  ],
+  "answerIndex": 1,
+  "explanation": "The berries ferment and rot, turning the annual ritual into an emblem of transience and recurring disappointment.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T12:58:18.626Z"
+}

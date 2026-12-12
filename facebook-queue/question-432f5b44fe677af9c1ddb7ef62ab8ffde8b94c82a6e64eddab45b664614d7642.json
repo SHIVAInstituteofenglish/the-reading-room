@@ -1,0 +1,17 @@
+{
+  "id": "432f5b44fe677af9c1ddb7ef62ab8ffde8b94c82a6e64eddab45b664614d7642",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 42,
+  "question": "Polysyndeton is the",
+  "options": [
+    "Omission of all verbs",
+    "Repeated use of conjunctions between coordinate elements",
+    "Use of contradictory terms",
+    "Reversal of word order"
+  ],
+  "answerIndex": 1,
+  "explanation": "Polysyndeton deliberately uses more conjunctions than ordinary syntax requires.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T11:28:18.626Z"
+}

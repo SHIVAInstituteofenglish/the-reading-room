@@ -1,0 +1,17 @@
+{
+  "id": "29978da663e82745485e0583e3212a00a749b26ed5da2e59c8561256568f818a",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 9,
+  "question": "Which is another Auden–Isherwood collaboration?",
+  "options": [
+    "The Ascent of F6",
+    "The Dyer’s Hand",
+    "The Shield of Achilles",
+    "The Enchafed Flood"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Ascent of F6 (1936) is one of their collaborative plays.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T11:58:18.626Z"
+}

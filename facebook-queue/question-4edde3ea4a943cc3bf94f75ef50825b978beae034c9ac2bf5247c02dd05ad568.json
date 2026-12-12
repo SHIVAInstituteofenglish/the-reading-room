@@ -1,0 +1,17 @@
+{
+  "id": "4edde3ea4a943cc3bf94f75ef50825b978beae034c9ac2bf5247c02dd05ad568",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 40,
+  "question": "The phrase “death of the author” is associated with:",
+  "options": [
+    "Michel Foucault",
+    "Jacques Derrida",
+    "Gérard Genette",
+    "Roland Barthes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Barthes challenges the author as the final source of textual meaning and foregrounds language and reading.",
+  "topic": "Poststructuralism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T21:58:18.626Z"
+}

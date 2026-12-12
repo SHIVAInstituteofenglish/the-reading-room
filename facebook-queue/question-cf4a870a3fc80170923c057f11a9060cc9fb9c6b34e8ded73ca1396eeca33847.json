@@ -1,0 +1,17 @@
+{
+  "id": "cf4a870a3fc80170923c057f11a9060cc9fb9c6b34e8ded73ca1396eeca33847",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 24,
+  "question": "‘What will survive of us is love’ occurs in?",
+  "options": [
+    "Church Going",
+    "Aubade",
+    "MCMXIV",
+    "An Arundel Tomb"
+  ],
+  "answerIndex": 3,
+  "explanation": "The closing line of An Arundel Tomb offers an ambiguous reflection on love and historical survival.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T21:28:18.626Z"
+}

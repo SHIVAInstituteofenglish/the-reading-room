@@ -1,0 +1,17 @@
+{
+  "id": "72e27e84b724437e5e474f15e143e820989b9be3c4a007a7fe85a15872663195",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 32,
+  "question": "The ‘huge Python’ comparison is a:",
+  "options": [
+    "Paradox",
+    "Litotes",
+    "Apostrophe",
+    "Simile"
+  ],
+  "answerIndex": 3,
+  "explanation": "The comparison introduced by ‘Like’ is a simile.",
+  "topic": "Technique",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T20:58:18.626Z"
+}

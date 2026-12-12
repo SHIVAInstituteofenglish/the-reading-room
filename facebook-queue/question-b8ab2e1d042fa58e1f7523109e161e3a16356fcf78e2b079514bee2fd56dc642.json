@@ -1,0 +1,17 @@
+{
+  "id": "b8ab2e1d042fa58e1f7523109e161e3a16356fcf78e2b079514bee2fd56dc642",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 23,
+  "question": "In The Windows, the ideal minister should be",
+  "options": [
+    "Opaque and self-important",
+    "Transparent to God's light",
+    "Silent and absent",
+    "Concerned with ornament"
+  ],
+  "answerIndex": 1,
+  "explanation": "The minister should transmit divine truth rather than draw attention to himself.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T03:58:18.626Z"
+}

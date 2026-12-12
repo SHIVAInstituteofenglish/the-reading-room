@@ -1,0 +1,17 @@
+{
+  "id": "5601d5b36761a038af6e1033d0aa65212f28baa2cf3cd0dc46d6f889e305aefe",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 46,
+  "question": "Which statement about his cultural context is most appropriate?",
+  "options": [
+    "He avoids religion and ritual",
+    "His Christian background and life in Odisha inform poems engaging multiple traditions",
+    "His poetry is exclusively Christian devotional verse",
+    "He writes only about European churches"
+  ],
+  "answerIndex": 1,
+  "explanation": "His work negotiates Christian inheritance, Hindu-majority surroundings, ritual and regional history without reducing to one doctrine.",
+  "topic": "Context",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T20:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "53a76dfb9b7321538dce20991c002bb702ed1a3319ca568dc0eff5d2f0d041a7",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 27,
+  "question": "UNSEEN POEM 6: River Census\nThe river counts the bridge's feet,\nThen loses numbers at the bend.\nA fisherman repairs his net;\nThe water will not name an end.\n\nLosing numbers at the bend suggests:",
+  "options": [
+    "The fisherman's arithmetic failure",
+    "Limits of measurement before changing natural flow",
+    "The river ends at the bridge",
+    "A flood warning"
+  ],
+  "answerIndex": 1,
+  "explanation": "The bend interrupts counting and figures the river's complexity beyond a fixed tally. Measurement is useful but incomplete. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "River Census · Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T04:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fd64554e16b97dbd7b37ef3b3f6de8d21a018b066e93f9f986b680ae907164b2",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 26,
+  "question": "Which international recognition did he receive in 1975?",
+  "options": [
+    "Commonwealth Poetry Prize",
+    "Jacob Glatstein Memorial Award",
+    "Nobel Prize",
+    "Pulitzer Prize"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Jacob Glatstein Memorial Award from Poetry magazine in Chicago came in 1975.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T10:28:18.626Z"
+}

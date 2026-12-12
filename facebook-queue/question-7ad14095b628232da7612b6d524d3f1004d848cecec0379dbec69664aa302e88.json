@@ -1,0 +1,17 @@
+{
+  "id": "7ad14095b628232da7612b6d524d3f1004d848cecec0379dbec69664aa302e88",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 48,
+  "question": "THEORY PASSAGE 10: The Last Orchard\nThe orchard ends where engines start;\na blackbird nests inside a sign.\nThe road is straight upon the plan;\nthe roots keep crossing every line.\n\nThe straight road on the plan versus roots crossing lines contrasts:",
+  "options": [
+    "Formal abstraction with ecological complexity",
+    "Two types of rhyme",
+    "Pastoral poetry with epic",
+    "The speaker's memory with a dream"
+  ],
+  "answerIndex": 0,
+  "explanation": "The plan imposes a straight line, while roots cross it. The contrast questions planning systems that simplify landscapes and overlook ecological interdependence. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Last Orchard · Representation",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T02:28:18.626Z"
+}

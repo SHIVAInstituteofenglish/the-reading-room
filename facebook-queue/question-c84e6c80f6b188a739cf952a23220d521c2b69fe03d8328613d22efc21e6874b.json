@@ -1,0 +1,17 @@
+{
+  "id": "c84e6c80f6b188a739cf952a23220d521c2b69fe03d8328613d22efc21e6874b",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 13,
+  "question": "Which collection appeared in 1987?",
+  "options": [
+    "The Haw Lantern",
+    "Seeing Things",
+    "The Spirit Level",
+    "Electric Light"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Haw Lantern was published in 1987 and includes poems engaging with judgement, memory and moral perception.",
+  "topic": "Collections",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T08:28:18.626Z"
+}

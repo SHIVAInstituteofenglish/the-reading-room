@@ -1,0 +1,17 @@
+{
+  "id": "ee0978a39bf991412cc5f4279919ab76306d4257024b61134b7a630fbc3f24ed",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 33,
+  "question": "The quotation “Look on my Works, ye Mighty, and despair!” is from which poem?",
+  "options": [
+    "Adonais",
+    "Mont Blanc",
+    "Ozymandias",
+    "The Mask of Anarchy"
+  ],
+  "answerIndex": 2,
+  "explanation": "The boast is ironic beside the ruined statue and desert. This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T07:58:18.626Z"
+}

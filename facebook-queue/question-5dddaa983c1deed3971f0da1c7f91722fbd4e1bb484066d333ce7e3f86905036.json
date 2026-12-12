@@ -1,0 +1,17 @@
+{
+  "id": "5dddaa983c1deed3971f0da1c7f91722fbd4e1bb484066d333ce7e3f86905036",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 7,
+  "question": "Which pair of words is synonymous? Word set: haven, refuge, maelstrom, impasse.",
+  "options": [
+    "refuge — maelstrom",
+    "haven — impasse",
+    "haven — refuge",
+    "maelstrom — impasse"
+  ],
+  "answerIndex": 2,
+  "explanation": "A haven is a refuge or safe place.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T13:58:18.626Z"
+}

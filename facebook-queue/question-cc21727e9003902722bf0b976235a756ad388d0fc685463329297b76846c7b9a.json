@@ -1,0 +1,17 @@
+{
+  "id": "cc21727e9003902722bf0b976235a756ad388d0fc685463329297b76846c7b9a",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 8,
+  "question": "Negative Capability is explained in Keats’s December 1817 letter to:",
+  "options": [
+    "Fanny Brawne",
+    "George and Thomas Keats",
+    "Leigh Hunt and Shelley",
+    "Benjamin Robert Haydon"
+  ],
+  "answerIndex": 1,
+  "explanation": "Keats formulated the idea in a letter to his brothers George and Thomas, dated 21 December 1817.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T04:28:18.626Z"
+}

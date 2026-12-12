@@ -1,0 +1,17 @@
+{
+  "id": "155aaa2da9bc7fd4983ecde158f83b827fc5149dbfaae34a04725a82601d502b",
+  "file": "ugc-net-english-june-2005-paper-ii.html",
+  "number": 30,
+  "question": "Choose the correct chronological order by year of Nobel Prize in Literature: Seamus Heaney, T. S. Eliot, Nadine Gordimer, W. B. Yeats.",
+  "options": [
+    "Seamus Heaney → T. S. Eliot → Nadine Gordimer → W. B. Yeats",
+    "W. B. Yeats → T. S. Eliot → Nadine Gordimer → Seamus Heaney",
+    "T. S. Eliot → Seamus Heaney → W. B. Yeats → Nadine Gordimer",
+    "Nadine Gordimer → Seamus Heaney → W. B. Yeats → T. S. Eliot"
+  ],
+  "answerIndex": 1,
+  "explanation": "W. B. Yeats received the Nobel Prize in 1923; T. S. Eliot in 1948; Nadine Gordimer in 1991; and Seamus Heaney in 1995. Option B is correct.",
+  "topic": "Chronology: Nobel laureates",
+  "kind": "question",
+  "scheduledAt": "2027-04-09T01:58:18.626Z"
+}

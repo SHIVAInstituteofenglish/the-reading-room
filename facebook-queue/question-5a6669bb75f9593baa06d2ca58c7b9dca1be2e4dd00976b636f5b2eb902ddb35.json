@@ -1,0 +1,17 @@
+{
+  "id": "5a6669bb75f9593baa06d2ca58c7b9dca1be2e4dd00976b636f5b2eb902ddb35",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 6,
+  "question": "The Spenserian stanza consists of",
+  "options": [
+    "eight iambic pentameter lines",
+    "eight pentameter lines followed by an alexandrine",
+    "four tetrameter couplets",
+    "six lines of alternating trimeter and pentameter"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its nine lines rhyme ababbcbcc, with the final alexandrine giving a measured close.",
+  "topic": "Renaissance",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T06:58:18.626Z"
+}

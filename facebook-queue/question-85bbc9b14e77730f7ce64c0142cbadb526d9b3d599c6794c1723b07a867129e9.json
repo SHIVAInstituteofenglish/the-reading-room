@@ -1,0 +1,17 @@
+{
+  "id": "85bbc9b14e77730f7ce64c0142cbadb526d9b3d599c6794c1723b07a867129e9",
+  "file": "ugc-net-english-june-2014-paper-ii.html",
+  "number": 5,
+  "question": "A Spenserian stanza has how many iambic pentameter lines?",
+  "options": [
+    "Four",
+    "Six",
+    "Eight",
+    "Ten"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Spenserian stanza consists of eight iambic pentameter lines followed by a ninth line in alexandrine.",
+  "topic": "Prosody",
+  "kind": "question",
+  "scheduledAt": "2027-04-12T05:58:18.626Z"
+}

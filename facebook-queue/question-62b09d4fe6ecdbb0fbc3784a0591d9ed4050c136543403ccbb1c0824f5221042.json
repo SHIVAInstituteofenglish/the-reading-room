@@ -1,0 +1,17 @@
+{
+  "id": "62b09d4fe6ecdbb0fbc3784a0591d9ed4050c136543403ccbb1c0824f5221042",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 40,
+  "question": "Sweeney Astray is Heaney’s version of a work from which tradition?",
+  "options": [
+    "Medieval Welsh romance",
+    "Old Norse saga",
+    "Classical Greek epic",
+    "Middle Irish literature"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sweeney Astray (1983) reworks the medieval Irish tale Buile Shuibhne, translating and reshaping its tradition.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T21:58:18.626Z"
+}

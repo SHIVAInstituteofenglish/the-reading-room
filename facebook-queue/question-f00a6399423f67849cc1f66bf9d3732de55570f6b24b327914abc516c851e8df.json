@@ -1,0 +1,17 @@
+{
+  "id": "f00a6399423f67849cc1f66bf9d3732de55570f6b24b327914abc516c851e8df",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 28,
+  "question": "PASSAGE 6: The Exile's Ghazal\nEach couplet shuts a separate door;\neach refrain returns me home.\nThe city changes every name;\nthe radif keeps the wound in time.\n\nWhich poet is associated with the English-language ghazal and The Country Without a Post Office?:",
+  "options": [
+    "Dom Moraes",
+    "Nissim Ezekiel",
+    "Agha Shahid Ali",
+    "Arun Kolatkar"
+  ],
+  "answerIndex": 2,
+  "explanation": "Agha Shahid Ali brought the ghazal into prominent English-language practice and wrote about Kashmir, exile, memory and loss. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Exile's Ghazal · Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T06:58:18.626Z"
+}

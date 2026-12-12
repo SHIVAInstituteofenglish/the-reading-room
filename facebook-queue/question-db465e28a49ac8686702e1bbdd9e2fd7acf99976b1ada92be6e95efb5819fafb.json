@@ -1,0 +1,17 @@
+{
+  "id": "db465e28a49ac8686702e1bbdd9e2fd7acf99976b1ada92be6e95efb5819fafb",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 29,
+  "question": "Which recurring concern is prominent in Daruwalla's poetry?",
+  "options": [
+    "Violence, power, death and the pressures of social history",
+    "Pastoral innocence without conflict",
+    "Courtly love as an exclusive subject",
+    "Technological utopianism"
+  ],
+  "answerIndex": 0,
+  "explanation": "His poetry repeatedly examines violence, domination, death and social conditions.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T17:58:18.626Z"
+}

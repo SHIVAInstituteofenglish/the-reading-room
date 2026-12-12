@@ -1,0 +1,17 @@
+{
+  "id": "286a5ecb09c22b70c95519bf30840db3b5eea73d56bae9ab3281864297a756e3",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 50,
+  "question": "Which statement best captures Milton's literary achievement?",
+  "options": [
+    "He worked only in pastoral lyric",
+    "He combined classical epic ambition, Christian theology, political prose and varied lyric forms",
+    "He rejected classical learning",
+    "He wrote exclusively for the Restoration stage"
+  ],
+  "answerIndex": 1,
+  "explanation": "Milton's oeuvre ranges across epic, masque, pastoral elegy, sonnets, tragedy and polemical prose, shaped by classical and Christian learning.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T02:28:18.626Z"
+}

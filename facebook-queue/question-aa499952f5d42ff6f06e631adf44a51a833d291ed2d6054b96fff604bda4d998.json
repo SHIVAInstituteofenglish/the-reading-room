@@ -1,0 +1,17 @@
+{
+  "id": "aa499952f5d42ff6f06e631adf44a51a833d291ed2d6054b96fff604bda4d998",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 69,
+  "question": "A correlation coefficient of -0.90 indicates",
+  "options": [
+    "Strong negative linear association",
+    "Weak positive association",
+    "No association",
+    "Perfect positive association"
+  ],
+  "answerIndex": 0,
+  "explanation": "Magnitude indicates strength; negative indicates inverse direction.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T13:58:18.626Z"
+}

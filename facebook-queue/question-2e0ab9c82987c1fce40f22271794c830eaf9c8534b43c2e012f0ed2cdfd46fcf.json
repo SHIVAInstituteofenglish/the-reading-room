@@ -1,0 +1,17 @@
+{
+  "id": "2e0ab9c82987c1fce40f22271794c830eaf9c8534b43c2e012f0ed2cdfd46fcf",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 21,
+  "question": "‘We must love one another or die’ is associated with",
+  "options": [
+    "September 1, 1939",
+    "The Shield of Achilles",
+    "As I Walked Out One Evening",
+    "The Unknown Citizen"
+  ],
+  "answerIndex": 0,
+  "explanation": "The line occurs in September 1, 1939; Auden later famously repudiated it as a poetic statement.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T17:58:18.626Z"
+}

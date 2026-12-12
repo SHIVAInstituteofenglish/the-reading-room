@@ -1,0 +1,17 @@
+{
+  "id": "0459c4f1af458d944e4d8071b3f1b560f5ec129468412e75398f38625d72e876",
+  "file": "ugc-net-english-december-2010-paper-ii.html",
+  "number": 42,
+  "question": "Which famous Romantic poem begins 'Hail to thee, blithe Spirit! / Bird thou never wert'?",
+  "options": [
+    "Ode to a Nightingale",
+    "To the Cuckoo",
+    "To a Skylark",
+    "To the Daisy"
+  ],
+  "answerIndex": 2,
+  "explanation": "These are the opening lines of Shelley's 'To a Skylark'.",
+  "topic": "Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-04-05T18:58:18.626Z"
+}

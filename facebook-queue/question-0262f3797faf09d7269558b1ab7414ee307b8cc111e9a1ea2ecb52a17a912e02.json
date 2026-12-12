@@ -1,0 +1,17 @@
+{
+  "id": "0262f3797faf09d7269558b1ab7414ee307b8cc111e9a1ea2ecb52a17a912e02",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 35,
+  "question": "The final stanza shifts from past tense to present tense. What may this suggest?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 2,
+  "explanation": "The past is brought into present consciousness rather than remaining distant.",
+  "topic": "Time",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T14:58:18.626Z"
+}

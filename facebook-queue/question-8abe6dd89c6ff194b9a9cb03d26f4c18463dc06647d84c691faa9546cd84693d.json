@@ -1,0 +1,17 @@
+{
+  "id": "8abe6dd89c6ff194b9a9cb03d26f4c18463dc06647d84c691faa9546cd84693d",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 34,
+  "question": "The Wife of Bath’s Prologue debates?",
+  "options": [
+    "Experience and authority in marriage",
+    "The theory of humours",
+    "Divine right of kings",
+    "Monastic poverty"
+  ],
+  "answerIndex": 0,
+  "explanation": "Alisoun defends experience against clerical authorities.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T08:28:18.626Z"
+}

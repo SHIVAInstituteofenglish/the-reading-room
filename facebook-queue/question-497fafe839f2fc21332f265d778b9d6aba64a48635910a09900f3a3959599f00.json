@@ -1,0 +1,17 @@
+{
+  "id": "497fafe839f2fc21332f265d778b9d6aba64a48635910a09900f3a3959599f00",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 4,
+  "question": "Which statement best describes Pope's education?",
+  "options": [
+    "He graduated from Oxford in 1708",
+    "He studied at Cambridge under Dryden",
+    "He was largely self-educated after early private schooling",
+    "He trained at the Inns of Court"
+  ],
+  "answerIndex": 2,
+  "explanation": "Because of his Catholic background and ill health, Pope received limited formal schooling and educated himself extensively through reading.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T09:58:18.626Z"
+}

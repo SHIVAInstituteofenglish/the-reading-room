@@ -1,0 +1,17 @@
+{
+  "id": "ae72ed46eadf3c8044e2b36f857198e1c23fb7ee553b4530ed05d5ecaa6f965b",
+  "file": "research-aptitude.html",
+  "number": 24,
+  "question": "Random selection with known probabilities is",
+  "options": [
+    "Purposive",
+    "Probability sampling",
+    "Convenience",
+    "Snowball"
+  ],
+  "answerIndex": 1,
+  "explanation": "Probability sampling uses random selection and known chances.",
+  "topic": "Sampling",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T00:28:18.626Z"
+}

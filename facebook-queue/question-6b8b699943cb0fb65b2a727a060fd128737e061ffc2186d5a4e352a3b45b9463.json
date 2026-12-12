@@ -1,0 +1,17 @@
+{
+  "id": "6b8b699943cb0fb65b2a727a060fd128737e061ffc2186d5a4e352a3b45b9463",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 33,
+  "question": "Which Milton epic narrates the Fall of Man?",
+  "options": [
+    "Paradise Lost",
+    "Paradise Regained",
+    "Samson Agonistes",
+    "Lycidas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Paradise Lost narrates the Fall of Adam and Eve and explores obedience and temptation.",
+  "topic": "Epic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T03:58:18.626Z"
+}

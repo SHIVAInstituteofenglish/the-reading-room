@@ -1,0 +1,17 @@
+{
+  "id": "430f5dd982b7f6b2556489bc35124dbb0c220ddcba27aa7f15b7fb020352f91e",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 27,
+  "question": "First pilgrim described in the General Prologue?",
+  "options": [
+    "The Knight",
+    "The Miller",
+    "The Wife of Bath",
+    "The Monk"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Knight is the first pilgrim described.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T04:58:18.626Z"
+}

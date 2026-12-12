@@ -1,0 +1,17 @@
+{
+  "id": "d845cea8a23beadd171eea0bb6f8ef365a2d7f9bc55eb58654e9433155bb3d6f",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 27,
+  "question": "The Lady of Shalott is most closely associated with:",
+  "options": [
+    "Arthurian romance and medievalism",
+    "The picaresque novel",
+    "Neoclassical satire",
+    "Restoration comedy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem reworks Arthurian material and medieval atmosphere while exploring art, isolation and desire.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T22:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "936db1f07f6de9e8c710742e3dbd8ea4f32db4b0b7cea9f5b1c4487abf66fff3",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 39,
+  "question": "A dramatic monologue typically features:",
+  "options": [
+    "a narrator addressing a silent or implied listener and revealing character",
+    "a chorus speaking for an entire community",
+    "a narrative without any speaker",
+    "a fixed fourteen-line structure"
+  ],
+  "answerIndex": 0,
+  "explanation": "A dramatic monologue features a single speaker addressing a listener in a particular situation, often revealing more than intended.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T14:58:18.626Z"
+}

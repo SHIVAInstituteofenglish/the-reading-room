@@ -1,0 +1,17 @@
+{
+  "id": "989663ec7512ed671bddba90bc3619ff909e0eec9e6aacbbdace510f721aa810",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 3,
+  "question": "Hopkins studied at which Oxford college?",
+  "options": [
+    "Balliol College",
+    "Christ Church",
+    "Magdalen College",
+    "University College"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins studied at Balliol College, Oxford, where he came under the influence of figures including Walter Pater and Benjamin Jowett.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T18:58:18.626Z"
+}

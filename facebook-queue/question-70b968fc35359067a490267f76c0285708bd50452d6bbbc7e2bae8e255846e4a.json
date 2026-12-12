@@ -1,0 +1,17 @@
+{
+  "id": "70b968fc35359067a490267f76c0285708bd50452d6bbbc7e2bae8e255846e4a",
+  "file": "people-development-environment.html",
+  "number": 29,
+  "question": "Wastewater treatment aims to",
+  "options": [
+    "Remove contaminants before discharge or reuse",
+    "Increase toxic load",
+    "Make all water potable automatically",
+    "Add persistent pollutants"
+  ],
+  "answerIndex": 0,
+  "explanation": "Treatment reduces contaminants; further treatment may be needed for potable reuse.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T18:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1563bc578d9ce5ab1403587aedfbd48064501c07bae39545b3a6fd00c2203944",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 55,
+  "question": "Random assignment to treatment groups is typical of",
+  "options": [
+    "Experimental design",
+    "Ethnography",
+    "Historical research",
+    "Phenomenology"
+  ],
+  "answerIndex": 0,
+  "explanation": "Random assignment is a feature of true experiments.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T06:58:18.626Z"
+}

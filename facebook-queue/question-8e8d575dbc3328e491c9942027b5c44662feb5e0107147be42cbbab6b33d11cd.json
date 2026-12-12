@@ -1,0 +1,17 @@
+{
+  "id": "8e8d575dbc3328e491c9942027b5c44662feb5e0107147be42cbbab6b33d11cd",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 15,
+  "question": "Akka Mahadevi’s vachanas belong to which language tradition?",
+  "options": [
+    "Bengali",
+    "Odia",
+    "Kannada",
+    "Marathi"
+  ],
+  "answerIndex": 2,
+  "explanation": "Akka Mahadevi was a twelfth-century Kannada Virashaiva poet whose vachanas express devotion and renunciation.",
+  "topic": "Regional voices",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T01:28:18.626Z"
+}

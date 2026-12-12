@@ -1,0 +1,17 @@
+{
+  "id": "da7bb09e71ef838062e1fe585bb7d4e24ff0af91804f02a1e0fb172d61b5a35f",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 23,
+  "question": "Who described the poetic function as orientation toward the message for its own sake?",
+  "options": [
+    "Ferdinand de Saussure",
+    "Viktor Shklovsky",
+    "Roman Jakobson",
+    "Claude Lévi-Strauss"
+  ],
+  "answerIndex": 2,
+  "explanation": "Jakobson identifies the poetic function with orientation toward the message and patterns of equivalence.",
+  "topic": "Jakobson",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T12:58:18.626Z"
+}

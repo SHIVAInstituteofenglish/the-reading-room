@@ -1,0 +1,17 @@
+{
+  "id": "fb6d37f84d26576fd0a172786d77f3256bb18a9cda587b7d00abc718a87a8f07",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 49,
+  "question": "A poem's rhythm may be affected by",
+  "options": [
+    "Syntax, punctuation, sound, stress and pace",
+    "Only its rhyme scheme",
+    "Only the number of lines",
+    "Only the poet's nationality"
+  ],
+  "answerIndex": 0,
+  "explanation": "Rhythm emerges through multiple interacting features, including syntax, stress, pauses and sound.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T22:28:18.626Z"
+}

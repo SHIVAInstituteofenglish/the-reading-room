@@ -1,0 +1,17 @@
+{
+  "id": "03bb8f4adc995ff1e85465f82ac24546a02bc8b33b9def382667c56f0c77f7e5",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 33,
+  "question": "The Shield of Achilles engages intertextually with",
+  "options": [
+    "Virgil’s Aeneid",
+    "Homer’s Iliad",
+    "Dante’s Inferno",
+    "Milton’s Paradise Lost"
+  ],
+  "answerIndex": 1,
+  "explanation": "Auden reworks the shield episode in Book 18 of Homer’s Iliad, contrasting heroic expectations with modern violence.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T23:58:18.626Z"
+}

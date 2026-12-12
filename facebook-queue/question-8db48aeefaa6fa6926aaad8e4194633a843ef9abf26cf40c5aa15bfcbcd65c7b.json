@@ -1,0 +1,17 @@
+{
+  "id": "8db48aeefaa6fa6926aaad8e4194633a843ef9abf26cf40c5aa15bfcbcd65c7b",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 36,
+  "question": "A mythic allusion appears beside urban waste and commercial routine. What is the strongest interpretation?",
+  "options": [
+    "The reference proves the poem belongs to classical antiquity.",
+    "Urban images cancel symbolic meaning.",
+    "The juxtaposition makes inherited cultural narratives interpret modern urban fragmentation.",
+    "The allusion is necessarily decorative."
+  ],
+  "answerIndex": 2,
+  "explanation": "Modernist juxtaposition often places myth and contemporary fragments in a critical relation.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T10:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bcc1b8cad23c6b879139f2dff9d9712154e4a56885de5879c0127b6a2a4ba2a6",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 30,
+  "question": "The Brass Serpent is associated with translation from which language?",
+  "options": [
+    "French",
+    "Spanish",
+    "Arabic",
+    "Hebrew"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Brass Serpent is a translation from Hebrew poetry by T. Carmi.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T04:58:18.626Z"
+}

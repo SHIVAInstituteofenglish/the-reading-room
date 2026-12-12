@@ -1,0 +1,17 @@
+{
+  "id": "eb670282cc6d82d53d2ec2e3f2b8a1a4444a4ae4751488561fdaf7f9e6beb435",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 30,
+  "question": "‘Obituary’ primarily reflects on:",
+  "options": [
+    "A king’s coronation",
+    "A soldier’s funeral",
+    "A child’s first school day",
+    "The poet’s father and rituals after his death"
+  ],
+  "answerIndex": 3,
+  "explanation": "‘Obituary’ examines the father’s death, funeral rites, family burdens and the persistence of memory.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T19:58:18.626Z"
+}

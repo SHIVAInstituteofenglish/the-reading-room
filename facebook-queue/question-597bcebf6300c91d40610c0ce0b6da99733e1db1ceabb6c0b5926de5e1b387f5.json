@@ -1,0 +1,17 @@
+{
+  "id": "597bcebf6300c91d40610c0ce0b6da99733e1db1ceabb6c0b5926de5e1b387f5",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 15,
+  "question": "A central spiritual quest in the poem concerns the search for:",
+  "options": [
+    "Truth",
+    "The Holy Grail as a chivalric trophy",
+    "A lost kingdom",
+    "A classical muse"
+  ],
+  "answerIndex": 0,
+  "explanation": "Truth is a central ethical and spiritual ideal against which conduct is measured.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T16:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "62876bb0314d5887c0e4f7e7d818bbf3aafe6a6dbc45fa19497ab7e8cef9ff19",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 22,
+  "question": "An initial inversion in an iambic line commonly means",
+  "options": [
+    "The last foot is omitted",
+    "The opening iamb is replaced by a trochee",
+    "The line becomes free verse",
+    "The final syllable is extrametrical"
+  ],
+  "answerIndex": 1,
+  "explanation": "Initial inversion places a trochee where an iamb is expected, changing the opening stress.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T08:58:18.626Z"
+}

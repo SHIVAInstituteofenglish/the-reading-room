@@ -1,0 +1,17 @@
+{
+  "id": "fcb4174583901e6e3c1ff48ca24c58f2c44fda4ba4d4d019180e2d0df30fb932",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 21,
+  "question": "In The Garden, the speaker's retreat is chiefly associated with",
+  "options": [
+    "the noise of the court",
+    "commercial prosperity",
+    "solitude, greenery and contemplation",
+    "military discipline"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem contrasts worldly competition with the restorative and imaginative possibilities of the garden.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T20:28:18.626Z"
+}

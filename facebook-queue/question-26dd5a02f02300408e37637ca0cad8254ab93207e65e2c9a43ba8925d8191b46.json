@@ -1,0 +1,17 @@
+{
+  "id": "26dd5a02f02300408e37637ca0cad8254ab93207e65e2c9a43ba8925d8191b46",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 46,
+  "question": "Spenser's allegory often operates on which paired levels?",
+  "options": [
+    "Moral and political",
+    "Scientific and mathematical only",
+    "Autobiographical and journalistic only",
+    "Comic and purely domestic"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem's allegory can be read morally and politically, including in its representations of Elizabethan authority.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T12:28:18.626Z"
+}

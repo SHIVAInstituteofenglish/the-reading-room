@@ -1,0 +1,17 @@
+{
+  "id": "b16d93ef4301ccaee31ac629afc98e1198014660319bab197c085a493485a71d",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 10,
+  "question": "Assertion (A): Jakobson’s poetic function foregrounds the message. Reason (R): The principle of equivalence is projected from selection onto combination.",
+  "options": [
+    "Both A and R are true, and R correctly explains A.",
+    "Both A and R are true, but R does not explain A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are accurate. The principle of equivalence is projected from selection onto combination. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T21:28:18.626Z"
+}

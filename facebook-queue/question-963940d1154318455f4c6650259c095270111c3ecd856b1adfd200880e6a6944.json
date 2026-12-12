@@ -1,0 +1,17 @@
+{
+  "id": "963940d1154318455f4c6650259c095270111c3ecd856b1adfd200880e6a6944",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 9,
+  "question": "“She walks in beauty, like the night” is by:",
+  "options": [
+    "Lord Byron",
+    "John Keats",
+    "William Blake",
+    "P. B. Shelley"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron’s lyric “She Walks in Beauty” explores the harmony of external appearance and inward character.",
+  "topic": "Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T06:28:18.626Z"
+}

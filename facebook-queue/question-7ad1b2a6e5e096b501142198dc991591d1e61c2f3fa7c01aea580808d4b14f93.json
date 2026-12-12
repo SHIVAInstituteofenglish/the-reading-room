@@ -1,0 +1,17 @@
+{
+  "id": "7ad1b2a6e5e096b501142198dc991591d1e61c2f3fa7c01aea580808d4b14f93",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 25,
+  "question": "In 1972 he joined the University of Bombay as:",
+  "options": [
+    "Reader in American Literature",
+    "Vice-Chancellor",
+    "Professor of Linguistics",
+    "Registrar"
+  ],
+  "answerIndex": 0,
+  "explanation": "He joined as Reader in American Literature and later became professor.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T19:58:18.626Z"
+}

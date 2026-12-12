@@ -1,0 +1,17 @@
+{
+  "id": "38afe596d3b84cc32e15ccafb42f4625262b4528dada2666049b99ea65ef2aa2",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 32,
+  "question": "In which year was Wuthering Heights first published (or conventionally dated)?",
+  "options": [
+    "1847",
+    "1857",
+    "1837",
+    "1872"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wuthering Heights is conventionally dated to 1847. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T15:58:18.626Z"
+}

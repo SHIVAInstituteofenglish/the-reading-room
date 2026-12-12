@@ -1,0 +1,17 @@
+{
+  "id": "c92e3ded7df6fc12b4968a4cf8680f088f9baa0abc895c2681cd6d47d02c12c6",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 41,
+  "question": "Which poet was closely associated with Byron during the Geneva summer of 1816?",
+  "options": [
+    "Percy Bysshe Shelley",
+    "Alexander Pope",
+    "John Dryden",
+    "John Donne"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron and Percy Bysshe Shelley were in the Geneva region in 1816, alongside Mary Shelley and Claire Clairmont.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T00:58:18.626Z"
+}

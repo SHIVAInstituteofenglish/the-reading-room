@@ -1,0 +1,17 @@
+{
+  "id": "6bd6a0871118fe9b0c5b61d2bdbc476081921d9a72264fe28ff0bad75a165823",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 8,
+  "question": "Which interpretive principle best applies? Two poems describe a storm differently: one as sublime nature, one as climate catastrophe. Compare",
+  "options": [
+    "Which gives the most accurate forecast",
+    "Which uses more adjectives",
+    "Which has longer lines",
+    "How form, context and speaker position shape meaning"
+  ],
+  "answerIndex": 3,
+  "explanation": "Comparative reading examines how shared subject matter is transformed by genre, history and voice.",
+  "topic": "Comparative reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T18:28:18.626Z"
+}

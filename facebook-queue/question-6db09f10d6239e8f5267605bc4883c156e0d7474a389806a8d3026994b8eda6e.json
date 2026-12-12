@@ -1,0 +1,17 @@
+{
+  "id": "6db09f10d6239e8f5267605bc4883c156e0d7474a389806a8d3026994b8eda6e",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 7,
+  "question": "POEM 2: The Well's Edge\nThey drew a circle round the well\nand called the boundary ancient law.\nA boy arrived with an empty pot;\nthe guards recited names of birth.\nThe water held the open sky,\nbut not each face was free to drink.\n\nThe contrast between open sky and restricted drinking chiefly creates:",
+  "options": [
+    "A comic reversal",
+    "A celebration of private ownership",
+    "An ethical contradiction between natural openness and social exclusion",
+    "A nostalgic picture of village harmony"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sky appears open to all, while access to water is controlled by birth. The contrast makes the social boundary look arbitrary and morally indefensible against the shared natural world. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "The Well's Edge · Contrast",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T07:28:18.626Z"
+}

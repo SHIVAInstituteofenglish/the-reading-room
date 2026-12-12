@@ -1,0 +1,17 @@
+{
+  "id": "adb31e1f4348c895eb991cdc2901a112bc7ffc15d147a31a73be29670402add6",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 39,
+  "question": "A regular stanza pattern becomes irregular at a traumatic memory. Consider whether:",
+  "options": [
+    "the poet forgot the pattern.",
+    "the poem ceases to be poetry.",
+    "formal disruption enacts psychological disturbance.",
+    "irregularity always means freedom."
+  ],
+  "answerIndex": 2,
+  "explanation": "The timed formal shift can embody rupture; its meaning depends on its relation to the poem's subject and structure.",
+  "topic": "Form",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "02715f9c56b0ac33b1bfd1f37a287619149416adc2cd1182d66547188aab7ae5",
+  "file": "chronology-matching-practice.html",
+  "number": 4,
+  "question": "Which sequence places the following literary periods in the conventional order?",
+  "options": [
+    "Augustan → Romantic → Victorian → Modernist",
+    "Romantic → Augustan → Modernist → Victorian",
+    "Victorian → Augustan → Romantic → Modernist",
+    "Modernist → Victorian → Romantic → Augustan"
+  ],
+  "answerIndex": 0,
+  "explanation": "The broad sequence is Augustan/neoclassical, Romantic, Victorian and Modernist.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T12:28:18.626Z"
+}

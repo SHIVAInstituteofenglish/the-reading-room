@@ -1,0 +1,17 @@
+{
+  "id": "635035bc133194a1769e380392639294418843091f7100724bbc7dc3f878f059",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 39,
+  "question": "Anaphora is repetition",
+  "options": [
+    "At the ends of successive clauses only",
+    "Within the middle of a single word",
+    "At the beginnings of successive clauses or lines",
+    "Across a line break only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Anaphora repeats an opening word or phrase across successive units to build emphasis and rhythm.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T08:58:18.626Z"
+}

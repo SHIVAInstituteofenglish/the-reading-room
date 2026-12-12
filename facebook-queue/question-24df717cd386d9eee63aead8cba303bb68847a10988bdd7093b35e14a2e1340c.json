@@ -1,0 +1,15 @@
+{
+  "id": "24df717cd386d9eee63aead8cba303bb68847a10988bdd7093b35e14a2e1340c",
+  "file": "tests/linguistics-language.html",
+  "number": 49,
+  "question": "A word formed from initial letters pronounced as a word?",
+  "options": [
+    "Acronym",
+    "Minimal pair"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-30T17:28:18.626Z"
+}

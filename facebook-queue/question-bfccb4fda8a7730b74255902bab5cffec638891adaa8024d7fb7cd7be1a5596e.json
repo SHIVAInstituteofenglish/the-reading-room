@@ -1,0 +1,17 @@
+{
+  "id": "bfccb4fda8a7730b74255902bab5cffec638891adaa8024d7fb7cd7be1a5596e",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 48,
+  "question": "Which feature most clearly distinguishes a stanza from a metrical foot?",
+  "options": [
+    "A stanza is always four lines",
+    "A foot must rhyme",
+    "A stanza is a single stressed syllable",
+    "A stanza is a grouped unit of lines; a foot is a rhythmic unit within a line"
+  ],
+  "answerIndex": 3,
+  "explanation": "Stanza describes line grouping; foot describes a recurring stress-syllable unit.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d987ce01f28509cf09adb6c1eb642d641f65f861b72a2f40a28f5ac0fb7cec9a",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 7,
+  "question": "Narrator calls a traveller foolish, but actions show courage. This suggests:",
+  "options": [
+    "Narrator is always right",
+    "Traveller is the poet",
+    "Limited or unreliable judgement",
+    "No perspective exists"
+  ],
+  "answerIndex": 2,
+  "explanation": "The discrepancy invites scrutiny of the narrator’s authority. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Reliability",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T23:58:18.626Z"
+}

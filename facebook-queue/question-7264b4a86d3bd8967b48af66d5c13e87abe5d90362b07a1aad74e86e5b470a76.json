@@ -1,0 +1,17 @@
+{
+  "id": "7264b4a86d3bd8967b48af66d5c13e87abe5d90362b07a1aad74e86e5b470a76",
+  "file": "chronology-400-british-literature.html",
+  "number": 16,
+  "question": "Who wrote Hamlet?",
+  "options": [
+    "William Shakespeare",
+    "John Milton",
+    "Daniel Defoe",
+    "Jane Austen"
+  ],
+  "answerIndex": 0,
+  "explanation": "William Shakespeare is the author of Hamlet. This work is associated with Elizabethan/Jacobean drama.",
+  "topic": "Author and work",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T05:28:18.626Z"
+}

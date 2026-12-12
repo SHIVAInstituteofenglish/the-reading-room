@@ -1,0 +1,17 @@
+{
+  "id": "648ff5fe5697f7a310cb787a4e99244dacb97e443ad53174e505b98f48852bea",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 3,
+  "question": "Which institution is associated with Daruwalla's Master's education?",
+  "options": [
+    "St Stephen's College, Delhi",
+    "Elphinstone College, Bombay",
+    "Government College, Ludhiana",
+    "Presidency College, Calcutta"
+  ],
+  "answerIndex": 2,
+  "explanation": "Government College, Ludhiana, associated with the University of Punjab, is identified in biographical sources.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T04:58:18.626Z"
+}

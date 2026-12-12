@@ -1,0 +1,17 @@
+{
+  "id": "fb1c78fcc49de6f4b31717e7de9e5f5c44d713c12f870139b2cd107905146bfd",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 47,
+  "question": "Which work is an unfinished narrative poem published in parts between 1819 and 1824?",
+  "options": [
+    "Don Juan",
+    "The Faerie Queene",
+    "The Prelude",
+    "The Excursion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron worked on Don Juan until his death; the poem remained unfinished.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T03:58:18.626Z"
+}

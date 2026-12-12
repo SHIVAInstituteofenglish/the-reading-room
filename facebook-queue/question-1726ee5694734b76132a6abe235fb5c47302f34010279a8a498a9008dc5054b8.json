@@ -1,0 +1,17 @@
+{
+  "id": "1726ee5694734b76132a6abe235fb5c47302f34010279a8a498a9008dc5054b8",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 36,
+  "question": "Which term best describes a poem's movement when a specific landscape becomes a vehicle for wider historical reflection?",
+  "options": [
+    "Dramatic monologue in heroic couplets",
+    "Topographical and historical imagination",
+    "Purely escapist pastoralism",
+    "Metaphysical conceit without setting"
+  ],
+  "answerIndex": 1,
+  "explanation": "Daruwalla often turns topographical detail into a way of thinking about historical forces.",
+  "topic": "Critical approach",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T21:28:18.626Z"
+}

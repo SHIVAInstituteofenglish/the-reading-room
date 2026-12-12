@@ -1,0 +1,17 @@
+{
+  "id": "f4c747d5b9bfd004f93d9e49ca422ae9f02933206b7d65990e504c47e07d950f",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 38,
+  "question": "Chauntecleer and the fox appear in?",
+  "options": [
+    "The Nun’s Priest’s Tale",
+    "The Manciple’s Tale",
+    "The Canon’s Yeoman’s Tale",
+    "The Squire’s Tale"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Nun’s Priest’s Tale retells a beast fable.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T10:28:18.626Z"
+}

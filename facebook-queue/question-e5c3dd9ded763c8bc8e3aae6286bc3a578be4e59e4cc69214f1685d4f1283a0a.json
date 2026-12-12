@@ -1,0 +1,17 @@
+{
+  "id": "e5c3dd9ded763c8bc8e3aae6286bc3a578be4e59e4cc69214f1685d4f1283a0a",
+  "file": "chronology-matching-practice.html",
+  "number": 13,
+  "question": "Arrange these Shakespeare plays by approximate composition date, earliest to latest:",
+  "options": [
+    "Richard III → The Comedy of Errors → Hamlet → The Tempest",
+    "The Comedy of Errors → Richard III → The Tempest → Hamlet",
+    "Hamlet → Richard III → The Comedy of Errors → The Tempest",
+    "The Tempest → Hamlet → Richard III → The Comedy of Errors"
+  ],
+  "answerIndex": 0,
+  "explanation": "Richard III is generally dated to c. 1592–94; The Comedy of Errors to c. 1594; Hamlet to c. 1600–01; and The Tempest to c. 1611. Dating is approximate, but this is the conventional sequence.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T16:58:18.626Z"
+}

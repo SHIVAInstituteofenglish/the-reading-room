@@ -1,0 +1,17 @@
+{
+  "id": "6855d2fb08f702f36310fa05d014b971e83c42d1ae681faa3b717f5622f45da1",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 35,
+  "question": "Approximately how long was the hiatus in Moraes's publication of new poetry?",
+  "options": [
+    "About seventeen years",
+    "About two years",
+    "About five years",
+    "About thirty years"
+  ],
+  "answerIndex": 2,
+  "explanation": "The critical biography describes a seventeen-year hiatus before his poetic voice re-emerged in the early 1980s.",
+  "topic": "Career and form",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T06:58:18.626Z"
+}

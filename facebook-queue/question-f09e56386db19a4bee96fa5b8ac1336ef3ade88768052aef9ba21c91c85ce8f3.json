@@ -1,0 +1,17 @@
+{
+  "id": "f09e56386db19a4bee96fa5b8ac1336ef3ade88768052aef9ba21c91c85ce8f3",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 31,
+  "question": "Who co-founded the Dalit Panthers and published Golpitha?",
+  "options": [
+    "Arun Kolatkar",
+    "Vinda Karandikar",
+    "Namdeo Dhasal",
+    "B. S. Mardhekar"
+  ],
+  "answerIndex": 2,
+  "explanation": "Namdeo Dhasal is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T19:28:18.626Z"
+}

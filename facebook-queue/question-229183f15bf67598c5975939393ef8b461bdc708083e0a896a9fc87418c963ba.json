@@ -1,0 +1,17 @@
+{
+  "id": "229183f15bf67598c5975939393ef8b461bdc708083e0a896a9fc87418c963ba",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 42,
+  "question": "Which award did Larkin receive in 1965?",
+  "options": [
+    "Nobel Prize in Literature",
+    "Queen’s Gold Medal for Poetry",
+    "Booker Prize",
+    "T. S. Eliot Prize"
+  ],
+  "answerIndex": 1,
+  "explanation": "Larkin received the Queen’s Gold Medal for Poetry in 1965 after The Whitsun Weddings.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T06:28:18.626Z"
+}

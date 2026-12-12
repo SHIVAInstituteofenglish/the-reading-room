@@ -1,0 +1,17 @@
+{
+  "id": "f3ef7a836fc477756c77abf78a62a84e23aa421e05cf8787792c8a46560baa71",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 15,
+  "question": "UNSEEN POEM 3: Monsoon Ledger\nThe roof records the rain in taps;\nThe lane unlearns its dusty name.\nA child folds boats from old maps,\nAnd sends each country out in flame.\n\nThe movement from roof and lane to boats is:",
+  "options": [
+    "A shift from law to courtroom",
+    "A movement from observed weather to imaginative possibility",
+    "A transition into first-person dialogue",
+    "A change from village to outer space"
+  ],
+  "answerIndex": 1,
+  "explanation": "The opening records rain's effects; the child transforms materials into creative play. The poem moves from observation to imaginative agency. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Monsoon Ledger · Movement",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T22:58:18.626Z"
+}

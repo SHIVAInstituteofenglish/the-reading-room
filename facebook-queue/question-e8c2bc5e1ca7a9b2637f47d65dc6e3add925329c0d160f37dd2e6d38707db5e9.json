@@ -1,0 +1,17 @@
+{
+  "id": "e8c2bc5e1ca7a9b2637f47d65dc6e3add925329c0d160f37dd2e6d38707db5e9",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 40,
+  "question": "On First Looking into Chapman’s Homer celebrates:",
+  "options": [
+    "Discovery of Homer through George Chapman’s translation",
+    "The first Shakespeare performance",
+    "A journey to Greece",
+    "A lost Roman manuscript"
+  ],
+  "answerIndex": 0,
+  "explanation": "Keats celebrates reading Chapman’s vigorous English translation; the poem alludes to the explorers Cortez and Balboa.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T20:28:18.626Z"
+}

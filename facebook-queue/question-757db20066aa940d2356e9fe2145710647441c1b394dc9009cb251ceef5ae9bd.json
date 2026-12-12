@@ -1,0 +1,17 @@
+{
+  "id": "757db20066aa940d2356e9fe2145710647441c1b394dc9009cb251ceef5ae9bd",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 8,
+  "question": "PASSAGE 2: At the Shrine Gate\nThe bell is quiet; breath is song.\nNo road is owned by one who walks.\nA stranger shares the water bowl;\nthe door swings wide beyond the creed.\n\nWhich Sufi concept denotes intense or divine love?:",
+  "options": [
+    "Rasa",
+    "Ishq",
+    "Dhvani",
+    "Aucitya"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ishq, often understood as intense or divine love, is central to many Sufi poetic traditions. It is distinct from the Sanskrit aesthetic concepts in the distractors. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "At the Shrine Gate · Sufi poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T20:58:18.626Z"
+}

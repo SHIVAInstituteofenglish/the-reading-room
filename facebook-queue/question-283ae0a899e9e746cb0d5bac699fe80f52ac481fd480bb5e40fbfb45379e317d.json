@@ -1,0 +1,17 @@
+{
+  "id": "283ae0a899e9e746cb0d5bac699fe80f52ac481fd480bb5e40fbfb45379e317d",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 39,
+  "question": "Which poem also belongs to the later medieval alliterative tradition?",
+  "options": [
+    "Sir Gawain and the Green Knight",
+    "The Rape of the Lock",
+    "The Prelude",
+    "The Waste Land"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sir Gawain and the Green Knight is another major alliterative long-line poem.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T04:58:18.626Z"
+}

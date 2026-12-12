@@ -1,0 +1,17 @@
+{
+  "id": "bf42ee782d07cee7f461d213e095ebb4af43f5c18c0c110bb2c676e5336ec794",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 47,
+  "question": "Which institution today preserves a direct commemorative association with Derozio through its named auditorium?",
+  "options": [
+    "Jadavpur University",
+    "University of Calcutta",
+    "Presidency University, Kolkata",
+    "Visva-Bharati"
+  ],
+  "answerIndex": 2,
+  "explanation": "The auditorium at the institution historically descended from Hindu College is known as Derozio Hall, commemorating his association with the college.",
+  "topic": "Legacy",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T17:58:18.626Z"
+}

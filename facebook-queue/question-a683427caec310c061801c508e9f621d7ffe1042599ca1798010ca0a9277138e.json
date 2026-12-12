@@ -1,0 +1,17 @@
+{
+  "id": "a683427caec310c061801c508e9f621d7ffe1042599ca1798010ca0a9277138e",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 36,
+  "question": "Blake's association with the radical publisher Joseph Johnson brought him into contact with:",
+  "options": [
+    "A circle including Mary Wollstonecraft and other reform-minded thinkers",
+    "The Lake Poets at Dove Cottage",
+    "The Pre-Raphaelite Brotherhood",
+    "The Oxford Movement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Johnson's circle included writers and thinkers such as Mary Wollstonecraft, Joseph Priestley and others engaged with reform and revolutionary debate.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T02:28:18.626Z"
+}

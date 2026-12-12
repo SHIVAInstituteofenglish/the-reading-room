@@ -1,0 +1,17 @@
+{
+  "id": "5774aae3dc64315bb56299bca1a5101ae0464382558ea6c44b1ca95ac215d8f0",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 40,
+  "question": "UNSEEN POEM 8: City at Five\nThe shutters rise like tired eyes;\nA kettle starts its small monsoon.\nThe buses comb the waking skies,\nAnd night withdraws without a tune.\n\nThe images repeatedly turn city objects into parts of:",
+  "options": [
+    "A living body and weather system",
+    "A courtroom",
+    "A battlefield",
+    "A museum"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shutters become eyes, the kettle evokes monsoon and buses comb the sky. These transformations make the city animate and organic. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "City at Five · Image pattern",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T11:28:18.626Z"
+}

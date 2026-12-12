@@ -1,0 +1,17 @@
+{
+  "id": "55f3cd9137731eb36567dc959924f1a39429506cdb5c6b1dff7852812d51f0ac",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 45,
+  "question": "Which poet received the Sahitya Akademi Award posthumously in 1999 for The Collected Poems?",
+  "options": [
+    "Keki N. Daruwalla",
+    "Jayanta Mahapatra",
+    "Arun Kolatkar",
+    "A. K. Ramanujan"
+  ],
+  "answerIndex": 3,
+  "explanation": "A. K. Ramanujan is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T02:28:18.626Z"
+}

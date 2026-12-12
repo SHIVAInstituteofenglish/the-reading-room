@@ -1,0 +1,17 @@
+{
+  "id": "af09a954e403cf6f45451b97bc5c0089cbe3a051ac3fbd17a7af033eeb8306fe",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 43,
+  "question": "Astrophel is:",
+  "options": [
+    "An elegy on Sir Philip Sidney",
+    "A sonnet sequence by Sidney",
+    "A pastoral comedy",
+    "A book of The Faerie Queene"
+  ],
+  "answerIndex": 0,
+  "explanation": "Astrophel is Spenser's pastoral elegy commemorating Sir Philip Sidney, published in 1595.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T10:58:18.626Z"
+}

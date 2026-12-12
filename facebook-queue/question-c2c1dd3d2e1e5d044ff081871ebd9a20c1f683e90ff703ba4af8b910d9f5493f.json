@@ -1,0 +1,17 @@
+{
+  "id": "c2c1dd3d2e1e5d044ff081871ebd9a20c1f683e90ff703ba4af8b910d9f5493f",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 37,
+  "question": "The Harvest Bow is especially associated with which theme?",
+  "options": [
+    "The father-son bond and inherited craft",
+    "The collapse of the Roman Empire",
+    "The sea voyage",
+    "The Irish language revival"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Harvest Bow turns a handmade object by Heaney’s father into a symbol of affection, memory and artistic inheritance.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T20:28:18.626Z"
+}

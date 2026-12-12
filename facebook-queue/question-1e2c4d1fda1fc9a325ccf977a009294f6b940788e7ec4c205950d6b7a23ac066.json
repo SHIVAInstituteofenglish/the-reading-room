@@ -1,0 +1,17 @@
+{
+  "id": "1e2c4d1fda1fc9a325ccf977a009294f6b940788e7ec4c205950d6b7a23ac066",
+  "file": "chronology-400-british-literature.html",
+  "number": 19,
+  "question": "Match each author with the correct work: A. William Shakespeare; B. John Milton; C. Daniel Defoe; D. Jane Austen",
+  "options": [
+    "William Shakespeare — Hamlet; John Milton — Paradise Lost; Daniel Defoe — Robinson Crusoe; Jane Austen — Pride and Prejudice",
+    "John Milton — Hamlet; William Shakespeare — Paradise Lost; Daniel Defoe — Robinson Crusoe; Jane Austen — Pride and Prejudice",
+    "William Shakespeare — Robinson Crusoe; John Milton — Hamlet; Daniel Defoe — Paradise Lost; Jane Austen — Pride and Prejudice",
+    "Jane Austen — Pride and Prejudice; Daniel Defoe — Robinson Crusoe; John Milton — Paradise Lost; William Shakespeare — Hamlet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Correct matches: William Shakespeare — Hamlet; John Milton — Paradise Lost; Daniel Defoe — Robinson Crusoe; Jane Austen — Pride and Prejudice.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1ec1d4d7260a73640e12258ecba6ace9681f22915f15d3b660bf3fa61cc3b584",
+  "file": "people-development-environment.html",
+  "number": 26,
+  "question": "High BOD in water generally suggests",
+  "options": [
+    "High biodegradable organic pollution",
+    "Exceptionally pure water",
+    "No microbial activity",
+    "Absence of nutrients"
+  ],
+  "answerIndex": 0,
+  "explanation": "High BOD can deplete dissolved oxygen and stress aquatic organisms.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T16:58:18.626Z"
+}

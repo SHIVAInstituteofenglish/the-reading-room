@@ -1,0 +1,17 @@
+{
+  "id": "546af233696492d7120baf6e744b60c1025d4bd5a4b9f10fd83c95e7249b2a79",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 99,
+  "question": "Constructive feedback is",
+  "options": [
+    "Vague and personal",
+    "Specific, timely and linked to next steps",
+    "Only a grade",
+    "Delayed indefinitely"
+  ],
+  "answerIndex": 1,
+  "explanation": "Good feedback identifies strengths and actionable improvements.",
+  "topic": "Teaching Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-15T04:58:18.626Z"
+}

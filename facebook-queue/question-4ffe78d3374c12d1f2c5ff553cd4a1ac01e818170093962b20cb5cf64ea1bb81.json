@@ -1,0 +1,17 @@
+{
+  "id": "4ffe78d3374c12d1f2c5ff553cd4a1ac01e818170093962b20cb5cf64ea1bb81",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 3,
+  "question": "Which brother was a leading Pre-Raphaelite painter and poet?",
+  "options": [
+    "William Michael Rossetti",
+    "George Herbert",
+    "Dante Gabriel Rossetti",
+    "Elizabeth Barrett Browning"
+  ],
+  "answerIndex": 2,
+  "explanation": "Dante Gabriel Rossetti was a central Pre-Raphaelite figure.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T13:28:18.626Z"
+}

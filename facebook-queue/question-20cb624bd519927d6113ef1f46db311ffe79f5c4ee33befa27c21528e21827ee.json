@@ -1,0 +1,17 @@
+{
+  "id": "20cb624bd519927d6113ef1f46db311ffe79f5c4ee33befa27c21528e21827ee",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 41,
+  "question": "The poem's relation to Christianity is best described as:",
+  "options": [
+    "Critical of abuses but deeply engaged with Christian teaching",
+    "A rejection of all Christian doctrine",
+    "Entirely secular",
+    "A defence of clerical corruption"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its reformist criticism grows from sustained Christian moral and theological concerns.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T05:58:18.626Z"
+}

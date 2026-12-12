@@ -1,0 +1,17 @@
+{
+  "id": "3eab234a046f54525ef37ecd441f89e8cc066a22a2eb94097c5162b405064fe9",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 7,
+  "question": "Hopkins’s poetry collection Poems was first published in:",
+  "options": [
+    "1918",
+    "1889",
+    "1875",
+    "1866"
+  ],
+  "answerIndex": 0,
+  "explanation": "Poems of Gerard Manley Hopkins was published posthumously in 1918, edited by Robert Bridges.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T20:58:18.626Z"
+}

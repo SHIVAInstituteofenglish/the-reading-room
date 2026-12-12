@@ -1,0 +1,17 @@
+{
+  "id": "7168e144bafc291cc7fd4bee8eb2075889184afa786e05873ce51a446b470f08",
+  "file": "advanced-psychoanalysis-literary-theory-50-question-challenge.html",
+  "number": 11,
+  "question": "Which scholar is most directly associated with repression?",
+  "options": [
+    "Claude Lévi-Strauss",
+    "Vladimir Propp",
+    "Sigmund Freud",
+    "Ferdinand de Saussure"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sigmund Freud is associated with repression. Repressed material remains psychically active and may return in disguised forms.",
+  "topic": "repression",
+  "kind": "question",
+  "scheduledAt": "2026-12-17T20:58:18.626Z"
+}

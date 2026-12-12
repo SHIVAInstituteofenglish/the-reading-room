@@ -1,0 +1,17 @@
+{
+  "id": "347a70d79248db0b74f405f7e4eef8ba221f12f66985793c723a22b3d29dd82a",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 41,
+  "question": "Terza rima, associated with Dante, typically uses",
+  "options": [
+    "Interlocking tercets: aba bcb cdc",
+    "Couplets throughout",
+    "Four-line abab stanzas",
+    "Unrhymed iambic pentameter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Terza rima interlocks three-line stanzas through the middle rhyme: aba bcb cdc.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T16:58:18.626Z"
+}

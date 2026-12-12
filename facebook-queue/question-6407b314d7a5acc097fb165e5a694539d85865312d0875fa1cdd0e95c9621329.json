@@ -1,0 +1,17 @@
+{
+  "id": "6407b314d7a5acc097fb165e5a694539d85865312d0875fa1cdd0e95c9621329",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 15,
+  "question": "The marginal glosses in the 1817 version of The Rime of the Ancient Mariner primarily:",
+  "options": [
+    "Provide a parallel explanatory commentary on the narrative",
+    "Replace the poem's stanzas",
+    "Identify the historical wedding guest",
+    "Give a complete prose translation"
+  ],
+  "answerIndex": 0,
+  "explanation": "The glosses, added in the 1817 Sibylline Leaves text, offer a second interpretive voice that summarises and comments on the poem's events.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T07:28:18.626Z"
+}

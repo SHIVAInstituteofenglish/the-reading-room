@@ -1,0 +1,17 @@
+{
+  "id": "bf2b1b5dd3b22e2053bf525e90660d00a5b2e64297de6e7ac88173ecbb3bae59",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 22,
+  "question": "The Garden's 'mind' is figured as capable of",
+  "options": [
+    "creating its own inward paradise",
+    "abolishing all memory",
+    "replacing the natural world with machinery",
+    "restoring the Roman Empire"
+  ],
+  "answerIndex": 0,
+  "explanation": "Marvell's garden imagery leads toward the mind's capacity to create an inward world beyond ordinary sensory experience.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T20:58:18.626Z"
+}

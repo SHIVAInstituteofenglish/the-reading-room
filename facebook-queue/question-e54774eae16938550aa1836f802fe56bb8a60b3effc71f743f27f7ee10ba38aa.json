@@ -1,0 +1,17 @@
+{
+  "id": "e54774eae16938550aa1836f802fe56bb8a60b3effc71f743f27f7ee10ba38aa",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 46,
+  "question": "Which description best fits a ghazal?",
+  "options": [
+    "An unrhymed dramatic speech",
+    "Linked couplets governed by rhyme and refrain conventions",
+    "A fourteen-line poem in three quatrains",
+    "A narrative song"
+  ],
+  "answerIndex": 1,
+  "explanation": "The ghazal consists of couplets with conventions such as qafia and radif; couplets can be relatively autonomous.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T10:28:18.626Z"
+}

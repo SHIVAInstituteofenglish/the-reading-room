@@ -1,0 +1,17 @@
+{
+  "id": "a62a56c28db602f1a1552868c4f9825222fa6addb32ddc10fff5227440f03e22",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 28,
+  "question": "The mother’s final remark expresses:",
+  "options": [
+    "Anger",
+    "Fear",
+    "Regret",
+    "Gratitude that her children were spared"
+  ],
+  "answerIndex": 3,
+  "explanation": "Her final words direct attention from her pain to her children’s safety.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T21:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "71f38ba112b1951de3854c536515693c72d0b62c4295a6ce67db2ea0ad82d4e3",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 3,
+  "question": "Important patron and court connection?",
+  "options": [
+    "John of Gaunt",
+    "Thomas Becket",
+    "William Marshal",
+    "Thomas More"
+  ],
+  "answerIndex": 0,
+  "explanation": "John of Gaunt was a major patron and political figure.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T16:58:18.626Z"
+}

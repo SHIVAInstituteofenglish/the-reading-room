@@ -1,0 +1,17 @@
+{
+  "id": "bbcc97a969ae14a5110273b57d24b27bbb8e536c1b2928651e81ac2645076d89",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 3,
+  "question": "Apostrophe in poetic rhetoric means",
+  "options": [
+    "omitting a letter",
+    "repeating a stanza",
+    "addressing an absent person, abstraction or non-human entity",
+    "marking a foot boundary"
+  ],
+  "answerIndex": 2,
+  "explanation": "Apostrophe is direct address to someone absent, dead, abstract or non-human.",
+  "topic": "A",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T07:28:18.626Z"
+}

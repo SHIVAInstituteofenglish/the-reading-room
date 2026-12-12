@@ -1,0 +1,17 @@
+{
+  "id": "f48b56962078c555f26db91c1004c3d8c819b5e9fa0e509ab4b860be0f3c1ab2",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 44,
+  "question": "What defines a traditional villanelle?",
+  "options": [
+    "Three interlocking rhymes",
+    "One repeated end-word in every line",
+    "Unrhymed pentameter",
+    "Two refrains and two rhyme sounds"
+  ],
+  "answerIndex": 3,
+  "explanation": "The villanelle uses two recurring refrains and two rhyme sounds.",
+  "topic": "Villanelle",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T09:28:18.626Z"
+}

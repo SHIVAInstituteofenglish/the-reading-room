@@ -1,0 +1,17 @@
+{
+  "id": "8ed48e07506523659657cd15319400ccaca7ce71ed5cb6385aa4442c0b43c0bc",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 11,
+  "question": "A poem directly addresses a dead friend. Identify the figure.",
+  "options": [
+    "Anaphora",
+    "Enjambment",
+    "Apostrophe",
+    "Synecdoche"
+  ],
+  "answerIndex": 2,
+  "explanation": "Apostrophe addresses an absent, dead or nonhuman addressee, often foregrounding intimacy and absence.",
+  "topic": "Rhetorical address",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T19:58:18.626Z"
+}

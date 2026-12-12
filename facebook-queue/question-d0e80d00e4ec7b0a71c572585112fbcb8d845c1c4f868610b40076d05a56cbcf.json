@@ -1,0 +1,17 @@
+{
+  "id": "d0e80d00e4ec7b0a71c572585112fbcb8d845c1c4f868610b40076d05a56cbcf",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 46,
+  "question": "Which statement about Birkbeck is accurate?",
+  "options": [
+    "He earned a doctorate there",
+    "He attended philosophy classes but did not complete a degree",
+    "He studied English there",
+    "He became its professor"
+  ],
+  "answerIndex": 1,
+  "explanation": "He attended philosophy classes at Birkbeck without completing the BA programme.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T06:28:18.626Z"
+}

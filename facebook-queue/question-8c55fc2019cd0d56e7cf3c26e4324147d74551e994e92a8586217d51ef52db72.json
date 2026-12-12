@@ -1,0 +1,17 @@
+{
+  "id": "8c55fc2019cd0d56e7cf3c26e4324147d74551e994e92a8586217d51ef52db72",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 49,
+  "question": "‘Confessional poet’ is best understood as:",
+  "options": [
+    "A useful critical description, not a complete definition",
+    "Proof all poems are legal testimony",
+    "A label excluding craft",
+    "A synonym for devotional poet"
+  ],
+  "answerIndex": 0,
+  "explanation": "The term highlights self-revelation but cannot replace analysis of form, persona and context.",
+  "topic": "Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T02:58:18.626Z"
+}

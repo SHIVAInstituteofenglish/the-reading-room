@@ -1,0 +1,17 @@
+{
+  "id": "d7874d18b451f9eeef171e2bb133334a0984acd50d5adb71b0f781cbe4acfdcf",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 30,
+  "question": "The Mutability Cantos are associated with:",
+  "options": [
+    "An unfinished continuation or fragment linked to The Faerie Queene",
+    "The opening of The Shepheardes Calender",
+    "A sonnet sequence",
+    "A prose defence of poetry"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Mutability Cantos survive as an unfinished fragment connected with the larger Faerie Queene project.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T04:28:18.626Z"
+}

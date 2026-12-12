@@ -1,0 +1,17 @@
+{
+  "id": "32c63851c72f0d304e8b6b13df3dd7a0eadfde9bba6eb9069b88de3dd97a6c33",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 38,
+  "question": "Heaney’s 1999 translation of which Old English epic became widely celebrated?",
+  "options": [
+    "The Battle of Maldon",
+    "Beowulf",
+    "The Wanderer",
+    "The Dream of the Rood"
+  ],
+  "answerIndex": 1,
+  "explanation": "Heaney’s translation of Beowulf was published in 1999 and won the Whitbread Book of the Year.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T20:58:18.626Z"
+}

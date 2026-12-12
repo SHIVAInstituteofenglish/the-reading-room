@@ -1,0 +1,17 @@
+{
+  "id": "0d7c0bfd88313defe48949ab3214a65b5bbe1abfd75e1c41b656d54276155b38",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 41,
+  "question": "The Spenserian stanza consists of",
+  "options": [
+    "four tetrameter couplets",
+    "six lines of alternating trimeter and pentameter",
+    "eight iambic pentameter lines",
+    "eight pentameter lines followed by an alexandrine"
+  ],
+  "answerIndex": 3,
+  "explanation": "Its nine lines rhyme ababbcbcc, with the final alexandrine giving a measured close. This is a recurring UGC NET assessment skill: candidates should identify the precise concept, distinguish it from neighbouring terms and support interpretation with relevant textual or historical evidence.",
+  "topic": "Renaissance",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T16:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "88cdc738dc36256f9e07aa0421016bb270b7af6a70d9e3bc64e830302fc71eaa",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 4,
+  "question": "Which pair of words is synonymous? Word set: hapless, unfortunate, providential, laudable.",
+  "options": [
+    "providential — laudable",
+    "hapless — providential",
+    "unfortunate — laudable",
+    "hapless — unfortunate"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both mean unlucky.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T12:28:18.626Z"
+}

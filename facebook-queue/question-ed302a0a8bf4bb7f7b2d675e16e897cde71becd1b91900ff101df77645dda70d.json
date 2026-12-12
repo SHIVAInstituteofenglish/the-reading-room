@@ -1,0 +1,17 @@
+{
+  "id": "ed302a0a8bf4bb7f7b2d675e16e897cde71becd1b91900ff101df77645dda70d",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 43,
+  "question": "Which position did Larkin decline in 1984?",
+  "options": [
+    "President of the Royal Society",
+    "Master of Balliol College",
+    "Poet Laureate",
+    "British Poet in Residence"
+  ],
+  "answerIndex": 2,
+  "explanation": "He declined the offer to succeed John Betjeman as Poet Laureate.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T06:58:18.626Z"
+}

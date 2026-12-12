@@ -1,0 +1,17 @@
+{
+  "id": "f07d0c70f9e2ab56a9e8d7e4a57d3d7c6f636568634af6266713cb3b2aa61d26",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 5,
+  "question": "PASSAGE 1: The Weaver's Song\nThe shuttle crosses, thread by thread;\nno king can wear the cloth alone.\nThe loom remembers every hand,\nthough ledgers write the merchant's name.\n\nA Marxist reading would ask:",
+  "options": [
+    "Whether the poem follows a sonnet rhyme scheme",
+    "Which mythological metre is used",
+    "Whether the speaker is omniscient",
+    "Who produces the cloth, who owns it and who receives recognition"
+  ],
+  "answerIndex": 3,
+  "explanation": "Marxist criticism investigates production, ownership, labour and ideology. The loom and ledger expose unequal distributions of reward and recognition. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Weaver's Song · Critical approach",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T19:28:18.626Z"
+}

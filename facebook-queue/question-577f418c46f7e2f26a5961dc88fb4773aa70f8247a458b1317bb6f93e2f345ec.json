@@ -1,0 +1,17 @@
+{
+  "id": "577f418c46f7e2f26a5961dc88fb4773aa70f8247a458b1317bb6f93e2f345ec",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 17,
+  "question": "‘Nirguna’ refers to the divine as",
+  "options": [
+    "Formless or beyond attributes",
+    "Represented only by an image",
+    "A king made divine",
+    "Confined to one place"
+  ],
+  "answerIndex": 0,
+  "explanation": "Nirguna means without qualities or attributes; it contrasts with saguna devotion to a deity with form and attributes.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T04:58:18.626Z"
+}

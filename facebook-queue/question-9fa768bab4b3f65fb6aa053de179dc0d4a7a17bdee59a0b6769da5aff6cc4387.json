@@ -1,0 +1,17 @@
+{
+  "id": "9fa768bab4b3f65fb6aa053de179dc0d4a7a17bdee59a0b6769da5aff6cc4387",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 33,
+  "question": "What does the poem 'Hawk' most centrally invite readers to consider?",
+  "options": [
+    "Predatory power, vision and the natural world's unsentimental force",
+    "The harmlessness of all animals",
+    "A comic domestic quarrel",
+    "The speaker's nostalgia for school"
+  ],
+  "answerIndex": 0,
+  "explanation": "The hawk's predatory force and physical presence invite reflection on power and survival.",
+  "topic": "Poem study",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T19:58:18.626Z"
+}

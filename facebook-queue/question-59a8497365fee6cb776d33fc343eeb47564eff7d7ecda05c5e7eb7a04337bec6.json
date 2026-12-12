@@ -1,0 +1,17 @@
+{
+  "id": "59a8497365fee6cb776d33fc343eeb47564eff7d7ecda05c5e7eb7a04337bec6",
+  "file": "communication-ict-digital-learning.html",
+  "number": 45,
+  "question": "Phishing attempts to",
+  "options": [
+    "Steal sensitive information through deception",
+    "Improve bandwidth",
+    "Compress video",
+    "Create accessible files"
+  ],
+  "answerIndex": 0,
+  "explanation": "Phishing uses deceptive messages or sites to obtain credentials and data.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T17:58:18.626Z"
+}

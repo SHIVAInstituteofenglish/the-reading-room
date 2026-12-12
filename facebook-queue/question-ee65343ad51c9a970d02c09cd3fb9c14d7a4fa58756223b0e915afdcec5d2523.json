@@ -1,0 +1,17 @@
+{
+  "id": "ee65343ad51c9a970d02c09cd3fb9c14d7a4fa58756223b0e915afdcec5d2523",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 39,
+  "question": "Who is associated with écriture féminine and the essay ‘The Laugh of the Medusa’?",
+  "options": [
+    "Julia Kristeva",
+    "Luce Irigaray",
+    "Hélène Cixous",
+    "Simone de Beauvoir"
+  ],
+  "answerIndex": 2,
+  "explanation": "Cixous associates écriture féminine with challenging phallocentric structures and opening language to embodied, plural expression.",
+  "topic": "French feminism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T20:58:18.626Z"
+}

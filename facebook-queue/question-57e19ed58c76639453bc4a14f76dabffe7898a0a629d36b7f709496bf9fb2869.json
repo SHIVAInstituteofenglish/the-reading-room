@@ -1,0 +1,17 @@
+{
+  "id": "57e19ed58c76639453bc4a14f76dabffe7898a0a629d36b7f709496bf9fb2869",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 30,
+  "question": "Which statement about Arnold’s New Poems is correct?",
+  "options": [
+    "It appeared in 1867 and included ‘Dover Beach’ and ‘Rugby Chapel’",
+    "It appeared in 1849 and included ‘The Forsaken Merman’",
+    "It appeared in 1853 and included ‘The Scholar-Gipsy’",
+    "It appeared in 1880 and included ‘The Study of Poetry’"
+  ],
+  "answerIndex": 0,
+  "explanation": "New Poems (1867) brought together important later works, including ‘Dover Beach’ and ‘Rugby Chapel’.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T21:28:18.626Z"
+}

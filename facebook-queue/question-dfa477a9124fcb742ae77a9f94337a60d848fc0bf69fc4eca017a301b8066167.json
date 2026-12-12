@@ -1,0 +1,17 @@
+{
+  "id": "dfa477a9124fcb742ae77a9f94337a60d848fc0bf69fc4eca017a301b8066167",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 30,
+  "question": "Byzantium in “Sailing to Byzantium” represents",
+  "options": [
+    "a documentary travel destination",
+    "artistic permanence beyond bodily decay",
+    "democracy",
+    "childhood nostalgia"
+  ],
+  "answerIndex": 1,
+  "explanation": "Byzantium becomes an ideal of crafted art and spiritual transformation.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T01:28:18.626Z"
+}

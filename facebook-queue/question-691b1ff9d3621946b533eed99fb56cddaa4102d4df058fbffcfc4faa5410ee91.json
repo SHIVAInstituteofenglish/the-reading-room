@@ -1,0 +1,17 @@
+{
+  "id": "691b1ff9d3621946b533eed99fb56cddaa4102d4df058fbffcfc4faa5410ee91",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 19,
+  "question": "Peripeteia means",
+  "options": [
+    "Recognition of identity",
+    "A chorus speech",
+    "Reversal of the situation",
+    "The final moral lesson"
+  ],
+  "answerIndex": 2,
+  "explanation": "Peripeteia is a reversal in the course of action, ideally arising from the plot’s internal structure.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T03:58:18.626Z"
+}

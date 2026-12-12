@@ -1,0 +1,17 @@
+{
+  "id": "c468c93a0b6fedba91707bf5bbc6e6f01dd6a3ee0fa54c22bf09c019162b0f9f",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 50,
+  "question": "UNSEEN POEM 10: The Seed\nA seed divides the patient ground;\nNo trumpet marks its hidden art.\nThe dark is not a wall of sound,\nBut soil that lends the root a start.\n\nThe poem's argument is best described as valuing:",
+  "options": [
+    "Loud achievement",
+    "Visible competition",
+    "Hidden processes that make emergence possible",
+    "Darkness unrelated to growth"
+  ],
+  "answerIndex": 2,
+  "explanation": "The seed works quietly, the trumpet is absent and darkness becomes sustaining soil. The poem values unseen preparation over spectacle. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Seed · Critical appreciation",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T16:28:18.626Z"
+}

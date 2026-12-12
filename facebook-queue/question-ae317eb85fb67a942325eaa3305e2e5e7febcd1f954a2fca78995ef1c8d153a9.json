@@ -1,0 +1,17 @@
+{
+  "id": "ae317eb85fb67a942325eaa3305e2e5e7febcd1f954a2fca78995ef1c8d153a9",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 35,
+  "question": "Epistle to Dr Arbuthnot (1735) is notable as:",
+  "options": [
+    "A personal and satirical defence of Pope's poetic character",
+    "A translation of Horace's Odes",
+    "A pastoral elegy for Arabella Fermor",
+    "A tragedy in heroic couplets"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem combines autobiographical self-presentation, literary satire and defence against hostile critics.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T01:28:18.626Z"
+}

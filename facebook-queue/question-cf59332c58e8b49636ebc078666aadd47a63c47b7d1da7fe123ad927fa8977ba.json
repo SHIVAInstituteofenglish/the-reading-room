@@ -1,0 +1,17 @@
+{
+  "id": "cf59332c58e8b49636ebc078666aadd47a63c47b7d1da7fe123ad927fa8977ba",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 33,
+  "question": "Who developed an archetypal system of modes, symbols, myths and genres in Anatomy of Criticism?",
+  "options": [
+    "Northrop Frye",
+    "James Frazer",
+    "T. S. Eliot",
+    "F. R. Leavis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Frye relates literary modes, symbols, myths and genres to recurring structures across literary history.",
+  "topic": "Archetypal criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T17:58:18.626Z"
+}

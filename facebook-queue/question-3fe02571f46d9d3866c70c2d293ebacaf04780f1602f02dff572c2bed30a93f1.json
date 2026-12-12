@@ -1,0 +1,17 @@
+{
+  "id": "3fe02571f46d9d3866c70c2d293ebacaf04780f1602f02dff572c2bed30a93f1",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 2,
+  "question": "A poem moves from short declarative clauses to a long, interrupted sentence. What should be examined?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 1,
+  "explanation": "The syntactic change alters pace and may enact mounting pressure or hesitation.",
+  "topic": "Syntax",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T22:28:18.626Z"
+}

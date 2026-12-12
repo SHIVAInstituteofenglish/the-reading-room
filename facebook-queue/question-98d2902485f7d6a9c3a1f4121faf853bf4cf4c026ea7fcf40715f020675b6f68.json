@@ -1,0 +1,17 @@
+{
+  "id": "98d2902485f7d6a9c3a1f4121faf853bf4cf4c026ea7fcf40715f020675b6f68",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 43,
+  "question": "Zeugma occurs when",
+  "options": [
+    "A phrase is repeated at the end of each line",
+    "An abstract idea is addressed",
+    "One word governs or relates to two or more others in different senses or applications",
+    "A sound is imitated by a word"
+  ],
+  "answerIndex": 2,
+  "explanation": "Zeugma links multiple words to one governing term, sometimes with a shift in meaning or grammatical relation.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T11:58:18.626Z"
+}

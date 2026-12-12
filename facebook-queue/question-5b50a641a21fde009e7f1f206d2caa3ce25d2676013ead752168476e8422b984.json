@@ -1,0 +1,17 @@
+{
+  "id": "5b50a641a21fde009e7f1f206d2caa3ce25d2676013ead752168476e8422b984",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 7,
+  "question": "Which patron received the dedication of The Rape of Lucrece?",
+  "options": [
+    "Henry Wriothesley, Earl of Southampton",
+    "Francis Bacon",
+    "George Carey",
+    "Thomas Walsingham"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem's dedication is addressed to the Earl of Southampton, as was Venus and Adonis.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T13:58:18.626Z"
+}

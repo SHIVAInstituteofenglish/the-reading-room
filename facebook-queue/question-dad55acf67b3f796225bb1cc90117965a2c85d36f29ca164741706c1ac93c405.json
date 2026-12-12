@@ -1,0 +1,17 @@
+{
+  "id": "dad55acf67b3f796225bb1cc90117965a2c85d36f29ca164741706c1ac93c405",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 27,
+  "question": "Which Ali collection is a book-length elegy for his mother?",
+  "options": [
+    "The Half-Inch Himalayas",
+    "The Beloved Witness",
+    "Rooms Are Never Finished",
+    "A Nostalgist's Map of America"
+  ],
+  "answerIndex": 2,
+  "explanation": "Rooms Are Never Finished is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T17:28:18.626Z"
+}

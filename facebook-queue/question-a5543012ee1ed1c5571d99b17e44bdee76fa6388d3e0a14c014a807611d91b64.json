@@ -1,0 +1,17 @@
+{
+  "id": "a5543012ee1ed1c5571d99b17e44bdee76fa6388d3e0a14c014a807611d91b64",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 36,
+  "question": "Shelley’s famous claim that poets are:",
+  "options": [
+    "“the unacknowledged legislators of the world”",
+    "“the mirrors of gigantic shadows”",
+    "“the makers of history”",
+    "“the guardians of the state”"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley argues that poets shape moral and imaginative life, influencing social possibilities beyond formal political office.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T02:28:18.626Z"
+}

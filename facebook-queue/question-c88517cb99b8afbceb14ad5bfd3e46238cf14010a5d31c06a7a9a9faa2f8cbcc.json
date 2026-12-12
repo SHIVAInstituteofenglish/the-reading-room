@@ -1,0 +1,17 @@
+{
+  "id": "c88517cb99b8afbceb14ad5bfd3e46238cf14010a5d31c06a7a9a9faa2f8cbcc",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 35,
+  "question": "A slant or half-rhyme typically involves",
+  "options": [
+    "Exact identity of the entire final syllable",
+    "A repeated line at each stanza ending",
+    "An imperfect correspondence of sounds rather than a full rhyme",
+    "The absence of any sound relation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Slant rhyme creates partial sound correspondence, often through consonance or assonance without full rhyme.",
+  "topic": "Sound & pattern",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T06:58:18.626Z"
+}

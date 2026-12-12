@@ -1,0 +1,17 @@
+{
+  "id": "db6ceb53015c7dcb00d082ec87f92d70611cd5f561184b4d78e26f03e480910c",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 37,
+  "question": "PASSAGE 8: The Hill's Testimony\nThe road arrives with numbered stones;\nthe forest loses one more name.\nA grandmother knows each bend;\nthe surveyor calls them all the same.\n\nThe forest losing a name suggests:",
+  "options": [
+    "Trees literally cannot speak",
+    "Erasure of ecological and cultural knowledge through development",
+    "A celebration of road construction",
+    "The permanence of all place names"
+  ],
+  "answerIndex": 1,
+  "explanation": "Loss of a name can mean loss of biodiversity, local memory and linguistic knowledge. Development changes land and the ways people know it. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Hill's Testimony · Language and environment",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T11:28:18.626Z"
+}

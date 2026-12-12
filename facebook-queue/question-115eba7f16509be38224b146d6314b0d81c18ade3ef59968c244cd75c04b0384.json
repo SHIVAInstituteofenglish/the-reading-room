@@ -1,0 +1,17 @@
+{
+  "id": "115eba7f16509be38224b146d6314b0d81c18ade3ef59968c244cd75c04b0384",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 7,
+  "question": "In which year was The Defence of Poesy first published?",
+  "options": [
+    "1579",
+    "1586",
+    "1595",
+    "1609"
+  ],
+  "answerIndex": 2,
+  "explanation": "The treatise appeared posthumously in 1595, although it was composed earlier.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T06:28:18.626Z"
+}

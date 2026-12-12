@@ -1,0 +1,17 @@
+{
+  "id": "ccaf203998d4ae5dab7cb9b3262afb90d342c928c53d7d3b5e51f05b5a290c7a",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 46,
+  "question": "The compass image suggests",
+  "options": [
+    "Distance destroys love",
+    "The lovers remain joined despite separation",
+    "Love is commerce",
+    "Geometry replaces theology"
+  ],
+  "answerIndex": 1,
+  "explanation": "One compass leg moves while the other anchors, yet both remain connected.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T21:28:18.626Z"
+}

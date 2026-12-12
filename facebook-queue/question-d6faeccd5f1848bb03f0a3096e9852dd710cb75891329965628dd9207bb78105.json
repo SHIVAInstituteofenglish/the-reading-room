@@ -1,0 +1,17 @@
+{
+  "id": "d6faeccd5f1848bb03f0a3096e9852dd710cb75891329965628dd9207bb78105",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 28,
+  "question": "Which statement about Rossetti’s religious writing is accurate?",
+  "options": [
+    "Sing-Song: A Nursery Rhyme Book",
+    "A Pageant and Other Poems",
+    "Time Flies: A Reading Diary",
+    "Devotional prose and poetry are substantial parts of her work"
+  ],
+  "answerIndex": 3,
+  "explanation": "Her Anglican faith informs writing on scripture, mortality and spiritual discipline.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T01:58:18.626Z"
+}

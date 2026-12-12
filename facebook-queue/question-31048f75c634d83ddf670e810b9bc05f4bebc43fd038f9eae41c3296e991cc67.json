@@ -1,0 +1,17 @@
+{
+  "id": "31048f75c634d83ddf670e810b9bc05f4bebc43fd038f9eae41c3296e991cc67",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 50,
+  "question": "COMPARATIVE PASSAGE 10: The Last Reading\nA poem travels hand to hand;\nits first room cannot be retrieved.\nEach reader adds a window there,\nyet not all meanings are believed.\n\nWhich framework best integrates textual form, historical context and readerly activity?",
+  "options": [
+    "A single-author biography",
+    "An integrated reception-oriented comparative approach",
+    "Purely statistical word counting",
+    "A claim that texts have no material history"
+  ],
+  "answerIndex": 1,
+  "explanation": "An integrated approach considers formal features, changing contexts and reader activity. It avoids rigid authorial control and unrestricted interpretive relativism. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Last Reading · Synthesis",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T18:28:18.626Z"
+}

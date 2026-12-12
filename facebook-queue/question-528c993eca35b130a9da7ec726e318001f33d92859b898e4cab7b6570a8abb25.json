@@ -1,0 +1,17 @@
+{
+  "id": "528c993eca35b130a9da7ec726e318001f33d92859b898e4cab7b6570a8abb25",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 18,
+  "question": "The Lady’s arrival at Camelot creates tension between",
+  "options": [
+    "comic reconciliation",
+    "artistic isolation, desire and social recognition",
+    "rejection of imagery",
+    "legal history"
+  ],
+  "answerIndex": 1,
+  "explanation": "The movement from representation into life carries a cost.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T19:28:18.626Z"
+}

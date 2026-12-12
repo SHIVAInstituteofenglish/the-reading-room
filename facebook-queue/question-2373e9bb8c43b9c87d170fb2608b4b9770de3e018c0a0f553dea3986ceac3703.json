@@ -1,0 +1,17 @@
+{
+  "id": "2373e9bb8c43b9c87d170fb2608b4b9770de3e018c0a0f553dea3986ceac3703",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 16,
+  "question": "Which work is a sonnet sequence by Sidney?",
+  "options": [
+    "Astrophil and Stella",
+    "The Faerie Queene",
+    "The Shepheardes Calender",
+    "The Temple"
+  ],
+  "answerIndex": 0,
+  "explanation": "Astrophil and Stella is a sequence of sonnets and songs exploring desire and poetic self-consciousness.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T10:58:18.626Z"
+}

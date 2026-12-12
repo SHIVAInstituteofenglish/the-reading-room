@@ -1,0 +1,17 @@
+{
+  "id": "e744b8543a815f2232b63933f9b9b80b26d3cef3b98b83b670bbbf56baaa34d4",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 25,
+  "question": "Long flowing lines alternate with abrupt one-word lines at decisions. The contrast may:",
+  "options": [
+    "materialise changes in pace, emphasis or psychological pressure.",
+    "make line length decorative.",
+    "establish identical metre throughout.",
+    "remove narrative."
+  ],
+  "answerIndex": 0,
+  "explanation": "Line length shapes rhythm and visual emphasis; abrupt lines can arrest movement or isolate a decision.",
+  "topic": "Lineation",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T01:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6db8fe7f5eb97a7925376fed360f9a9eb87c5ef17104f760e3c3ac8e65a80a2f",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 3,
+  "question": "Which family member was Wordsworth's close companion and fellow journal-keeper?",
+  "options": [
+    "Mary Hutchinson",
+    "Annette Vallon",
+    "Dorothy Wordsworth",
+    "Sara Coleridge"
+  ],
+  "answerIndex": 2,
+  "explanation": "His sister Dorothy was his lifelong companion; her journals record landscapes and experiences that illuminate his poetic life.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T12:58:18.626Z"
+}

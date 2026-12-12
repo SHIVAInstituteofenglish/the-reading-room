@@ -1,0 +1,17 @@
+{
+  "id": "9e6da204d3f453426be97dcd4db469c694f533407275e59f803c5622f06637a9",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 24,
+  "question": "Prize for the best tale?",
+  "options": [
+    "A supper at the Tabard",
+    "A purse of gold",
+    "A horse",
+    "A manuscript"
+  ],
+  "answerIndex": 0,
+  "explanation": "The winner receives a supper paid for by the company.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T03:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6a449affdf91db8945fcc7dc603b67893a13714b4788e9d17041f90c5c302078",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 44,
+  "question": "UNSEEN POEM 9: Salt Wind\nThe salt wind worries at the gate;\nA boat returns without its sail.\nWe leave one lamp awake till late,\nThough no one asks about the gale.\n\n'Though no one asks about the gale' implies:",
+  "options": [
+    "A fully explained storm report",
+    "A comic interruption",
+    "A factual contradiction",
+    "Care responding to an unspoken need"
+  ],
+  "answerIndex": 3,
+  "explanation": "The lamp is kept burning without an explicit request. The line implies that care can answer an unspoken need or remembered danger. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Salt Wind · Implication",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T13:28:18.626Z"
+}

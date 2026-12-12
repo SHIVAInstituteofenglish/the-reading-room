@@ -1,0 +1,17 @@
+{
+  "id": "4b3de1abad0222b750d677913f8b297cd5f6281078777f6398fc9aa1b7108e4f",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 47,
+  "question": "The transactional model sees participants as",
+  "options": [
+    "simultaneous senders and receivers",
+    "only senders",
+    "passive channels",
+    "unrelated observers"
+  ],
+  "answerIndex": 0,
+  "explanation": "Transactional communication involves simultaneous exchange.",
+  "topic": "Communication",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T15:58:18.626Z"
+}

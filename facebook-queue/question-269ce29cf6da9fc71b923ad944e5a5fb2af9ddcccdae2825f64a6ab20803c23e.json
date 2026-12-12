@@ -1,0 +1,17 @@
+{
+  "id": "269ce29cf6da9fc71b923ad944e5a5fb2af9ddcccdae2825f64a6ab20803c23e",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 45,
+  "question": "In Sonnet 31 of Astrophil and Stella, the speaker addresses which celestial body?",
+  "options": [
+    "The Moon",
+    "The Sun",
+    "The Evening Star",
+    "The Pleiades"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sonnet opens by addressing the Moon and uses its apparent sadness to reflect frustrated love.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T01:28:18.626Z"
+}

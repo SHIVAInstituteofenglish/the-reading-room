@@ -1,0 +1,17 @@
+{
+  "id": "96f97ab18ec09e8ddbd771cbb590ae2835c858a2d1755d7e89c6c65286a48d4c",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 24,
+  "question": "Which pair of words is synonymous? Word set: impartial, unbiased, partisan, partial.",
+  "options": [
+    "partisan — partial",
+    "impartial — partisan",
+    "unbiased — partial",
+    "impartial — unbiased"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both mean fair and not favouring one side.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T22:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7753824d8ce042529cfbc06b3f2cbb0a5dad1e4496c7aeb4d3b830b99aad6805",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 47,
+  "question": "Hopkins’s poetry is often described as sacramental because it:",
+  "options": [
+    "Discerns divine presence through material creation",
+    "Rejects the natural world as meaningless",
+    "Treats objects only as economic commodities",
+    "Avoids religious imagery"
+  ],
+  "answerIndex": 0,
+  "explanation": "A sacramental vision sees the created world as capable of revealing divine presence.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T16:58:18.626Z"
+}

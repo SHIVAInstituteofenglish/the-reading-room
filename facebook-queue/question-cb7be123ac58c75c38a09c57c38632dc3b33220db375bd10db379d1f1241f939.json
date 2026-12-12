@@ -1,0 +1,17 @@
+{
+  "id": "cb7be123ac58c75c38a09c57c38632dc3b33220db375bd10db379d1f1241f939",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 16,
+  "question": "Aucitya asks whether",
+  "options": [
+    "A poem has fourteen lines",
+    "A work follows three unities",
+    "The author witnessed events",
+    "A poetic element is appropriate to its context and purpose"
+  ],
+  "answerIndex": 3,
+  "explanation": "Aucitya concerns fitness: diction, image, character and style should suit the work’s design.",
+  "topic": "Aucitya",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T02:28:18.626Z"
+}

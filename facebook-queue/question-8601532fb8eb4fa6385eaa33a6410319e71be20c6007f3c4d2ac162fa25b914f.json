@@ -1,0 +1,17 @@
+{
+  "id": "8601532fb8eb4fa6385eaa33a6410319e71be20c6007f3c4d2ac162fa25b914f",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 33,
+  "question": "“A door left ajar in a house already sold” suggests:",
+  "options": [
+    "Possibility alongside irreversible change",
+    "Certain return tomorrow",
+    "One universal symbol",
+    "Complete closure"
+  ],
+  "answerIndex": 0,
+  "explanation": "The ajar door and sold house create tension between openness and loss.",
+  "topic": "Ambiguity",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T12:58:18.626Z"
+}

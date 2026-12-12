@@ -1,0 +1,17 @@
+{
+  "id": "c1153b937b63424b2105a40426c1e691371022731cb7b3e70ba4453708b002b4",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 22,
+  "question": "THEORY PASSAGE 5: The Mirror Grammar\nI say 'I' and hear a crowd;\nI say 'we' and lose my face.\nThe mirror keeps a borrowed mouth,\nand every pronoun shifts its place.\n\nThe mirror's 'borrowed mouth' most strongly suggests that speech is:",
+  "options": [
+    "Entirely private and original",
+    "Unrelated to social conventions",
+    "Made from inherited signs and voices",
+    "A purely visual phenomenon"
+  ],
+  "answerIndex": 2,
+  "explanation": "The mouth is borrowed, suggesting that language is inherited and socially available before an individual uses it. Speech is shaped by systems of signs and prior voices. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Mirror Grammar · Language theory",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T13:28:18.626Z"
+}

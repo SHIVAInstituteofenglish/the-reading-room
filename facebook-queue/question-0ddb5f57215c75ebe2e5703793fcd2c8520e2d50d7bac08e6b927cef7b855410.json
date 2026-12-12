@@ -1,0 +1,17 @@
+{
+  "id": "0ddb5f57215c75ebe2e5703793fcd2c8520e2d50d7bac08e6b927cef7b855410",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 50,
+  "question": "Which claim about sound symbolism is most defensible?",
+  "options": [
+    "Every sound has one universal emotional meaning across all languages",
+    "Sound patterns can suggest or reinforce effects, but meanings are shaped by language and context",
+    "Sound symbolism makes semantic interpretation unnecessary",
+    "Only rhyme can contribute to sound symbolism"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sound may carry iconic or associative force, but interpretation must remain attentive to language, convention and context.",
+  "topic": "Sound & pattern",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T14:28:18.626Z"
+}

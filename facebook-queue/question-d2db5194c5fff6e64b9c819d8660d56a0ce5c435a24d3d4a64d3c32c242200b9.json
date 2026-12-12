@@ -1,0 +1,17 @@
+{
+  "id": "d2db5194c5fff6e64b9c819d8660d56a0ce5c435a24d3d4a64d3c32c242200b9",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 7,
+  "question": "Who wrote the opening line “Season of mists and mellow fruitfulness”? ",
+  "options": [
+    "John Keats",
+    "William Wordsworth",
+    "Percy Bysshe Shelley",
+    "Lord Byron"
+  ],
+  "answerIndex": 0,
+  "explanation": "The line opens Keats’s “To Autumn” (1819), an ode that develops ripeness, fulfilment and seasonal decline.",
+  "topic": "Romantic quotation attribution",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T19:58:18.626Z"
+}

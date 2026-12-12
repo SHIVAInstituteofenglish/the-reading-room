@@ -1,0 +1,17 @@
+{
+  "id": "e06dfd5a632a44af3fcca9776d7404b79e3bf9d460d083e1e6f1fc7b6c5accc2",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 16,
+  "question": "Which literary tradition or movement is most closely associated with Octavio Paz in this context?",
+  "options": [
+    "Negritude",
+    "Caribbean postcolonial epic",
+    "Latin American lyric",
+    "Mexican modernism"
+  ],
+  "answerIndex": 3,
+  "explanation": "Paz’s 1957 poem Sunstone uses a circular structure and draws on Aztec calendrical symbolism; he won the 1990 Nobel Prize.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T04:58:18.626Z"
+}

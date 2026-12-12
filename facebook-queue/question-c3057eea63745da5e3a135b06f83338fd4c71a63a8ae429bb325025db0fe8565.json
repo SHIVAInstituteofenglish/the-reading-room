@@ -1,0 +1,17 @@
+{
+  "id": "c3057eea63745da5e3a135b06f83338fd4c71a63a8ae429bb325025db0fe8565",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 41,
+  "question": "Pseudo-Martyr (1610) concerns",
+  "options": [
+    "Catholic obligations and the oath of allegiance",
+    "Classical prosody",
+    "Sonnet origins",
+    "The wool trade"
+  ],
+  "answerIndex": 0,
+  "explanation": "It addresses the oath and English Catholic recusancy.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T18:58:18.626Z"
+}

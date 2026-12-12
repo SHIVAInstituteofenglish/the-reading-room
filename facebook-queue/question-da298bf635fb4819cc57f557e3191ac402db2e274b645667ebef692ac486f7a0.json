@@ -1,0 +1,17 @@
+{
+  "id": "da298bf635fb4819cc57f557e3191ac402db2e274b645667ebef692ac486f7a0",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 39,
+  "question": "The fly in “I heard a Fly buzz”",
+  "options": [
+    "confirms heaven",
+    "creates an animal fable",
+    "undercuts expected solemnity at death",
+    "gives a diagnosis"
+  ],
+  "answerIndex": 2,
+  "explanation": "The ordinary fly disrupts the expected grandeur of the deathbed scene.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T05:58:18.626Z"
+}

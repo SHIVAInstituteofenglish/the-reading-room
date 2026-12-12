@@ -1,0 +1,17 @@
+{
+  "id": "34abef737a33a24b6812233506239e764cd86abf5136be90dc9e36db5b280759",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 28,
+  "question": "An absent addressee may be dead, departed or imagined, with no clarification. This uncertainty shapes:",
+  "options": [
+    "syllable count.",
+    "date of composition.",
+    "author's nationality.",
+    "the poem's address and emotional situation."
+  ],
+  "answerIndex": 3,
+  "explanation": "The addressee's uncertain status affects how readers understand loss, presence and address.",
+  "topic": "Address",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T02:58:18.626Z"
+}

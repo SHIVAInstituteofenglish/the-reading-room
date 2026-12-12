@@ -1,0 +1,17 @@
+{
+  "id": "1bd0ae546c55cdc93d9b522150b8b9067c3407514d76fa61e3e87b46f434f4e4",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 31,
+  "question": "Most of Dickinson’s poems",
+  "options": [
+    "Appeared in an authorised 1860 collection",
+    "Were published as Leaves of Grass",
+    "Were published posthumously, beginning with a volume in 1890",
+    "First appeared in Ariel"
+  ],
+  "answerIndex": 2,
+  "explanation": "Dickinson’s poems were largely unpublished during her lifetime; Poems appeared in 1890, four years after her death.",
+  "topic": "American poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "641fb955cdba9acecdb8d86b85d9f725fc2bfea2042e5638d2d91dd1d9016de6",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 8,
+  "question": "The subtitle of Songs of Innocence and of Experience is:",
+  "options": [
+    "A Vision of the Last Judgement",
+    "Shewing the Two Contrary States of the Human Soul",
+    "The Marriage of Heaven and Earth",
+    "A Prophecy of Albion"
+  ],
+  "answerIndex": 1,
+  "explanation": "The subtitle explicitly identifies the collection's concern with contrasting states of the human soul.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T12:28:18.626Z"
+}

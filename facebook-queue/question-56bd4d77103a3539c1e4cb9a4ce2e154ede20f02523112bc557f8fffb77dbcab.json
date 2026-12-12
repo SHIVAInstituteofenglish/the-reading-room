@@ -1,0 +1,17 @@
+{
+  "id": "56bd4d77103a3539c1e4cb9a4ce2e154ede20f02523112bc557f8fffb77dbcab",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 10,
+  "question": "Which critical reading of Goblin Market is most defensible?",
+  "options": [
+    "William Michael Rossetti",
+    "It sustains religious, gendered, economic and psychological readings",
+    "George Herbert",
+    "Elizabeth Barrett Browning"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its symbolism is multivalent and resists a single reductive interpretation.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T16:58:18.626Z"
+}

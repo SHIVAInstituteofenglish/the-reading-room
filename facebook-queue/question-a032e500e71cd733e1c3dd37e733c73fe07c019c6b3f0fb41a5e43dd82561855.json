@@ -1,0 +1,17 @@
+{
+  "id": "a032e500e71cd733e1c3dd37e733c73fe07c019c6b3f0fb41a5e43dd82561855",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 22,
+  "question": "Match poem and form: Do Not Go Gentle; The Canonization; Ancient Mariner; Paradise Lost.",
+  "options": [
+    "Blank-verse epic; Villanelle; Metaphysical conceit; Ballad framework",
+    "Villanelle; Metaphysical conceit; Ballad framework; Blank-verse epic",
+    "Ballad framework; Blank-verse epic; Villanelle; Metaphysical conceit",
+    "Metaphysical conceit; Ballad framework; Blank-verse epic; Villanelle"
+  ],
+  "answerIndex": 1,
+  "explanation": "Dylan Thomas uses the villanelle; Donne develops a conceit; Coleridge reworks the ballad; Milton writes his epic chiefly in blank verse.",
+  "topic": "Match the Following",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T03:28:18.626Z"
+}

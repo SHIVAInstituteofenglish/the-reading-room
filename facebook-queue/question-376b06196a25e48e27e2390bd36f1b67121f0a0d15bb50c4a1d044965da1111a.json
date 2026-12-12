@@ -1,0 +1,17 @@
+{
+  "id": "376b06196a25e48e27e2390bd36f1b67121f0a0d15bb50c4a1d044965da1111a",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 40,
+  "question": "Which literary figure praised Daruwalla's early work in Indian English poetry?",
+  "options": [
+    "Sarojini Naidu",
+    "Nissim Ezekiel",
+    "Toru Dutt",
+    "Henry Derozio"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nissim Ezekiel praised the promise and intellectual strength of Daruwalla's early poetry.",
+  "topic": "Reception",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T23:28:18.626Z"
+}

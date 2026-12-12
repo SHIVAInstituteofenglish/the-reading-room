@@ -1,0 +1,17 @@
+{
+  "id": "85c85f94cf2bdf3454ce6a24c3db1ae32df688abf7a63513fbdf8c493192ce13",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 30,
+  "question": "The beach cremation ground associated with ‘Dawn at Puri’ is:",
+  "options": [
+    "Dhauli",
+    "Swargadwara",
+    "Chandrabhaga",
+    "Konark"
+  ],
+  "answerIndex": 1,
+  "explanation": "Swargadwara at Puri is associated with cremation rites and gives the poem its conjunction of pilgrimage and death.",
+  "topic": "Context",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T12:28:18.626Z"
+}

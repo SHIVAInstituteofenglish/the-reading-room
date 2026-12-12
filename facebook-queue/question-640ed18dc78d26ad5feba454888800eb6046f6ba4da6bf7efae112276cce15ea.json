@@ -1,0 +1,17 @@
+{
+  "id": "640ed18dc78d26ad5feba454888800eb6046f6ba4da6bf7efae112276cce15ea",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 5,
+  "question": "The first edition of Lyrical Ballads appeared in which year?",
+  "options": [
+    "1795",
+    "1797",
+    "1798",
+    "1800"
+  ],
+  "answerIndex": 2,
+  "explanation": "Lyrical Ballads was published anonymously in 1798, jointly associated with Wordsworth and Coleridge, and is a landmark of British Romanticism.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T13:58:18.626Z"
+}

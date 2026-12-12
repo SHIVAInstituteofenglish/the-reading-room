@@ -1,0 +1,17 @@
+{
+  "id": "6df0d3d67a231cb03bb701918b0e37f642113c394a47b8c9be2b1a3dc24f084d",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 31,
+  "question": "Who helped prepare the influential posthumous edition of Arcadia?",
+  "options": [
+    "Mary Sidney Herbert",
+    "Ben Jonson",
+    "Edmund Spenser",
+    "Thomas Nashe"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mary Sidney Herbert helped edit and publish her brother's writings after his death.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T18:28:18.626Z"
+}

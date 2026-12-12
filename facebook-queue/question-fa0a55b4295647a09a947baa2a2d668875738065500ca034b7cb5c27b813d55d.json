@@ -1,0 +1,17 @@
+{
+  "id": "fa0a55b4295647a09a947baa2a2d668875738065500ca034b7cb5c27b813d55d",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 33,
+  "question": "‘The Abandoned British Cemetery at Balasore’ evokes:",
+  "options": [
+    "Colonial history, memory and the decay of imperial traces",
+    "The Gupta Empire",
+    "A factory strike",
+    "The partition of Bengal"
+  ],
+  "answerIndex": 0,
+  "explanation": "The neglected cemetery becomes a reminder of colonial presence, historical distance and the erosion of memory.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T13:58:18.626Z"
+}

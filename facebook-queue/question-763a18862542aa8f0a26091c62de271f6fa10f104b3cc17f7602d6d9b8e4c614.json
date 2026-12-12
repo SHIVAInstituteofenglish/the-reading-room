@@ -1,0 +1,17 @@
+{
+  "id": "763a18862542aa8f0a26091c62de271f6fa10f104b3cc17f7602d6d9b8e4c614",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 31,
+  "question": "Which pair of words is synonymous? Word set: impervious, impenetrable, vulnerable, permeable.",
+  "options": [
+    "impenetrable — vulnerable",
+    "impervious — permeable",
+    "impervious — impenetrable",
+    "vulnerable — permeable"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both mean not allowing passage or influence.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T01:58:18.626Z"
+}

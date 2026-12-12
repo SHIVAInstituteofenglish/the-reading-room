@@ -1,0 +1,17 @@
+{
+  "id": "211737adc2ca046afef656f1b3fc8b959c0f4be90e298bfadad7912e8824bea0",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 24,
+  "question": "Follower primarily explores the relationship between?",
+  "options": [
+    "A poet and publisher",
+    "A soldier and his commander",
+    "A teacher and pupil",
+    "A son and his skilled farming father"
+  ],
+  "answerIndex": 3,
+  "explanation": "Follower recalls the father’s mastery of ploughing and the child’s desire to imitate him, later reversing the roles through ageing.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T13:58:18.626Z"
+}

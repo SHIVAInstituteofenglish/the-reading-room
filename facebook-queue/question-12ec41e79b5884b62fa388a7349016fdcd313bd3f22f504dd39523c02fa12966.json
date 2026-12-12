@@ -1,0 +1,17 @@
+{
+  "id": "12ec41e79b5884b62fa388a7349016fdcd313bd3f22f504dd39523c02fa12966",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 45,
+  "question": "The quotation “Things fall apart; the centre cannot hold” is from which poem?",
+  "options": [
+    "The Second Coming",
+    "Sailing to Byzantium",
+    "Easter 1916",
+    "Among School Children"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem figures historical disintegration through the widening gyre.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T01:28:18.626Z"
+}

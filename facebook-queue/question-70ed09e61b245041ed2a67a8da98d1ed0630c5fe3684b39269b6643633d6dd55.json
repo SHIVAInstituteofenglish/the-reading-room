@@ -1,0 +1,17 @@
+{
+  "id": "70ed09e61b245041ed2a67a8da98d1ed0630c5fe3684b39269b6643633d6dd55",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 9,
+  "question": "The Lamb and The Tyger are often read as:",
+  "options": [
+    "Contrasting states of innocence and experience",
+    "Two versions of the same pastoral elegy",
+    "A debate between classical gods",
+    "A sequence about the French monarchy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lamb is commonly associated with innocence and gentleness, while The Tyger confronts energy, fear and creation in the state of experience.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T12:58:18.626Z"
+}

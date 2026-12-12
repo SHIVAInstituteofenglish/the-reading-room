@@ -1,0 +1,17 @@
+{
+  "id": "8f86095eafd81b2be526da85f338647c7e1fb6262c198cc587b5f84c2dd8da68",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 17,
+  "question": "King David represents?",
+  "options": [
+    "Charles II",
+    "James II",
+    "Cromwell",
+    "William III"
+  ],
+  "answerIndex": 0,
+  "explanation": "David is the allegorical counterpart of Charles II.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T07:58:18.626Z"
+}

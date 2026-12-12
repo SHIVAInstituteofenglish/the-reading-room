@@ -1,0 +1,17 @@
+{
+  "id": "a5c3a12dd90f2ad6050fd52dbecddabc7d4001129c1a319bebec33a0544bb4f2",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 1,
+  "question": "Metaphysical poets",
+  "options": [
+    "John Donne and seventeenth-century poets using wit, paradox and learned conceits",
+    "Alexander Pope and the Augustan couplet",
+    "Wordsworth and the Lake School",
+    "T. S. Eliot and modernism"
+  ],
+  "answerIndex": 0,
+  "explanation": "The label is associated with Donne, Herbert, Marvell and others, whose poetry combines intellectual argument, paradox and startling conceits.",
+  "topic": "Early modern schools",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T12:58:18.626Z"
+}

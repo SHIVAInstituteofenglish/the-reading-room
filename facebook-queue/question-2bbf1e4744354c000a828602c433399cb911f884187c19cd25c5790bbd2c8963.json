@@ -1,0 +1,17 @@
+{
+  "id": "2bbf1e4744354c000a828602c433399cb911f884187c19cd25c5790bbd2c8963",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 30,
+  "question": "Early Imagist poet",
+  "options": [
+    "Alfred Tennyson",
+    "H.D. (Hilda Doolittle)",
+    "Robert Southey",
+    "John Clare"
+  ],
+  "answerIndex": 1,
+  "explanation": "H.D. was central to Imagism; “Oread” exemplifies compressed image and precision.",
+  "topic": "Modernist & later movements",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T03:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "808263603c397de82f7d30cf53d68349f65f5df675f2da6ed74d67e5fe82a605",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 6,
+  "question": "Her poet-mother was:",
+  "options": [
+    "Akkitham",
+    "Balamani Amma",
+    "Sugathakumari",
+    "K. Saraswathi Amma"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nalapat Balamani Amma was a distinguished Malayalam poet and Kamala Das’s mother.",
+  "topic": "Family",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T05:28:18.626Z"
+}

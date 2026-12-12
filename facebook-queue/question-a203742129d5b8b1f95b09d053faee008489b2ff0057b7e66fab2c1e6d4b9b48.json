@@ -1,0 +1,17 @@
+{
+  "id": "a203742129d5b8b1f95b09d053faee008489b2ff0057b7e66fab2c1e6d4b9b48",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 50,
+  "question": "Which Marathi poet did he translate with Vrinda Nabar?",
+  "options": [
+    "Kusumagraj",
+    "Indira Sant",
+    "Vinda Karandikar",
+    "B. S. Mardhekar"
+  ],
+  "answerIndex": 1,
+  "explanation": "Snake-skin and Other Poems of Indira Sant was translated by Ezekiel and Vrinda Nabar.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "9badf552d055ca51bb20188d0fa39a43ce9b58685842b5f560ffc59f3f2009d1",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 1,
+  "question": "A speaker lovingly describes a ruined house but refuses to enter it. What is the strongest inference?",
+  "options": [
+    "Attachment coexists with an emotional barrier to return.",
+    "The description is wholly objective.",
+    "The refusal proves the house has no symbolic force.",
+    "The speaker must be unreliable."
+  ],
+  "answerIndex": 0,
+  "explanation": "Affectionate detail signals attachment; refusal introduces grief, guilt or fear, though the precise motive needs more evidence.",
+  "topic": "Close reading",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T13:28:18.626Z"
+}

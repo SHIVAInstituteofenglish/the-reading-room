@@ -1,0 +1,17 @@
+{
+  "id": "4860d369929fb0a71fd131188af43256e7636891fc5b64603d64d47c7a199155",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 50,
+  "question": "“Nature, red in tooth and claw” challenges the idea that:",
+  "options": [
+    "Nature is always harmonious and benevolent",
+    "Humans never experience grief",
+    "Science cannot observe nature",
+    "All poetry must rhyme"
+  ],
+  "answerIndex": 0,
+  "explanation": "The phrase makes visible nature’s violence and suffering, complicating easy assumptions about providential design.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T09:58:18.626Z"
+}

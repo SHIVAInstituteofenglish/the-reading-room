@@ -1,0 +1,17 @@
+{
+  "id": "c5427704cfa3f2a0fcf6aad1b1b12893c08a38d033eb602be33583b736e8e61a",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 32,
+  "question": "The central moral concern of Comus is",
+  "options": [
+    "the virtue of chastity tested by temptation",
+    "the legitimacy of the Commonwealth",
+    "the conflict between Catholics and Puritans only",
+    "the rivalry of two kings"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lady's resistance to Comus dramatises the strength of chastity and rational virtue against sensual temptation.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T17:28:18.626Z"
+}

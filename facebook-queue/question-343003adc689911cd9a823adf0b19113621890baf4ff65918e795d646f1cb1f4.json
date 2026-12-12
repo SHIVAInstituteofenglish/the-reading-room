@@ -1,0 +1,17 @@
+{
+  "id": "343003adc689911cd9a823adf0b19113621890baf4ff65918e795d646f1cb1f4",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 1,
+  "question": "Which pair of words is synonymous? Word set: guile, legerdemain, candour, ingenuous.",
+  "options": [
+    "guile — legerdemain",
+    "guile — candour",
+    "legerdemain — candour",
+    "candour — ingenuous"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean clever deceit or trickery.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T10:58:18.626Z"
+}

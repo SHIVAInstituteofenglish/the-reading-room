@@ -1,0 +1,17 @@
+{
+  "id": "581da158d0d51b4dd0de07c6e5dc0149f7c1407d688c6d9250ce0c0f2649d5a9",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 17,
+  "question": "Which Ramanujan poem critiques poets who praise the Vaigai but ignore flood victims?",
+  "options": [
+    "Obituary",
+    "A River",
+    "Self-Portrait",
+    "Small-Scale Reflections on a Great House"
+  ],
+  "answerIndex": 1,
+  "explanation": "A River is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T12:28:18.626Z"
+}

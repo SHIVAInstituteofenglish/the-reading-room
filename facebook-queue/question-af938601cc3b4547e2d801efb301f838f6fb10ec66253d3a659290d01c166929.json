@@ -1,0 +1,17 @@
+{
+  "id": "af938601cc3b4547e2d801efb301f838f6fb10ec66253d3a659290d01c166929",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 5,
+  "question": "COMPARATIVE PASSAGE 1: The Coast at Two O'Clock\nA gull divides the English fog;\na bus exhales beside the pier.\nAcross the water, bells are rung\nfor names the harbour cannot hear.\n\nThe bus 'exhales' beside the pier primarily creates:",
+  "options": [
+    "An image of modern urban life entering a traditional maritime scene",
+    "A literal account of a bus engine failure",
+    "A pastoral ideal untouched by technology",
+    "A fixed allegory of religious conversion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The bus's bodily verb brings modern transport into the coastal landscape. The juxtaposition complicates any simple opposition between old maritime history and contemporary urban life. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Coast at Two O'Clock · Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T19:58:18.626Z"
+}

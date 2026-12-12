@@ -1,0 +1,17 @@
+{
+  "id": "ab8c6de1762235ef34f06f250c010966fbcc1b2608893a0ebfbcbbf5969507f4",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 50,
+  "question": "Which line combines a physical place with a human mental faculty?",
+  "options": [
+    "Windows gather rain",
+    "The empty road remembers names",
+    "A lamp rehearses dawn",
+    "Feet have withdrawn"
+  ],
+  "answerIndex": 1,
+  "explanation": "‘The empty road remembers names’ gives a road the human faculty of memory, personifying the landscape.",
+  "topic": "Unseen poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T06:28:18.626Z"
+}

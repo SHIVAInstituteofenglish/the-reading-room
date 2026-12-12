@@ -1,0 +1,17 @@
+{
+  "id": "af5b66ae26e5894a3623e11e5f37c1c3d643fdd2878ce2fdbc7e8dece18b04ec",
+  "file": "teaching-aptitude.html",
+  "number": 11,
+  "question": "In Bloom's revised taxonomy, the highest cognitive process is",
+  "options": [
+    "Remember",
+    "Apply",
+    "Evaluate",
+    "Create"
+  ],
+  "answerIndex": 3,
+  "explanation": "The revised cognitive process hierarchy culminates in creating.",
+  "topic": "Learning",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T18:58:18.626Z"
+}

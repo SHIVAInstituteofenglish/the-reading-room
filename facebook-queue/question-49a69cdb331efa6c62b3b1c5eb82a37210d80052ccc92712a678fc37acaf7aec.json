@@ -1,0 +1,17 @@
+{
+  "id": "49a69cdb331efa6c62b3b1c5eb82a37210d80052ccc92712a678fc37acaf7aec",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 17,
+  "question": "What does My Story trace beyond her literary career?",
+  "options": [
+    "Childhood, marriage and emotional experience",
+    "Only the history of Malayalam publishing",
+    "The biography of Balamani Amma",
+    "A fictional account of medieval Kerala"
+  ],
+  "answerIndex": 0,
+  "explanation": "My Story traces childhood, marriage and emotional experience as well as the development of Das’s literary identity; it is not limited to a record of publications.",
+  "topic": "Autobiography",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T10:58:18.626Z"
+}

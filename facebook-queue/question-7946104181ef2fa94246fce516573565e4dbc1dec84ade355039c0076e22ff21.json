@@ -1,0 +1,17 @@
+{
+  "id": "7946104181ef2fa94246fce516573565e4dbc1dec84ade355039c0076e22ff21",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 19,
+  "question": "Which literary journal did he edit?",
+  "options": [
+    "The Indian P.E.N.",
+    "The Little Magazine",
+    "Chandrabhaga",
+    "The Criterion"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mahapatra edited Chandrabhaga, a journal of creative writing, from 1979 to 1985.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T06:58:18.626Z"
+}

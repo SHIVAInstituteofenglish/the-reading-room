@@ -1,0 +1,17 @@
+{
+  "id": "1ca6d8901ff1e806a7407a07c993129423c61b66d1745ac74de7796ce8cabb67",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 7,
+  "question": "Queen Mab (1813) is best understood as:",
+  "options": [
+    "A philosophical and radical poem advocating social reform",
+    "A neoclassical mock-epic",
+    "A pastoral elegy for Keats",
+    "A verse drama about the French court"
+  ],
+  "answerIndex": 0,
+  "explanation": "Queen Mab presents radical critiques of monarchy, religion, social inequality and conventional institutions.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T11:58:18.626Z"
+}

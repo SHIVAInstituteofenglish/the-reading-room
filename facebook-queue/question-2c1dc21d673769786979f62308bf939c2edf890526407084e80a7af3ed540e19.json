@@ -1,0 +1,17 @@
+{
+  "id": "2c1dc21d673769786979f62308bf939c2edf890526407084e80a7af3ed540e19",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 8,
+  "question": "Which poet is associated with “I fall upon the thorns of life! I bleed!”?",
+  "options": [
+    "Percy Bysshe Shelley",
+    "John Keats",
+    "Lord Byron",
+    "William Blake"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley’s “Ode to the West Wind” turns the speaker’s suffering into a plea for renewal and poetic transmission.",
+  "topic": "Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T05:58:18.626Z"
+}

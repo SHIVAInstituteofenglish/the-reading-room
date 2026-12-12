@@ -1,0 +1,17 @@
+{
+  "id": "1e006bb2be5e2d260fa432977626aa04f6594ce309317b4c56cbc0b6ba248a11",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 43,
+  "question": "How many tercets and concluding lines form a traditional villanelle?",
+  "options": [
+    "Five tercets and a concluding quatrain",
+    "Three sestets",
+    "Seven couplets",
+    "Four quatrains"
+  ],
+  "answerIndex": 2,
+  "explanation": "The standard villanelle has five tercets and a final quatrain, totalling nineteen lines.",
+  "topic": "Villanelle",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T08:58:18.626Z"
+}

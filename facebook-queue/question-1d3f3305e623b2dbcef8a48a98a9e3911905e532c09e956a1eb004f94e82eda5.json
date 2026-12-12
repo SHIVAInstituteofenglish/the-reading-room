@@ -1,0 +1,17 @@
+{
+  "id": "1d3f3305e623b2dbcef8a48a98a9e3911905e532c09e956a1eb004f94e82eda5",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 6,
+  "question": "Songs of Innocence was first published in:",
+  "options": [
+    "1783",
+    "1789",
+    "1794",
+    "1804"
+  ],
+  "answerIndex": 1,
+  "explanation": "Songs of Innocence was issued in 1789 as an illuminated book combining poetry and Blake's own designs.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T11:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "930e5c3bcf69ae08dd276ca7e8e3cb3122ab728b92a2b355bb7d583c8e4a0b08",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 13,
+  "question": "Which are major classical ode traditions?",
+  "options": [
+    "Pindaric and Horatian",
+    "Spenserian and Shakespearean",
+    "Petrarchan and Miltonic",
+    "Balladic and pastoral"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pindaric and Horatian models influenced later English ode writing.",
+  "topic": "Ode",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T17:58:18.626Z"
+}

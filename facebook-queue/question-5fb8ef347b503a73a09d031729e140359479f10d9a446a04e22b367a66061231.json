@@ -1,0 +1,17 @@
+{
+  "id": "5fb8ef347b503a73a09d031729e140359479f10d9a446a04e22b367a66061231",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 45,
+  "question": "The epigraph of The Unfinished Man comes from:",
+  "options": [
+    "W. B. Yeats",
+    "T. S. Eliot",
+    "W. H. Auden",
+    "Ezra Pound"
+  ],
+  "answerIndex": 0,
+  "explanation": "The collection carries a stanza from Yeats’s ‘A Dialogue of Self and Soul’.",
+  "topic": "Influences",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T05:58:18.626Z"
+}

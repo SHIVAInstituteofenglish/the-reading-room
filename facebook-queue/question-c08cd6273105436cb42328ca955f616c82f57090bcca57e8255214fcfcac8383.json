@@ -1,0 +1,17 @@
+{
+  "id": "c08cd6273105436cb42328ca955f616c82f57090bcca57e8255214fcfcac8383",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 29,
+  "question": "‘Dawn at Puri’ is set in:",
+  "options": [
+    "The sacred coastal town of Puri",
+    "Cuttack railway station",
+    "A Himalayan village",
+    "Patna"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem draws on Puri's religious landscape and ritual life around its beach and temple setting.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T11:58:18.626Z"
+}

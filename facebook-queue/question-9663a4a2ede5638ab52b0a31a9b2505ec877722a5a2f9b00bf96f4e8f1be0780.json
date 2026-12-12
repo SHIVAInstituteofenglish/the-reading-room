@@ -1,0 +1,17 @@
+{
+  "id": "9663a4a2ede5638ab52b0a31a9b2505ec877722a5a2f9b00bf96f4e8f1be0780",
+  "file": "ugc-net-english-june-2005-paper-ii.html",
+  "number": 20,
+  "question": "A metrical foot in which an unaccented syllable precedes an accented syllable is:",
+  "options": [
+    "Anapaestic",
+    "Dactylic",
+    "Catalectic",
+    "Iambic"
+  ],
+  "answerIndex": 3,
+  "explanation": "An iamb consists of an unstressed syllable followed by a stressed syllable (da-DUM). An anapaest has two unstressed syllables followed by a stressed one.",
+  "topic": "Prosody",
+  "kind": "question",
+  "scheduledAt": "2027-04-08T21:28:18.626Z"
+}

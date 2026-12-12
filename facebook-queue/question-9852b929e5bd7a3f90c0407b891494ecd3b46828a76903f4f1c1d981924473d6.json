@@ -1,0 +1,17 @@
+{
+  "id": "9852b929e5bd7a3f90c0407b891494ecd3b46828a76903f4f1c1d981924473d6",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 12,
+  "question": "John Gower’s major English poem is:",
+  "options": [
+    "The Vision of Piers Plowman",
+    "Confessio Amantis",
+    "The Shepheardes Calender",
+    "The Temple"
+  ],
+  "answerIndex": 1,
+  "explanation": "Confessio Amantis is Gower’s major Middle English work, framed as a confession and containing numerous exempla.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T01:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2aec28d658d6d18309de4cb3e1feb6b7278e8ff690d8691de76086dc12b4f69f",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 49,
+  "question": "Which work is an autobiographical poem but was not titled and published by Wordsworth himself?",
+  "options": [
+    "The Excursion",
+    "The Prelude",
+    "The White Doe of Rylstone",
+    "The Borderers"
+  ],
+  "answerIndex": 1,
+  "explanation": "The title The Prelude was assigned when the poem was published posthumously in 1850; Wordsworth had long treated it as a preparatory work for The Recluse.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T11:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c8cd4ff399b3b88569f9efba771833ea4b68e693b07cf0a59e0bfb06ecd09187",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 33,
+  "question": "Which sonnet sequence tradition does Shakespeare inherit and transform?",
+  "options": [
+    "Petrarchan sonnet tradition",
+    "Old English elegiac tradition",
+    "Anglo-Norman lai tradition",
+    "Augustan verse epistle tradition"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shakespeare adapts Petrarchan conventions while complicating idealisation, desire and the relation between lover and beloved.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T02:58:18.626Z"
+}

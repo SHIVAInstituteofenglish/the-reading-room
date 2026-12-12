@@ -1,0 +1,17 @@
+{
+  "id": "b3f391f20baf57082db6d9e33043973ee839ef3c8c39d292d5322aa48cd1b565",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 11,
+  "question": "The historical incident behind The Rape of the Lock involved the cutting of a lock of hair from:",
+  "options": [
+    "Arabella Fermor",
+    "Martha Blount",
+    "Lady Mary Wortley Montagu",
+    "Aphra Behn"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem grew out of the quarrel after Lord Petre cut a lock from Arabella Fermor's hair; Pope's poem sought to mediate the dispute through satire.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "db968f1259ce3c70d20a253539e27fe387a1889af57181cbcb562aaec75c2c49",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 17,
+  "question": "Celebrated translation of Kannada vachana poetry?",
+  "options": [
+    "Speaking of Siva",
+    "The Striders",
+    "Relations",
+    "Second Sight"
+  ],
+  "answerIndex": 0,
+  "explanation": "Speaking of Siva (1973) translates vachanas associated with Kannada poet-saints.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T13:28:18.626Z"
+}

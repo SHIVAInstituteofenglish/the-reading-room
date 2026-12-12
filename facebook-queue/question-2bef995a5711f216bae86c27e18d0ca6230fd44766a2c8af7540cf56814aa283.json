@@ -1,0 +1,17 @@
+{
+  "id": "2bef995a5711f216bae86c27e18d0ca6230fd44766a2c8af7540cf56814aa283",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 48,
+  "question": "A responsible method in comparative poetics is to",
+  "options": [
+    "Rank traditions on one universal scale",
+    "Treat Western theory as the norm",
+    "Ignore linguistic and historical differences",
+    "Compare concepts in context without assuming direct equivalence"
+  ],
+  "answerIndex": 3,
+  "explanation": "Comparative poetics requires contextual precision and resistance to false equivalence or hierarchy.",
+  "topic": "Comparative method",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T18:28:18.626Z"
+}

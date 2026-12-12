@@ -1,0 +1,17 @@
+{
+  "id": "50c5c424f243d221a7556794aa3190820d40a9f2ba8013a937df31a5a54a5b2b",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 25,
+  "question": "Host’s proposed tales per pilgrim for round trip?",
+  "options": [
+    "Four",
+    "One",
+    "Two",
+    "Six"
+  ],
+  "answerIndex": 0,
+  "explanation": "The plan is two tales outward and two on return.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T03:58:18.626Z"
+}

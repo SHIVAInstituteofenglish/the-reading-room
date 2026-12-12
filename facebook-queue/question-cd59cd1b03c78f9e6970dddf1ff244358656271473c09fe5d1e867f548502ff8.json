@@ -1,0 +1,17 @@
+{
+  "id": "cd59cd1b03c78f9e6970dddf1ff244358656271473c09fe5d1e867f548502ff8",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 28,
+  "question": "The repetition of initial consonant sounds in nearby stressed syllables is",
+  "options": [
+    "Assonance",
+    "Consonance",
+    "Internal rhyme",
+    "Alliteration"
+  ],
+  "answerIndex": 3,
+  "explanation": "Alliteration is the recurrence of initial consonant sounds in close proximity, often creating emphasis or texture.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T03:28:18.626Z"
+}

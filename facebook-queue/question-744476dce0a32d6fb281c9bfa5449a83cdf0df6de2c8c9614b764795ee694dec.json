@@ -1,0 +1,17 @@
+{
+  "id": "744476dce0a32d6fb281c9bfa5449a83cdf0df6de2c8c9614b764795ee694dec",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 35,
+  "question": "‘Childe Roland to the Dark Tower Came’ takes its title from:",
+  "options": [
+    "A line in Shakespeare’s King Lear",
+    "A line in Hamlet",
+    "A passage in The Faerie Queene",
+    "A phrase in Paradise Lost"
+  ],
+  "answerIndex": 0,
+  "explanation": "The title echoes Edgar’s assumed mad speech in King Lear, while Browning develops a dark quest narrative.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T16:28:18.626Z"
+}

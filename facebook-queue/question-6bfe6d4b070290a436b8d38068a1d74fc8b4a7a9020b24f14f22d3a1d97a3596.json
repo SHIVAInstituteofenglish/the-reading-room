@@ -1,0 +1,17 @@
+{
+  "id": "6bfe6d4b070290a436b8d38068a1d74fc8b4a7a9020b24f14f22d3a1d97a3596",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 3,
+  "question": "PASSAGE 1: The Weaver's Song\nThe shuttle crosses, thread by thread;\nno king can wear the cloth alone.\nThe loom remembers every hand,\nthough ledgers write the merchant's name.\n\nWhich figure is associated with nirguna Bhakti and a weaver's social location?:",
+  "options": [
+    "Kabir",
+    "Jayadeva",
+    "Kalidasa",
+    "Bharavi"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kabir is associated with nirguna devotion and traditionally linked to a weaver's social location. His poetry often uses everyday craft imagery to question religious and social hierarchy. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Weaver's Song · Literary history",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T18:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ee97c0228f1e33cec9aab1f15a46a3e1c94649916f4d960df7df86abbdea6049",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 9,
+  "question": "His academic specialisms included:",
+  "options": [
+    "Linguistics, folklore and South Asian literature",
+    "Only British Romantic poetry",
+    "Classical Greek philosophy",
+    "Modern European painting"
+  ],
+  "answerIndex": 0,
+  "explanation": "His career crossed linguistics, folklore, translation and South Asian literary studies.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T09:28:18.626Z"
+}

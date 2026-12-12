@@ -1,0 +1,17 @@
+{
+  "id": "d96d3c39482388182ae19b939c48ab696417f0544fc5b4633f5c2ca91619127c",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 20,
+  "question": "La Belle Dame sans Merci is subtitled:",
+  "options": [
+    "A Dream",
+    "A Ballad",
+    "A Romance in Four Books",
+    "An Ode"
+  ],
+  "answerIndex": 1,
+  "explanation": "Keats explicitly subtitles the poem A Ballad; repetition and archaic diction evoke traditional ballad form.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T10:28:18.626Z"
+}

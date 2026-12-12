@@ -1,0 +1,17 @@
+{
+  "id": "f2bdbcc6b1b34700bd25cc750f75bd01a8799ca08ece8434eb0c81dfe7876127",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 45,
+  "question": "A metaphysical conceit is",
+  "options": [
+    "Decorative comparison only",
+    "An ingenious extended comparison of unlike things",
+    "A nine-line stanza",
+    "A rhyme scheme"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is an intellectual comparison that often drives the poem's argument.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T20:58:18.626Z"
+}

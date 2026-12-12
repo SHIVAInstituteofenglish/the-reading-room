@@ -1,0 +1,17 @@
+{
+  "id": "cb8d8c92f64f76745d96707260dfff0891d3032c75d83ce6dd60c37f6cdfcc69",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 7,
+  "question": "His long professional career was primarily as a:",
+  "options": [
+    "Journalist",
+    "Lawyer",
+    "College teacher of Physics",
+    "Civil servant"
+  ],
+  "answerIndex": 2,
+  "explanation": "He taught physics at several government colleges in Odisha before retiring in 1986.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T00:58:18.626Z"
+}

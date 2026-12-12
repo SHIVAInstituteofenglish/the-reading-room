@@ -1,0 +1,17 @@
+{
+  "id": "986528a26ed18a5a2b49ed7ada7fd3a8d48f38dd5418ea67cfdf83d4c4f2d5b5",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 11,
+  "question": "Which award did A Beginning receive?",
+  "options": [
+    "Hawthornden Prize",
+    "Sahitya Akademi Award",
+    "Commonwealth Poetry Prize",
+    "Whitbread Award"
+  ],
+  "answerIndex": 2,
+  "explanation": "A Beginning received the Hawthornden Prize in 1958.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T19:28:18.626Z"
+}

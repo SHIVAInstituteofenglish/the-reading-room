@@ -1,0 +1,17 @@
+{
+  "id": "ece5708a028eaacda7481db525523ca43c8d6bd8360d9e2368e43ae252b8b677",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 4,
+  "question": "THEORY PASSAGE 1: The Portrait Room\nShe hangs her name behind the frame;\nthe family calls the room its own.\nHer painted eyes look past the wall,\nwhere every door has learned her tone.\n\nA materialist feminist approach would pay closest attention to:",
+  "options": [
+    "The painter's brush technique alone",
+    "The poem's rhyme scheme alone",
+    "The speaker's dream symbolism alone",
+    "Who owns space, performs labour and controls resources"
+  ],
+  "answerIndex": 3,
+  "explanation": "Materialist feminism links gender to material conditions, labour and ownership. The family's claim to the room is not merely psychological; it structures who can inhabit and define domestic space. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Portrait Room · Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T04:28:18.626Z"
+}

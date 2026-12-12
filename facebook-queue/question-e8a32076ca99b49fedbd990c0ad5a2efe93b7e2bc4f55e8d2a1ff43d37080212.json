@@ -1,0 +1,17 @@
+{
+  "id": "e8a32076ca99b49fedbd990c0ad5a2efe93b7e2bc4f55e8d2a1ff43d37080212",
+  "file": "communication-ict-digital-learning.html",
+  "number": 4,
+  "question": "Lasswell's formula asks",
+  "options": [
+    "Who says what, through which channel, to whom, with what effect",
+    "What is the source code",
+    "How is a message stored",
+    "Who owns the network"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lasswell's model foregrounds communicator, message, channel, audience and effect.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-01T21:28:18.626Z"
+}

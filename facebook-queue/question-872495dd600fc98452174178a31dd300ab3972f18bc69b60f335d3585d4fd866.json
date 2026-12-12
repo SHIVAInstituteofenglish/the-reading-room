@@ -1,0 +1,17 @@
+{
+  "id": "872495dd600fc98452174178a31dd300ab3972f18bc69b60f335d3585d4fd866",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 21,
+  "question": "Match poetic form and feature: Sestina; Terza rima; Ottava rima; Spenserian stanza.",
+  "options": [
+    "Interlocking tercets; Six rotating end-words; Nine-line stanza; abababcc octave",
+    "Six rotating end-words; Interlocking tercets; abababcc octave; Nine lines ending in an alexandrine",
+    "Eight-line stanza; Nine-line stanza; Six rotating end-words; Interlocking tercets",
+    "Nine-line stanza; Eight-line stanza; Interlocking tercets; Six rotating end-words"
+  ],
+  "answerIndex": 1,
+  "explanation": "A sestina rotates six end-words; terza rima interlocks tercets; ottava rima uses abababcc; the Spenserian stanza ends with an alexandrine.",
+  "topic": "Match the Following",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T02:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "adeb671cacaf4865f6ec388e8bf7e2c333e42a8417ff7c7211c64369c3bfc389",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 36,
+  "question": "Who wrote Ode to the West Wind?",
+  "options": [
+    "William Wordsworth",
+    "William Shakespeare",
+    "Percy Bysshe Shelley",
+    "John Keats"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ode to the West Wind is a major poem by Percy Bysshe Shelley. This is a recurring UGC NET assessment skill: candidates should identify the precise concept, distinguish it from neighbouring terms and support interpretation with relevant textual or historical evidence.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T14:58:18.626Z"
+}

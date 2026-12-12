@@ -1,0 +1,17 @@
+{
+  "id": "03ef7b6e8c45b6327f18a5aefc37c4be5106c9ac2c2c386385ad01fb9391e439",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 41,
+  "question": "The frame narration in “Ozymandias” matters because",
+  "options": [
+    "a traveller’s report distances readers from the monument",
+    "the king speaks throughout",
+    "there is no speaker",
+    "the inscription narrates alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "Layered reporting makes meaning emerge through mediation.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T06:58:18.626Z"
+}

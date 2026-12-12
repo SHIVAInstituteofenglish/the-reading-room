@@ -1,0 +1,17 @@
+{
+  "id": "97b83abf5fc1a8b7b70d44248bf512c64e90d52cad2c1dc558301db7d8dbf3c7",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 2,
+  "question": "The Natyashastra is traditionally attributed to",
+  "options": [
+    "Anandavardhana",
+    "Bharata Muni",
+    "Kuntaka",
+    "Mammata"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Natyashastra, traditionally attributed to Bharata, provides a foundational account of drama, performance and rasa.",
+  "topic": "Natyashastra",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T19:28:18.626Z"
+}

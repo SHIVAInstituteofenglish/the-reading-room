@@ -1,0 +1,17 @@
+{
+  "id": "5eb5ba47e6ded20d248648119ddbdfa328b03605cb3415f077e7bd68de43166b",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 12,
+  "question": "POEM 3: Shift Change\nAt six the factory swallows light;\nour gloves turn grey before the noon.\nThe siren divides the day in two,\nbut not the wage that buys the bread.\nA hand writes names upon the wall\nwhere management has painted white.\n\nThe claim that the wage does not divide with the siren suggests:",
+  "options": [
+    "The worker's income remains unchanged despite the shift structure",
+    "The factory has abolished wage labour",
+    "The workers own the means of production",
+    "Time and compensation are perfectly fair"
+  ],
+  "answerIndex": 0,
+  "explanation": "The siren marks a change in the working day, but the wage does not respond to that division. The line points to the gap between labour expended and compensation received. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "Shift Change · Marxist reading",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T09:58:18.626Z"
+}

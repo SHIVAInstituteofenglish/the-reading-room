@@ -1,0 +1,17 @@
+{
+  "id": "7b09b6a43908effe7dd7230a3f3e5588dd884b1283e569f6f3aaa1bc29f33814",
+  "file": "chronology-400-british-literature.html",
+  "number": 35,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Pride and Prejudice; Oliver Twist; Mrs Dalloway; Nineteen Eighty-Four",
+  "options": [
+    "Pride and Prejudice (1813) → Oliver Twist (1837) → Mrs Dalloway (1925) → Nineteen Eighty-Four (1949)",
+    "Nineteen Eighty-Four (1949) → Mrs Dalloway (1925) → Oliver Twist (1837) → Pride and Prejudice (1813)",
+    "Oliver Twist (1837) → Pride and Prejudice (1813) → Mrs Dalloway (1925) → Nineteen Eighty-Four (1949)",
+    "Pride and Prejudice (1813) → Mrs Dalloway (1925) → Oliver Twist (1837) → Nineteen Eighty-Four (1949)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Pride and Prejudice (1813) → Oliver Twist (1837) → Mrs Dalloway (1925) → Nineteen Eighty-Four (1949). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T13:58:18.626Z"
+}

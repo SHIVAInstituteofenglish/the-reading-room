@@ -1,0 +1,17 @@
+{
+  "id": "6dea60e3013adf18a5da3ff120262f0c7412a01da3d7df336b72c7bff6987554",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 27,
+  "question": "A classical allusion appears amid ordinary domestic labour. It may:",
+  "options": [
+    "prove historical inaccuracy.",
+    "erase the domestic scene.",
+    "reframe or ironise the ordinary through a change of scale.",
+    "make the poem an epic."
+  ],
+  "answerIndex": 2,
+  "explanation": "Allusion imports cultural associations that can dignify everyday work or expose distance between ideal and reality.",
+  "topic": "Allusion",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T02:28:18.626Z"
+}

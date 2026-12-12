@@ -1,0 +1,17 @@
+{
+  "id": "0e6cd809b0cb544e2162a9ec66fc5bd4392148dec57013d28993b5a835e04758",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 11,
+  "question": "Blank verse is",
+  "options": [
+    "Unrhymed iambic pentameter",
+    "Rhymed iambic pentameter",
+    "Unrhymed trochaic tetrameter",
+    "Any verse without a stanza"
+  ],
+  "answerIndex": 2,
+  "explanation": "Blank verse is unrhymed iambic pentameter, especially important in English drama and long poems.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T03:28:18.626Z"
+}

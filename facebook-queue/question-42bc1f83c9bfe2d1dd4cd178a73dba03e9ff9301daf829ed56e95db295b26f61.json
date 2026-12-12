@@ -1,0 +1,17 @@
+{
+  "id": "42bc1f83c9bfe2d1dd4cd178a73dba03e9ff9301daf829ed56e95db295b26f61",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 18,
+  "question": "Which poet is associated with Marathi Varkari tradition and abhang poetry?",
+  "options": [
+    "Tulsidas",
+    "Tukaram",
+    "Bihari",
+    "Bharavi"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tukaram is a major Marathi Varkari saint-poet whose abhangs express devotion to Vithoba and critique social hypocrisy.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T05:28:18.626Z"
+}

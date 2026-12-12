@@ -1,0 +1,17 @@
+{
+  "id": "c8de1aaa8fffeec28efc6d87d112e9db61de84bb270795f0d0360029a545ec33",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 25,
+  "question": "“Dover Beach”",
+  "options": [
+    "Victorian religious doubt and retreat of faith",
+    "Neoclassical rational confidence",
+    "Machine-age optimism",
+    "Pastoral celebration of rural labour"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem registers a crisis of religious certainty through the metaphor of the retreating Sea of Faith.",
+  "topic": "Modernist & later movements",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T00:58:18.626Z"
+}

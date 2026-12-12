@@ -1,0 +1,17 @@
+{
+  "id": "789f756eda6212bc68a47403b3b647c9337c8c41aaf6cf0fb258c2540d29a0d4",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 22,
+  "question": "The Bower of Bliss episode occurs in:",
+  "options": [
+    "Book II",
+    "Book I",
+    "Book III",
+    "Book V"
+  ],
+  "answerIndex": 0,
+  "explanation": "Guyon's destruction of the Bower of Bliss forms a major episode in Book II's exploration of temperance.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T00:28:18.626Z"
+}

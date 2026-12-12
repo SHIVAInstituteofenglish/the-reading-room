@@ -1,0 +1,17 @@
+{
+  "id": "67e006da87050495e9b77c9fc026eff51ef4a85405ceca6b574b0e8528aaa7c9",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 17,
+  "question": "“The road of excess leads to the palace of wisdom” appears in:",
+  "options": [
+    "The Marriage of Heaven and Hell",
+    "Songs of Innocence",
+    "Milton",
+    "Jerusalem"
+  ],
+  "answerIndex": 0,
+  "explanation": "The aphorism appears among the Proverbs of Hell and challenges conventional moral categories through paradox.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T16:58:18.626Z"
+}

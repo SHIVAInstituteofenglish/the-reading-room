@@ -1,0 +1,17 @@
+{
+  "id": "475b1b3356565f6b4b2def1ba4c0c2d34b633cbf8f423dfc8297e60e2a07a448",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 24,
+  "question": "The central movement of the Intimations Ode concerns:",
+  "options": [
+    "The triumph of industrial progress",
+    "The fading of childhood's visionary splendour and the compensating power of memory and mature thought",
+    "A retelling of the Trojan War",
+    "The poet's rejection of nature"
+  ],
+  "answerIndex": 1,
+  "explanation": "The ode mourns the loss of the visionary radiance associated with childhood but finds consolation in memory, human affection and reflective maturity.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T23:28:18.626Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "a78d764689b26ee00ad1b84c054f966d7de3472a8a7b962cf354872d64ebad1c",
+  "file": "tests/drama-theatre.html",
+  "number": 37,
+  "question": "The character or force opposing the protagonist?",
+  "options": [
+    "Antagonist",
+    "Hamartia"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T09:58:18.626Z"
+}

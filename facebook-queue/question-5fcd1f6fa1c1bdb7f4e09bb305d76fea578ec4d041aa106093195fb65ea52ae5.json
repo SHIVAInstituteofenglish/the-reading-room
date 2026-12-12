@@ -1,0 +1,17 @@
+{
+  "id": "5fcd1f6fa1c1bdb7f4e09bb305d76fea578ec4d041aa106093195fb65ea52ae5",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 27,
+  "question": "Hopkins's sprung rhythm",
+  "options": [
+    "Invariant alternating iambs",
+    "Strict syllabic count",
+    "Rhythm organised around stressed syllables with variable unstressed syllables",
+    "Absence of metre"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hopkins's sprung rhythm counts feet by stresses, allowing variable unstressed syllables.",
+  "topic": "Neoclassical & pre-Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T01:58:18.626Z"
+}

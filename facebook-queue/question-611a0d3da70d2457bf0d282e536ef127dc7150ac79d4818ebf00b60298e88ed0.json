@@ -1,0 +1,15 @@
+{
+  "id": "611a0d3da70d2457bf0d282e536ef127dc7150ac79d4818ebf00b60298e88ed0",
+  "file": "tests/indian-world-literature.html",
+  "number": 3,
+  "question": "Author of Coolie?",
+  "options": [
+    "Mulk Raj Anand",
+    "R. K. Narayan"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-28T17:58:18.626Z"
+}

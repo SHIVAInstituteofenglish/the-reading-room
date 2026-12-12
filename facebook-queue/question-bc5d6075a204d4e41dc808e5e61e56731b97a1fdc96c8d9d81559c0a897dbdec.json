@@ -1,0 +1,17 @@
+{
+  "id": "bc5d6075a204d4e41dc808e5e61e56731b97a1fdc96c8d9d81559c0a897dbdec",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 26,
+  "question": "‘In the Bazaars of Hyderabad’ is notable for its:",
+  "options": [
+    "Industrial factories",
+    "Sensory catalogue of goods, colours, sounds and occupations",
+    "Battlefield narrative",
+    "Blank verse"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem builds a vivid marketplace through catalogues of wares, colours and artisans.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T13:58:18.626Z"
+}

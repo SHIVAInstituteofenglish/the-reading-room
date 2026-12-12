@@ -1,0 +1,17 @@
+{
+  "id": "4ad49136dae96062ba7d4af3bcb0e9b704839b07c7c69a52f9cee51c9c06e685",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 41,
+  "question": "Arnold’s influential essay ‘The Study of Poetry’ appeared in:",
+  "options": [
+    "1880",
+    "1865",
+    "1869",
+    "1888"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘The Study of Poetry’ was written as the general introduction to T. H. Ward’s The English Poets (1880) and later became a key critical statement.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T02:58:18.626Z"
+}

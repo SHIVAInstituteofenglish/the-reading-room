@@ -1,0 +1,17 @@
+{
+  "id": "18a508fdf81eb5715a9bfb62076c7d463efd00dfefd1302da974ab98aa3b4712",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 18,
+  "question": "Who wrote “I have measured out my life with coffee spoons”?",
+  "options": [
+    "W. B. Yeats",
+    "T. S. Eliot",
+    "W. H. Auden",
+    "Philip Larkin"
+  ],
+  "answerIndex": 1,
+  "explanation": "Prufrock’s image makes life seem divided into trivial, repetitive units and dramatises paralysis.",
+  "topic": "Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T10:58:18.626Z"
+}

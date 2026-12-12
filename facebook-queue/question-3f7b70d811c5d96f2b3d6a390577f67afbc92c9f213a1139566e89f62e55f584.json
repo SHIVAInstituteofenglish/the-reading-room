@@ -1,0 +1,17 @@
+{
+  "id": "3f7b70d811c5d96f2b3d6a390577f67afbc92c9f213a1139566e89f62e55f584",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 29,
+  "question": "The Knight of Courtesy in Book VI is:",
+  "options": [
+    "Calidore",
+    "Artegall",
+    "Guyon",
+    "Britomart"
+  ],
+  "answerIndex": 0,
+  "explanation": "Calidore is the hero of Book VI, which explores Courtesy.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T03:58:18.626Z"
+}

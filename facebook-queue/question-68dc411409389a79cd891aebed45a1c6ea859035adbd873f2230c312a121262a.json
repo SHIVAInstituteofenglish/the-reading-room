@@ -1,0 +1,17 @@
+{
+  "id": "68dc411409389a79cd891aebed45a1c6ea859035adbd873f2230c312a121262a",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 21,
+  "question": "In The Prelude, 'spots of time' refer to:",
+  "options": [
+    "Dates of publication in the poet's career",
+    "Formative remembered experiences that renew and strengthen the mind",
+    "Astronomical observations",
+    "The stages of a pilgrimage"
+  ],
+  "answerIndex": 1,
+  "explanation": "The phrase describes intensely remembered experiences that can restore the mind and nourish the imagination in later life.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T21:58:18.626Z"
+}

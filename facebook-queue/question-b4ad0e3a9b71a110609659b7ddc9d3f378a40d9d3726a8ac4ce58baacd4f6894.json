@@ -1,0 +1,17 @@
+{
+  "id": "b4ad0e3a9b71a110609659b7ddc9d3f378a40d9d3726a8ac4ce58baacd4f6894",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 37,
+  "question": "In A Defence of Poetry, Shelley distinguishes poetry from reason by associating poetry most strongly with:",
+  "options": [
+    "Imagination and the enlargement of sympathy",
+    "Calculation and utility alone",
+    "Strict imitation of classical rules",
+    "The rejection of emotion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Poetry expands sympathy and apprehends relations through imagination rather than merely proceeding by analytic reasoning.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T02:58:18.626Z"
+}

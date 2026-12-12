@@ -1,0 +1,17 @@
+{
+  "id": "d75243edf1d5c08520683da21b663c5ddfd887fb9108ef33b4d802b48fcac706",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 25,
+  "question": "“The Waste Land” opens by",
+  "options": [
+    "calling April cruel and winter protective",
+    "celebrating spring simply",
+    "praising winter abundance",
+    "creating pastoral idyll"
+  ],
+  "answerIndex": 0,
+  "explanation": "The opening unsettles spring’s conventional association with renewal.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T22:58:18.626Z"
+}

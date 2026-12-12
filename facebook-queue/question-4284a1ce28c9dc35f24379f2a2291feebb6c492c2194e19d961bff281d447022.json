@@ -1,0 +1,17 @@
+{
+  "id": "4284a1ce28c9dc35f24379f2a2291feebb6c492c2194e19d961bff281d447022",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 36,
+  "question": "Which literary tradition or movement is most closely associated with Rainer Maria Rilke in this context?",
+  "options": [
+    "Russian Futurism",
+    "Swedish modern poetry",
+    "Arabic-American prose poetry",
+    "German-language modern poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rilke completed the Duino Elegies in 1922; the cycle explores mortality, angels and transformation.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T14:58:18.626Z"
+}

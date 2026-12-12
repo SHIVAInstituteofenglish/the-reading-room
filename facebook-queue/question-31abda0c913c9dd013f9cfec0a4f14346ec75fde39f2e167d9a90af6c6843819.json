@@ -1,0 +1,17 @@
+{
+  "id": "31abda0c913c9dd013f9cfec0a4f14346ec75fde39f2e167d9a90af6c6843819",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 7,
+  "question": "The 1798 Lyrical Ballads was first published anonymously by which Bristol bookseller?",
+  "options": [
+    "Joseph Cottle",
+    "John Murray",
+    "Longman",
+    "William Pickering"
+  ],
+  "answerIndex": 0,
+  "explanation": "Joseph Cottle published the first edition in Bristol in 1798. The authors' names were not printed on its title page.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T14:58:18.626Z"
+}

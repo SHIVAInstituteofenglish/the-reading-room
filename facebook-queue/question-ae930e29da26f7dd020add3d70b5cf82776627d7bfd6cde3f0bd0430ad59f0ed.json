@@ -1,0 +1,17 @@
+{
+  "id": "ae930e29da26f7dd020add3d70b5cf82776627d7bfd6cde3f0bd0430ad59f0ed",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 33,
+  "question": "‘The Old Playhouse’ most directly explores:",
+  "options": [
+    "Domestic subordination and erosion of female identity",
+    "Military victory",
+    "Pastoral labour",
+    "Comic reconciliation"
+  ],
+  "answerIndex": 0,
+  "explanation": "The playhouse image examines marriage, patriarchal control and loss of an independent self.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T18:58:18.626Z"
+}

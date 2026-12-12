@@ -1,0 +1,17 @@
+{
+  "id": "a1c15b9c55160a31fb986f7211a918fd9623d9dcb36c7a86adad2ef1bd6d2102",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 38,
+  "question": "A landscape poem reveals labourers and dispossession beneath idealised scenery. What should ideological criticism examine?",
+  "options": [
+    "Only botanical accuracy.",
+    "Only whether the poet visited the site.",
+    "How imagery and omissions construct land, labour, ownership and power.",
+    "The number of adjectives without social context."
+  ],
+  "answerIndex": 2,
+  "explanation": "Ideological reading asks whose labour and claims become visible or disappear in representation.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T11:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e5cfc2133fd6ed666b9a6afdf377f8e1636535f13a950481b78c08a4537cfeed",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 41,
+  "question": "Which poem asks the bells to “Ring out” the old and “Ring in” the new?",
+  "options": [
+    "In Memoriam, section 106",
+    "Ulysses",
+    "The Kraken",
+    "The Princess"
+  ],
+  "answerIndex": 0,
+  "explanation": "Section 106 of In Memoriam contains the New Year lyric “Ring out, wild bells”, imagining renewal and social transformation.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T05:28:18.626Z"
+}

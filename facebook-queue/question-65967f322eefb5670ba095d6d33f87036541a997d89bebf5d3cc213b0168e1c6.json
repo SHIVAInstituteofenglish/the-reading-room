@@ -1,0 +1,17 @@
+{
+  "id": "65967f322eefb5670ba095d6d33f87036541a997d89bebf5d3cc213b0168e1c6",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 28,
+  "question": "Which poem uses the image of a harp to represent India’s poetic or cultural tradition?",
+  "options": [
+    "The Orphan Girl",
+    "The Exile",
+    "A Walk by Moonlight",
+    "The Harp of India"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Harp of India presents the national harp as neglected or silent, making the image a metaphor for a diminished poetic and cultural inheritance.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T08:28:18.626Z"
+}

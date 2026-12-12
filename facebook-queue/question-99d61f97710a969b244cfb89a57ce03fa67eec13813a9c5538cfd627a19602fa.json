@@ -1,0 +1,17 @@
+{
+  "id": "99d61f97710a969b244cfb89a57ce03fa67eec13813a9c5538cfd627a19602fa",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 25,
+  "question": "PASSAGE 5: The Monsoon Classroom\nThe blackboard clouds with maps of rain;\na child translates the falling sky.\nThe textbook names a distant stream;\nthe village well replies nearby.\n\nA regional reading should connect the passage to:",
+  "options": [
+    "A universal claim that all villages are identical",
+    "Only the child's psychology",
+    "Rejection of all scientific knowledge",
+    "Specific language, landscape, school and community knowledge"
+  ],
+  "answerIndex": 3,
+  "explanation": "A regional reading grounds interpretation in specific ecology, language, institutions and community practices without opposing local knowledge to science. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Monsoon Classroom · Method",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T05:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "899f8ff6d501ea77c0b76ae3eb435eb6bb1d329264e8c7927f82d8891aca1aab",
+  "file": "research-aptitude.html",
+  "number": 16,
+  "question": "In a feedback-and-writing study, feedback frequency is",
+  "options": [
+    "Dependent variable",
+    "Independent variable",
+    "Sampling frame",
+    "Instrument"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is the explanatory factor examined.",
+  "topic": "Variables",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T20:28:18.626Z"
+}

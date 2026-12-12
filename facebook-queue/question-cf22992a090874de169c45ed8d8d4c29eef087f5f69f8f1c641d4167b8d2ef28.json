@@ -1,0 +1,17 @@
+{
+  "id": "cf22992a090874de169c45ed8d8d4c29eef087f5f69f8f1c641d4167b8d2ef28",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 8,
+  "question": "THEORY PASSAGE 2: The Mill Clock\nThe wheel turns gold from someone's day;\nthe ledger calls the surplus clean.\nA thousand hands go home in dust,\nthe owner's windows catch the green.\n\nWhich term refers to the value created by workers beyond the value returned to them as wages?",
+  "options": [
+    "Signifier",
+    "Sublimation",
+    "Catharsis",
+    "Surplus value"
+  ],
+  "answerIndex": 3,
+  "explanation": "In Marxist theory, surplus value is generated when the value produced by labour exceeds the value paid back to workers in wages. The poem's ledger and owner's comfort point towards this unequal relation. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Mill Clock · Marxist concept",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T06:28:18.626Z"
+}

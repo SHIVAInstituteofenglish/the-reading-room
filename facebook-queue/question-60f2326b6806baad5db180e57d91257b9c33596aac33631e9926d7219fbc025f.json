@@ -1,0 +1,17 @@
+{
+  "id": "60f2326b6806baad5db180e57d91257b9c33596aac33631e9926d7219fbc025f",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 22,
+  "question": "Which was NOT among South Indian languages he translated from?",
+  "options": [
+    "Kannada",
+    "Tamil",
+    "Telugu",
+    "French"
+  ],
+  "answerIndex": 3,
+  "explanation": "His translation work included Kannada, Tamil, Telugu and Malayalam, not French.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T15:58:18.626Z"
+}

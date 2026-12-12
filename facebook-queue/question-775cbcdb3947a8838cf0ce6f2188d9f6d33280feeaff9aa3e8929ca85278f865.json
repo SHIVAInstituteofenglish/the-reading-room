@@ -1,0 +1,17 @@
+{
+  "id": "775cbcdb3947a8838cf0ce6f2188d9f6d33280feeaff9aa3e8929ca85278f865",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 48,
+  "question": "The tone of the passage is best described as",
+  "options": [
+    "Triumphant and celebratory",
+    "Aggressively comic",
+    "Heroic and martial",
+    "Quietly elegiac and reflective"
+  ],
+  "answerIndex": 3,
+  "explanation": "Dusk, rain, an empty road and withdrawn footsteps create a subdued, reflective mood with an elegiac undertone.",
+  "topic": "Unseen poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T05:28:18.626Z"
+}

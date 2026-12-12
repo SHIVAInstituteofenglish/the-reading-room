@@ -1,0 +1,17 @@
+{
+  "id": "b2b67c954e0592707e87d1854c149daf852d7cb7a87fdec6bbf917fde6560fa7",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 24,
+  "question": "Which Kolatkar work centres on pilgrimage to a Maharashtra shrine town?",
+  "options": [
+    "The Striders",
+    "Jejuri",
+    "The Old Playhouse",
+    "The Descendants"
+  ],
+  "answerIndex": 1,
+  "explanation": "Jejuri is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T15:58:18.626Z"
+}

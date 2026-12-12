@@ -1,0 +1,17 @@
+{
+  "id": "b5aa20121f6971767e019a2fd33c1089d98fae15c79956f7ac9a0e6b28ea081d",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 42,
+  "question": "Shelley’s skylark represents",
+  "options": [
+    "political authority",
+    "an ideal song beyond human limitation",
+    "silence",
+    "a comic animal"
+  ],
+  "answerIndex": 1,
+  "explanation": "The bird’s song becomes an ideal against which human feeling is measured.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T07:28:18.626Z"
+}

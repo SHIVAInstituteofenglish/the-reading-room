@@ -1,0 +1,17 @@
+{
+  "id": "e818100bedbe43d8409522817449f17d2233e3ef509de02a1cbde36bd196e16f",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 16,
+  "question": "Spenserian stanza is",
+  "options": [
+    "Fourteen lines, octave and sestet",
+    "Nineteen lines with two refrains",
+    "Unrhymed pentameter",
+    "Nine lines, ababbcbcc, final alexandrine"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Spenserian stanza has nine lines and rhyme scheme ababbcbcc; the last line is an alexandrine.",
+  "topic": "Forms",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T13:28:18.626Z"
+}

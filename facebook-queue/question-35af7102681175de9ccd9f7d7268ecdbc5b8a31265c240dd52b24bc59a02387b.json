@@ -1,0 +1,17 @@
+{
+  "id": "35af7102681175de9ccd9f7d7268ecdbc5b8a31265c240dd52b24bc59a02387b",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 33,
+  "question": "Which broad literary movement most strongly informs Derozio’s poetry?",
+  "options": [
+    "Romanticism",
+    "Imagism",
+    "Modernism",
+    "The Movement"
+  ],
+  "answerIndex": 0,
+  "explanation": "Derozio’s poetry draws strongly on Romantic models, especially the imaginative, emotional and narrative traditions of early nineteenth-century verse.",
+  "topic": "Literary influences",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T10:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "74ad3eba23de4c3ebd335e43ba169b47fac332c33fb9f6b81cf26e7e20f0342d",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 48,
+  "question": "Walt Whitman’s Leaves of Grass is closely associated with",
+  "options": [
+    "Neoclassical heroic couplets",
+    "Old English alliterative verse",
+    "Petrarchan sonnet form",
+    "Free verse, expansive catalogues and democratic self-fashioning"
+  ],
+  "answerIndex": 3,
+  "explanation": "Whitman’s Leaves of Grass helped establish a powerful American free-verse mode marked by long lines, catalogues, parallelism and democratic voice.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T20:28:18.626Z"
+}

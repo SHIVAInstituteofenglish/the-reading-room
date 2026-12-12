@@ -1,0 +1,17 @@
+{
+  "id": "024024151cf72518f1d5dc6496a78988bb14aa570ea0722e4cec0243ead5a289",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 19,
+  "question": "Which is her short-story collection?",
+  "options": [
+    "The Blue Umbrella",
+    "The Open Window",
+    "Padmavati the Harlot and Other Stories",
+    "The Interpreter of Maladies"
+  ],
+  "answerIndex": 2,
+  "explanation": "Padmavati the Harlot and Other Stories is among her English prose publications.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T11:58:18.626Z"
+}

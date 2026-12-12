@@ -1,0 +1,17 @@
+{
+  "id": "80877ca1cf7fd6abd8763b3c174503688679af5df9a96e6707742316a68f40fa",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 16,
+  "question": "Mirabai’s devotional songs are primarily addressed to",
+  "options": [
+    "Shiva",
+    "The Buddha",
+    "The Sun",
+    "Krishna"
+  ],
+  "answerIndex": 3,
+  "explanation": "Mirabai’s bhakti poetry expresses passionate devotion to Krishna and often contests gendered social expectations.",
+  "topic": "Regional voices",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T01:58:18.626Z"
+}

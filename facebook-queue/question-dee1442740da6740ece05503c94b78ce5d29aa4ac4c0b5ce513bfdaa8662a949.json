@@ -1,0 +1,17 @@
+{
+  "id": "dee1442740da6740ece05503c94b78ce5d29aa4ac4c0b5ce513bfdaa8662a949",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 44,
+  "question": "Pope's translation of Homer is written predominantly in:",
+  "options": [
+    "Spenserian stanzas",
+    "English heroic couplets",
+    "Blank verse",
+    "Terza rima"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope rendered Homer in rhyming iambic pentameter couplets, a form that shaped English readers' experience of the epics.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T05:58:18.626Z"
+}

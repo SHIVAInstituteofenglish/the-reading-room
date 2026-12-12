@@ -1,0 +1,17 @@
+{
+  "id": "23e534d420ffd78acb7afd8af127e3e095fcc64920d5cb830f1aae0c42730ca2",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 43,
+  "question": "Ishq in Persian and Urdu poetry most often signifies",
+  "options": [
+    "A metrical foot",
+    "Comic satire",
+    "Love, often figured as a path toward divine union",
+    "Dramatic unity"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ishq can signify human or divine love, with the beloved operating on literal and mystical levels.",
+  "topic": "Persian-Urdu poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T15:58:18.626Z"
+}

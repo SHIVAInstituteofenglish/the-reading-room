@@ -1,0 +1,17 @@
+{
+  "id": "21d11113a4a13412ac9c1553d560baa83750dfb9291d53d964ff50379124db23",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 14,
+  "question": "'Not a little pleased' is an example of",
+  "options": [
+    "Euphemism",
+    "Litotes",
+    "Anaphora",
+    "Antonomasia"
+  ],
+  "answerIndex": 1,
+  "explanation": "The positive idea is conveyed by negating its contrary or a minimising expression.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T21:28:18.626Z"
+}

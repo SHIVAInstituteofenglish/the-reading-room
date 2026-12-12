@@ -1,0 +1,17 @@
+{
+  "id": "375ab02d118469d4b86633a22245c3ea28b6abd0b0eb7559e744d50e7e87feb2",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 26,
+  "question": "‘Rugby Chapel’ (1867) commemorates:",
+  "options": [
+    "Arnold’s father, Thomas Arnold",
+    "His friend Arthur Hugh Clough",
+    "His wife Frances",
+    "His Oxford tutor"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘Rugby Chapel’ is an elegy for Thomas Arnold, whose moral seriousness and public service shaped his son’s understanding of character.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T19:28:18.626Z"
+}

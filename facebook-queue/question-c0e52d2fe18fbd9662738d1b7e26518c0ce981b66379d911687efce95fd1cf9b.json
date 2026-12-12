@@ -1,0 +1,17 @@
+{
+  "id": "c0e52d2fe18fbd9662738d1b7e26518c0ce981b66379d911687efce95fd1cf9b",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 14,
+  "question": "What does the speaker finally permit in ‘Remember’?",
+  "options": [
+    "A prose devotional commentary",
+    "The beloved may forget rather than grieve",
+    "A heroic couplet sequence",
+    "A prose devotional commentary"
+  ],
+  "answerIndex": 1,
+  "explanation": "The final sestet prefers happiness to sorrowful remembrance.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T18:58:18.626Z"
+}

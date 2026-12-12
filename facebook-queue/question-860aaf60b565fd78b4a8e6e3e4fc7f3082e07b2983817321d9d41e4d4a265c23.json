@@ -1,0 +1,17 @@
+{
+  "id": "860aaf60b565fd78b4a8e6e3e4fc7f3082e07b2983817321d9d41e4d4a265c23",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 23,
+  "question": "An Arundel Tomb depicts?",
+  "options": [
+    "A Roman triumphal arch",
+    "A Victorian war memorial",
+    "A medieval earl and countess’s tomb",
+    "A Saxon burial mound"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem meditates on the effigies of a medieval couple in Chichester Cathedral.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T20:58:18.626Z"
+}

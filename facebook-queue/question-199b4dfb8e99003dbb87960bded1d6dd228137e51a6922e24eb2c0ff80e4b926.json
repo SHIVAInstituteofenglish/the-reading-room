@@ -1,0 +1,17 @@
+{
+  "id": "199b4dfb8e99003dbb87960bded1d6dd228137e51a6922e24eb2c0ff80e4b926",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 5,
+  "question": "Major Italian influences?",
+  "options": [
+    "Dante, Petrarch and Boccaccio",
+    "Ariosto and Tasso",
+    "Machiavelli and Castiglione",
+    "Pico and Ficino"
+  ],
+  "answerIndex": 0,
+  "explanation": "Chaucer adapted materials from these three Italian writers.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T17:58:18.626Z"
+}

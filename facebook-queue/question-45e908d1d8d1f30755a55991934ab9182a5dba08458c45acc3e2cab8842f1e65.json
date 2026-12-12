@@ -1,0 +1,17 @@
+{
+  "id": "45e908d1d8d1f30755a55991934ab9182a5dba08458c45acc3e2cab8842f1e65",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 22,
+  "question": "UNSEEN POEM 5: Night Orchard\nThe moon sifts silver through the leaves;\nAn owl rearranges the dark.\nBelow, the sleeping orchard breathes\nA sweetness no hand can mark.\n\nThe owl that 'rearranges the dark' uses:",
+  "options": [
+    "Hyperbole about size",
+    "Literal furniture movement",
+    "Personification that makes night mutable",
+    "Scientific observation"
+  ],
+  "answerIndex": 2,
+  "explanation": "The owl changes how darkness is perceived, not its physical arrangement. The verb gives night a shifting imaginative quality. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Night Orchard · Personification",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T02:28:18.626Z"
+}

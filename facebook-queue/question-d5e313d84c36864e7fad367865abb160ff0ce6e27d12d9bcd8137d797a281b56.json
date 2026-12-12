@@ -1,0 +1,17 @@
+{
+  "id": "d5e313d84c36864e7fad367865abb160ff0ce6e27d12d9bcd8137d797a281b56",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 40,
+  "question": "A statue is called both “monument” and “wound”. What tension is created?",
+  "options": [
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage.",
+    "A precise reading connects the textual feature to a plausible effect in context."
+  ],
+  "answerIndex": 3,
+  "explanation": "Commemoration and continuing injury coexist in a charged image.",
+  "topic": "Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "deef409446c2b02aabb045ab8404fa4f6b21711dc0789e0e13ee84094590e966",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 15,
+  "question": "THEORY PASSAGE 3: The Surveyor's Song\nHe drew a border through the field\nand named the line a natural seam.\nThe old road kept its older word;\nthe map grew certain as a dream.\n\nA postcolonial reading should avoid treating the old road-name as:",
+  "options": [
+    "A surviving counter-memory",
+    "A meaningless local error",
+    "Evidence of contested representation",
+    "A challenge to cartographic authority"
+  ],
+  "answerIndex": 1,
+  "explanation": "Calling the old name an error would privilege the surveyor's map as the only valid account. A postcolonial reading recognises local naming as knowledge and memory with its own authority. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Surveyor's Song · Critical caution",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T09:58:18.626Z"
+}

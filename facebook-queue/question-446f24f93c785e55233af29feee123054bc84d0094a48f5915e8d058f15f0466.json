@@ -1,0 +1,17 @@
+{
+  "id": "446f24f93c785e55233af29feee123054bc84d0094a48f5915e8d058f15f0466",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 43,
+  "question": "Which figure is associated with the conservative leadership of Hindu College’s managing committee during the controversy?",
+  "options": [
+    "Bankim Chandra Chatterjee",
+    "Ishwar Chandra Vidyasagar",
+    "Raja Radhakanta Deb",
+    "Michael Madhusudan Dutt"
+  ],
+  "answerIndex": 2,
+  "explanation": "Banglapedia identifies Raja Radhakanta Deb among the conservative Hindu leaders associated with the college committee during the controversy.",
+  "topic": "Historical context",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T15:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e0a2446a573032e6a2c543e283b02a4098cd9de7edabaa2e426a3086f9562231",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 39,
+  "question": "Areopagitica (1644) is a prose tract written chiefly against",
+  "options": [
+    "pre-publication licensing of books",
+    "the use of blank verse",
+    "the teaching of Latin",
+    "the abolition of Parliament"
+  ],
+  "answerIndex": 0,
+  "explanation": "Areopagitica argues against the licensing order that required prior approval before publication.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T20:58:18.626Z"
+}

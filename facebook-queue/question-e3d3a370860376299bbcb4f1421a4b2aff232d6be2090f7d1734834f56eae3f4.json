@@ -1,0 +1,17 @@
+{
+  "id": "e3d3a370860376299bbcb4f1421a4b2aff232d6be2090f7d1734834f56eae3f4",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 19,
+  "question": "Enjambment occurs when",
+  "options": [
+    "A line ends with a complete grammatical pause",
+    "Two lines share end rhyme",
+    "A syntactic unit runs beyond the end of a poetic line",
+    "A stanza repeats its opening line"
+  ],
+  "answerIndex": 2,
+  "explanation": "Enjambment carries syntax across a line ending, creating forward movement or tension between syntax and verse form.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T22:58:18.626Z"
+}

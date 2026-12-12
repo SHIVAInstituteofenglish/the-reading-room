@@ -1,0 +1,17 @@
+{
+  "id": "8b4be193d3570be6f6f7fcea132d91fd7834207aefbea5d1a0afcdba541d7595",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 19,
+  "question": "Which is the best first step when scanning a line?",
+  "options": [
+    "Force every line into iambic pentameter",
+    "Count written letters",
+    "Read naturally aloud and identify syllables and likely stresses",
+    "Assume every content word is stressed equally"
+  ],
+  "answerIndex": 2,
+  "explanation": "Natural pronunciation and phrase stress help avoid imposing a mechanical pattern.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T07:28:18.626Z"
+}

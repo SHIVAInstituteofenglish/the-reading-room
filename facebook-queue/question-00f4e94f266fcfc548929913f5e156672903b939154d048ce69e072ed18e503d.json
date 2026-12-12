@@ -1,0 +1,17 @@
+{
+  "id": "00f4e94f266fcfc548929913f5e156672903b939154d048ce69e072ed18e503d",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 29,
+  "question": "Tiresias functions as:",
+  "options": [
+    "A unifying witness",
+    "Narrator of section one only",
+    "The poet’s childhood self",
+    "The poem’s editor"
+  ],
+  "answerIndex": 0,
+  "explanation": "Eliot’s notes describe Tiresias as a unifying consciousness.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T18:28:18.626Z"
+}

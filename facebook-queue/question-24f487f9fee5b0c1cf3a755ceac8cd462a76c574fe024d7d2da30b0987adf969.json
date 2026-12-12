@@ -1,0 +1,17 @@
+{
+  "id": "24f487f9fee5b0c1cf3a755ceac8cd462a76c574fe024d7d2da30b0987adf969",
+  "file": "advanced-structuralism-literary-theory-50-question-challenge.html",
+  "number": 11,
+  "question": "Which scholar is most directly associated with poetic function?",
+  "options": [
+    "Claude Lévi-Strauss",
+    "Vladimir Propp",
+    "Roman Jakobson",
+    "Ferdinand de Saussure"
+  ],
+  "answerIndex": 2,
+  "explanation": "Roman Jakobson is associated with poetic function. The poetic function foregrounds the message for its own sake.",
+  "topic": "poetic function",
+  "kind": "question",
+  "scheduledAt": "2026-12-20T06:28:18.626Z"
+}

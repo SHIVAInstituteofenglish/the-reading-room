@@ -1,0 +1,17 @@
+{
+  "id": "ab14a7db95c267e2a63647745abda2569cc63ea280903c2fa95e49bc578a4b92",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 50,
+  "question": "Which statement about free verse is most accurate?",
+  "options": [
+    "It is always prose",
+    "No fixed regular metre or rhyme scheme, but it can still be patterned",
+    "It contains no rhythm or sound pattern",
+    "It must have random line lengths"
+  ],
+  "answerIndex": 1,
+  "explanation": "Free verse rejects fixed regular metre and rhyme, but poets still shape rhythm, sound, syntax and lineation.",
+  "topic": "Free verse",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T12:28:18.626Z"
+}

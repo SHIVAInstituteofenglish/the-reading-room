@@ -1,0 +1,17 @@
+{
+  "id": "24bd9556f1d98a0a1065bd23f229d09db79e247ac372f985caceebb4f9e0ba66",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 4,
+  "question": "The printing press associated with William Caxton was established in England in:",
+  "options": [
+    "1375",
+    "1476",
+    "1558",
+    "1603"
+  ],
+  "answerIndex": 1,
+  "explanation": "Caxton set up the first printing press in England at Westminster in 1476.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T05:28:18.626Z"
+}

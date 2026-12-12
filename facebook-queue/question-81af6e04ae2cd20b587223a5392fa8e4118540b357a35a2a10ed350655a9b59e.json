@@ -1,0 +1,17 @@
+{
+  "id": "81af6e04ae2cd20b587223a5392fa8e4118540b357a35a2a10ed350655a9b59e",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 44,
+  "question": "A conceit is",
+  "options": [
+    "Any ordinary adjective describing an object",
+    "A repeated end-rhyme in a couplet",
+    "A pause at the middle of a line",
+    "An elaborate, intellectually ingenious comparison developed with sustained complexity"
+  ],
+  "answerIndex": 3,
+  "explanation": "A conceit is an extended and often surprising comparison, famously used by metaphysical poets.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T11:28:18.626Z"
+}

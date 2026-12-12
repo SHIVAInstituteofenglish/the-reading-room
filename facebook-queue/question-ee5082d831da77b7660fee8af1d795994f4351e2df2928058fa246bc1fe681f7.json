@@ -1,0 +1,17 @@
+{
+  "id": "ee5082d831da77b7660fee8af1d795994f4351e2df2928058fa246bc1fe681f7",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 42,
+  "question": "Moral phrase in the Pardoner’s Tale?",
+  "options": [
+    "Radix malorum est cupiditas",
+    "Amor vincit omnia",
+    "Carpe diem",
+    "Memento vivere"
+  ],
+  "answerIndex": 0,
+  "explanation": "It means ‘the love of money is the root of all evil’.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T12:28:18.626Z"
+}

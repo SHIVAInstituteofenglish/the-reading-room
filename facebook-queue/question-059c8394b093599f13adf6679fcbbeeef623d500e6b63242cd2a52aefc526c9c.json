@@ -1,0 +1,17 @@
+{
+  "id": "059c8394b093599f13adf6679fcbbeeef623d500e6b63242cd2a52aefc526c9c",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 8,
+  "question": "A conventional symbol differs from a private symbol because it",
+  "options": [
+    "Has no meaning outside the poem",
+    "Is always invented by the poet",
+    "Cannot be interpreted by readers",
+    "Draws on widely shared cultural associations, though context can modify them"
+  ],
+  "answerIndex": 3,
+  "explanation": "Conventional symbols draw on shared traditions; their precise force still depends on the work's context.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T17:28:18.626Z"
+}

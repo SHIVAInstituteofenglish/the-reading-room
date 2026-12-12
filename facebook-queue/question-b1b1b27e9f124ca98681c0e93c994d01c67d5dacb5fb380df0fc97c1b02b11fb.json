@@ -1,0 +1,17 @@
+{
+  "id": "b1b1b27e9f124ca98681c0e93c994d01c67d5dacb5fb380df0fc97c1b02b11fb",
+  "file": "research-aptitude.html",
+  "number": 22,
+  "question": "A useful hypothesis is",
+  "options": [
+    "Untestable",
+    "Clear and testable",
+    "Guaranteed true",
+    "Unrelated to scholarship"
+  ],
+  "answerIndex": 1,
+  "explanation": "It must be open to examination using evidence.",
+  "topic": "Variables",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T23:28:18.626Z"
+}

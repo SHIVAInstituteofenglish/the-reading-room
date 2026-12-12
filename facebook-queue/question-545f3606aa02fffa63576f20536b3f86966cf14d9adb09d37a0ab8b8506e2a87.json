@@ -1,0 +1,17 @@
+{
+  "id": "545f3606aa02fffa63576f20536b3f86966cf14d9adb09d37a0ab8b8506e2a87",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 18,
+  "question": "In Musée des Beaux Arts, Icarus’s fall is treated as",
+  "options": [
+    "A heroic public spectacle",
+    "An event largely ignored by ordinary life",
+    "A divine punishment explained by the narrator",
+    "A national catastrophe"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem stresses how suffering and catastrophe may occur while everyday life continues.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T16:28:18.626Z"
+}

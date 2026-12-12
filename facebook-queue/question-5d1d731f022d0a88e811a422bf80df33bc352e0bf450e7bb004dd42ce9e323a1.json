@@ -1,0 +1,17 @@
+{
+  "id": "5d1d731f022d0a88e811a422bf80df33bc352e0bf450e7bb004dd42ce9e323a1",
+  "file": "research-aptitude.html",
+  "number": 48,
+  "question": "Type I error is",
+  "options": [
+    "Rejecting a true null",
+    "Failing to reject false null",
+    "Using census",
+    "Reporting median"
+  ],
+  "answerIndex": 0,
+  "explanation": "Type I error is a false positive.",
+  "topic": "Analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T12:28:18.626Z"
+}

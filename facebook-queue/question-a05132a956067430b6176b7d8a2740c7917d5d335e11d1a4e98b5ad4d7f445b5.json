@@ -1,0 +1,17 @@
+{
+  "id": "a05132a956067430b6176b7d8a2740c7917d5d335e11d1a4e98b5ad4d7f445b5",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 45,
+  "question": "Which statement about rhyme and metre is correct?",
+  "options": [
+    "A poem may have regular metre without end-rhyme",
+    "Every metrical line must rhyme",
+    "Rhyme determines the number of feet",
+    "Blank verse has no rhythm"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blank verse demonstrates that regular metre does not require end-rhyme.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T20:28:18.626Z"
+}

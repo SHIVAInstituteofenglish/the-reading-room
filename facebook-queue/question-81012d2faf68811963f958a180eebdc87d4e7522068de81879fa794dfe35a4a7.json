@@ -1,0 +1,17 @@
+{
+  "id": "81012d2faf68811963f958a180eebdc87d4e7522068de81879fa794dfe35a4a7",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 47,
+  "question": "Milton's first wife was",
+  "options": [
+    "Mary Powell",
+    "Katherine Woodcock",
+    "Elizabeth Mynshull",
+    "Anne More"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton married Mary Powell in 1642; their early separation became the context for his divorce pamphlets.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T00:58:18.626Z"
+}

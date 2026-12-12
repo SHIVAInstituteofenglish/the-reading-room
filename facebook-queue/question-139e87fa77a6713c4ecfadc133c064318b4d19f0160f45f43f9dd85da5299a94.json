@@ -1,0 +1,17 @@
+{
+  "id": "139e87fa77a6713c4ecfadc133c064318b4d19f0160f45f43f9dd85da5299a94",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 17,
+  "question": "Which stanza form is used in The Eve of St Agnes?",
+  "options": [
+    "Ottava rima",
+    "Spenserian stanza",
+    "Rhyme royal",
+    "Terza rima"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem uses the nine-line Spenserian stanza, rhyming ababbcbcc, with a closing alexandrine.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T08:58:18.626Z"
+}

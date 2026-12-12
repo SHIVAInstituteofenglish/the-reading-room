@@ -1,0 +1,17 @@
+{
+  "id": "c4dce37adc1f24ed408a3f8c9ad9d2fb67afb5e36836e12002fb74e6ae875c6f",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 4,
+  "question": "Cavalier poets",
+  "options": [
+    "Puritan epic alone",
+    "Revolutionary poetics of the 1790s",
+    "Experimental free verse of the 1920s",
+    "The court of Charles I and polished lyrics of love, loyalty and carpe diem"
+  ],
+  "answerIndex": 3,
+  "explanation": "Cavalier poets such as Herrick, Lovelace and Carew wrote courtly lyrics shaped by wit and carpe diem.",
+  "topic": "Victorian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T14:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "666200cea4717352e27c47347a91da29123e3b6a4ea65d9aab0db182715d9f57",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 39,
+  "question": "Who wrote Requiem?",
+  "options": [
+    "Wisława Szymborska",
+    "Czesław Miłosz",
+    "Anna Akhmatova",
+    "Vladimir Mayakovsky"
+  ],
+  "answerIndex": 2,
+  "explanation": "Requiem bears witness to families’ suffering under Stalinist repression and the experience of prison queues.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T16:28:18.626Z"
+}

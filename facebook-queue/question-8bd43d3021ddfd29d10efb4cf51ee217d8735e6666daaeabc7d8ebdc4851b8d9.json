@@ -1,0 +1,17 @@
+{
+  "id": "8bd43d3021ddfd29d10efb4cf51ee217d8735e6666daaeabc7d8ebdc4851b8d9",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 12,
+  "question": "Who wrote The Nymph’s Reply to the Shepherd?",
+  "options": [
+    "Christopher Marlowe",
+    "Sir Walter Raleigh",
+    "Edmund Spenser",
+    "Thomas Campion"
+  ],
+  "answerIndex": 1,
+  "explanation": "Raleigh’s poem answers Marlowe’s idealised pastoral invitation with scepticism about time and mutability.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T11:28:18.626Z"
+}

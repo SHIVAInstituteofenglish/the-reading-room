@@ -1,0 +1,17 @@
+{
+  "id": "d71dd40676a2de15321dd92883f31c790e36a35bb9a4b31425d6d107a7d50704",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 30,
+  "question": "Hopkins’s sprung rhythm",
+  "options": [
+    "Is another name for heroic couplets",
+    "Organises verse around stressed feet with variable numbers of unstressed syllables",
+    "Was used in The Prelude",
+    "Rejects alliteration"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hopkins developed sprung rhythm, where each foot begins with a stress and may contain varying numbers of unstressed syllables.",
+  "topic": "Prosody",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T20:28:18.626Z"
+}

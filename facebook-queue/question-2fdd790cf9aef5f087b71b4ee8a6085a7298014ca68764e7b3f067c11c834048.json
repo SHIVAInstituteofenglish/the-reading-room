@@ -1,0 +1,17 @@
+{
+  "id": "2fdd790cf9aef5f087b71b4ee8a6085a7298014ca68764e7b3f067c11c834048",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 22,
+  "question": "The financial success of Pope's Homer translations helped him to:",
+  "options": [
+    "Purchase and develop his villa at Twickenham",
+    "Become Poet Laureate",
+    "Found the Royal Society",
+    "Secure a professorship at Oxford"
+  ],
+  "answerIndex": 0,
+  "explanation": "The subscription income from Homer gave Pope unusual financial independence and helped him establish his home at Twickenham.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T18:58:18.626Z"
+}

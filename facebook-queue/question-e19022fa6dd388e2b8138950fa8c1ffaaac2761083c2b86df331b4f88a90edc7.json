@@ -1,0 +1,17 @@
+{
+  "id": "e19022fa6dd388e2b8138950fa8c1ffaaac2761083c2b86df331b4f88a90edc7",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 6,
+  "question": "A spondee is made up of",
+  "options": [
+    "Two unstressed syllables",
+    "Two stressed syllables",
+    "One stressed and one unstressed syllable",
+    "Three syllables with final stress"
+  ],
+  "answerIndex": 1,
+  "explanation": "A spondee consists of two successive stressed syllables.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T00:58:18.626Z"
+}

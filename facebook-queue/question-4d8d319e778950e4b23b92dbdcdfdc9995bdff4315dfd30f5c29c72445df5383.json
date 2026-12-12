@@ -1,0 +1,17 @@
+{
+  "id": "4d8d319e778950e4b23b92dbdcdfdc9995bdff4315dfd30f5c29c72445df5383",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 8,
+  "question": "The term ‘unreliable speaker’ is useful for reading Browning because:",
+  "options": [
+    "The speaker’s account may expose biases that undermine its apparent claims",
+    "The poet always supplies a factual footnote",
+    "The speaker never has a coherent voice",
+    "The poem has no dramatic situation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Readers infer meanings beyond the speaker’s self-presentation, noticing gaps between claims and evidence.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T02:58:18.626Z"
+}

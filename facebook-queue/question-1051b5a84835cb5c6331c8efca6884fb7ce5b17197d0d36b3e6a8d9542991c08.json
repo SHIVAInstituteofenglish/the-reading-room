@@ -1,0 +1,17 @@
+{
+  "id": "1051b5a84835cb5c6331c8efca6884fb7ce5b17197d0d36b3e6a8d9542991c08",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 34,
+  "question": "Keats’s ‘Ode on a Grecian Urn’ explores",
+  "options": [
+    "A medieval knight’s quest",
+    "Art’s permanence and the transience of human experience",
+    "The Trojan War in full",
+    "A political election"
+  ],
+  "answerIndex": 1,
+  "explanation": "The ode explores paradoxes of arrested artistic beauty, imagined desire and mortal change.",
+  "topic": "Romantic poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T22:28:18.626Z"
+}

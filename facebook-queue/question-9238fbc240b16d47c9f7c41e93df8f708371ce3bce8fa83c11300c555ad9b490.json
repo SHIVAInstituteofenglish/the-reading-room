@@ -1,0 +1,17 @@
+{
+  "id": "9238fbc240b16d47c9f7c41e93df8f708371ce3bce8fa83c11300c555ad9b490",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 22,
+  "question": "The dramatic monologue becomes a major Victorian form in the work of",
+  "options": [
+    "William Blake",
+    "Robert Browning",
+    "John Dryden",
+    "William Langland"
+  ],
+  "answerIndex": 1,
+  "explanation": "Browning develops the dramatic monologue through a speaker whose self-revelation invites readerly judgement.",
+  "topic": "Victorian",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T14:58:18.626Z"
+}

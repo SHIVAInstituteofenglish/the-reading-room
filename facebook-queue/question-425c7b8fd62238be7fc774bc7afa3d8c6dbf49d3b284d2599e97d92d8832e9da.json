@@ -1,0 +1,17 @@
+{
+  "id": "425c7b8fd62238be7fc774bc7afa3d8c6dbf49d3b284d2599e97d92d8832e9da",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 13,
+  "question": "The quotation “The child is father of the man” is from which poem?",
+  "options": [
+    "My Heart Leaps Up",
+    "Tintern Abbey",
+    "Immortality Ode",
+    "The Prelude"
+  ],
+  "answerIndex": 0,
+  "explanation": "The lyric compresses continuity between childhood and adulthood.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T09:28:18.626Z"
+}

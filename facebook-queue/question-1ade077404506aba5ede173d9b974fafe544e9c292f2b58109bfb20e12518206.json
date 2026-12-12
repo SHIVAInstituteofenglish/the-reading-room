@@ -1,0 +1,17 @@
+{
+  "id": "1ade077404506aba5ede173d9b974fafe544e9c292f2b58109bfb20e12518206",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 20,
+  "question": "‘Indian Weavers’ structures its imagery around which life stages?",
+  "options": [
+    "Spring, summer and winter",
+    "Dawn, noon and dusk",
+    "Childhood, exile and return",
+    "Birth, marriage and death"
+  ],
+  "answerIndex": 3,
+  "explanation": "The fabrics correspond symbolically to a new-born child, a bride and a dead person.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T10:58:18.626Z"
+}

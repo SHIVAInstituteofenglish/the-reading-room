@@ -1,0 +1,17 @@
+{
+  "id": "75d17c19f23ea09c8ee6af8dd0d0508a69fcbd19a9bad74adec7fe4433290856",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 42,
+  "question": "PASSAGE 9: The Borrowed Epic\nA singer takes an ancient bow,\nthen gives the archer other eyes.\nThe palace loses centre stage;\nthe forest speaks its own replies.\n\nThe palace losing centre stage suggests:",
+  "options": [
+    "Narrative authority shifts towards marginal or non-courtly perspectives",
+    "A celebration of monarchy",
+    "Rejection of natural imagery",
+    "A fixed classical canon"
+  ],
+  "answerIndex": 0,
+  "explanation": "The palace no longer controls the story; the forest gains voice. Narrative authority is redistributed towards perspectives excluded by court-centred epics. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Borrowed Epic · Narrative authority",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T13:58:18.626Z"
+}

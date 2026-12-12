@@ -1,0 +1,17 @@
+{
+  "id": "8d2e2be959471b83c9cab7eddc4ae727c6b11bad5210fa9b073a78471c01b174",
+  "file": "western-literary-criticism-50-question-ugc-net-challenge.html",
+  "number": 34,
+  "question": "In Saussure's model, the linguistic sign unites:",
+  "options": [
+    "a word and the physical object it names",
+    "a signifier and a signified",
+    "a sentence and its author",
+    "a sound and a historical event"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sign is a relation between signifier (sound-image) and signified (concept), not a direct bond between a word and an external object.",
+  "topic": "Saussure · sign",
+  "kind": "question",
+  "scheduledAt": "2027-04-15T22:28:18.626Z"
+}

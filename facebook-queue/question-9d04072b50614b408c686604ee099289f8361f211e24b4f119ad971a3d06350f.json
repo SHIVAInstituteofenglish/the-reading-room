@@ -1,0 +1,17 @@
+{
+  "id": "9d04072b50614b408c686604ee099289f8361f211e24b4f119ad971a3d06350f",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 46,
+  "question": "Colonial mapping and naming organise a poem’s landscape. What might postcolonial analysis explore?",
+  "options": [
+    "Why place names are always politically neutral.",
+    "Why geography makes a text a travel guide.",
+    "Why colonial discourse concerns prose only.",
+    "How spatial knowledge and representation participate in possession and imperial power."
+  ],
+  "answerIndex": 3,
+  "explanation": "Postcolonial criticism examines how representation can render territories legible for control.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T15:28:18.626Z"
+}

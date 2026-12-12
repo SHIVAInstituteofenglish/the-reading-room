@@ -1,0 +1,17 @@
+{
+  "id": "6274c3cc2784639922fcdb29261c3c3ea1711ce2fbecfb190b183b1fc6e8caad",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 11,
+  "question": "According to the Preface, Wordsworth often chose incidents and situations from which kind of life?",
+  "options": [
+    "Courtly and aristocratic life",
+    "Military life",
+    "Common life, especially humble and rustic life",
+    "Classical mythology alone"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wordsworth favours incidents from common life, especially humble and rustic life, where essential passions are less disguised by social conventions.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T16:58:18.626Z"
+}

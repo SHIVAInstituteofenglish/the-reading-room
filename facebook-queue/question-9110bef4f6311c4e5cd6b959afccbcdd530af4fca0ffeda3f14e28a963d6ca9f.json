@@ -1,0 +1,17 @@
+{
+  "id": "9110bef4f6311c4e5cd6b959afccbcdd530af4fca0ffeda3f14e28a963d6ca9f",
+  "file": "chronology-400-criticism-theory.html",
+  "number": 50,
+  "question": "Arrange these twentieth-century critical works in chronological order of first publication: T. S. Eliot's Tradition and the Individual Talent; Ferdinand de Saussure's Course in General Linguistics; I. A. Richards's Practical Criticism; Cleanth Brooks's The Well Wrought Urn",
+  "options": [
+    "Course in General Linguistics (1916) → Tradition and the Individual Talent (1919) → Practical Criticism (1929) → The Well Wrought Urn (1947)",
+    "Tradition and the Individual Talent (1919) → Course in General Linguistics (1916) → The Well Wrought Urn (1947) → Practical Criticism (1929)",
+    "Practical Criticism (1929) → Course in General Linguistics (1916) → Tradition and the Individual Talent (1919) → The Well Wrought Urn (1947)",
+    "The Well Wrought Urn (1947) → Practical Criticism (1929) → Tradition and the Individual Talent (1919) → Course in General Linguistics (1916)"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saussure's Course was published posthumously in 1916; Eliot's essay first appeared in 1919; Richards's Practical Criticism followed in 1929; and Brooks's The Well Wrought Urn appeared in 1947.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-24T19:28:18.626Z"
+}

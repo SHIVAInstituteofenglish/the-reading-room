@@ -1,0 +1,17 @@
+{
+  "id": "46e8d0d4bd0e9b1fd4614669a1e5dc2d92de7199a0bcd74545b8defa719dbb7d",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 35,
+  "question": "Culture and Anarchy was published in:",
+  "options": [
+    "1869",
+    "1861",
+    "1873",
+    "1880"
+  ],
+  "answerIndex": 0,
+  "explanation": "Culture and Anarchy (1869) is Arnold’s major work of social and cultural criticism, arguing for the cultivation of human intelligence and moral sensibility.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T23:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a883baa76638bfb56dc4c9437d872885981f9ac5e84c52688642f55ddfd53f15",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 21,
+  "question": "In Death of a Naturalist, what is the child’s initial fascination?",
+  "options": [
+    "Frogspawn and frogs",
+    "Bird migration",
+    "The harvest moon",
+    "A ruined church"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem begins with the child’s fascination with frogspawn in the flax-dam before the frogs’ threatening appearance transforms the experience.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T12:28:18.626Z"
+}

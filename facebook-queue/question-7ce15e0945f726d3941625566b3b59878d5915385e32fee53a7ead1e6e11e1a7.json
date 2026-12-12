@@ -1,0 +1,17 @@
+{
+  "id": "7ce15e0945f726d3941625566b3b59878d5915385e32fee53a7ead1e6e11e1a7",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 47,
+  "question": "What is the title of Coleridge's 1796 political periodical?",
+  "options": [
+    "The Watchman",
+    "The Friend",
+    "The Examiner",
+    "The Liberal"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Watchman was a short-lived political periodical published by Coleridge in 1796, reflecting his radical political engagement.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T23:28:18.626Z"
+}

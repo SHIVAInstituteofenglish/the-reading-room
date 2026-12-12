@@ -1,0 +1,17 @@
+{
+  "id": "04a34228cc5bc9ae53fa6e8ca89822781c674e802e570403c810ae076b8e6e0f",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 18,
+  "question": "The supernatural machinery in the expanded Rape of the Lock includes:",
+  "options": [
+    "Sylphs, gnomes, salamanders and nymphs",
+    "Angels, devils and classical Furies only",
+    "Fairies and goblins from Shakespeare",
+    "Olympian gods alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pope adapts the epic machinery tradition, drawing on elemental spirits and contemporary theories of sylphs and related beings.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T16:58:18.626Z"
+}

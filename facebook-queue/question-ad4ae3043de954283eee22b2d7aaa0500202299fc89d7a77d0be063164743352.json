@@ -1,0 +1,17 @@
+{
+  "id": "ad4ae3043de954283eee22b2d7aaa0500202299fc89d7a77d0be063164743352",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 34,
+  "question": "Which literary tradition or movement is most closely associated with Federico García Lorca in this context?",
+  "options": [
+    "Holocaust poetry",
+    "Generation of 1927",
+    "Russian poetry under Stalinism",
+    "Polish poetry"
+  ],
+  "answerIndex": 1,
+  "explanation": "Published in 1928, Gypsy Ballads combines traditional ballad forms with modern symbolism and Andalusian settings.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T13:58:18.626Z"
+}

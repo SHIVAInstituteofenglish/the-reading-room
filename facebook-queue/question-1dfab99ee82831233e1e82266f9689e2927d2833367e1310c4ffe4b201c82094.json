@@ -1,0 +1,17 @@
+{
+  "id": "1dfab99ee82831233e1e82266f9689e2927d2833367e1310c4ffe4b201c82094",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 50,
+  "question": "Which pair of words is synonymous? Word set: innocuous, harmless, pernicious, deleterious.",
+  "options": [
+    "innocuous — pernicious",
+    "innocuous — harmless",
+    "harmless — deleterious",
+    "pernicious — deleterious"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both mean not causing harm.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T11:28:18.626Z"
+}

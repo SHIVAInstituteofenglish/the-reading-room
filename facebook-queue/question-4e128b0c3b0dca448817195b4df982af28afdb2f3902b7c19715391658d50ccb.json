@@ -1,0 +1,17 @@
+{
+  "id": "4e128b0c3b0dca448817195b4df982af28afdb2f3902b7c19715391658d50ccb",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 5,
+  "question": "“Gather ye rosebuds while ye may”",
+  "options": [
+    "Robert Herrick",
+    "John Milton",
+    "John Dryden",
+    "Thomas Gray"
+  ],
+  "answerIndex": 0,
+  "explanation": "Herrick's “To the Virgins, to Make Much of Time” is a classic carpe diem lyric.",
+  "topic": "Modernist & later movements",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T14:58:18.626Z"
+}

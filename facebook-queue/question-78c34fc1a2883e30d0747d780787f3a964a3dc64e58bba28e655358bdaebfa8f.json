@@ -1,0 +1,17 @@
+{
+  "id": "78c34fc1a2883e30d0747d780787f3a964a3dc64e58bba28e655358bdaebfa8f",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 25,
+  "question": "The Fakeer of Jungheera is best described as?",
+  "options": [
+    "A long narrative poem combining romance and social criticism",
+    "A collection of devotional hymns",
+    "A verse translation of the Mahabharata",
+    "A satirical novel in prose"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem is a metrical narrative that draws on romantic conventions while engaging with social customs and the plight of a widow.",
+  "topic": "Major works",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T06:58:18.626Z"
+}

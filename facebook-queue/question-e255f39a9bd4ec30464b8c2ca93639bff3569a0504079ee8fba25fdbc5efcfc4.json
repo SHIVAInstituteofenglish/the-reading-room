@@ -1,0 +1,17 @@
+{
+  "id": "e255f39a9bd4ec30464b8c2ca93639bff3569a0504079ee8fba25fdbc5efcfc4",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 20,
+  "question": "The heresy of paraphrase warns against",
+  "options": [
+    "Using close reading",
+    "Attending to irony",
+    "Recognising paradox",
+    "Treating poetic meaning as detachable from its verbal structure"
+  ],
+  "answerIndex": 3,
+  "explanation": "Brooks argues that a poem’s meaning is inseparable from its structured language; paraphrase cannot replace the whole verbal experience.",
+  "topic": "New Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T11:28:18.626Z"
+}

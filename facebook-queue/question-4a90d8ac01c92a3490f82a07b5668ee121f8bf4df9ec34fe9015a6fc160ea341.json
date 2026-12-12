@@ -1,0 +1,17 @@
+{
+  "id": "4a90d8ac01c92a3490f82a07b5668ee121f8bf4df9ec34fe9015a6fc160ea341",
+  "file": "ugc-net-english-june-2012-paper-ii.html",
+  "number": 2,
+  "question": "Who, among the following English playwrights, scripted the film Shakespeare in Love?",
+  "options": [
+    "Harold Pinter",
+    "Alan Bennett",
+    "Caryl Churchill",
+    "Tom Stoppard"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tom Stoppard co-wrote the screenplay for Shakespeare in Love with Marc Norman.",
+  "topic": "Drama and film",
+  "kind": "question",
+  "scheduledAt": "2027-04-10T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "74dd9d72d8d01548a30a8e7529a2e2df22af91a4026ed80c514fbf49635f4771",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 18,
+  "question": "Derozio died in which year?",
+  "options": [
+    "1828",
+    "1831",
+    "1830",
+    "1835"
+  ],
+  "answerIndex": 1,
+  "explanation": "Derozio died on 26 December 1831, only months after his dismissal from Hindu College.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T03:28:18.626Z"
+}

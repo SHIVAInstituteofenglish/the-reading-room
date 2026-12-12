@@ -1,0 +1,17 @@
+{
+  "id": "ae6123d8d3374cfa048e4a19e932856d2c9aeb318f5a194ceb9b04807c255a43",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 36,
+  "question": "The house in ‘My Grandmother’s House’ belongs to the remembered landscape of:",
+  "options": [
+    "London",
+    "Delhi",
+    "Pune",
+    "Malabar"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem recalls the grandmother’s house in Malabar, linking place with memory.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T20:28:18.626Z"
+}

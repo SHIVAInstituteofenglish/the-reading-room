@@ -1,0 +1,17 @@
+{
+  "id": "b08cb6e34f44bd87de1f196d34380683108697816fa841f714b543956a7b6b82",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 44,
+  "question": "First-person grammar does not prove speaker equals poet because:",
+  "options": [
+    "First-person poems have no speakers",
+    "All speakers are fictional",
+    "Biography never matters",
+    "Textual voice is not automatic historical identity"
+  ],
+  "answerIndex": 3,
+  "explanation": "The lyric “I” is textual; biography may matter but identity must be established.",
+  "topic": "Speaker",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T18:28:18.626Z"
+}

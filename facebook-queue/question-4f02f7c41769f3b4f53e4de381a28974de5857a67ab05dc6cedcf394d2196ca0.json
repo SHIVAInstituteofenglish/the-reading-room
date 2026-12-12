@@ -1,0 +1,17 @@
+{
+  "id": "4f02f7c41769f3b4f53e4de381a28974de5857a67ab05dc6cedcf394d2196ca0",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 32,
+  "question": "Dramatis Personae was published in:",
+  "options": [
+    "1864",
+    "1855",
+    "1871",
+    "1880"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dramatis Personae (1864) contains major monologues including ‘Caliban upon Setebos’ and ‘Rabbi Ben Ezra’.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T14:58:18.626Z"
+}

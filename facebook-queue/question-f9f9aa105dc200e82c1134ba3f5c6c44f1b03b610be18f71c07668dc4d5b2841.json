@@ -1,0 +1,17 @@
+{
+  "id": "f9f9aa105dc200e82c1134ba3f5c6c44f1b03b610be18f71c07668dc4d5b2841",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 33,
+  "question": "Symploce combines",
+  "options": [
+    "Anaphora and epistrophe",
+    "Simile and metaphor",
+    "Metonymy and synecdoche",
+    "Irony and paradox"
+  ],
+  "answerIndex": 0,
+  "explanation": "Symploce repeats language at both the beginnings and endings of successive clauses.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T06:58:18.626Z"
+}

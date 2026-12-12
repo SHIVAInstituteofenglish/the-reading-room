@@ -1,0 +1,17 @@
+{
+  "id": "0c370c5b60fd34724b6df689f3cbb0864fd9f8c34e6e86259fc013e653811cda",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 36,
+  "question": "‘How They Brought the Good News from Ghent to Aix’ is written as:",
+  "options": [
+    "A fast-paced narrative ride in the voice of a mounted messenger",
+    "A static meditation on a painting",
+    "A dramatic debate between monks",
+    "A sonnet sequence"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem’s galloping rhythm and first-person narration imitate the urgency of a messenger riding to deliver news.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T16:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d3f7a0b08ac0df362bd36d4a427c2dad49732fae7a2723a81891ce63e52daba7",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 32,
+  "question": "Who wrote Tintern Abbey?",
+  "options": [
+    "Samuel Taylor Coleridge",
+    "William Wordsworth",
+    "William Blake",
+    "Robert Southey"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wordsworth’s Lines Composed a Few Miles above Tintern Abbey appeared in the 1798 Lyrical Ballads.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T21:28:18.626Z"
+}

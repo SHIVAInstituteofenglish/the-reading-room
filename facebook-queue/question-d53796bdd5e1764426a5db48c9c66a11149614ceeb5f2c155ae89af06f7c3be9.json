@@ -1,0 +1,17 @@
+{
+  "id": "d53796bdd5e1764426a5db48c9c66a11149614ceeb5f2c155ae89af06f7c3be9",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 11,
+  "question": "The Gawain-poet is the conventional name for the anonymous author of:",
+  "options": [
+    "The Faerie Queene",
+    "Sir Gawain and the Green Knight",
+    "The Canterbury Tales",
+    "The Owl and the Nightingale"
+  ],
+  "answerIndex": 1,
+  "explanation": "The anonymous poet who composed Sir Gawain and the Green Knight is also associated with Pearl, Patience and Cleanness.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T00:58:18.626Z"
+}

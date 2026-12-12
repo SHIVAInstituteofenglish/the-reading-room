@@ -1,0 +1,17 @@
+{
+  "id": "a98f690a24a159fa35bc3284a0837959578deccfb6744369f89f0b812a939e2c",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 49,
+  "question": "Chaucer died and was buried in Westminster Abbey in?",
+  "options": [
+    "1400",
+    "1380",
+    "1415",
+    "1450"
+  ],
+  "answerIndex": 0,
+  "explanation": "Chaucer died in 1400 and was buried in Westminster Abbey.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T15:58:18.626Z"
+}

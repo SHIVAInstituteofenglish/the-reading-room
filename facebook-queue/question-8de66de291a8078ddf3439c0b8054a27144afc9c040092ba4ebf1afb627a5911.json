@@ -1,0 +1,17 @@
+{
+  "id": "8de66de291a8078ddf3439c0b8054a27144afc9c040092ba4ebf1afb627a5911",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 5,
+  "question": "BA and MA in English Literature were from:",
+  "options": [
+    "University of Mysore",
+    "University of Madras",
+    "Deccan College",
+    "Indiana University"
+  ],
+  "answerIndex": 0,
+  "explanation": "The University of Chicago archive records his BA and MA in English Literature from Mysore.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T07:28:18.626Z"
+}

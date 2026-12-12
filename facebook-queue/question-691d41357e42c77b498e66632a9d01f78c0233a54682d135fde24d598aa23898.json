@@ -1,0 +1,17 @@
+{
+  "id": "691d41357e42c77b498e66632a9d01f78c0233a54682d135fde24d598aa23898",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 36,
+  "question": "‘Carrion Comfort’ is often read as:",
+  "options": [
+    "A struggle against despair and spiritual surrender",
+    "A pastoral celebration of spring",
+    "A humorous account of farming",
+    "A political attack on Parliament"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker resists despair, turning the sonnet into a strenuous spiritual struggle.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T11:28:18.626Z"
+}

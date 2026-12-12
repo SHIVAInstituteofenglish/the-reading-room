@@ -1,0 +1,17 @@
+{
+  "id": "a91010ee3270322db9e7f3cb99f2c3e213ad6b0194e13ed78b77bd4f40201503",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 9,
+  "question": "THEORY PASSAGE 2: The Mill Clock\nThe wheel turns gold from someone's day;\nthe ledger calls the surplus clean.\nA thousand hands go home in dust,\nthe owner's windows catch the green.\n\nThe poem's wheel is most plausibly read as:",
+  "options": [
+    "A symbol of individual romantic destiny",
+    "An emblem of pastoral harmony",
+    "A neutral object with no social meaning",
+    "A figure for repetitive industrial production"
+  ],
+  "answerIndex": 3,
+  "explanation": "The wheel turns through someone's day and converts labour into wealth. Its repetition evokes the industrial process and the worker's time absorbed by production. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Mill Clock · Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T06:58:18.626Z"
+}

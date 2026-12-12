@@ -1,0 +1,17 @@
+{
+  "id": "3ef423984d7f6d60114cd2faf5010fc5e912ac07256be3e40c0f8079ad974ac0",
+  "file": "linguistics-language/master-examination.html",
+  "number": 89,
+  "question": "[Matching] Match scholar to concept: A. Krashen B. Swain C. Long D. Schmidt. 1. Noticing 2. Interaction 3. Input 4. Output",
+  "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-1, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-2, C-3, D-4"
+  ],
+  "answerIndex": 0,
+  "explanation": "Krashen–Input; Swain–Output; Long–Interaction; Schmidt–Noticing.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T21:28:18.626Z"
+}

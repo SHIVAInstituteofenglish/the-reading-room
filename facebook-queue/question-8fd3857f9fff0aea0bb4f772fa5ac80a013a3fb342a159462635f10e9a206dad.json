@@ -1,0 +1,17 @@
+{
+  "id": "8fd3857f9fff0aea0bb4f772fa5ac80a013a3fb342a159462635f10e9a206dad",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 36,
+  "question": "PASSAGE 8: The Hill's Testimony\nThe road arrives with numbered stones;\nthe forest loses one more name.\nA grandmother knows each bend;\nthe surveyor calls them all the same.\n\nThe surveyor's numbering contrasts with the grandmother's knowledge to expose:",
+  "options": [
+    "Standardised mapping versus situated local knowledge",
+    "The superiority of numerical data in every case",
+    "The absence of ecological memory",
+    "A family disagreement only"
+  ],
+  "answerIndex": 0,
+  "explanation": "The surveyor reduces differences to numbers, while the grandmother knows each bend through experience. The contrast questions what standardised measurement excludes. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Hill's Testimony · Ecocriticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T10:58:18.626Z"
+}

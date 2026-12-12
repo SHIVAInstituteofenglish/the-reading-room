@@ -1,0 +1,17 @@
+{
+  "id": "012f392224968def31c5fcfee2e3d49d39687019dac791889452f3664214e9fd",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 44,
+  "question": "A major interpretive difficulty is:",
+  "options": [
+    "Layered allegory and multiple textual versions",
+    "The absence of manuscripts",
+    "Its exclusively autobiographical prose",
+    "Its stage directions"
+  ],
+  "answerIndex": 0,
+  "explanation": "Readers must negotiate recensions, allegorical figures, allusions and theological argument.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T07:28:18.626Z"
+}

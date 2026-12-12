@@ -1,0 +1,17 @@
+{
+  "id": "0d5c22636e8ad9fd40346b88ac6ad4eda94c4fa83d86d41cfef5486d060e3a28",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 21,
+  "question": "A metrical foot is",
+  "options": [
+    "a group of syllables organised around a stress pattern",
+    "a stanza with refrain",
+    "a medial pause",
+    "a rhyming word"
+  ],
+  "answerIndex": 0,
+  "explanation": "A foot is a recurring unit of stressed and unstressed syllables, such as iamb or trochee.",
+  "topic": "F",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T16:28:18.626Z"
+}

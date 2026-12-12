@@ -1,0 +1,17 @@
+{
+  "id": "cd18edbbeef92e008e120027989aa089032adb9a6284924cd0ad7c4ab3f5147d",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 14,
+  "question": "A Type I error is",
+  "options": [
+    "failing to reject a false null",
+    "rejecting a true null",
+    "accepting all hypotheses",
+    "using a small sample"
+  ],
+  "answerIndex": 1,
+  "explanation": "Type I error is a false positive.",
+  "topic": "Research",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T23:28:18.626Z"
+}

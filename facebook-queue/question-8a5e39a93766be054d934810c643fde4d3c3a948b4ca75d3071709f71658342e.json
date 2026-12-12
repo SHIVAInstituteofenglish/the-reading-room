@@ -1,0 +1,17 @@
+{
+  "id": "8a5e39a93766be054d934810c643fde4d3c3a948b4ca75d3071709f71658342e",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 20,
+  "question": "THEORY PASSAGE 4: The Locked Garden\nI water what I cannot keep;\na key turns softly in my sleep.\nThe gate is shut, the roots spread wide,\nand something blooms on either side.\n\nThe roots spreading beyond the gate complicate the idea that:",
+  "options": [
+    "Nature can grow",
+    "Control can fully contain desire or life",
+    "Gardens require water",
+    "A speaker can use metaphor"
+  ],
+  "answerIndex": 1,
+  "explanation": "The gate marks a boundary, but roots spread beyond it. The image suggests that what is repressed or excluded may persist and exceed the limits imposed upon it. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Locked Garden · Symbolic interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T12:28:18.626Z"
+}

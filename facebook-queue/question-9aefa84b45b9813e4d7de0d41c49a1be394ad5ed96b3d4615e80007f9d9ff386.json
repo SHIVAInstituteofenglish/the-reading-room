@@ -1,0 +1,17 @@
+{
+  "id": "9aefa84b45b9813e4d7de0d41c49a1be394ad5ed96b3d4615e80007f9d9ff386",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 8,
+  "question": "Which contemporary poet and political writer was Marvell's close associate?",
+  "options": [
+    "John Milton",
+    "John Dryden",
+    "Edmund Waller",
+    "Robert Herrick"
+  ],
+  "answerIndex": 0,
+  "explanation": "Marvell and Milton were associated through their political and literary work; Marvell is traditionally linked with protecting Milton after the Restoration.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T13:58:18.626Z"
+}

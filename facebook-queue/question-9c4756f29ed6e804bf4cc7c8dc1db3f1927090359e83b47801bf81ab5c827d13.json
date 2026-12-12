@@ -1,0 +1,17 @@
+{
+  "id": "9c4756f29ed6e804bf4cc7c8dc1db3f1927090359e83b47801bf81ab5c827d13",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 27,
+  "question": "A recurring concern is the contrast between:",
+  "options": [
+    "Appearance and truth",
+    "Comedy and cinema",
+    "Science and industry",
+    "City and suburb"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem tests outward claims against inward truth and genuine ethical action.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T22:58:18.626Z"
+}

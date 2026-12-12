@@ -1,0 +1,17 @@
+{
+  "id": "e610f511dfd70e8a435aa6e983a7afec6384681816dd847af1ca3572366cac1f",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 8,
+  "question": "The famous remark “I awoke and found myself famous” is associated with the reception of:",
+  "options": [
+    "Childe Harold’s Pilgrimage",
+    "The Corsair",
+    "Hours of Idleness",
+    "Cain"
+  ],
+  "answerIndex": 0,
+  "explanation": "The phrase is traditionally linked to the rapid success of the first two cantos of Childe Harold in 1812.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T08:28:18.626Z"
+}

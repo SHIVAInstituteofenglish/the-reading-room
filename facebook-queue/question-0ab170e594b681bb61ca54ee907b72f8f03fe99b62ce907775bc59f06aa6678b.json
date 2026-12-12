@@ -1,0 +1,17 @@
+{
+  "id": "0ab170e594b681bb61ca54ee907b72f8f03fe99b62ce907775bc59f06aa6678b",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 49,
+  "question": "Which pair correctly matches a Byron work with its form?",
+  "options": [
+    "Childe Harold’s Pilgrimage — Spenserian stanza",
+    "Don Juan — blank verse",
+    "Manfred — heroic couplet",
+    "The Giaour — terza rima"
+  ],
+  "answerIndex": 0,
+  "explanation": "Childe Harold uses the Spenserian stanza; Don Juan uses ottava rima, while Manfred is a dramatic poem largely in blank verse.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T04:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "42e5a859cbb7c66e52e4f12b5483593ee9989fc99215c20a863505b63954c8cd",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 32,
+  "question": "Byzantium in ‘Sailing to Byzantium’ represents:",
+  "options": [
+    "A holiday destination",
+    "Political democracy",
+    "A childhood home",
+    "A realm of spiritual permanence and perfected art"
+  ],
+  "answerIndex": 3,
+  "explanation": "Byzantium is imagined as a realm where art and spiritual order transcend bodily decay.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T22:28:18.626Z"
+}

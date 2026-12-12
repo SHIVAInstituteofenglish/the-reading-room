@@ -1,0 +1,17 @@
+{
+  "id": "dcf4994c4f6b90b13648d7fa1a4606b50e4b101fdf5739028179c8036f299063",
+  "file": "linguistics-language/master-examination.html",
+  "number": 90,
+  "question": "[Matching] Match scholar to concept: A. Selinker B. Corder C. Ferguson D. Hymes. 1. Diglossia 2. Interlanguage 3. Communicative competence 4. Learner errors",
+  "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-1, C-2, D-4"
+  ],
+  "answerIndex": 0,
+  "explanation": "Selinker–Interlanguage; Corder–errors; Ferguson–diglossia; Hymes–communicative competence.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T21:58:18.626Z"
+}

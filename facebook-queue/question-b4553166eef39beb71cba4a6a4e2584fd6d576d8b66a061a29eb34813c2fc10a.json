@@ -1,0 +1,17 @@
+{
+  "id": "b4553166eef39beb71cba4a6a4e2584fd6d576d8b66a061a29eb34813c2fc10a",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 41,
+  "question": "Fables Ancient and Modern (1700) adapts?",
+  "options": [
+    "Classical and medieval narratives",
+    "Only political speeches",
+    "All Shakespeare plays",
+    "Old English poems"
+  ],
+  "answerIndex": 0,
+  "explanation": "The volume adapts classical and medieval stories, including Chaucer and Boccaccio.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T19:58:18.626Z"
+}

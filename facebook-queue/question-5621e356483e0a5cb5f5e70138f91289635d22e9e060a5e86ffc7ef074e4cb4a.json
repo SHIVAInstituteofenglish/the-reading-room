@@ -1,0 +1,17 @@
+{
+  "id": "5621e356483e0a5cb5f5e70138f91289635d22e9e060a5e86ffc7ef074e4cb4a",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 40,
+  "question": "Assertion: The Rape of the Lock is mock-epic. Reason: It applies epic conventions to a trivial social quarrel.",
+  "options": [
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true",
+    "Both true; Reason correctly explains Assertion"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both are true. Pope magnifies a fashionable society’s quarrel through epic conventions and elevated style.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T01:28:18.626Z"
+}

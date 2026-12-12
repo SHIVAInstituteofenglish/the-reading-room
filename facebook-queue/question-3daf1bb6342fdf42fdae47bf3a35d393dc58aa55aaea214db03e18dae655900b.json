@@ -1,0 +1,17 @@
+{
+  "id": "3daf1bb6342fdf42fdae47bf3a35d393dc58aa55aaea214db03e18dae655900b",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 6,
+  "question": "Coleridge's close collaboration with Wordsworth is especially associated with which volume?",
+  "options": [
+    "Poems, in Two Volumes",
+    "Lyrical Ballads",
+    "The Excursion",
+    "The Prelude"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lyrical Ballads, published in 1798, emerged from the collaboration of Wordsworth and Coleridge and became a landmark of British Romanticism.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T02:58:18.626Z"
+}

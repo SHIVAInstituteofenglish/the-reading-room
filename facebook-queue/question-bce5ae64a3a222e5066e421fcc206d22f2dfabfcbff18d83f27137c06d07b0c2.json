@@ -1,0 +1,17 @@
+{
+  "id": "bce5ae64a3a222e5066e421fcc206d22f2dfabfcbff18d83f27137c06d07b0c2",
+  "file": "people-development-environment.html",
+  "number": 7,
+  "question": "Which SDG directly addresses climate action?",
+  "options": [
+    "SDG 6",
+    "SDG 12",
+    "SDG 13",
+    "SDG 15"
+  ],
+  "answerIndex": 2,
+  "explanation": "SDG 13 calls for urgent action to combat climate change and its impacts.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T07:28:18.626Z"
+}

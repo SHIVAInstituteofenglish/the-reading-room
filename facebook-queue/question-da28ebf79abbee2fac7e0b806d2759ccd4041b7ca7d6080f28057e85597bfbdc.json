@@ -1,0 +1,17 @@
+{
+  "id": "da28ebf79abbee2fac7e0b806d2759ccd4041b7ca7d6080f28057e85597bfbdc",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 33,
+  "question": "Patient Griselda appears in?",
+  "options": [
+    "The Clerk’s Tale",
+    "The Merchant’s Tale",
+    "The Franklin’s Tale",
+    "The Man of Law’s Tale"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Clerk’s Tale retells the Griselda story.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T07:58:18.626Z"
+}

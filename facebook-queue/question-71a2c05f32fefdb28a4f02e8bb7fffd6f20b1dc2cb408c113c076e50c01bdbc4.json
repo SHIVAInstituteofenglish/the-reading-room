@@ -1,0 +1,17 @@
+{
+  "id": "71a2c05f32fefdb28a4f02e8bb7fffd6f20b1dc2cb408c113c076e50c01bdbc4",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 50,
+  "question": "An end-stopped line differs from an enjambed line because it",
+  "options": [
+    "always contains a caesura",
+    "reaches syntactic or rhetorical closure at the line ending",
+    "must rhyme with the next line",
+    "contains no punctuation"
+  ],
+  "answerIndex": 1,
+  "explanation": "An end-stopped line completes a phrase or clause at the line boundary; enjambment carries syntax forward.",
+  "topic": "E",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T06:58:18.626Z"
+}

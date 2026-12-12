@@ -1,0 +1,17 @@
+{
+  "id": "b301fcc1b1f522d3aff381d4986b6fa417e21ad89c769209136d3dd47f3b8949",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 50,
+  "question": "His Chicago academic career began in:",
+  "options": [
+    "1952",
+    "1958",
+    "1976",
+    "1962"
+  ],
+  "answerIndex": 3,
+  "explanation": "He joined the University of Chicago in 1962 and helped develop its South Asian Studies programme.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T05:58:18.626Z"
+}

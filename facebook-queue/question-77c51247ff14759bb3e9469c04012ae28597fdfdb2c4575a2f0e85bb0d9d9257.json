@@ -1,0 +1,17 @@
+{
+  "id": "77c51247ff14759bb3e9469c04012ae28597fdfdb2c4575a2f0e85bb0d9d9257",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 49,
+  "question": "What is blank verse?",
+  "options": [
+    "Unrhymed verse, usually in iambic pentameter",
+    "Rhymed pentameter couplets",
+    "Free verse without any pattern",
+    "An eight-line stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blank verse is unrhymed metrical verse, most commonly iambic pentameter in English.",
+  "topic": "Blank verse",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T11:58:18.626Z"
+}

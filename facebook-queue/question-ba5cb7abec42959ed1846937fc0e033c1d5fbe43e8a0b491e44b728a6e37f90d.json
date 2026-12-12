@@ -1,0 +1,17 @@
+{
+  "id": "ba5cb7abec42959ed1846937fc0e033c1d5fbe43e8a0b491e44b728a6e37f90d",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 21,
+  "question": "The allegorical figure who guides Guyon is:",
+  "options": [
+    "The Palmer",
+    "Aeneas",
+    "Merlin",
+    "E.K."
+  ],
+  "answerIndex": 0,
+  "explanation": "The Palmer accompanies Guyon and represents disciplined guidance and moral counsel.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T23:58:18.626Z"
+}

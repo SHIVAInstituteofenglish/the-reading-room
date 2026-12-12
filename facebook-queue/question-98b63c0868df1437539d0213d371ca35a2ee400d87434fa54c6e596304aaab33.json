@@ -1,0 +1,17 @@
+{
+  "id": "98b63c0868df1437539d0213d371ca35a2ee400d87434fa54c6e596304aaab33",
+  "file": "research-aptitude.html",
+  "number": 20,
+  "question": "A null hypothesis commonly states",
+  "options": [
+    "No specified effect or association",
+    "Preferred theory is true",
+    "Sample is representative",
+    "Variables are identical"
+  ],
+  "answerIndex": 0,
+  "explanation": "The null represents no specified effect, difference or association.",
+  "topic": "Variables",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T22:28:18.626Z"
+}

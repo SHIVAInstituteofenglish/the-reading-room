@@ -1,0 +1,17 @@
+{
+  "id": "c8a79e6cdd21a9cfd294b07a74ce2fec12a2b0a12a7990e6f6cdd199e0693d1d",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 45,
+  "question": "Which Renaissance epic is an important Italian influence on The Faerie Queene?",
+  "options": [
+    "Orlando Furioso",
+    "The Divine Comedy alone",
+    "The Decameron",
+    "The Prince"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ariosto's Orlando Furioso is a major romance-epic influence on Spenser's poem.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T11:58:18.626Z"
+}

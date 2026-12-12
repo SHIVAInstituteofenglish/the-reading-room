@@ -1,0 +1,17 @@
+{
+  "id": "17cee4c0196f3e11a0930ff9cfeceb05e7c8de2b3a74711679bddc238f15ea1c",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 4,
+  "question": "Which poem by the Gawain-poet ends its alliterative stanzas with a bob and wheel?",
+  "options": [
+    "Pearl",
+    "Sir Gawain and the Green Knight",
+    "The Owl and the Nightingale",
+    "The Parliament of Fowls"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sir Gawain and the Green Knight uses alliterative long lines followed by a short bob and a four-line wheel.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T07:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0d53f21790f23a9814a2423d1fb950a368db51b2d88f010458cf831ec1b33f48",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 47,
+  "question": "Which pattern represents terza rima?",
+  "options": [
+    "ABBAABBA",
+    "ABAB BCBC CDCD EE",
+    "ABA BCB CDC",
+    "ABABABCC"
+  ],
+  "answerIndex": 2,
+  "explanation": "Terza rima uses interlocking tercets; a rhyme from one tercet carries into the next.",
+  "topic": "Terza rima",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T10:58:18.626Z"
+}

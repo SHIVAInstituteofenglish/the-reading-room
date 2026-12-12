@@ -1,0 +1,17 @@
+{
+  "id": "4726216709f66b6b19b8534e26b65c1abdc1452a9b133a26f640b7e5cda61ce2",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 2,
+  "question": "COMPARATIVE PASSAGE 1: The Coast at Two O'Clock\nA gull divides the English fog;\na bus exhales beside the pier.\nAcross the water, bells are rung\nfor names the harbour cannot hear.\n\nThe harbour that cannot hear certain names most plausibly evokes:",
+  "options": [
+    "The complete absence of migration",
+    "A purely decorative sound image",
+    "Historical erasure within official or local memory",
+    "The triumph of national unity"
+  ],
+  "answerIndex": 2,
+  "explanation": "The harbour is personified as unable to hear names, suggesting that public memory may exclude people whose histories are tied to the port. Geography becomes a site of selective remembrance. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Coast at Two O'Clock · Memory and place",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T18:28:18.626Z"
+}

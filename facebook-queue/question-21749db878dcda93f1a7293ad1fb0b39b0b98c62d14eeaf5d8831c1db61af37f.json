@@ -1,0 +1,17 @@
+{
+  "id": "21749db878dcda93f1a7293ad1fb0b39b0b98c62d14eeaf5d8831c1db61af37f",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 34,
+  "question": "Anadiplosis is the repetition of",
+  "options": [
+    "A word in every stanza",
+    "The last word of one clause or line at the beginning of the next",
+    "The first word of a poem at its end",
+    "A vowel in stressed syllables"
+  ],
+  "answerIndex": 1,
+  "explanation": "Anadiplosis links successive units by repeating the ending word at the next beginning.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T07:28:18.626Z"
+}

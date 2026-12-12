@@ -1,0 +1,17 @@
+{
+  "id": "7523a631246c68d2328643dc9a164bc18a6587e96541bf334d67e5990b714599",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 13,
+  "question": "Tone is best defined as:",
+  "options": [
+    "the attitude conveyed through diction, syntax, imagery and rhetorical stance.",
+    "the subject of a poem.",
+    "the metre.",
+    "the reader's private mood."
+  ],
+  "answerIndex": 0,
+  "explanation": "Tone is an attitude created by textual choices, not simply subject matter or individual response.",
+  "topic": "Tone",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T19:28:18.626Z"
+}

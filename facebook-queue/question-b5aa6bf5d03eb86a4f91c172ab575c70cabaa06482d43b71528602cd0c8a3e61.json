@@ -1,0 +1,17 @@
+{
+  "id": "b5aa6bf5d03eb86a4f91c172ab575c70cabaa06482d43b71528602cd0c8a3e61",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 18,
+  "question": "Merope (1858) is best described as Arnold’s:",
+  "options": [
+    "Verse tragedy",
+    "Pastoral elegy",
+    "Sonnet sequence",
+    "Mock-epic"
+  ],
+  "answerIndex": 0,
+  "explanation": "Merope is Arnold’s classical verse tragedy, drawing on the Greek tragic tradition and the story of Merope and her son.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T15:28:18.626Z"
+}

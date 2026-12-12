@@ -1,0 +1,17 @@
+{
+  "id": "c54afe2073feff007782058e894c66be4b2c4fa67fdd841d60d4ea6812de9937",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 37,
+  "question": "Which description best fits Naidu’s dominant poetic mode?",
+  "options": [
+    "Musical lyric poetry rich in imagery and song-like rhythms",
+    "Philosophical verse treatises",
+    "Modernist fragmented epics",
+    "Satirical verse narratives"
+  ],
+  "answerIndex": 0,
+  "explanation": "Her poetry is known for lyrical melody, patterned rhythms, vivid imagery and song-like structures.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T19:28:18.626Z"
+}

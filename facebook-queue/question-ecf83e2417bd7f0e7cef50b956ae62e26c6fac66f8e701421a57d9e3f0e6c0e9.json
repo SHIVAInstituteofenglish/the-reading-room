@@ -1,0 +1,17 @@
+{
+  "id": "ecf83e2417bd7f0e7cef50b956ae62e26c6fac66f8e701421a57d9e3f0e6c0e9",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 2,
+  "question": "At which school did Coleridge receive much of his secondary education?",
+  "options": [
+    "Harrow School",
+    "Christ's Hospital",
+    "Westminster School",
+    "Rugby School"
+  ],
+  "answerIndex": 1,
+  "explanation": "Coleridge attended Christ's Hospital in London from 1782. There he studied classical languages and literature under the influence of the schoolmaster James Bowyer.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T00:58:18.626Z"
+}

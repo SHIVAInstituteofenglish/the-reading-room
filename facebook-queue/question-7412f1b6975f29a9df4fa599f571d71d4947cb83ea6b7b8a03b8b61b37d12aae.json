@@ -1,0 +1,17 @@
+{
+  "id": "7412f1b6975f29a9df4fa599f571d71d4947cb83ea6b7b8a03b8b61b37d12aae",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 6,
+  "question": "Wordsworth’s return to the Wye tests",
+  "options": [
+    "a first visit only",
+    "memory’s influence on his relation to nature",
+    "a military campaign",
+    "memory’s uselessness"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem contrasts earlier and present responses to landscape.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T13:28:18.626Z"
+}

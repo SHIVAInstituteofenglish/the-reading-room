@@ -1,0 +1,17 @@
+{
+  "id": "f618d8c87bb53be5108a0c3acd1385f54b6ef096b07dd5d25edc0f1d807dea93",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 41,
+  "question": "The Sidney-Psalter is what?",
+  "options": [
+    "A metrical translation of the Psalms associated with Philip and Mary Sidney",
+    "A collection of court masques",
+    "A chronicle of the Netherlands campaign",
+    "A lost edition of Arcadia"
+  ],
+  "answerIndex": 0,
+  "explanation": "Philip began metrical psalm translations and Mary Sidney Herbert continued and completed the project.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T23:28:18.626Z"
+}

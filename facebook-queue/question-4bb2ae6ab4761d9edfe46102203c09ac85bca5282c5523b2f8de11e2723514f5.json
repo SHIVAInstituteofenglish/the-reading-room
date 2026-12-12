@@ -1,0 +1,17 @@
+{
+  "id": "4bb2ae6ab4761d9edfe46102203c09ac85bca5282c5523b2f8de11e2723514f5",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 32,
+  "question": "‘Poet, Lover, Birdwatcher’ compares poetic craft to:",
+  "options": [
+    "Soldiering",
+    "Farming",
+    "Judging",
+    "Patient birdwatching"
+  ],
+  "answerIndex": 3,
+  "explanation": "Patient birdwatching becomes an analogy for attention and restraint in poetic creation.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T23:28:18.626Z"
+}

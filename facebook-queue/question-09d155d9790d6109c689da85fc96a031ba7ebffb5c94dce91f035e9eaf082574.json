@@ -1,0 +1,17 @@
+{
+  "id": "09d155d9790d6109c689da85fc96a031ba7ebffb5c94dce91f035e9eaf082574",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 34,
+  "question": "Best account security practice",
+  "options": [
+    "unique passwords and MFA",
+    "password reuse",
+    "sharing OTPs",
+    "disabling updates"
+  ],
+  "answerIndex": 0,
+  "explanation": "Unique passwords and multi-factor authentication improve security.",
+  "topic": "ICT",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T09:28:18.626Z"
+}

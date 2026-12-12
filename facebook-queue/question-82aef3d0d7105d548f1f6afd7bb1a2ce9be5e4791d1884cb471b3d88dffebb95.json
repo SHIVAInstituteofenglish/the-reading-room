@@ -1,0 +1,17 @@
+{
+  "id": "82aef3d0d7105d548f1f6afd7bb1a2ce9be5e4791d1884cb471b3d88dffebb95",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 31,
+  "question": "480 valid responses from 600 invitees gives",
+  "options": [
+    "70 percent",
+    "75 percent",
+    "80 percent",
+    "85 percent"
+  ],
+  "answerIndex": 2,
+  "explanation": "480 divided by 600 multiplied by 100 is 80 percent.",
+  "topic": "Data interpretation",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T07:58:18.626Z"
+}

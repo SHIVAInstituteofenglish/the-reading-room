@@ -1,0 +1,17 @@
+{
+  "id": "580b5686944ff18210036c967e19b0d51f860e02bc8d0a8f20084ba795529c22",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 43,
+  "question": "Who received the Sahitya Akademi Award in 1984 for The Keeper of the Dead?",
+  "options": [
+    "Jayanta Mahapatra",
+    "Nissim Ezekiel",
+    "A. K. Ramanujan",
+    "Keki N. Daruwalla"
+  ],
+  "answerIndex": 3,
+  "explanation": "Keki N. Daruwalla is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T01:28:18.626Z"
+}

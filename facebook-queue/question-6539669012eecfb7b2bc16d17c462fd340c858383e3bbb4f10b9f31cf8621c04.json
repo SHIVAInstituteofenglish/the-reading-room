@@ -1,0 +1,17 @@
+{
+  "id": "6539669012eecfb7b2bc16d17c462fd340c858383e3bbb4f10b9f31cf8621c04",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 39,
+  "question": "All What Jazz first appeared in book form in?",
+  "options": [
+    "1961",
+    "1968",
+    "1970",
+    "1974"
+  ],
+  "answerIndex": 2,
+  "explanation": "All What Jazz appeared in 1970, drawing on his Daily Telegraph jazz reviews.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T04:58:18.626Z"
+}

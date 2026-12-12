@@ -1,0 +1,17 @@
+{
+  "id": "b824036a5cca6dafede7b667c9d9d2f0648f704d1d74f5f5a3b033e6003a12bc",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 37,
+  "question": "COMPARATIVE PASSAGE 8: The City and the Village\nThe city writes its speed in glass;\nthe village keeps a slower drum.\nOne sells the field to build a road;\none waits to hear the harvest come.\n\nThe field sold for a road introduces which social question?",
+  "options": [
+    "The relation between infrastructure, land ownership and livelihood",
+    "The superiority of urban architecture",
+    "The disappearance of all rural labour",
+    "A conflict between two poetic genres"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sale of a field for a road connects development to ownership and livelihood. It asks who benefits from infrastructure and what forms of life are displaced. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The City and the Village · Political economy",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T11:58:18.626Z"
+}

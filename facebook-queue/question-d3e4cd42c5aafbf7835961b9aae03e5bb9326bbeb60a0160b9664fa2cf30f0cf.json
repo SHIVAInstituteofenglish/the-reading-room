@@ -1,0 +1,17 @@
+{
+  "id": "d3e4cd42c5aafbf7835961b9aae03e5bb9326bbeb60a0160b9664fa2cf30f0cf",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 9,
+  "question": "The 1714 expanded version of The Rape of the Lock contains:",
+  "options": [
+    "Three cantos",
+    "Four cantos",
+    "Five cantos",
+    "Twelve cantos"
+  ],
+  "answerIndex": 2,
+  "explanation": "The revised 1714 poem has five cantos and adds the machinery of sylphs and gnomes.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T12:28:18.626Z"
+}

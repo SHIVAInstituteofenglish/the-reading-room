@@ -1,0 +1,17 @@
+{
+  "id": "e9424588b60c319a371e723c67b6a3d44b7e1000263c77713d62db9b8b68e871",
+  "file": "ugc-net-english-june-2014-paper-ii.html",
+  "number": 31,
+  "question": "Which novel was not published in 1922?",
+  "options": [
+    "Ulysses",
+    "Jacob’s Room",
+    "Aaron’s Rod",
+    "A Passage to India"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ulysses, Jacob’s Room and Aaron’s Rod appeared in 1922; A Passage to India was published in 1924.",
+  "topic": "Modernist chronology",
+  "kind": "question",
+  "scheduledAt": "2027-04-12T17:58:18.626Z"
+}

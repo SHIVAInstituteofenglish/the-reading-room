@@ -1,0 +1,17 @@
+{
+  "id": "1e021aa82a6ce910b7ca3f822a4acd79243989eafbb427135e510c4627e5a463",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 30,
+  "question": "Which poem is associated with a moonlit walk and reflective meditation?",
+  "options": [
+    "The Fakeer of Jungheera",
+    "A Walk by Moonlight",
+    "To the Pupils of the Hindu College",
+    "The Golden Vase"
+  ],
+  "answerIndex": 1,
+  "explanation": "A Walk by Moonlight is one of Derozio’s frequently anthologised reflective lyrics, using nocturnal scenery to prompt thought and feeling.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T09:28:18.626Z"
+}

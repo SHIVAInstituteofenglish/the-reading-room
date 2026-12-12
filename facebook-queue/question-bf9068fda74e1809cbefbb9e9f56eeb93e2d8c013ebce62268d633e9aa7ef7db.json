@@ -1,0 +1,17 @@
+{
+  "id": "bf9068fda74e1809cbefbb9e9f56eeb93e2d8c013ebce62268d633e9aa7ef7db",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 46,
+  "question": "Arrange by first print publication: Shepheardes Calender; Faerie Queene I; Astrophil and Stella; Amoretti.",
+  "options": [
+    "1590, 1579, 1595, 1591",
+    "1591, 1590, 1579, 1595",
+    "1579, 1591, 1590, 1595",
+    "1579, 1590, 1591, 1595"
+  ],
+  "answerIndex": 3,
+  "explanation": "The works appeared in 1579, 1590, 1591 and 1595 respectively. This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T13:58:18.626Z"
+}

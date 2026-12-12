@@ -1,0 +1,17 @@
+{
+  "id": "649937445ed2c71775f2c498a25b1311df49bbf9386e21353788b25b14ddb785",
+  "file": "linguistics-language/master-examination.html",
+  "number": 91,
+  "question": "[Matching] Match method to feature: A. TPR B. ALM C. GTM D. CLIL. 1. Translation and grammar 2. Content-language integration 3. Physical response 4. Pattern drills",
+  "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-2, C-3, D-4"
+  ],
+  "answerIndex": 0,
+  "explanation": "TPR uses action; ALM uses drills; GTM uses translation; CLIL integrates content and language.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T22:28:18.626Z"
+}

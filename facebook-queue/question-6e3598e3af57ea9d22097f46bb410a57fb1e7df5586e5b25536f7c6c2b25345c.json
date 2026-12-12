@@ -1,0 +1,17 @@
+{
+  "id": "6e3598e3af57ea9d22097f46bb410a57fb1e7df5586e5b25536f7c6c2b25345c",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 41,
+  "question": "How does Ali often connect the personal and the political?",
+  "options": [
+    "Private grief and intimate memory register collective histories",
+    "He keeps family experience separate from public events",
+    "He avoids historical references",
+    "He replaces individual speakers with slogans"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ali's elegiac and autobiographical writing often makes private mourning resonate with collective suffering and historical rupture.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T03:28:18.626Z"
+}

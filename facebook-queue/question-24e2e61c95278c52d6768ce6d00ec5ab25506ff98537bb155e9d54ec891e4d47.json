@@ -1,0 +1,17 @@
+{
+  "id": "24e2e61c95278c52d6768ce6d00ec5ab25506ff98537bb155e9d54ec891e4d47",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 43,
+  "question": "A researcher studies publication history and contemporary reviews. Which approach is most directly involved?",
+  "options": [
+    "Pure phonological analysis",
+    "Authorial intention as sole standard",
+    "Scansion without context",
+    "Historical and reception-oriented criticism"
+  ],
+  "answerIndex": 3,
+  "explanation": "Reception study situates texts within readerships, institutions and historical circulation.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T13:58:18.626Z"
+}

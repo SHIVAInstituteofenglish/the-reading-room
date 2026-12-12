@@ -1,0 +1,17 @@
+{
+  "id": "f9a6818d030b22797eaa05ac5ae8de6c70fc2198038d3946de904500fc1159da",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 48,
+  "question": "If every A is B and no B is C, then",
+  "options": [
+    "no A is C",
+    "some A are C",
+    "all C are A",
+    "all B are A"
+  ],
+  "answerIndex": 0,
+  "explanation": "If A is contained in B and B excludes C, A excludes C.",
+  "topic": "Logical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T16:28:18.626Z"
+}

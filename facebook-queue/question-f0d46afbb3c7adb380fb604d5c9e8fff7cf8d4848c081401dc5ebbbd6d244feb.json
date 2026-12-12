@@ -1,0 +1,17 @@
+{
+  "id": "f0d46afbb3c7adb380fb604d5c9e8fff7cf8d4848c081401dc5ebbbd6d244feb",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 6,
+  "question": "The dramatic monologue is especially suited to Browning’s exploration of:",
+  "options": [
+    "A speaker’s psychology through self-revelation",
+    "An impersonal narrator’s complete objectivity",
+    "A chorus’s collective judgement",
+    "A fixed sequence of fourteen lines"
+  ],
+  "answerIndex": 0,
+  "explanation": "Browning’s speakers reveal themselves through rhetoric, omissions, contradictions and unintended disclosures.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T01:58:18.626Z"
+}

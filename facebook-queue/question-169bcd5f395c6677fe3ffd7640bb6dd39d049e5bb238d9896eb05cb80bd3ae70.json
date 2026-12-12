@@ -1,0 +1,17 @@
+{
+  "id": "169bcd5f395c6677fe3ffd7640bb6dd39d049e5bb238d9896eb05cb80bd3ae70",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 10,
+  "question": "Keats’s reference to Shakespeare in this discussion presents him chiefly as:",
+  "options": [
+    "A model of imaginative self-effacement and receptivity",
+    "An opponent of classical mythology",
+    "The inventor of the ode",
+    "A poet who avoids dramatic characterisation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Keats admired Shakespeare’s capacity to inhabit diverse characters and perspectives without imposing a narrow authorial identity.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T05:28:18.626Z"
+}

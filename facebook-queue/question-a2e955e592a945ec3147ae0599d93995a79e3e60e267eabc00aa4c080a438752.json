@@ -1,0 +1,17 @@
+{
+  "id": "a2e955e592a945ec3147ae0599d93995a79e3e60e267eabc00aa4c080a438752",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 21,
+  "question": "A regular rhyme scheme becomes increasingly approximate. What is the strongest interpretive question?",
+  "options": [
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 0,
+  "explanation": "How the loosening pattern relates to shifts in argument, tone or emotion.",
+  "topic": "Rhyme",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T07:58:18.626Z"
+}

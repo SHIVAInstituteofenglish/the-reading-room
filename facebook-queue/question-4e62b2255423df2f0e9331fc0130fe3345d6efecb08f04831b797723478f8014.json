@@ -1,0 +1,17 @@
+{
+  "id": "4e62b2255423df2f0e9331fc0130fe3345d6efecb08f04831b797723478f8014",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 4,
+  "question": "In Aristotle’s account, hamartia is best understood as",
+  "options": [
+    "A villain’s deliberate wickedness",
+    "The final chorus song",
+    "A comic misunderstanding",
+    "An error or misjudgement contributing to a reversal"
+  ],
+  "answerIndex": 3,
+  "explanation": "Hamartia is commonly understood as an error or frailty rather than an inherited moral defect; it helps generate tragic reversal.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T03:58:18.626Z"
+}

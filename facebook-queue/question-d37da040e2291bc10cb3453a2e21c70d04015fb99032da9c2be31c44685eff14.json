@@ -1,0 +1,17 @@
+{
+  "id": "d37da040e2291bc10cb3453a2e21c70d04015fb99032da9c2be31c44685eff14",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 36,
+  "question": "A recurring feature of Mahapatra's poetry is:",
+  "options": [
+    "Comic closure",
+    "Ornamental description alone",
+    "A heroic narrative",
+    "A brooding, interrogative voice that leaves questions open"
+  ],
+  "answerIndex": 3,
+  "explanation": "His poems often raise profound questions without supplying easy or final answers.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T15:28:18.626Z"
+}

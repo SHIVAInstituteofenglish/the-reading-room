@@ -1,0 +1,17 @@
+{
+  "id": "21d2266dd0ef93234df5bf36e51e02009b31759969fa99a6a09be3eca6e30d29",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 24,
+  "question": "Mac Flecknoe targets which writer?",
+  "options": [
+    "Thomas Shadwell",
+    "John Wilmot, Earl of Rochester",
+    "Samuel Butler",
+    "John Oldham"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dryden’s mock-heroic satire ridicules Thomas Shadwell as heir to dullness.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7c1e0b8be6378614fef40bc55bf146e6830d60ee4c3e70e11295d519f1f01b37",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 9,
+  "question": "POEM 2: The Well's Edge\nThey drew a circle round the well\nand called the boundary ancient law.\nA boy arrived with an empty pot;\nthe guards recited names of birth.\nThe water held the open sky,\nbut not each face was free to drink.\n\nWhich thinker is most closely associated with the annihilation of caste as a political and ethical project?",
+  "options": [
+    "Matthew Arnold",
+    "T. S. Eliot",
+    "Cleanth Brooks",
+    "B. R. Ambedkar"
+  ],
+  "answerIndex": 3,
+  "explanation": "B. R. Ambedkar made the annihilation of caste central to his critique of graded inequality and social exclusion. His work provides a direct framework for reading the poem's birth-based denial of water. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "The Well's Edge · Intellectual context",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T08:28:18.626Z"
+}

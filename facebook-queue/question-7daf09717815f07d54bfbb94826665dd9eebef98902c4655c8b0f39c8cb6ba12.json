@@ -1,0 +1,17 @@
+{
+  "id": "7daf09717815f07d54bfbb94826665dd9eebef98902c4655c8b0f39c8cb6ba12",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 40,
+  "question": "Which poet and critic was Coleridge's close friend and collaborator in the Lake District years?",
+  "options": [
+    "William Wordsworth",
+    "John Keats",
+    "Lord Byron",
+    "Percy Bysshe Shelley"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth and Coleridge formed a close intellectual and poetic partnership in the 1790s, particularly around Alfoxden and the composition of Lyrical Ballads.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T19:58:18.626Z"
+}

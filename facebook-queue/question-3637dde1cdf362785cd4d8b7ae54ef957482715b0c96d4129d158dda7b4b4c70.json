@@ -1,0 +1,17 @@
+{
+  "id": "3637dde1cdf362785cd4d8b7ae54ef957482715b0c96d4129d158dda7b4b4c70",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 40,
+  "question": "A refrain is",
+  "options": [
+    "a pause within a foot",
+    "an opening quotation",
+    "a word used once to rhyme",
+    "a recurring line or phrase in a poem or song"
+  ],
+  "answerIndex": 3,
+  "explanation": "A refrain recurs at intervals, shaping musical expectation, emphasis and memory.",
+  "topic": "R",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T01:58:18.626Z"
+}

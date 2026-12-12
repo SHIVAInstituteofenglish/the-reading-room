@@ -1,0 +1,17 @@
+{
+  "id": "b9fbdc16ae9f4e226025e4b61b068e3afabb09249207dbea4a81d589f7ab0450",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 40,
+  "question": "Byron’s daughter Ada became famous as:",
+  "options": [
+    "Ada Lovelace, a pioneer of computing",
+    "A Victorian novelist",
+    "A Greek revolutionary leader",
+    "A Romantic poet who wrote Don Juan"
+  ],
+  "answerIndex": 0,
+  "explanation": "Augusta Ada King, Countess of Lovelace, is recognised for her work on Charles Babbage’s Analytical Engine.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T00:28:18.626Z"
+}

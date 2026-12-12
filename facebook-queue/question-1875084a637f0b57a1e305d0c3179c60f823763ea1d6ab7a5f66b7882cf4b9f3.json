@@ -1,0 +1,17 @@
+{
+  "id": "1875084a637f0b57a1e305d0c3179c60f823763ea1d6ab7a5f66b7882cf4b9f3",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 2,
+  "question": "Which figure is present in 'The moon was a ghostly galleon'?",
+  "options": [
+    "Litotes",
+    "Metaphor",
+    "Metonymy",
+    "Apostrophe"
+  ],
+  "answerIndex": 1,
+  "explanation": "The moon is imaginatively identified as a ghostly ship, creating a metaphor.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T15:28:18.626Z"
+}

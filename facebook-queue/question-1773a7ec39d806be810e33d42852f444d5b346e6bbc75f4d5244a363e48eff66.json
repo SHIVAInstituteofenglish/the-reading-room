@@ -1,0 +1,17 @@
+{
+  "id": "1773a7ec39d806be810e33d42852f444d5b346e6bbc75f4d5244a363e48eff66",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 36,
+  "question": "How many sonnets are in Amoretti?",
+  "options": [
+    "Eighty-nine",
+    "One hundred and fifty-four",
+    "Twelve",
+    "Thirty-two"
+  ],
+  "answerIndex": 0,
+  "explanation": "Amoretti contains 89 sonnets, followed by the Epithalamion in the 1595 volume.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T07:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c2255b235d2b83f14bf1bc5700f57cafd8126d09e41584cefcbaae8041012e18",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 13,
+  "question": "Bulleh Shah is especially associated with the Punjabi poetic form",
+  "options": [
+    "Kafi",
+    "Akam",
+    "Chautisa",
+    "Borgeet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bulleh Shah’s kafis use a Sufi-inflected voice to challenge religious formalism and social divisions.",
+  "topic": "Regional voices",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T00:28:18.626Z"
+}

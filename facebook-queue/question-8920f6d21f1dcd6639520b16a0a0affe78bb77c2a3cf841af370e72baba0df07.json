@@ -1,0 +1,17 @@
+{
+  "id": "8920f6d21f1dcd6639520b16a0a0affe78bb77c2a3cf841af370e72baba0df07",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 40,
+  "question": "Which tale is notably unfinished?",
+  "options": [
+    "The Cook’s Tale",
+    "The Knight’s Tale",
+    "The Clerk’s Tale",
+    "The Franklin’s Tale"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Cook’s Tale breaks off after a short opening.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T11:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7ae65d4356a8cf9e3e37469efa82de400433bd8a8c06c27f2af976f2d8872221",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 15,
+  "question": "Setting of Troilus and Criseyde?",
+  "options": [
+    "The Trojan War",
+    "The Norman Conquest",
+    "The Crusades",
+    "Wars of the Roses"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem reworks the Trojan love story.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T22:58:18.626Z"
+}

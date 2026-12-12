@@ -1,0 +1,17 @@
+{
+  "id": "7fb437a662c98d68af61ce44b7a80f492e11cf51df529285f05adba58c51a7a1",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 45,
+  "question": "Which poem uses the phoenix and turtle dove as symbolic figures?",
+  "options": [
+    "The Phoenix and the Turtle",
+    "Venus and Adonis",
+    "The Rape of Lucrece",
+    "A Lover's Complaint"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Phoenix and the Turtle is a symbolic poem often interpreted as a celebration of ideal, mutually consuming love.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T08:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "82ffd1164767dd619e5dfe77eab7bfda8e3e1fa090b53443c66f224c0c6f59d1",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 26,
+  "question": "Alliteration is the repetition of",
+  "options": [
+    "Final vowel sounds",
+    "Initial consonant sounds in nearby words",
+    "Identical grammatical clauses",
+    "A word at the end of successive lines"
+  ],
+  "answerIndex": 1,
+  "explanation": "Alliteration repeats initial consonant sounds in close proximity.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T03:28:18.626Z"
+}

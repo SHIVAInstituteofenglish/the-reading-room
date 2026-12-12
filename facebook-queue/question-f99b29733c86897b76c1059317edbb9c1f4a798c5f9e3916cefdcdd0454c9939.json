@@ -1,0 +1,17 @@
+{
+  "id": "f99b29733c86897b76c1059317edbb9c1f4a798c5f9e3916cefdcdd0454c9939",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 1,
+  "question": "Imagery is best understood as",
+  "options": [
+    "Language that evokes sensory experience or perception",
+    "Any description containing a colour adjective",
+    "A figure that always compares two objects",
+    "A recurring character type"
+  ],
+  "answerIndex": 0,
+  "explanation": "Imagery may appeal to sight, hearing, touch, taste, smell, movement or bodily sensation; it is not restricted to visual description.",
+  "topic": "Imagery & sensory language",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T13:58:18.626Z"
+}

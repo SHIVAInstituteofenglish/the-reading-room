@@ -1,0 +1,17 @@
+{
+  "id": "34a3303dd5c96340ded4433e1891a630c74faaef6938f6b99a6d9df4ac078c41",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 2,
+  "question": "Which term denotes imagery appealing to smell?",
+  "options": [
+    "Tactile imagery",
+    "Olfactory imagery",
+    "Auditory imagery",
+    "Kinesthetic imagery"
+  ],
+  "answerIndex": 1,
+  "explanation": "Olfactory imagery evokes smell; tactile concerns touch, auditory hearing, and kinesthetic movement.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T14:28:18.626Z"
+}

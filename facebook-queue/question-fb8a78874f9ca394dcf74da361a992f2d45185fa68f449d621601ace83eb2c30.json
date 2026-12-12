@@ -1,0 +1,17 @@
+{
+  "id": "fb8a78874f9ca394dcf74da361a992f2d45185fa68f449d621601ace83eb2c30",
+  "file": "chronology-matching-set-2.html",
+  "number": 7,
+  "question": "Arrange Joyce’s works by publication:",
+  "options": [
+    "Dubliners → A Portrait of the Artist as a Young Man → Ulysses → Finnegans Wake",
+    "A Portrait → Dubliners → Finnegans Wake → Ulysses",
+    "Ulysses → Dubliners → A Portrait → Finnegans Wake",
+    "Dubliners → Ulysses → A Portrait → Finnegans Wake"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dubliners (1914), A Portrait (1916), Ulysses (1922), Finnegans Wake (1939).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T04:58:18.626Z"
+}

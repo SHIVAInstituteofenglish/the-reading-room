@@ -1,0 +1,17 @@
+{
+  "id": "63896e5172821cce9fb401ba5a106113526eefbbdb02a5132b6ebc609b6fdcbd",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 49,
+  "question": "Which pair of poems appeared in print before the 1609 sonnet quarto?",
+  "options": [
+    "Venus and Adonis and The Rape of Lucrece",
+    "The Phoenix and the Turtle and A Lover's Complaint",
+    "The Sonnets and The Tempest",
+    "The Faerie Queene and Astrophil and Stella"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus and Adonis (1593) and The Rape of Lucrece (1594) were published well before the 1609 quarto.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T10:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6392f62a51e76a8b41d5ac860b2b5783c7e266ceab87f56f58c32ae84169ab08",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 33,
+  "question": "Phishing attempts to",
+  "options": [
+    "steal sensitive data through deception",
+    "compress files",
+    "improve bandwidth",
+    "authenticate servers"
+  ],
+  "answerIndex": 0,
+  "explanation": "Phishing deceives users into revealing credentials or data.",
+  "topic": "ICT",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T08:58:18.626Z"
+}

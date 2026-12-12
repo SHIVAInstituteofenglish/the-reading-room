@@ -1,0 +1,17 @@
+{
+  "id": "3f4d64427a39a013c692c677abc5429cbe1c8c0a80c0b3e8d8d1197fecdd7ffd",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 23,
+  "question": "The quotation “Gather ye rosebuds while ye may” is from which poem?",
+  "options": [
+    "The Garden",
+    "The Sun Rising",
+    "To the Virgins, to Make Much of Time",
+    "The Collar"
+  ],
+  "answerIndex": 2,
+  "explanation": "Herrick’s lyric is a classic carpe diem poem.",
+  "topic": "Robert Herrick",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T14:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "28927ae0694a32601bc0c78797fb0f68fde3e045a431e141b5334cfc0d8fbce2",
+  "file": "advanced-marxism-literary-theory-50-question-challenge.html",
+  "number": 30,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: the treatment of social relations as thing-like relations?",
+  "options": [
+    "signifier and signified",
+    "langue and parole",
+    "binary oppositions",
+    "reification"
+  ],
+  "answerIndex": 3,
+  "explanation": "Use reification, associated with Georg Lukács. Reification makes historically produced human relations appear fixed and object-like.",
+  "topic": "reification",
+  "kind": "question",
+  "scheduledAt": "2026-12-15T03:28:18.626Z"
+}

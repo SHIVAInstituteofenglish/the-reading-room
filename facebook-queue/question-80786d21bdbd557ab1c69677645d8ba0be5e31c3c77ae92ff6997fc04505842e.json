@@ -1,0 +1,17 @@
+{
+  "id": "80786d21bdbd557ab1c69677645d8ba0be5e31c3c77ae92ff6997fc04505842e",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 4,
+  "question": "Which statement best reflects Derozio’s family background?",
+  "options": [
+    "He was born into a Bengali zamindar family",
+    "He belonged to a royal Mughal household",
+    "He was born into a Scottish missionary family",
+    "He had Portuguese-Indian/Eurasian ancestry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sources describe Derozio as Eurasian, with Portuguese and Indian family connections; descriptions of his ancestry vary in detail.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T20:28:18.626Z"
+}

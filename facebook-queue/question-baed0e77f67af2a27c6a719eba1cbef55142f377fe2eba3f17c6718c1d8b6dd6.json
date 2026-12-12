@@ -1,0 +1,17 @@
+{
+  "id": "baed0e77f67af2a27c6a719eba1cbef55142f377fe2eba3f17c6718c1d8b6dd6",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 1,
+  "question": "Alliteration is distinguished from consonance because it repeats consonant sounds chiefly at the",
+  "options": [
+    "beginning of nearby words",
+    "end of every line",
+    "middle of every foot",
+    "end of a stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "Alliteration conventionally repeats initial consonant sounds; consonance may recur in any position.",
+  "topic": "A",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T06:28:18.626Z"
+}

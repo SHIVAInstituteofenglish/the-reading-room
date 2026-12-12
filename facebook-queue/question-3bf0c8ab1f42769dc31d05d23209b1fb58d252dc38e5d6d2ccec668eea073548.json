@@ -1,0 +1,17 @@
+{
+  "id": "3bf0c8ab1f42769dc31d05d23209b1fb58d252dc38e5d6d2ccec668eea073548",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 20,
+  "question": "At approximately what age did Derozio die?",
+  "options": [
+    "52",
+    "32",
+    "42",
+    "22"
+  ],
+  "answerIndex": 3,
+  "explanation": "Born in April 1809 and dying in December 1831, Derozio was only twenty-two years old.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T04:28:18.626Z"
+}

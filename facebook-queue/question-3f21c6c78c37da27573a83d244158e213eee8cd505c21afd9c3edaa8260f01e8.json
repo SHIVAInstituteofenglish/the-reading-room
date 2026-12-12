@@ -1,0 +1,17 @@
+{
+  "id": "3f21c6c78c37da27573a83d244158e213eee8cd505c21afd9c3edaa8260f01e8",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 38,
+  "question": "Which work includes Shelley’s famous meditation on the transience of political power through the image of a shattered statue?",
+  "options": [
+    "Ozymandias",
+    "The Triumph of Life",
+    "The Cloud",
+    "Mont Blanc"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ozymandias (published 1818) presents a ruined monument in the desert, exposing the impermanence of tyranny and fame.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T03:28:18.626Z"
+}

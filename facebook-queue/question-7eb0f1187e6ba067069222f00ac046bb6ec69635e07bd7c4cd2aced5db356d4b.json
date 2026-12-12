@@ -1,0 +1,17 @@
+{
+  "id": "7eb0f1187e6ba067069222f00ac046bb6ec69635e07bd7c4cd2aced5db356d4b",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 32,
+  "question": "Epistrophe (epiphora) involves repetition",
+  "options": [
+    "At the beginning of each stanza",
+    "In the middle of a line",
+    "Only in the title",
+    "At the ends of successive clauses or lines"
+  ],
+  "answerIndex": 3,
+  "explanation": "Epistrophe repeats a word or phrase at the ends of successive clauses or lines.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T06:28:18.626Z"
+}

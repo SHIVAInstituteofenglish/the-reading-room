@@ -1,0 +1,17 @@
+{
+  "id": "344e47ece8bc53e29d0b03f81cebc438fba27bd0718d2cfdf0365e2511ddb617",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 16,
+  "question": "Which collection appeared in 1979?",
+  "options": [
+    "A Whiteness of Bone",
+    "Bare Face",
+    "Random Descent",
+    "Waiting"
+  ],
+  "answerIndex": 3,
+  "explanation": "Waiting was published in 1979, preceding The False Start and Relationship in 1980.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T05:28:18.626Z"
+}

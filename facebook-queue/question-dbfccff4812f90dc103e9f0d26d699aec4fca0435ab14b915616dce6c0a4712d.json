@@ -1,0 +1,17 @@
+{
+  "id": "dbfccff4812f90dc103e9f0d26d699aec4fca0435ab14b915616dce6c0a4712d",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 44,
+  "question": "He received a MacArthur Fellowship in:",
+  "options": [
+    "1976",
+    "1983",
+    "1986",
+    "1991"
+  ],
+  "answerIndex": 1,
+  "explanation": "The MacArthur Foundation records Ramanujan as a 1983 fellow.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T02:58:18.626Z"
+}

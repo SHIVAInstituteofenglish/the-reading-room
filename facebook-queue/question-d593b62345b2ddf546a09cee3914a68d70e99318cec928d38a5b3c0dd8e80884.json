@@ -1,0 +1,17 @@
+{
+  "id": "d593b62345b2ddf546a09cee3914a68d70e99318cec928d38a5b3c0dd8e80884",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 44,
+  "question": "Basho’s famous ‘old pond’ haiku turns on",
+  "options": [
+    "A battlefield at dawn",
+    "An Atlantic crossing",
+    "A nightingale in a rose garden",
+    "A frog jumping into an old pond and the sound of water"
+  ],
+  "answerIndex": 3,
+  "explanation": "Basho’s well-known haiku juxtaposes the stillness of an old pond with a frog’s leap and the sound of water.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T18:28:18.626Z"
+}

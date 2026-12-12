@@ -1,0 +1,17 @@
+{
+  "id": "b8fdc13556a3e0002cb97daff4bd52cba1a45877fc911c671c91f00b4c470269",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 32,
+  "question": "Which statement about the identities of the Fair Youth and Dark Lady is most responsible?",
+  "options": [
+    "Their historical identities remain uncertain and debated",
+    "Both are conclusively identified by the 1609 dedication",
+    "They are certainly fictional characters named in the poems",
+    "They are both known to be Elizabethan monarchs"
+  ],
+  "answerIndex": 0,
+  "explanation": "Scholars have proposed historical candidates, but the sonnets do not establish definitive identities.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T02:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "64418958ec3b2c453b8f5b94b02b4c8868fe4fc549a7712e2266b7f7e93490f6",
+  "file": "research-aptitude.html",
+  "number": 45,
+  "question": "Descriptive statistics",
+  "options": [
+    "Summarise observed data",
+    "Prove causation",
+    "Replace collection",
+    "Guarantee generalisation"
+  ],
+  "answerIndex": 0,
+  "explanation": "They describe data through measures and distributions.",
+  "topic": "Analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T10:58:18.626Z"
+}

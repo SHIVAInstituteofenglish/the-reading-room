@@ -1,0 +1,17 @@
+{
+  "id": "ef6f0747b4c8006a92f170460fd7f1d4aca4a38269eaabb229da28dd2cef281c",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 3,
+  "question": "Date of death?",
+  "options": [
+    "27 August 2022",
+    "31 December 2023",
+    "27 August 2023",
+    "22 October 2023"
+  ],
+  "answerIndex": 2,
+  "explanation": "He died in Cuttack on 27 August 2023, aged ninety-four.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T22:58:18.626Z"
+}

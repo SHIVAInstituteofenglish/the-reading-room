@@ -1,0 +1,17 @@
+{
+  "id": "913c117f579cd1f7653dbb942ec0b2c9cf415429cbacde700380afae28ea4975",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 46,
+  "question": "Which literary tradition or movement is most closely associated with Vladimir Mayakovsky in this context?",
+  "options": [
+    "Generation of 1927",
+    "Russian Futurism",
+    "German-language modern poetry",
+    "Holocaust poetry"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mayakovsky’s experimental typography, declamatory voice and revolutionary energy made him central to Russian Futurism.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T19:58:18.626Z"
+}

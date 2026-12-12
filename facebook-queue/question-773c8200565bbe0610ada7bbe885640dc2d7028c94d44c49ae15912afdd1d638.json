@@ -1,0 +1,17 @@
+{
+  "id": "773c8200565bbe0610ada7bbe885640dc2d7028c94d44c49ae15912afdd1d638",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 31,
+  "question": "Which poem presents the voice or figure of a wandering Indian singer?",
+  "options": [
+    "The Orphan Girl",
+    "The Harp of India",
+    "The Song of the Hindustanee Minstrel",
+    "The Golden Vase"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Song of the Hindustanee Minstrel draws on the figure of the itinerant singer and the lyric tradition associated with song and performance.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T09:58:18.626Z"
+}

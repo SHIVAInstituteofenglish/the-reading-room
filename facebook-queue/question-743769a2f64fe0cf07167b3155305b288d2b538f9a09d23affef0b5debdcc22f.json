@@ -1,0 +1,17 @@
+{
+  "id": "743769a2f64fe0cf07167b3155305b288d2b538f9a09d23affef0b5debdcc22f",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 20,
+  "question": "The speaker of September 1, 1939 begins in",
+  "options": [
+    "A church in Oxford",
+    "A railway station",
+    "A country garden",
+    "A bar in New York"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem opens in a bar on Fifty-second Street in New York.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T17:28:18.626Z"
+}

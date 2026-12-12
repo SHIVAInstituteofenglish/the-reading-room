@@ -1,0 +1,17 @@
+{
+  "id": "2d80545d23dc402321813c88a0597c124d3cd8c0bc413e319e7e6f7ca5c12830",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 38,
+  "question": "Larkin’s jazz criticism was collected in?",
+  "options": [
+    "Required Writing",
+    "All What Jazz",
+    "The Dyer’s Hand",
+    "The Common Pursuit"
+  ],
+  "answerIndex": 1,
+  "explanation": "All What Jazz: A Record Diary 1961–1968 collected his reviews of jazz recordings.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T04:28:18.626Z"
+}

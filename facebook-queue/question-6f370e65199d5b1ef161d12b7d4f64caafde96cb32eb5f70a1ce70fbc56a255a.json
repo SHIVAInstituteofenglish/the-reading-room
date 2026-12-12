@@ -1,0 +1,17 @@
+{
+  "id": "6f370e65199d5b1ef161d12b7d4f64caafde96cb32eb5f70a1ce70fbc56a255a",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 43,
+  "question": "Characteristic feature of her poetic diction?",
+  "options": [
+    "Archaic heroic couplets only",
+    "Latin syntax imitation",
+    "Direct, conversational language and frank emotional expression",
+    "Impersonal scientific terminology"
+  ],
+  "answerIndex": 2,
+  "explanation": "Her poetry is marked by accessible diction and an emotionally candid speaking voice.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T23:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "03d0d7a8bbe59a483c759d913ea4865a7705b7b519d0cb54a8158456fcd7045b",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 18,
+  "question": "An epithalamion celebrates",
+  "options": [
+    "a death",
+    "a marriage",
+    "lovers parting at dawn",
+    "a military victory"
+  ],
+  "answerIndex": 1,
+  "explanation": "An epithalamion is a wedding song; Spenser’s poem is a major English example.",
+  "topic": "E",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T14:58:18.626Z"
+}

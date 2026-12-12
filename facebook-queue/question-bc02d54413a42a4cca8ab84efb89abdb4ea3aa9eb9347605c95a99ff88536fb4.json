@@ -1,0 +1,17 @@
+{
+  "id": "bc02d54413a42a4cca8ab84efb89abdb4ea3aa9eb9347605c95a99ff88536fb4",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 33,
+  "question": "What was the title of his 1970 One Pair of Eyes episode?",
+  "options": [
+    "Return as a Stranger",
+    "One Black Englishman",
+    "Mighty and Mystical",
+    "The Tempest Within"
+  ],
+  "answerIndex": 0,
+  "explanation": "Return as a Stranger appeared in 1970 and focused on his return/experience in India.",
+  "topic": "Broadcast work",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T06:28:18.626Z"
+}

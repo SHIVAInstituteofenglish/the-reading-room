@@ -1,0 +1,17 @@
+{
+  "id": "cd461bea0ae200437ced83348a524daf6086d7816de0f788c0df06b1b60f7dbe",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 34,
+  "question": "Blake's wife and artistic companion was:",
+  "options": [
+    "Catherine Boucher",
+    "Mary Wollstonecraft",
+    "Dorothy Wordsworth",
+    "Martha Blount"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake married Catherine Boucher in 1782; she supported his artistic practice and assisted with aspects of his printing and colouring work.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T01:28:18.626Z"
+}

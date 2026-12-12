@@ -1,0 +1,17 @@
+{
+  "id": "59370c3da99935e5516c0e32f8f9389119187ada436190a25e9d2e6eeb765a71",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 8,
+  "question": "Which poem marks Shelley’s early exploration of the solitary visionary poet?",
+  "options": [
+    "Alastor; or, The Spirit of Solitude",
+    "Adonais",
+    "The Triumph of Life",
+    "The Mask of Anarchy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Alastor (1816) explores the fate of an idealistic poet whose pursuit of an unattainable vision leads to isolation and death.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T12:28:18.626Z"
+}

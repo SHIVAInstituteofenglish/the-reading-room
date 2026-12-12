@@ -1,0 +1,17 @@
+{
+  "id": "c026a3401679619b8d74cf88380561bdd361624d37429812e8cf990fe72de9bf",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 33,
+  "question": "'The Tables Turned' challenges excessive book-learning by urging the reader to:",
+  "options": [
+    "Turn away from nature and pursue abstract logic",
+    "Come forth and learn from nature",
+    "Reject all forms of knowledge",
+    "Study only classical languages"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem argues that nature can teach more than abstract bookish instruction and encourages direct engagement with the natural world.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T03:58:18.626Z"
+}

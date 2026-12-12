@@ -1,0 +1,17 @@
+{
+  "id": "0b3c5a3f3542c6ed1c156548ec570e69cbb3a67c229ddeb380772cabdc1f00c6",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 10,
+  "question": "Wordsworth’s formulation links poetic composition to",
+  "options": [
+    "Unmediated emotion without memory",
+    "Powerful feeling subsequently shaped through reflective recollection",
+    "Mechanical imitation of classical diction",
+    "A purely intellectual exercise"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wordsworth’s famous formulation links poetic composition to powerful feeling recollected and shaped in tranquillity.",
+  "topic": "Romantic poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T06:28:18.626Z"
+}

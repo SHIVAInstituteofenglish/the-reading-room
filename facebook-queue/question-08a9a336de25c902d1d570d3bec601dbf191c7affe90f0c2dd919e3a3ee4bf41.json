@@ -1,0 +1,17 @@
+{
+  "id": "08a9a336de25c902d1d570d3bec601dbf191c7affe90f0c2dd919e3a3ee4bf41",
+  "file": "communication-ict-digital-learning.html",
+  "number": 20,
+  "question": "A communication channel is",
+  "options": [
+    "The recipient",
+    "The medium used to transmit a message",
+    "The message meaning",
+    "The interference"
+  ],
+  "answerIndex": 1,
+  "explanation": "A channel is the medium or route through which a message travels.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T05:28:18.626Z"
+}

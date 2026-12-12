@@ -1,0 +1,17 @@
+{
+  "id": "04b9754bf19a9eba48790160a03fa720570e671b57e1f4eaf77a27b01b12930a",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 58,
+  "question": "Which poem begins with the line 'Five years have past; five summers, with the length'?",
+  "options": [
+    "Tintern Abbey",
+    "The Prelude",
+    "The Solitary Reaper",
+    "The Excursion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth's 'Lines Composed a Few Miles above Tintern Abbey' opens with the speaker's return after five years.",
+  "topic": "Romantic poetry",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T21:28:18.626Z"
+}

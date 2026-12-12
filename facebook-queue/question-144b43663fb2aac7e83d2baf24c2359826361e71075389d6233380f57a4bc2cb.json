@@ -1,0 +1,17 @@
+{
+  "id": "144b43663fb2aac7e83d2baf24c2359826361e71075389d6233380f57a4bc2cb",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 5,
+  "question": "Which Ramanujan collection, published in 1966, includes 'A River'?",
+  "options": [
+    "The Striders",
+    "Relations",
+    "Second Sight",
+    "The Black Hen"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Striders is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T06:28:18.626Z"
+}

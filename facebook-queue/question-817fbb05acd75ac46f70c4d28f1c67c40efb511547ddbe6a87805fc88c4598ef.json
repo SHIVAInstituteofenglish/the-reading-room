@@ -1,0 +1,17 @@
+{
+  "id": "817fbb05acd75ac46f70c4d28f1c67c40efb511547ddbe6a87805fc88c4598ef",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 50,
+  "question": "Which literary tradition or movement is most closely associated with Kahlil Gibran in this context?",
+  "options": [
+    "Swedish modern poetry",
+    "Arabic-American prose poetry",
+    "Modern Nigerian poetry",
+    "Modern African poetry"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Prophet (1923) is a sequence of poetic prose meditations on love, freedom, work, joy and sorrow.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d18ff832272f0d1006255748bcee10efbbf7f8851b28be059a80870dc8cd9c47",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 45,
+  "question": "Who wrote A Cloud in Trousers?",
+  "options": [
+    "Vladimir Mayakovsky",
+    "Tomas Tranströmer",
+    "Kahlil Gibran",
+    "Harlem Renaissance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mayakovsky’s experimental typography, declamatory voice and revolutionary energy made him central to Russian Futurism.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T19:28:18.626Z"
+}

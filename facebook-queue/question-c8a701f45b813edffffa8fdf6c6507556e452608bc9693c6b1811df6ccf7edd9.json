@@ -1,0 +1,17 @@
+{
+  "id": "c8a701f45b813edffffa8fdf6c6507556e452608bc9693c6b1811df6ccf7edd9",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 48,
+  "question": "A strong close-reading claim is supported by",
+  "options": [
+    "the poet’s reputation alone",
+    "unsupported reader reactions",
+    "plot summary only",
+    "specific words, patterns and formal choices"
+  ],
+  "answerIndex": 3,
+  "explanation": "Close reading grounds interpretation in language, structure and context.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T10:28:18.626Z"
+}

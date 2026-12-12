@@ -1,0 +1,17 @@
+{
+  "id": "c5bd6a5c5189865b1b3ccdf21c427fa7efe26f1a628bbe8ea5cd1d6debdd2223",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 6,
+  "question": "Who wrote The Rime of the Ancient Mariner, included in the first edition of Lyrical Ballads?",
+  "options": [
+    "Wordsworth",
+    "Coleridge",
+    "Southey",
+    "Blake"
+  ],
+  "answerIndex": 1,
+  "explanation": "Coleridge contributed The Rime of the Ancient Mariner to the 1798 volume; Wordsworth contributed poems including The Thorn and Lines Written a Few Miles above Tintern Abbey.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T14:28:18.626Z"
+}

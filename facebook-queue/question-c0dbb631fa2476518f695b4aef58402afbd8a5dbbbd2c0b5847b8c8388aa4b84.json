@@ -1,0 +1,17 @@
+{
+  "id": "c0dbb631fa2476518f695b4aef58402afbd8a5dbbbd2c0b5847b8c8388aa4b84",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 23,
+  "question": "‘Fra Lippo Lippi’ takes its title from:",
+  "options": [
+    "A Renaissance painter and Carmelite friar",
+    "A Florentine banker",
+    "A Venetian poet",
+    "A Roman soldier"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fra Filippo Lippi was a fifteenth-century Florentine painter and Carmelite friar, dramatised by Browning.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T10:28:18.626Z"
+}

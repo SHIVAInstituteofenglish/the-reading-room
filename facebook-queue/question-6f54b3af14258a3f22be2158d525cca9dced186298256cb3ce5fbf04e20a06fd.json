@@ -1,0 +1,17 @@
+{
+  "id": "6f54b3af14258a3f22be2158d525cca9dced186298256cb3ce5fbf04e20a06fd",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 26,
+  "question": "Order by publication: Songs of Innocence; Lyrical Ballads; The Prelude (1850); The Waste Land.",
+  "options": [
+    "Lyrical Ballads → Songs of Innocence → The Prelude → The Waste Land",
+    "Songs of Innocence → Lyrical Ballads → The Prelude → The Waste Land",
+    "Songs of Innocence → The Prelude → Lyrical Ballads → The Waste Land",
+    "The Prelude → Songs of Innocence → Lyrical Ballads → The Waste Land"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sequence is 1789, 1798, 1850 and 1922, moving from Blake through Wordsworth to Eliot.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T05:28:18.626Z"
+}

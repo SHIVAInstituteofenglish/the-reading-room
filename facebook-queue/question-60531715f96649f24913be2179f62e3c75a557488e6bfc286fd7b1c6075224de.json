@@ -1,0 +1,17 @@
+{
+  "id": "60531715f96649f24913be2179f62e3c75a557488e6bfc286fd7b1c6075224de",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 24,
+  "question": "What is a defining feature of a sonnet sequence?",
+  "options": [
+    "Linked sonnets develop a sustained emotional or thematic movement",
+    "One isolated fourteen-line poem",
+    "A series of unrhymed speeches",
+    "A collection of heroic couplets"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sequence links individual poems into a larger exploration of desire and self-knowledge.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T14:58:18.626Z"
+}

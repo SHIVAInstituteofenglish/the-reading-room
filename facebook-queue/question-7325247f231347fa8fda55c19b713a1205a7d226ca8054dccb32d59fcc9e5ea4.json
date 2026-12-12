@@ -1,0 +1,17 @@
+{
+  "id": "7325247f231347fa8fda55c19b713a1205a7d226ca8054dccb32d59fcc9e5ea4",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 20,
+  "question": "Thanuppu is commonly glossed as:",
+  "options": [
+    "Heat",
+    "Rain",
+    "Silence",
+    "Cold"
+  ],
+  "answerIndex": 3,
+  "explanation": "Thanuppu means ‘Cold’ and is an important Malayalam short-story collection associated with Das.",
+  "topic": "Malayalam",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T12:28:18.626Z"
+}

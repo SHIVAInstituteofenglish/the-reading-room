@@ -1,0 +1,17 @@
+{
+  "id": "b5c8b54cbdccc53d7ef4184fb657e11281aa64dc35d355ba1b471dc29c042939",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 41,
+  "question": "Asyndeton is the",
+  "options": [
+    "Omission of conjunctions between coordinate words or clauses",
+    "Excessive use of conjunctions",
+    "Repetition of a word at the beginning",
+    "Substitution of a part for a whole"
+  ],
+  "answerIndex": 0,
+  "explanation": "Asyndeton omits conjunctions, often creating speed, compression or force.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T10:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e0c5878afaaaa094bdef17bdecbf4031e85ca08a56382ae9ec42fc1ccf59d718",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 24,
+  "question": "Eliot’s objective correlative is",
+  "options": [
+    "the poet’s stated intention",
+    "a comic rhyme scheme",
+    "reader disregard of evidence",
+    "objects or events that evoke a particular emotion"
+  ],
+  "answerIndex": 3,
+  "explanation": "Eliot defines an external equivalent through which emotion is evoked.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T22:28:18.626Z"
+}

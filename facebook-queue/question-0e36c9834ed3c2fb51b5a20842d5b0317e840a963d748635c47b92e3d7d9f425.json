@@ -1,0 +1,17 @@
+{
+  "id": "0e36c9834ed3c2fb51b5a20842d5b0317e840a963d748635c47b92e3d7d9f425",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 16,
+  "question": "Mirabai’s devotional songs are primarily addressed to",
+  "options": [
+    "Shiva",
+    "The Buddha",
+    "Surya",
+    "Krishna"
+  ],
+  "answerIndex": 3,
+  "explanation": "Mirabai’s bhajans express intense personal devotion to Krishna through love, longing, surrender and spiritual separation.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T04:28:18.626Z"
+}

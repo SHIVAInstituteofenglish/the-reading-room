@@ -1,0 +1,17 @@
+{
+  "id": "d5674b1eaa1c40bf98756d57397ed1d6e38df779fd542e60cb64e3c4c3319636",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 46,
+  "question": "In the same passage, ‘a yellow lamp rehearses dawn’ suggests",
+  "options": [
+    "A scientific account of sunrise",
+    "Artificial light imaginatively anticipates morning",
+    "The lamp physically produces the sun",
+    "Industrial progress"
+  ],
+  "answerIndex": 1,
+  "explanation": "The lamp becomes a miniature rehearsal of dawn, suggesting anticipation or consolation against darkness.",
+  "topic": "Unseen poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T04:28:18.626Z"
+}

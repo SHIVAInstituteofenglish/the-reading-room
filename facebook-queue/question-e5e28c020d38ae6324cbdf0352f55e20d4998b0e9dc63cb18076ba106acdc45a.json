@@ -1,0 +1,17 @@
+{
+  "id": "e5e28c020d38ae6324cbdf0352f55e20d4998b0e9dc63cb18076ba106acdc45a",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 31,
+  "question": "A river is both escape route and uncrossable boundary. It is:",
+  "options": [
+    "a fixed symbol.",
+    "a metrical substitution.",
+    "a polyvalent image embodying conflict.",
+    "irrelevant setting."
+  ],
+  "answerIndex": 2,
+  "explanation": "The river's opposed functions make it polyvalent; its meaning emerges from competing desires for movement and separation.",
+  "topic": "Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T04:28:18.626Z"
+}

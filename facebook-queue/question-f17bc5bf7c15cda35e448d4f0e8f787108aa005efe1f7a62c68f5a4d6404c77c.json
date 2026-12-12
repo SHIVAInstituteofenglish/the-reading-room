@@ -1,0 +1,17 @@
+{
+  "id": "f17bc5bf7c15cda35e448d4f0e8f787108aa005efe1f7a62c68f5a4d6404c77c",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 29,
+  "question": "Blossoms give way to blight across a poem. What should be tracked?",
+  "options": [
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 0,
+  "explanation": "The image sequence develops movement from renewal towards decay.",
+  "topic": "Image sequence",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T11:58:18.626Z"
+}

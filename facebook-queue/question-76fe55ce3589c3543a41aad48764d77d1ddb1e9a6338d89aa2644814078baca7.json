@@ -1,0 +1,17 @@
+{
+  "id": "76fe55ce3589c3543a41aad48764d77d1ddb1e9a6338d89aa2644814078baca7",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 12,
+  "question": "Consonance is the recurrence of",
+  "options": [
+    "initial vowels, while assonance repeats final consonants",
+    "whole words only",
+    "metrical feet",
+    "consonant sounds, while assonance repeats vowel sounds"
+  ],
+  "answerIndex": 3,
+  "explanation": "Consonance repeats consonant sounds; assonance repeats vowel sounds.",
+  "topic": "C",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T11:58:18.626Z"
+}

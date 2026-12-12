@@ -1,0 +1,17 @@
+{
+  "id": "d67d1fb9bfba905a13659552f53b97b330b80f1653442e6420e8f1a581ae7b4a",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 49,
+  "question": "Which pair of words is synonymous? Word set: inimical, hostile, friendly, benevolent.",
+  "options": [
+    "inimical — hostile",
+    "inimical — friendly",
+    "hostile — friendly",
+    "friendly — benevolent"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean unfriendly or harmful.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T10:58:18.626Z"
+}

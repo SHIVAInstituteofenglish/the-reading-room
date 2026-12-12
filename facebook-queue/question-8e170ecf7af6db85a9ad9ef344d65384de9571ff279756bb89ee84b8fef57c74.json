@@ -1,0 +1,17 @@
+{
+  "id": "8e170ecf7af6db85a9ad9ef344d65384de9571ff279756bb89ee84b8fef57c74",
+  "file": "chronology-400-american-literature.html",
+  "number": 26,
+  "question": "Who wrote Adventures of Huckleberry Finn?",
+  "options": [
+    "Mark Twain",
+    "F. Scott Fitzgerald",
+    "William Faulkner",
+    "John Steinbeck"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mark Twain is the author of Adventures of Huckleberry Finn. This work is associated with American realism.",
+  "topic": "Author and work",
+  "kind": "question",
+  "scheduledAt": "2026-12-21T14:58:18.626Z"
+}

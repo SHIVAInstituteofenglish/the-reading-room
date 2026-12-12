@@ -1,0 +1,17 @@
+{
+  "id": "acc9529ada101b318402aaef80e3bf45ffc3c2ea653cf9144572d4ab84280229",
+  "file": "linguistics-language/master-examination.html",
+  "number": 86,
+  "question": "[Chronology] Arrange the following works from earliest to latest: 1. Course in General Linguistics 2. Language 3. Syntactic Structures",
+  "options": [
+    "1–2–3",
+    "2–1–3",
+    "3–2–1",
+    "1–3–2"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saussure's posthumous Course (1916) precedes Bloomfield's Language (1933), which precedes Chomsky's Syntactic Structures (1957).",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T19:58:18.626Z"
+}

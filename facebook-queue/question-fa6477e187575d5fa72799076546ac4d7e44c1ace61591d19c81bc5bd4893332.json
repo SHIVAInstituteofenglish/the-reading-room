@@ -1,0 +1,17 @@
+{
+  "id": "fa6477e187575d5fa72799076546ac4d7e44c1ace61591d19c81bc5bd4893332",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 16,
+  "question": "Ali translated The Rebel's Silhouette: Selected Poems by which poet?",
+  "options": [
+    "Firaq Gorakhpuri",
+    "Faiz Ahmed Faiz",
+    "Allama Iqbal",
+    "Mirza Ghalib"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Rebel's Silhouette is Ali's translation of selected poems by Faiz Ahmed Faiz.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T14:58:18.626Z"
+}

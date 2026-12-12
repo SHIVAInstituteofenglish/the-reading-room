@@ -1,0 +1,17 @@
+{
+  "id": "f29d95c9737e3155188663fa11ebf97c29172ca9569ab29d108ad18ae5d76aa3",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 12,
+  "question": "Piers first appears as a:",
+  "options": [
+    "Ploughman",
+    "Knight",
+    "Bishop",
+    "Merchant"
+  ],
+  "answerIndex": 0,
+  "explanation": "Piers is introduced as a ploughman whose moral authority becomes central to the poem.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T15:28:18.626Z"
+}

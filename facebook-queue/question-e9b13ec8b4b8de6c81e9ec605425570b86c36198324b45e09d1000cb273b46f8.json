@@ -1,0 +1,17 @@
+{
+  "id": "e9b13ec8b4b8de6c81e9ec605425570b86c36198324b45e09d1000cb273b46f8",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 3,
+  "question": "At Cambridge, Spenser was associated with:",
+  "options": [
+    "Pembroke Hall",
+    "Christ Church",
+    "Trinity College, Oxford",
+    "Magdalene College, Oxford"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser entered Pembroke Hall, Cambridge, as a sizar.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T14:58:18.626Z"
+}

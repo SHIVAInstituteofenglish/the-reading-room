@@ -1,0 +1,15 @@
+{
+  "id": "b17622fbdd495b278a02e1eba5ed9de8c629caaa696d2a2003397586ca60cbda",
+  "file": "tests/drama-theatre.html",
+  "number": 32,
+  "question": "A speech by a character alone on stage revealing thoughts?",
+  "options": [
+    "Aside",
+    "Soliloquy"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T07:28:18.626Z"
+}

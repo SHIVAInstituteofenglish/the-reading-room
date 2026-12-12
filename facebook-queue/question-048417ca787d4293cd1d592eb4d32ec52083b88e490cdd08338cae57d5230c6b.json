@@ -1,0 +1,17 @@
+{
+  "id": "048417ca787d4293cd1d592eb4d32ec52083b88e490cdd08338cae57d5230c6b",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 29,
+  "question": "‘The Last Word’ is a poem associated with:",
+  "options": [
+    "The acceptance of endurance and stoic persistence",
+    "The celebration of courtly love",
+    "The rejection of all moral responsibility",
+    "The praise of military conquest"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold’s ‘The Last Word’ presents endurance as a response to disappointment and the instability of human hopes.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T20:58:18.626Z"
+}

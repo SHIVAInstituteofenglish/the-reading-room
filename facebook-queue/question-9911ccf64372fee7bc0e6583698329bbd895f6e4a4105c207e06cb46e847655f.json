@@ -1,0 +1,17 @@
+{
+  "id": "9911ccf64372fee7bc0e6583698329bbd895f6e4a4105c207e06cb46e847655f",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 13,
+  "question": "The Chimney Sweeper poems expose:",
+  "options": [
+    "Child labour and the exploitation of the poor",
+    "The decline of the aristocratic country house",
+    "The conflict between rival theatres",
+    "The education of classical scholars"
+  ],
+  "answerIndex": 0,
+  "explanation": "The paired poems expose how social institutions and religious consolation can conceal the exploitation of vulnerable children.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T14:58:18.626Z"
+}

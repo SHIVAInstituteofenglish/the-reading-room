@@ -1,0 +1,17 @@
+{
+  "id": "93717bc1bd2032bc983a19155aafe7a984827b043e8469d2450cf62d33527867",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 32,
+  "question": "UNSEEN POEM 7: The Unsent Letter\nI wrote your address twice in rain,\nThen watched the ink become a shore.\nThe envelope grew light again;\nThe postman knocked at someone else's door.\n\nThe ink becoming 'a shore' is:",
+  "options": [
+    "A literal transformation into land",
+    "A metaphor turning blurred writing into an edge or boundary",
+    "A simile about a ship",
+    "Postal terminology"
+  ],
+  "answerIndex": 1,
+  "explanation": "The spreading ink becomes shore-like. The metaphor suggests distance and separation, transforming illegible writing into landscape. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Unsent Letter · Metaphor",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T07:28:18.626Z"
+}

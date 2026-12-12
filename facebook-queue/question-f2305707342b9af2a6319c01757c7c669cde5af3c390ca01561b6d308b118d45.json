@@ -1,0 +1,17 @@
+{
+  "id": "f2305707342b9af2a6319c01757c7c669cde5af3c390ca01561b6d308b118d45",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 35,
+  "question": "An oxymoron combines",
+  "options": [
+    "a narrative and hidden allegory",
+    "two identical rhyme schemes",
+    "apparently contradictory terms in a compressed expression",
+    "a word and its etymology"
+  ],
+  "answerIndex": 2,
+  "explanation": "An oxymoron juxtaposes contradictory terms, such as living death; paradox usually operates at proposition level.",
+  "topic": "O",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T23:28:18.626Z"
+}

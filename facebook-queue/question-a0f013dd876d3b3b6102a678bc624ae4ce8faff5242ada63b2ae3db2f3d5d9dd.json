@@ -1,0 +1,17 @@
+{
+  "id": "a0f013dd876d3b3b6102a678bc624ae4ce8faff5242ada63b2ae3db2f3d5d9dd",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 48,
+  "question": "Which literary mode best describes the landscapes and shepherd figures in Arcadia?",
+  "options": [
+    "Pastoral",
+    "Gothic",
+    "Naturalist",
+    "Picaresque"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arcadia draws on pastoral conventions, using an idealised rural world to explore love, politics and virtue.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T02:58:18.626Z"
+}

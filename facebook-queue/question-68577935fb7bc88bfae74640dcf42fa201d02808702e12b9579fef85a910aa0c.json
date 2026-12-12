@@ -1,0 +1,17 @@
+{
+  "id": "68577935fb7bc88bfae74640dcf42fa201d02808702e12b9579fef85a910aa0c",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 6,
+  "question": "The Shepheardes Calender was published under the name of:",
+  "options": [
+    "Immerito",
+    "Astrophil",
+    "Colin Clout",
+    "Philisides"
+  ],
+  "answerIndex": 0,
+  "explanation": "The title page identifies the author as 'Immerito', a pseudonym meaning roughly 'unworthy'.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T16:28:18.626Z"
+}

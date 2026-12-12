@@ -1,0 +1,17 @@
+{
+  "id": "749a9263ce4adf7aa9e47dd38d844ca95aaf9b808a63900e979329b0b3e0a881",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 24,
+  "question": "“The poetry is in the pity” is a critical statement associated with:",
+  "options": [
+    "Siegfried Sassoon",
+    "Wilfred Owen",
+    "Rupert Brooke",
+    "Isaac Rosenberg"
+  ],
+  "answerIndex": 1,
+  "explanation": "Owen’s preface to his poems makes pity central to his conception of war poetry, resisting glorification.",
+  "topic": "War poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T13:58:18.626Z"
+}

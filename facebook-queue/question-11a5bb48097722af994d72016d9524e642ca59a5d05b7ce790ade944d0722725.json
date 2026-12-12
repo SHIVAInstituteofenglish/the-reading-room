@@ -1,0 +1,17 @@
+{
+  "id": "11a5bb48097722af994d72016d9524e642ca59a5d05b7ce790ade944d0722725",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 18,
+  "question": "Which literary tradition or movement is most closely associated with Wole Soyinka in this context?",
+  "options": [
+    "Japanese haibun and haiku",
+    "Modern Nigerian poetry",
+    "Persian ghazal",
+    "Urdu and Persian ghazal"
+  ],
+  "answerIndex": 1,
+  "explanation": "Soyinka’s poetry draws on Yoruba cosmology and modern political experience; he received the 1986 Nobel Prize.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T05:58:18.626Z"
+}

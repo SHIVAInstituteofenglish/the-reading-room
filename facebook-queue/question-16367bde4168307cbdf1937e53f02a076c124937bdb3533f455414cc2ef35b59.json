@@ -1,0 +1,17 @@
+{
+  "id": "16367bde4168307cbdf1937e53f02a076c124937bdb3533f455414cc2ef35b59",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 26,
+  "question": "Which is the clearest pastoral elegy?",
+  "options": [
+    "The Dunciad",
+    "Lycidas",
+    "The Rape of the Lock",
+    "Ulysses"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lycidas uses pastoral shepherd imagery, lament and consolation to mourn Edward King.",
+  "topic": "Pastoral elegy",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d5c72aa0c8923be9feb0a859d5beaff3dad5d28e8f8599af5f7f258775229388",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 44,
+  "question": "A heroic line in English verse is most commonly",
+  "options": [
+    "Iambic dimeter",
+    "Trochaic trimeter",
+    "Anapaestic tetrameter",
+    "Iambic pentameter"
+  ],
+  "answerIndex": 3,
+  "explanation": "The heroic line is the conventional iambic pentameter line.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T19:58:18.626Z"
+}

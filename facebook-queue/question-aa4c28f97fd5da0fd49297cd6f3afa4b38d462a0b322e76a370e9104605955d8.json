@@ -1,0 +1,17 @@
+{
+  "id": "aa4c28f97fd5da0fd49297cd6f3afa4b38d462a0b322e76a370e9104605955d8",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 24,
+  "question": "Which literary tradition or movement is most closely associated with Du Fu in this context?",
+  "options": [
+    "Swedish modern poetry",
+    "Arabic-American prose poetry",
+    "Modern Nigerian poetry",
+    "Tang dynasty Chinese poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Du Fu, the Poet Sage, is known for moral seriousness, historical consciousness and technical mastery.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T08:58:18.626Z"
+}

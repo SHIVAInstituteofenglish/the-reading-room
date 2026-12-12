@@ -1,0 +1,17 @@
+{
+  "id": "6c8d9a77f08614dc6da3e2d60f74abdac25cc2fb343d064211207c089ee36a7d",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 14,
+  "question": "In 'Tintern Abbey', the remembered landscape chiefly demonstrates the power of:",
+  "options": [
+    "Political satire",
+    "Memory to sustain the mind and shape moral and spiritual development",
+    "Classical epic machinery",
+    "Urban spectacle"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem explores how remembered scenes of nature nourish the mind, provide inward consolation and contribute to ethical and spiritual growth.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T18:28:18.626Z"
+}

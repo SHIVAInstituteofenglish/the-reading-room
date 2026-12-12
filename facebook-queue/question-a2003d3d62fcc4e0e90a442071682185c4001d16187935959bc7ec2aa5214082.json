@@ -1,0 +1,17 @@
+{
+  "id": "a2003d3d62fcc4e0e90a442071682185c4001d16187935959bc7ec2aa5214082",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 5,
+  "question": "Which early collection did Byron publish in 1807?",
+  "options": [
+    "Hours of Idleness",
+    "Hebrew Melodies",
+    "English Bards and Scotch Reviewers",
+    "The Giaour"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hours of Idleness appeared in 1807 and attracted a famously hostile review in the Edinburgh Review.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T06:58:18.626Z"
+}

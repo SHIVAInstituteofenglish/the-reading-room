@@ -1,0 +1,17 @@
+{
+  "id": "9c35b579c9638fed6eef1f1ae4a7dfdf35fe8dd9754787f07b35f8e38a711607",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 24,
+  "question": "The Definition of Love presents love as",
+  "options": [
+    "a conventional happy marriage narrative",
+    "a comic account of mistaken identity",
+    "an impossible union governed by fate and geometrical separation",
+    "a celebration of military conquest"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem uses metaphysical and geometrical conceits to represent a love made impossible by fate.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T21:58:18.626Z"
+}

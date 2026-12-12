@@ -1,0 +1,17 @@
+{
+  "id": "ef62d66aad5f7a456d6096ae0f98bcce3aaca2b949163b7d1e3bbd3c9279f729",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 48,
+  "question": "Who edited the 2012 Selected Poems of Dom Moraes?",
+  "options": [
+    "Arvind Krishna Mehrotra",
+    "P. Lal",
+    "Nissim Ezekiel",
+    "Ranjit Hoskote"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ranjit Hoskote edited the 2012 Selected Poems and contributed an introduction to Moraes's work.",
+  "topic": "Reception",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T12:58:18.626Z"
+}

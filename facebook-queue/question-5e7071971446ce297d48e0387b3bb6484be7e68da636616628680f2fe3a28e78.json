@@ -1,0 +1,17 @@
+{
+  "id": "5e7071971446ce297d48e0387b3bb6484be7e68da636616628680f2fe3a28e78",
+  "file": "chronology-400-world-literature.html",
+  "number": 22,
+  "question": "In which year was A Doll's House first published (or conventionally dated)?",
+  "options": [
+    "1879",
+    "1889",
+    "1869",
+    "1904"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Doll's House is conventionally dated to 1879. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T23:28:18.626Z"
+}

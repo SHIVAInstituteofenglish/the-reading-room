@@ -1,0 +1,17 @@
+{
+  "id": "3dbf88838729a43d42219c4abf3d8e99a6e435d3921f9ed526d5df6f78aee7db",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 24,
+  "question": "The metre and stanza pattern of ‘Dover Beach’ are best described as:",
+  "options": [
+    "Irregular and varied, adapting rhythm to shifts in thought and feeling",
+    "A strict Shakespearean sonnet",
+    "A sequence of heroic couplets",
+    "A regular ballad stanza throughout"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem uses shifting line lengths and rhythms rather than a fixed stanzaic pattern, supporting its meditative and dramatic movement.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T18:28:18.626Z"
+}

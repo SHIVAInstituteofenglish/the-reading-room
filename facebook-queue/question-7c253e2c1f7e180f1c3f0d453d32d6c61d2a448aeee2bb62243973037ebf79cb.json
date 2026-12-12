@@ -1,0 +1,17 @@
+{
+  "id": "7c253e2c1f7e180f1c3f0d453d32d6c61d2a448aeee2bb62243973037ebf79cb",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 25,
+  "question": "‘Easter, 1916’ responds to:",
+  "options": [
+    "The Easter Rising",
+    "The French Revolution",
+    "The Boer War",
+    "The armistice"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem reflects on the 1916 Easter Rising and the transformation of political figures through sacrifice.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T18:58:18.626Z"
+}

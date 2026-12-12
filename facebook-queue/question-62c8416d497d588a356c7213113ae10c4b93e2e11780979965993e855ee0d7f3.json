@@ -1,0 +1,17 @@
+{
+  "id": "62c8416d497d588a356c7213113ae10c4b93e2e11780979965993e855ee0d7f3",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 31,
+  "question": "Which distinction between ghazal and qasida is most accurate?",
+  "options": [
+    "A ghazal is always narrative",
+    "A qasida has only three-line stanzas",
+    "A ghazal uses couplets with rhyme/refrain; a qasida is typically an extended ode or panegyric",
+    "They are identical forms"
+  ],
+  "answerIndex": 2,
+  "explanation": "The ghazal is organised in couplets with rhyme and refrain; the qasida is generally a longer ode, often panegyric.",
+  "topic": "Sufi poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T11:58:18.626Z"
+}

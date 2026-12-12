@@ -1,0 +1,17 @@
+{
+  "id": "e291ebc79a7fdcb8528515320518084958b8a621de462a226abccb220cf86fff",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 27,
+  "question": "The typist episode occurs in:",
+  "options": [
+    "The Burial of the Dead",
+    "A Game of Chess",
+    "The Fire Sermon",
+    "Death by Water"
+  ],
+  "answerIndex": 2,
+  "explanation": "The typist and young man appear in ‘The Fire Sermon’.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T17:28:18.626Z"
+}

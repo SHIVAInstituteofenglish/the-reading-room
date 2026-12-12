@@ -1,0 +1,17 @@
+{
+  "id": "9a1d5485d4736f69c4afe5f00b03477fb94237688eeedcd42ba8f5034f1c3c0b",
+  "file": "ugc-net-english-december-2013-paper-iii.html",
+  "number": 64,
+  "question": "Which Bible is the earliest English version printed with verse divisions?",
+  "options": [
+    "Tyndale’s Translation",
+    "The Geneva Bible",
+    "The Douay–Rheims Version",
+    "The King James Version"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Geneva Bible (1560) was the first English Bible with numbered verse divisions.",
+  "topic": "Bible translation",
+  "kind": "question",
+  "scheduledAt": "2027-04-07T05:28:18.626Z"
+}

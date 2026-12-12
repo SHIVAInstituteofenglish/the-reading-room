@@ -1,0 +1,17 @@
+{
+  "id": "1fa4d2ab24f85e3ebcaaca0ff09f8f0b536d308db8cb37266b618d95c6015935",
+  "file": "linguistics-language/master-examination.html",
+  "number": 47,
+  "question": "[SLA] Which is NOT one of Krashen's five hypotheses?",
+  "options": [
+    "Input",
+    "Monitor",
+    "Output",
+    "Natural Order"
+  ],
+  "answerIndex": 2,
+  "explanation": "Swain's Output Hypothesis is distinct from Krashen's five hypotheses.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T00:28:18.626Z"
+}

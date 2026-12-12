@@ -1,0 +1,17 @@
+{
+  "id": "33bbc962216ee6056103e601bc19222034193a3a69b033f78420f39334243482",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 35,
+  "question": "Tennyson’s Morte d’Arthur was later incorporated into:",
+  "options": [
+    "The Passing of Arthur in Idylls of the King",
+    "The Coming of Arthur",
+    "The Holy Grail",
+    "The Last Tournament"
+  ],
+  "answerIndex": 0,
+  "explanation": "The earlier Morte d’Arthur (1842) was revised and incorporated as The Passing of Arthur in the Idylls sequence.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T02:28:18.626Z"
+}

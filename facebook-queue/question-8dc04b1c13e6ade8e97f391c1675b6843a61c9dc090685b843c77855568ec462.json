@@ -1,0 +1,17 @@
+{
+  "id": "8dc04b1c13e6ade8e97f391c1675b6843a61c9dc090685b843c77855568ec462",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 18,
+  "question": "Songs of Innocence and of Experience",
+  "options": [
+    "Superiority of epic over lyric",
+    "Contrasting states of innocence and experience in consciousness and society",
+    "History of English monarchy",
+    "Country-house conventions"
+  ],
+  "answerIndex": 1,
+  "explanation": "Blake's paired collections expose social, religious and psychological contradictions.",
+  "topic": "Romanticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T21:28:18.626Z"
+}

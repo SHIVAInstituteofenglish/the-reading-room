@@ -1,0 +1,17 @@
+{
+  "id": "7b57cde7c95fe52cf91581a957dc71e75ae21a535f96a8f13c8cfda0bd944adc",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 34,
+  "question": "The Horatian Ode is notable for its treatment of Cromwell as",
+  "options": [
+    "a figure presented with unqualified celebratory simplicity",
+    "a subject of complex admiration and moral-political tension",
+    "a comic character in a pastoral masque",
+    "a purely fictional allegory"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem's controlled, balanced voice registers Cromwell's energy while retaining a complex perspective on power and historical change.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T02:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1319bdf8a0519e87b462107373fcc862027a3ab3b99b0e9fbc2964f30a77bb30",
+  "file": "chronology-400-british-literature.html",
+  "number": 42,
+  "question": "In which year was Mrs Dalloway first published (or conventionally dated)?",
+  "options": [
+    "1925",
+    "1935",
+    "1915",
+    "1950"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mrs Dalloway is conventionally dated to 1925. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T16:28:18.626Z"
+}

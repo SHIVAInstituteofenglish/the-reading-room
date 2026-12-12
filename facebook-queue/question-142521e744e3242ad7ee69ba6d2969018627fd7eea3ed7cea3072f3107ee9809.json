@@ -1,0 +1,17 @@
+{
+  "id": "142521e744e3242ad7ee69ba6d2969018627fd7eea3ed7cea3072f3107ee9809",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 46,
+  "question": "Which work is often read as an exploration of the sublime, guilt and supernatural forces in a dramatic form?",
+  "options": [
+    "Manfred",
+    "The Rape of the Lock",
+    "The Deserted Village",
+    "The Eve of St Agnes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Manfred combines Alpine sublimity, supernatural encounters and an unresolved burden of guilt.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T03:28:18.626Z"
+}

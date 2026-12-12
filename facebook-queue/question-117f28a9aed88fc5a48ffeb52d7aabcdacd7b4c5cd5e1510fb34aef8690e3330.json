@@ -1,0 +1,17 @@
+{
+  "id": "117f28a9aed88fc5a48ffeb52d7aabcdacd7b4c5cd5e1510fb34aef8690e3330",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 40,
+  "question": "Which poem is especially associated with Moraes's reflections on India and a sense of estrangement from his birthplace?",
+  "options": [
+    "John Nobody",
+    "The General",
+    "Gladiator",
+    "Gone Away"
+  ],
+  "answerIndex": 1,
+  "explanation": "Gone Away explores the speaker's relation to Bombay and the complicated emotional geography of home and exile.",
+  "topic": "Poem study",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T09:28:18.626Z"
+}

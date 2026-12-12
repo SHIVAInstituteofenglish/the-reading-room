@@ -1,0 +1,17 @@
+{
+  "id": "e88fe96b29938abfabb57446940f6033286658988b75818bbee2dcd10e17026a",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 17,
+  "question": "An epigraph is",
+  "options": [
+    "a quotation placed at the beginning of a work or section",
+    "a refrain",
+    "a textual variant note",
+    "a sonnet’s final couplet"
+  ],
+  "answerIndex": 0,
+  "explanation": "An epigraph is a quotation or short text placed at the opening of a book, chapter or section.",
+  "topic": "E",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T14:28:18.626Z"
+}

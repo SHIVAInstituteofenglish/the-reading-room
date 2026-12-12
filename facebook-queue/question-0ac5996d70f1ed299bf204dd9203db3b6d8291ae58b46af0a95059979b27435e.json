@@ -1,0 +1,17 @@
+{
+  "id": "0ac5996d70f1ed299bf204dd9203db3b6d8291ae58b46af0a95059979b27435e",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 19,
+  "question": "Archimago is best understood as a figure of:",
+  "options": [
+    "Hypocrisy and deceit",
+    "Justice",
+    "Courtesy",
+    "Pastoral innocence"
+  ],
+  "answerIndex": 0,
+  "explanation": "Archimago uses disguise and illusion to deceive the Redcrosse Knight.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T22:58:18.626Z"
+}

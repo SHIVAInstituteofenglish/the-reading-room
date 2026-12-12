@@ -1,0 +1,17 @@
+{
+  "id": "84ef5cfd01907a6cb9a6cf522524e0dce574da3b3322664b5b3c938ae669f549",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 40,
+  "question": "Which cluster of concerns recurs across Ali's poetry?",
+  "options": [
+    "Courtly satire without historical memory",
+    "Exile, memory, loss, longing and the politics of place",
+    "Pastoral innocence alone",
+    "Industrial progress alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Exile, separation, memory, loss and place are repeatedly identified as central to Ali's poetic imagination.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T02:58:18.626Z"
+}

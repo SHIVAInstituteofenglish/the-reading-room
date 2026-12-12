@@ -1,0 +1,17 @@
+{
+  "id": "ac4d7df310b28a9da5caa70e0a8174a12fe05099041fd4da6695dae7c57ac672",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 16,
+  "question": "Holy Church appears as:",
+  "options": [
+    "An instructive allegorical guide",
+    "A comic innkeeper",
+    "A warrior queen",
+    "A historical chronicler"
+  ],
+  "answerIndex": 0,
+  "explanation": "Holy Church instructs Will early in the poem and introduces key theological questions.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T17:28:18.626Z"
+}

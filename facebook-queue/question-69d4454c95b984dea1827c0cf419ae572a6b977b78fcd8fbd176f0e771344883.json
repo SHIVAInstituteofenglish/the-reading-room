@@ -1,0 +1,17 @@
+{
+  "id": "69d4454c95b984dea1827c0cf419ae572a6b977b78fcd8fbd176f0e771344883",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 42,
+  "question": "Orientalism examines",
+  "options": [
+    "Only the geography of Asia",
+    "Western systems representing the Orient as an object of knowledge and power",
+    "Eastern metre in English verse",
+    "The decline of classical epic"
+  ],
+  "answerIndex": 1,
+  "explanation": "Said shows how Orientalist discourse produces the Orient through scholarly, literary and institutional forms of power/knowledge.",
+  "topic": "Postcolonial criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T22:28:18.626Z"
+}

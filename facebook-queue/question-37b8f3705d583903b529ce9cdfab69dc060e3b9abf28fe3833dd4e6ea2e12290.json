@@ -1,0 +1,17 @@
+{
+  "id": "37b8f3705d583903b529ce9cdfab69dc060e3b9abf28fe3833dd4e6ea2e12290",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 19,
+  "question": "Who coined the phrase ‘heresy of paraphrase’ in New Critical analysis?",
+  "options": [
+    "John Crowe Ransom",
+    "Allen Tate",
+    "Cleanth Brooks",
+    "I. A. Richards"
+  ],
+  "answerIndex": 2,
+  "explanation": "Brooks argues that a poem’s meaning is inseparable from its structured language; paraphrase cannot replace the whole verbal experience.",
+  "topic": "New Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T10:58:18.626Z"
+}

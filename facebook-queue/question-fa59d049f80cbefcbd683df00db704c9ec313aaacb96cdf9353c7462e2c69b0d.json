@@ -1,0 +1,17 @@
+{
+  "id": "fa59d049f80cbefcbd683df00db704c9ec313aaacb96cdf9353c7462e2c69b0d",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 27,
+  "question": "Arcadia is primarily what kind of work?",
+  "options": [
+    "Pastoral romance",
+    "Mock-epic satire",
+    "Travelogue",
+    "Verse tragedy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arcadia combines pastoral setting, romance, political reflection, adventure and rhetorical display.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T16:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "091e167271d90c964980a59ecda7103e7b657b65bb0bb01e57e8e0c685041a47",
+  "file": "chronology-matching-practice.html",
+  "number": 8,
+  "question": "Match the author with the work: (A) Thomas Kyd (B) John Webster (C) Thomas Middleton (D) John Ford",
+  "options": [
+    "A–The Spanish Tragedy; B–The Duchess of Malfi; C–The Changeling; D–'Tis Pity She's a Whore",
+    "A–The Changeling; B–The Spanish Tragedy; C–'Tis Pity She's a Whore; D–The Duchess of Malfi",
+    "A–The Duchess of Malfi; B–The Changeling; C–The Spanish Tragedy; D–'Tis Pity She's a Whore",
+    "A–'Tis Pity She's a Whore; B–The Duchess of Malfi; C–The Spanish Tragedy; D–The Changeling"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kyd wrote The Spanish Tragedy; Webster The Duchess of Malfi; Middleton co-wrote The Changeling; Ford wrote 'Tis Pity She's a Whore.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T14:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "148a64ae4d1d4f381d2063d31d2b3070dae167af3fb3f2b9e5b7207d298770c3",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 43,
+  "question": "Herbert's direct address often stages",
+  "options": [
+    "An inward dialogue between soul and God",
+    "A public chronicle",
+    "Epic battle scenes",
+    "A detached report"
+  ],
+  "answerIndex": 0,
+  "explanation": "His lyrics dramatize prayer, resistance, confession and response.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T13:58:18.626Z"
+}

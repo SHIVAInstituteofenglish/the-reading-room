@@ -1,0 +1,17 @@
+{
+  "id": "12f210e277e82328b2ac422a811fc319b7274d287e5114d05263b50139ffa0d8",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 10,
+  "question": "First poetry collection (1952)?",
+  "options": [
+    "Sixty Poems",
+    "A Time to Change",
+    "The Third",
+    "The Unfinished Man"
+  ],
+  "answerIndex": 1,
+  "explanation": "A Time to Change was published by Fortune Press in London in 1952.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T12:28:18.626Z"
+}

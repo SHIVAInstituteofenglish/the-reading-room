@@ -1,0 +1,17 @@
+{
+  "id": "a2c82ca627a0f6631fb0cd97ef5dae428fb20b1bf28d1ddb970c4617b3771738",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 24,
+  "question": "In ‘Fra Lippo Lippi’, the speaker defends art that:",
+  "options": [
+    "Represents embodied human life and visible reality",
+    "Rejects observation in favour of abstract rules alone",
+    "Avoids all religious subjects",
+    "Copies classical sculpture without variation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fra Lippo argues for the spiritual value of representing real human bodies and ordinary life.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T10:58:18.626Z"
+}

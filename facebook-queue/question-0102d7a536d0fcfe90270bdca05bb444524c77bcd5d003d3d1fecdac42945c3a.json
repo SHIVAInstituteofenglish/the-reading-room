@@ -1,0 +1,17 @@
+{
+  "id": "0102d7a536d0fcfe90270bdca05bb444524c77bcd5d003d3d1fecdac42945c3a",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 21,
+  "question": "The Marriage of Heaven and Hell engages critically with the ideas of:",
+  "options": [
+    "Emanuel Swedenborg",
+    "John Locke alone",
+    "Thomas Hobbes alone",
+    "Alexander Pope"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake's work responds to and satirises Swedenborgian spiritual ideas, especially the claims of organised visionary systems.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T18:58:18.626Z"
+}

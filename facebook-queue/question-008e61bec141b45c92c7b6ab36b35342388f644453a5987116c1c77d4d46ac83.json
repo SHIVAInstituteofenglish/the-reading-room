@@ -1,0 +1,17 @@
+{
+  "id": "008e61bec141b45c92c7b6ab36b35342388f644453a5987116c1c77d4d46ac83",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 29,
+  "question": "Which personal loss deeply informs Rooms Are Never Finished?",
+  "options": [
+    "The death of Ali's mother",
+    "The death of Faiz Ahmed Faiz",
+    "The loss of a university position",
+    "The death of Begum Akhtar"
+  ],
+  "answerIndex": 0,
+  "explanation": "The collection is deeply shaped by the death of Ali's mother, while also widening into historical mourning.",
+  "topic": "Rooms Are Never Finished",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T21:28:18.626Z"
+}

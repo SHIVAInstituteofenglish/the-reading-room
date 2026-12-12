@@ -1,0 +1,17 @@
+{
+  "id": "434aa5e304c515ba74b3ca9f4f5f984bd5ae242adca142f9ad81206235dfef43",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 13,
+  "question": "A line containing five metrical feet is described as",
+  "options": [
+    "Pentameter",
+    "Hexameter",
+    "Trimeter",
+    "Heptameter"
+  ],
+  "answerIndex": 0,
+  "explanation": "The prefix penta- means five.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T04:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a777cae9268c1590c0596ed97bc83f55515dd3b2239af0f8015594489125c95d",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 43,
+  "question": "The “Sea of Faith” in “Dover Beach” represents",
+  "options": [
+    "declining maritime trade",
+    "triumphant orthodoxy",
+    "retreating religious certainty",
+    "a storm only"
+  ],
+  "answerIndex": 2,
+  "explanation": "The metaphor figures the loss of collective religious assurance.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T07:58:18.626Z"
+}

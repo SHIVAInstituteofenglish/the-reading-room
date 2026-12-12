@@ -1,0 +1,17 @@
+{
+  "id": "8c32dff0c2097018f381023b31a8eee4aea8b55df90b5b5fc6fa5590e1a574b9",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 18,
+  "question": "Steps to the Temple (1646) is by:",
+  "options": [
+    "Richard Crashaw",
+    "Henry Vaughan",
+    "John Cleveland",
+    "Abraham Cowley"
+  ],
+  "answerIndex": 0,
+  "explanation": "Crashaw’s Steps to the Temple is associated with ornate devotional and metaphysical verse.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T14:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6b4f7f4b873ee6fe692b3e7f3feff1ca6a27a4ca1b7c85e35f93e257278d0148",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 10,
+  "question": "Which classical critic's Ars Poetica informs Sidney's defence?",
+  "options": [
+    "Horace",
+    "Longinus",
+    "Quintilian",
+    "Plutarch"
+  ],
+  "answerIndex": 0,
+  "explanation": "Horace's union of instruction and delight is central to Renaissance discussions of poetry.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T07:58:18.626Z"
+}

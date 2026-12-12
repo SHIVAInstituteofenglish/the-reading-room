@@ -1,0 +1,17 @@
+{
+  "id": "c90358e27f8d65f7e88b24dca4f9881fd904ccbcbd08bf72a768206a40bf96a0",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 47,
+  "question": "A poem’s speaker should not automatically be equated with",
+  "options": [
+    "the poem’s language",
+    "the implied audience",
+    "the historical poet",
+    "the textual situation"
+  ],
+  "answerIndex": 2,
+  "explanation": "The speaker is a textual construction; biographical identification requires evidence.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T09:58:18.626Z"
+}

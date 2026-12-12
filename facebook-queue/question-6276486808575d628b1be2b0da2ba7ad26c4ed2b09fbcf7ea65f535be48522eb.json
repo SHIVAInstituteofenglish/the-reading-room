@@ -1,0 +1,17 @@
+{
+  "id": "6276486808575d628b1be2b0da2ba7ad26c4ed2b09fbcf7ea65f535be48522eb",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 6,
+  "question": "Earliest major surviving dream vision?",
+  "options": [
+    "The Book of the Duchess",
+    "The Canterbury Tales",
+    "Troilus and Criseyde",
+    "The Nun’s Priest’s Tale"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Book of the Duchess is usually treated as his earliest major surviving poem.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T18:28:18.626Z"
+}

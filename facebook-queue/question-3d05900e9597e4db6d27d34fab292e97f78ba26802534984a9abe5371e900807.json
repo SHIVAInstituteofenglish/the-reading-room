@@ -1,0 +1,17 @@
+{
+  "id": "3d05900e9597e4db6d27d34fab292e97f78ba26802534984a9abe5371e900807",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 14,
+  "question": "‘Thyrsis’ is closely linked intertextually with which earlier Arnold poem?",
+  "options": [
+    "The Scholar-Gipsy",
+    "Dover Beach",
+    "The Forsaken Merman",
+    "Sohrab and Rustum"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘Thyrsis’ revisits the landscape and pastoral figure of ‘The Scholar-Gipsy’, creating a companion elegy for Clough.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T13:28:18.626Z"
+}

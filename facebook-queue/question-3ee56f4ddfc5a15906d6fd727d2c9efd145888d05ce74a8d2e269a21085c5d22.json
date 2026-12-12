@@ -1,0 +1,17 @@
+{
+  "id": "3ee56f4ddfc5a15906d6fd727d2c9efd145888d05ce74a8d2e269a21085c5d22",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 42,
+  "question": "Petrarch’s Canzoniere is best known as",
+  "options": [
+    "A Latin chronicle",
+    "A lyric sequence associated with Laura and the Petrarchan sonnet tradition",
+    "A prose sermon collection",
+    "A Japanese travel diary"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Canzoniere gathers Petrarch’s vernacular lyrics, many addressed to or reflecting on Laura; its sonnet practice shaped European lyric.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T17:28:18.626Z"
+}

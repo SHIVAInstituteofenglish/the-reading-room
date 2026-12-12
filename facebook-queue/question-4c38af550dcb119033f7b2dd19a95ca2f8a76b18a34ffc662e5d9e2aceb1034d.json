@@ -1,0 +1,17 @@
+{
+  "id": "4c38af550dcb119033f7b2dd19a95ca2f8a76b18a34ffc662e5d9e2aceb1034d",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 21,
+  "question": "Which sonnet rejects conventional idealising comparisons of the beloved?",
+  "options": [
+    "Sonnet 130",
+    "Sonnet 18",
+    "Sonnet 55",
+    "Sonnet 146"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sonnet 130 playfully declares that the beloved's beauty need not depend on exaggerated Petrarchan comparisons.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T20:58:18.626Z"
+}

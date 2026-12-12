@@ -1,0 +1,17 @@
+{
+  "id": "8661c7c3387973950c3e0c643cb1852d1fd29ae69c300c0b3f42e3ae19bc271f",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 42,
+  "question": "Which work appeared in 1892?",
+  "options": [
+    "Time Flies: A Reading Diary",
+    "The Face of the Deep",
+    "Seek and Find",
+    "Dante Gabriel Rossetti"
+  ],
+  "answerIndex": 1,
+  "explanation": "The devotional commentary was published in 1892.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T08:58:18.626Z"
+}

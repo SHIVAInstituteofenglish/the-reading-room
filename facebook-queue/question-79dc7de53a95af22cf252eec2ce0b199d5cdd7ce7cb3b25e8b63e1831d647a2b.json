@@ -1,0 +1,17 @@
+{
+  "id": "79dc7de53a95af22cf252eec2ce0b199d5cdd7ce7cb3b25e8b63e1831d647a2b",
+  "file": "ugc-net-english-december-2010-paper-ii.html",
+  "number": 43,
+  "question": "Which Victorian poet disliked his middle name?",
+  "options": [
+    "Arthur Hugh Clough",
+    "Dante Gabriel Rossetti",
+    "Gerard Manley Hopkins",
+    "Algernon Charles Swinburne"
+  ],
+  "answerIndex": 3,
+  "explanation": "The intended answer in standard question-bank keys is Swinburne; this biographical detail is relatively obscure and should be checked against the original source.",
+  "topic": "Victorian poets",
+  "kind": "question",
+  "scheduledAt": "2027-04-05T19:28:18.626Z"
+}

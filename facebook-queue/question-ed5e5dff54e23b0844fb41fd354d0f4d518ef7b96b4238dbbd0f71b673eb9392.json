@@ -1,0 +1,17 @@
+{
+  "id": "ed5e5dff54e23b0844fb41fd354d0f4d518ef7b96b4238dbbd0f71b673eb9392",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 47,
+  "question": "Which work is a prose political-religious controversy associated with Marvell?",
+  "options": [
+    "The Rehearsal Transpros'd",
+    "The Faerie Queene",
+    "The Anatomy of Melancholy",
+    "Religio Medici"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Rehearsal Transpros'd is Marvell's prose satire and polemical intervention in contemporary religious controversy.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T09:28:18.626Z"
+}

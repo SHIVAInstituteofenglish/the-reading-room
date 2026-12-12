@@ -1,0 +1,17 @@
+{
+  "id": "3fcb15c7c7b5e21f3df8e6993370b93d98ac87e25fb3d1e86a7495519cd5cd8e",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 1,
+  "question": "Birth year (approx.)?",
+  "options": [
+    "1320",
+    "1340",
+    "1360",
+    "1380"
+  ],
+  "answerIndex": 1,
+  "explanation": "Chaucer was born around 1340.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T15:58:18.626Z"
+}

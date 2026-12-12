@@ -1,0 +1,17 @@
+{
+  "id": "ac7e513d4235328df215dda9e01253f3a25a398cad7611270806d32c60363f98",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 21,
+  "question": "Aristotle discusses catharsis in relation to",
+  "options": [
+    "Pity and fear",
+    "Envy and pride",
+    "Laughter and contempt",
+    "Wonder and disgust"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Poetics links tragedy with pity and fear and their catharsis, though the precise meaning remains debated.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T04:58:18.626Z"
+}

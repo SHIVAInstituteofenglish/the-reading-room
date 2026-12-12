@@ -1,0 +1,17 @@
+{
+  "id": "238aea51026438512cafaa20295db5de8b2d469dbd7ee78d32494e0ee8cb9a0b",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 17,
+  "question": "Easter Wings is especially notable for",
+  "options": [
+    "Pattern form",
+    "Heroic couplets",
+    "Blank-verse monologue",
+    "Ballad refrain"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its lines are arranged to resemble wings, making visual form part of its devotional meaning.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T00:58:18.626Z"
+}

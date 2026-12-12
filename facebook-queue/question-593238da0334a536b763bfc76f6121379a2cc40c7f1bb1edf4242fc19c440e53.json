@@ -1,0 +1,17 @@
+{
+  "id": "593238da0334a536b763bfc76f6121379a2cc40c7f1bb1edf4242fc19c440e53",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 11,
+  "question": "The rhyme scheme of the In Memoriam stanza is:",
+  "options": [
+    "abab",
+    "abba",
+    "aabb",
+    "ababbcbcc"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its four-line stanza uses enclosed or envelope rhyme, abba, with iambic tetrameter.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T14:28:18.626Z"
+}

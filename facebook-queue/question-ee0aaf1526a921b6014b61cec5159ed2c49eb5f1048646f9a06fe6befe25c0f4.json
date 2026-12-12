@@ -1,0 +1,17 @@
+{
+  "id": "ee0aaf1526a921b6014b61cec5159ed2c49eb5f1048646f9a06fe6befe25c0f4",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 13,
+  "question": "The title The Collar suggests a pun on",
+  "options": [
+    "Clerical dress and a restraint or yoke",
+    "A crown and throne",
+    "Ship's rigging",
+    "A musical instrument"
+  ],
+  "answerIndex": 0,
+  "explanation": "The title suggests both clerical identity and the restraint against which the speaker rebels.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T22:58:18.626Z"
+}

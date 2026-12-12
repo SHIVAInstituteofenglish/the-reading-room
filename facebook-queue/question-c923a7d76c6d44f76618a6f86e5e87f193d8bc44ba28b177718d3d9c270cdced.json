@@ -1,0 +1,17 @@
+{
+  "id": "c923a7d76c6d44f76618a6f86e5e87f193d8bc44ba28b177718d3d9c270cdced",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 33,
+  "question": "Negative Capability is a term coined by:",
+  "options": [
+    "John Keats",
+    "P. B. Shelley",
+    "Lord Byron",
+    "William Blake"
+  ],
+  "answerIndex": 0,
+  "explanation": "Keats coined ‘Negative Capability’ in an 1817 letter, describing the capacity to remain with uncertainty and mystery.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T11:58:18.626Z"
+}

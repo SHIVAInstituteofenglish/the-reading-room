@@ -1,0 +1,17 @@
+{
+  "id": "d96bc23af8d1d76e3ce6cd53b6d61fdacf7211cc5440440058c50e564233f0b8",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 40,
+  "question": "‘My Last Duchess’ is a dramatic monologue by:",
+  "options": [
+    "Matthew Arnold",
+    "Robert Browning",
+    "Alfred Tennyson",
+    "Dante Gabriel Rossetti"
+  ],
+  "answerIndex": 1,
+  "explanation": "Browning’s poem presents the Duke of Ferrara speaking to an envoy, indirectly exposing his possessiveness and control.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T15:28:18.626Z"
+}

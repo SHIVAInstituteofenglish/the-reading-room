@@ -1,0 +1,17 @@
+{
+  "id": "05bd7a3b515f52abe3a42f8a281e8c5a2ecaf79ae240bce22e31d4a37f324b5c",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 40,
+  "question": "Écriture féminine calls for writing that",
+  "options": [
+    "Returns to one universal style",
+    "Excludes the body from writing",
+    "Uses only fixed metrical forms",
+    "Disrupts phallocentric language and expressive constraints"
+  ],
+  "answerIndex": 3,
+  "explanation": "Cixous associates écriture féminine with challenging phallocentric structures and opening language to embodied, plural expression.",
+  "topic": "French feminism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T21:28:18.626Z"
+}

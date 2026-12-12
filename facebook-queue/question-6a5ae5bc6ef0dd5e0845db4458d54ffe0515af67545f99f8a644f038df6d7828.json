@@ -1,0 +1,17 @@
+{
+  "id": "6a5ae5bc6ef0dd5e0845db4458d54ffe0515af67545f99f8a644f038df6d7828",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 36,
+  "question": "Which phrase names the imaginative world fashioned by the poet?",
+  "options": [
+    "The golden world",
+    "The iron age",
+    "The mirror of history",
+    "The commonwealth of letters"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney contrasts the poet's golden world with the brazen world of ordinary reality.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T20:58:18.626Z"
+}

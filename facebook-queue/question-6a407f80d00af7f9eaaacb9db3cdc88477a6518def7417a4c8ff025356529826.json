@@ -1,0 +1,17 @@
+{
+  "id": "6a407f80d00af7f9eaaacb9db3cdc88477a6518def7417a4c8ff025356529826",
+  "file": "communication-ict-digital-learning.html",
+  "number": 3,
+  "question": "In Shannon–Weaver, noise is",
+  "options": [
+    "Only loud sound",
+    "Any interference with transmission",
+    "The receiver",
+    "The message purpose"
+  ],
+  "answerIndex": 1,
+  "explanation": "Noise is any disturbance that affects signal transmission.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-01T20:58:18.626Z"
+}

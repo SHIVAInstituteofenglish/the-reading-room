@@ -1,0 +1,17 @@
+{
+  "id": "43e660b7e8d1f2f482e867e4d716b8af586fffddaafcb8922e39e809bc47501d",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 11,
+  "question": "Which Aristotelian concept informs Sidney's account of poetry?",
+  "options": [
+    "Mimesis or imitation",
+    "Catharsis alone",
+    "Hamartia as a genre",
+    "The three unities"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney adapts the classical idea of imitation, treating poetry as a maker's imaginative representation.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "59be03f641819c29fc9c051f38bb163776738fe431030251a3abfc2e3e195a27",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 24,
+  "question": "Which senior post did Daruwalla hold before retirement from government service?",
+  "options": [
+    "Governor of the Reserve Bank",
+    "Chairman of the Joint Intelligence Committee",
+    "Chief Justice of India",
+    "Director of the Sahitya Akademi"
+  ],
+  "answerIndex": 1,
+  "explanation": "Biographical accounts record that he retired as Chairman of the Joint Intelligence Committee.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T15:28:18.626Z"
+}

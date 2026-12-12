@@ -1,0 +1,17 @@
+{
+  "id": "2267717f457c4ced3b1b198bf69051fbddb7c059161b13d6d07c5bf5a3d3915a",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 30,
+  "question": "PASSAGE 6: The Exile's Ghazal\nEach couplet shuts a separate door;\neach refrain returns me home.\nThe city changes every name;\nthe radif keeps the wound in time.\n\nIn a traditional ghazal, the matla is:",
+  "options": [
+    "The opening couplet establishing the rhyme and refrain pattern",
+    "The final signature couplet",
+    "A prose introduction",
+    "A line without metrical relation"
+  ],
+  "answerIndex": 0,
+  "explanation": "The matla is the opening couplet, typically establishing qafia and radif in both lines. The maqta is often the concluding couplet and may contain the poet's takhallus. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Exile's Ghazal · Terminology",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T07:58:18.626Z"
+}

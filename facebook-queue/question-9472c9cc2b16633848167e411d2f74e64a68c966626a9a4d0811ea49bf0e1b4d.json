@@ -1,0 +1,17 @@
+{
+  "id": "9472c9cc2b16633848167e411d2f74e64a68c966626a9a4d0811ea49bf0e1b4d",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 31,
+  "question": "What is a central ethical tension in Punishment?",
+  "options": [
+    "The conflict between pastoral and urban life",
+    "The rejection of historical memory",
+    "The speaker’s empathy and admitted voyeuristic complicity",
+    "The superiority of classical myth"
+  ],
+  "answerIndex": 2,
+  "explanation": "The speaker recognises both sympathy for the victim and his own passive, voyeuristic participation in communal violence.",
+  "topic": "Bog poems and politics",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T17:28:18.626Z"
+}

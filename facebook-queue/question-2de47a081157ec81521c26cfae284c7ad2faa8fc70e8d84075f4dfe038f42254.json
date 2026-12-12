@@ -1,0 +1,17 @@
+{
+  "id": "2de47a081157ec81521c26cfae284c7ad2faa8fc70e8d84075f4dfe038f42254",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 44,
+  "question": "Which author-work pairing is correct?",
+  "options": [
+    "Basho — The Waste Land",
+    "Aristotle — Dhvanyaloka",
+    "Du Fu — The Faerie Queene",
+    "Kalidasa — Meghaduta"
+  ],
+  "answerIndex": 3,
+  "explanation": "Kalidasa’s Meghaduta is a classical Sanskrit messenger poem; the other pairings misattribute works.",
+  "topic": "Comparative literature",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T16:28:18.626Z"
+}

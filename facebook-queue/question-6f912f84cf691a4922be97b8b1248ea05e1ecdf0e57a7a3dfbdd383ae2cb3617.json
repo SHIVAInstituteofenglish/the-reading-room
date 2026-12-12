@@ -1,0 +1,17 @@
+{
+  "id": "6f912f84cf691a4922be97b8b1248ea05e1ecdf0e57a7a3dfbdd383ae2cb3617",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 49,
+  "question": "Which description best captures the relationship between wit and feeling in Marvell's poetry?",
+  "options": [
+    "Wit consistently suppresses emotion",
+    "Emotion is conveyed through carefully controlled wit, paradox and imagery",
+    "Feeling appears only in political satires",
+    "Wit is absent from the love lyrics"
+  ],
+  "answerIndex": 1,
+  "explanation": "Marvell's intellectual play does not eliminate feeling; it often sharpens emotional tension and complexity.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T10:28:18.626Z"
+}

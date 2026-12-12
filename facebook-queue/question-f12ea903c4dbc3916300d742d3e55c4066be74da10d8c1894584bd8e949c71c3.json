@@ -1,0 +1,17 @@
+{
+  "id": "f12ea903c4dbc3916300d742d3e55c4066be74da10d8c1894584bd8e949c71c3",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 28,
+  "question": "Byron’s The Vision of Judgment is chiefly an example of:",
+  "options": [
+    "Satirical ottava rima",
+    "Old English alliterative verse",
+    "Petrarchan sonnet sequence",
+    "Pastoral eclogue"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem uses ottava rima and irreverent satire to challenge Southey’s royalist apotheosis of George III.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T18:28:18.626Z"
+}

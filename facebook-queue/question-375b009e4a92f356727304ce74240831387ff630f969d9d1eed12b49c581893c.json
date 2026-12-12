@@ -1,0 +1,17 @@
+{
+  "id": "375b009e4a92f356727304ce74240831387ff630f969d9d1eed12b49c581893c",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 27,
+  "question": "A run-on sentence extending across several poetic lines is most directly associated with",
+  "options": [
+    "End-stopping",
+    "A refrain",
+    "Enjambment",
+    "A couplet"
+  ],
+  "answerIndex": 2,
+  "explanation": "Enjambment describes the continuation of syntax across a line ending; a sentence may run over multiple lines.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T02:58:18.626Z"
+}

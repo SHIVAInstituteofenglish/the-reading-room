@@ -1,0 +1,17 @@
+{
+  "id": "32fabd6b2630b81652d4377863ab93b48bef3b3be165a80bd7372ab683127fc8",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 36,
+  "question": "UNSEEN POEM 8: City at Five\nThe shutters rise like tired eyes;\nA kettle starts its small monsoon.\nThe buses comb the waking skies,\nAnd night withdraws without a tune.\n\nShutters rising 'like tired eyes' is:",
+  "options": [
+    "Simile",
+    "Metonymy",
+    "Irony",
+    "Apostrophe"
+  ],
+  "answerIndex": 0,
+  "explanation": "The explicit 'like' comparison makes shutters resemble waking eyes and gives the street a fatigued human quality. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "City at Five · Figure",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T09:28:18.626Z"
+}

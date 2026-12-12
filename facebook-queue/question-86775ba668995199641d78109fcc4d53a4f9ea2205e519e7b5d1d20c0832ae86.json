@@ -1,0 +1,17 @@
+{
+  "id": "86775ba668995199641d78109fcc4d53a4f9ea2205e519e7b5d1d20c0832ae86",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 36,
+  "question": "In Culture and Anarchy, Arnold defines culture as:",
+  "options": [
+    "The pursuit of our total perfection by knowing the best that has been thought and said",
+    "The accumulation of wealth and political power",
+    "The rejection of all classical learning",
+    "The preservation of every inherited custom without criticism"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold associates culture with the pursuit of human perfection through knowledge of the best that has been thought and said in the world.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T00:28:18.626Z"
+}

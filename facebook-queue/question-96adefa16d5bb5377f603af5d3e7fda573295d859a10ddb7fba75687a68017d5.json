@@ -1,0 +1,17 @@
+{
+  "id": "96adefa16d5bb5377f603af5d3e7fda573295d859a10ddb7fba75687a68017d5",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 47,
+  "question": "Herbert's musical imagery explores",
+  "options": [
+    "Praise, harmony and limits of human expression",
+    "Rejection of worship",
+    "Comic relief only",
+    "Court entertainment only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Music and song figure devotion and the difficulty of adequate praise.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T15:58:18.626Z"
+}

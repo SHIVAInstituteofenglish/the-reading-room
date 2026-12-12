@@ -1,0 +1,17 @@
+{
+  "id": "59af7034a032c7eaca456ec75cdff14bee7883999ee73ce0ac14fadea5c2cfda",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 48,
+  "question": "Yeats died at:",
+  "options": [
+    "Dublin",
+    "London",
+    "Sligo",
+    "Roquebrune-Cap-Martin, France"
+  ],
+  "answerIndex": 3,
+  "explanation": "Yeats died in France on 28 January 1939; his remains were later reinterred at Drumcliff.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T06:28:18.626Z"
+}

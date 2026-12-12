@@ -1,0 +1,17 @@
+{
+  "id": "45f6b9f88b77b14dd9580cc5f9fde487ccf9778c5f25b64ea11e87a1bcf392b7",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 25,
+  "question": "A poem whose spatial arrangement contributes directly to meaning foregrounds",
+  "options": [
+    "Concrete or visual poetry",
+    "A conventional heroic couplet",
+    "A fixed ballad stanza",
+    "A purely oral refrain"
+  ],
+  "answerIndex": 0,
+  "explanation": "Concrete poetry makes visual or spatial form an active part of the poem's meaning.",
+  "topic": "Sound & pattern",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T01:58:18.626Z"
+}

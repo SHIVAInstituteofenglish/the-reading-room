@@ -1,0 +1,17 @@
+{
+  "id": "f0b59e290802cf9e79710f69f6ac274910ed644a81e9b68894dc9e503831e9a7",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 15,
+  "question": "The quotation “The sunny pleasure-dome with caves of ice” is from which poem?",
+  "options": [
+    "Christabel",
+    "Frost at Midnight",
+    "Kubla Khan",
+    "Dejection"
+  ],
+  "answerIndex": 2,
+  "explanation": "Kubla Khan presents a visionary landscape of contrasts.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T10:28:18.626Z"
+}

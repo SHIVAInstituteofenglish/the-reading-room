@@ -1,0 +1,17 @@
+{
+  "id": "ec56439f9692b8c6f1e8c3ae7b845203a5393e0755a7193e1d8ba851a89ba2de",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 45,
+  "question": "Pope belonged to the literary circle known as the:",
+  "options": [
+    "Lake Poets",
+    "Scriblerus Club",
+    "Pre-Raphaelite Brotherhood",
+    "Bloomsbury Group"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Scriblerus Club included Pope, Jonathan Swift, John Gay and John Arbuthnot, among others, and satirised pedantry and literary hackwork.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T06:28:18.626Z"
+}

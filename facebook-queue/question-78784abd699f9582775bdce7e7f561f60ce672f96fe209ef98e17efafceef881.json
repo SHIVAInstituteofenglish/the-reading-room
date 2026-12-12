@@ -1,0 +1,17 @@
+{
+  "id": "78784abd699f9582775bdce7e7f561f60ce672f96fe209ef98e17efafceef881",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 3,
+  "question": "New Criticism privileges close reading. Reason: it treats authorial intention as the sole determinant of meaning.",
+  "options": [
+    "Both true; Reason explains Assertion",
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 2,
+  "explanation": "Close reading is central, but authorial intention is not the sole authority; the Reason is false.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T17:58:18.626Z"
+}

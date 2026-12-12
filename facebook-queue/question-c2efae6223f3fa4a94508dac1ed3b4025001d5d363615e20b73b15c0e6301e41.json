@@ -1,0 +1,17 @@
+{
+  "id": "c2efae6223f3fa4a94508dac1ed3b4025001d5d363615e20b73b15c0e6301e41",
+  "file": "advanced-reader-response-literary-theory-50-question-challenge.html",
+  "number": 25,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: meaning emerges through a transaction between reader and text?",
+  "options": [
+    "langue and parole",
+    "binary oppositions",
+    "transactional theory",
+    "signifier and signified"
+  ],
+  "answerIndex": 2,
+  "explanation": "Use transactional theory, associated with Louise Rosenblatt. Reading is neither solely in the text nor solely in the reader.",
+  "topic": "transactional theory",
+  "kind": "question",
+  "scheduledAt": "2026-12-19T12:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5053d05e6f8496939425644b54f7d4171c53ca5d543803a61adc8b6aa9d1ad35",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 17,
+  "question": "Aristotle defines tragedy as an imitation of",
+  "options": [
+    "An action that is serious, complete and of a certain magnitude",
+    "A hero’s entire biography",
+    "Unrelated episodes",
+    "The poet’s private feelings"
+  ],
+  "answerIndex": 0,
+  "explanation": "Aristotle centres tragedy on the mimesis of a serious, complete action of appropriate magnitude.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T02:58:18.626Z"
+}

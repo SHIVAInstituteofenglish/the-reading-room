@@ -1,0 +1,17 @@
+{
+  "id": "c3800aa59923664c8271778f47bf7ff08ab48711f126ab4e27f7a64c8dadaf85",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 11,
+  "question": "Negative Capability should not be confused with:",
+  "options": [
+    "Intellectual receptivity",
+    "Tolerance of ambiguity",
+    "Simple ignorance or inability to think",
+    "Imaginative openness"
+  ],
+  "answerIndex": 2,
+  "explanation": "It is not ignorance; it is a disciplined willingness to inhabit uncertainty rather than close it too quickly.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T05:58:18.626Z"
+}

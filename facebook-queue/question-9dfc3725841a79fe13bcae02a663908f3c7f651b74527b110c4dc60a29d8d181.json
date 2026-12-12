@@ -1,0 +1,17 @@
+{
+  "id": "9dfc3725841a79fe13bcae02a663908f3c7f651b74527b110c4dc60a29d8d181",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 10,
+  "question": "Which statement correctly identifies structure of jejuri?",
+  "options": [
+    "A single monologue",
+    "A sequence of thirty-one poems",
+    "Twelve-canto epic",
+    "One hundred haiku"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct answer is A sequence of thirty-one poems. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T15:58:18.626Z"
+}

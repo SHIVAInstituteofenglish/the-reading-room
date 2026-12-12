@@ -1,0 +1,17 @@
+{
+  "id": "ec6bad0cf4d2f000dccefd7ca9dc14ffdd37010b089b15db69961a52dae0b7fd",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 39,
+  "question": "Which poem opens with the speaker recalling a dream of Trafalgar Square while in the Valley of Jezreel?",
+  "options": [
+    "A Letter",
+    "Sinbad",
+    "Tribals",
+    "Absences"
+  ],
+  "answerIndex": 2,
+  "explanation": "A Letter begins with the speaker's memory of dreaming of Trafalgar Square while in the Valley of Jezreel.",
+  "topic": "Poem study",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T08:58:18.626Z"
+}

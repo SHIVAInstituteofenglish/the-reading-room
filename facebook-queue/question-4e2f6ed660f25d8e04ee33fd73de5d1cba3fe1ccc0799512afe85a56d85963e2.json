@@ -1,0 +1,17 @@
+{
+  "id": "4e2f6ed660f25d8e04ee33fd73de5d1cba3fe1ccc0799512afe85a56d85963e2",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 35,
+  "question": "[Comparative close reading: Departure Grammar and A Green Argument]\n\n[Departure Grammar]\nWe carried the old names through the station,\nfolded them beneath the tickets—\nstill the loudspeaker called another city\nas if departure were a simple verb.\nWhich statement best identifies the central interpretive claim of this poem?\n\n[A Green Argument]\nA seed waits beneath the pavement;\nThe city calls the surface finished.\nRain writes a small green argument,\nAnd roots revise the street.\nWhich statement best identifies the central interpretive claim of this poem?\n\nWhich comparative claim most accurately distinguishes the two poems?",
+  "options": [
+    "The courtyard poem locates suppressed memory within domestic space, while the river poem exposes how official maps fail to settle territorial belonging.",
+    "The river poem contests the authority of cartographic borders, while the language poem treats linguistic inheritance as an unstable process of borrowing and adaptation.",
+    "The station poem foregrounds human mobility and bureaucratic language, while the seed poem challenges the city's claim to control space through nonhuman agency.",
+    "The language poem explores identity through linguistic contact, whereas the cup poem makes intimate memory visible through a damaged domestic object."
+  ],
+  "answerIndex": 2,
+  "explanation": "The strongest comparison is: The station poem foregrounds human mobility and bureaucratic language, while the seed poem challenges the city's claim to control space through nonhuman agency. This reading identifies a genuine point of contact between the poems while preserving their different emphases. The distractors describe other pairings in the assessment and therefore do not accurately account for the two passages named here. Effective comparative criticism does not simply list a shared theme: it explains how each poem's imagery, voice and structure shape that theme differently.",
+  "topic": "Comparative close reading · paired poems",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T09:28:18.626Z"
+}

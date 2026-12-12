@@ -1,0 +1,17 @@
+{
+  "id": "0f726391cd7cecebfb75e9865a0ae8bfc2adc1d761fc0c095c3c6d043c3ef4f0",
+  "file": "research-aptitude.html",
+  "number": 10,
+  "question": "Induction moves from",
+  "options": [
+    "Observations to broader patterns",
+    "Theory to predictions",
+    "Conclusion to sample",
+    "Hypothesis to instrument"
+  ],
+  "answerIndex": 0,
+  "explanation": "Induction develops patterns from observations.",
+  "topic": "Approaches",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T17:28:18.626Z"
+}

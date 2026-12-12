@@ -1,0 +1,17 @@
+{
+  "id": "c94a914be9a24e4c9fdf87b9e202968a8093e682b7ada40e2aaa91fc74d98c7e",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 1,
+  "question": "Keki Nasserwanji Daruwalla was born in which city in 1937?",
+  "options": [
+    "Lahore",
+    "Delhi",
+    "Junagadh",
+    "Ludhiana"
+  ],
+  "answerIndex": 0,
+  "explanation": "Daruwalla was born in Lahore in 1937, before Partition.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T03:58:18.626Z"
+}

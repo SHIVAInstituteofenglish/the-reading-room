@@ -1,0 +1,17 @@
+{
+  "id": "9ed224ee89e6537d66cc5f3ffdd81d6f4bb4055e9bbbb85659c759f56856ee85",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 46,
+  "question": "A reliable instrument is necessarily valid",
+  "options": [
+    "true",
+    "false",
+    "true only in surveys",
+    "true only with large samples"
+  ],
+  "answerIndex": 1,
+  "explanation": "Reliability does not guarantee that an instrument measures the intended construct.",
+  "topic": "Research",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T15:28:18.626Z"
+}

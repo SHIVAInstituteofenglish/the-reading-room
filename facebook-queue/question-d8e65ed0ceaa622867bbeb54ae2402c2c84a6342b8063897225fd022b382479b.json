@@ -1,0 +1,17 @@
+{
+  "id": "d8e65ed0ceaa622867bbeb54ae2402c2c84a6342b8063897225fd022b382479b",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 33,
+  "question": "The Defence of Poesy is written mainly in which form?",
+  "options": [
+    "Prose critical treatise",
+    "Heroic couplets",
+    "Blank verse epic",
+    "Spenserian stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Defence is a prose work combining classical learning, literary theory and rhetorical argument.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T19:28:18.626Z"
+}

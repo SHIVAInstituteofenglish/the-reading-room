@@ -1,0 +1,17 @@
+{
+  "id": "dc6487a5f4f5d89398ac97471d1bc2cbec170a017e95ff4c702e36a7ce7ced4b",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 47,
+  "question": "The poem's literary importance lies partly in its:",
+  "options": [
+    "Union of vernacular religious inquiry, social critique and alliterative form",
+    "Invention of the English sonnet",
+    "Establishment of blank verse",
+    "Creation of the English novel"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is a major Middle English achievement joining allegory, theology, satire and alliterative verse.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T08:58:18.626Z"
+}

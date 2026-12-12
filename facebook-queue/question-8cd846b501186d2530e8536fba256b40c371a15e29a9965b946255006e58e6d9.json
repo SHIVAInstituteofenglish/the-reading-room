@@ -1,0 +1,17 @@
+{
+  "id": "8cd846b501186d2530e8536fba256b40c371a15e29a9965b946255006e58e6d9",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 42,
+  "question": "A passage shifts abruptly from “you” to “they”. What may the pronouns reveal?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 1,
+  "explanation": "The shift redraws the relation between addressee, speaker and observed group.",
+  "topic": "Perspective",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T18:28:18.626Z"
+}

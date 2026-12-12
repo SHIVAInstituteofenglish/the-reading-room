@@ -1,0 +1,17 @@
+{
+  "id": "29823a20602825291e4b086ead906c5fd306d4054ae26d74746f53303d1ce2aa",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 37,
+  "question": "Arnold’s phrase ‘sweetness and light’ is used to characterise:",
+  "options": [
+    "The qualities of beauty and intelligence associated with culture",
+    "The two stages of a tragic plot",
+    "The principles of scientific method",
+    "The structure of a pastoral elegy"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘Sweetness and light’ names the harmonious qualities of beauty and intelligence that Arnold associates with the ideal of culture.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T00:58:18.626Z"
+}

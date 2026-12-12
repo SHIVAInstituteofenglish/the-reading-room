@@ -1,0 +1,17 @@
+{
+  "id": "8e03d51cdae286869c95fbdd0483f5c2580837ed7b23dff6e33e7fc859b012e5",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 32,
+  "question": "Which poem directly addresses the students of the institution where Derozio taught?",
+  "options": [
+    "The Golden Vase",
+    "The Exile",
+    "The Moonlight",
+    "To the Pupils of the Hindu College"
+  ],
+  "answerIndex": 3,
+  "explanation": "To the Pupils of the Hindu College reflects Derozio’s role as a teacher and his hopes for the intellectual and moral development of his students.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T10:28:18.626Z"
+}

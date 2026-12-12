@@ -1,0 +1,17 @@
+{
+  "id": "f052c588569f11e196a4e236fc844f684c53dc90eb41a702a99145da7d565457",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 19,
+  "question": "The Beadsman in The Eve of St Agnes contributes chiefly to the poem’s:",
+  "options": [
+    "Frame of age, austerity and religious observance",
+    "Comic subplot about a jester",
+    "Political debate on France",
+    "Narrative of the Titanomachy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The aged Beadsman establishes a wintry devotional contrast with the sensual world of the lovers.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T09:58:18.626Z"
+}

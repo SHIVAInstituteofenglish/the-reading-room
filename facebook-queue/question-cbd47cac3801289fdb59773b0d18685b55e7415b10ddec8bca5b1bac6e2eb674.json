@@ -1,0 +1,17 @@
+{
+  "id": "cbd47cac3801289fdb59773b0d18685b55e7415b10ddec8bca5b1bac6e2eb674",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 16,
+  "question": "An oxymoron combines",
+  "options": [
+    "Two synonymous words",
+    "A question with no answer",
+    "A part and a whole",
+    "Apparently contradictory terms"
+  ],
+  "answerIndex": 3,
+  "explanation": "An oxymoron juxtaposes contradictory terms, such as 'deafening silence'.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T22:28:18.626Z"
+}

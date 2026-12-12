@@ -1,0 +1,17 @@
+{
+  "id": "f9bf82d35219b6b0af163afec48520b2e6fd8be257b1d4542eb9068556211190",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 38,
+  "question": "Chaucer’s use of the frame narrative in The Canterbury Tales enables",
+  "options": [
+    "a single uninterrupted lyric voice",
+    "a purely allegorical debate",
+    "multiple socially differentiated voices and tales",
+    "a sequence of dramatic soliloquies"
+  ],
+  "answerIndex": 2,
+  "explanation": "The pilgrimage frame accommodates varied tellers, genres and social perspectives.",
+  "topic": "Medieval",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T10:28:18.626Z"
+}

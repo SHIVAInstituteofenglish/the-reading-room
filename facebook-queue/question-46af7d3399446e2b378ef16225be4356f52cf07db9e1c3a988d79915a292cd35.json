@@ -1,0 +1,17 @@
+{
+  "id": "46af7d3399446e2b378ef16225be4356f52cf07db9e1c3a988d79915a292cd35",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 50,
+  "question": "Which statement best distinguishes composition date from publication date?",
+  "options": [
+    "They are always identical",
+    "A work may be composed earlier and published later, including posthumously",
+    "Publication dates are irrelevant to literary history",
+    "Only oral poems have composition dates"
+  ],
+  "answerIndex": 1,
+  "explanation": "Composition, manuscript circulation, first publication and revised editions may be separated by years or decades.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T20:28:18.626Z"
+}

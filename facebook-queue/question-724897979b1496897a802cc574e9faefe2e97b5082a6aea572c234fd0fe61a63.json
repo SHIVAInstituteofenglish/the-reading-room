@@ -1,0 +1,17 @@
+{
+  "id": "724897979b1496897a802cc574e9faefe2e97b5082a6aea572c234fd0fe61a63",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 8,
+  "question": "A common traditional ballad stanza is",
+  "options": [
+    "a fourteen-line pentameter structure",
+    "six six-line stanzas with rotating end-words",
+    "three quatrains and a couplet",
+    "a quatrain alternating four-stress and three-stress lines, often ABCB"
+  ],
+  "answerIndex": 3,
+  "explanation": "The common ballad stanza alternates longer and shorter lines, often with ABCB rhyme.",
+  "topic": "B",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T09:58:18.626Z"
+}

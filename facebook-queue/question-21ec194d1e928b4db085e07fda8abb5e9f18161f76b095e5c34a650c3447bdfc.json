@@ -1,0 +1,17 @@
+{
+  "id": "21ec194d1e928b4db085e07fda8abb5e9f18161f76b095e5c34a650c3447bdfc",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 11,
+  "question": "The historical source for ‘The Scholar-Gipsy’ is associated with:",
+  "options": [
+    "Joseph Glanvill’s The Vanity of Dogmatizing",
+    "John Bunyan’s The Pilgrim’s Progress",
+    "Thomas More’s Utopia",
+    "Francis Bacon’s New Atlantis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold adapts the story found in Joseph Glanvill’s The Vanity of Dogmatizing (1661), concerning an Oxford scholar who learns the gypsies’ secrets.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T11:58:18.626Z"
+}

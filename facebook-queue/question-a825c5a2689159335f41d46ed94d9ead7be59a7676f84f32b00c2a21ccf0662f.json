@@ -1,0 +1,17 @@
+{
+  "id": "a825c5a2689159335f41d46ed94d9ead7be59a7676f84f32b00c2a21ccf0662f",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 37,
+  "question": "Blake's poem The French Revolution was published in:",
+  "options": [
+    "1783",
+    "1791",
+    "1794",
+    "1804"
+  ],
+  "answerIndex": 1,
+  "explanation": "The French Revolution was written in the context of revolutionary politics and published in 1791, though only its first part appeared.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T02:58:18.626Z"
+}

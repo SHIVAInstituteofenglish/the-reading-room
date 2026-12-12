@@ -1,0 +1,17 @@
+{
+  "id": "ce1139214e89b83a1f17730d270faf8ff49c1baf843e4464171c905247b3a168",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 30,
+  "question": "A refrain is",
+  "options": [
+    "A line without metre",
+    "A recurring line or phrase, often at stanza endings",
+    "A word imitating a sound",
+    "A statement that contradicts itself"
+  ],
+  "answerIndex": 1,
+  "explanation": "A refrain is a repeated line or phrase that recurs at intervals in a poem or song.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T05:28:18.626Z"
+}

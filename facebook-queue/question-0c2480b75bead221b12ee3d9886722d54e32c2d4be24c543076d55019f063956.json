@@ -1,0 +1,17 @@
+{
+  "id": "0c2480b75bead221b12ee3d9886722d54e32c2d4be24c543076d55019f063956",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 47,
+  "question": "Which statement about Shelley and Byron is accurate?",
+  "options": [
+    "They met in Switzerland in 1816 and later moved in overlapping Italian literary circles",
+    "They never met in person",
+    "Shelley was Byron’s tutor at Cambridge",
+    "Byron edited all of Shelley’s poems"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley and Byron met during the Geneva summer of 1816 and maintained a complex literary friendship.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T07:58:18.626Z"
+}

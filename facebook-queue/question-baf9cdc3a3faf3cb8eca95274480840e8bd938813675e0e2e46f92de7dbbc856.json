@@ -1,0 +1,17 @@
+{
+  "id": "baf9cdc3a3faf3cb8eca95274480840e8bd938813675e0e2e46f92de7dbbc856",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 50,
+  "question": "Which statement best captures Arnold’s place in Victorian literature?",
+  "options": [
+    "He combined poetry with influential criticism of education, culture, religion and modern uncertainty",
+    "He wrote only comic drama and avoided social questions",
+    "He rejected classical literature and all European traditions",
+    "He is chiefly known for founding the Pre-Raphaelite Brotherhood"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold’s importance rests on his poetry and his wide-ranging criticism of culture, education, religion and the intellectual conditions of Victorian society.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T07:28:18.626Z"
+}

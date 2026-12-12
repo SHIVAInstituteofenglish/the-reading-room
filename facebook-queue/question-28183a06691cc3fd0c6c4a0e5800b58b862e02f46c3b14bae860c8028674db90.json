@@ -1,0 +1,17 @@
+{
+  "id": "28183a06691cc3fd0c6c4a0e5800b58b862e02f46c3b14bae860c8028674db90",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 43,
+  "question": "Which collection appeared in 2000?",
+  "options": [
+    "Relationship",
+    "Close the Sky, Ten by Ten",
+    "Bare Face",
+    "A Rain of Rites"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bare Face was published in 2000 and belongs to his later English-language collections.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T18:58:18.626Z"
+}

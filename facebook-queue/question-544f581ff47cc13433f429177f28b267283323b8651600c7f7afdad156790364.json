@@ -1,0 +1,17 @@
+{
+  "id": "544f581ff47cc13433f429177f28b267283323b8651600c7f7afdad156790364",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 32,
+  "question": "“Know then thyself, presume not God to scan” appears in:",
+  "options": [
+    "The Rape of the Lock",
+    "An Essay on Man",
+    "The Dunciad",
+    "An Essay on Criticism"
+  ],
+  "answerIndex": 1,
+  "explanation": "The line opens the second epistle of An Essay on Man and urges humility about human knowledge and self-understanding.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T23:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6372e570db36e500ff26de43a9313817eb49198f9ac2a8409a0ebdae6d411149",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 49,
+  "question": "Which term best describes the recurring concern with the relationship between place and identity in Heaney’s poetry?",
+  "options": [
+    "Topographical imagination",
+    "The sublime",
+    "Objective correlative",
+    "Negative capability"
+  ],
+  "answerIndex": 0,
+  "explanation": "Heaney’s poetry repeatedly makes landscape and place active repositories of cultural memory, belonging and contested identity.",
+  "topic": "Critical interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T02:28:18.626Z"
+}

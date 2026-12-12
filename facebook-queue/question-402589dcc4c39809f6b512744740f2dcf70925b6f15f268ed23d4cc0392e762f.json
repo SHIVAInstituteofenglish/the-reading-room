@@ -1,0 +1,17 @@
+{
+  "id": "402589dcc4c39809f6b512744740f2dcf70925b6f15f268ed23d4cc0392e762f",
+  "file": "research-aptitude.html",
+  "number": 30,
+  "question": "A larger sample automatically removes",
+  "options": [
+    "All bias",
+    "Non-response bias",
+    "Measurement error",
+    "None of these"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sample size alone cannot eliminate bias or measurement error.",
+  "topic": "Sampling",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T03:28:18.626Z"
+}

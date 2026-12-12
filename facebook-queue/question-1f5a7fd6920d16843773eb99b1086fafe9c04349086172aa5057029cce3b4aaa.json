@@ -1,0 +1,17 @@
+{
+  "id": "1f5a7fd6920d16843773eb99b1086fafe9c04349086172aa5057029cce3b4aaa",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 21,
+  "question": "Who introduced ostranenie, commonly translated as defamiliarisation?",
+  "options": [
+    "Viktor Shklovsky",
+    "Roman Jakobson",
+    "Mikhail Bakhtin",
+    "Boris Eichenbaum"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shklovsky’s ostranenie slows perception and renews attention by making familiar objects strange.",
+  "topic": "Russian Formalism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T11:58:18.626Z"
+}

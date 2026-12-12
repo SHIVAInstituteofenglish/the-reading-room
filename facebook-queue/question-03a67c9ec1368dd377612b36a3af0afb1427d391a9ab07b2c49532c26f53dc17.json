@@ -1,0 +1,17 @@
+{
+  "id": "03a67c9ec1368dd377612b36a3af0afb1427d391a9ab07b2c49532c26f53dc17",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 58,
+  "question": "Equal known chance of selection describes",
+  "options": [
+    "Convenience sampling",
+    "Simple random sampling",
+    "Purposive sampling",
+    "Snowball sampling"
+  ],
+  "answerIndex": 1,
+  "explanation": "Simple random sampling gives each population member equal selection probability.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1a5eabec2ffc5ec6743b87360826ed074913e1b83fd27b721a4399244e829ca2",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 29,
+  "question": "Historical context of ‘The Gift of India’?",
+  "options": [
+    "Indian soldiers’ service and deaths in the First World War",
+    "The Revolt of 1857",
+    "The Salt March",
+    "Partition of Bengal"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem commemorates Indian soldiers who fought and died in the First World War.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T15:28:18.626Z"
+}

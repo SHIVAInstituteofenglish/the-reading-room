@@ -1,0 +1,17 @@
+{
+  "id": "0da4b75f553504db61465b34a2a9b2c3b5b2fad0c679b0e64c1c8254ea2be1c3",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 19,
+  "question": "Which major fellowship did Ali receive?",
+  "options": [
+    "MacArthur Fellowship",
+    "Commonwealth Writers' Prize",
+    "Guggenheim Fellowship",
+    "Rhodes Scholarship"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ali received a Guggenheim Foundation fellowship, among other fellowships.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T16:28:18.626Z"
+}

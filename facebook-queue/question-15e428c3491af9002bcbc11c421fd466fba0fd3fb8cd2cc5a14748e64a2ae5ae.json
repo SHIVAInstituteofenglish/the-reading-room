@@ -1,0 +1,17 @@
+{
+  "id": "15e428c3491af9002bcbc11c421fd466fba0fd3fb8cd2cc5a14748e64a2ae5ae",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 11,
+  "question": "THEORY PASSAGE 3: The Surveyor's Song\nHe drew a border through the field\nand named the line a natural seam.\nThe old road kept its older word;\nthe map grew certain as a dream.\n\nThe surveyor's border being called a 'natural seam' illustrates:",
+  "options": [
+    "The neutrality of all cartography",
+    "The naturalisation of a historically imposed boundary",
+    "The disappearance of local memory",
+    "A purely geological observation"
+  ],
+  "answerIndex": 1,
+  "explanation": "The line is drawn by a surveyor but described as natural. This converts a political act into an apparently inevitable feature of the landscape, a familiar operation of colonial discourse. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Surveyor's Song · Postcolonial criticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T07:58:18.626Z"
+}

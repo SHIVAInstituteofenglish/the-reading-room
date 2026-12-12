@@ -1,0 +1,17 @@
+{
+  "id": "bfd30f8a16d0dfa1f23585942dc5f5307133b49b3433b4f269a21b501786e8e1",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 31,
+  "question": "Aubade is primarily concerned with?",
+  "options": [
+    "The joy of marriage",
+    "The excitement of travel",
+    "The fear of death",
+    "The recovery of religious faith"
+  ],
+  "answerIndex": 2,
+  "explanation": "Aubade confronts mortality and the speaker’s terror of non-existence in the early morning.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T00:58:18.626Z"
+}

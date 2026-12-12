@@ -1,0 +1,17 @@
+{
+  "id": "a5b4c6f82467bb7cef747a9c9d88ad03a1040ccf76402262ee769b152b4bc630",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 29,
+  "question": "Who argued that poetry should be judged by “the touchstone method”?",
+  "options": [
+    "T. S. Eliot",
+    "F. R. Leavis",
+    "Matthew Arnold",
+    "Cleanth Brooks"
+  ],
+  "answerIndex": 2,
+  "explanation": "Arnold’s touchstone method compares passages with exemplary lines to test poetic quality, though the method has been criticised for selectivity.",
+  "topic": "Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T16:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2396fa92121ff603f37b49930bbdfe9d80507698788f817584e57413725dc12d",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 42,
+  "question": "Where did Wordsworth and Dorothy settle in December 1799?",
+  "options": [
+    "Rydal Mount",
+    "Dove Cottage, Grasmere",
+    "Alfoxden House",
+    "Hawkshead Grammar School"
+  ],
+  "answerIndex": 1,
+  "explanation": "They moved into Dove Cottage at Town End, Grasmere, in December 1799, a central home in Wordsworth's mature poetic life.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T08:28:18.626Z"
+}

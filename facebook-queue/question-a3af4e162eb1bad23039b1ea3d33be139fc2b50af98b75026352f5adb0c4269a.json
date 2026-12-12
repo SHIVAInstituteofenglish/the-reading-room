@@ -1,0 +1,17 @@
+{
+  "id": "a3af4e162eb1bad23039b1ea3d33be139fc2b50af98b75026352f5adb0c4269a",
+  "file": "ugc-net-english-december-2010-paper-ii.html",
+  "number": 8,
+  "question": "Which Philip Larkin poem records impressions while travelling to London by train?",
+  "options": [
+    "Aubade",
+    "Church Going",
+    "The Whitsun Weddings",
+    "An Arundel Tomb"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Whitsun Weddings follows a train journey from Hull towards London and observes newly married couples.",
+  "topic": "Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-04-05T01:58:18.626Z"
+}

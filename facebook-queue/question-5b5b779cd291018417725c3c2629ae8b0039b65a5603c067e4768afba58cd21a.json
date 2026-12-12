@@ -1,0 +1,17 @@
+{
+  "id": "5b5b779cd291018417725c3c2629ae8b0039b65a5603c067e4768afba58cd21a",
+  "file": "chronology-matching-practice.html",
+  "number": 7,
+  "question": "Arrange these Victorian novels by publication, earliest to latest:",
+  "options": [
+    "Hard Times → The Mill on the Floss → Tess of the d'Urbervilles → Jude the Obscure",
+    "The Mill on the Floss → Hard Times → Jude the Obscure → Tess of the d'Urbervilles",
+    "Tess of the d'Urbervilles → Hard Times → The Mill on the Floss → Jude the Obscure",
+    "Hard Times → Tess of the d'Urbervilles → The Mill on the Floss → Jude the Obscure"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hard Times (1854), The Mill on the Floss (1860), Tess of the d'Urbervilles (1891), and Jude the Obscure (1895).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T13:58:18.626Z"
+}

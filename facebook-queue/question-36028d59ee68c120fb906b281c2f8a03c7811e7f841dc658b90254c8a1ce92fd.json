@@ -1,0 +1,17 @@
+{
+  "id": "36028d59ee68c120fb906b281c2f8a03c7811e7f841dc658b90254c8a1ce92fd",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 42,
+  "question": "Colin Clouts Come Home Againe was published in:",
+  "options": [
+    "1595",
+    "1579",
+    "1589",
+    "1611"
+  ],
+  "answerIndex": 0,
+  "explanation": "The pastoral poem was published in 1595.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T10:28:18.626Z"
+}

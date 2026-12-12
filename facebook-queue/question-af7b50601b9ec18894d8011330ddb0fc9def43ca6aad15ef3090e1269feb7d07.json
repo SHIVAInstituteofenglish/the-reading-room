@@ -1,0 +1,17 @@
+{
+  "id": "af7b50601b9ec18894d8011330ddb0fc9def43ca6aad15ef3090e1269feb7d07",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 25,
+  "question": "Who developed the linguistic model in which the sign unites signifier and signified?",
+  "options": [
+    "Ferdinand de Saussure",
+    "Roman Jakobson",
+    "Noam Chomsky",
+    "Charles Sanders Peirce"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saussure’s sign unites a sound-image (signifier) and a concept (signified), whose relation is conventional.",
+  "topic": "Structuralism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T13:58:18.626Z"
+}

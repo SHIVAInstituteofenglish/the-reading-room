@@ -1,0 +1,17 @@
+{
+  "id": "f9a3e44cb2e637f274020d0f2f40e5f51d7f0e75f35e4726d36d895138bdd28b",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 22,
+  "question": "“Do I dare?” in Prufrock conveys",
+  "options": [
+    "certainty",
+    "hesitation and self-conscious paralysis",
+    "revolutionary confidence",
+    "fear of sea travel"
+  ],
+  "answerIndex": 1,
+  "explanation": "The question dramatises indecision and anxious self-monitoring.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T21:28:18.626Z"
+}

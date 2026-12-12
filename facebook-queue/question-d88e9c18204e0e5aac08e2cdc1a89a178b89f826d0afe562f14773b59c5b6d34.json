@@ -1,0 +1,17 @@
+{
+  "id": "d88e9c18204e0e5aac08e2cdc1a89a178b89f826d0afe562f14773b59c5b6d34",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 45,
+  "question": "Who developed the concept of the “implied reader” in reception theory?",
+  "options": [
+    "Hans Robert Jauss",
+    "Stanley Fish",
+    "Umberto Eco",
+    "Wolfgang Iser"
+  ],
+  "answerIndex": 3,
+  "explanation": "Iser’s The Implied Reader and The Act of Reading examine textual structures that guide reader participation.",
+  "topic": "Reception theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T00:28:18.626Z"
+}

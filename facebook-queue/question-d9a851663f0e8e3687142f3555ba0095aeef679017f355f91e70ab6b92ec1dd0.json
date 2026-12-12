@@ -1,0 +1,17 @@
+{
+  "id": "d9a851663f0e8e3687142f3555ba0095aeef679017f355f91e70ab6b92ec1dd0",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 24,
+  "question": "Sufi poetry frequently uses human love to articulate",
+  "options": [
+    "Only secular courtship",
+    "A rejection of metaphor",
+    "Royal legal procedure",
+    "The soul’s longing for and union with the divine"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sufi lyric often transforms the language of lover and beloved into an expression of spiritual longing, though meanings vary across poets and contexts.",
+  "topic": "Sufi poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1c107a9d4537f8e145450df3ba7fd694b231fba0f943cd104d57d9f8761144e3",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 10,
+  "question": "Which critic encouraged her to develop a distinctively Indian poetic voice?",
+  "options": [
+    "T. S. Eliot",
+    "Edmund Gosse",
+    "F. R. Leavis",
+    "Matthew Arnold"
+  ],
+  "answerIndex": 1,
+  "explanation": "Edmund Gosse urged her to draw on Indian landscapes, people and cultural life.",
+  "topic": "Influences",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T05:58:18.626Z"
+}

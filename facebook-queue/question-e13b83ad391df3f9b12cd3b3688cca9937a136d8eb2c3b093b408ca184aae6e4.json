@@ -1,0 +1,17 @@
+{
+  "id": "e13b83ad391df3f9b12cd3b3688cca9937a136d8eb2c3b093b408ca184aae6e4",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 45,
+  "question": "A heroic couplet consists of?",
+  "options": [
+    "Two rhyming iambic pentameter lines",
+    "Four unrhymed tetrameters",
+    "A fourteen-line sonnet",
+    "Eight ottava rima lines"
+  ],
+  "answerIndex": 0,
+  "explanation": "A heroic couplet is a pair of rhyming iambic pentameter lines.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T21:58:18.626Z"
+}

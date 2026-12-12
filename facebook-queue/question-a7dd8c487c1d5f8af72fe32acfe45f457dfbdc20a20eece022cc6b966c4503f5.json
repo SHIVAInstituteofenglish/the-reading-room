@@ -1,0 +1,17 @@
+{
+  "id": "a7dd8c487c1d5f8af72fe32acfe45f457dfbdc20a20eece022cc6b966c4503f5",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 25,
+  "question": "‘Is There an Indian Way of Thinking?’ appeared in:",
+  "options": [
+    "1990",
+    "1966",
+    "1973",
+    "1986"
+  ],
+  "answerIndex": 0,
+  "explanation": "The essay appeared in 1990 and influenced debates about Indian cultural reasoning.",
+  "topic": "Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f1f9c37feb511fb11b1541dde2ea2fd958387196f0d25347fa817324bb212c08",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 19,
+  "question": "Which collection gathered poems written between 1957 and 1987?",
+  "options": [
+    "Collected Poems, 1957–1987",
+    "Collected Poems, 1954–2004",
+    "Poems 1955–1965",
+    "Selected Poems"
+  ],
+  "answerIndex": 2,
+  "explanation": "Penguin Books India published Collected Poems, 1957–1987 in 1987.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T23:28:18.626Z"
+}

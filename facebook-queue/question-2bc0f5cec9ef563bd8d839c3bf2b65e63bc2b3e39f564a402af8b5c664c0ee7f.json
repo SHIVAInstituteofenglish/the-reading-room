@@ -1,0 +1,17 @@
+{
+  "id": "2bc0f5cec9ef563bd8d839c3bf2b65e63bc2b3e39f564a402af8b5c664c0ee7f",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 37,
+  "question": "Which anthology explicitly announces Ali's commitment to the ghazal?",
+  "options": [
+    "Ravishing Disunities: Real Ghazals in English",
+    "The Beloved Witness: Selected Poems",
+    "The Veiled Suite: The Collected Poems",
+    "A Walk Through the Yellow Pages"
+  ],
+  "answerIndex": 0,
+  "explanation": "The subtitle Real Ghazals in English makes the anthology's formal intervention explicit.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T01:28:18.626Z"
+}

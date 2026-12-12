@@ -1,0 +1,17 @@
+{
+  "id": "a0355ff343bdc1659cdc3cab91da201832ab21e2217ff86c7f9da718491e17ed",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 25,
+  "question": "A historical poem uses fragmented images rather than direct narration. Investigate",
+  "options": [
+    "How fragmentation mediates memory and historical representation",
+    "Whether a plot summary is missing",
+    "Whether each image is a literal document",
+    "Whether the title is grammatical"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fragmented form can represent disrupted memory or contested history; claims must be grounded in textual patterns.",
+  "topic": "History and form",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T02:58:18.626Z"
+}

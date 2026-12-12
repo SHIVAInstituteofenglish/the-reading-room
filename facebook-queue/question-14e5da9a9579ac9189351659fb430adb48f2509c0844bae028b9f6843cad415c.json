@@ -1,0 +1,17 @@
+{
+  "id": "14e5da9a9579ac9189351659fb430adb48f2509c0844bae028b9f6843cad415c",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 20,
+  "question": "Poet closely linked with Pre-Raphaelitism",
+  "options": [
+    "Alexander Pope",
+    "John Dryden",
+    "Philip Larkin",
+    "Dante Gabriel Rossetti"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rossetti was a founding Pre-Raphaelite artist and poet, associated with medievalism, sensuous detail and symbolism.",
+  "topic": "Modernist & later movements",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T22:28:18.626Z"
+}

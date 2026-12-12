@@ -1,0 +1,17 @@
+{
+  "id": "3a0a60e6c4ea0d36076914c7e412341b7db2b44b40669692dc6c23efa692fbbb",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 12,
+  "question": "THEORY PASSAGE 3: The Surveyor's Song\nHe drew a border through the field\nand named the line a natural seam.\nThe old road kept its older word;\nthe map grew certain as a dream.\n\nThe older word retained by the road suggests:",
+  "options": [
+    "Local memory survives official renaming",
+    "The map is perfectly accurate",
+    "The road has no history",
+    "The speaker rejects language"
+  ],
+  "answerIndex": 0,
+  "explanation": "The road keeps an older name despite the surveyor's map. The detail shows local language and memory persisting alongside official systems of representation. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Surveyor's Song · Cultural memory",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T08:28:18.626Z"
+}

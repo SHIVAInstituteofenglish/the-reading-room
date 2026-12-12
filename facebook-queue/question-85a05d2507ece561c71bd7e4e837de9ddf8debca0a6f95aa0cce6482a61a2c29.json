@@ -1,0 +1,17 @@
+{
+  "id": "85a05d2507ece561c71bd7e4e837de9ddf8debca0a6f95aa0cce6482a61a2c29",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 5,
+  "question": "Poetical Sketches, an early collection by Blake, was published in:",
+  "options": [
+    "1771",
+    "1783",
+    "1789",
+    "1794"
+  ],
+  "answerIndex": 1,
+  "explanation": "Poetical Sketches appeared in 1783, containing poems written during Blake's youth.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T10:58:18.626Z"
+}

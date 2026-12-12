@@ -1,0 +1,15 @@
+{
+  "id": "0b3ca5441c32b17bc9b5e565b9fc266ac9d3a5283cf30e7b855f5765f0a92201",
+  "file": "tests/indian-world-literature.html",
+  "number": 2,
+  "question": "Author of Untouchable?",
+  "options": [
+    "R. K. Narayan",
+    "Mulk Raj Anand"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-28T17:28:18.626Z"
+}

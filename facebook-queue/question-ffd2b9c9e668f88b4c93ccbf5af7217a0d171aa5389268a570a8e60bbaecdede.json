@@ -1,0 +1,17 @@
+{
+  "id": "ffd2b9c9e668f88b4c93ccbf5af7217a0d171aa5389268a570a8e60bbaecdede",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 33,
+  "question": "A quotation from an earlier poem changes one key word. Approach it as:",
+  "options": [
+    "a revisionary allusion to compare with its source.",
+    "proof of plagiarism.",
+    "a random sound effect.",
+    "a translation."
+  ],
+  "answerIndex": 0,
+  "explanation": "Altered quotation may contest or redirect the source; compare wording and context before judging its function.",
+  "topic": "Intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T05:28:18.626Z"
+}

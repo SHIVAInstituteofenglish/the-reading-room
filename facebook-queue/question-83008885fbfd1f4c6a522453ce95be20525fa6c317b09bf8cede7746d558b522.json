@@ -1,0 +1,17 @@
+{
+  "id": "83008885fbfd1f4c6a522453ce95be20525fa6c317b09bf8cede7746d558b522",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 47,
+  "question": "When did Toru Dutt die?",
+  "options": [
+    "23 July 1874",
+    "4 March 1877",
+    "30 August 1877",
+    "26 December 1877"
+  ],
+  "answerIndex": 2,
+  "explanation": "She died on 30 August 1877 in Calcutta.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T04:28:18.626Z"
+}

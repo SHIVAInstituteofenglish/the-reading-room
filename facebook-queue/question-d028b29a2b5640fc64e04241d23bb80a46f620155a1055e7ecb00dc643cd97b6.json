@@ -1,0 +1,17 @@
+{
+  "id": "d028b29a2b5640fc64e04241d23bb80a46f620155a1055e7ecb00dc643cd97b6",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 27,
+  "question": "PASSAGE 6: The Exile's Ghazal\nEach couplet shuts a separate door;\neach refrain returns me home.\nThe city changes every name;\nthe radif keeps the wound in time.\n\nEach couplet shutting a separate door evokes the ghazal's:",
+  "options": [
+    "Strictly linear narrative",
+    "Relatively autonomous couplets within a larger formal pattern",
+    "Obligatory dramatic dialogue",
+    "Absence of rhyme and refrain"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ghazal couplets often possess relative semantic autonomy while participating in a larger formal pattern. The door image captures separateness and continuity. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Exile's Ghazal · Form",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T06:28:18.626Z"
+}

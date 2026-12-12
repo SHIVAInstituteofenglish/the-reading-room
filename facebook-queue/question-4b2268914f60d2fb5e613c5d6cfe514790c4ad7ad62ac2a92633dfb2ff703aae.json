@@ -1,0 +1,17 @@
+{
+  "id": "4b2268914f60d2fb5e613c5d6cfe514790c4ad7ad62ac2a92633dfb2ff703aae",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 45,
+  "question": "Anastrophe is",
+  "options": [
+    "An unusual inversion of normal word order",
+    "A repeated phrase at line endings",
+    "A comparison using 'like'",
+    "A mild substitute for an unpleasant term"
+  ],
+  "answerIndex": 0,
+  "explanation": "Anastrophe deliberately reverses the ordinary order of words for emphasis, metre or style.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T12:58:18.626Z"
+}

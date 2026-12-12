@@ -1,0 +1,17 @@
+{
+  "id": "04aac224a33a997cf489857bf1ecc5159a9b3800d158358f9e163cc0ba77fcc1",
+  "file": "chronology-400-british-literature.html",
+  "number": 1,
+  "question": "Who wrote The Canterbury Tales?",
+  "options": [
+    "Geoffrey Chaucer",
+    "Thomas More",
+    "Edmund Spenser",
+    "William Shakespeare"
+  ],
+  "answerIndex": 0,
+  "explanation": "Geoffrey Chaucer is the author of The Canterbury Tales. This work is associated with Middle English.",
+  "topic": "Author and work",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T22:28:18.626Z"
+}

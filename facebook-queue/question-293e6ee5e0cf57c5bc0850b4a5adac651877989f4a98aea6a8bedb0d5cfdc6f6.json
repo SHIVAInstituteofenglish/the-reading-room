@@ -1,0 +1,17 @@
+{
+  "id": "293e6ee5e0cf57c5bc0850b4a5adac651877989f4a98aea6a8bedb0d5cfdc6f6",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 29,
+  "question": "Which poem centres on an old man gathering leeches and his encounter with the speaker?",
+  "options": [
+    "The Old Cumberland Beggar",
+    "Resolution and Independence",
+    "The Thorn",
+    "The Idiot Boy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Resolution and Independence, also known as The Leech-Gatherer, presents the speaker's meeting with an elderly leech-gatherer and his reflections on poetic anxiety.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T01:58:18.626Z"
+}

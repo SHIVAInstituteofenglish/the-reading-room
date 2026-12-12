@@ -1,0 +1,17 @@
+{
+  "id": "060dbe8d84b788f166153fe2ce1b611b9d1a6c57c9f6ece3b29307fe1561ab63",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 43,
+  "question": "Who wrote The Windhover?",
+  "options": [
+    "Gerard Manley Hopkins",
+    "Francis Thompson",
+    "A. E. Housman",
+    "John Davidson"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins wrote The Windhover in 1877; it was published posthumously in 1918.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T02:58:18.626Z"
+}

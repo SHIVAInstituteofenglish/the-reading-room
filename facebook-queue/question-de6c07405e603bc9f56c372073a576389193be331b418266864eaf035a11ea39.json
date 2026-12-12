@@ -1,0 +1,17 @@
+{
+  "id": "de6c07405e603bc9f56c372073a576389193be331b418266864eaf035a11ea39",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 47,
+  "question": "UNSEEN POEM 10: The Seed\nA seed divides the patient ground;\nNo trumpet marks its hidden art.\nThe dark is not a wall of sound,\nBut soil that lends the root a start.\n\nThe absent trumpet contrasts:",
+  "options": [
+    "Public announcement with uncelebrated labour",
+    "Sound with music",
+    "Nature with architecture",
+    "Victory with defeat"
+  ],
+  "answerIndex": 0,
+  "explanation": "A trumpet suggests public acclaim. The seed's work proceeds without announcement, valuing quiet process over visible recognition. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Seed · Contrast",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T14:58:18.626Z"
+}

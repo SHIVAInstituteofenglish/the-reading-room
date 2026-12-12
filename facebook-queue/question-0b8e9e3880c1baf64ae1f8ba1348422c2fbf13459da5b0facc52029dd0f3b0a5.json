@@ -1,0 +1,17 @@
+{
+  "id": "0b8e9e3880c1baf64ae1f8ba1348422c2fbf13459da5b0facc52029dd0f3b0a5",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 38,
+  "question": "Tennyson’s In Memoriam A.H.H. (1850) commemorates:",
+  "options": [
+    "John Keats",
+    "Arthur Henry Hallam",
+    "Samuel Taylor Coleridge",
+    "Robert Browning"
+  ],
+  "answerIndex": 1,
+  "explanation": "The elegiac sequence mourns Tennyson’s close friend Arthur Henry Hallam, who died in 1833.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T14:28:18.626Z"
+}

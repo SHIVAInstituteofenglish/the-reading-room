@@ -1,0 +1,17 @@
+{
+  "id": "6157d2742d21a083c772317c06f402e7c2927d2b1b3381ba5912bda04c76508b",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 38,
+  "question": "UNSEEN POEM 8: City at Five\nThe shutters rise like tired eyes;\nA kettle starts its small monsoon.\nThe buses comb the waking skies,\nAnd night withdraws without a tune.\n\nBuses that 'comb the waking skies' transform traffic into:",
+  "options": [
+    "A military procession",
+    "A natural disaster",
+    "A grooming action that gives the city a body",
+    "Aviation technology"
+  ],
+  "answerIndex": 2,
+  "explanation": "The buses resemble a comb through the sky, while the city becomes a waking body. The metaphor animates urban space. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "City at Five · Metaphor",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T10:28:18.626Z"
+}

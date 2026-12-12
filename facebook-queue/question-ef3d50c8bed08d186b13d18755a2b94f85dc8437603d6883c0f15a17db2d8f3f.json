@@ -1,0 +1,17 @@
+{
+  "id": "ef3d50c8bed08d186b13d18755a2b94f85dc8437603d6883c0f15a17db2d8f3f",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 6,
+  "question": "'The crown issued a decree' uses",
+  "options": [
+    "Synecdoche",
+    "Metonymy",
+    "Personification",
+    "Paradox"
+  ],
+  "answerIndex": 1,
+  "explanation": "The crown, an associated emblem of monarchy, stands for the monarch or royal authority: metonymy.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T17:28:18.626Z"
+}

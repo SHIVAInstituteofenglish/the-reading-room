@@ -1,0 +1,17 @@
+{
+  "id": "993bd9ae5dde73010428f3abdffe9b3167d9563730cec86c130d2f1c3dedf8a1",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 53,
+  "question": "Which of the following is a work by Edmund Spenser?",
+  "options": [
+    "The Faerie Queene",
+    "Astrophil and Stella",
+    "The Spanish Tragedy",
+    "The Duchess of Malfi"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser's The Faerie Queene is an expansive allegorical romance. Astrophil and Stella is by Sidney; the plays are by Kyd and Webster.",
+  "topic": "Renaissance",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T18:58:18.626Z"
+}

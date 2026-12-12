@@ -1,0 +1,17 @@
+{
+  "id": "6f595339a1595156578b4c17124a134594ddc97c1c23f60a28174f1a1559a594",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 26,
+  "question": "A stopped clock is contrasted with memories that continue unfolding. This creates tension between:",
+  "options": [
+    "rhyme and alliteration.",
+    "mechanical and subjective time.",
+    "public and private address.",
+    "pastoral and epic."
+  ],
+  "answerIndex": 1,
+  "explanation": "The clock figures measurable time; memory figures subjective duration and inner experience.",
+  "topic": "Time",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T01:58:18.626Z"
+}

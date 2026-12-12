@@ -1,0 +1,17 @@
+{
+  "id": "24e19782fc15e8a7769ac0039650c5c9476183b78af39c4a1323e20a99876114",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 13,
+  "question": "The opening movement of To His Coy Mistress imagines",
+  "options": [
+    "the lovers already dead",
+    "a world without physical desire",
+    "time and space sufficient for prolonged courtship",
+    "the mistress rejecting all poetry"
+  ],
+  "answerIndex": 2,
+  "explanation": "The speaker begins with a counterfactual vision in which there would be enough time for elaborate praise and courtship.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T16:28:18.626Z"
+}

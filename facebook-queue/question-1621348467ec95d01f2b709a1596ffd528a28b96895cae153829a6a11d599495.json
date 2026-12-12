@@ -1,0 +1,17 @@
+{
+  "id": "1621348467ec95d01f2b709a1596ffd528a28b96895cae153829a6a11d599495",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 7,
+  "question": "The prefatory commentary to The Shepheardes Calender is signed:",
+  "options": [
+    "E.K.",
+    "Raleigh",
+    "Allegro",
+    "Hobbinol"
+  ],
+  "answerIndex": 0,
+  "explanation": "The glosses and introductory material are signed E.K.; the identity behind the initials remains debated.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T16:58:18.626Z"
+}

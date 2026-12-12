@@ -1,0 +1,17 @@
+{
+  "id": "aa9e21b7316f25515141882fbaabda3d6209d354d34459fb99ad6012caae74be",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 25,
+  "question": "Which statement correctly identifies other english volume published in 2004?",
+  "options": [
+    "Sarpa Satra",
+    "The Boatride",
+    "A Rain of Rites",
+    "Jejuri"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct answer is Sarpa Satra. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Cultural context",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T23:28:18.626Z"
+}

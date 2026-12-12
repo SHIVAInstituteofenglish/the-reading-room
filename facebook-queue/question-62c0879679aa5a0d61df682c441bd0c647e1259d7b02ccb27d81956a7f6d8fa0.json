@@ -1,0 +1,17 @@
+{
+  "id": "62c0879679aa5a0d61df682c441bd0c647e1259d7b02ccb27d81956a7f6d8fa0",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 19,
+  "question": "Easter Wings chiefly traces",
+  "options": [
+    "Human fall and spiritual restoration",
+    "Rome's rise and fall",
+    "Courtship and marriage",
+    "The seasons"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem moves from human fallenness towards resurrection and spiritual renewal.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T01:58:18.626Z"
+}

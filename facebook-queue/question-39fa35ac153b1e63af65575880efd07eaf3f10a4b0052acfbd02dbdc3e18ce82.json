@@ -1,0 +1,17 @@
+{
+  "id": "39fa35ac153b1e63af65575880efd07eaf3f10a4b0052acfbd02dbdc3e18ce82",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 8,
+  "question": "POEM 2: The Well's Edge\nThey drew a circle round the well\nand called the boundary ancient law.\nA boy arrived with an empty pot;\nthe guards recited names of birth.\nThe water held the open sky,\nbut not each face was free to drink.\n\nThe guards' recitation of birth names functions as:",
+  "options": [
+    "A ritual of classification that enforces hierarchy",
+    "An act of affectionate family remembrance",
+    "A neutral census with no consequences",
+    "A poetic invocation of the river"
+  ],
+  "answerIndex": 0,
+  "explanation": "The names are spoken by guards at the point of exclusion. Their function is not merely descriptive: they sort people into categories and make inherited status determine access to a basic resource. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "The Well's Edge · Power",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T07:58:18.626Z"
+}

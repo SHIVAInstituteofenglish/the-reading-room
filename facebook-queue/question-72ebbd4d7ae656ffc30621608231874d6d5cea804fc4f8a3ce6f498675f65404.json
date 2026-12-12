@@ -1,0 +1,17 @@
+{
+  "id": "72ebbd4d7ae656ffc30621608231874d6d5cea804fc4f8a3ce6f498675f65404",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 13,
+  "question": "Which poet wrote Meghnad Badh Kavya, a Bengali epic in blank verse?",
+  "options": [
+    "Michael Madhusudan Dutt",
+    "Toru Dutt",
+    "Sarojini Naidu",
+    "H. L. V. Derozio"
+  ],
+  "answerIndex": 0,
+  "explanation": "Michael Madhusudan Dutt’s Meghnad Badh Kavya (1861) is a major Bengali epic in blank verse, recasting the Ramayana from a different perspective.",
+  "topic": "Indian literary traditions",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T02:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3830dbe28a533f686a2d66700d73005a1c0258ecd4e58a033c4b6037f6b1c2ad",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 17,
+  "question": "Hebrew Melodies (1815) contains which celebrated lyric?",
+  "options": [
+    "She Walks in Beauty",
+    "Ode to the West Wind",
+    "Ode on a Grecian Urn",
+    "The Scholar-Gipsy"
+  ],
+  "answerIndex": 0,
+  "explanation": "“She Walks in Beauty” appeared in Hebrew Melodies, a volume of lyrics published in 1815.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T12:58:18.626Z"
+}

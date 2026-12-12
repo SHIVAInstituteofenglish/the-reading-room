@@ -1,0 +1,17 @@
+{
+  "id": "0ac0d87594346f5b0083619b2272012cca11adf7fd6edb9c73cd80ff20e15d6f",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 7,
+  "question": "Mahapatra's 'Hunger' is associated with which collection?",
+  "options": [
+    "A Rain of Rites",
+    "Relationship",
+    "The False Start",
+    "Life Signs"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Rain of Rites is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T07:28:18.626Z"
+}

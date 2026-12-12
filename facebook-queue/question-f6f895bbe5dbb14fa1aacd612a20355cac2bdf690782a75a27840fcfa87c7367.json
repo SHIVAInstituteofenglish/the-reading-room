@@ -1,0 +1,17 @@
+{
+  "id": "f6f895bbe5dbb14fa1aacd612a20355cac2bdf690782a75a27840fcfa87c7367",
+  "file": "chronology-400-american-literature.html",
+  "number": 15,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: The Fall of the House of Usher; Moby-Dick; Leaves of Grass; Adventures of Huckleberry Finn",
+  "options": [
+    "The Fall of the House of Usher (1839) → Moby-Dick (1851) → Leaves of Grass (1855) → Adventures of Huckleberry Finn (1884)",
+    "Adventures of Huckleberry Finn (1884) → Leaves of Grass (1855) → Moby-Dick (1851) → The Fall of the House of Usher (1839)",
+    "Moby-Dick (1851) → The Fall of the House of Usher (1839) → Leaves of Grass (1855) → Adventures of Huckleberry Finn (1884)",
+    "The Fall of the House of Usher (1839) → Leaves of Grass (1855) → Moby-Dick (1851) → Adventures of Huckleberry Finn (1884)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is The Fall of the House of Usher (1839) → Moby-Dick (1851) → Leaves of Grass (1855) → Adventures of Huckleberry Finn (1884). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-21T09:28:18.626Z"
+}

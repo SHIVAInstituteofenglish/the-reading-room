@@ -1,0 +1,17 @@
+{
+  "id": "48e4a26c89840bab94c6d98eb3e64e2e3a4c20ad5be760ef131c462cf0808e77",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 24,
+  "question": "An unreliable speaker is most defensibly identified when:",
+  "options": [
+    "emotion is present.",
+    "the speaker deliberately lies in every line.",
+    "the poem uses first person.",
+    "textual cues expose contradictions, omissions or distortions."
+  ],
+  "answerIndex": 3,
+  "explanation": "Unreliability is inferred from discrepancies between the speaker's claims and textual evidence.",
+  "topic": "Reliability",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T00:58:18.626Z"
+}

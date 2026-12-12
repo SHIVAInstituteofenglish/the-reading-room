@@ -1,0 +1,17 @@
+{
+  "id": "143b88bf35228be38c688056a5d5c8862ba4cc4db681a4858e8d0fb477acc3c9",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 30,
+  "question": "What is supernatural machinery in an epic?",
+  "options": [
+    "Absence of divine agency",
+    "A rhyme scheme",
+    "Modern industrial technology",
+    "The intervention of gods or supernatural powers"
+  ],
+  "answerIndex": 1,
+  "explanation": "Supernatural machinery refers to divine or supernatural beings who shape the action.",
+  "topic": "Epic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T02:28:18.626Z"
+}

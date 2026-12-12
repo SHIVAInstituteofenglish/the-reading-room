@@ -1,0 +1,17 @@
+{
+  "id": "5d02b4ccf080fbc28265d1a564fd9526a91022a6a784a5e629886857040ea7dc",
+  "file": "research-aptitude.html",
+  "number": 49,
+  "question": "Type II error is",
+  "options": [
+    "Rejecting true null",
+    "Failing to reject false null",
+    "Finding significance",
+    "Interviewing"
+  ],
+  "answerIndex": 1,
+  "explanation": "Type II error is a false negative.",
+  "topic": "Analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T12:58:18.626Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "95a770a7ebc869fd446fdac6960bb38e22ad4c9ee2296ccf4ed08f5a657dd33b",
+  "file": "tests/indian-world-literature.html",
+  "number": 7,
+  "question": "Author of The Satanic Verses?",
+  "options": [
+    "Amitav Ghosh",
+    "Salman Rushdie"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-28T19:58:18.626Z"
+}

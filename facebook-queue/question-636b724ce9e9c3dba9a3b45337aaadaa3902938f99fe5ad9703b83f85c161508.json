@@ -1,0 +1,17 @@
+{
+  "id": "636b724ce9e9c3dba9a3b45337aaadaa3902938f99fe5ad9703b83f85c161508",
+  "file": "communication-ict-digital-learning.html",
+  "number": 5,
+  "question": "Berlo's SMCR stands for",
+  "options": [
+    "Source, Message, Channel, Receiver",
+    "Signal, Medium, Code, Response",
+    "Sender, Meaning, Context, Reaction",
+    "Speaker, Message, Code, Rhetoric"
+  ],
+  "answerIndex": 0,
+  "explanation": "SMCR is Berlo's source-message-channel-receiver model.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-01T21:58:18.626Z"
+}

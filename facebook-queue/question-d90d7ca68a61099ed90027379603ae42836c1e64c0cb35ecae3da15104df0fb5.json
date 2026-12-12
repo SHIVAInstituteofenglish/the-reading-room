@@ -1,0 +1,17 @@
+{
+  "id": "d90d7ca68a61099ed90027379603ae42836c1e64c0cb35ecae3da15104df0fb5",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 25,
+  "question": "The Eolian Harp is important for its exploration of:",
+  "options": [
+    "The relation between mind, nature and poetic inspiration",
+    "The politics of the English Civil War",
+    "The conventions of Restoration comedy",
+    "The history of medieval romance"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem uses the wind harp as an image for the relation between natural processes, the mind and imaginative creation, while also testing philosophical speculation.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T12:28:18.626Z"
+}

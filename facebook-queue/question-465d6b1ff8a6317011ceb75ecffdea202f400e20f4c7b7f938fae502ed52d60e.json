@@ -1,0 +1,17 @@
+{
+  "id": "465d6b1ff8a6317011ceb75ecffdea202f400e20f4c7b7f938fae502ed52d60e",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 27,
+  "question": "Which pair of words is synonymous? Word set: impecunious, indigent, munificent, opulent.",
+  "options": [
+    "indigent — munificent",
+    "impecunious — opulent",
+    "impecunious — indigent",
+    "munificent — opulent"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both mean very poor.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T23:58:18.626Z"
+}

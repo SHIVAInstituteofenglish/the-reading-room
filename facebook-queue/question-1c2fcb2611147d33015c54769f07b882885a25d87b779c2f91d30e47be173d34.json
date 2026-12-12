@@ -1,0 +1,17 @@
+{
+  "id": "1c2fcb2611147d33015c54769f07b882885a25d87b779c2f91d30e47be173d34",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 38,
+  "question": "The phrase ‘Heraclitean Fire’ alludes to the ancient philosopher:",
+  "options": [
+    "Heraclitus",
+    "Plato",
+    "Aristotle",
+    "Epicurus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Heraclitus is associated with flux and change; Hopkins uses the image to reflect on transience and resurrection.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T12:28:18.626Z"
+}

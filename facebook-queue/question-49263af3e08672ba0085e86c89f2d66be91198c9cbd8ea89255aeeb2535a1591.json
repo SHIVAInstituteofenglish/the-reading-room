@@ -1,0 +1,17 @@
+{
+  "id": "49263af3e08672ba0085e86c89f2d66be91198c9cbd8ea89255aeeb2535a1591",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 3,
+  "question": "“Beauty is truth, truth beauty” is",
+  "options": [
+    "a scientific definition",
+    "proof art has no limits",
+    "an enigmatic closure open to debate",
+    "a sculptor’s dialogue"
+  ],
+  "answerIndex": 2,
+  "explanation": "The final statement resists a single paraphrase and invites debate about art and knowledge.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T11:58:18.626Z"
+}

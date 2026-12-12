@@ -1,0 +1,17 @@
+{
+  "id": "a6a8cf64fe6748c5439013ca27302e73087f05aa4d06773f1daf2fe554540808",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 4,
+  "question": "COMPARATIVE PASSAGE 1: The Coast at Two O'Clock\nA gull divides the English fog;\na bus exhales beside the pier.\nAcross the water, bells are rung\nfor names the harbour cannot hear.\n\nA cross-cultural reading would be strongest if it:",
+  "options": [
+    "Treats the English coast as culturally self-contained",
+    "Assumes all harbours carry identical histories",
+    "Ignores the poem's sound pattern",
+    "Connects local setting to wider routes of movement and remembrance"
+  ],
+  "answerIndex": 3,
+  "explanation": "The local details matter, but the harbour also becomes a contact zone. Cross-cultural interpretation relates a particular place to wider histories without erasing its specificity. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Coast at Two O'Clock · Method",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T19:28:18.626Z"
+}

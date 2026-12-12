@@ -1,0 +1,17 @@
+{
+  "id": "b4c281737f14db640fccff62001605097ba104828146010a9126ded6dbb46e3f",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 48,
+  "question": "A public event is titled, but the poem focuses on one unnoticed person affected by it. This shift:",
+  "options": [
+    "makes the title inaccurate.",
+    "makes the individual irrelevant.",
+    "turns it into biography.",
+    "challenges collective narratives by foregrounding individual consequence."
+  ],
+  "answerIndex": 3,
+  "explanation": "The change of scale can revise historical understanding by centring marginal experience.",
+  "topic": "History",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T12:58:18.626Z"
+}

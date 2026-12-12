@@ -1,0 +1,17 @@
+{
+  "id": "c7f98d16d38f7a83668f5b58d45e390503db663c03f9dcfe73c9bdd3c2408536",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 4,
+  "question": "The nightingale enables meditation on",
+  "options": [
+    "industrial labour",
+    "political propaganda",
+    "bird taxonomy",
+    "transience, imagination and mortality"
+  ],
+  "answerIndex": 3,
+  "explanation": "The bird’s song opens meditation on suffering, escape and time.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T12:28:18.626Z"
+}

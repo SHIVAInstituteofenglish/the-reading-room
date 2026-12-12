@@ -1,0 +1,17 @@
+{
+  "id": "55bf3eb67e3b980f91a5dd0d8948cd42ab9f80b22940d9d4b6bc621b0d738828",
+  "file": "chronology-matching-set-2.html",
+  "number": 4,
+  "question": "Arrange by publication:",
+  "options": [
+    "Songs of Innocence → Songs of Experience → Lyrical Ballads → Endymion",
+    "Songs of Experience → Songs of Innocence → Endymion → Lyrical Ballads",
+    "Lyrical Ballads → Songs of Innocence → Songs of Experience → Endymion",
+    "Songs of Innocence → Lyrical Ballads → Endymion → Songs of Experience"
+  ],
+  "answerIndex": 0,
+  "explanation": "Songs of Innocence (1789), Songs of Experience (1794), Lyrical Ballads (1798), Endymion (1818).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T03:28:18.626Z"
+}

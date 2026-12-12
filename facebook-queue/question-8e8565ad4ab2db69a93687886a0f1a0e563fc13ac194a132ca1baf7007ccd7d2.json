@@ -1,0 +1,17 @@
+{
+  "id": "8e8565ad4ab2db69a93687886a0f1a0e563fc13ac194a132ca1baf7007ccd7d2",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 26,
+  "question": "Unusually short poetic lines may create",
+  "options": [
+    "A necessary regular iambic pentameter",
+    "Compression, hesitation, fragmentation or emphasis, depending on context",
+    "A guaranteed comic effect",
+    "The absence of all rhythm"
+  ],
+  "answerIndex": 1,
+  "explanation": "Short lines can shape pace and emphasis, but their effect depends on syntax, sound and context.",
+  "topic": "Imagery & sensory language",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T02:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c334eaddb07b7e4fdd48adb2bb1333ab8ae9a2ac09d24ab39ea57475552df325",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 29,
+  "question": "COMPARATIVE PASSAGE 6: The Museum of Rain\nA label fixes every mask;\na child asks who has named the rain.\nThe guide repeats the date and place;\nthe roof remembers another name.\n\nThe child's question is significant because it:",
+  "options": [
+    "Confirms the guide's authority without question",
+    "Rejects all historical knowledge",
+    "Provides the correct date",
+    "Interrupts the assumed neutrality of the exhibition"
+  ],
+  "answerIndex": 3,
+  "explanation": "The child asks who has named the rain, exposing the act of naming beneath the label's apparent neutrality. The question opens space for alternative histories. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Museum of Rain · Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T07:58:18.626Z"
+}

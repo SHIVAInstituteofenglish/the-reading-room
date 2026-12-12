@@ -1,0 +1,17 @@
+{
+  "id": "0889ea2c7d44e9bded6f8901b670101d6187e328f0c82c88a8ae5965a9d70656",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 11,
+  "question": "Which work was first published as Laon and Cythna before being revised and retitled?",
+  "options": [
+    "The Revolt of Islam",
+    "Queen Mab",
+    "The Witch of Atlas",
+    "Epipsychidion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Laon and Cythna (1817) was withdrawn and substantially revised as The Revolt of Islam (1818).",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T13:58:18.626Z"
+}

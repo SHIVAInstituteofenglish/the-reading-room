@@ -1,0 +1,17 @@
+{
+  "id": "a4ba4b0bc0b72309eb0778bcc94c99e095361bbb208eeb63ee6d13a43b29dd77",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 30,
+  "question": "The first version of The Wild Swans at Coole appeared in:",
+  "options": [
+    "1903",
+    "1917",
+    "1919",
+    "1928"
+  ],
+  "answerIndex": 1,
+  "explanation": "The collection first appeared in 1917; an enlarged edition followed in 1919.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T21:28:18.626Z"
+}

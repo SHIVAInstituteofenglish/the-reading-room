@@ -1,0 +1,17 @@
+{
+  "id": "277aa3f5d57e702c3bbdfa2de30feb57022992c756c0569d7c2fb10b4e4bfb71",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 29,
+  "question": "Which later devotional poet is often compared with Herbert?",
+  "options": [
+    "Henry Vaughan",
+    "Alexander Pope",
+    "John Dryden",
+    "William Blake"
+  ],
+  "answerIndex": 0,
+  "explanation": "Vaughan's Silex Scintillans is often compared with Herbert's devotional poetry.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T06:58:18.626Z"
+}

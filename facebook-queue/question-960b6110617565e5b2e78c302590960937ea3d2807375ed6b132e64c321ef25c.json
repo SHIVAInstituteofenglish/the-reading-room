@@ -1,0 +1,17 @@
+{
+  "id": "960b6110617565e5b2e78c302590960937ea3d2807375ed6b132e64c321ef25c",
+  "file": "teaching-aptitude.html",
+  "number": 12,
+  "question": "Which sequence represents the revised Bloom cognitive processes from lower to higher?",
+  "options": [
+    "Create–Evaluate–Analyse–Apply–Understand–Remember",
+    "Remember–Understand–Apply–Analyse–Evaluate–Create",
+    "Understand–Remember–Evaluate–Create–Apply–Analyse",
+    "Remember–Apply–Understand–Create–Analyse–Evaluate"
+  ],
+  "answerIndex": 1,
+  "explanation": "The revised sequence is Remember, Understand, Apply, Analyse, Evaluate, Create.",
+  "topic": "Learning",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7faf730b62c8c8922be8ef894877c2028b41324e830241578880cc412520e108",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 28,
+  "question": "‘The Grammarian’s Funeral’ celebrates:",
+  "options": [
+    "A scholar whose devotion to learning exceeds ordinary worldly concerns",
+    "A soldier who dies in battle",
+    "A miser who hoards wealth",
+    "A courtier who abandons study"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem’s procession honours a scholar whose intellectual ambition and disciplined life are presented as exemplary.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T12:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6bfff7efda98e0c1110b3486fe20189e260be87260139904fbae9ba57c6d6119",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 23,
+  "question": "Britomart is the central knightly figure of:",
+  "options": [
+    "Chastity",
+    "Justice",
+    "Courtesy",
+    "Friendship"
+  ],
+  "answerIndex": 0,
+  "explanation": "Britomart, the female knight, is the principal figure of Book III, associated with Chastity.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T00:58:18.626Z"
+}

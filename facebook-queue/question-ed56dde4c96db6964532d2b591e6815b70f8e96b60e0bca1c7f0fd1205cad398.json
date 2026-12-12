@@ -1,0 +1,17 @@
+{
+  "id": "ed56dde4c96db6964532d2b591e6815b70f8e96b60e0bca1c7f0fd1205cad398",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 22,
+  "question": "Which interpretive principle best applies? A repeated phrase changes meaning at each return. This demonstrates",
+  "options": [
+    "Repetition has a fixed meaning",
+    "Repetition develops through changing context",
+    "The phrase is necessarily an epigraph",
+    "The poem has no progression"
+  ],
+  "answerIndex": 1,
+  "explanation": "A refrain accumulates meaning as surrounding stanzas alter its emotional and thematic force.",
+  "topic": "Repetition and refrain",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T01:28:18.626Z"
+}

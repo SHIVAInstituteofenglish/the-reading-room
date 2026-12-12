@@ -1,0 +1,17 @@
+{
+  "id": "00973ed68d9fd8fbd1ada002abf70a90e567f2200d1b9dd25c1016f59cce927c",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 34,
+  "question": "Ottava rima is an eight-line stanza rhyming",
+  "options": [
+    "abbaabba",
+    "abababcc",
+    "unrhymed pentameter",
+    "with alternating refrains"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ottava rima usually uses iambic pentameter and the rhyme scheme abababcc.",
+  "topic": "O",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T22:58:18.626Z"
+}

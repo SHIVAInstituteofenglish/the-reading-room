@@ -1,0 +1,17 @@
+{
+  "id": "bdf4cea18d780baed9fa43889c5a310329de198093f32e9148af8ee9429dd78c",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 42,
+  "question": "Which statement about Mary Sidney Herbert is correct?",
+  "options": [
+    "She was a writer and translator who completed the Sidney-Psalter project",
+    "She wrote The Faerie Queene",
+    "She was the author of Astrophil and Stella",
+    "She translated Paradise Lost"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mary Sidney Herbert was a significant literary figure in her own right and completed the family psalm project.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T23:58:18.626Z"
+}

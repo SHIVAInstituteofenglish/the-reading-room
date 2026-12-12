@@ -1,0 +1,17 @@
+{
+  "id": "9a0ca59a523484f58b3f5892f169e7749e3db979614ac00903aced5ead1643e9",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 48,
+  "question": "A poem’s dominant metaphor shifts from weaving to navigation. What might this signal?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant.",
+    "The claim must be tested against recurrence, contrast and local evidence."
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem moves from pattern-making towards uncertainty, choice or direction.",
+  "topic": "Metaphor",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T21:28:18.626Z"
+}

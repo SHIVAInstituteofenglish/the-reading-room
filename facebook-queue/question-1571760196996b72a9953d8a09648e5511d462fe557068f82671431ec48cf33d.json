@@ -1,0 +1,17 @@
+{
+  "id": "1571760196996b72a9953d8a09648e5511d462fe557068f82671431ec48cf33d",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 12,
+  "question": "The Scholar-Gipsy is presented as a figure who:",
+  "options": [
+    "Escapes the fragmentation and feverishness of modern life",
+    "Seeks political office in London",
+    "Rejects learning for commercial success",
+    "Returns from the Crusades"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Scholar-Gipsy becomes a symbol of sustained purpose and imaginative continuity, contrasted with modern divided consciousness.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T12:28:18.626Z"
+}

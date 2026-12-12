@@ -1,0 +1,17 @@
+{
+  "id": "cdfa1f8d07595be2f27c69f1aaaed9c0f5be5ce23e5e48fa854ac2f74046b335",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 19,
+  "question": "Match work and author: Defence of Poesy; Biographia Literaria; Essay on Criticism; The Sacred Wood.",
+  "options": [
+    "Alexander Pope; Philip Sidney; T. S. Eliot; S. T. Coleridge",
+    "Philip Sidney; S. T. Coleridge; Alexander Pope; T. S. Eliot",
+    "T. S. Eliot; Alexander Pope; S. T. Coleridge; Philip Sidney",
+    "S. T. Coleridge; T. S. Eliot; Philip Sidney; Alexander Pope"
+  ],
+  "answerIndex": 1,
+  "explanation": "The works belong respectively to Sidney, Coleridge, Pope and Eliot; each pairing is a standard literary-historical association.",
+  "topic": "Match the Following",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T01:58:18.626Z"
+}

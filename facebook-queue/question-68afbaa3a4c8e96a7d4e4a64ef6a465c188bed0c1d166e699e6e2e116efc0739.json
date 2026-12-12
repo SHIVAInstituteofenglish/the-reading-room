@@ -1,0 +1,17 @@
+{
+  "id": "68afbaa3a4c8e96a7d4e4a64ef6a465c188bed0c1d166e699e6e2e116efc0739",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 9,
+  "question": "Which pair of words is synonymous? Word set: hermetic, sealed, limpid, permeable.",
+  "options": [
+    "hermetic — sealed",
+    "hermetic — limpid",
+    "sealed — limpid",
+    "limpid — permeable"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean airtight or closed off.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T14:58:18.626Z"
+}

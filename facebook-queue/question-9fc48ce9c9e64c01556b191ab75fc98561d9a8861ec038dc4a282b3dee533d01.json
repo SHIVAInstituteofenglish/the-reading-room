@@ -1,0 +1,17 @@
+{
+  "id": "9fc48ce9c9e64c01556b191ab75fc98561d9a8861ec038dc4a282b3dee533d01",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 15,
+  "question": "Which poem opens with the phrase ‘About suffering they were never wrong’?",
+  "options": [
+    "September 1, 1939",
+    "The Unknown Citizen",
+    "Musée des Beaux Arts",
+    "In Memory of W. B. Yeats"
+  ],
+  "answerIndex": 2,
+  "explanation": "‘Musée des Beaux Arts’ begins by observing how the Old Masters understood suffering.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T14:58:18.626Z"
+}

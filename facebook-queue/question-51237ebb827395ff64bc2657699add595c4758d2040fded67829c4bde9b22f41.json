@@ -1,0 +1,17 @@
+{
+  "id": "51237ebb827395ff64bc2657699add595c4758d2040fded67829c4bde9b22f41",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 27,
+  "question": "The Knight of Justice in Book V is:",
+  "options": [
+    "Artegall",
+    "Guyon",
+    "Calidore",
+    "Redcrosse"
+  ],
+  "answerIndex": 0,
+  "explanation": "Artegall is the Knight of Justice, accompanied by the iron man Talus.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T02:58:18.626Z"
+}

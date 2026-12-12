@@ -1,0 +1,17 @@
+{
+  "id": "b75a32992aa4460ebc1e8b09e41759c89fbc995d16237b0014424eba17d73249",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 94,
+  "question": "Which novel is structured around a single day in Dublin, 16 June 1904?",
+  "options": [
+    "To the Lighthouse",
+    "Ulysses",
+    "A Portrait of the Artist as a Young Man",
+    "Finnegans Wake"
+  ],
+  "answerIndex": 1,
+  "explanation": "James Joyce's Ulysses follows Leopold Bloom and Stephen Dedalus through Dublin on 16 June 1904.",
+  "topic": "Modernist fiction",
+  "kind": "question",
+  "scheduledAt": "2026-12-31T15:28:18.626Z"
+}

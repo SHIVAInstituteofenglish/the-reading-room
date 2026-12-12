@@ -1,0 +1,17 @@
+{
+  "id": "df77b400a535b402e740b6412520cc2e2812f2f5da3d930c53354a551e0cf0c4",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 16,
+  "question": "The closing movement of To His Coy Mistress proposes that the lovers should",
+  "options": [
+    "retreat permanently into silence",
+    "compress their energies into an intense present",
+    "wait for a more favourable century",
+    "renounce the body altogether"
+  ],
+  "answerIndex": 1,
+  "explanation": "The conclusion turns from mortality to energetic action, urging the lovers to make the most of the present.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T17:58:18.626Z"
+}

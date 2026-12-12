@@ -1,0 +1,17 @@
+{
+  "id": "540d36659eda1720ef2798665c1e0de7f91214129571cf6d6c61023af1c47982",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 45,
+  "question": "Which description best fits Daruwalla's treatment of the natural world?",
+  "options": [
+    "Nature is often beautiful but also indifferent, predatory or violent",
+    "Nature is always sentimental and comforting",
+    "Nature is absent from his poetry",
+    "Nature functions only as a religious symbol"
+  ],
+  "answerIndex": 0,
+  "explanation": "His treatment of nature is unsentimental; animals and landscapes can reveal danger and struggle.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T01:58:18.626Z"
+}

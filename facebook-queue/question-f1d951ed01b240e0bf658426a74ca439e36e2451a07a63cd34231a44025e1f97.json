@@ -1,0 +1,17 @@
+{
+  "id": "f1d951ed01b240e0bf658426a74ca439e36e2451a07a63cd34231a44025e1f97",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 30,
+  "question": "What is the relationship between the Old and New Arcadia?",
+  "options": [
+    "The New Arcadia is a revised and expanded reworking of the earlier romance",
+    "The Old Arcadia is a sequel by Mary Sidney",
+    "They are unrelated works",
+    "The New Arcadia is a Greek translation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney revised and expanded his earlier Arcadia, leaving the New Arcadia unfinished.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T17:58:18.626Z"
+}

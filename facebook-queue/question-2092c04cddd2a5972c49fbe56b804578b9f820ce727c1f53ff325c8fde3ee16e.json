@@ -1,0 +1,17 @@
+{
+  "id": "2092c04cddd2a5972c49fbe56b804578b9f820ce727c1f53ff325c8fde3ee16e",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 12,
+  "question": "UNSEEN POEM 3: Monsoon Ledger\nThe roof records the rain in taps;\nThe lane unlearns its dusty name.\nA child folds boats from old maps,\nAnd sends each country out in flame.\n\n'The lane unlearns its dusty name' suggests rain:",
+  "options": [
+    "Restores its old identity unchanged",
+    "Erases or revises the street's familiar character",
+    "Makes the lane literally unable to speak",
+    "Turns the street into a map"
+  ],
+  "answerIndex": 1,
+  "explanation": "The dusty identity is washed away. 'Unlearns' implies revision, not merely cleaning; the familiar place becomes unfamiliar. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Monsoon Ledger · Diction",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T21:28:18.626Z"
+}

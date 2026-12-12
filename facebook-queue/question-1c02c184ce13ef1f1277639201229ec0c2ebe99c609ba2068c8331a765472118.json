@@ -1,0 +1,17 @@
+{
+  "id": "1c02c184ce13ef1f1277639201229ec0c2ebe99c609ba2068c8331a765472118",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 14,
+  "question": "Assertion (A): Hopkins’s sprung rhythm is stress-based. Reason (R): Feet are counted by stresses while the number of unstressed syllables may vary.",
+  "options": [
+    "Both A and R are true, but R does not explain A.",
+    "Both A and R are true, and R correctly explains A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 1,
+  "explanation": "Both statements are accurate. Feet are counted by stresses while the number of unstressed syllables may vary. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T23:28:18.626Z"
+}

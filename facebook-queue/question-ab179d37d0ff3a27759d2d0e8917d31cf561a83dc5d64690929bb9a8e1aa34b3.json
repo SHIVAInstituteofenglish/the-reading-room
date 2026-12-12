@@ -1,0 +1,17 @@
+{
+  "id": "ab179d37d0ff3a27759d2d0e8917d31cf561a83dc5d64690929bb9a8e1aa34b3",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 15,
+  "question": "The Sick Rose is centrally concerned with:",
+  "options": [
+    "An invisible worm and destructive secrecy",
+    "The celebration of rural harvest",
+    "The triumph of reason over imagination",
+    "The heroic defence of a city"
+  ],
+  "answerIndex": 0,
+  "explanation": "The rose is corrupted by an unseen worm, an image often interpreted through secrecy, desire, corruption and violated innocence.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T15:58:18.626Z"
+}

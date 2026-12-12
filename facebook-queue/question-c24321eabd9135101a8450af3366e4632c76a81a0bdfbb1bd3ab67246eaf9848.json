@@ -1,0 +1,17 @@
+{
+  "id": "c24321eabd9135101a8450af3366e4632c76a81a0bdfbb1bd3ab67246eaf9848",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 16,
+  "question": "In The Pulley, withheld rest functions as",
+  "options": [
+    "A purposeless punishment",
+    "A means of drawing humanity towards God",
+    "A reward for ambition",
+    "Proof creation is incomplete"
+  ],
+  "answerIndex": 1,
+  "explanation": "Restlessness turns the soul towards God rather than leaving it satisfied with created gifts.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T00:28:18.626Z"
+}

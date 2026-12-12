@@ -1,0 +1,17 @@
+{
+  "id": "1a14c335150f6cc4c46080a9b76a1a5d9dcb1b2d251aa229790c1af2e8a9facf",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 24,
+  "question": "Isabella; or, The Pot of Basil adapts a story from:",
+  "options": [
+    "Boccaccio’s Decameron",
+    "Chaucer’s Troilus and Criseyde",
+    "Ovid’s Metamorphoses alone",
+    "Ariosto’s Orlando Furioso"
+  ],
+  "answerIndex": 0,
+  "explanation": "Keats adapts the tale of Lisabetta and the pot of basil from Boccaccio’s Decameron.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T12:28:18.626Z"
+}

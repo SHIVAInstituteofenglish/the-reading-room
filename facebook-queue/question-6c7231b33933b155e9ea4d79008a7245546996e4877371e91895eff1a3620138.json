@@ -1,0 +1,17 @@
+{
+  "id": "6c7231b33933b155e9ea4d79008a7245546996e4877371e91895eff1a3620138",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 22,
+  "question": "Gold beaten thin in A Valediction suggests",
+  "options": [
+    "Love destroyed by distance",
+    "Love expands without breaking",
+    "Wealth defeats love",
+    "Spiritual union is impossible"
+  ],
+  "answerIndex": 1,
+  "explanation": "Gold expands while remaining continuous, like the lovers' bond.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T09:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "284a3a7d078f349efb4b11f9fe63937a52c6ca26dacafe19180c2e73afb55056",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 43,
+  "question": "Byron died in 1824 at:",
+  "options": [
+    "Missolonghi in Greece",
+    "Rome in Italy",
+    "London in England",
+    "Geneva in Switzerland"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron died at Missolonghi on 19 April 1824 while serving the Greek cause.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T01:58:18.626Z"
+}

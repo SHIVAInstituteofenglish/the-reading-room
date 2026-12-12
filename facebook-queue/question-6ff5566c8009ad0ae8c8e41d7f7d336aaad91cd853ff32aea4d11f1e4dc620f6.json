@@ -1,0 +1,17 @@
+{
+  "id": "6ff5566c8009ad0ae8c8e41d7f7d336aaad91cd853ff32aea4d11f1e4dc620f6",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 15,
+  "question": "The full title of ‘The Windhover’ includes the dedication:",
+  "options": [
+    "To Christ our Lord",
+    "To Robert Bridges",
+    "To Duns Scotus",
+    "To the Blessed Virgin"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem’s subtitle is ‘To Christ our Lord’, making its devotional significance explicit.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T00:58:18.626Z"
+}

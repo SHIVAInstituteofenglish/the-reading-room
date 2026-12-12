@@ -1,0 +1,17 @@
+{
+  "id": "726e81ed28239f26065a02fc93791d105f743a1a3bbb61f0799f1e21492ace4e",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 13,
+  "question": "POEM 3: Shift Change\nAt six the factory swallows light;\nour gloves turn grey before the noon.\nThe siren divides the day in two,\nbut not the wage that buys the bread.\nA hand writes names upon the wall\nwhere management has painted white.\n\nWriting names on the whitewashed wall is best understood as:",
+  "options": [
+    "A decorative act with no political significance",
+    "A private list of shopping needs",
+    "An acceptance of management's authority",
+    "Collective inscription against institutional erasure"
+  ],
+  "answerIndex": 3,
+  "explanation": "Management paints the wall white, a gesture of removal or control. Workers write their names back onto it, turning the surface into a record of presence and collective memory. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "Shift Change · Resistance",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T10:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "254fec856e1db8e339dd1de8b137575904008eb5f9659f3cc941744234ced5ac",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 42,
+  "question": "Which set of writers is commonly associated with the Auden generation or group?",
+  "options": [
+    "Eliot, Pound and Yeats",
+    "Hardy, Kipling and Housman",
+    "Spender, Day-Lewis and MacNeice",
+    "Larkin, Hughes and Heaney"
+  ],
+  "answerIndex": 2,
+  "explanation": "Stephen Spender, Cecil Day-Lewis and Louis MacNeice are often grouped with Auden as a generation of 1930s poets.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T04:28:18.626Z"
+}

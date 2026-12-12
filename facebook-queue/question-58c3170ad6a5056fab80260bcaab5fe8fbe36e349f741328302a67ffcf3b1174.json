@@ -1,0 +1,17 @@
+{
+  "id": "58c3170ad6a5056fab80260bcaab5fe8fbe36e349f741328302a67ffcf3b1174",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 9,
+  "question": "The Canterbury Tales is organised primarily through which narrative device?",
+  "options": [
+    "An epistolary exchange",
+    "A frame narrative involving a pilgrimage",
+    "A sequence of independent sonnets",
+    "A single dramatic monologue"
+  ],
+  "answerIndex": 1,
+  "explanation": "The pilgrimage provides a frame within which different pilgrims tell stories, creating a varied collection of genres and voices.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T23:58:18.626Z"
+}

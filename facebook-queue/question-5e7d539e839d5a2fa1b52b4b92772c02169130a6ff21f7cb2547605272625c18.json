@@ -1,0 +1,17 @@
+{
+  "id": "5e7d539e839d5a2fa1b52b4b92772c02169130a6ff21f7cb2547605272625c18",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 15,
+  "question": "“’Tis better to have loved and lost / Than never to have loved at all” appears in:",
+  "options": [
+    "In Memoriam, section 27",
+    "Ulysses",
+    "The Lady of Shalott",
+    "Crossing the Bar"
+  ],
+  "answerIndex": 0,
+  "explanation": "The familiar lines occur in section 27 of In Memoriam and arise from the speaker’s meditation on grief and the value of love.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T16:28:18.626Z"
+}

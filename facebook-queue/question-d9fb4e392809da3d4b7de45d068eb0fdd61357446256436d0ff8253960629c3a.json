@@ -1,0 +1,17 @@
+{
+  "id": "d9fb4e392809da3d4b7de45d068eb0fdd61357446256436d0ff8253960629c3a",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 38,
+  "question": "Which poem presents Venus pursuing Adonis, who resists her advances?",
+  "options": [
+    "Venus and Adonis",
+    "The Rape of Lucrece",
+    "A Lover's Complaint",
+    "The Phoenix and the Turtle"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus and Adonis dramatises the goddess's pursuit of the reluctant young hunter.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T05:28:18.626Z"
+}

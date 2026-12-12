@@ -1,0 +1,17 @@
+{
+  "id": "eb0e1d791d826c2fa9c4651bd780ff742a7bff5faa7c34533b3a99b8ed988f16",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 19,
+  "question": "Alliterative long lines characteristically use:",
+  "options": [
+    "Stressed sound repetition across half-lines",
+    "End rhyme in every line",
+    "A fixed fourteen-syllable pattern",
+    "A repeated refrain"
+  ],
+  "answerIndex": 0,
+  "explanation": "Alliteration links stressed syllables across two half-lines, commonly divided by a caesura.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T18:58:18.626Z"
+}

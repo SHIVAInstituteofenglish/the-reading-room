@@ -1,0 +1,17 @@
+{
+  "id": "fff9b08e04dc792ad36153b7538148756ffdf7218e3049875a7a5c5140e8e226",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 40,
+  "question": "‘The Professor’ is structured as:",
+  "options": [
+    "Epic invocation",
+    "Sonnet sequence",
+    "Nature lyric",
+    "Conversational monologue in Indian English"
+  ],
+  "answerIndex": 3,
+  "explanation": "A talkative professor’s monologue reveals social change and middle-class values.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T03:28:18.626Z"
+}

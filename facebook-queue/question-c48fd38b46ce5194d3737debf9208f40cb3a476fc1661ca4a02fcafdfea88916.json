@@ -1,0 +1,17 @@
+{
+  "id": "c48fd38b46ce5194d3737debf9208f40cb3a476fc1661ca4a02fcafdfea88916",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 20,
+  "question": "Which literary tradition or movement is most closely associated with Rabindranath Tagore in this context?",
+  "options": [
+    "Harlem Renaissance",
+    "Indian lyric and spiritual poetry",
+    "Negritude",
+    "Caribbean postcolonial epic"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tagore’s English Gitanjali was central to his 1913 Nobel recognition; he was the first non-European Literature laureate.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T02:28:18.626Z"
+}

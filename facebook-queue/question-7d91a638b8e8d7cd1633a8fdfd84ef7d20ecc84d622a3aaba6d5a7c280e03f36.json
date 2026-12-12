@@ -1,0 +1,17 @@
+{
+  "id": "7d91a638b8e8d7cd1633a8fdfd84ef7d20ecc84d622a3aaba6d5a7c280e03f36",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 30,
+  "question": "Which pair of words is synonymous? Word set: imperturbable, unflappable, irascible, mercurial.",
+  "options": [
+    "imperturbable — irascible",
+    "imperturbable — unflappable",
+    "unflappable — mercurial",
+    "irascible — mercurial"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both mean not easily upset or agitated.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T01:28:18.626Z"
+}

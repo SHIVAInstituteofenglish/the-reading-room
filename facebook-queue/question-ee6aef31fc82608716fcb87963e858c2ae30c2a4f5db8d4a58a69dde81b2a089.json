@@ -1,0 +1,17 @@
+{
+  "id": "ee6aef31fc82608716fcb87963e858c2ae30c2a4f5db8d4a58a69dde81b2a089",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 30,
+  "question": "Différance suggests that meaning is",
+  "options": [
+    "Guaranteed by a stable centre",
+    "Produced through difference and deferred rather than finally fixed",
+    "Independent of language",
+    "Identical in every context"
+  ],
+  "answerIndex": 1,
+  "explanation": "Différance names the play of difference and deferral through which signification operates, unsettling final self-present meaning.",
+  "topic": "Deconstruction",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T16:28:18.626Z"
+}

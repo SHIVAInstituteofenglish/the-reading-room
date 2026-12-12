@@ -1,0 +1,17 @@
+{
+  "id": "f56d6415ada4b370b0ca13b2d5426176ff07441af2b7cc8ae5c4d484cecad056",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 67,
+  "question": "Type I error occurs when a researcher",
+  "options": [
+    "Fails to reject a false null",
+    "Rejects a true null",
+    "Uses a small sample",
+    "Accepts every hypothesis"
+  ],
+  "answerIndex": 1,
+  "explanation": "Type I error is a false positive.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T12:58:18.626Z"
+}

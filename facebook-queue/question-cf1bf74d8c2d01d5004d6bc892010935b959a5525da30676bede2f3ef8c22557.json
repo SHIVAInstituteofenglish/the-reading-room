@@ -1,0 +1,17 @@
+{
+  "id": "cf1bf74d8c2d01d5004d6bc892010935b959a5525da30676bede2f3ef8c22557",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 14,
+  "question": "What is The Veiled Suite (2009)?",
+  "options": [
+    "A memoir",
+    "A translation of Faiz",
+    "An anthology of ghazals edited by Ali",
+    "A posthumously published collected-poems volume"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Veiled Suite: The Collected Poems was published posthumously in 2009.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T13:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "99b4c10ee5a8014514688e62fe3f3e86824fafb19f717511409d8eeea2bfa1bf",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 5,
+  "question": "Hopkins entered the Society of Jesus (Jesuits) in:",
+  "options": [
+    "1868",
+    "1862",
+    "1877",
+    "1884"
+  ],
+  "answerIndex": 0,
+  "explanation": "After his conversion, Hopkins entered the Jesuit novitiate in 1868.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T19:58:18.626Z"
+}

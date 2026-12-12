@@ -1,0 +1,17 @@
+{
+  "id": "8fb17cce6235bf768353772eff4a21d9f7a276fca9c54c884e9dfdc7d5d75496",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 49,
+  "question": "Which Auden work is a verse commentary on Shakespeare’s The Tempest?",
+  "options": [
+    "The Sea and the Mirror",
+    "The Enchafed Flood",
+    "The Orators",
+    "The Double Man"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Sea and the Mirror: A Commentary on Shakespeare’s The Tempest is Auden’s extended poetic response to the play.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T07:58:18.626Z"
+}

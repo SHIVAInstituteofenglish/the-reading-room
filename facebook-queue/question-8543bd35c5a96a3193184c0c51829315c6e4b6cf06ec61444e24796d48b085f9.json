@@ -1,0 +1,17 @@
+{
+  "id": "8543bd35c5a96a3193184c0c51829315c6e4b6cf06ec61444e24796d48b085f9",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 12,
+  "question": "In which collection does ‘A Birthday’ appear?",
+  "options": [
+    "1866",
+    "1850",
+    "A dramatic monologue",
+    "Goblin Market and Other Poems"
+  ],
+  "answerIndex": 3,
+  "explanation": "‘A Birthday’ is included in the 1862 collection.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T17:58:18.626Z"
+}

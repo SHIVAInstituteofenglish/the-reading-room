@@ -1,0 +1,17 @@
+{
+  "id": "8c599bcc2b1f9a4051c7cab887cd442882e5a53434dc7efe55b179543b1d28ad",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 30,
+  "question": "The Chinese critical term shen-yun is often associated with",
+  "options": [
+    "Aristotelian plot structure",
+    "Resonance, spirit and suggestive poetic atmosphere",
+    "Sanskrit alankara",
+    "English dramatic monologue"
+  ],
+  "answerIndex": 1,
+  "explanation": "Shen-yun is used for spiritual resonance, lingering charm or suggestive atmosphere.",
+  "topic": "Chinese poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T09:28:18.626Z"
+}

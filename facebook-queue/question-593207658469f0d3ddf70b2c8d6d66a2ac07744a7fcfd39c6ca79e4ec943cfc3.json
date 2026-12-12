@@ -1,0 +1,17 @@
+{
+  "id": "593207658469f0d3ddf70b2c8d6d66a2ac07744a7fcfd39c6ca79e4ec943cfc3",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 26,
+  "question": "Number of pilgrims including narrator?",
+  "options": [
+    "Thirty",
+    "Twenty-nine",
+    "Thirty-one",
+    "Thirty-five"
+  ],
+  "answerIndex": 0,
+  "explanation": "The narrator joins twenty-nine others.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T04:28:18.626Z"
+}

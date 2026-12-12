@@ -1,0 +1,17 @@
+{
+  "id": "2b2da50fc2d5968c8009e73edc6f3a876d54c4d4eac96580acc42ce455b64a10",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 23,
+  "question": "Which long narrative poem was published in 1828?",
+  "options": [
+    "The Orphan Girl",
+    "The Harp of India",
+    "The Fakeer of Jungheera",
+    "A Walk by Moonlight"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Fakeer of Jungheera: A Metrical Tale and Other Poems was published in 1828.",
+  "topic": "Publication chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T05:58:18.626Z"
+}

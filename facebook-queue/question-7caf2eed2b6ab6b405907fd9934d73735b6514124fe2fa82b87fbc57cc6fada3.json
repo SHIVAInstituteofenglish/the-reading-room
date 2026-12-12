@@ -1,0 +1,17 @@
+{
+  "id": "7caf2eed2b6ab6b405907fd9934d73735b6514124fe2fa82b87fbc57cc6fada3",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 17,
+  "question": "Clarissa's speech in Canto V introduces a meditation on:",
+  "options": [
+    "The value of good humour and the limits of beauty",
+    "The divine right of kings",
+    "The superiority of blank verse",
+    "The origins of the English sonnet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Clarissa urges good humour and argues that beauty fades, while good sense and a pleasing disposition endure.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T16:28:18.626Z"
+}

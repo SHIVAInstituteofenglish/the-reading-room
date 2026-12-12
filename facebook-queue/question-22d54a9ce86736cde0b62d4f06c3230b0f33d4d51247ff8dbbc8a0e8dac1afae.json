@@ -1,0 +1,17 @@
+{
+  "id": "22d54a9ce86736cde0b62d4f06c3230b0f33d4d51247ff8dbbc8a0e8dac1afae",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 3,
+  "question": "Before committing himself fully to poetry, Keats trained as a:",
+  "options": [
+    "Lawyer",
+    "Surgeon and apothecary",
+    "Clergyman",
+    "Classical schoolmaster"
+  ],
+  "answerIndex": 1,
+  "explanation": "He apprenticed to surgeon Thomas Hammond and studied at Guy’s Hospital before abandoning medicine for poetry.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T01:58:18.626Z"
+}

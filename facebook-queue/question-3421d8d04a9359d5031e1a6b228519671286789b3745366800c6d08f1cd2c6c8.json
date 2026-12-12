@@ -1,0 +1,17 @@
+{
+  "id": "3421d8d04a9359d5031e1a6b228519671286789b3745366800c6d08f1cd2c6c8",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 30,
+  "question": "Which statement about Daruwalla's relation to landscape is most accurate?",
+  "options": [
+    "Landscape is merely decorative and detached from people",
+    "He rejects geographical description altogether",
+    "He writes only abstract nature lyrics",
+    "Landscape often becomes a medium for history, conflict and human experience"
+  ],
+  "answerIndex": 3,
+  "explanation": "His landscape poems connect place with memory, history, politics and human vulnerability.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T18:28:18.626Z"
+}

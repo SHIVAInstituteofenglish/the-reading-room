@@ -1,0 +1,17 @@
+{
+  "id": "23ccf3b47859a56800655a6f76d1112d7c5ff6c2c0d3a35faefdbef9a6bc1901",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 5,
+  "question": "Nissim Ezekiel’s ‘Night of the Scorpion’ is narrated primarily through",
+  "options": [
+    "A retrospective first-person speaker recalling childhood",
+    "A detached omniscient voice",
+    "A village priest’s monologue",
+    "A chorus of villagers"
+  ],
+  "answerIndex": 0,
+  "explanation": "The adult speaker recalls his mother’s scorpion-stung night from childhood, combining remembered scene, communal voices and reflective distance.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T22:58:18.626Z"
+}

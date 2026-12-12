@@ -1,0 +1,17 @@
+{
+  "id": "806ddbe90482912d0f2ff462fe7cdf2967ee008d11699674132c60fcf47e4529",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 39,
+  "question": "A translation preserves denotation but loses rhythm and cultural associations. What is the best judgement?",
+  "options": [
+    "It is fully equivalent because dictionary meanings survive.",
+    "It is necessarily inaccurate in every respect.",
+    "Only rhyme determines translation quality.",
+    "It preserves some semantic content while altering formal and cultural effects."
+  ],
+  "answerIndex": 3,
+  "explanation": "Poetic translation negotiates semantic, prosodic, sonic and cultural dimensions.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T11:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "484cb2ba505ced4654be767dc177441680c7f06515b6945dffef7630db145e32",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 1,
+  "question": "PASSAGE 1: The Weaver's Song\nThe shuttle crosses, thread by thread;\nno king can wear the cloth alone.\nThe loom remembers every hand,\nthough ledgers write the merchant's name.\n\nThe shuttle and loom foreground:",
+  "options": [
+    "Collective labour obscured by commercial ownership",
+    "The solitary genius of a royal poet",
+    "The decline of all craft traditions",
+    "A conflict between two religions"
+  ],
+  "answerIndex": 0,
+  "explanation": "The loom depends on many hands, while the ledger records the merchant. The poem distinguishes collective production from ownership and credit structures that conceal workers. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Weaver's Song · Labour and ideology",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T17:28:18.626Z"
+}

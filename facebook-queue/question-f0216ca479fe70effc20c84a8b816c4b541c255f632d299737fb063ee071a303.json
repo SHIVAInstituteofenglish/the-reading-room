@@ -1,0 +1,17 @@
+{
+  "id": "f0216ca479fe70effc20c84a8b816c4b541c255f632d299737fb063ee071a303",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 47,
+  "question": "Who developed the concept of “horizon of expectations”?",
+  "options": [
+    "Wolfgang Iser",
+    "Gadamer",
+    "Paul Ricoeur",
+    "Hans Robert Jauss"
+  ],
+  "answerIndex": 3,
+  "explanation": "Jauss uses the horizon of expectations to explain how readers’ historically situated assumptions shape reception.",
+  "topic": "Reception theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T01:28:18.626Z"
+}

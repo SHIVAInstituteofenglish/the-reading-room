@@ -1,0 +1,17 @@
+{
+  "id": "ea7336fa5796c88d38c107822417424c2b371f724dd1a6ecf280a0499a1053a5",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 39,
+  "question": "A narrator admits forgetting key details. What distinction must a reader maintain?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 2,
+  "explanation": "The reader separates the speaker’s limited knowledge from textual evidence for inference.",
+  "topic": "Narrative knowledge",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T16:58:18.626Z"
+}

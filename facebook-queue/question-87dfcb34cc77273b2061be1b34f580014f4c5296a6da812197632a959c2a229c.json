@@ -1,0 +1,17 @@
+{
+  "id": "87dfcb34cc77273b2061be1b34f580014f4c5296a6da812197632a959c2a229c",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 49,
+  "question": "Which publication sequence is chronologically correct?",
+  "options": [
+    "Poems (1827), The Fakeer of Jungheera (1828)",
+    "The Fakeer of Jungheera (1827), Poems (1828)",
+    "The East Indian (1827), Poems (1831)",
+    "The Harp of India (1831), Poems (1832)"
+  ],
+  "answerIndex": 0,
+  "explanation": "Derozio’s first collection Poems appeared in 1827, followed by The Fakeer of Jungheera: A Metrical Tale and Other Poems in 1828.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T18:58:18.626Z"
+}

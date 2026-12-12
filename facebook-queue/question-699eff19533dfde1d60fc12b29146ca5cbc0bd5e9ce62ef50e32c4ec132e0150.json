@@ -1,0 +1,17 @@
+{
+  "id": "699eff19533dfde1d60fc12b29146ca5cbc0bd5e9ce62ef50e32c4ec132e0150",
+  "file": "linguistics-language/master-examination.html",
+  "number": 6,
+  "question": "[Foundations] The smallest contrastive sound unit is a:",
+  "options": [
+    "Morpheme",
+    "Phoneme",
+    "Word",
+    "Clause"
+  ],
+  "answerIndex": 1,
+  "explanation": "A phoneme distinguishes meaning but does not itself necessarily carry meaning.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-07T03:58:18.626Z"
+}

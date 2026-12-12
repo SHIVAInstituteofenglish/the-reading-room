@@ -1,0 +1,17 @@
+{
+  "id": "d57ba06c364969aac8468ed523b7c7b7dbb5754e26c33112be92b90a7db3e5ac",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 42,
+  "question": "Which poem uses a cloud as a speaking persona to describe the water cycle and natural transformation?",
+  "options": [
+    "The Cloud",
+    "The Sensitive Plant",
+    "The Witch of Atlas",
+    "The Fugitives"
+  ],
+  "answerIndex": 0,
+  "explanation": "In The Cloud, the cloud narrates its movements through evaporation, rain, lightning and renewal.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T05:28:18.626Z"
+}

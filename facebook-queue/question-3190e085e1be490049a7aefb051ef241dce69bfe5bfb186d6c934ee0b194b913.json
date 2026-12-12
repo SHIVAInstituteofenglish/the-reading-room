@@ -1,0 +1,17 @@
+{
+  "id": "3190e085e1be490049a7aefb051ef241dce69bfe5bfb186d6c934ee0b194b913",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 20,
+  "question": "A familiar literary phrase appears in a polluted urban setting. How does the allusion work?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary.",
+    "The pattern should be related to the poem’s developing argument and tone."
+  ],
+  "answerIndex": 3,
+  "explanation": "It activates inherited associations and revises them through contemporary contrast.",
+  "topic": "Allusion",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T07:28:18.626Z"
+}

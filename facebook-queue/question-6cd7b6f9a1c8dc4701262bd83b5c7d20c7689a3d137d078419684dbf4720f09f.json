@@ -1,0 +1,17 @@
+{
+  "id": "6cd7b6f9a1c8dc4701262bd83b5c7d20c7689a3d137d078419684dbf4720f09f",
+  "file": "ugc-net-english-june-2007-paper-ii.html",
+  "number": 8,
+  "question": "Select the matching pair:",
+  "options": [
+    "The Book of the Duchess: Blanche of Leicester",
+    "The Canterbury Tales: The Host of the Tabard",
+    "Troilus and Criseyde: Squire",
+    "The Parliament of Birds: St. Agnes's Eve"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Host of the Tabard is the innkeeper in The Canterbury Tales. Blanche was Duchess of Lancaster, not Leicester.",
+  "topic": "Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-04-09T10:58:18.626Z"
+}

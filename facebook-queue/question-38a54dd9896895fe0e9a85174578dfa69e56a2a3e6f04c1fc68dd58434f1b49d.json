@@ -1,0 +1,17 @@
+{
+  "id": "38a54dd9896895fe0e9a85174578dfa69e56a2a3e6f04c1fc68dd58434f1b49d",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 47,
+  "question": "Which poem-device pairing is correct?",
+  "options": [
+    "The Flea—compass",
+    "A Valediction—compass",
+    "The Sun Rising—phoenix",
+    "The Canonization—flea"
+  ],
+  "answerIndex": 1,
+  "explanation": "The compass is central to A Valediction: Forbidding Mourning.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8e5ac61e9dd3b455a7a9a5a92ef9e49c9a5d3844742bf5d56dc4efdaf8e613ab",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 13,
+  "question": "In The Rape of the Lock, the Baron is the character who:",
+  "options": [
+    "Cuts Belinda's lock",
+    "Leads the sylphs",
+    "Writes the poem's dedication",
+    "Defeats the gnomes"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Baron takes the lock of Belinda's hair, transforming a social slight into the poem's mock-heroic crisis.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T14:28:18.626Z"
+}

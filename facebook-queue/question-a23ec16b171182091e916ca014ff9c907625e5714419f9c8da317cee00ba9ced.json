@@ -1,0 +1,17 @@
+{
+  "id": "a23ec16b171182091e916ca014ff9c907625e5714419f9c8da317cee00ba9ced",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 31,
+  "question": "Spain 1937 is connected with which conflict?",
+  "options": [
+    "The Boer War",
+    "The First World War",
+    "The Russian Civil War",
+    "The Spanish Civil War"
+  ],
+  "answerIndex": 3,
+  "explanation": "Spain 1937 responds to the Spanish Civil War and the political choices confronting intellectuals.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T22:58:18.626Z"
+}

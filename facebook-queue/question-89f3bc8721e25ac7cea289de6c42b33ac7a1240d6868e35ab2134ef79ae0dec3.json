@@ -1,0 +1,17 @@
+{
+  "id": "89f3bc8721e25ac7cea289de6c42b33ac7a1240d6868e35ab2134ef79ae0dec3",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 4,
+  "question": "The repeated “perhaps” begins four stanzas. Its effect is:",
+  "options": [
+    "Certainty",
+    "Absence of tone",
+    "Proof of disbelief",
+    "Hesitation made into a structural rhythm"
+  ],
+  "answerIndex": 3,
+  "explanation": "Repetition formalises uncertainty, while each context modifies its force.",
+  "topic": "Modality",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T22:28:18.626Z"
+}

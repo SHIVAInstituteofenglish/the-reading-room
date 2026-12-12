@@ -1,0 +1,17 @@
+{
+  "id": "033e944f5720c8e80c146cf642edfdd0cfea16e02c69fd0eb97793abd392e989",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 38,
+  "question": "Dickinson’s dashes and capitals shape",
+  "options": [
+    "typographical errors only",
+    "pauses, emphasis and syntactic uncertainty",
+    "missing stanzas",
+    "absence of metaphor"
+  ],
+  "answerIndex": 1,
+  "explanation": "Typography contributes to rhythm, ambiguity and thought.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T05:28:18.626Z"
+}

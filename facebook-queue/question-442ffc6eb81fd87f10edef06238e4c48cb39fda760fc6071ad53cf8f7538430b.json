@@ -1,0 +1,17 @@
+{
+  "id": "442ffc6eb81fd87f10edef06238e4c48cb39fda760fc6071ad53cf8f7538430b",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 22,
+  "question": "The widening gyre suggests:",
+  "options": [
+    "A stable settlement",
+    "The breakdown of an established historical order",
+    "An astronomical event",
+    "Pastoral innocence"
+  ],
+  "answerIndex": 1,
+  "explanation": "The expanding gyre figures the loss of coherence in an established order.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "45d0916e43ac608a8b20b50aa5f87de3d22c31e32a2fe4d49d1fb91dfb0aefb5",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 38,
+  "question": "Bright Star is best described as:",
+  "options": [
+    "A sonnet meditating on steadfastness, love and permanence",
+    "A mock-epic in couplets",
+    "A political ballad about Peterloo",
+    "A dramatic monologue by Apollo"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sonnet imagines the star’s steadfastness while desiring living human intimacy rather than cold isolation.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c0c489fa549978be44d330d40d4acbcba4b5d66ef26e9e3e36e642c739143683",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 9,
+  "question": "The first two cantos of Childe Harold’s Pilgrimage draw substantially on Byron’s:",
+  "options": [
+    "Travels through Portugal, Spain, Albania and Greece",
+    "Military service in India",
+    "Arctic expedition",
+    "Residence in North America"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem transforms travel experience into reflections on history, politics, landscape and the self.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T08:58:18.626Z"
+}

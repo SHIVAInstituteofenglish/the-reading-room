@@ -1,0 +1,17 @@
+{
+  "id": "3cf21e59eb9540b7a9e380e8c19fca2cfc5f4e2d396b0b6ab4291139275218dd",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 20,
+  "question": "Which interpretive principle best applies? An internal pause within a poetic line is",
+  "options": [
+    "Refrain",
+    "Feminine ending",
+    "Consonance",
+    "Caesura"
+  ],
+  "answerIndex": 3,
+  "explanation": "A caesura is an internal pause whose placement shapes pace, emphasis and metrical expectation.",
+  "topic": "Lineation",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T00:28:18.626Z"
+}

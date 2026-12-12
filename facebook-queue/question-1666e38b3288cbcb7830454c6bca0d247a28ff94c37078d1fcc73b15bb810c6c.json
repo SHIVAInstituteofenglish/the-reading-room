@@ -1,0 +1,17 @@
+{
+  "id": "1666e38b3288cbcb7830454c6bca0d247a28ff94c37078d1fcc73b15bb810c6c",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 42,
+  "question": "Which poet's collection A Rain of Rites appeared in 1976?",
+  "options": [
+    "Keki N. Daruwalla",
+    "Arun Kolatkar",
+    "Dom Moraes",
+    "Jayanta Mahapatra"
+  ],
+  "answerIndex": 3,
+  "explanation": "Jayanta Mahapatra is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T00:58:18.626Z"
+}

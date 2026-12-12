@@ -1,0 +1,17 @@
+{
+  "id": "75f1aa661d861853161856b45825d6b36c4cb6a237ac0ea5abba8636a87fa790",
+  "file": "chronology-matching-practice.html",
+  "number": 3,
+  "question": "Arrange the following works by publication, earliest to latest: (i) The Spanish Tragedy (ii) Doctor Faustus (iii) Volpone (iv) The Duchess of Malfi",
+  "options": [
+    "i, ii, iii, iv",
+    "ii, i, iv, iii",
+    "iii, iv, i, ii",
+    "iv, iii, ii, i"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Spanish Tragedy was printed in 1592; Doctor Faustus in 1604 (with an earlier performance history); Volpone in 1606; The Duchess of Malfi in 1623 (performed earlier). The order is approximate because performance and print dates differ.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T11:58:18.626Z"
+}

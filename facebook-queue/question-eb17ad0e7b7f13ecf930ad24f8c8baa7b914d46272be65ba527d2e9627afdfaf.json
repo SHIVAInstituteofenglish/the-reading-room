@@ -1,0 +1,17 @@
+{
+  "id": "eb17ad0e7b7f13ecf930ad24f8c8baa7b914d46272be65ba527d2e9627afdfaf",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 32,
+  "question": "Of Dramatic Poesy compares?",
+  "options": [
+    "Ancient and modern; French and English drama",
+    "Epic and lyric only",
+    "Medieval morality plays",
+    "Opera and ballad"
+  ],
+  "answerIndex": 0,
+  "explanation": "The essay debates ancient versus modern and French versus English drama.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "deff6820c83b79ff05845ac908eeed25d24a59e4e8e7615bcca30c58ec0aaf04",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 45,
+  "question": "Which pairing is correct?",
+  "options": [
+    "Du Fu — regulated Chinese verse",
+    "Basho — Ars Poetica",
+    "Horace — Natyashastra",
+    "Anandavardhana — Poetics"
+  ],
+  "answerIndex": 0,
+  "explanation": "Du Fu is a major Tang poet associated with regulated verse; the other pairings confuse traditions.",
+  "topic": "Comparative literature",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T16:58:18.626Z"
+}

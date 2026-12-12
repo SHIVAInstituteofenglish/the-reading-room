@@ -1,0 +1,17 @@
+{
+  "id": "fe5f48f76b82c3c5057478db3ff076e87a4cc319150c81df0f38197ade75e0dc",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 47,
+  "question": "The quotation “What happens to a dream deferred?” is from which poem?",
+  "options": [
+    "I, Too",
+    "Theme for English B",
+    "Harlem",
+    "Mother to Son"
+  ],
+  "answerIndex": 2,
+  "explanation": "Harlem explores deferred aspiration through questions and similes.",
+  "topic": "Langston Hughes",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T02:28:18.626Z"
+}

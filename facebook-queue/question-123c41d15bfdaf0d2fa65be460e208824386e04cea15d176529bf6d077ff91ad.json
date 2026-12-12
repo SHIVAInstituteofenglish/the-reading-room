@@ -1,0 +1,17 @@
+{
+  "id": "123c41d15bfdaf0d2fa65be460e208824386e04cea15d176529bf6d077ff91ad",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 6,
+  "question": "Which statement correctly identifies profession beyond poetry?",
+  "options": [
+    "Judge",
+    "Graphic artist and advertising art director",
+    "Civil engineer",
+    "Sanskrit professor"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct answer is Graphic artist and advertising art director. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T13:58:18.626Z"
+}

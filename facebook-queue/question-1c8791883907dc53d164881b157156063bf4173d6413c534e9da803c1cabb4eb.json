@@ -1,0 +1,17 @@
+{
+  "id": "1c8791883907dc53d164881b157156063bf4173d6413c534e9da803c1cabb4eb",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 48,
+  "question": "UNSEEN POEM 10: The Seed\nA seed divides the patient ground;\nNo trumpet marks its hidden art.\nThe dark is not a wall of sound,\nBut soil that lends the root a start.\n\n'The dark is not a wall of sound' is striking because it:",
+  "options": [
+    "Describes a noisy room literally",
+    "Combines sensory domains to challenge darkness as obstruction",
+    "Identifies a wall as the seed's enemy",
+    "Describes a trumpet"
+  ],
+  "answerIndex": 1,
+  "explanation": "The line combines darkness and sound, then denies that darkness is a solid barrier. It complicates the metaphor and invites reinterpretation. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Seed · Language",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T15:28:18.626Z"
+}

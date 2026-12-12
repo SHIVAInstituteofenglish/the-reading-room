@@ -1,0 +1,17 @@
+{
+  "id": "4d8f674545baa503b91883fe2e335584e42d46b378b93ef29605f756a6af1496",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 30,
+  "question": "‘An Introduction’ first appeared in which collection?",
+  "options": [
+    "Only the Soul Knows How to Sing",
+    "Summer in Calcutta",
+    "The Descendants",
+    "The Anamalai Poems"
+  ],
+  "answerIndex": 1,
+  "explanation": "‘An Introduction’ is associated with Summer in Calcutta, the 1965 collection.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T17:28:18.626Z"
+}

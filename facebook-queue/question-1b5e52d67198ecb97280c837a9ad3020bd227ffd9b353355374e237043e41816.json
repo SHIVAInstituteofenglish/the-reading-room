@@ -1,0 +1,17 @@
+{
+  "id": "1b5e52d67198ecb97280c837a9ad3020bd227ffd9b353355374e237043e41816",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 30,
+  "question": "Who wrote 'Subh-e-Azadi' and was a Progressive Writers' Movement poet?",
+  "options": [
+    "Mir Taqi Mir",
+    "Wali Dakhni",
+    "Faiz Ahmed Faiz",
+    "Amir Khusro"
+  ],
+  "answerIndex": 2,
+  "explanation": "Faiz Ahmed Faiz is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T18:58:18.626Z"
+}

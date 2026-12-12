@@ -1,0 +1,17 @@
+{
+  "id": "4b2b41aa5e70100a618e6ad1d001a651c6b3b522bd461da88a9d0fc93cc4f3f8",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 16,
+  "question": "In Aristotle’s account, hamartia is best understood as",
+  "options": [
+    "A comic misunderstanding",
+    "An error or misjudgement contributing to a reversal",
+    "A villain’s deliberate wickedness",
+    "The final chorus song"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hamartia is commonly understood as an error or frailty rather than an inherited moral defect; it helps generate tragic reversal.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T00:28:18.626Z"
+}

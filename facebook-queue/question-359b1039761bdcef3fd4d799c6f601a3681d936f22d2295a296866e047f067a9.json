@@ -1,0 +1,17 @@
+{
+  "id": "359b1039761bdcef3fd4d799c6f601a3681d936f22d2295a296866e047f067a9",
+  "file": "ugc-net-english-june-2012-paper-ii.html",
+  "number": 42,
+  "question": "Which statement about Chaucer is NOT correct?",
+  "options": [
+    "Chaucer used rhyme royal in some major poems.",
+    "Chaucer wrote The Legend of Good Women.",
+    "Chaucer wrote in English when court poetry was often in Anglo-Norman and Latin.",
+    "Chaucer wrote The Book Named the Governor."
+  ],
+  "answerIndex": 3,
+  "explanation": "The Book Named the Governor was written by Sir Thomas Elyot, not Chaucer.",
+  "topic": "Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-04-11T02:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e5cd607e08747b33bce0bb60ea495ab1b8181ce83ed66e82a19c86ff1fc63b06",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 23,
+  "question": "The Lady of Shalott is confined in a tower on:",
+  "options": [
+    "The island of Avalon",
+    "An island near Camelot",
+    "The Isle of Wight",
+    "The banks of the Thames"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Lady lives on an island near Camelot and sees the world indirectly through a mirror.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T20:28:18.626Z"
+}

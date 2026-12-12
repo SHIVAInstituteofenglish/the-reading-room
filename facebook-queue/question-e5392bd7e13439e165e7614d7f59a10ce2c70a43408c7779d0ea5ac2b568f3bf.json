@@ -1,0 +1,17 @@
+{
+  "id": "e5392bd7e13439e165e7614d7f59a10ce2c70a43408c7779d0ea5ac2b568f3bf",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 30,
+  "question": "Which literary tradition or movement is most closely associated with Mirza Ghalib in this context?",
+  "options": [
+    "Tang dynasty Chinese poetry",
+    "Urdu and Persian ghazal",
+    "Japanese haibun and haiku",
+    "Persian ghazal"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ghalib’s verse is renowned for philosophical reflection, ambiguity and compressed wit.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T11:58:18.626Z"
+}

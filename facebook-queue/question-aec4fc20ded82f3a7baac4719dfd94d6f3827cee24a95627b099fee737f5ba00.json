@@ -1,0 +1,17 @@
+{
+  "id": "aec4fc20ded82f3a7baac4719dfd94d6f3827cee24a95627b099fee737f5ba00",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 16,
+  "question": "Which work appeared in 1579 and helped establish Edmund Spenser’s poetic reputation?",
+  "options": [
+    "The Shepheardes Calender",
+    "The Faerie Queene, Books I–III",
+    "Amoretti",
+    "Epithalamion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Shepheardes Calender (1579), a sequence of twelve eclogues, announced Spenser as a major poet.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T03:28:18.626Z"
+}

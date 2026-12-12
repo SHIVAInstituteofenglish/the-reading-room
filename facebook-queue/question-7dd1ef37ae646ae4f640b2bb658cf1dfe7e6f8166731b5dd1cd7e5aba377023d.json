@@ -1,0 +1,17 @@
+{
+  "id": "7dd1ef37ae646ae4f640b2bb658cf1dfe7e6f8166731b5dd1cd7e5aba377023d",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 48,
+  "question": "Keats died in which city?",
+  "options": [
+    "London",
+    "Rome",
+    "Naples",
+    "Athens"
+  ],
+  "answerIndex": 1,
+  "explanation": "Keats died in Rome on 23 February 1821 and was buried in the Protestant Cemetery.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T00:28:18.626Z"
+}

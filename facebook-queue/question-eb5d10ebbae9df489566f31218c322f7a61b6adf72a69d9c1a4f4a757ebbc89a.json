@@ -1,0 +1,17 @@
+{
+  "id": "eb5d10ebbae9df489566f31218c322f7a61b6adf72a69d9c1a4f4a757ebbc89a",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 16,
+  "question": "UNSEEN POEM 4: Museum of Dust\nBehind the glass, a soldier's shoe\nKeeps the shape of someone gone.\nThe label offers what is true;\nThe leather keeps what travelled on.\n\nThe shoe keeping 'the shape of someone gone' foregrounds:",
+  "options": [
+    "The permanence of military glory",
+    "An absent individual preserved through an object",
+    "The curator's complete historical certainty",
+    "The comfort of display"
+  ],
+  "answerIndex": 1,
+  "explanation": "The shoe preserves an outline but not the person. Its shape makes absence tangible without restoring the missing individual's voice. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Museum of Dust · Object",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T23:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fa4b9263dbde601a669efcb6e718c920a1d4106d18049da951280c1e9b468cb2",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 50,
+  "question": "Which statement best captures Shelley’s political imagination?",
+  "options": [
+    "He links liberation from tyranny with moral transformation and the power of nonviolent resistance",
+    "He advocates absolute monarchy",
+    "He rejects all social and political themes",
+    "He regards poetry as merely decorative entertainment"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley’s radical idealism connects political freedom, human sympathy and the imaginative transformation of society.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T09:28:18.626Z"
+}

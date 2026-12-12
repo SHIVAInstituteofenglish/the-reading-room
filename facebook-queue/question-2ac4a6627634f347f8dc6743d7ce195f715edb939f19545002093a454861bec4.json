@@ -1,0 +1,17 @@
+{
+  "id": "2ac4a6627634f347f8dc6743d7ce195f715edb939f19545002093a454861bec4",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 30,
+  "question": "‘Enterprise’ is commonly interpreted as an allegory of:",
+  "options": [
+    "Military campaign",
+    "Collective pilgrimage or quest",
+    "Courtroom trial",
+    "Trade voyage"
+  ],
+  "answerIndex": 1,
+  "explanation": "The journey becomes a spiritual and existential quest whose idealism is undermined.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T22:28:18.626Z"
+}

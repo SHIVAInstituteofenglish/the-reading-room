@@ -1,0 +1,17 @@
+{
+  "id": "221f5373a7e5a985279c5d79448a14c5b95e17d078b922ed404267c12b1e6d10",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 46,
+  "question": "Yeats’s system of interlocking historical gyres is elaborated in",
+  "options": [
+    "The Sacred Wood",
+    "A Vision",
+    "The Golden Bough",
+    "The Renaissance"
+  ],
+  "answerIndex": 1,
+  "explanation": "A Vision presents Yeats’s esoteric system of historical cycles, phases and interpenetrating gyres.",
+  "topic": "Symbolic system",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T01:58:18.626Z"
+}

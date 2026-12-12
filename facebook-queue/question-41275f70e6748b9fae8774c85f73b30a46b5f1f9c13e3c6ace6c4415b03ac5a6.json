@@ -1,0 +1,17 @@
+{
+  "id": "41275f70e6748b9fae8774c85f73b30a46b5f1f9c13e3c6ace6c4415b03ac5a6",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 38,
+  "question": "Which poetic traditions shaped her early verse?",
+  "options": [
+    "Anglo-Saxon epic alone",
+    "British Romantic and Victorian lyric traditions",
+    "French Symbolism alone",
+    "Modernist free verse alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Her early work engages with English Romantic and Victorian lyric conventions and Indian subjects.",
+  "topic": "Influences",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T19:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a900960da94f46da5fc63f85bb7cb7750623d5391aba1e13515e06fe13edc438",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 43,
+  "question": "The line “To err is human; to forgive, divine” appears in:",
+  "options": [
+    "An Essay on Criticism",
+    "An Essay on Man",
+    "The Dunciad",
+    "The Rape of the Lock"
+  ],
+  "answerIndex": 1,
+  "explanation": "The maxim occurs in An Essay on Man, Epistle II, in a discussion of human frailty and forgiveness.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T05:28:18.626Z"
+}

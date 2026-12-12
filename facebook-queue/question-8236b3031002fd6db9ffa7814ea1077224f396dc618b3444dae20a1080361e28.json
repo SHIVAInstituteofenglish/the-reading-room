@@ -1,0 +1,17 @@
+{
+  "id": "8236b3031002fd6db9ffa7814ea1077224f396dc618b3444dae20a1080361e28",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 40,
+  "question": "Which anthology did Larkin edit in 1973?",
+  "options": [
+    "The Oxford Book of English Prose",
+    "The Faber Book of Modern Verse",
+    "The Golden Treasury",
+    "The Oxford Book of Twentieth Century English Verse"
+  ],
+  "answerIndex": 3,
+  "explanation": "Larkin edited The Oxford Book of Twentieth Century English Verse, published in 1973.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T05:28:18.626Z"
+}

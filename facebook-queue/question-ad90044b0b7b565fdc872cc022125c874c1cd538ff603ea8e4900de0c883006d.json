@@ -1,0 +1,17 @@
+{
+  "id": "ad90044b0b7b565fdc872cc022125c874c1cd538ff603ea8e4900de0c883006d",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 33,
+  "question": "What is the qafia in a ghazal?",
+  "options": [
+    "The rhyme immediately preceding the radif",
+    "The poet's signature",
+    "The metre of the first line",
+    "The title couplet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Qafia refers to the rhyme that occurs immediately before the repeated radif.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T23:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a39a3dad6e9c0be58d1cd302cec7d73851ff56c6f09863510c80d8cc26f166d0",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 31,
+  "question": "The quotation “Love bade me welcome” is from which poem?",
+  "options": [
+    "The Collar",
+    "The Pulley",
+    "Love (III)",
+    "Easter Wings"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem dramatises divine welcome and human hesitation.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T18:28:18.626Z"
+}

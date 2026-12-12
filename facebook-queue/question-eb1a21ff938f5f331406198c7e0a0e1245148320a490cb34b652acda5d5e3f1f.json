@@ -1,0 +1,17 @@
+{
+  "id": "eb1a21ff938f5f331406198c7e0a0e1245148320a490cb34b652acda5d5e3f1f",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 40,
+  "question": "Which was Kolatkar's early Marathi collection published in 1965?",
+  "options": [
+    "Jejuri",
+    "Kala Ghoda Poems",
+    "The Striders",
+    "Close the Sky, Tenants"
+  ],
+  "answerIndex": 3,
+  "explanation": "Close the Sky, Tenants is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T23:58:18.626Z"
+}

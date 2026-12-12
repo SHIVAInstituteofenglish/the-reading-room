@@ -1,0 +1,17 @@
+{
+  "id": "0341a3b1996f70b2c637f649741feae25fe30e8e43f82343387d0f9c4e5dc6db",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 30,
+  "question": "The variants [pʰ] and [p] in complementary distribution are typically analysed as:",
+  "options": [
+    "Separate phonemes",
+    "Allophones of one phoneme",
+    "Free morphemes",
+    "Distinct lexemes"
+  ],
+  "answerIndex": 1,
+  "explanation": "Predictable variants in complementary distribution are commonly treated as allophones of one phoneme.",
+  "topic": "Linguistics",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T18:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8c1c685404d773715c355808c50dece3f0883590e939defdb83ce634677f1b6d",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 38,
+  "question": "A polished memorial bears illegible names. The strongest inference is:",
+  "options": [
+    "the monument is fictional.",
+    "public monumentality contrasts with failed remembrance.",
+    "the speaker admires polish without qualification.",
+    "the names are irrelevant."
+  ],
+  "answerIndex": 1,
+  "explanation": "The contrast exposes a gap between maintaining a monument and preserving the identities it commemorates.",
+  "topic": "Memory",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T07:58:18.626Z"
+}

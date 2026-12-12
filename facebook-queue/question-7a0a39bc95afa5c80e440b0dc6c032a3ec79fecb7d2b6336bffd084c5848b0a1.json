@@ -1,0 +1,17 @@
+{
+  "id": "7a0a39bc95afa5c80e440b0dc6c032a3ec79fecb7d2b6336bffd084c5848b0a1",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 47,
+  "question": "THEORY PASSAGE 10: The Last Orchard\nThe orchard ends where engines start;\na blackbird nests inside a sign.\nThe road is straight upon the plan;\nthe roots keep crossing every line.\n\nThe blackbird nesting inside a sign suggests that:",
+  "options": [
+    "Nature is entirely excluded from cities",
+    "The sign has no meaning",
+    "Nonhuman life adapts within human-made structures",
+    "The bird is a metaphor for the road"
+  ],
+  "answerIndex": 2,
+  "explanation": "The blackbird nests within a sign, occupying a structure intended for human information. The image shows nonhuman life adapting within built environments. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Last Orchard · More-than-human agency",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T01:58:18.626Z"
+}

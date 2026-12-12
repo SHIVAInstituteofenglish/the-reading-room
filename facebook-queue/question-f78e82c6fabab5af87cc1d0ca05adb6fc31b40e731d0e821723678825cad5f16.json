@@ -1,0 +1,17 @@
+{
+  "id": "f78e82c6fabab5af87cc1d0ca05adb6fc31b40e731d0e821723678825cad5f16",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 18,
+  "question": "UNSEEN POEM 4: Museum of Dust\nBehind the glass, a soldier's shoe\nKeeps the shape of someone gone.\nThe label offers what is true;\nThe leather keeps what travelled on.\n\n'What travelled on' works because it:",
+  "options": [
+    "Names a battle and date",
+    "Explains shoe manufacture",
+    "Suggests a life through metonymic detail",
+    "Turns the soldier into an employee"
+  ],
+  "answerIndex": 2,
+  "explanation": "The shoe stands metonymically for its wearer. The phrase hints at bodily experience that the label cannot narrate. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Museum of Dust · Metonymy",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T00:28:18.626Z"
+}

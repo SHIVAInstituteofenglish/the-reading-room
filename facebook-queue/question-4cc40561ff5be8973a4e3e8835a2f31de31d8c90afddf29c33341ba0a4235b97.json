@@ -1,0 +1,17 @@
+{
+  "id": "4cc40561ff5be8973a4e3e8835a2f31de31d8c90afddf29c33341ba0a4235b97",
+  "file": "chronology-400-british-literature.html",
+  "number": 7,
+  "question": "In which year was Utopia first published (or conventionally dated)?",
+  "options": [
+    "1516",
+    "1526",
+    "1506",
+    "1541"
+  ],
+  "answerIndex": 0,
+  "explanation": "Utopia is conventionally dated to 1516. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T00:58:18.626Z"
+}

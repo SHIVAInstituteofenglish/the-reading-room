@@ -1,0 +1,17 @@
+{
+  "id": "06011a5604733bc0db015144beea495fd334fb6785e549eec8e94c448282cb44",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 8,
+  "question": "Structure of The Book of the Duchess?",
+  "options": [
+    "Dream vision",
+    "Verse chronicle",
+    "Morality play",
+    "Pastoral eclogue"
+  ],
+  "answerIndex": 0,
+  "explanation": "The narrator falls asleep and dreams a symbolic encounter.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T19:28:18.626Z"
+}

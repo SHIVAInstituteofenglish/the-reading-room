@@ -1,0 +1,15 @@
+{
+  "id": "90c0f02f60b4c0bd7ae83da865fcb18dd9157ecf205df9da88601ddca673f1d4",
+  "file": "tests/fiction-prose.html",
+  "number": 38,
+  "question": "A novel exploring psychological interiority?",
+  "options": [
+    "Omniscient narrator",
+    "Psychological novel"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-28T10:28:18.626Z"
+}

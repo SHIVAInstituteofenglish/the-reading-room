@@ -1,0 +1,17 @@
+{
+  "id": "01b9e5788afa923c950052c3f83dce4dc614ad0b28ac5419436a00056d6a2464",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 13,
+  "question": "A dramatic monologue characteristically has",
+  "options": [
+    "a speaker addressing a silent auditor while revealing character",
+    "an omniscient narrator",
+    "two equal speakers addressing the audience",
+    "no implied situation"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker’s address to an implied listener and often unintended self-revelation are central features.",
+  "topic": "D",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T12:28:18.626Z"
+}

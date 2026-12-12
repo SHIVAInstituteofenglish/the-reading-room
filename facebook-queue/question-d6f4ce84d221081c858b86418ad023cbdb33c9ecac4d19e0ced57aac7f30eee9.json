@@ -1,0 +1,17 @@
+{
+  "id": "d6f4ce84d221081c858b86418ad023cbdb33c9ecac4d19e0ced57aac7f30eee9",
+  "file": "advanced-reader-response-literary-theory-50-question-challenge.html",
+  "number": 41,
+  "question": "Which scholar is most directly associated with implied author?",
+  "options": [
+    "Claude Lévi-Strauss",
+    "Vladimir Propp",
+    "Wayne C. Booth",
+    "Ferdinand de Saussure"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wayne C. Booth is associated with implied author. The implied author is distinct from the flesh-and-blood writer and the narrator.",
+  "topic": "implied author",
+  "kind": "question",
+  "scheduledAt": "2026-12-19T20:28:18.626Z"
+}

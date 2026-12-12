@@ -1,0 +1,17 @@
+{
+  "id": "6312a24b4e957984358b9da5cb54d2e9991e1da36375f2744e1fb6fc715beff1",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 14,
+  "question": "In the Letter to Raleigh, Spenser explains that The Faerie Queene aims to:",
+  "options": [
+    "Fashion a gentleman or noble person in virtuous and gentle discipline",
+    "Record the history of the Norman Conquest",
+    "Defend the use of prose over poetry",
+    "Translate Virgil line by line"
+  ],
+  "answerIndex": 0,
+  "explanation": "The letter explains the poem's moral and educational purpose: to fashion a virtuous gentleman through exemplary figures.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T20:28:18.626Z"
+}

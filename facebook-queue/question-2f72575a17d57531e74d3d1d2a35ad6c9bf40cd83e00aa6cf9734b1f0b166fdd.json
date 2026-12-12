@@ -1,0 +1,17 @@
+{
+  "id": "2f72575a17d57531e74d3d1d2a35ad6c9bf40cd83e00aa6cf9734b1f0b166fdd",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 38,
+  "question": "Arnold’s distinction between Hebraism and Hellenism contrasts:",
+  "options": [
+    "Moral conduct and obedience with spontaneity of consciousness and intellectual seeing",
+    "Romantic poetry with Victorian fiction",
+    "Catholic ritual with Protestant architecture",
+    "English drama with French tragedy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold presents Hebraism as stressing conduct and obedience, while Hellenism stresses seeing things as they are and the free play of intelligence.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T01:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "10426f72a30beb95ecaf8faa19133c6598bac7b4d0273230c4d767575d54393f",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 29,
+  "question": "Adonais is composed in:",
+  "options": [
+    "Spenserian stanzas",
+    "Ottava rima",
+    "Blank verse",
+    "Heroic couplets"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley uses the nine-line Spenserian stanza, echoing the form’s association with pastoral elegy through Spenser and Milton.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T22:58:18.626Z"
+}

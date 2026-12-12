@@ -1,0 +1,17 @@
+{
+  "id": "291b1bdc2be52596edef6abae319bf2fbcaa6923e823ddde19e6ac17cec5a8d8",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 19,
+  "question": "Tulsidas’s Ramcharitmanas is composed primarily in",
+  "options": [
+    "Braj Bhasha",
+    "Persian",
+    "Awadhi",
+    "Maithili"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ramcharitmanas, a retelling of the Ram narrative, is composed primarily in Awadhi and became influential in North Indian devotional culture.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T05:58:18.626Z"
+}

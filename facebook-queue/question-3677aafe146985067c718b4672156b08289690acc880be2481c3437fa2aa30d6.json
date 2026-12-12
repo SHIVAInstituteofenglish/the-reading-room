@@ -1,0 +1,17 @@
+{
+  "id": "3677aafe146985067c718b4672156b08289690acc880be2481c3437fa2aa30d6",
+  "file": "research-aptitude.html",
+  "number": 31,
+  "question": "A question asking two things at once is",
+  "options": [
+    "Double-barrelled",
+    "Likert",
+    "Screening",
+    "Neutral"
+  ],
+  "answerIndex": 0,
+  "explanation": "It makes a single response hard to interpret.",
+  "topic": "Instruments",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T03:58:18.626Z"
+}

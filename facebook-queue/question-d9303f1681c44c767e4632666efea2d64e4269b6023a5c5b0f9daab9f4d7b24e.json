@@ -1,0 +1,17 @@
+{
+  "id": "d9303f1681c44c767e4632666efea2d64e4269b6023a5c5b0f9daab9f4d7b24e",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 5,
+  "question": "Minimal pairs provide evidence for phonemic contrast. Reason: they differ in one sound in the same position and distinguish meaning.",
+  "options": [
+    "Both true; Reason explains Assertion",
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 0,
+  "explanation": "A minimal pair isolates one sound difference while showing a change in lexical meaning.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T18:58:18.626Z"
+}

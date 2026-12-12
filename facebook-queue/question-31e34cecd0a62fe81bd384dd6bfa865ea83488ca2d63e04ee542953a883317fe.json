@@ -1,0 +1,17 @@
+{
+  "id": "31e34cecd0a62fe81bd384dd6bfa865ea83488ca2d63e04ee542953a883317fe",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 8,
+  "question": "UNSEEN POEM 2: The Well\nA rope descends through rings of stone;\nThe bucket returns with borrowed sky.\nNo echo tells the depth alone,\nYet every lowered voice asks why.\n\nThe rope and bucket create a pattern of:",
+  "options": [
+    "Descent followed by return",
+    "Flight followed by disappearance",
+    "Expansion followed by collapse",
+    "Stillness and unrelated noise"
+  ],
+  "answerIndex": 0,
+  "explanation": "The rope descends and the bucket returns. This paired movement gives the poem a compact pattern of exploration and retrieval. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Well · Structure",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T19:28:18.626Z"
+}

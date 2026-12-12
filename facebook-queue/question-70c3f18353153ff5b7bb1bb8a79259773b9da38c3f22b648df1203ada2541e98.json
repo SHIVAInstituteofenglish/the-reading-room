@@ -1,0 +1,17 @@
+{
+  "id": "70c3f18353153ff5b7bb1bb8a79259773b9da38c3f22b648df1203ada2541e98",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 47,
+  "question": "Prufrock and Other Observations (1917) is by:",
+  "options": [
+    "Ezra Pound",
+    "T. S. Eliot",
+    "W. H. Auden",
+    "Wallace Stevens"
+  ],
+  "answerIndex": 1,
+  "explanation": "Eliot’s first collection includes The Love Song of J. Alfred Prufrock, a landmark modernist monologue.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T04:58:18.626Z"
+}

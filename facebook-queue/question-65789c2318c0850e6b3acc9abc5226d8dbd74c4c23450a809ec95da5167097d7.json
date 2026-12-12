@@ -1,0 +1,17 @@
+{
+  "id": "65789c2318c0850e6b3acc9abc5226d8dbd74c4c23450a809ec95da5167097d7",
+  "file": "chronology-400-world-literature.html",
+  "number": 7,
+  "question": "In which year was Don Quixote first published (or conventionally dated)?",
+  "options": [
+    "1605",
+    "1615",
+    "1595",
+    "1630"
+  ],
+  "answerIndex": 0,
+  "explanation": "Don Quixote is conventionally dated to 1605. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T15:58:18.626Z"
+}

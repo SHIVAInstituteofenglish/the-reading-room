@@ -1,0 +1,17 @@
+{
+  "id": "8f9dd4da9ebab235bc33fc9611c61ce68b9b67f50dbd88ee9f1fc84ad86bab09",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 22,
+  "question": "Sources for many Ancient Ballads poems?",
+  "options": [
+    "Greek epics only",
+    "Sanskrit epics and Puranic traditions",
+    "Arthurian romances",
+    "Norse sagas"
+  ],
+  "answerIndex": 1,
+  "explanation": "Dutt reshapes Indian epic and Puranic narratives.",
+  "topic": "Sources",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T15:58:18.626Z"
+}

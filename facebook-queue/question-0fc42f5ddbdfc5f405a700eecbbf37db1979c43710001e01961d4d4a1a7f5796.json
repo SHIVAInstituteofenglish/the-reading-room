@@ -1,0 +1,17 @@
+{
+  "id": "0fc42f5ddbdfc5f405a700eecbbf37db1979c43710001e01961d4d4a1a7f5796",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 15,
+  "question": "The Duke’s statement ‘I gave commands’ is ominous chiefly because it:",
+  "options": [
+    "Hints at the Duchess’s death without directly explaining the order",
+    "Confesses that he left the court",
+    "Reveals that he commissioned a second portrait",
+    "Announces that the marriage was annulled"
+  ],
+  "answerIndex": 0,
+  "explanation": "The euphemistic phrase strongly implies that the Duke arranged the Duchess’s removal or death.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T06:28:18.626Z"
+}

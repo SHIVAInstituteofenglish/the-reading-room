@@ -1,0 +1,17 @@
+{
+  "id": "c9a66654b8f51511e7cd8702677767588d587bdff053561370297ef07f2a7865",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 12,
+  "question": "Coleridge’s secondary imagination is",
+  "options": [
+    "A faculty limited to memory",
+    "Mechanical association of ideas",
+    "A passive sensory impression",
+    "A conscious artistic power that dissolves and recreates"
+  ],
+  "answerIndex": 3,
+  "explanation": "Secondary imagination is an artistic, conscious power; primary imagination is the living act of perception.",
+  "topic": "Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T07:28:18.626Z"
+}

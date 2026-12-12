@@ -1,0 +1,17 @@
+{
+  "id": "75bbf2a4b76a5f40f1f792708d566519f5c745c263ce3a870388306335a434cd",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 45,
+  "question": "Which pair correctly matches a poem with its central subject?",
+  "options": [
+    "The Solitary Reaper — Highland girl's song",
+    "Michael — a stolen lock of hair",
+    "London, 1802 — the French Revolution",
+    "The Tables Turned — a medieval pilgrimage"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Solitary Reaper centres on a Highland girl's song, which remains in the speaker's memory after he leaves the scene.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T09:58:18.626Z"
+}

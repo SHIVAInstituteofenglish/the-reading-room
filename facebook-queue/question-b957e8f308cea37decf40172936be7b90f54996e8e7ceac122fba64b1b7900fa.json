@@ -1,0 +1,17 @@
+{
+  "id": "b957e8f308cea37decf40172936be7b90f54996e8e7ceac122fba64b1b7900fa",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 1,
+  "question": "The alliterative long line of Middle English poetry is most clearly exemplified by",
+  "options": [
+    "Piers Plowman and Sir Gawain and the Green Knight",
+    "The Faerie Queene and Astrophil and Stella",
+    "The Rape of the Lock and The Dunciad",
+    "The Waste Land and Four Quartets"
+  ],
+  "answerIndex": 0,
+  "explanation": "The alliterative revival sustains a native stress-based long-line tradition in major fourteenth-century poems.",
+  "topic": "Medieval",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T05:28:18.626Z"
+}

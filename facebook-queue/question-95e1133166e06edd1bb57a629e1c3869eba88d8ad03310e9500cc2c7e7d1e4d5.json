@@ -1,0 +1,17 @@
+{
+  "id": "95e1133166e06edd1bb57a629e1c3869eba88d8ad03310e9500cc2c7e7d1e4d5",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 33,
+  "question": "The quotation “When I consider how my light is spent” is from which poem?",
+  "options": [
+    "On His Blindness",
+    "Lycidas",
+    "Paradise Lost",
+    "Samson Agonistes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton reflects on vocation and service after blindness.",
+  "topic": "John Milton",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T19:28:18.626Z"
+}

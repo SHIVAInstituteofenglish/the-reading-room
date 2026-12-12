@@ -1,0 +1,17 @@
+{
+  "id": "bb7681f0fad0322690b704c122e31c120dbf86047839d0c07b8a83ba3ad69a9e",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 25,
+  "question": "Which character in Manfred offers practical help and contrasts with the protagonist’s metaphysical isolation?",
+  "options": [
+    "The Chamois Hunter",
+    "Achitophel",
+    "The Wedding Guest",
+    "Piers Plowman"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Chamois Hunter assists Manfred after his attempted suicide and provides a humane contrast to his solitude.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T16:58:18.626Z"
+}

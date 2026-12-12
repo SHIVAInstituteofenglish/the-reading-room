@@ -1,0 +1,15 @@
+{
+  "id": "9d26823571de0f1ff045a2fe5e35a5751500b213a280772761473edb2b6b2979",
+  "file": "tests/literary-chronology-matching.html",
+  "number": 47,
+  "question": "Which came first: Paradise Lost or The Rape of the Lock??",
+  "options": [
+    "Paradise Lost",
+    "Jane Eyre"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-31T17:28:18.626Z"
+}

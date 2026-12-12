@@ -1,0 +1,17 @@
+{
+  "id": "0a62cf7f6c5f54b0c7dd564c62b1ee0225e0e5c1d6feb6b33d1c1835df6ac57b",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 6,
+  "question": "A wedding procession is juxtaposed with battlefield imagery. The juxtaposition invites:",
+  "options": [
+    "a literal claim that the wedding occurs during war.",
+    "a relation between celebration and violence or their hidden costs.",
+    "the conclusion that the poem lacks unity.",
+    "metrical analysis only."
+  ],
+  "answerIndex": 1,
+  "explanation": "Juxtaposition creates meaning through proximity; the contrast must be interpreted through surrounding details.",
+  "topic": "Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T15:58:18.626Z"
+}

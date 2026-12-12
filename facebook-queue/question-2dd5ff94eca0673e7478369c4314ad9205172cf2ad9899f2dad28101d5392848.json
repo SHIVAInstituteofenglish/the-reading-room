@@ -1,0 +1,17 @@
+{
+  "id": "2dd5ff94eca0673e7478369c4314ad9205172cf2ad9899f2dad28101d5392848",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 41,
+  "question": "Which publication fact is correct?",
+  "options": [
+    "The Temple appeared in 1633",
+    "It appeared in 1609",
+    "Herbert published it in 1648",
+    "It first appeared in 1700"
+  ],
+  "answerIndex": 0,
+  "explanation": "Nicholas Ferrar arranged its posthumous publication in 1633.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T12:58:18.626Z"
+}

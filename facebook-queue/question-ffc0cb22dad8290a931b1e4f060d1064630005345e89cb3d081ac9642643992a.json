@@ -1,0 +1,17 @@
+{
+  "id": "ffc0cb22dad8290a931b1e4f060d1064630005345e89cb3d081ac9642643992a",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 37,
+  "question": "A major contrast in ‘My Grandmother’s House’?",
+  "options": [
+    "Past emotional abundance and present loneliness",
+    "Public fame and political power",
+    "City commerce and rural industry",
+    "Youthful ambition and career success"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem contrasts remembered warmth with the speaker’s present isolation and longing.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T20:58:18.626Z"
+}

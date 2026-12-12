@@ -1,0 +1,17 @@
+{
+  "id": "415f5bc29c5f2d7194c551b23a732bdb7d9411ae7f668e774b3a3ee3dfc9d806",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 32,
+  "question": "Blake's illuminated printing technique, developed around 1788, involved:",
+  "options": [
+    "Relief etching that combined text and image on a plate",
+    "Movable type set by a commercial printer only",
+    "Lithography invented by Senefelder",
+    "Photographic engraving on steel"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake's relief-etching method allowed words and designs to be printed together from the same copper plate, which he then coloured by hand.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T00:28:18.626Z"
+}

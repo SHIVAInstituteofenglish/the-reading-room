@@ -1,0 +1,17 @@
+{
+  "id": "8f368c92c2d316665076876fef15627a315c5db3809457dca2a0c1670b19276d",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 3,
+  "question": "In Abhinavagupta’s aesthetics, the sahrdaya is",
+  "options": [
+    "The playwright’s patron",
+    "A metrical foot",
+    "The responsive spectator capable of aesthetic relish",
+    "A stock comic character"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sahrdaya is an attuned recipient capable of aesthetic relish.",
+  "topic": "Abhinavagupta",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T19:58:18.626Z"
+}

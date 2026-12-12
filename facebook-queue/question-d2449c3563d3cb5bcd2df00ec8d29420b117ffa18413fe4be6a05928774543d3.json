@@ -1,0 +1,17 @@
+{
+  "id": "d2449c3563d3cb5bcd2df00ec8d29420b117ffa18413fe4be6a05928774543d3",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 47,
+  "question": "Spenser served for a significant part of his later career in:",
+  "options": [
+    "Ireland",
+    "Scotland",
+    "Wales",
+    "France"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser held English administrative positions in Ireland and acquired the estate at Kilcolman in County Cork.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T12:58:18.626Z"
+}

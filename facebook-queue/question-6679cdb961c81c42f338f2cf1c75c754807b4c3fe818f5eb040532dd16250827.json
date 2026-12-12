@@ -1,0 +1,17 @@
+{
+  "id": "6679cdb961c81c42f338f2cf1c75c754807b4c3fe818f5eb040532dd16250827",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 2,
+  "question": "“You will return” opens a poem; “No road remembers your feet” closes it. The ending:",
+  "options": [
+    "Confirms the promise",
+    "Undercuts the opening certainty",
+    "Introduces an omniscient narrator",
+    "Changes lyric into dialogue"
+  ],
+  "answerIndex": 1,
+  "explanation": "The final image contradicts the promise and replaces prediction with absence.",
+  "topic": "Lyric structure",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T21:28:18.626Z"
+}

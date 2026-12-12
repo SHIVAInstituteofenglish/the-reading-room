@@ -1,0 +1,17 @@
+{
+  "id": "b512cdebfd34518ddebb29ae3f2bee679091bdb3de104e0130ee48a3d5281807",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 28,
+  "question": "‘The Gift of India’ gives voice to:",
+  "options": [
+    "A village weaver",
+    "A British general",
+    "A soldier returning home",
+    "India as a mother mourning her soldiers"
+  ],
+  "answerIndex": 3,
+  "explanation": "India is personified as a mother recalling her sons’ sacrifices in the First World War.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T14:58:18.626Z"
+}

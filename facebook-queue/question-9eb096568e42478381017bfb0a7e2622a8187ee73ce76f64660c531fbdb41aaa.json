@@ -1,0 +1,15 @@
+{
+  "id": "9eb096568e42478381017bfb0a7e2622a8187ee73ce76f64660c531fbdb41aaa",
+  "file": "tests/poetry-prosody.html",
+  "number": 3,
+  "question": "Rhyme scheme of Petrarchan sonnet (common pattern)?",
+  "options": [
+    "ABBAABBA followed by varied sestet",
+    "Elegy"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-01T21:28:18.626Z"
+}

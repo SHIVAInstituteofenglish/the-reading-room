@@ -1,0 +1,17 @@
+{
+  "id": "71d2fd488d85bad7b2e2647b1ff968b8763b00ec31960c8d38dd1ee35a7a2b7c",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 44,
+  "question": "Which pair correctly matches a Coleridge work with its genre or form?",
+  "options": [
+    "The Rime of the Ancient Mariner — supernatural narrative poem",
+    "Biographia Literaria — sonnet sequence",
+    "Kubla Khan — verse drama",
+    "Frost at Midnight — mock-epic"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Rime of the Ancient Mariner is a supernatural narrative poem in ballad-like stanzas, framed as the Mariner's account to a wedding guest.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T21:58:18.626Z"
+}

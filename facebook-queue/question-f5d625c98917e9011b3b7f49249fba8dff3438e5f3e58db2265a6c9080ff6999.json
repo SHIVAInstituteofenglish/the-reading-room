@@ -1,0 +1,17 @@
+{
+  "id": "f5d625c98917e9011b3b7f49249fba8dff3438e5f3e58db2265a6c9080ff6999",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 34,
+  "question": "Which pairing is correct?",
+  "options": [
+    "Blake — Songs of Innocence (1789)",
+    "Shelley — The Prelude (1850)",
+    "Wordsworth — Don Juan (1819)",
+    "Byron — Adonais (1821)"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake’s Songs of Innocence appeared in 1789; Songs of Experience followed in 1794.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T12:28:18.626Z"
+}

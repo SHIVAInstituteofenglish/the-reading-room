@@ -1,0 +1,17 @@
+{
+  "id": "ca31d0da6046300f989f57c8021839160c40746f288ccbab5d44d58601d7eb98",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 37,
+  "question": "Which statement about the Byronic hero is most critically responsible?",
+  "options": [
+    "It is a flexible literary construction, not a transparent copy of Byron’s biography",
+    "It is always identical to Byron in every detail",
+    "It occurs only in Don Juan",
+    "It was invented by Victorian novelists after Byron’s death"
+  ],
+  "answerIndex": 0,
+  "explanation": "The type draws on Romantic literary conventions and cannot simply be equated with the historical poet.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T22:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8ac98c0eca14c54c802dde772049321c4850494ca5cbbddfbf70a2d8bd449167",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 18,
+  "question": "The Byronic hero is typically",
+  "options": [
+    "a contented comic domestic figure",
+    "alienated, defiant and marked by brooding individualism",
+    "a detached pastoral narrator",
+    "a representative of Augustan social consensus"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Byronic hero is an individualist outsider whose pride, guilt or rebellion distinguishes him from society.",
+  "topic": "Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T12:58:18.626Z"
+}

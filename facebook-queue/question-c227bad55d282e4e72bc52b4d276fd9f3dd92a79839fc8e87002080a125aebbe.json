@@ -1,0 +1,17 @@
+{
+  "id": "c227bad55d282e4e72bc52b4d276fd9f3dd92a79839fc8e87002080a125aebbe",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 48,
+  "question": "The ‘objective correlative’ appears in Eliot’s essay on:",
+  "options": [
+    "King Lear",
+    "The Tempest",
+    "Othello",
+    "Hamlet"
+  ],
+  "answerIndex": 3,
+  "explanation": "‘Hamlet and His Problems’ defines the objective correlative as an evocative set of objects or events.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T03:58:18.626Z"
+}

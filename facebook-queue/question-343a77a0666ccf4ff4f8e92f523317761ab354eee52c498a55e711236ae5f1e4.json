@@ -1,0 +1,17 @@
+{
+  "id": "343a77a0666ccf4ff4f8e92f523317761ab354eee52c498a55e711236ae5f1e4",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 31,
+  "question": "A word such as “buzz” or “hiss” that imitates a sound exemplifies",
+  "options": [
+    "Anaphora",
+    "Metonymy",
+    "Onomatopoeia",
+    "Antithesis"
+  ],
+  "answerIndex": 2,
+  "explanation": "Onomatopoeia uses sound-imitative words to evoke the noises they name.",
+  "topic": "Imagery & sensory language",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T04:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "faeb7efd45f177f55dffba26a4c17b7ea8b95705fd9206733d418fd8ab6c34d9",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 3,
+  "question": "'The Gift of India' appears in which Naidu collection?",
+  "options": [
+    "The Broken Wing",
+    "The Golden Threshold",
+    "The Bird of Time",
+    "The Sceptred Flute"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Broken Wing is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T05:28:18.626Z"
+}

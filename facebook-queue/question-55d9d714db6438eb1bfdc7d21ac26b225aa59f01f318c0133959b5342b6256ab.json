@@ -1,0 +1,17 @@
+{
+  "id": "55d9d714db6438eb1bfdc7d21ac26b225aa59f01f318c0133959b5342b6256ab",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 25,
+  "question": "The phrase ‘poetry is the spontaneous overflow of powerful feelings’ appears in the Preface to:",
+  "options": [
+    "The Faerie Queene",
+    "Lyrical Ballads",
+    "The Prelude",
+    "Don Juan"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wordsworth's 1800/1802 Preface to Lyrical Ballads is central to Romantic poetics.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T15:58:18.626Z"
+}

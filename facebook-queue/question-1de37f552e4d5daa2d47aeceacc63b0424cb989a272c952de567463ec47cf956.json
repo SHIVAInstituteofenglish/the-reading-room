@@ -1,0 +1,17 @@
+{
+  "id": "1de37f552e4d5daa2d47aeceacc63b0424cb989a272c952de567463ec47cf956",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 22,
+  "question": "'Dawn at Puri' juxtaposes sacred landscape with what?",
+  "options": [
+    "A military parade",
+    "Poverty and human vulnerability",
+    "Industrial triumph",
+    "A landscape without social context"
+  ],
+  "answerIndex": 1,
+  "explanation": "Poverty and human vulnerability is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T14:58:18.626Z"
+}

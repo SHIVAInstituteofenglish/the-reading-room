@@ -1,0 +1,17 @@
+{
+  "id": "91f34387bcbc5c3dd482d8819325df8fadea21a822c72860f4d42fb7260d9620",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 18,
+  "question": "Ulysses is primarily an example of:",
+  "options": [
+    "A dramatic monologue",
+    "A mock-epic",
+    "A medieval fabliau",
+    "A pastoral elegy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ulysses speaks in the first person to an implied audience, revealing his character and desire for continued experience.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T17:58:18.626Z"
+}

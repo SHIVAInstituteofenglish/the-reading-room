@@ -1,0 +1,17 @@
+{
+  "id": "2ccb8df7d2d115d8e3c7eb915c52449866fa459a397172cb100fe5687032d4cf",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 38,
+  "question": "Antithesis places",
+  "options": [
+    "Two unrelated images in different stanzas",
+    "Contrasting ideas in balanced or parallel structures",
+    "A word and its homophone",
+    "A question after every line"
+  ],
+  "answerIndex": 1,
+  "explanation": "Antithesis balances opposing ideas to sharpen contrast.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T09:28:18.626Z"
+}

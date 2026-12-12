@@ -1,0 +1,17 @@
+{
+  "id": "25484d918f9e701d66a4ccc7ef61ea33e977b1717ef47d64a7411c4c00b92223",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 47,
+  "question": "Who wrote Canto General, a poetic history and political geography of Latin America?",
+  "options": [
+    "Octavio Paz",
+    "Gabriela Mistral",
+    "Pablo Neruda",
+    "César Vallejo"
+  ],
+  "answerIndex": 2,
+  "explanation": "Pablo Neruda’s Canto General (1950) ranges across Latin American landscape, history, labour, conquest and political struggle.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T19:58:18.626Z"
+}

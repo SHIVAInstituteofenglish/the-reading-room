@@ -1,0 +1,17 @@
+{
+  "id": "4d78999c3d915fa666d8ec3e720e8412c3673dbb40d1d41ca0d7c617d354eb7c",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 6,
+  "question": "Back-translation refers to",
+  "options": [
+    "Translating without reading the source",
+    "Translating a target text back into the source language",
+    "Translating only the final stanza",
+    "Translating from an unwritten language"
+  ],
+  "answerIndex": 1,
+  "explanation": "Back-translation returns a translated text to the source language for comparison; it does not automatically restore the original.",
+  "topic": "Translation theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "58428784bf151829810e5323ee1070b9e6ca46f59c2b50a46c14f001b412711f",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 9,
+  "question": "Which formulation best expresses Negative Capability?",
+  "options": [
+    "Resolving every mystery through reason",
+    "Remaining in uncertainties, mysteries and doubts without irritable reaching after fact and reason",
+    "Rejecting all intellectual activity",
+    "Writing only from personal emotion"
+  ],
+  "answerIndex": 1,
+  "explanation": "The concept names imaginative openness to uncertainty without prematurely forcing a rigid explanation.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T04:58:18.626Z"
+}

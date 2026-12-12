@@ -1,0 +1,17 @@
+{
+  "id": "5db8f21a60f2f871eae5046e2b25dd22315ad337074f8291eea51c2101186546",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 7,
+  "question": "In Digging, what does the speaker hold between his finger and thumb?",
+  "options": [
+    "A spade",
+    "A knife",
+    "A pen",
+    "A sheaf of wheat"
+  ],
+  "answerIndex": 2,
+  "explanation": "The pen is presented as an instrument analogous to the spade used by earlier generations of the speaker’s family.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T05:28:18.626Z"
+}

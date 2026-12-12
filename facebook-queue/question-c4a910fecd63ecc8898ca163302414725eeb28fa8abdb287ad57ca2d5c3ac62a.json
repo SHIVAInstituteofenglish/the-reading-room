@@ -1,0 +1,17 @@
+{
+  "id": "c4a910fecd63ecc8898ca163302414725eeb28fa8abdb287ad57ca2d5c3ac62a",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 38,
+  "question": "Epithalamion celebrates:",
+  "options": [
+    "Spenser's marriage to Elizabeth Boyle",
+    "The coronation of Elizabeth I",
+    "Sidney's military career",
+    "The publication of The Faerie Queene"
+  ],
+  "answerIndex": 0,
+  "explanation": "Epithalamion is a wedding ode celebrating Spenser's marriage to Elizabeth Boyle in 1594.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "afa9e1add1c9b100c51bd22e8e22f909074c30e568ea1355e822e6bae0017a76",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 34,
+  "question": "Shelley’s Defence of Poetry was written in response to an essay by:",
+  "options": [
+    "Thomas Love Peacock",
+    "William Godwin",
+    "Leigh Hunt",
+    "William Hazlitt"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley wrote A Defence of Poetry in response to Peacock’s The Four Ages of Poetry (1820), though it was published posthumously.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T01:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "186388fc16e70250ee221e34dcd491517e9f2bc8872387ca1079625c41467109",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 38,
+  "question": "Which phrase best characterises Marvell's relation to the English Civil War in the Horatian Ode?",
+  "options": [
+    "Uncomplicated partisan certainty",
+    "Nuanced poetic engagement with revolutionary change",
+    "Complete political indifference",
+    "A direct call for restoration"
+  ],
+  "answerIndex": 1,
+  "explanation": "The ode's ambiguity and tonal balance invite readers to consider the complexity of political transformation.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T04:58:18.626Z"
+}

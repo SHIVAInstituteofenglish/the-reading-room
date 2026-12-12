@@ -1,0 +1,17 @@
+{
+  "id": "5e6fcba61c2a7e57041df986c7b1c9ec12b4f6806fd003e6247e5af969f815b6",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 14,
+  "question": "Absalom and Achitophel is a?",
+  "options": [
+    "Pastoral elegy",
+    "Political satire in biblical allegory",
+    "Mock epic on booksellers",
+    "Masque"
+  ],
+  "answerIndex": 1,
+  "explanation": "The biblical rebellion narrative comments on the Exclusion Crisis.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T06:28:18.626Z"
+}

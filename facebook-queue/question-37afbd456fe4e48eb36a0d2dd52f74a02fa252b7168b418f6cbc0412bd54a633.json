@@ -1,0 +1,17 @@
+{
+  "id": "37afbd456fe4e48eb36a0d2dd52f74a02fa252b7168b418f6cbc0412bd54a633",
+  "file": "teaching-aptitude.html",
+  "number": 16,
+  "question": "The zone of proximal development is associated with",
+  "options": [
+    "Piaget",
+    "Vygotsky",
+    "Skinner",
+    "Thorndike"
+  ],
+  "answerIndex": 1,
+  "explanation": "Vygotsky used the concept for the range between independent performance and performance with guidance.",
+  "topic": "Learning",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T21:28:18.626Z"
+}

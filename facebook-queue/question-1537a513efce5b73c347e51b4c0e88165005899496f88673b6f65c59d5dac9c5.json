@@ -1,0 +1,17 @@
+{
+  "id": "1537a513efce5b73c347e51b4c0e88165005899496f88673b6f65c59d5dac9c5",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 42,
+  "question": "‘The Freaks’ is notable for its treatment of:",
+  "options": [
+    "A medieval saint",
+    "Emotional and sexual dissatisfaction in a relationship",
+    "A lost manuscript",
+    "A university foundation"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem presents alienation and dissatisfaction within an intimate encounter.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T23:28:18.626Z"
+}

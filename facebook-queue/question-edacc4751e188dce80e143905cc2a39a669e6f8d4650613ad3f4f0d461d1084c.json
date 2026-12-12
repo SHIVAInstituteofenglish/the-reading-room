@@ -1,0 +1,17 @@
+{
+  "id": "edacc4751e188dce80e143905cc2a39a669e6f8d4650613ad3f4f0d461d1084c",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 21,
+  "question": "The Victorian crisis of faith is frequently explored through",
+  "options": [
+    "Tennyson’s In Memoriam and Arnold’s Dover Beach",
+    "Pope’s The Rape of the Lock",
+    "Sidney’s Astrophil and Stella",
+    "Blake’s Songs of Innocence alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tennyson and Arnold register doubt, scientific change and the weakening of inherited religious certainties.",
+  "topic": "Victorian",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T14:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "52c0d3810a2108501836c9b8a425c0438bbe77ec3cf742f940a0e737d6794b94",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 15,
+  "question": "Who wrote 'Night of the Scorpion'?",
+  "options": [
+    "A. K. Ramanujan",
+    "Nissim Ezekiel",
+    "Keki N. Daruwalla",
+    "Jayanta Mahapatra"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nissim Ezekiel is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T11:28:18.626Z"
+}

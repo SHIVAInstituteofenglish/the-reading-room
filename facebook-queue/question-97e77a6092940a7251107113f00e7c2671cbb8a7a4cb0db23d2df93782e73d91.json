@@ -1,0 +1,17 @@
+{
+  "id": "97e77a6092940a7251107113f00e7c2671cbb8a7a4cb0db23d2df93782e73d91",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 10,
+  "question": "What is the stanza form of Childe Harold’s Pilgrimage?",
+  "options": [
+    "Ottava rima",
+    "Spenserian stanza",
+    "Rhyme royal",
+    "Terza rima"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Spenserian stanza has nine lines, rhyming ababbcbcc, with an alexandrine as its final line.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T09:28:18.626Z"
+}

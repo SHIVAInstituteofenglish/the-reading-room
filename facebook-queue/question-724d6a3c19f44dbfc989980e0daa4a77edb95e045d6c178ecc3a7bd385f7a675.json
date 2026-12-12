@@ -1,0 +1,17 @@
+{
+  "id": "724d6a3c19f44dbfc989980e0daa4a77edb95e045d6c178ecc3a7bd385f7a675",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 29,
+  "question": "‘The Lotus’ resolves a contest between:",
+  "options": [
+    "Rival flowers",
+    "Kings",
+    "Poets",
+    "Religions"
+  ],
+  "answerIndex": 0,
+  "explanation": "The lotus emerges as a synthesis in a floral contest.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T19:28:18.626Z"
+}

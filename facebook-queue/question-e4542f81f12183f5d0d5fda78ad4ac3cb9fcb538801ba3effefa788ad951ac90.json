@@ -1,0 +1,17 @@
+{
+  "id": "e4542f81f12183f5d0d5fda78ad4ac3cb9fcb538801ba3effefa788ad951ac90",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 47,
+  "question": "Which Sarojini Naidu collection appeared in 1912?",
+  "options": [
+    "The Golden Threshold",
+    "The Broken Wing",
+    "The Sceptred Flute",
+    "The Bird of Time"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Bird of Time is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T03:28:18.626Z"
+}

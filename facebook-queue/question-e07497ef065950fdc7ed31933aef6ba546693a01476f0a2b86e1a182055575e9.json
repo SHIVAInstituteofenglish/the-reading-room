@@ -1,0 +1,17 @@
+{
+  "id": "e07497ef065950fdc7ed31933aef6ba546693a01476f0a2b86e1a182055575e9",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 28,
+  "question": "The speaker repeatedly qualifies claims with “perhaps” and “I think”. What is marked?",
+  "options": [
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage.",
+    "A precise reading connects the textual feature to a plausible effect in context."
+  ],
+  "answerIndex": 3,
+  "explanation": "Hedging marks limited knowledge and shapes reliability.",
+  "topic": "Reliability",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T11:28:18.626Z"
+}

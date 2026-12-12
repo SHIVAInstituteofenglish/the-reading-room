@@ -1,0 +1,17 @@
+{
+  "id": "c4f7db6f7ea37eea0e6dd0ba31b5bac24ca9e661bb3307ac1d7d6ae8f8cea0fe",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 27,
+  "question": "Which critic calls poetry “the best words in the best order”?",
+  "options": [
+    "William Wordsworth",
+    "John Dryden",
+    "Samuel Taylor Coleridge",
+    "Matthew Arnold"
+  ],
+  "answerIndex": 2,
+  "explanation": "Coleridge’s formulation emphasises the organic and precise arrangement of language in poetry.",
+  "topic": "Critical statements",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T15:28:18.626Z"
+}

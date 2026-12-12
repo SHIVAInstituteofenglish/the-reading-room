@@ -1,0 +1,17 @@
+{
+  "id": "6b6286cdd1c362370ce5c1a5ae857246f3f560d59bf85519920a92010f749318",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 12,
+  "question": "The painter named in ‘My Last Duchess’ is:",
+  "options": [
+    "Fra Pandolf",
+    "Andrea del Sarto",
+    "Filippo Lippi",
+    "Guido Reni"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Duke attributes the portrait to Fra Pandolf, whose imagined presence becomes part of the Duke’s explanation of the Duchess’s expression.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T04:58:18.626Z"
+}

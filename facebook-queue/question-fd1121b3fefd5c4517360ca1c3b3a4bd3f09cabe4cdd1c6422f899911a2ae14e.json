@@ -1,0 +1,17 @@
+{
+  "id": "fd1121b3fefd5c4517360ca1c3b3a4bd3f09cabe4cdd1c6422f899911a2ae14e",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 50,
+  "question": "Which description best captures Yeats’s development?",
+  "options": [
+    "From realism to naturalist fiction",
+    "From romantic-symbolist verse toward more public, modern poetry",
+    "From satire to medieval allegory only",
+    "From blank verse to free verse alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Yeats evolved from early romantic-symbolist writing to a harder, public and formally assured modern poetry.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T07:28:18.626Z"
+}

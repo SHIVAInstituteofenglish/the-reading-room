@@ -1,0 +1,17 @@
+{
+  "id": "cdb726fadb889ce6e86e6843ab433dd1ca538dbcd2bdcd1d9abb2d99b20fed81",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 46,
+  "question": "‘The Circus Animals’ Desertion’ reflects on:",
+  "options": [
+    "Circus entertainment",
+    "The poet’s imaginative materials and sources of art",
+    "The Easter Rising alone",
+    "Childhood in Sligo"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem looks back over Yeats’s career and asks where poetic creation begins.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T05:28:18.626Z"
+}

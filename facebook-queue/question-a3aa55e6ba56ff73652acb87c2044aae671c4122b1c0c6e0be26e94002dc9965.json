@@ -1,0 +1,17 @@
+{
+  "id": "a3aa55e6ba56ff73652acb87c2044aae671c4122b1c0c6e0be26e94002dc9965",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 32,
+  "question": "“Innisfree” uses musical repetition to create",
+  "options": [
+    "comic dialogue",
+    "industrial noise",
+    "scientific detachment",
+    "incantatory longing"
+  ],
+  "answerIndex": 3,
+  "explanation": "Repetition enacts desire and the persistence of an imagined place.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T02:28:18.626Z"
+}

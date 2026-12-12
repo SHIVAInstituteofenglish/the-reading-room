@@ -1,0 +1,17 @@
+{
+  "id": "acc89adadfff94c827a97b1f1492a0202e952de9d83e3ba615291b05b558d10c",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 35,
+  "question": "Which statement correctly identifies marathi bhakti poet translated by kolatkar?",
+  "options": [
+    "Namdev only",
+    "Dnyaneshwar only",
+    "Tukaram",
+    "Eknath only"
+  ],
+  "answerIndex": 2,
+  "explanation": "The correct answer is Tukaram. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T04:28:18.626Z"
+}

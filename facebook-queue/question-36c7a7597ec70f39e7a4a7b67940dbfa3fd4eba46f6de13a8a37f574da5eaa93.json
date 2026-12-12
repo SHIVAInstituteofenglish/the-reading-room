@@ -1,0 +1,17 @@
+{
+  "id": "36c7a7597ec70f39e7a4a7b67940dbfa3fd4eba46f6de13a8a37f574da5eaa93",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 33,
+  "question": "Which poem contains the phrase ‘All felled, felled, are all felled’?",
+  "options": [
+    "Binsey Poplars",
+    "Pied Beauty",
+    "The Windhover",
+    "God’s Grandeur"
+  ],
+  "answerIndex": 0,
+  "explanation": "The repeated word ‘felled’ gives the poem’s opening its forceful sense of loss.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T09:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d8635c50e922b6c10d2110a17a931ddc2fbad0a615e1bc7a68a61972e395c894",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 28,
+  "question": "Talus is notable as:",
+  "options": [
+    "Artegall's iron enforcer or attendant",
+    "Arthur's foster brother",
+    "A shepherd in the Calender",
+    "The poet's editor"
+  ],
+  "answerIndex": 0,
+  "explanation": "Talus, an iron man, enforces Artegall's justice and is associated with relentless execution of authority.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T03:28:18.626Z"
+}

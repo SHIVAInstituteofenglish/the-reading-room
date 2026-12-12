@@ -1,0 +1,17 @@
+{
+  "id": "10b759703f757730d61132f412b09856cbb9326a5636b96a5abc96524c3f0186",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 45,
+  "question": "Which statement about Kubla Khan's composition is most accurate?",
+  "options": [
+    "Coleridge described it as arising from a dream and being interrupted before completion",
+    "It was written as a response to the French Revolution in 1789",
+    "It was first published in Lyrical Ballads in 1798",
+    "It is a complete epic in twelve books"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge's 1816 preface recounts a dream-like composition interrupted by a visitor from Porlock; the account itself has generated debate.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T22:28:18.626Z"
+}

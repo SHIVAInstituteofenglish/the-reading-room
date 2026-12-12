@@ -1,0 +1,17 @@
+{
+  "id": "4b1ef6a6d5eaca9a119aceffc09bbce70ce3597c7da4d33f90bcaf4b8a1500a8",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 2,
+  "question": "Auden was born in which English city?",
+  "options": [
+    "Birmingham",
+    "York",
+    "Oxford",
+    "London"
+  ],
+  "answerIndex": 1,
+  "explanation": "Auden was born in York on 21 February 1907; he grew up in the Birmingham area.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T08:28:18.626Z"
+}

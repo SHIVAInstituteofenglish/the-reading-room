@@ -1,0 +1,17 @@
+{
+  "id": "a3e8c81b165241e2dc99ec8395f7b9edf7f260ad0fb0b120552c85591eb6b2f6",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 39,
+  "question": "Which theorist describes the poetic function as focusing on the message for its own sake?",
+  "options": [
+    "Ferdinand de Saussure",
+    "M. A. K. Halliday",
+    "Noam Chomsky",
+    "Roman Jakobson"
+  ],
+  "answerIndex": 3,
+  "explanation": "Jakobson’s model identifies the poetic function with attention to the message and its organisation.",
+  "topic": "Linguistics and poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T21:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dec14b79faf9cf404e3ac1a0b941296265571a8d9450b2b698863639c3c18356",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 25,
+  "question": "UNSEEN POEM 5: Night Orchard\nThe moon sifts silver through the leaves;\nAn owl rearranges the dark.\nBelow, the sleeping orchard breathes\nA sweetness no hand can mark.\n\nThe refusal of measurement suggests the orchard's value lies in:",
+  "options": [
+    "Commercial yield alone",
+    "An experience not fully possessed or quantified",
+    "Weather prediction",
+    "Botanical classification"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sweetness cannot be marked by a hand. The poem resists reducing nature to ownership, inventory or measurement. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Night Orchard · Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T03:58:18.626Z"
+}

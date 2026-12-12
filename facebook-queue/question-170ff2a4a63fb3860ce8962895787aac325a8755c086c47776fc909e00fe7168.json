@@ -1,0 +1,17 @@
+{
+  "id": "170ff2a4a63fb3860ce8962895787aac325a8755c086c47776fc909e00fe7168",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 41,
+  "question": "The term ‘ecopoetry’ most directly signals",
+  "options": [
+    "poetry attentive to ecological relations and environmental crisis",
+    "poetry that excludes landscape",
+    "a synonym for pastoral nostalgia only",
+    "verse written solely for children"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ecopoetry engages ecological interdependence, environmental damage and human relations with the more-than-human world.",
+  "topic": "Contemporary",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T00:28:18.626Z"
+}

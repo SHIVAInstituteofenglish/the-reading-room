@@ -1,0 +1,17 @@
+{
+  "id": "2e6809077120c1c99d4a2fd41cb2b4f64d0e193e1576057581c6678f29c10048",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 46,
+  "question": "Blake's artistic and literary outlook is most closely associated with:",
+  "options": [
+    "Visionary imagination and resistance to oppressive systems",
+    "Strict adherence to neoclassical decorum",
+    "The rejection of visual art in poetry",
+    "Empirical description without symbolism"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake's work unites visionary imagination, symbolic myth-making and critique of social, political and religious authority.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T07:28:18.626Z"
+}

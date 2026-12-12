@@ -1,0 +1,17 @@
+{
+  "id": "c5955f757bef1aaadd721c3942e418d550deca7239958c7453de25dbf1ff5723",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 6,
+  "question": "Which interpretive principle best applies? A final couplet reverses the opening's moral implication. What matters most?",
+  "options": [
+    "The couplet must be a refrain",
+    "The ending retrospectively reframes earlier details",
+    "The poem has no structure",
+    "The opening should be ignored"
+  ],
+  "answerIndex": 1,
+  "explanation": "A concluding turn can alter earlier details, so interpretation must follow the poem's development.",
+  "topic": "Structure and closure",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T17:28:18.626Z"
+}

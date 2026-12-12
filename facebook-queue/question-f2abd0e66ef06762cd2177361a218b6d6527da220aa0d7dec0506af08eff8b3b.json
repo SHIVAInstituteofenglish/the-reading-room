@@ -1,0 +1,17 @@
+{
+  "id": "f2abd0e66ef06762cd2177361a218b6d6527da220aa0d7dec0506af08eff8b3b",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 5,
+  "question": "“A deafening silence” is best described as",
+  "options": [
+    "An oxymoronic expression that can function as auditory imagery",
+    "A literal auditory report",
+    "A visual symbol only",
+    "A metrical substitution"
+  ],
+  "answerIndex": 0,
+  "explanation": "The phrase juxtaposes contradictory terms and evokes the felt intensity of silence; its effect is not simply literal.",
+  "topic": "Sound & pattern",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T15:58:18.626Z"
+}

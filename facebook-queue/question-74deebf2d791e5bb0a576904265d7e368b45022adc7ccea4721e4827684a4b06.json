@@ -1,0 +1,17 @@
+{
+  "id": "74deebf2d791e5bb0a576904265d7e368b45022adc7ccea4721e4827684a4b06",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 3,
+  "question": "What is the usual division of a Petrarchan sonnet?",
+  "options": [
+    "An octave and a sestet",
+    "Seven couplets",
+    "Four tercets and a couplet",
+    "Three quatrains and a couplet"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Italian sonnet normally divides into an eight-line octave and a six-line sestet.",
+  "topic": "Sonnet",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T12:58:18.626Z"
+}

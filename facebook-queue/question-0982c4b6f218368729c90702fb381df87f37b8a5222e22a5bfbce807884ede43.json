@@ -1,0 +1,17 @@
+{
+  "id": "0982c4b6f218368729c90702fb381df87f37b8a5222e22a5bfbce807884ede43",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 23,
+  "question": "POEM 5: Mangrove Testimony\nThe mangrove holds the loosened shore\nwith thousands of uncounted hands.\nA dredger draws a silver scar;\nthe tide returns with altered sand.\nNo tree submits a written claim,\nyet every root records the cut.\n\nThe roots that 'record the cut' imply that:",
+  "options": [
+    "Nature has no memory of human activity",
+    "Ecological damage leaves material traces",
+    "Only written archives can preserve history",
+    "The dredger repairs the shore"
+  ],
+  "answerIndex": 1,
+  "explanation": "The roots function as a living record of disturbance. Their altered condition preserves evidence of the cut, challenging the assumption that environmental harm disappears when human records omit it. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "Mangrove Testimony · Environmental memory",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T15:28:18.626Z"
+}

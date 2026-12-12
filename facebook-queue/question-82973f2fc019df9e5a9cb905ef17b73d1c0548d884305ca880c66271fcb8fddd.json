@@ -1,0 +1,17 @@
+{
+  "id": "82973f2fc019df9e5a9cb905ef17b73d1c0548d884305ca880c66271fcb8fddd",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 46,
+  "question": "Will's role is best described as:",
+  "options": [
+    "A dreamer whose understanding is repeatedly tested",
+    "An omniscient narrator",
+    "A king in a chronicle",
+    "A warrior in a romance"
+  ],
+  "answerIndex": 0,
+  "explanation": "Will's changing questions and partial understanding drive the poem's exploratory structure.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T08:28:18.626Z"
+}

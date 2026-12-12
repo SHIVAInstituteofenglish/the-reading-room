@@ -1,0 +1,17 @@
+{
+  "id": "0c531aa49c46e974cecb819eaf235c1bfe50846243f16308f8649f7a00ba65cb",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 18,
+  "question": "Which pair of words is synonymous? Word set: idolatry, adoration, iconoclasm, indifference.",
+  "options": [
+    "idolatry — iconoclasm",
+    "idolatry — adoration",
+    "adoration — indifference",
+    "iconoclasm — indifference"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both can mean excessive or devoted worship.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T19:28:18.626Z"
+}

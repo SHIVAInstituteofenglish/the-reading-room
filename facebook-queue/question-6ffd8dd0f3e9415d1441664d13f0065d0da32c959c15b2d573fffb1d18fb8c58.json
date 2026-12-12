@@ -1,0 +1,17 @@
+{
+  "id": "6ffd8dd0f3e9415d1441664d13f0065d0da32c959c15b2d573fffb1d18fb8c58",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 29,
+  "question": "As I Walked Out One Evening draws on the idiom and structure of",
+  "options": [
+    "The heroic couplet",
+    "The traditional ballad",
+    "The Spenserian stanza",
+    "The dramatic monologue"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem adapts the voice and refrain-like movement of traditional song and ballad.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T21:58:18.626Z"
+}

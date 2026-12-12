@@ -1,0 +1,17 @@
+{
+  "id": "328a17f5a23ca22a9c77731e73fd1267605512d7763db52a2b5468df9e29cf9c",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 30,
+  "question": "Who composed the well-known 1906 setting of ‘In the Bleak Midwinter’?",
+  "options": [
+    "William Michael Rossetti",
+    "Gustav Holst",
+    "George Herbert",
+    "Elizabeth Barrett Browning"
+  ],
+  "answerIndex": 1,
+  "explanation": "Holst’s setting, ‘Cranham’, was published in 1906.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T02:58:18.626Z"
+}

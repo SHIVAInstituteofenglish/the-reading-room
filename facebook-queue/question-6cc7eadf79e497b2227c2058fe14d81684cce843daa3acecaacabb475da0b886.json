@@ -1,0 +1,17 @@
+{
+  "id": "6cc7eadf79e497b2227c2058fe14d81684cce843daa3acecaacabb475da0b886",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 23,
+  "question": "In the collection, the post office is best read symbolically as what?",
+  "options": [
+    "A purely comic location",
+    "A metaphor for literary celebrity",
+    "A fragile infrastructure of memory, relation and address",
+    "A sign only of bureaucratic efficiency"
+  ],
+  "answerIndex": 2,
+  "explanation": "Letters and uncertain delivery connect private relationships with public history and the failure of communication.",
+  "topic": "The Country Without a Post Office",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T18:28:18.626Z"
+}

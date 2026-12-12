@@ -1,0 +1,17 @@
+{
+  "id": "59c3c5b689ad1ff1e505f5c2397d488b8a3be3f440d85c025a6b0f07ce9d4eaa",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 49,
+  "question": "Which statement best distinguishes inscape from a conventional landscape description?",
+  "options": [
+    "Inscape concerns the unique inner pattern or identity of a particular thing",
+    "Inscape means only a wide outdoor view",
+    "Inscape is another name for rhyme",
+    "Inscape refers to the poet’s biography"
+  ],
+  "answerIndex": 0,
+  "explanation": "Inscape is about the distinctive form or ‘thisness’ of a thing, not simply its outward scenery.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T17:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "94365c60d27dc49c9ae317afc00d8557cded42d31840672f7477a1ec59689c2f",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 46,
+  "question": "Which poet is associated with Shelley’s circle in Italy and became a close friend and collaborator?",
+  "options": [
+    "Leigh Hunt",
+    "Alexander Pope",
+    "Samuel Johnson",
+    "Robert Southey"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley, Byron and Leigh Hunt planned the journal The Liberal; Hunt joined the Italian circle.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T07:28:18.626Z"
+}

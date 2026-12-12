@@ -1,0 +1,17 @@
+{
+  "id": "774aa0d69e9e6a00c9717d61dc1e9d17d3a2c25ee03564a60cc23f844af0a849",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 10,
+  "question": "Which pair of words is synonymous? Word set: heterogeneous, multifarious, homogeneous, uniform.",
+  "options": [
+    "heterogeneous — homogeneous",
+    "heterogeneous — multifarious",
+    "multifarious — uniform",
+    "homogeneous — uniform"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both indicate diversity or variety.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T15:28:18.626Z"
+}

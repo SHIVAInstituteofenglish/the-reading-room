@@ -1,0 +1,17 @@
+{
+  "id": "456e6860d44182b8126d79c308a40f6394bcc0b587f5c79314d69b3048885d47",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 13,
+  "question": "The Age of Anxiety is subtitled",
+  "options": [
+    "A Baroque Eclogue",
+    "A Pastoral Elegy",
+    "A Dramatic Chronicle",
+    "A Modern Masque"
+  ],
+  "answerIndex": 0,
+  "explanation": "Auden subtitled The Age of Anxiety: A Baroque Eclogue; it is a long poem in dramatic form.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T13:58:18.626Z"
+}

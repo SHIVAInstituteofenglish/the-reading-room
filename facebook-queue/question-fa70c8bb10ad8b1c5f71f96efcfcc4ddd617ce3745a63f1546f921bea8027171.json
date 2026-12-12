@@ -1,0 +1,15 @@
+{
+  "id": "fa70c8bb10ad8b1c5f71f96efcfcc4ddd617ce3745a63f1546f921bea8027171",
+  "file": "tests/british-literary-history.html",
+  "number": 6,
+  "question": "Author of The Faerie Queene?",
+  "options": [
+    "Christopher Marlowe",
+    "Edmund Spenser"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-25T17:28:18.626Z"
+}

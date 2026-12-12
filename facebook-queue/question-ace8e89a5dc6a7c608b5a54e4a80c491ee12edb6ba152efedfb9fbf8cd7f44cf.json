@@ -1,0 +1,17 @@
+{
+  "id": "ace8e89a5dc6a7c608b5a54e4a80c491ee12edb6ba152efedfb9fbf8cd7f44cf",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 36,
+  "question": "‘Island’ represents poetically which city?",
+  "options": [
+    "London",
+    "Paris",
+    "Calcutta",
+    "Bombay"
+  ],
+  "answerIndex": 3,
+  "explanation": "‘Island’ is a poetic transfiguration of Bombay and the poet’s relationship with it.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T01:28:18.626Z"
+}

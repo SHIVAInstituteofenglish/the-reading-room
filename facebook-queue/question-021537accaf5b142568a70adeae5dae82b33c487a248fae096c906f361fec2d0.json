@@ -1,0 +1,17 @@
+{
+  "id": "021537accaf5b142568a70adeae5dae82b33c487a248fae096c906f361fec2d0",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 19,
+  "question": "Bianca, or the Young Spanish Maiden is:",
+  "options": [
+    "A Spanish play translation",
+    "A French verse romance",
+    "An unfinished English novel",
+    "A Sanskrit epic"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bianca was an unfinished English novel published serially after her death.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T14:28:18.626Z"
+}

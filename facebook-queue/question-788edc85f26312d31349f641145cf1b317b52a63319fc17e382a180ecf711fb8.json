@@ -1,0 +1,17 @@
+{
+  "id": "788edc85f26312d31349f641145cf1b317b52a63319fc17e382a180ecf711fb8",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 25,
+  "question": "COMPARATIVE PASSAGE 5: The Orchard's Translation\nThe word for shade is not the tree;\nthe word for home is not the door.\nI carry both across the sea\nand find them altered on the shore.\n\nA strong cross-cultural translation comparison should ask:",
+  "options": [
+    "Which language is inherently superior",
+    "What cultural associations, rhythms and registers shift between versions",
+    "Whether a translated poem is always shorter",
+    "Whether the translator can be ignored"
+  ],
+  "answerIndex": 1,
+  "explanation": "Comparison should examine semantic nuance, cultural association, rhythm, register and formal choices. It should not rank languages or treat translation as transparent substitution. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Orchard's Translation · Method",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T05:58:18.626Z"
+}

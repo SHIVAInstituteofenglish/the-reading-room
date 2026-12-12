@@ -1,0 +1,17 @@
+{
+  "id": "7e3f0d4c318d724e005c425fd0fc6cce602f21b8f22c245a2db1b4e08468e4f5",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 37,
+  "question": "Antimetabole is a form of chiasmus involving",
+  "options": [
+    "Repetition of the same words in reverse order",
+    "A part-for-whole substitution",
+    "A comparison using 'as'",
+    "A repeated initial consonant"
+  ],
+  "answerIndex": 0,
+  "explanation": "Antimetabole repeats the same words in reversed order, as in 'Ask not what your country can do for you…'.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T08:58:18.626Z"
+}

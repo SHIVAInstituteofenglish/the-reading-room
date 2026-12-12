@@ -1,0 +1,17 @@
+{
+  "id": "d9f28e44f0a408d4a7ba87e75639ab3119b76a554c53f27059b9aea9338bb846",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 49,
+  "question": "Zeugma occurs when",
+  "options": [
+    "one governing word relates to two others in different or unexpected senses",
+    "a word is repeated at line beginnings",
+    "a whole stands for a part",
+    "a poem ends with a moral"
+  ],
+  "answerIndex": 0,
+  "explanation": "Zeugma yokes two terms to one governing word, often producing semantic shift or comic compression.",
+  "topic": "Z",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T06:28:18.626Z"
+}

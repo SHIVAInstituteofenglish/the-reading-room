@@ -1,0 +1,17 @@
+{
+  "id": "5ec41a7dc4e44b3a378eaca061c36c2cdfc0b779e9593d483f86c587b961eb73",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 7,
+  "question": "What do the goblin merchants offer in Goblin Market?",
+  "options": [
+    "A heroic couplet sequence",
+    "A prose devotional commentary",
+    "Fruit",
+    "1892"
+  ],
+  "answerIndex": 2,
+  "explanation": "The goblins tempt the sisters with a sensuous catalogue of fruit.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T15:28:18.626Z"
+}

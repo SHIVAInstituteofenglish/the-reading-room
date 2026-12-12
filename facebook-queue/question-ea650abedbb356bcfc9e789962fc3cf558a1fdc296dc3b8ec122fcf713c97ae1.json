@@ -1,0 +1,17 @@
+{
+  "id": "ea650abedbb356bcfc9e789962fc3cf558a1fdc296dc3b8ec122fcf713c97ae1",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 28,
+  "question": "End-stopping describes a line whose",
+  "options": [
+    "Metre is irregular",
+    "Last word is always monosyllabic",
+    "Rhyme is internal",
+    "Syntax or sense comes to a pause at the line ending"
+  ],
+  "answerIndex": 3,
+  "explanation": "An end-stopped line completes a syntactic or semantic unit at its end.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T11:58:18.626Z"
+}

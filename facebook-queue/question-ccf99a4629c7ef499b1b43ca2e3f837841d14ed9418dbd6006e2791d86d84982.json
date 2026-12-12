@@ -1,0 +1,17 @@
+{
+  "id": "ccf99a4629c7ef499b1b43ca2e3f837841d14ed9418dbd6006e2791d86d84982",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 38,
+  "question": "The title Ancient Ballads signals an effort to:",
+  "options": [
+    "Translate French lyrics only",
+    "Recast Indian narratives in English poetic forms",
+    "Reject Indian myth",
+    "Write a history textbook"
+  ],
+  "answerIndex": 1,
+  "explanation": "The collection makes Indian legendary material available through English verse.",
+  "topic": "Literary project",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T23:58:18.626Z"
+}

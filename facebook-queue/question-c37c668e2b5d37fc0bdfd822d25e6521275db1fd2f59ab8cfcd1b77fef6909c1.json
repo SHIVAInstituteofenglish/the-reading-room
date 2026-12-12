@@ -1,0 +1,17 @@
+{
+  "id": "c37c668e2b5d37fc0bdfd822d25e6521275db1fd2f59ab8cfcd1b77fef6909c1",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 1,
+  "question": "Coleridge was born in which Devon town in 1772?",
+  "options": [
+    "Ottery St Mary",
+    "Exeter",
+    "Plymouth",
+    "Barnstaple"
+  ],
+  "answerIndex": 0,
+  "explanation": "Samuel Taylor Coleridge was born at Ottery St Mary, Devon, on 21 October 1772, the youngest of ten children of John and Ann Coleridge.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T00:28:18.626Z"
+}

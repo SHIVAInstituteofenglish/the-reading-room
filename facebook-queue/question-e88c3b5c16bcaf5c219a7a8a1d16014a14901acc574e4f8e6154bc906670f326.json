@@ -1,0 +1,17 @@
+{
+  "id": "e88c3b5c16bcaf5c219a7a8a1d16014a14901acc574e4f8e6154bc906670f326",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 43,
+  "question": "Which award did he receive in 1976?",
+  "options": [
+    "Padma Bhushan",
+    "Jnanpith Award",
+    "Padma Shri",
+    "Sahitya Akademi Award for The Striders"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Government of India honoured him with the Padma Shri in 1976.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T02:28:18.626Z"
+}

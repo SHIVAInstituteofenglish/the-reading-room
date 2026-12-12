@@ -1,0 +1,17 @@
+{
+  "id": "fe8fc904b874b0aa7141d8d8e370b024635e22cd78ddaf95b8416c9aa84568f0",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 28,
+  "question": "“Poetry is the criticism of life” is associated with:",
+  "options": [
+    "Walter Pater",
+    "John Ruskin",
+    "Matthew Arnold",
+    "T. S. Eliot"
+  ],
+  "answerIndex": 2,
+  "explanation": "Arnold’s critical formulation appears in his account of poetry’s seriousness and high standards of truth and beauty.",
+  "topic": "Victorian criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T15:58:18.626Z"
+}

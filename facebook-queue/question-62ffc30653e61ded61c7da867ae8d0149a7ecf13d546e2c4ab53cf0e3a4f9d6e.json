@@ -1,0 +1,17 @@
+{
+  "id": "62ffc30653e61ded61c7da867ae8d0149a7ecf13d546e2c4ab53cf0e3a4f9d6e",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 50,
+  "question": "A photograph is described through torn edges and fading surface, not the pictured person. This foregrounds:",
+  "options": [
+    "the photograph's irrelevance.",
+    "the material survival and deterioration of memory.",
+    "the person's certain anonymity.",
+    "camera technology only."
+  ],
+  "answerIndex": 1,
+  "explanation": "The damaged object mediates memory; its material decay makes the absent person more poignant.",
+  "topic": "Memory",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T13:58:18.626Z"
+}

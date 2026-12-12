@@ -1,0 +1,17 @@
+{
+  "id": "4874a45212b8dd231f71f781d440e9d677d2acdb31fd58756d5fd8ad747381a8",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 26,
+  "question": "Which literary tradition or movement is most closely associated with Matsuo Bashō in this context?",
+  "options": [
+    "Modern African poetry",
+    "Japanese haibun and haiku",
+    "Indian lyric and spiritual poetry",
+    "Harlem Renaissance"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bashō transformed haikai; his travel writing combines prose and haiku and exemplifies sensitivity to transience.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T09:58:18.626Z"
+}

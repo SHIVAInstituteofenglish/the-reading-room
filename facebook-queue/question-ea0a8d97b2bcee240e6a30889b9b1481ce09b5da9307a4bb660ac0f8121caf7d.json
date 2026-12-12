@@ -1,0 +1,17 @@
+{
+  "id": "ea0a8d97b2bcee240e6a30889b9b1481ce09b5da9307a4bb660ac0f8121caf7d",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 43,
+  "question": "“Beauty is truth, truth beauty” is",
+  "options": [
+    "a sculptor’s dialogue",
+    "a scientific definition",
+    "proof art has no limits",
+    "an enigmatic closure open to debate"
+  ],
+  "answerIndex": 3,
+  "explanation": "The final statement resists a single paraphrase and invites debate about art and knowledge.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T12:58:18.626Z"
+}

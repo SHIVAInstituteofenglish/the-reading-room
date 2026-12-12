@@ -1,0 +1,17 @@
+{
+  "id": "e5b578a3be2012dd887d822dca913ac7c53bff66b7d83bb37190e27339f7c296",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 42,
+  "question": "‘In my beginning is my end’ occurs in:",
+  "options": [
+    "Burnt Norton",
+    "East Coker",
+    "The Dry Salvages",
+    "Little Gidding"
+  ],
+  "answerIndex": 1,
+  "explanation": "The phrase appears in ‘East Coker’.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T00:58:18.626Z"
+}

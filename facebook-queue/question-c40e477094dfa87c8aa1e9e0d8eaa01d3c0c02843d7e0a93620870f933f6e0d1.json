@@ -1,0 +1,17 @@
+{
+  "id": "c40e477094dfa87c8aa1e9e0d8eaa01d3c0c02843d7e0a93620870f933f6e0d1",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 23,
+  "question": "Prufrock’s epigraph comes from",
+  "options": [
+    "Virgil’s Aeneid",
+    "Homer’s Odyssey",
+    "Dante’s Inferno",
+    "Hamlet"
+  ],
+  "answerIndex": 2,
+  "explanation": "The quotation from Guido da Montefeltro frames the poem as a guarded confession.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T21:58:18.626Z"
+}

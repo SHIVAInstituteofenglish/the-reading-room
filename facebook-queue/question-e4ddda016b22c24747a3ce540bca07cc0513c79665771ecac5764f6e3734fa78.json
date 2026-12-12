@@ -1,0 +1,17 @@
+{
+  "id": "e4ddda016b22c24747a3ce540bca07cc0513c79665771ecac5764f6e3734fa78",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 45,
+  "question": "Tang dynasty Chinese poetry is particularly associated with",
+  "options": [
+    "Li Bai and Du Fu",
+    "Dante and Petrarch",
+    "Homer and Hesiod",
+    "Rumi and Hafez"
+  ],
+  "answerIndex": 0,
+  "explanation": "Li Bai and Du Fu are two towering Tang dynasty poets central to Chinese classical lyric and regulated verse.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T18:58:18.626Z"
+}

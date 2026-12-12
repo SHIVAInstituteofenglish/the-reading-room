@@ -1,0 +1,17 @@
+{
+  "id": "43a802fb4ef04b8bbd5907c9e138ef96bba2843fda742251ecc15c6628813c29",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 33,
+  "question": "The Great Chain of Being is relevant to An Essay on Man because it:",
+  "options": [
+    "Explains the hierarchy and continuity of creation",
+    "Describes the order of sonnet publication",
+    "Names the ranks of the Scriblerus Club",
+    "Defines the five-act dramatic structure"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pope draws on the idea of an ordered hierarchy of beings to frame humanity's place within a providential universe.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T00:28:18.626Z"
+}

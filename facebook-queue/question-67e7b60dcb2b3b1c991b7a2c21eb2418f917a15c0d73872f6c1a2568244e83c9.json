@@ -1,0 +1,17 @@
+{
+  "id": "67e7b60dcb2b3b1c991b7a2c21eb2418f917a15c0d73872f6c1a2568244e83c9",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 44,
+  "question": "Arnold’s ‘high seriousness’ is a criterion for:",
+  "options": [
+    "The moral and intellectual greatness of poetry",
+    "The length of a poem’s title",
+    "The number of classical allusions",
+    "The use of strict iambic pentameter"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold values poetry that combines profound moral insight with intellectual and imaginative power, a quality he calls high seriousness.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T04:28:18.626Z"
+}

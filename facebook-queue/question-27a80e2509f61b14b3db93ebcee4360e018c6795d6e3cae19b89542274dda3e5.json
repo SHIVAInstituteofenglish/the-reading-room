@@ -1,0 +1,17 @@
+{
+  "id": "27a80e2509f61b14b3db93ebcee4360e018c6795d6e3cae19b89542274dda3e5",
+  "file": "teaching-aptitude.html",
+  "number": 34,
+  "question": "Reliability in assessment concerns",
+  "options": [
+    "Consistency of scores or judgements",
+    "Whether a test measures intended learning only",
+    "The attractiveness of a paper",
+    "The length of a question"
+  ],
+  "answerIndex": 0,
+  "explanation": "Reliability concerns consistency; validity concerns the interpretation and use of scores.",
+  "topic": "Assessment",
+  "kind": "question",
+  "scheduledAt": "2027-03-25T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8fd6455184cf7ff36761e041096ed750bad91e320d8c24d472d160a1ba745872",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 3,
+  "question": "COMPARATIVE PASSAGE 1: The Coast at Two O'Clock\nA gull divides the English fog;\na bus exhales beside the pier.\nAcross the water, bells are rung\nfor names the harbour cannot hear.\n\nWhich British poetic tradition is most readily recalled by the fog-bound coastal setting, without making the poem an imitation?",
+  "options": [
+    "Metaphysical conceit",
+    "Anglo-Saxon elegy only",
+    "Romantic and Victorian landscape lyric",
+    "Neoclassical mock-epic"
+  ],
+  "answerIndex": 2,
+  "explanation": "The coast and fog invite comparison with British landscape and maritime lyric traditions. The contemporary bus and unheard names redirect the landscape towards urban modernity and historical exclusion. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Coast at Two O'Clock · Literary context",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T18:58:18.626Z"
+}

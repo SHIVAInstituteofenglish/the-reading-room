@@ -1,0 +1,17 @@
+{
+  "id": "79860edf99427e9c8e0bb8dc428bf4bca3cf168f851c71e0575c4e5a2e579588",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 42,
+  "question": "Pope's An Essay on Criticism chiefly examines:",
+  "options": [
+    "The principles of literary judgement and taste",
+    "The history of English kings",
+    "The mechanics of stage lighting",
+    "The theology of original sin"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem considers nature, rules, learning, judgement, the ancients and the responsibilities of critics and poets.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T04:58:18.626Z"
+}

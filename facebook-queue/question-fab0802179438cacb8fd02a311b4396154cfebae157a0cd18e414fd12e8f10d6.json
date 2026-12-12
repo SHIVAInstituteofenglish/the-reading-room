@@ -1,0 +1,17 @@
+{
+  "id": "fab0802179438cacb8fd02a311b4396154cfebae157a0cd18e414fd12e8f10d6",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 25,
+  "question": "Who wrote The Hind and the Panther (1687)?",
+  "options": [
+    "John Dryden",
+    "Alexander Pope",
+    "John Wilmot",
+    "Matthew Prior"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dryden’s allegorical poem argues for Roman Catholicism after his conversion.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T17:58:18.626Z"
+}

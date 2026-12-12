@@ -1,0 +1,17 @@
+{
+  "id": "09a0a452561fec150010a7aeda4313dfb49c1bcd7ca7cea62a63d4f2f6fae472",
+  "file": "communication-ict-digital-learning.html",
+  "number": 22,
+  "question": "System software",
+  "options": [
+    "Manages hardware and supports applications",
+    "Is a web page",
+    "Is only slides",
+    "Means search engine"
+  ],
+  "answerIndex": 0,
+  "explanation": "Operating systems are system software that manage computer resources.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8e31279c647db410498786dbb001b3885647e7791a80ca475f64b5b20b8d56eb",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 28,
+  "question": "Which Toru Dutt work translates French poetry?",
+  "options": [
+    "Ancient Ballads and Legends of Hindustan",
+    "The Golden Threshold",
+    "A Sheaf Gleaned in French Fields",
+    "The Bird of Time"
+  ],
+  "answerIndex": 2,
+  "explanation": "A Sheaf Gleaned in French Fields is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T17:58:18.626Z"
+}

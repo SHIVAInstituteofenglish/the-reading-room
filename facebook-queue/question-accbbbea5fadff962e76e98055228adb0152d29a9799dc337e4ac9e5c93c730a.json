@@ -1,0 +1,17 @@
+{
+  "id": "accbbbea5fadff962e76e98055228adb0152d29a9799dc337e4ac9e5c93c730a",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 43,
+  "question": "How was Goblin Market first published?",
+  "options": [
+    "Dante Gabriel Rossetti",
+    "William Michael Rossetti",
+    "In the 1862 collection of the same title",
+    "George Herbert"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem gives its name to the 1862 volume.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T09:28:18.626Z"
+}

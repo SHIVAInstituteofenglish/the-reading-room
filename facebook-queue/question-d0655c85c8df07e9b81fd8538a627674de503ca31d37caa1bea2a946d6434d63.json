@@ -1,0 +1,17 @@
+{
+  "id": "d0655c85c8df07e9b81fd8538a627674de503ca31d37caa1bea2a946d6434d63",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 35,
+  "question": "The ‘terrible sonnets’ are chiefly characterised by:",
+  "options": [
+    "Spiritual desolation, anguish and a sense of divine absence",
+    "Light comic satire",
+    "Celebration of courtly love",
+    "Political optimism"
+  ],
+  "answerIndex": 0,
+  "explanation": "These late sonnets explore severe inner suffering and the struggle to perceive divine consolation.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T10:58:18.626Z"
+}

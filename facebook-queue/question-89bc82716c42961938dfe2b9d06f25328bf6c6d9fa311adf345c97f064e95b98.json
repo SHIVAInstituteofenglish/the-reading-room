@@ -1,0 +1,17 @@
+{
+  "id": "89bc82716c42961938dfe2b9d06f25328bf6c6d9fa311adf345c97f064e95b98",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 44,
+  "question": "Marvell's poetry often moves between",
+  "options": [
+    "pastoral retreat and public political engagement",
+    "only medieval romance and chivalry",
+    "only urban comedy and domestic realism",
+    "only devotional hymn and tragedy"
+  ],
+  "answerIndex": 0,
+  "explanation": "His work ranges from inward and pastoral lyrics to politically engaged odes and satires.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T07:58:18.626Z"
+}

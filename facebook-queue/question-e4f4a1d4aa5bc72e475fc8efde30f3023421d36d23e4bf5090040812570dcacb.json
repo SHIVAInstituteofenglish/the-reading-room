@@ -1,0 +1,17 @@
+{
+  "id": "e4f4a1d4aa5bc72e475fc8efde30f3023421d36d23e4bf5090040812570dcacb",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 29,
+  "question": "Who developed différance as a way of describing the play of difference and deferral?",
+  "options": [
+    "Jacques Derrida",
+    "Roland Barthes",
+    "Michel Foucault",
+    "Jean Baudrillard"
+  ],
+  "answerIndex": 0,
+  "explanation": "Différance names the play of difference and deferral through which signification operates, unsettling final self-present meaning.",
+  "topic": "Deconstruction",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T15:58:18.626Z"
+}

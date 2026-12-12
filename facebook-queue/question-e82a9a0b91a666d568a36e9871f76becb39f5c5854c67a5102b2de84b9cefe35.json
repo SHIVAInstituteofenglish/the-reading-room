@@ -1,0 +1,17 @@
+{
+  "id": "e82a9a0b91a666d568a36e9871f76becb39f5c5854c67a5102b2de84b9cefe35",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 2,
+  "question": "Which region remained the central imaginative homeland of Ali's poetry?",
+  "options": [
+    "Punjab",
+    "Bengal",
+    "Deccan",
+    "Kashmir"
+  ],
+  "answerIndex": 3,
+  "explanation": "Kashmir remained central to his imagination, even as he lived and worked in the United States.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T07:58:18.626Z"
+}

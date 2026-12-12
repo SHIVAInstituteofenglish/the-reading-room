@@ -1,0 +1,17 @@
+{
+  "id": "3e68c7e2df00fc60f458984c3956d9e3def19d39ef81d4990db3e641b1180494",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 33,
+  "question": "Who wrote Gypsy Ballads (Romancero gitano)?",
+  "options": [
+    "Federico García Lorca",
+    "Rainer Maria Rilke",
+    "Paul Celan",
+    "Anna Akhmatova"
+  ],
+  "answerIndex": 0,
+  "explanation": "Published in 1928, Gypsy Ballads combines traditional ballad forms with modern symbolism and Andalusian settings.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T13:28:18.626Z"
+}

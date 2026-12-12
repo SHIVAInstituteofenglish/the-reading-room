@@ -1,0 +1,17 @@
+{
+  "id": "08b267c7365a78ebc2d096bf5c4584d8d030792e2d7425144a254c04534da280",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 19,
+  "question": "The quotation “Tyger Tyger, burning bright” is from which poem?",
+  "options": [
+    "The Lamb",
+    "The Marriage of Heaven and Hell",
+    "The Tyger",
+    "The Book of Thel"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Tyger belongs to Songs of Experience and questions creation.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T12:28:18.626Z"
+}

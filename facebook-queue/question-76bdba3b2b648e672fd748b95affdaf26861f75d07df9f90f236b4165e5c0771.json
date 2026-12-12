@@ -1,0 +1,17 @@
+{
+  "id": "76bdba3b2b648e672fd748b95affdaf26861f75d07df9f90f236b4165e5c0771",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 9,
+  "question": "Which institution appointed Derozio as a teacher in 1826?",
+  "options": [
+    "Hindu College, Calcutta",
+    "Fort William College",
+    "Sanskrit College",
+    "Serampore College"
+  ],
+  "answerIndex": 0,
+  "explanation": "Derozio joined Hindu College in May 1826, teaching English literature and history while still a very young man.",
+  "topic": "Teaching career",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T22:58:18.626Z"
+}

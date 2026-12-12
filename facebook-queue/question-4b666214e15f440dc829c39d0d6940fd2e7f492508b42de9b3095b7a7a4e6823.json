@@ -1,0 +1,17 @@
+{
+  "id": "4b666214e15f440dc829c39d0d6940fd2e7f492508b42de9b3095b7a7a4e6823",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 50,
+  "question": "A ghazal-like refrain appears with urban slang. Conclusion:",
+  "options": [
+    "It must be classical Persian ghazal",
+    "Inherited form may adapt to a new social setting",
+    "Slang cancels tradition",
+    "Hybrid form cannot be analysed"
+  ],
+  "answerIndex": 1,
+  "explanation": "Forms can be transformed through new registers and contexts. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Hybrid form",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T21:28:18.626Z"
+}

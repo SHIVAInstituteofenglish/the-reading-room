@@ -1,0 +1,17 @@
+{
+  "id": "21f15b390afca493d91d97ee82738bb935a97d6fe0ac54d1bb5c2212ec270151",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 33,
+  "question": "‘Self-Portrait’ includes the image of:",
+  "options": [
+    "A stranger in a shop-window",
+    "A river in flood",
+    "A bird in a cage",
+    "A lotus in a pond"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker sees a stranger’s portrait in shop windows, complicating self-recognition.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T21:28:18.626Z"
+}

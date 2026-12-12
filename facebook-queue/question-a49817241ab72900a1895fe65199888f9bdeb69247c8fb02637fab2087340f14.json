@@ -1,0 +1,17 @@
+{
+  "id": "a49817241ab72900a1895fe65199888f9bdeb69247c8fb02637fab2087340f14",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 4,
+  "question": "Piers Plowman is principally a:",
+  "options": [
+    "Dream-vision allegory",
+    "Chivalric romance",
+    "Sonnet sequence",
+    "Verse comedy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its episodic structure unfolds through a series of allegorical dreams and visions.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T11:28:18.626Z"
+}

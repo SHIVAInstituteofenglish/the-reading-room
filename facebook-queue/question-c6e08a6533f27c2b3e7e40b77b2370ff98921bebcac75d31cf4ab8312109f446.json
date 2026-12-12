@@ -1,0 +1,17 @@
+{
+  "id": "c6e08a6533f27c2b3e7e40b77b2370ff98921bebcac75d31cf4ab8312109f446",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 45,
+  "question": "The Winding Stair and Other Poems appeared in:",
+  "options": [
+    "1933",
+    "1921",
+    "1928",
+    "1939"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Winding Stair and Other Poems was published in 1933.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T04:58:18.626Z"
+}

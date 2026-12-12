@@ -1,0 +1,17 @@
+{
+  "id": "bbd37d7f3162212936fb75ae09f2d8df25df99e7753f24074c4e3a60b5898fed",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 20,
+  "question": "‘The Second Coming’ was written in:",
+  "options": [
+    "1916",
+    "1921",
+    "1928",
+    "1919"
+  ],
+  "answerIndex": 3,
+  "explanation": "Yeats wrote the poem in 1919 amid post-war and political upheaval.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T16:28:18.626Z"
+}

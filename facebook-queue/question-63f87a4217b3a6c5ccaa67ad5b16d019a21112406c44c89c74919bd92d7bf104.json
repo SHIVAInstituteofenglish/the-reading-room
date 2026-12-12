@@ -1,0 +1,17 @@
+{
+  "id": "63f87a4217b3a6c5ccaa67ad5b16d019a21112406c44c89c74919bd92d7bf104",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 31,
+  "question": "What is the conventional name for the mysterious woman addressed in a later group of sonnets?",
+  "options": [
+    "The Dark Lady",
+    "The Fair Youth",
+    "The Muse",
+    "The Countess of Pembroke"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Dark Lady is a conventional label for the woman associated with the later sonnet sequence's erotic and emotional tensions.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T01:58:18.626Z"
+}

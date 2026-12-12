@@ -1,0 +1,17 @@
+{
+  "id": "0920653ea2aca92f18d10e4fda6ce04cbe89379f2c5be2d92fe09f92e2aacfbb",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 9,
+  "question": "Which phrase most famously defines Wordsworth's account of poetry in the Preface?",
+  "options": [
+    "Poetry is imitation of action",
+    "Poetry is the spontaneous overflow of powerful feelings",
+    "Poetry is a criticism of life",
+    "Poetry is emotion recollected in tranquillity only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wordsworth calls poetry the spontaneous overflow of powerful feelings, taking its origin from emotion recollected in tranquillity. Both phrases belong to his account.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T15:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "97c676d0929ab2b5d892871886f1bdc918fd7fab70e519ec891657f85b0dd4c8",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 27,
+  "question": "Absalom and Achitophel (1681) is a major example of:",
+  "options": [
+    "political satire in heroic couplets",
+    "Romantic lyric",
+    "medieval dream vision",
+    "Modernist collage"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dryden’s allegorical political satire uses biblical names to comment on the Exclusion Crisis and contemporary politics.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T08:58:18.626Z"
+}

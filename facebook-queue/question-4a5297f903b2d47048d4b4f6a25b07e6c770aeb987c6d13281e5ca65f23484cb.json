@@ -1,0 +1,17 @@
+{
+  "id": "4a5297f903b2d47048d4b4f6a25b07e6c770aeb987c6d13281e5ca65f23484cb",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 34,
+  "question": "Eye rhyme refers to words that",
+  "options": [
+    "Rhyme perfectly in both spelling and sound",
+    "Look as though they should rhyme but do not rhyme in pronunciation",
+    "Share only an initial consonant",
+    "Occur inside a single line"
+  ],
+  "answerIndex": 1,
+  "explanation": "Eye rhyme is a visual resemblance between word endings that is not matched by pronunciation.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "32391e4665910aa60cdc861e3be70e8e8848e3a1561693249c13f8cb1d6a8ce5",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 26,
+  "question": "Which Milton poem is a pastoral elegy for Edward King?",
+  "options": [
+    "Lycidas",
+    "Comus",
+    "Il Penseroso",
+    "On the Morning of Christ's Nativity"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lycidas mourns Edward King, a fellow Cambridge scholar who drowned in 1637.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T14:28:18.626Z"
+}

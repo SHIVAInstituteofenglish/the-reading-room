@@ -1,0 +1,17 @@
+{
+  "id": "6298aedc8e377a297ec46c0c8e3b7cf3998a0e0ae0b3c63cfa644d4d70d2d8dc",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 7,
+  "question": "Songs of Experience appeared as a separate collection in:",
+  "options": [
+    "1789",
+    "1790",
+    "1793",
+    "1794"
+  ],
+  "answerIndex": 3,
+  "explanation": "Songs of Experience appeared in 1794; it was later combined with Songs of Innocence under the title Songs of Innocence and of Experience.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T11:58:18.626Z"
+}

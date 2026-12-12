@@ -1,0 +1,17 @@
+{
+  "id": "c02a95d5dd3f32c711191ae4fd7335854bc401e8b6753fa9c6fd1d8cdd7edd99",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 41,
+  "question": "What distinguishes a dramatic monologue?",
+  "options": [
+    "A character speaks to a silent listener, revealing personality",
+    "A narrator recounts events impersonally",
+    "Two characters exchange equal dialogue",
+    "A poet praises scenery"
+  ],
+  "answerIndex": 0,
+  "explanation": "A dramatic monologue presents a character's speech to an implied listener; it reveals more than the speaker intends.",
+  "topic": "Dramatic monologue",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T07:58:18.626Z"
+}

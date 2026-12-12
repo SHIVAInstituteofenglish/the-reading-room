@@ -1,0 +1,17 @@
+{
+  "id": "9991cfc36570e34a0ab16852ae554d060575e5afa52b2748477e3ea06f2d4d97",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 47,
+  "question": "Central French Symbolist",
+  "options": [
+    "Alexander Pope",
+    "Robert Browning",
+    "Stéphane Mallarmé",
+    "William Cowper"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mallarmé was a major Symbolist poet exploring suggestion, musicality and limits of direct representation.",
+  "topic": "Neoclassical & pre-Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T11:58:18.626Z"
+}

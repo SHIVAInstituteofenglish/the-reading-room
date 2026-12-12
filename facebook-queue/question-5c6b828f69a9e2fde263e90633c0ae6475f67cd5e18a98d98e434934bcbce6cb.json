@@ -1,0 +1,17 @@
+{
+  "id": "5c6b828f69a9e2fde263e90633c0ae6475f67cd5e18a98d98e434934bcbce6cb",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 37,
+  "question": "Which newspaper published Derozio’s early contributions and helped launch his literary career?",
+  "options": [
+    "India Gazette",
+    "The Times of India",
+    "The Hindu",
+    "The Statesman"
+  ],
+  "answerIndex": 0,
+  "explanation": "Derozio contributed poems to the India Gazette; editor John Grant encouraged his work and supported his early publication.",
+  "topic": "Journalism",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T12:58:18.626Z"
+}

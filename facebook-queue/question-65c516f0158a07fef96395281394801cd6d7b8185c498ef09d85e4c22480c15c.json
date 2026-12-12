@@ -1,0 +1,17 @@
+{
+  "id": "65c516f0158a07fef96395281394801cd6d7b8185c498ef09d85e4c22480c15c",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 46,
+  "question": "French Symbolism",
+  "options": [
+    "Direct statement and documentary realism",
+    "Suggestive language, musicality, ambiguity and correspondences",
+    "Augustan didacticism",
+    "Rejection of metaphor"
+  ],
+  "answerIndex": 1,
+  "explanation": "Symbolists pursued suggestion, musicality and symbolic correspondences rather than direct statement.",
+  "topic": "Early modern schools",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T11:28:18.626Z"
+}

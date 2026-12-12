@@ -1,0 +1,17 @@
+{
+  "id": "70592ae5c19e84ab99167a777f5b77fe41222dfa6d102f5d5185159afe4d2d62",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 19,
+  "question": "THEORY PASSAGE 4: The Locked Garden\nI water what I cannot keep;\na key turns softly in my sleep.\nThe gate is shut, the roots spread wide,\nand something blooms on either side.\n\nWhich Freudian concept concerns the transformation of unacceptable impulses into socially valued activity?",
+  "options": [
+    "Displacement",
+    "Condensation",
+    "Projection",
+    "Sublimation"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sublimation is the redirection of impulses into culturally valued forms of activity. It differs from projection, condensation and displacement, which describe other psychic processes. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Locked Garden · Theory",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T11:58:18.626Z"
+}

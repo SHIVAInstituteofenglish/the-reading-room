@@ -1,0 +1,17 @@
+{
+  "id": "17670e82d0aae666bbb6c063d349780efb29a160a41f99e44d844375e3d125a2",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 50,
+  "question": "Auden’s technical range is especially notable for",
+  "options": [
+    "Using only one fixed stanza form",
+    "Moving among many metres, stanza forms and registers",
+    "Avoiding rhyme throughout his career",
+    "Writing exclusively in free verse"
+  ],
+  "answerIndex": 1,
+  "explanation": "Auden’s formal versatility includes ballad measures, intricate stanza patterns, light verse and long meditative forms.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T08:28:18.626Z"
+}

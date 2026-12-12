@@ -1,0 +1,17 @@
+{
+  "id": "96c8df72f402d8a10430b7093cff877c4973abf3d2f2436d27b7a99d8ff03fa9",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 44,
+  "question": "The Manciple’s Tale explains the crow through?",
+  "options": [
+    "Phoebus and his wife",
+    "Apollo and Daphne",
+    "Orpheus and Eurydice",
+    "Pyramus and Thisbe"
+  ],
+  "answerIndex": 0,
+  "explanation": "It retells the story of Phoebus, his wife and the crow.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T13:28:18.626Z"
+}

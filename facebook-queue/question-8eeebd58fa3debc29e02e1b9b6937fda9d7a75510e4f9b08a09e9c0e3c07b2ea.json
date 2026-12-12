@@ -1,0 +1,17 @@
+{
+  "id": "8eeebd58fa3debc29e02e1b9b6937fda9d7a75510e4f9b08a09e9c0e3c07b2ea",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 17,
+  "question": "The mirror and web in “The Lady of Shalott” suggest",
+  "options": [
+    "mediated artistic perception and distance from life",
+    "ordinary objects only",
+    "royal identity",
+    "scientific observation"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lady’s mediated view raises questions about representation and participation.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T18:58:18.626Z"
+}

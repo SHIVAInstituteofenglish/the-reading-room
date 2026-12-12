@@ -1,0 +1,17 @@
+{
+  "id": "59b48cf4082bf713771bf82e00644e9165d02627bfd12a923f0a046ae397a8bd",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 4,
+  "question": "French Symbolist influence on early Eliot?",
+  "options": [
+    "Verlaine",
+    "Mallarmé",
+    "Rimbaud",
+    "Jules Laforgue"
+  ],
+  "answerIndex": 3,
+  "explanation": "Laforgue’s irony and urban poetics strongly influenced Eliot.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T05:58:18.626Z"
+}

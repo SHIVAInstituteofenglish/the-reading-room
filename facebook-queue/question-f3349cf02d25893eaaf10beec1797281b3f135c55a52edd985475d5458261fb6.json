@@ -1,0 +1,17 @@
+{
+  "id": "f3349cf02d25893eaaf10beec1797281b3f135c55a52edd985475d5458261fb6",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 23,
+  "question": "Who wrote Absalom and Achitophel?",
+  "options": [
+    "John Dryden",
+    "Andrew Marvell",
+    "Samuel Butler",
+    "Alexander Pope"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dryden’s 1681 satire allegorises the Exclusion Crisis through biblical figures.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T16:58:18.626Z"
+}

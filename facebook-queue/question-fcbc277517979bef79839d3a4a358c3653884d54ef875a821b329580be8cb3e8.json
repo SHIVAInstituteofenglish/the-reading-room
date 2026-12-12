@@ -1,0 +1,17 @@
+{
+  "id": "fcbc277517979bef79839d3a4a358c3653884d54ef875a821b329580be8cb3e8",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 13,
+  "question": "Litotes typically expresses emphasis through",
+  "options": [
+    "Negating the contrary",
+    "A direct comparison",
+    "A sound imitation",
+    "An exaggerated claim"
+  ],
+  "answerIndex": 0,
+  "explanation": "Litotes affirms by denying the opposite, as in 'not uncommon'.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T20:58:18.626Z"
+}

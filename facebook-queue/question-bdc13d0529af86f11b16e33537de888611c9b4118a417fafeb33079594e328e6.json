@@ -1,0 +1,17 @@
+{
+  "id": "bdc13d0529af86f11b16e33537de888611c9b4118a417fafeb33079594e328e6",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 49,
+  "question": "Which claim best captures form and ideology?",
+  "options": [
+    "Form is politically neutral by definition.",
+    "Only slogans carry ideology.",
+    "Ideology cannot shape poetic language.",
+    "Formal choices can organise authority, inclusion, exclusion and historical memory."
+  ],
+  "answerIndex": 3,
+  "explanation": "Genre, voice, metre and representation can encode or contest social assumptions.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T16:58:18.626Z"
+}

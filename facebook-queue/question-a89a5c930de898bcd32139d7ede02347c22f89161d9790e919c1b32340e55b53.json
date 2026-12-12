@@ -1,0 +1,17 @@
+{
+  "id": "a89a5c930de898bcd32139d7ede02347c22f89161d9790e919c1b32340e55b53",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 16,
+  "question": "PASSAGE 4: A City Learns Odia\nAt dawn the market changes tongues;\na rickshaw carries yesterday.\nThe signboard keeps a borrowed script;\nthe street invents a word to stay.\n\nChanging tongues at the market suggest the city is:",
+  "options": [
+    "Linguistically sealed and homogeneous",
+    "A contact zone where languages interact",
+    "A place without memory",
+    "A space where only written English matters"
+  ],
+  "answerIndex": 1,
+  "explanation": "The changing tongues and invented street word represent multilingual contact. The city is a site of everyday linguistic negotiation. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "A City Learns Odia · Language and region",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T00:58:18.626Z"
+}

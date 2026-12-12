@@ -1,0 +1,17 @@
+{
+  "id": "e0a326e454bc40a698557083fbf8a6d1988bbd5284985e9574f95be1d95dc3b6",
+  "file": "chronology-matching-set-2.html",
+  "number": 1,
+  "question": "Arrange by publication:",
+  "options": [
+    "Utopia → The Faerie Queene → Paradise Lost → Gulliver’s Travels",
+    "The Faerie Queene → Utopia → Gulliver’s Travels → Paradise Lost",
+    "Paradise Lost → Utopia → The Faerie Queene → Gulliver’s Travels",
+    "Utopia → Paradise Lost → The Faerie Queene → Gulliver’s Travels"
+  ],
+  "answerIndex": 0,
+  "explanation": "Utopia (1516), The Faerie Queene (1590), Paradise Lost (1667), Gulliver’s Travels (1726).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T01:58:18.626Z"
+}

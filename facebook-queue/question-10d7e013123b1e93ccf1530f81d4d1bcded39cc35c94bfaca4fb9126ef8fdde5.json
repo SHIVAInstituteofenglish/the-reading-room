@@ -1,0 +1,17 @@
+{
+  "id": "10d7e013123b1e93ccf1530f81d4d1bcded39cc35c94bfaca4fb9126ef8fdde5",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 33,
+  "question": "UNSEEN POEM 7: The Unsent Letter\nI wrote your address twice in rain,\nThen watched the ink become a shore.\nThe envelope grew light again;\nThe postman knocked at someone else's door.\n\nThe envelope growing light again suggests:",
+  "options": [
+    "Loss of the message's material and emotional weight",
+    "Arrival of a second letter",
+    "Higher postal charges",
+    "Certainty of a reply"
+  ],
+  "answerIndex": 0,
+  "explanation": "As the ink disappears, the envelope becomes light. Physical lightness parallels the weakening of intended communication. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Unsent Letter · Parallelism",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T07:58:18.626Z"
+}

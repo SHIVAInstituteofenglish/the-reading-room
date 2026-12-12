@@ -1,0 +1,17 @@
+{
+  "id": "ac8a46929fc5949dfefd316397d92f872b7f645c9d2ee60354d51bbac4be2b7c",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 50,
+  "question": "Order Tennyson’s works: In Memoriam; Maud; Idylls of the King.",
+  "options": [
+    "1855, 1850, 1859",
+    "1859, 1855, 1850",
+    "1850, 1859, 1855",
+    "1850, 1855, 1859"
+  ],
+  "answerIndex": 3,
+  "explanation": "In Memoriam appeared in 1850, Maud in 1855, and the first Idylls in 1859. This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T15:58:18.626Z"
+}

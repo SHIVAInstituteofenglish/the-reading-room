@@ -1,0 +1,17 @@
+{
+  "id": "0a59f31a8c60b2eaadff60f72e827f4a300a656b27d39738d13f166248dc8e27",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 42,
+  "question": "Performance poetry and spoken word foreground",
+  "options": [
+    "silent private reading as the only mode",
+    "voice, audience, embodiment and live delivery",
+    "the rejection of rhythm",
+    "strict adherence to heroic couplets"
+  ],
+  "answerIndex": 1,
+  "explanation": "Spoken word is shaped by oral performance, voice, audience interaction and embodied delivery.",
+  "topic": "Contemporary",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T00:58:18.626Z"
+}

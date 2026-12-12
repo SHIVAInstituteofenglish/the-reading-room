@@ -1,0 +1,17 @@
+{
+  "id": "50ec8965b2576dc6fd6a243756545b175e65aff05b2a07e6a8dfa85b57f2b3f4",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 27,
+  "question": "The “Unreal City” evokes",
+  "options": [
+    "an ideal medieval town",
+    "untouched pastoral life",
+    "modern urban alienation",
+    "a travel guide"
+  ],
+  "answerIndex": 2,
+  "explanation": "The crowd evokes anonymity and spiritual exhaustion.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T23:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "467b58f6e59728d9fa6840a8e65b586eb0be2074ed52e0b3064d221f22d17828",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 23,
+  "question": "Untouchable (1935) is a novel by:",
+  "options": [
+    "Mulk Raj Anand",
+    "R. K. Narayan",
+    "Khushwant Singh",
+    "Amitav Ghosh"
+  ],
+  "answerIndex": 0,
+  "explanation": "Anand's novel follows one day in the life of Bakha, exposing caste oppression.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T14:58:18.626Z"
+}

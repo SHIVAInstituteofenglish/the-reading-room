@@ -1,0 +1,17 @@
+{
+  "id": "c51ba952165b4084806a7ba173d1cd41931790e24a543f7d12c9764f1af19f18",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 32,
+  "question": "'Composed upon Westminster Bridge, September 3, 1802' presents London as:",
+  "options": [
+    "A scene of unexpected morning beauty and stillness",
+    "A place of unrelieved industrial horror",
+    "A medieval battlefield",
+    "A pastoral village"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sonnet describes the city in the early morning, when buildings and river appear beautiful, quiet and harmonious with the natural world.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T03:28:18.626Z"
+}

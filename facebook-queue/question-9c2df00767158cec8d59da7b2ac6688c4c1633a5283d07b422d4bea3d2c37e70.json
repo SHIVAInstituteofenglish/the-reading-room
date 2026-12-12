@@ -1,0 +1,17 @@
+{
+  "id": "9c2df00767158cec8d59da7b2ac6688c4c1633a5283d07b422d4bea3d2c37e70",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 2,
+  "question": "John Butler Yeats was a:",
+  "options": [
+    "Playwright",
+    "Painter",
+    "Historian",
+    "Politician"
+  ],
+  "answerIndex": 1,
+  "explanation": "His father became a painter after initially studying law.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T07:28:18.626Z"
+}

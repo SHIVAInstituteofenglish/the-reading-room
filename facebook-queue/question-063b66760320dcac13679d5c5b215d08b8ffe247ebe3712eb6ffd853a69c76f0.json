@@ -1,0 +1,17 @@
+{
+  "id": "063b66760320dcac13679d5c5b215d08b8ffe247ebe3712eb6ffd853a69c76f0",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 29,
+  "question": "Elegy Written in a Country Churchyard was written by:",
+  "options": [
+    "Thomas Gray",
+    "William Collins",
+    "James Thomson",
+    "Edward Young"
+  ],
+  "answerIndex": 0,
+  "explanation": "Gray’s elegy was published in 1751 and meditates on mortality, obscurity and unrealised potential.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T19:58:18.626Z"
+}

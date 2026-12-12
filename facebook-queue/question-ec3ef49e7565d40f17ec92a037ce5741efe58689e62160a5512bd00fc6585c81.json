@@ -1,0 +1,17 @@
+{
+  "id": "ec3ef49e7565d40f17ec92a037ce5741efe58689e62160a5512bd00fc6585c81",
+  "file": "chronology-400-british-literature.html",
+  "number": 15,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: The Faerie Queene; Hamlet; Paradise Lost; Robinson Crusoe",
+  "options": [
+    "The Faerie Queene (1590) → Hamlet (1603) → Paradise Lost (1667) → Robinson Crusoe (1719)",
+    "Robinson Crusoe (1719) → Paradise Lost (1667) → Hamlet (1603) → The Faerie Queene (1590)",
+    "Hamlet (1603) → The Faerie Queene (1590) → Paradise Lost (1667) → Robinson Crusoe (1719)",
+    "The Faerie Queene (1590) → Paradise Lost (1667) → Hamlet (1603) → Robinson Crusoe (1719)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is The Faerie Queene (1590) → Hamlet (1603) → Paradise Lost (1667) → Robinson Crusoe (1719). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T04:58:18.626Z"
+}

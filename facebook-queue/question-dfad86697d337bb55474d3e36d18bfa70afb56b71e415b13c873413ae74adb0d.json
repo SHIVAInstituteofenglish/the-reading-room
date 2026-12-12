@@ -1,0 +1,17 @@
+{
+  "id": "dfad86697d337bb55474d3e36d18bfa70afb56b71e415b13c873413ae74adb0d",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 44,
+  "question": "The Waste Land was dedicated to Ezra Pound as:",
+  "options": [
+    "il miglior fabbro",
+    "the father of free verse",
+    "the last metaphysical poet",
+    "the poet laureate of modernism"
+  ],
+  "answerIndex": 0,
+  "explanation": "Eliot dedicated The Waste Land to Ezra Pound using ‘il miglior fabbro’ (‘the better craftsman’), acknowledging Pound’s editorial assistance.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T17:28:18.626Z"
+}

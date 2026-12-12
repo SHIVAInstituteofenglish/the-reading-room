@@ -1,0 +1,17 @@
+{
+  "id": "00e63ddf560d8d5f8f61c07b0e42c6c4d98b9b6727437b4cd4848c83dd9fe68b",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 37,
+  "question": "The title ‘The Striders’ refers to:",
+  "options": [
+    "Water striders moving on a pond’s surface",
+    "Pilgrims crossing a desert",
+    "Soldiers marching",
+    "Migrating birds"
+  ],
+  "answerIndex": 0,
+  "explanation": "The title poem observes water striders and turns their movement into a compact meditation.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T23:28:18.626Z"
+}

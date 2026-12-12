@@ -1,0 +1,17 @@
+{
+  "id": "02f5d4e80ed578c7afffdeff08e51944cfbd83a10b505ef449c4358bc65b4a8d",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 38,
+  "question": "Which description best fits Sidney's public identity?",
+  "options": [
+    "Courtier, diplomat, soldier and poet",
+    "Professional playwright only",
+    "Monastic scholar",
+    "Latin poet exclusively"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney's life joined courtly service, diplomacy, military activity, patronage and literary achievement.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a6a44bab8deabff49c374b334871ba181d486d187bb0e21496bb0f23dc385833",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 23,
+  "question": "A feminine ending in iambic pentameter adds",
+  "options": [
+    "A sixth stressed foot",
+    "A rhyme after the couplet",
+    "An extra unstressed syllable after the fifth foot",
+    "A missing first syllable"
+  ],
+  "answerIndex": 2,
+  "explanation": "A feminine ending adds an unstressed syllable after the normal final stress.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T09:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7ef22ec188f95886c29b92a1d54599c956e442b1ad19cfeb420a43578d6b8294",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 20,
+  "question": "A monsoon forecast is juxtaposed with a grandmother’s ritual calendar. This invites:",
+  "options": [
+    "Science versus superstition",
+    "A simple modernity binary",
+    "Weather without symbolism",
+    "Analysis of coexisting systems of time and knowledge"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem can place meteorological, familial and ritual time in relation.",
+  "topic": "Cultural context",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T06:28:18.626Z"
+}

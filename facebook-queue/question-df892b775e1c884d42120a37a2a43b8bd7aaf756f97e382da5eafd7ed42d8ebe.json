@@ -1,0 +1,17 @@
+{
+  "id": "df892b775e1c884d42120a37a2a43b8bd7aaf756f97e382da5eafd7ed42d8ebe",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 35,
+  "question": "Herbert's pattern poems are significant because",
+  "options": [
+    "Visual arrangement reinforces subject and meaning",
+    "They are illustrations unrelated to meaning",
+    "They reject rhythm",
+    "They are all sonnets"
+  ],
+  "answerIndex": 0,
+  "explanation": "In Easter Wings and The Altar, typography participates in meaning.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T09:58:18.626Z"
+}

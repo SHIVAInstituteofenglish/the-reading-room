@@ -1,0 +1,17 @@
+{
+  "id": "30266b80b5114cfece55d102ca7fdf65b70bc9bcfa1349bb559cd8bb9b44c89b",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 26,
+  "question": "What is the conventional rhyme scheme of the Shakespearean sonnet?",
+  "options": [
+    "ABAB CDCD EFEF GG",
+    "ABBA ABBA CDE CDE",
+    "AABB CCDD EEFF GG",
+    "ABA BCB CDC DED EE"
+  ],
+  "answerIndex": 0,
+  "explanation": "The English or Shakespearean sonnet typically uses three quatrains and a closing couplet with this rhyme scheme.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T23:28:18.626Z"
+}

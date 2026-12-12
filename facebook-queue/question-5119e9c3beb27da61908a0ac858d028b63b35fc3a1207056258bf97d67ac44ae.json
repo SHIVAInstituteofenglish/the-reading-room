@@ -1,0 +1,17 @@
+{
+  "id": "5119e9c3beb27da61908a0ac858d028b63b35fc3a1207056258bf97d67ac44ae",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 46,
+  "question": "Internal rhyme occurs when",
+  "options": [
+    "The final words of adjacent stanzas rhyme",
+    "A word within a line rhymes with another word in the same line",
+    "Every line ends with the same word",
+    "A poem uses no end-rhyme"
+  ],
+  "answerIndex": 1,
+  "explanation": "Internal rhyme places rhyming words within a single verse line.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T20:58:18.626Z"
+}

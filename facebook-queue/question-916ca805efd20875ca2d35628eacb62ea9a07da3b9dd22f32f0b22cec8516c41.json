@@ -1,0 +1,17 @@
+{
+  "id": "916ca805efd20875ca2d35628eacb62ea9a07da3b9dd22f32f0b22cec8516c41",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 29,
+  "question": "The term ‘objective correlative’ is associated with",
+  "options": [
+    "T. S. Eliot",
+    "F. R. Leavis",
+    "I. A. Richards",
+    "Cleanth Brooks"
+  ],
+  "answerIndex": 0,
+  "explanation": "Eliot uses the term for a set of objects, situations or events that evoke a particular emotion.",
+  "topic": "Modernist criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T18:28:18.626Z"
+}

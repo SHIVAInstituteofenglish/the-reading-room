@@ -1,0 +1,17 @@
+{
+  "id": "5e264d3a7acee1ff6ef22cdb0cacb5b179f89e0b204e444970a185e06ad62726",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 13,
+  "question": "The mock-epic uses epic conventions to",
+  "options": [
+    "expose the disproportion between trivial subjects and grand treatment",
+    "celebrate heroic warfare without irony",
+    "reject classical allusion",
+    "replace satire with pastoral elegy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mock-epic magnifies a small subject through elevated epic style to create comic or satiric contrast.",
+  "topic": "Restoration/Augustan",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T10:28:18.626Z"
+}

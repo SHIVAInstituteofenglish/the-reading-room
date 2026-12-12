@@ -1,0 +1,17 @@
+{
+  "id": "46e2058e6cb1d20f1db214d41a2478d4c660ac30c0f62e72b4b008cef9c3fa8c",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 28,
+  "question": "‘Stanzas from the Grande Chartreuse’ reflects on:",
+  "options": [
+    "The speaker’s spiritual and intellectual estrangement in a Carthusian monastery",
+    "A triumphant pilgrimage to Rome",
+    "A marriage ceremony in the Alps",
+    "A political uprising in France"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem stages Arnold’s sense of being between inherited religious faith and modern unbelief, using the monastery as a symbolic setting.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T20:28:18.626Z"
+}

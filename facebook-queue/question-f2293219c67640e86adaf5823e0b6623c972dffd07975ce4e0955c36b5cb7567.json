@@ -1,0 +1,17 @@
+{
+  "id": "f2293219c67640e86adaf5823e0b6623c972dffd07975ce4e0955c36b5cb7567",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 6,
+  "question": "Which rasa was not included in the original eight commonly attributed to Bharata?",
+  "options": [
+    "Shringara",
+    "Shanta",
+    "Raudra",
+    "Bhayanaka"
+  ],
+  "answerIndex": 1,
+  "explanation": "Shanta was incorporated into later rasa discussions and is not among the original eight in the standard Natyashastra list.",
+  "topic": "Rasa",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T21:28:18.626Z"
+}

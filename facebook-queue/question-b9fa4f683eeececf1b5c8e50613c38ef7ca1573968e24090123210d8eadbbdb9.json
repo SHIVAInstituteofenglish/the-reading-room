@@ -1,0 +1,17 @@
+{
+  "id": "b9fa4f683eeececf1b5c8e50613c38ef7ca1573968e24090123210d8eadbbdb9",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 31,
+  "question": "Anaphora is the repetition of",
+  "options": [
+    "A word at the end of successive clauses",
+    "A phrase in reverse order",
+    "A word or phrase at the beginning of successive clauses or lines",
+    "A sound within a single word"
+  ],
+  "answerIndex": 2,
+  "explanation": "Anaphora repeats an opening word or phrase across successive units.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T05:58:18.626Z"
+}

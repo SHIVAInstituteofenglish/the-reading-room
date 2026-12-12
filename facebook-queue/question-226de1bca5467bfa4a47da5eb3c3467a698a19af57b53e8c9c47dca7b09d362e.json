@@ -1,0 +1,17 @@
+{
+  "id": "226de1bca5467bfa4a47da5eb3c3467a698a19af57b53e8c9c47dca7b09d362e",
+  "file": "advanced-poststructuralism-literary-theory-50-question-challenge.html",
+  "number": 5,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: the simultaneous play of difference and deferral in signification?",
+  "options": [
+    "signifier and signified",
+    "langue and parole",
+    "binary oppositions",
+    "différance"
+  ],
+  "answerIndex": 3,
+  "explanation": "Use différance, associated with Jacques Derrida. Meaning is never fully present; signs refer through differences and deferrals.",
+  "topic": "différance",
+  "kind": "question",
+  "scheduledAt": "2026-12-16T16:58:18.626Z"
+}

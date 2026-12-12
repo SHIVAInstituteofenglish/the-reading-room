@@ -1,0 +1,17 @@
+{
+  "id": "c75ef518f99f568bd1a14ffb7f2d9bd5e57728cec235dd608c2db956d0917778",
+  "file": "people-development-environment.html",
+  "number": 20,
+  "question": "Ozone depletion is strongly associated with",
+  "options": [
+    "CFCs and related ozone-depleting substances",
+    "Oxygen from forests",
+    "Nitrogen in soil",
+    "Water vapour alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "CFCs release chlorine radicals that catalytically destroy stratospheric ozone.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T13:58:18.626Z"
+}

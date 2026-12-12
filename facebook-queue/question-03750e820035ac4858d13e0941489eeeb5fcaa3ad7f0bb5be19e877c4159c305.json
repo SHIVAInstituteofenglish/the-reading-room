@@ -1,0 +1,17 @@
+{
+  "id": "03750e820035ac4858d13e0941489eeeb5fcaa3ad7f0bb5be19e877c4159c305",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 46,
+  "question": "UNSEEN POEM 10: The Seed\nA seed divides the patient ground;\nNo trumpet marks its hidden art.\nThe dark is not a wall of sound,\nBut soil that lends the root a start.\n\nThe seed dividing the 'patient ground' presents growth as:",
+  "options": [
+    "A public performance",
+    "A noisy spectacle",
+    "A quiet process altering its surroundings",
+    "A mechanical operation"
+  ],
+  "answerIndex": 2,
+  "explanation": "The seed works unseen and without spectacle, yet changes the ground. Growth is presented as patient and transformative. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Seed · Central image",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T14:28:18.626Z"
+}

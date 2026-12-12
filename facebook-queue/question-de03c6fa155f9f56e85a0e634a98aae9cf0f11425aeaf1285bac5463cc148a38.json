@@ -1,0 +1,17 @@
+{
+  "id": "de03c6fa155f9f56e85a0e634a98aae9cf0f11425aeaf1285bac5463cc148a38",
+  "file": "chronology-400-criticism-theory.html",
+  "number": 40,
+  "question": "Arrange these ancient critical texts in approximate order of composition: Plato's Republic (discussion of poetry); Aristotle's Poetics; Horace's Ars Poetica; On the Sublime",
+  "options": [
+    "Republic (fourth century BCE) → Poetics (fourth century BCE) → Ars Poetica (first century BCE) → On the Sublime (commonly placed in the first century CE)",
+    "Poetics → Republic → On the Sublime → Ars Poetica",
+    "Ars Poetica → Republic → Poetics → On the Sublime",
+    "On the Sublime → Ars Poetica → Poetics → Republic"
+  ],
+  "answerIndex": 0,
+  "explanation": "Plato's Republic precedes Aristotle's Poetics; Horace's Ars Poetica belongs to the late first century BCE; and On the Sublime is commonly dated to the first century CE, although its precise date and authorship remain debated. The ancient dates are approximate composition periods, not first-publication dates.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-24T14:28:18.626Z"
+}

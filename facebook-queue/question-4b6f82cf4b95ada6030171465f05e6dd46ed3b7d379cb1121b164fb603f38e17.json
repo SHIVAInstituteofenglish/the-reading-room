@@ -1,0 +1,17 @@
+{
+  "id": "4b6f82cf4b95ada6030171465f05e6dd46ed3b7d379cb1121b164fb603f38e17",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 30,
+  "question": "Biographia Literaria is especially important for its discussion of:",
+  "options": [
+    "Primary and secondary imagination, fancy and poetic theory",
+    "The origins of the English novel",
+    "The history of the English sonnet",
+    "The rules of classical tragedy alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "The work develops Coleridge's influential account of imagination and fancy and discusses poetry, language, criticism and Wordsworth's poetic practice.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T14:58:18.626Z"
+}

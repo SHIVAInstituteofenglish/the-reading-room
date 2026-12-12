@@ -1,0 +1,17 @@
+{
+  "id": "4b59dd8002303d9291d8b3dbbe24f10cab57cf7a83af59b5e6125acb0779949d",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 36,
+  "question": "The Black Arts Movement emerged in the United States in",
+  "options": [
+    "the 1890s",
+    "the 1920s",
+    "the 1940s",
+    "the 1960s"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Black Arts Movement developed in the 1960s alongside Black Power and African American cultural activism.",
+  "topic": "Post-war",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T21:58:18.626Z"
+}

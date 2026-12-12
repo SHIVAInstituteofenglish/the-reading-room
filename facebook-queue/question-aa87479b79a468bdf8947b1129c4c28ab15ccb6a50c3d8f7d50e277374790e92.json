@@ -1,0 +1,17 @@
+{
+  "id": "aa87479b79a468bdf8947b1129c4c28ab15ccb6a50c3d8f7d50e277374790e92",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 43,
+  "question": "Coleridge died in which year?",
+  "options": [
+    "1825",
+    "1830",
+    "1834",
+    "1843"
+  ],
+  "answerIndex": 2,
+  "explanation": "Coleridge died at Highgate, London, on 25 July 1834, aged sixty-one.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T21:28:18.626Z"
+}

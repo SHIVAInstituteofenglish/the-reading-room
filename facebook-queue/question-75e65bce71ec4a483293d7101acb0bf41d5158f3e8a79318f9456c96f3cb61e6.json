@@ -1,0 +1,17 @@
+{
+  "id": "75e65bce71ec4a483293d7101acb0bf41d5158f3e8a79318f9456c96f3cb61e6",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 8,
+  "question": "Which literary tradition or movement is most closely associated with Aimé Césaire in this context?",
+  "options": [
+    "German-language modern poetry",
+    "Holocaust poetry",
+    "Russian poetry under Stalinism",
+    "Negritude"
+  ],
+  "answerIndex": 3,
+  "explanation": "Césaire’s 1939 long poem is foundational to Negritude and confronts colonialism and Black identity.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T01:28:18.626Z"
+}

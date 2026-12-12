@@ -1,0 +1,17 @@
+{
+  "id": "2be0f9970dfc1dcb2551e5ca1a26f917d3afa5ff306e0ea506fa721985de93ad",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 19,
+  "question": "Semantic noise arises from",
+  "options": [
+    "different interpretations of words",
+    "power failure",
+    "distance alone",
+    "microphone damage"
+  ],
+  "answerIndex": 0,
+  "explanation": "Semantic noise concerns ambiguity or differing meanings.",
+  "topic": "Communication",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T01:58:18.626Z"
+}

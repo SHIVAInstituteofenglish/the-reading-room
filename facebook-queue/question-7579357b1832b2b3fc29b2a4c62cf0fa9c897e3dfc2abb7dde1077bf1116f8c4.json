@@ -1,0 +1,17 @@
+{
+  "id": "7579357b1832b2b3fc29b2a4c62cf0fa9c897e3dfc2abb7dde1077bf1116f8c4",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 39,
+  "question": "Which statement about the Sahitya Akademi Award and Daruwalla is correct?",
+  "options": [
+    "He returned it in 1977",
+    "He received it posthumously",
+    "He returned the award in 2015 in protest",
+    "He declined it before the ceremony in 1984"
+  ],
+  "answerIndex": 2,
+  "explanation": "Writers Workshop India records that Daruwalla returned the 1984 award in 2015 in protest.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T22:58:18.626Z"
+}

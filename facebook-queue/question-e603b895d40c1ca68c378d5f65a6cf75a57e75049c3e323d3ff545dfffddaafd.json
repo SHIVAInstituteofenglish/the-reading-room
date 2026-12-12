@@ -1,0 +1,17 @@
+{
+  "id": "e603b895d40c1ca68c378d5f65a6cf75a57e75049c3e323d3ff545dfffddaafd",
+  "file": "research-aptitude.html",
+  "number": 21,
+  "question": "A directional hypothesis predicts",
+  "options": [
+    "No relationship",
+    "Direction of an expected relationship",
+    "Only variable names",
+    "Sample adequacy"
+  ],
+  "answerIndex": 1,
+  "explanation": "It specifies positive, negative, higher or lower direction.",
+  "topic": "Variables",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T22:58:18.626Z"
+}

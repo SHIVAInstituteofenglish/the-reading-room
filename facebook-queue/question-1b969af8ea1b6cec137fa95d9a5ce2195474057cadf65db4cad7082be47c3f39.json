@@ -1,0 +1,17 @@
+{
+  "id": "1b969af8ea1b6cec137fa95d9a5ce2195474057cadf65db4cad7082be47c3f39",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 24,
+  "question": "Paronomasia is most closely associated with",
+  "options": [
+    "A deliberate pause",
+    "An understatement",
+    "An extended simile",
+    "A play on words based on sound similarity"
+  ],
+  "answerIndex": 3,
+  "explanation": "Paronomasia is wordplay involving similar-sounding words or expressions.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T02:28:18.626Z"
+}

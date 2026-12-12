@@ -1,0 +1,17 @@
+{
+  "id": "0464b990a880bc6e7ec264d7efd37e4403fd3d7dfb4cc42881dbbf84f1a058d0",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 19,
+  "question": "The material used by the speaker to kill Porphyria is:",
+  "options": [
+    "Her own hair",
+    "A silk scarf",
+    "A dagger",
+    "A ribbon"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker uses Porphyria’s hair to strangle her, an act narrated with chilling composure.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T08:28:18.626Z"
+}

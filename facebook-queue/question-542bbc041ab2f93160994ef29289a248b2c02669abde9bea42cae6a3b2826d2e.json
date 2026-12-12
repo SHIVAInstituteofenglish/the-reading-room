@@ -1,0 +1,17 @@
+{
+  "id": "542bbc041ab2f93160994ef29289a248b2c02669abde9bea42cae6a3b2826d2e",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 33,
+  "question": "Dryden defends English drama through its?",
+  "options": [
+    "Variety and freedom",
+    "Rejection of Shakespeare",
+    "Ban on rhyme",
+    "Strict obedience to French rules"
+  ],
+  "answerIndex": 0,
+  "explanation": "He values English dramatic variety against French regularity.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T15:58:18.626Z"
+}

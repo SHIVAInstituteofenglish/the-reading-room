@@ -1,0 +1,17 @@
+{
+  "id": "8892ccc4f753085716a445d98bb8404387362892b5943d2494e25e761e959d64",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 35,
+  "question": "Which description best fits the structure of Relationship?",
+  "options": [
+    "A Shakespearean sonnet sequence",
+    "A prose autobiography",
+    "A long poem composed in multiple sections",
+    "A five-act verse drama"
+  ],
+  "answerIndex": 2,
+  "explanation": "Relationship is a book-length poem arranged in sections rather than a conventional lyric or drama.",
+  "topic": "Form",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T14:58:18.626Z"
+}

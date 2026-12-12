@@ -1,0 +1,17 @@
+{
+  "id": "5b23eb7a8a2305aa4b72c5e350ced7032ff3575a6e27d155e2c855433c2a367e",
+  "file": "research-aptitude.html",
+  "number": 38,
+  "question": "A measure may be reliable but invalid if it",
+  "options": [
+    "Consistently measures wrong construct",
+    "Never repeats",
+    "Has no items",
+    "Is qualitative"
+  ],
+  "answerIndex": 0,
+  "explanation": "Consistency does not guarantee validity.",
+  "topic": "Quality",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T07:28:18.626Z"
+}

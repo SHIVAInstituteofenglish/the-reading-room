@@ -1,0 +1,17 @@
+{
+  "id": "9071182cb679f4911124d81559c661be2500322ad9b89c7182a0177f8c98ee9d",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 50,
+  "question": "Spenser is often called the:",
+  "options": [
+    "Poet's poet",
+    "Metaphysical dean",
+    "Father of the English novel",
+    "Swan of Avon"
+  ],
+  "answerIndex": 0,
+  "explanation": "The epithet 'the poet's poet' is traditionally associated with Spenser's influence on later poets and his highly crafted poetic language.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T14:28:18.626Z"
+}

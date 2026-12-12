@@ -1,0 +1,15 @@
+{
+  "id": "89b720f010ec30d3c2aab70fc14e69b0eeae74a0aaf683963f65767db026d21c",
+  "file": "tests/drama-theatre.html",
+  "number": 48,
+  "question": "A play written in prose rather than verse?",
+  "options": [
+    "Farce",
+    "Prose drama"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T15:28:18.626Z"
+}

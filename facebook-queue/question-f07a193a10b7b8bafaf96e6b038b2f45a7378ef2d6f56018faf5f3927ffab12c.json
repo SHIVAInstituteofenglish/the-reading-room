@@ -1,0 +1,17 @@
+{
+  "id": "f07a193a10b7b8bafaf96e6b038b2f45a7378ef2d6f56018faf5f3927ffab12c",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 44,
+  "question": "Which statement about the 1609 Sonnets quarto is accurate?",
+  "options": [
+    "It was printed without Shakespeare's known authorial supervision",
+    "It was personally corrected in proof by Shakespeare",
+    "It contains only 108 sonnets",
+    "It was published by John Milton"
+  ],
+  "answerIndex": 0,
+  "explanation": "The quarto was issued by Thomas Thorpe, and the extent of Shakespeare's involvement in its publication is unknown.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T08:28:18.626Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c75498451738a6ea4bc34a11f0081ec1ed822ae67d9c1bedcc37d768cbf1f71d",
+  "file": "tests/linguistics-language.html",
+  "number": 32,
+  "question": "The study of language at one point in time?",
+  "options": [
+    "Diachronic linguistics",
+    "Synchronic linguistics"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-30T08:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c76a74681917a5308d7789689aad0b0470eecabf0796f0ef9ecaf5129c890d98",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 72,
+  "question": "A good research question is",
+  "options": [
+    "Vague",
+    "Clear, focused and researchable",
+    "Designed to confirm bias",
+    "Impossible to investigate"
+  ],
+  "answerIndex": 1,
+  "explanation": "It should be specific, feasible and answerable.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T15:28:18.626Z"
+}

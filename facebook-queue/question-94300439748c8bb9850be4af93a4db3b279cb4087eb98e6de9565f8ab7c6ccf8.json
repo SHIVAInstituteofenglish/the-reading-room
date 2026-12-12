@@ -1,0 +1,17 @@
+{
+  "id": "94300439748c8bb9850be4af93a4db3b279cb4087eb98e6de9565f8ab7c6ccf8",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 3,
+  "question": "At which Cambridge college did Marvell study?",
+  "options": [
+    "King's College",
+    "Trinity College",
+    "Christ's College",
+    "St John's College"
+  ],
+  "answerIndex": 1,
+  "explanation": "Marvell entered Trinity College, Cambridge, in 1633.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T11:28:18.626Z"
+}

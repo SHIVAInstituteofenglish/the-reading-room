@@ -1,0 +1,17 @@
+{
+  "id": "b2f1437606bd78fcb39d776fb80d42ef470549f5d31c862be1c6767ee55d0ddf",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 34,
+  "question": "Which technique is especially important in Daruwalla's animal poems such as 'Hawk' and 'Wolf'?",
+  "options": [
+    "A complete absence of sensory detail",
+    "Strict allegory with a single fixed moral",
+    "Purely autobiographical confession",
+    "Close physical observation that opens into symbolic and ethical meanings"
+  ],
+  "answerIndex": 3,
+  "explanation": "His animal portraits begin in exact observation and can expand into meditations on violence and survival.",
+  "topic": "Poem study",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T20:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f9d6db23d13800e3f2f1f63be58a456367ffe6406be0f6e610a79cc9f4b9b17c",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 31,
+  "question": "Which tale is a fabliau?",
+  "options": [
+    "The Miller’s Tale",
+    "The Knight’s Tale",
+    "The Clerk’s Tale",
+    "The Second Nun’s Tale"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Miller’s Tale is a bawdy comic fabliau.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T06:58:18.626Z"
+}

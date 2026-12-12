@@ -1,0 +1,17 @@
+{
+  "id": "8dba18679d9c338450fe262e19b6e1c067bc9c6b99bd8e5ef7b74aab6cfe36be",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 50,
+  "question": "Which sequence of facts is correct?",
+  "options": [
+    "Herbert died in 1633; The Temple was published in 1633",
+    "Temple 1609; death 1648",
+    "Rector 1619; Temple 1624",
+    "Death 1621; Temple 1638"
+  ],
+  "answerIndex": 0,
+  "explanation": "Herbert died in 1633 and the collection was published posthumously that year.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T17:28:18.626Z"
+}

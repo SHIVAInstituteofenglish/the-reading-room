@@ -1,0 +1,17 @@
+{
+  "id": "f24f10ddab3db8b5ebd0239d6e8ec83593c790e27e2f82f5b5d9b8ba2cdd84d2",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 3,
+  "question": "Derozio was born in which city?",
+  "options": [
+    "Bhagalpur",
+    "Dacca",
+    "Calcutta",
+    "Patna"
+  ],
+  "answerIndex": 2,
+  "explanation": "Calcutta was his birthplace and the centre of his literary, journalistic and teaching career.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T19:58:18.626Z"
+}

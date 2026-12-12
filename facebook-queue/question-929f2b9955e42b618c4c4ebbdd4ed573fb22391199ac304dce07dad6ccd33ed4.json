@@ -1,0 +1,17 @@
+{
+  "id": "929f2b9955e42b618c4c4ebbdd4ed573fb22391199ac304dce07dad6ccd33ed4",
+  "file": "chronology-matching-set-2.html",
+  "number": 8,
+  "question": "Arrange these novels by publication:",
+  "options": [
+    "A Passage to India → Brave New World → Nineteen Eighty-Four → Lord of the Flies",
+    "Brave New World → A Passage to India → Lord of the Flies → Nineteen Eighty-Four",
+    "A Passage to India → Nineteen Eighty-Four → Brave New World → Lord of the Flies",
+    "Nineteen Eighty-Four → Brave New World → A Passage to India → Lord of the Flies"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Passage to India (1924), Brave New World (1932), Nineteen Eighty-Four (1949), Lord of the Flies (1954).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T05:28:18.626Z"
+}

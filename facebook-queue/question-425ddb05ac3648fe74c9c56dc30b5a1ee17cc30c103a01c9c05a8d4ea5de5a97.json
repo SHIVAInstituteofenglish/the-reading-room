@@ -1,0 +1,17 @@
+{
+  "id": "425ddb05ac3648fe74c9c56dc30b5a1ee17cc30c103a01c9c05a8d4ea5de5a97",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 30,
+  "question": "Which interpretive principle best applies? An image supports incompatible readings without resolution. The term is",
+  "options": [
+    "Tautology",
+    "Ambiguity",
+    "Paraphrase",
+    "Prosody"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ambiguity allows multiple meanings to coexist; analysis should show how the text sustains them.",
+  "topic": "Ambiguity",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T05:28:18.626Z"
+}

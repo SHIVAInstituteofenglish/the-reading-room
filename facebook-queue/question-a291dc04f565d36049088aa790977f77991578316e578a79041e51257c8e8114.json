@@ -1,0 +1,17 @@
+{
+  "id": "a291dc04f565d36049088aa790977f77991578316e578a79041e51257c8e8114",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 40,
+  "question": "Isocolon refers to",
+  "options": [
+    "A comparison between two objects",
+    "A line with no caesura",
+    "A repeated final consonant",
+    "Parallel clauses or phrases of similar length and structure"
+  ],
+  "answerIndex": 3,
+  "explanation": "Isocolon is a form of parallelism in which corresponding units are similar in length.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T10:28:18.626Z"
+}

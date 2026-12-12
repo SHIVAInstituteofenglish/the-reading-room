@@ -1,0 +1,17 @@
+{
+  "id": "4c1a4cbc430904aa4068d50b5196af538cd997393ed0045f2ecb449e8a185462",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 8,
+  "question": "The famous Preface to Lyrical Ballads was first added to which edition?",
+  "options": [
+    "1798 first edition",
+    "1800 second edition",
+    "1814 edition",
+    "1815 collected poems"
+  ],
+  "answerIndex": 1,
+  "explanation": "The substantial Preface appeared with the second edition dated 1800, published in 1801; it was revised and expanded in 1802.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8a0f9ff007698ab5ffd17c4ae4289d76f97b023bd5fa3e88d06906daddaa5e6a",
+  "file": "chronology-matching-set-2.html",
+  "number": 6,
+  "question": "Arrange the novels by publication:",
+  "options": [
+    "The Time Machine → Dracula → The War of the Worlds → Heart of Darkness (book)",
+    "Dracula → The Time Machine → Heart of Darkness → The War of the Worlds",
+    "The War of the Worlds → Dracula → The Time Machine → Heart of Darkness",
+    "The Time Machine → The War of the Worlds → Dracula → Heart of Darkness"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Time Machine (1895), Dracula (1897), The War of the Worlds (1898), Heart of Darkness in book form (1902; earlier serialisation 1899).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T04:28:18.626Z"
+}

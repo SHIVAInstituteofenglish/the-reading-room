@@ -1,0 +1,17 @@
+{
+  "id": "797c84c2d4a614dd4ab882742f98fb47e77e25eb22cdb1740789c4590944cf9d",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 8,
+  "question": "What is the principal source tradition for Venus and Adonis?",
+  "options": [
+    "Ovid's Metamorphoses",
+    "Virgil's Aeneid",
+    "Chaucer's Troilus and Criseyde",
+    "Spenser's Faerie Queene"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem draws especially on the Venus and Adonis episode in Ovid's Metamorphoses.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T14:28:18.626Z"
+}

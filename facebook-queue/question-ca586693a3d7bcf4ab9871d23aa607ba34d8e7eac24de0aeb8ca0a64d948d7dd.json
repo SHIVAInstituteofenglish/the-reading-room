@@ -1,0 +1,17 @@
+{
+  "id": "ca586693a3d7bcf4ab9871d23aa607ba34d8e7eac24de0aeb8ca0a64d948d7dd",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 22,
+  "question": "Which literary tradition or movement is most closely associated with Li Bai in this context?",
+  "options": [
+    "Russian poetry under Stalinism",
+    "Tang dynasty Chinese poetry",
+    "Polish poetry",
+    "Russian Futurism"
+  ],
+  "answerIndex": 1,
+  "explanation": "Li Bai, the Poet Immortal, is celebrated for imaginative freedom, nature and Daoist-inflected lyricism.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T07:58:18.626Z"
+}

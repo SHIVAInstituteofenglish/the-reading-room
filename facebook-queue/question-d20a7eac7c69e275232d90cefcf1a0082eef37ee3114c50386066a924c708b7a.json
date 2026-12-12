@@ -1,0 +1,17 @@
+{
+  "id": "d20a7eac7c69e275232d90cefcf1a0082eef37ee3114c50386066a924c708b7a",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 48,
+  "question": "Which source provides an academic index of Derozio’s poems and a biographical record of his dates?",
+  "options": [
+    "The Poetry Foundation page on Frost",
+    "The Oxford Dictionary of National Biography entry on Pope",
+    "The British Library catalogue for Milton",
+    "University of Toronto’s Representative Poetry Online"
+  ],
+  "answerIndex": 3,
+  "explanation": "Representative Poetry Online at the University of Toronto lists poems including A Walk by Moonlight, Song of the Hindustanee Minstrel and The Harp of India, along with biographical dates.",
+  "topic": "Research sources",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T18:28:18.626Z"
+}

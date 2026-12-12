@@ -1,0 +1,17 @@
+{
+  "id": "4a84336b6a14e19dc1e78486af6022a87da81dddf8a667aafd3d4631678fc8fa",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 20,
+  "question": "What is the central function of an elegy?",
+  "options": [
+    "Celebrate a wedding",
+    "Mourn loss or meditate on mortality",
+    "Narrate heroic conquest",
+    "Satirise manners"
+  ],
+  "answerIndex": 3,
+  "explanation": "An elegy is a poem of mourning, loss or reflection on death and transience.",
+  "topic": "Elegy",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T21:28:18.626Z"
+}

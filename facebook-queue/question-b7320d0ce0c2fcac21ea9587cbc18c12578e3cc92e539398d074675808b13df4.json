@@ -1,0 +1,17 @@
+{
+  "id": "b7320d0ce0c2fcac21ea9587cbc18c12578e3cc92e539398d074675808b13df4",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 3,
+  "question": "Which Cambridge college did Coleridge attend?",
+  "options": [
+    "Trinity College",
+    "King's College",
+    "Jesus College",
+    "St John's College"
+  ],
+  "answerIndex": 2,
+  "explanation": "Coleridge entered Jesus College, Cambridge, in 1791. He did not complete a degree.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T01:28:18.626Z"
+}

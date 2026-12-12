@@ -1,0 +1,17 @@
+{
+  "id": "b2035b14df1973260c4f47ba2b401d01d90fda4ec0e7105c35d16776556f8b82",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 5,
+  "question": "A phrase recurs at the beginning of successive lines, with altered implications. Identify the device.",
+  "options": [
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 0,
+  "explanation": "Anaphora accumulates force as context changes each recurrence.",
+  "topic": "Repetition",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T23:58:18.626Z"
+}

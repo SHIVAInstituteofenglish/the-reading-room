@@ -1,0 +1,17 @@
+{
+  "id": "79ebe91f7e46e5acf4ec5e26103ce4ee650b14f25b652b46ea041089c0d8f233",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 49,
+  "question": "An allusion is",
+  "options": [
+    "a meaningful reference to another text or tradition",
+    "a metrical foot",
+    "a four-line stanza",
+    "decorative rhyme only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Allusion activates cultural or literary knowledge and enriches meaning.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T10:58:18.626Z"
+}

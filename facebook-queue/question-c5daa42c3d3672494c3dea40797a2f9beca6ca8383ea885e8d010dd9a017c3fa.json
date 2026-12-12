@@ -1,0 +1,17 @@
+{
+  "id": "c5daa42c3d3672494c3dea40797a2f9beca6ca8383ea885e8d010dd9a017c3fa",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 5,
+  "question": "Which pair of words is synonymous? Word set: harangue, invective, panegyric, repose.",
+  "options": [
+    "harangue — invective",
+    "harangue — panegyric",
+    "invective — panegyric",
+    "panegyric — repose"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both can denote forceful verbal attack.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T12:58:18.626Z"
+}

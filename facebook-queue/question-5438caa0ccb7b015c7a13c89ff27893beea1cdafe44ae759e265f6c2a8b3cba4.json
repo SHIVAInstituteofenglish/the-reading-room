@@ -1,0 +1,17 @@
+{
+  "id": "5438caa0ccb7b015c7a13c89ff27893beea1cdafe44ae759e265f6c2a8b3cba4",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 46,
+  "question": "Wordsworth's idea of nature is best described as:",
+  "options": [
+    "A mere decorative background for human action",
+    "A formative presence that educates, consoles and shapes the mind, though its power changes with age",
+    "An enemy that must be conquered",
+    "A subject suitable only for pastoral comedy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nature is central to Wordsworth's moral and imaginative development. His poetry explores changing relations with nature rather than treating it as mere scenery.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T10:28:18.626Z"
+}

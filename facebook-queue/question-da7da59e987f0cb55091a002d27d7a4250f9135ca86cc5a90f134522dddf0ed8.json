@@ -1,0 +1,17 @@
+{
+  "id": "da7da59e987f0cb55091a002d27d7a4250f9135ca86cc5a90f134522dddf0ed8",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 9,
+  "question": "Assertion (A): Shklovsky’s defamiliarisation renews perception. Reason (R): Literary devices make familiar objects strange and newly perceptible.",
+  "options": [
+    "Both A and R are true, and R correctly explains A.",
+    "Both A and R are true, but R does not explain A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are accurate. Literary devices make familiar objects strange and newly perceptible. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T20:58:18.626Z"
+}

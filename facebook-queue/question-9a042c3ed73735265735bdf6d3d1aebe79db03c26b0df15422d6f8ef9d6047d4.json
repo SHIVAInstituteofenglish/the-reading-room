@@ -1,0 +1,15 @@
+{
+  "id": "9a042c3ed73735265735bdf6d3d1aebe79db03c26b0df15422d6f8ef9d6047d4",
+  "file": "tests/literary-criticism-theory.html",
+  "number": 46,
+  "question": "Author of The Wretched of the Earth?",
+  "options": [
+    "Roland Barthes",
+    "Frantz Fanon"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-01T17:58:18.626Z"
+}

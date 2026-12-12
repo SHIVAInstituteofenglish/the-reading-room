@@ -1,0 +1,17 @@
+{
+  "id": "31dc436e3c9ecde307b088fa58259da8a291cf9dfc387549d3580ea2bb859976",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 22,
+  "question": "COMPARATIVE PASSAGE 5: The Orchard's Translation\nThe word for shade is not the tree;\nthe word for home is not the door.\nI carry both across the sea\nand find them altered on the shore.\n\nThe words 'home' and 'shade' being altered on another shore suggest that translation is:",
+  "options": [
+    "A mechanical transfer with no loss or change",
+    "A betrayal that should never occur",
+    "A negotiation in which meanings shift across contexts",
+    "A process that removes cultural history"
+  ],
+  "answerIndex": 2,
+  "explanation": "The words travel but are altered by the new shore. Translation is a situated negotiation in which meaning changes through cultural and geographical movement. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Orchard's Translation · Translation",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T04:28:18.626Z"
+}

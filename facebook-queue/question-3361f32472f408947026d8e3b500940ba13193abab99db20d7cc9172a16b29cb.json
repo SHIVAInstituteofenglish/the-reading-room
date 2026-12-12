@@ -1,0 +1,17 @@
+{
+  "id": "3361f32472f408947026d8e3b500940ba13193abab99db20d7cc9172a16b29cb",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 37,
+  "question": "Sprung rhythm is especially associated with",
+  "options": [
+    "Gerard Manley Hopkins",
+    "John Dryden",
+    "Alexander Pope",
+    "Thomas Gray"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins developed and named sprung rhythm, counting a stress-bearing foot with variable unstressed syllables.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T16:28:18.626Z"
+}

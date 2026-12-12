@@ -1,0 +1,17 @@
+{
+  "id": "79e664d6ab88ef0c17dff0e3519bb16e043add24885c7b666e127ea368d65045",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 50,
+  "question": "THEORY PASSAGE 10: The Last Orchard\nThe orchard ends where engines start;\na blackbird nests inside a sign.\nThe road is straight upon the plan;\nthe roots keep crossing every line.\n\nThe final image of roots crossing every line suggests resistance through:",
+  "options": [
+    "A formal legal petition",
+    "Persistent ecological interdependence that exceeds imposed boundaries",
+    "The complete disappearance of the orchard",
+    "A rejection of all human language"
+  ],
+  "answerIndex": 1,
+  "explanation": "Roots continue across the planned boundary. The image offers a form of resistance grounded in material interconnection, not simply in a human political declaration. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Last Orchard · Closing image",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T03:28:18.626Z"
+}

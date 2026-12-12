@@ -1,0 +1,17 @@
+{
+  "id": "80842795909432c4e4e04214b5f47a87296cea9ce0eda95ea4e8e76822bc2144",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 43,
+  "question": "Who wrote The World: A Naive Poem?",
+  "options": [
+    "Vladimir Mayakovsky",
+    "Tomas Tranströmer",
+    "Czesław Miłosz",
+    "Kahlil Gibran"
+  ],
+  "answerIndex": 2,
+  "explanation": "Miłosz’s poetry reflects history, ethics and metaphysical inquiry; his prose The Captive Mind studies intellectual life under totalitarianism.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T18:28:18.626Z"
+}

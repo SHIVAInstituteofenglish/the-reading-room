@@ -1,0 +1,17 @@
+{
+  "id": "c5cb38df74e1658e5f57c68079e3b26079df42321d4e3c52c54bbf262c654029",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 3,
+  "question": "THEORY PASSAGE 1: The Portrait Room\nShe hangs her name behind the frame;\nthe family calls the room its own.\nHer painted eyes look past the wall,\nwhere every door has learned her tone.\n\nWhich concept best describes the way domestic space can reproduce gendered power?",
+  "options": [
+    "Objective correlative",
+    "Defamiliarisation",
+    "Patriarchal ideology",
+    "Negative capability"
+  ],
+  "answerIndex": 2,
+  "explanation": "Patriarchal ideology names the system of values and practices that normalises male authority. The family claims the room while the woman's presence is framed and contained. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Portrait Room · Concept",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T03:58:18.626Z"
+}

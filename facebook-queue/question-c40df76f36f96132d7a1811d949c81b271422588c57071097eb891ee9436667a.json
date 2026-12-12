@@ -1,0 +1,17 @@
+{
+  "id": "c40df76f36f96132d7a1811d949c81b271422588c57071097eb891ee9436667a",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 19,
+  "question": "A speaker addresses the sea as “you” and accuses it of taking lives. Identify the rhetorical act.",
+  "options": [
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "A precise reading connects the textual feature to a plausible effect in context.",
+    "One dictionary definition exhausts the passage."
+  ],
+  "answerIndex": 2,
+  "explanation": "Apostrophe directly addresses a nonhuman addressee.",
+  "topic": "Apostrophe",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T06:58:18.626Z"
+}

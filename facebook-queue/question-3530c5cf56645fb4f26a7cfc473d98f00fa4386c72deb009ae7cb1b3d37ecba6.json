@@ -1,0 +1,17 @@
+{
+  "id": "3530c5cf56645fb4f26a7cfc473d98f00fa4386c72deb009ae7cb1b3d37ecba6",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 20,
+  "question": "PASSAGE 4: A City Learns Odia\nAt dawn the market changes tongues;\na rickshaw carries yesterday.\nThe signboard keeps a borrowed script;\nthe street invents a word to stay.\n\nRegional literary study should avoid:",
+  "options": [
+    "Attending to local language and place",
+    "Treating regional writing as an inferior folkloric supplement to English",
+    "Studying translation and bilingual practice",
+    "Examining urban and rural contexts"
+  ],
+  "answerIndex": 1,
+  "explanation": "Regional literatures possess their own aesthetic histories and intellectual traditions; they are not marginal appendices to English literature. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "A City Learns Odia · Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T02:58:18.626Z"
+}

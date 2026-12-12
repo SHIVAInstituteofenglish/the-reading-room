@@ -1,0 +1,17 @@
+{
+  "id": "d6f382f92c11b606ca4ef7d55bcc29475a86de44f85cabd2d00dbe8853cf7408",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 48,
+  "question": "Which play collection appeared in 1969?",
+  "options": [
+    "Song of Deprivation",
+    "Don’t Call It Suicide",
+    "The Sleepwalkers",
+    "Three Plays"
+  ],
+  "answerIndex": 3,
+  "explanation": "Three Plays (1969) contains Nalini, Marriage Poem and The Sleepwalkers.",
+  "topic": "Drama",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T07:28:18.626Z"
+}

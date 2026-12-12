@@ -1,0 +1,17 @@
+{
+  "id": "f30186a5450c455da420747e4a0e952736e281eecf55aed6e7cd18e3311cad57",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 20,
+  "question": "A child's unanswered question follows an adult's confident explanation. This juxtaposition:",
+  "options": [
+    "confirms the adult's authority.",
+    "changes the poem into a novel.",
+    "makes the question irrelevant.",
+    "exposes a possible limit in the adult's explanatory authority."
+  ],
+  "answerIndex": 3,
+  "explanation": "The unanswered question can challenge adult certainty and leave ethical or epistemological pressure unresolved.",
+  "topic": "Structure",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T22:58:18.626Z"
+}

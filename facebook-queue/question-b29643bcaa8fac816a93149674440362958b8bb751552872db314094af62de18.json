@@ -1,0 +1,17 @@
+{
+  "id": "b29643bcaa8fac816a93149674440362958b8bb751552872db314094af62de18",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 38,
+  "question": "Homer’s Iliad is primarily concerned with",
+  "options": [
+    "Odysseus’s return to Ithaca",
+    "The wrath of Achilles during the Trojan War",
+    "Aeneas founding Rome",
+    "Dante’s afterlife journey"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Iliad centres on Achilles’ anger and a short period in the Trojan War; it is not a complete account of the war or its conclusion.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T15:28:18.626Z"
+}

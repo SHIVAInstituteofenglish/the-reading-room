@@ -1,0 +1,17 @@
+{
+  "id": "304a917fb27f33fcb14471236679a42e33e51cc2c093f2d7802ce9b1f41950cc",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 10,
+  "question": "In classical Tamil poetics, akam conventionally concerns",
+  "options": [
+    "Public warfare alone",
+    "Love and interior emotional experience",
+    "Monastic law codes",
+    "Comic theatre"
+  ],
+  "answerIndex": 1,
+  "explanation": "Akam treats intimate and love experience through landscape-linked conventions; puram concerns public action and social life.",
+  "topic": "Tamil poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T22:58:18.626Z"
+}

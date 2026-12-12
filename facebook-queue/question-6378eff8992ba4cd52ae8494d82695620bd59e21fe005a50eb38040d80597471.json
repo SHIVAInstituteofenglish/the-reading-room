@@ -1,0 +1,17 @@
+{
+  "id": "6378eff8992ba4cd52ae8494d82695620bd59e21fe005a50eb38040d80597471",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 47,
+  "question": "A child’s apparently simple voice exposes adult cruelty. What interpretive caution is needed?",
+  "options": [
+    "A child persona has no rhetorical construction.",
+    "The poem is a documentary transcript.",
+    "The adult reader is irrelevant.",
+    "Grammatical simplicity does not eliminate irony, framing or ideological complexity."
+  ],
+  "answerIndex": 3,
+  "explanation": "A child persona can create distance and irony; framing makes apparent innocence a vehicle for critique.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T15:58:18.626Z"
+}

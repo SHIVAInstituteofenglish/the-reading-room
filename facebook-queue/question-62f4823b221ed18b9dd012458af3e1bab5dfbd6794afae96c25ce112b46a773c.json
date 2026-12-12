@@ -1,0 +1,15 @@
+{
+  "id": "62f4823b221ed18b9dd012458af3e1bab5dfbd6794afae96c25ce112b46a773c",
+  "file": "tests/indian-world-literature.html",
+  "number": 48,
+  "question": "Author of The Namesake?",
+  "options": [
+    "Jhumpa Lahiri",
+    "Mohsin Hamid"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-29T16:28:18.626Z"
+}

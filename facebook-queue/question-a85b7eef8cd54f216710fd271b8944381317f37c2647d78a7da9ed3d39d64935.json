@@ -1,0 +1,17 @@
+{
+  "id": "a85b7eef8cd54f216710fd271b8944381317f37c2647d78a7da9ed3d39d64935",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 10,
+  "question": "What does Wordsworth mean by 'emotion recollected in tranquillity'?",
+  "options": [
+    "Immediate transcription without reflection",
+    "A feeling recalled and contemplated after the original experience",
+    "A rejection of memory in favour of reason",
+    "A strict rule that poems must be written outdoors"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poet recollects an emotion in a state of tranquillity; contemplation gradually produces a renewed emotional response that becomes poetic composition.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T16:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3656278d6ce75d2cc6aee4b2bc698f4eac408e186331cc062a496a775b0bb084",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 21,
+  "question": "Which Mahapatra work won the Sahitya Akademi Award in 1981?",
+  "options": [
+    "A Rain of Rites",
+    "Relationship",
+    "The False Start",
+    "Life Signs"
+  ],
+  "answerIndex": 1,
+  "explanation": "Relationship is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T14:28:18.626Z"
+}

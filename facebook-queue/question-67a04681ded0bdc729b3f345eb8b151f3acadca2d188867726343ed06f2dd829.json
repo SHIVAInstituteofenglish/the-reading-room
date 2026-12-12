@@ -1,0 +1,17 @@
+{
+  "id": "67a04681ded0bdc729b3f345eb8b151f3acadca2d188867726343ed06f2dd829",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 4,
+  "question": "Synaesthesia involves",
+  "options": [
+    "A strict separation of the five senses",
+    "A comparison signalled by “like”",
+    "A repeated consonant at line beginnings",
+    "A blending or transfer between different sensory domains"
+  ],
+  "answerIndex": 3,
+  "explanation": "Synaesthesia describes the blending or transfer of sensory registers, as in a “loud colour” or “sweet sound.”",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T15:28:18.626Z"
+}

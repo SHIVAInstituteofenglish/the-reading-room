@@ -1,0 +1,17 @@
+{
+  "id": "fc8c47e2b8aef9a074245a58db320acc39a72989cfca8fa7110513c74ff4fb94",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 43,
+  "question": "Which event is most closely associated with the publication of The Waste Land?",
+  "options": [
+    "The beginning of the First World War",
+    "The year 1922 and the high-modernist moment",
+    "The end of the Second World War",
+    "The publication of Lyrical Ballads"
+  ],
+  "answerIndex": 1,
+  "explanation": "T. S. Eliot’s The Waste Land appeared in 1922, a landmark year in literary modernism.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T16:58:18.626Z"
+}

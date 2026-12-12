@@ -1,0 +1,17 @@
+{
+  "id": "d13b883e2e988b8ce345d70a201dd527564660d57eb08aae6d11a9ebf3afa701",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 33,
+  "question": "Which pair of words is synonymous? Word set: implacable, inexorable, placable, mollifiable.",
+  "options": [
+    "implacable — inexorable",
+    "implacable — placable",
+    "inexorable — placable",
+    "placable — mollifiable"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean impossible to appease or persuade.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T02:58:18.626Z"
+}

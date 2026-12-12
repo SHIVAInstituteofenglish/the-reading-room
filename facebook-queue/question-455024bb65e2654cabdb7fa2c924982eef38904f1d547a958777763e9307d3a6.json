@@ -1,0 +1,17 @@
+{
+  "id": "455024bb65e2654cabdb7fa2c924982eef38904f1d547a958777763e9307d3a6",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 37,
+  "question": "Which critic’s concept of “dialogism” helps explain the interaction of social voices in literary language?",
+  "options": [
+    "Roman Jakobson",
+    "Viktor Shklovsky",
+    "Mikhail Bakhtin",
+    "Ferdinand de Saussure"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bakhtin’s dialogism treats language as socially populated and meaning as shaped through interaction among voices.",
+  "topic": "Critical concepts",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T20:28:18.626Z"
+}

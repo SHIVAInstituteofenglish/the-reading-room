@@ -1,0 +1,17 @@
+{
+  "id": "d06406c90c2e3183f47b3215373d4035103bec54fa2e6e58ff07a59944f23a5c",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 8,
+  "question": "Research: I. Reliability concerns consistency. II. Validity concerns whether a measure assesses its intended construct. III. Reliability automatically guarantees validity.",
+  "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "I and II are correct. A measure can be consistent without measuring the intended construct.",
+  "topic": "Multiple statements",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T20:28:18.626Z"
+}

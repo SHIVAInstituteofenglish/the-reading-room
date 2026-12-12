@@ -1,0 +1,17 @@
+{
+  "id": "91ac00b5296e88c8f8400ad965531acce0b39073fbf3e844f8e300c4c09d63d0",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 20,
+  "question": "Blake's phrase “Without Contraries is no progression” is associated with:",
+  "options": [
+    "The Marriage of Heaven and Hell",
+    "The Book of Urizen",
+    "Auguries of Innocence",
+    "The French Revolution"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake presents contraries as necessary to energy and development, rather than treating them as simple moral opposites to be eliminated.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T18:28:18.626Z"
+}

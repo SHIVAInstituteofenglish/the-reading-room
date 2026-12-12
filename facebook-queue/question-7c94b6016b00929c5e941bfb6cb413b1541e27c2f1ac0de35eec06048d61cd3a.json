@@ -1,0 +1,17 @@
+{
+  "id": "7c94b6016b00929c5e941bfb6cb413b1541e27c2f1ac0de35eec06048d61cd3a",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 32,
+  "question": "In a ghazal, what is the radif?",
+  "options": [
+    "The metre of the first line",
+    "The repeated word or phrase following the rhyme",
+    "The opening couplet",
+    "The poet's pen-name"
+  ],
+  "answerIndex": 1,
+  "explanation": "Radif is the refrain repeated after the qafia in the relevant line endings.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T22:58:18.626Z"
+}

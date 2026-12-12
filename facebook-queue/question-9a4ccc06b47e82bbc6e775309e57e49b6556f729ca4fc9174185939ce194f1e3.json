@@ -1,0 +1,17 @@
+{
+  "id": "9a4ccc06b47e82bbc6e775309e57e49b6556f729ca4fc9174185939ce194f1e3",
+  "file": "research-aptitude.html",
+  "number": 27,
+  "question": "Every kth name after a random start is",
+  "options": [
+    "Systematic",
+    "Convenience",
+    "Purposive",
+    "Snowball"
+  ],
+  "answerIndex": 0,
+  "explanation": "Systematic sampling uses a fixed interval.",
+  "topic": "Sampling",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T01:58:18.626Z"
+}

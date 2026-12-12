@@ -1,0 +1,17 @@
+{
+  "id": "67a1e069792323c269450f86328bdeb4ff97348fa9c568fded8a9bf3449904c2",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 25,
+  "question": "A collective “we” never clarifies who is excluded. What should a critical reader ask?",
+  "options": [
+    "A precise reading connects the textual feature to a plausible effect in context.",
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage."
+  ],
+  "answerIndex": 0,
+  "explanation": "Who is authorised to speak for the group and whose experience remains omitted.",
+  "topic": "Collective voice",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T09:58:18.626Z"
+}

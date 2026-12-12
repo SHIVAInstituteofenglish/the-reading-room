@@ -1,0 +1,17 @@
+{
+  "id": "7833cba9faaf310f60dabb12c156d6e15b2ea5e92d022238ebd10e8e8f31d04c",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 28,
+  "question": "The Prioress’s motto?",
+  "options": [
+    "Amor vincit omnia",
+    "Radix malorum est cupiditas",
+    "Carpe diem",
+    "Memento mori"
+  ],
+  "answerIndex": 0,
+  "explanation": "Her motto means ‘Love conquers all’.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T05:28:18.626Z"
+}

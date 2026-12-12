@@ -1,0 +1,17 @@
+{
+  "id": "5e30fd8e68d8042c1cb7781d6401cc756aa982f1ce350f359aa64bae6ab5b646",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 5,
+  "question": "Pope's Pastorals first appeared in print in:",
+  "options": [
+    "1709",
+    "1711",
+    "1714",
+    "1728"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pastorals was published in 1709 and helped establish Pope's reputation as a young poet.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T10:28:18.626Z"
+}

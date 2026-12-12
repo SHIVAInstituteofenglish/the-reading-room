@@ -1,0 +1,17 @@
+{
+  "id": "a52e53ec80146136f5c7bcdf62bef107f558ac573ddbeeaaa6ea5aa5d6ae0a6f",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 15,
+  "question": "Which book of literary criticism did Ali publish in 1986?",
+  "options": [
+    "Ravishing Disunities",
+    "The Ghat of the Only World",
+    "T. S. Eliot as Editor",
+    "The Rebel's Silhouette"
+  ],
+  "answerIndex": 2,
+  "explanation": "T. S. Eliot as Editor is Ali's 1986 book of literary criticism.",
+  "topic": "Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T14:28:18.626Z"
+}

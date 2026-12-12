@@ -1,0 +1,17 @@
+{
+  "id": "38a768dde7c2aa689661044080dbf93c9cbfe7ffde5e8832d06569031577fa40",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 1,
+  "question": "Who wrote Gitanjali?",
+  "options": [
+    "Rabindranath Tagore",
+    "Langston Hughes",
+    "Claude McKay",
+    "Aimé Césaire"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tagore’s English Gitanjali was central to his 1913 Nobel recognition; he was the first non-European Literature laureate.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T22:58:18.626Z"
+}

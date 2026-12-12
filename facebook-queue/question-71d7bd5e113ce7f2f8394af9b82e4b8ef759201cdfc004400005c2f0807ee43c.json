@@ -1,0 +1,17 @@
+{
+  "id": "71d7bd5e113ce7f2f8394af9b82e4b8ef759201cdfc004400005c2f0807ee43c",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 17,
+  "question": "“April is the cruellest month” begins:",
+  "options": [
+    "Eliot’s “The Love Song of J. Alfred Prufrock”",
+    "T. S. Eliot’s The Waste Land",
+    "Ezra Pound’s “Hugh Selwyn Mauberley”",
+    "W. H. Auden’s “September 1, 1939”"
+  ],
+  "answerIndex": 1,
+  "explanation": "The opening of The Waste Land reverses the conventional association of spring with renewal.",
+  "topic": "Modernism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T10:28:18.626Z"
+}

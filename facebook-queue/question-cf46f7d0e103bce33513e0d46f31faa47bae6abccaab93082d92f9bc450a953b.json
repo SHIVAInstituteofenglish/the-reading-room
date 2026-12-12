@@ -1,0 +1,17 @@
+{
+  "id": "cf46f7d0e103bce33513e0d46f31faa47bae6abccaab93082d92f9bc450a953b",
+  "file": "chronology-matching-practice.html",
+  "number": 27,
+  "question": "Arrange the following Nobel Prize-winning writers by year of award, earliest to latest:",
+  "options": [
+    "Yeats → T. S. Eliot → Samuel Beckett → Toni Morrison",
+    "T. S. Eliot → Yeats → Toni Morrison → Beckett",
+    "Beckett → Eliot → Yeats → Morrison",
+    "Yeats → Beckett → Eliot → Morrison"
+  ],
+  "answerIndex": 0,
+  "explanation": "Yeats (1923), Eliot (1948), Beckett (1969), Morrison (1993).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T23:58:18.626Z"
+}

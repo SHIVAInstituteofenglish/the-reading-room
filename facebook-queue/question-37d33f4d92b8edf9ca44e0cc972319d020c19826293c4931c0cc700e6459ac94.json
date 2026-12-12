@@ -1,0 +1,17 @@
+{
+  "id": "37d33f4d92b8edf9ca44e0cc972319d020c19826293c4931c0cc700e6459ac94",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 35,
+  "question": "Which statement best describes Daruwalla's use of history?",
+  "options": [
+    "History appears only as a list of dates",
+    "He writes exclusively about imaginary kingdoms",
+    "Historical events and public violence enter poems as lived human pressures",
+    "History is excluded from his poetic imagination"
+  ],
+  "answerIndex": 2,
+  "explanation": "Public history becomes palpable through individual lives, bodies, places and memory.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T20:58:18.626Z"
+}

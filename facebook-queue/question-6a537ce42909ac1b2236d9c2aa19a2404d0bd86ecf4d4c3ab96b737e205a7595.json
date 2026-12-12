@@ -1,0 +1,17 @@
+{
+  "id": "6a537ce42909ac1b2236d9c2aa19a2404d0bd86ecf4d4c3ab96b737e205a7595",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 21,
+  "question": "Which features are associated with pastoral elegy?",
+  "options": [
+    "Lament, praise, nature's mourning, consolation and farewell",
+    "Battle catalogue and invocation",
+    "Comic plot and marriage ending",
+    "Three quatrains"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pastoral elegy often includes grief, praise, a mourning natural world, consolation and leave-taking.",
+  "topic": "Pastoral elegy",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3bbb98a96fddffffcb094a6a07be9679764ddc8bf9572d93e1e5bfeb70192ddf",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 39,
+  "question": "The Renaissance sonnet sequence in England is strongly associated with",
+  "options": [
+    "William Langland",
+    "John Skelton alone",
+    "John Milton’s late epics",
+    "Sidney, Spenser and Shakespeare"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sidney’s Astrophil and Stella, Spenser’s Amoretti and Shakespeare’s sonnets shape the English sequence tradition.",
+  "topic": "Renaissance",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T10:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8df93ea5d6c074b9a4fd40dbfcd2f1a629a56dfb732a797421b759bf6b9144a5",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 40,
+  "question": "Hopkins’s term ‘curtal sonnet’ is exemplified by:",
+  "options": [
+    "Pied Beauty",
+    "The Wreck of the Deutschland",
+    "The Windhover",
+    "Spring and Fall"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘Pied Beauty’ is Hopkins’s best-known example of his curtailed sonnet design.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T13:28:18.626Z"
+}

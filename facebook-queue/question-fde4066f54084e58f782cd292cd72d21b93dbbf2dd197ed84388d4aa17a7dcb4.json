@@ -1,0 +1,17 @@
+{
+  "id": "fde4066f54084e58f782cd292cd72d21b93dbbf2dd197ed84388d4aa17a7dcb4",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 9,
+  "question": "A hypothesis predicting association without direction is",
+  "options": [
+    "directional",
+    "non-directional",
+    "causal",
+    "null"
+  ],
+  "answerIndex": 1,
+  "explanation": "It predicts a relationship but not its direction.",
+  "topic": "Research",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T20:58:18.626Z"
+}

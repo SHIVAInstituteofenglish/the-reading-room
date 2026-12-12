@@ -1,0 +1,17 @@
+{
+  "id": "d0393041d89c218cb3ac53ddf10e30bf0de100a5f0f733001b9efbb3191ade78",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 34,
+  "question": "What is the maqta?",
+  "options": [
+    "The opening couplet",
+    "A refrain repeated in every line",
+    "The collection's dedication",
+    "The concluding couplet, often containing the poet's takhallus"
+  ],
+  "answerIndex": 3,
+  "explanation": "The maqta is the closing couplet and may include the poet's pen-name or takhallus.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T23:58:18.626Z"
+}

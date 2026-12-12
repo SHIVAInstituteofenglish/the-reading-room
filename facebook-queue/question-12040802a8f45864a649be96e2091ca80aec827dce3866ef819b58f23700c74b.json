@@ -1,0 +1,17 @@
+{
+  "id": "12040802a8f45864a649be96e2091ca80aec827dce3866ef819b58f23700c74b",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 50,
+  "question": "Shelley’s “Ozymandias” invokes the Greek name of which Egyptian ruler?",
+  "options": [
+    "Akhenaten",
+    "Ramesses II",
+    "Tutankhamun",
+    "Thutmose III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ozymandias is the Greek form associated with the throne name of Ramesses II, whose monuments inform the poem’s meditation on power and ruin.",
+  "topic": "Historical allusion",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T03:58:18.626Z"
+}

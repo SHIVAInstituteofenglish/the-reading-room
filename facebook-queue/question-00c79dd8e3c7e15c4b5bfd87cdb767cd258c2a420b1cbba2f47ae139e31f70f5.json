@@ -1,0 +1,17 @@
+{
+  "id": "00c79dd8e3c7e15c4b5bfd87cdb767cd258c2a420b1cbba2f47ae139e31f70f5",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 4,
+  "question": "Where did Ali complete his MFA in 1985?",
+  "options": [
+    "University of Delhi",
+    "University of Arizona",
+    "Princeton University",
+    "University of Utah"
+  ],
+  "answerIndex": 1,
+  "explanation": "He completed an MFA at the University of Arizona in 1985.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T08:58:18.626Z"
+}

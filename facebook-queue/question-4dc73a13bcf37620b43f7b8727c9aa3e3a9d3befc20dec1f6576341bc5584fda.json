@@ -1,0 +1,17 @@
+{
+  "id": "4dc73a13bcf37620b43f7b8727c9aa3e3a9d3befc20dec1f6576341bc5584fda",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 34,
+  "question": "What is distinctive about the speaker of ‘Winter: My Secret’?",
+  "options": [
+    "A prose devotional commentary",
+    "She guards her private feelings",
+    "A heroic couplet sequence",
+    "A prose devotional commentary"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its teasing refrain dramatises privacy and the limits of disclosure.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T04:58:18.626Z"
+}

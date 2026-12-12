@@ -1,0 +1,17 @@
+{
+  "id": "c470adf0e23ddcaa0856718772c934a7f40aa1cfff26b8db6a52d7676b1b24fb",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 39,
+  "question": "‘Looking for a Cousin on a Swing’ treats:",
+  "options": [
+    "National independence",
+    "War and exile",
+    "Childhood memory and sexual awakening",
+    "Religious conversion"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem revisits childhood perception and the unsettling threshold of sexual awareness.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1b0cf94007806af28f56741de408a088e73986cd3bd6c337e8b06716cf38eebc",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 16,
+  "question": "The central tragic recognition in Sohrab and Rustum occurs when:",
+  "options": [
+    "Rustum discovers that the warrior he has mortally wounded is his son Sohrab",
+    "Sohrab discovers that Rustum is his enemy’s brother",
+    "Rustum is recognised as the Persian king",
+    "Sohrab returns from exile to reclaim a throne"
+  ],
+  "answerIndex": 0,
+  "explanation": "Rustum learns too late that the young warrior he has fatally wounded is his own son, producing the poem’s tragic recognition.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T14:28:18.626Z"
+}

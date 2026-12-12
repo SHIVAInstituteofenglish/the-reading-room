@@ -1,0 +1,17 @@
+{
+  "id": "70b68c6afc8971189bfa1d3dfe78de6a0e6d5c4ba9f2274832ea713632e72eb1",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 22,
+  "question": "Two translations differ: one rhymes, one preserves syntax. Compare:",
+  "options": [
+    "Translator fame",
+    "Automatic fidelity of rhyme",
+    "Their different priorities and losses",
+    "Whether both are irrelevant"
+  ],
+  "answerIndex": 1,
+  "explanation": "Comparative translation examines trade-offs in sound, syntax and imagery.",
+  "topic": "Comparative translation",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T07:28:18.626Z"
+}

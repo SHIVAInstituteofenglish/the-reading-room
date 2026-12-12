@@ -1,0 +1,17 @@
+{
+  "id": "c2b66313e7a2ca51b8877e5c58d871b220429acbfd1e2640527f0148892a4cf2",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 46,
+  "question": "A speaker claims to represent a whole nation, but details contradict the claim. Scrutinise:",
+  "options": [
+    "syllable count only.",
+    "the authority and limits of representative voice.",
+    "the speaker's birth date.",
+    "whether national poetry rhymes."
+  ],
+  "answerIndex": 1,
+  "explanation": "Claims to speak for a nation can exclude difference; contradictory details may expose limits of authority.",
+  "topic": "Politics",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T11:58:18.626Z"
+}

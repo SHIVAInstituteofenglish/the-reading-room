@@ -1,0 +1,17 @@
+{
+  "id": "fcee889b1e8a235f3fcf9cf99da2060b1a342229a335e37ccc60bb70fbe7fc1f",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 39,
+  "question": "Which poem narrates Tarquin's assault on Lucrece and its political aftermath?",
+  "options": [
+    "The Rape of Lucrece",
+    "Venus and Adonis",
+    "The Phoenix and the Turtle",
+    "A Lover's Complaint"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Rape of Lucrece recounts Tarquin's assault and Lucrece's suicide, which precipitates political change in Rome.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T05:58:18.626Z"
+}

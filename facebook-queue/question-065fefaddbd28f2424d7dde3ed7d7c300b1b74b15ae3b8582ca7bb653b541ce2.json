@@ -1,0 +1,17 @@
+{
+  "id": "065fefaddbd28f2424d7dde3ed7d7c300b1b74b15ae3b8582ca7bb653b541ce2",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 18,
+  "question": "Richards’s method was designed chiefly to investigate",
+  "options": [
+    "The poet’s childhood",
+    "Readers’ interpretive habits and common misreadings",
+    "The economics of book publishing",
+    "The oral performance of epic"
+  ],
+  "answerIndex": 1,
+  "explanation": "Richards presented poems without names or contexts to investigate interpretive habits and common misreadings.",
+  "topic": "Practical Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T10:28:18.626Z"
+}

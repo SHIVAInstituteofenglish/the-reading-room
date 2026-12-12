@@ -1,0 +1,17 @@
+{
+  "id": "d65d1b6ed5044610d8d61b28ce347fbcf7ea7857aac901d68885a0b5857ef187",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 20,
+  "question": "“Darkness” (1816) is best described as:",
+  "options": [
+    "A comic mock-epic",
+    "A speculative apocalyptic poem imagining the extinction of light and social order",
+    "A pastoral wedding song",
+    "A dramatic monologue by Satan"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem imagines a world without sunlight, where civilisation and nature collapse into a disturbing vision.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T14:28:18.626Z"
+}

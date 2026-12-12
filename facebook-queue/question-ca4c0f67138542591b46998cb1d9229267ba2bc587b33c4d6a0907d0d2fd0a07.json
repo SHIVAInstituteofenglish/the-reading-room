@@ -1,0 +1,17 @@
+{
+  "id": "ca4c0f67138542591b46998cb1d9229267ba2bc587b33c4d6a0907d0d2fd0a07",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 50,
+  "question": "Which statement best describes Shakespeare's significance as a poet?",
+  "options": [
+    "He transformed the sonnet and narrative poem through rhetorical invention and psychological complexity",
+    "He invented the fourteen-line sonnet in English",
+    "He wrote only dramatic verse and no poetry outside plays",
+    "He rejected classical and continental traditions"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shakespeare's poems adapt inherited forms while giving them distinctive rhetorical, emotional and imaginative complexity.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T11:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "874d5bedb28b57b535468ffc93afe72410d568af62245b32ad9a9c156653111a",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 9,
+  "question": "Which philosopher is most associated with the charge that poetry can corrupt citizens?",
+  "options": [
+    "Aristotle",
+    "Plato",
+    "Epicurus",
+    "Plotinus"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sidney responds to Platonic suspicions about poetry, especially charges associated with the Republic.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T07:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6623add862e53e3842e1d06a12c51a82b2e7985f00c04504c801521a75d79118",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 33,
+  "question": "In Sanskrit prosody, a matra is a unit of",
+  "options": [
+    "Moraic time or metrical duration",
+    "Rhyme",
+    "Stanza division",
+    "Alliteration"
+  ],
+  "answerIndex": 0,
+  "explanation": "Matra-based metres count duration or morae rather than simply syllables; short and long syllables contribute different temporal values.",
+  "topic": "Classical Indian poetics",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T12:58:18.626Z"
+}

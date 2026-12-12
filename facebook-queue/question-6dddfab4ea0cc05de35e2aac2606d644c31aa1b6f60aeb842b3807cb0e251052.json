@@ -1,0 +1,17 @@
+{
+  "id": "6dddfab4ea0cc05de35e2aac2606d644c31aa1b6f60aeb842b3807cb0e251052",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 3,
+  "question": "At which college of Cambridge University did Milton study?",
+  "options": [
+    "Trinity College",
+    "Christ's College",
+    "King's College",
+    "St John's College"
+  ],
+  "answerIndex": 1,
+  "explanation": "Milton entered Christ's College, Cambridge, in 1625 and received his BA and MA there.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T02:58:18.626Z"
+}

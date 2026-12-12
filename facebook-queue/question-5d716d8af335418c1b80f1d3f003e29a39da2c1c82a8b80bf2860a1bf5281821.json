@@ -1,0 +1,17 @@
+{
+  "id": "5d716d8af335418c1b80f1d3f003e29a39da2c1c82a8b80bf2860a1bf5281821",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 36,
+  "question": "Who wrote Childe Harold’s Pilgrimage?",
+  "options": [
+    "Lord Byron",
+    "Walter Scott",
+    "Percy Bysshe Shelley",
+    "Robert Southey"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron’s poem appeared in cantos between 1812 and 1818.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T23:28:18.626Z"
+}

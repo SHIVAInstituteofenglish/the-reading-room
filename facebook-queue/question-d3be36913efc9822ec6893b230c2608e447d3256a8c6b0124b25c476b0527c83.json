@@ -1,0 +1,17 @@
+{
+  "id": "d3be36913efc9822ec6893b230c2608e447d3256a8c6b0124b25c476b0527c83",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 25,
+  "question": "POEM 5: Mangrove Testimony\nThe mangrove holds the loosened shore\nwith thousands of uncounted hands.\nA dredger draws a silver scar;\nthe tide returns with altered sand.\nNo tree submits a written claim,\nyet every root records the cut.\n\nThe phrase 'no tree submits a written claim' questions the assumption that:",
+  "options": [
+    "Only human legal or documentary speech counts as evidence",
+    "Trees are incapable of ecological action",
+    "The shore has no history",
+    "Written language is always poetic"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem contrasts legal documentation with the roots' material testimony. It asks why nonhuman life must be translated into human paperwork before its losses are recognised. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "Mangrove Testimony · Ethics",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T16:28:18.626Z"
+}

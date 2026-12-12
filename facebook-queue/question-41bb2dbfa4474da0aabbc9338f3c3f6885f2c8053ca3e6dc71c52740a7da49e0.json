@@ -1,0 +1,17 @@
+{
+  "id": "41bb2dbfa4474da0aabbc9338f3c3f6885f2c8053ca3e6dc71c52740a7da49e0",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 12,
+  "question": "Which pairing is correctly matched?",
+  "options": [
+    "Nissim Ezekiel — Jejuri",
+    "Kamala Das — The Waste Land",
+    "A. K. Ramanujan — The Golden Threshold",
+    "Keki N. Daruwalla — Under Orion"
+  ],
+  "answerIndex": 3,
+  "explanation": "Under Orion (1970) is Keki N. Daruwalla’s first poetry collection; the other pairings attribute works to the wrong poets.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T02:28:18.626Z"
+}

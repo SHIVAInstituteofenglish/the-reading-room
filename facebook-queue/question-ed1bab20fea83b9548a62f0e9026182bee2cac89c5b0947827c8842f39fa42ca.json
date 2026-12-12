@@ -1,0 +1,17 @@
+{
+  "id": "ed1bab20fea83b9548a62f0e9026182bee2cac89c5b0947827c8842f39fa42ca",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 43,
+  "question": "Eikonoklastes was written as a response to",
+  "options": [
+    "Eikon Basilike",
+    "Leviathan",
+    "The Pilgrim's Progress",
+    "The Prince"
+  ],
+  "answerIndex": 0,
+  "explanation": "Eikonoklastes (1649) attacks the royalist image and arguments presented in Eikon Basilike, attributed at the time to Charles I.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T22:58:18.626Z"
+}

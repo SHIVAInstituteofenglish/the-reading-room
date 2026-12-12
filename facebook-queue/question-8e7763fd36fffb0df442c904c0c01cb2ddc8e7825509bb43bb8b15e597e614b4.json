@@ -1,0 +1,17 @@
+{
+  "id": "8e7763fd36fffb0df442c904c0c01cb2ddc8e7825509bb43bb8b15e597e614b4",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 6,
+  "question": "Arnold was appointed Professor of Poetry at Oxford in:",
+  "options": [
+    "1857",
+    "1843",
+    "1865",
+    "1872"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold held the Oxford Professorship of Poetry from 1857 to 1867, delivering lectures that contributed to his critical reputation.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T09:28:18.626Z"
+}

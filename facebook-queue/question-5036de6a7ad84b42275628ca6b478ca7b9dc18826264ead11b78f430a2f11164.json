@@ -1,0 +1,17 @@
+{
+  "id": "5036de6a7ad84b42275628ca6b478ca7b9dc18826264ead11b78f430a2f11164",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 27,
+  "question": "Which description best fits the geographical range of Daruwalla's poetic landscapes?",
+  "options": [
+    "Exclusively mythological landscapes",
+    "Only urban London settings",
+    "Indian and international settings, often read through history and human conflict",
+    "Only pastoral villages in Punjab"
+  ],
+  "answerIndex": 2,
+  "explanation": "His poems range across Indian and international landscapes, joining observation with history and social experience.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T16:58:18.626Z"
+}

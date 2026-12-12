@@ -1,0 +1,15 @@
+{
+  "id": "c7f6e7adbb5937d88c031011848c90d9a902923fd0b6c3fbc065d51f166f3182",
+  "file": "tests/literary-criticism-theory.html",
+  "number": 49,
+  "question": "Author of The Pleasure of the Text?",
+  "options": [
+    "Roland Barthes",
+    "Jean-François Lyotard"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-01T19:28:18.626Z"
+}

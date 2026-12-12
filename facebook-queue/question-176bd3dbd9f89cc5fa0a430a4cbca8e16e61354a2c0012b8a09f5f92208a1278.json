@@ -1,0 +1,17 @@
+{
+  "id": "176bd3dbd9f89cc5fa0a430a4cbca8e16e61354a2c0012b8a09f5f92208a1278",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 16,
+  "question": "Which work is a verse tale published in 1813?",
+  "options": [
+    "The Giaour",
+    "Manfred",
+    "Cain",
+    "The Island"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Giaour was published in 1813, followed by other verse tales including The Bride of Abydos.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T12:28:18.626Z"
+}

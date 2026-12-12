@@ -1,0 +1,17 @@
+{
+  "id": "c615236e92b3b5c2660bd8ebc77c493a46b7a660e874877790e6776d505709b7",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 3,
+  "question": "Which county shaped Yeats’s childhood imagination?",
+  "options": [
+    "Kerry",
+    "Cork",
+    "Sligo",
+    "Donegal"
+  ],
+  "answerIndex": 2,
+  "explanation": "His mother’s family came from Sligo, whose landscape and folklore recur in his poetry.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T07:58:18.626Z"
+}

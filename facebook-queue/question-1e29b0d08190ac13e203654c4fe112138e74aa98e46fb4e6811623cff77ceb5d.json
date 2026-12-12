@@ -1,0 +1,17 @@
+{
+  "id": "1e29b0d08190ac13e203654c4fe112138e74aa98e46fb4e6811623cff77ceb5d",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 1,
+  "question": "UNSEEN POEM 1: The Closed Platform\nAt dawn the platform holds its breath;\nA paper cup rolls past the rail.\nThe clock keeps all its little deaths,\nWhile one green signal lifts its veil.\n\nDominant tone?",
+  "options": [
+    "Comic impatience with routine",
+    "Triumphant public celebration",
+    "Elegiac restraint shaped by waiting",
+    "Threatening certainty of disaster"
+  ],
+  "answerIndex": 2,
+  "explanation": "The held breath, rolling cup and clock's 'little deaths' create restrained melancholy. The signal offers possibility, but not an uncomplicated triumph. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Closed Platform · Tone",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T15:58:18.626Z"
+}

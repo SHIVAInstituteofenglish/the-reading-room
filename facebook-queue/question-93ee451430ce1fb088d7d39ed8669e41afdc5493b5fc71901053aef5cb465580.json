@@ -1,0 +1,17 @@
+{
+  "id": "93ee451430ce1fb088d7d39ed8669e41afdc5493b5fc71901053aef5cb465580",
+  "file": "ugc-net-english-december-2005-paper-ii.html",
+  "number": 24,
+  "question": "Choose the chronological order by birth, earliest to latest: Stephen Spender, T. S. Eliot, Philip Larkin, Ted Hughes.",
+  "options": [
+    "Stephen Spender → T. S. Eliot → Philip Larkin → Ted Hughes",
+    "T. S. Eliot → Stephen Spender → Philip Larkin → Ted Hughes",
+    "Philip Larkin → T. S. Eliot → Ted Hughes → Stephen Spender",
+    "T. S. Eliot → Philip Larkin → Ted Hughes → Stephen Spender"
+  ],
+  "answerIndex": 1,
+  "explanation": "T. S. Eliot (1888), Stephen Spender (1909), Philip Larkin (1922) and Ted Hughes (1930) form the correct birth sequence.",
+  "topic": "Chronology: modern poets",
+  "kind": "question",
+  "scheduledAt": "2027-04-03T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1d42cf63c9975c09b5ec15a758e5b6ccb2f4310c022a3f978916cd4f8b376b6c",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 89,
+  "question": "Wait-time after questioning",
+  "options": [
+    "Reduces thinking",
+    "Allows considered responses",
+    "Prevents participation",
+    "Makes questions unnecessary"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wait-time improves response quality and participation.",
+  "topic": "Teaching Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T23:58:18.626Z"
+}

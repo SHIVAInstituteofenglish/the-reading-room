@@ -1,0 +1,17 @@
+{
+  "id": "0caadeb972beefef1b6bdde9ca0300e3e4970996defb891378f3b399fa080398",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 30,
+  "question": "Which rasa was not included in the original eight commonly attributed to Bharata?",
+  "options": [
+    "Bhayanaka",
+    "Shringara",
+    "Shanta",
+    "Raudra"
+  ],
+  "answerIndex": 2,
+  "explanation": "Shanta was incorporated into later rasa discussions and is not among the original eight in the standard Natyashastra list.",
+  "topic": "Rasa",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c1e6afaabe28a3d1d52feb98d35d3215fec6789c72ae44517f1366b0b4677cbb",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 16,
+  "question": "Match critic and concept: Richards; Brooks; Eliot; Shklovsky.",
+  "options": [
+    "Richards—Objective correlative; Brooks—Defamiliarisation; Eliot—Practical criticism; Shklovsky—Heresy of paraphrase",
+    "Richards—Practical criticism; Brooks—Heresy of paraphrase; Eliot—Objective correlative; Shklovsky—Defamiliarisation",
+    "Richards—Heresy of paraphrase; Brooks—Objective correlative; Eliot—Defamiliarisation; Shklovsky—Practical criticism",
+    "Richards—Defamiliarisation; Brooks—Practical criticism; Eliot—Heresy of paraphrase; Shklovsky—Objective correlative"
+  ],
+  "answerIndex": 1,
+  "explanation": "Richards developed practical criticism; Brooks formulated the heresy of paraphrase; Eliot the objective correlative; and Shklovsky defamiliarisation.",
+  "topic": "Match the Following",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T00:28:18.626Z"
+}

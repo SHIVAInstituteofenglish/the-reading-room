@@ -1,0 +1,17 @@
+{
+  "id": "8b1ac299025ab1e729df31a7f5c860956394b5d48757ac763f7ab62e84c95a57",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 25,
+  "question": "What happens when the Lady looks directly towards Camelot?",
+  "options": [
+    "She becomes queen",
+    "The mirror cracks and the web flies out; she leaves the tower",
+    "She defeats Mordred",
+    "She becomes a swan"
+  ],
+  "answerIndex": 1,
+  "explanation": "When she looks directly at Lancelot and Camelot, the mirror cracks and the curse comes upon her.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T21:28:18.626Z"
+}

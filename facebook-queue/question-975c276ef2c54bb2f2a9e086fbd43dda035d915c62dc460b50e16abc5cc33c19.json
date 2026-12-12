@@ -1,0 +1,17 @@
+{
+  "id": "975c276ef2c54bb2f2a9e086fbd43dda035d915c62dc460b50e16abc5cc33c19",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 25,
+  "question": "In The Definition of Love, the lovers' separation is figured through",
+  "options": [
+    "parallel lines that cannot meet",
+    "two rivers joining at the sea",
+    "a broken musical instrument",
+    "a ship returning to harbour"
+  ],
+  "answerIndex": 0,
+  "explanation": "The geometrical conceit of parallel lines expresses the impossibility of the lovers' union under the decree of fate.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T22:28:18.626Z"
+}

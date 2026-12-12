@@ -1,0 +1,17 @@
+{
+  "id": "73de45ee220749cc19450bd5f0e551415af293af35357fbafc7a5af3e0d08925",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 96,
+  "question": "The Sound and the Fury is a novel by:",
+  "options": [
+    "Ernest Hemingway",
+    "William Faulkner",
+    "John Steinbeck",
+    "F. Scott Fitzgerald"
+  ],
+  "answerIndex": 1,
+  "explanation": "Faulkner's 1929 novel uses multiple narrators and fractured chronology, including Benjy's and Quentin's sections.",
+  "topic": "American literature",
+  "kind": "question",
+  "scheduledAt": "2026-12-31T16:28:18.626Z"
+}

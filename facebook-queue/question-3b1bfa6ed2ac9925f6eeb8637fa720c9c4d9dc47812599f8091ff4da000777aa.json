@@ -1,0 +1,15 @@
+{
+  "id": "3b1bfa6ed2ac9925f6eeb8637fa720c9c4d9dc47812599f8091ff4da000777aa",
+  "file": "tests/british-literary-history.html",
+  "number": 48,
+  "question": "Author of Midnight’s Children?",
+  "options": [
+    "Zadie Smith",
+    "Salman Rushdie"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-26T14:28:18.626Z"
+}

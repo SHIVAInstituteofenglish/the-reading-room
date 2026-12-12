@@ -1,0 +1,17 @@
+{
+  "id": "af3232bd7bf03fdca0e029baef8caecf3e8224f1c67f1f5e583983b64a862ba3",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 42,
+  "question": "Byron’s relationship with Greece culminated in his support for:",
+  "options": [
+    "The Greek War of Independence",
+    "The restoration of the Byzantine Empire",
+    "The French Revolution of 1789",
+    "The Italian unification movement of 1861"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron devoted money, influence and personal commitment to the Greek struggle for independence from Ottoman rule.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T01:28:18.626Z"
+}

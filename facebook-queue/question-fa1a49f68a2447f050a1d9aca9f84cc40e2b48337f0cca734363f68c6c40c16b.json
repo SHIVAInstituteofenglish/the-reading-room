@@ -1,0 +1,17 @@
+{
+  "id": "fa1a49f68a2447f050a1d9aca9f84cc40e2b48337f0cca734363f68c6c40c16b",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 25,
+  "question": "Amir Khusrau is important for contributions to",
+  "options": [
+    "Persian and Hindavi literary-cultural traditions",
+    "English metaphysical poetry",
+    "French Symbolism",
+    "Japanese haiku"
+  ],
+  "answerIndex": 0,
+  "explanation": "Amir Khusrau wrote in Persian and is associated with Hindavi compositions, reflecting the multilingual culture of the Delhi Sultanate.",
+  "topic": "Sufi poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T08:58:18.626Z"
+}

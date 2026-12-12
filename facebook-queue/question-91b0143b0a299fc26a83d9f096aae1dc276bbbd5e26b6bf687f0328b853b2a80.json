@@ -1,0 +1,17 @@
+{
+  "id": "91b0143b0a299fc26a83d9f096aae1dc276bbbd5e26b6bf687f0328b853b2a80",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 30,
+  "question": "The Pied Piper poem was written for:",
+  "options": [
+    "Children",
+    "A royal coronation",
+    "A university disputation",
+    "A political election"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘The Pied Piper of Hamelin’ was written as a children’s poem and published in Dramatic Lyrics (1842).",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T13:58:18.626Z"
+}

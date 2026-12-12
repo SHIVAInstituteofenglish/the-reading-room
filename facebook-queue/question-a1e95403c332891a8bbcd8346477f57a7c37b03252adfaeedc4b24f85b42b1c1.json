@@ -1,0 +1,17 @@
+{
+  "id": "a1e95403c332891a8bbcd8346477f57a7c37b03252adfaeedc4b24f85b42b1c1",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 15,
+  "question": "Which pair of words is synonymous? Word set: husband, conserve, lavish, jettison.",
+  "options": [
+    "conserve — lavish",
+    "husband — jettison",
+    "husband — conserve",
+    "lavish — jettison"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both mean to manage or preserve resources prudently.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T17:58:18.626Z"
+}

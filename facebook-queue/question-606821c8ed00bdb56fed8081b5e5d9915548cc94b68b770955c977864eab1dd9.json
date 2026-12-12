@@ -1,0 +1,17 @@
+{
+  "id": "606821c8ed00bdb56fed8081b5e5d9915548cc94b68b770955c977864eab1dd9",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 27,
+  "question": "‘The Royal Ascetic and the Hind’ centres on:",
+  "options": [
+    "A college debate",
+    "A sailor’s return",
+    "A king and a hind in a moral encounter",
+    "A French village festival"
+  ],
+  "answerIndex": 2,
+  "explanation": "The narrative explores compassion and renunciation through the encounter.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T18:28:18.626Z"
+}

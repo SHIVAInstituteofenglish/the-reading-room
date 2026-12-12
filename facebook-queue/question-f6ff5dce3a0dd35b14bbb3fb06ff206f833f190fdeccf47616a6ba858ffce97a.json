@@ -1,0 +1,17 @@
+{
+  "id": "f6ff5dce3a0dd35b14bbb3fb06ff206f833f190fdeccf47616a6ba858ffce97a",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 10,
+  "question": "First major English poetry collection?",
+  "options": [
+    "Relations",
+    "Second Sight",
+    "The Black Hen",
+    "The Striders"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Striders, published in 1966, was his first major English-language poetry collection.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T09:58:18.626Z"
+}

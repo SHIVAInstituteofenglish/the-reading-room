@@ -1,0 +1,17 @@
+{
+  "id": "1d427c45756482b961bdae4d13a8919780db5e1a753e641a74ec33d51a648534",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 48,
+  "question": "Herbert's poetic voice is best described as",
+  "options": [
+    "Intimate, self-questioning, formally inventive and devotional",
+    "Impersonal epic",
+    "Exclusively political satire",
+    "Documentary naturalism"
+  ],
+  "answerIndex": 0,
+  "explanation": "His lyrics combine personal immediacy, spiritual questioning and formal craft.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T16:28:18.626Z"
+}

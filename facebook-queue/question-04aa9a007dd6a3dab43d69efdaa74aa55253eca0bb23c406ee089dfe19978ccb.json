@@ -1,0 +1,17 @@
+{
+  "id": "04aa9a007dd6a3dab43d69efdaa74aa55253eca0bb23c406ee089dfe19978ccb",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 23,
+  "question": "Sant poetry in North Indian traditions is represented by figures such as",
+  "options": [
+    "Dryden and Pope",
+    "Homer and Hesiod",
+    "Kabir and Ravidas",
+    "Dante and Petrarch"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sant poetry is a broad devotional stream including Kabir and Ravidas, often foregrounding inner devotion and critique of social divisions.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T07:58:18.626Z"
+}

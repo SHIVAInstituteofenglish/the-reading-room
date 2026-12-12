@@ -1,0 +1,17 @@
+{
+  "id": "755830401fe801af1b6c6ca890656e2846ee859e58ebe3dac898f41bbd931c95",
+  "file": "chronology-matching-set-3.html",
+  "number": 3,
+  "question": "Arrange the poems by publication:",
+  "options": [
+    "In Memoriam → The Charge of the Light Brigade → The Defence of Guenevere → The Darkling Thrush",
+    "The Defence of Guenevere → In Memoriam → The Charge of the Light Brigade → The Darkling Thrush",
+    "The Charge of the Light Brigade → The Defence of Guenevere → The Darkling Thrush → In Memoriam",
+    "In Memoriam → The Defence of Guenevere → The Darkling Thrush → The Charge of the Light Brigade"
+  ],
+  "answerIndex": 0,
+  "explanation": "In Memoriam (1850), The Charge of the Light Brigade (1854), The Defence of Guenevere (1858), The Darkling Thrush (1900).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T10:28:18.626Z"
+}

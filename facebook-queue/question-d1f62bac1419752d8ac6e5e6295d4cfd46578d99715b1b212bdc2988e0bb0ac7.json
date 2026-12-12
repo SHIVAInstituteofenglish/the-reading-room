@@ -1,0 +1,17 @@
+{
+  "id": "d1f62bac1419752d8ac6e5e6295d4cfd46578d99715b1b212bdc2988e0bb0ac7",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 40,
+  "question": "Which interpretive principle best applies? Harsh plosives recur during conflict. Avoid claiming",
+  "options": [
+    "Sound texture may shape pace and tone",
+    "Consonants recur",
+    "Sound interacts with syntax",
+    "A sound has one universal meaning independent of context"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sound symbolism is contextual, not mechanical; connect phonetic texture to rhythm, imagery and situation.",
+  "topic": "Sound and interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T10:28:18.626Z"
+}

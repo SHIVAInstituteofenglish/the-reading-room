@@ -1,0 +1,17 @@
+{
+  "id": "8ba336e67a8a97f74bd83167108656e4b7a51523fea27e60266f87788acf85d8",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 23,
+  "question": "UNSEEN POEM 5: Night Orchard\nThe moon sifts silver through the leaves;\nAn owl rearranges the dark.\nBelow, the sleeping orchard breathes\nA sweetness no hand can mark.\n\n'The orchard breathes / A sweetness' combines:",
+  "options": [
+    "Olfactory suggestion with personification",
+    "Taste with numerical measurement",
+    "Visual detail with legal language",
+    "Auditory repetition alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sweetness evokes scent or taste while the orchard's breathing personifies the landscape. The image resists measurement. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Night Orchard · Sensory imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T02:58:18.626Z"
+}

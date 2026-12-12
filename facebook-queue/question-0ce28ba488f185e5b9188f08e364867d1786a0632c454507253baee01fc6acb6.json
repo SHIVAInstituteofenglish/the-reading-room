@@ -1,0 +1,17 @@
+{
+  "id": "0ce28ba488f185e5b9188f08e364867d1786a0632c454507253baee01fc6acb6",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 29,
+  "question": "What is the usual structural division of the Shakespearean sonnet?",
+  "options": [
+    "Three quatrains and a couplet",
+    "An octave and a sestet",
+    "Two sestets and a couplet",
+    "Seven rhyming couplets"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Shakespearean sonnet generally develops through three quatrains and resolves or turns in a final couplet.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T00:58:18.626Z"
+}

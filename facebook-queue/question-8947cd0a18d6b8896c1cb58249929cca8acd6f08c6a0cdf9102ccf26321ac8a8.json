@@ -1,0 +1,17 @@
+{
+  "id": "8947cd0a18d6b8896c1cb58249929cca8acd6f08c6a0cdf9102ccf26321ac8a8",
+  "file": "chronology-400-world-literature.html",
+  "number": 20,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: War and Peace; A Doll's House; The Metamorphosis; The Stranger",
+  "options": [
+    "War and Peace (1869) → A Doll's House (1879) → The Metamorphosis (1915) → The Stranger (1942)",
+    "The Stranger (1942) → The Metamorphosis (1915) → A Doll's House (1879) → War and Peace (1869)",
+    "A Doll's House (1879) → War and Peace (1869) → The Metamorphosis (1915) → The Stranger (1942)",
+    "War and Peace (1869) → The Metamorphosis (1915) → A Doll's House (1879) → The Stranger (1942)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is War and Peace (1869) → A Doll's House (1879) → The Metamorphosis (1915) → The Stranger (1942). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T22:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cce9c6dd37d9f421f124fd290c686a56580c6e19530c4e4a53318e189c9f3a5e",
+  "file": "chronology-matching-practice.html",
+  "number": 25,
+  "question": "Which sequence places these English language milestones in approximate chronological order?",
+  "options": [
+    "Old English → Middle English → Early Modern English → Late Modern English",
+    "Middle English → Old English → Late Modern English → Early Modern English",
+    "Early Modern English → Old English → Middle English → Late Modern English",
+    "Old English → Early Modern English → Middle English → Late Modern English"
+  ],
+  "answerIndex": 0,
+  "explanation": "The conventional broad sequence is Old English, Middle English, Early Modern English and Late Modern English.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T22:58:18.626Z"
+}

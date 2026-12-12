@@ -1,0 +1,17 @@
+{
+  "id": "c6e9525874ddccdcd7f81e267aedf4220abe6b552642636b6351b7ac1a82d04e",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 35,
+  "question": "‘My Grandmother’s House’ is shaped by:",
+  "options": [
+    "Sailor’s exile",
+    "Urban technology",
+    "Nostalgia for lost childhood affection and security",
+    "Parliamentary satire"
+  ],
+  "answerIndex": 2,
+  "explanation": "The ancestral home represents childhood love and security, contrasted with present deprivation.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T19:58:18.626Z"
+}

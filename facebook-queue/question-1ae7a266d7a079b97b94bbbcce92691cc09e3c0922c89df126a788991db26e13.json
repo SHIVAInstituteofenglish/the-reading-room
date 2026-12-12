@@ -1,0 +1,17 @@
+{
+  "id": "1ae7a266d7a079b97b94bbbcce92691cc09e3c0922c89df126a788991db26e13",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 45,
+  "question": "Milton's Sonnet 16, 'On the Late Massacre in Piedmont', responds to",
+  "options": [
+    "the persecution of the Waldensians",
+    "the Great Fire of London",
+    "the execution of Mary Stuart",
+    "the Gunpowder Plot"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sonnet protests the massacre of the Waldensian Protestants in Piedmont in 1655.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T23:58:18.626Z"
+}

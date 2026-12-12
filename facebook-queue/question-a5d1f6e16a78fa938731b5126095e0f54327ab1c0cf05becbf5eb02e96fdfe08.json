@@ -1,0 +1,17 @@
+{
+  "id": "a5d1f6e16a78fa938731b5126095e0f54327ab1c0cf05becbf5eb02e96fdfe08",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 36,
+  "question": "Eloisa to Abelard is based on:",
+  "options": [
+    "A medieval account of the lovers Héloïse and Abelard",
+    "A Greek myth about Orpheus",
+    "A biblical parable",
+    "A story from The Canterbury Tales"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pope reimagines the historical Héloïse writing to Abelard, exploring passion, memory, religious vocation and conflict.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T01:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d2c162b07d25c7b45ba7e1cf16a15000f25d93ac2e09e6a66966b9cf15bbe36d",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 30,
+  "question": "A feminine line ending concludes with",
+  "options": [
+    "A stressed syllable only",
+    "An additional unstressed syllable after the final stressed syllable",
+    "A caesura",
+    "An internal rhyme"
+  ],
+  "answerIndex": 1,
+  "explanation": "A feminine ending has a trailing unstressed syllable after the final stress.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T12:58:18.626Z"
+}

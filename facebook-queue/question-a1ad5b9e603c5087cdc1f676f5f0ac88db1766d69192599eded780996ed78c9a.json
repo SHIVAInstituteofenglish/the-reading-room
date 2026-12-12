@@ -1,0 +1,17 @@
+{
+  "id": "a1ad5b9e603c5087cdc1f676f5f0ac88db1766d69192599eded780996ed78c9a",
+  "file": "advanced-structuralism-literary-theory-50-question-challenge.html",
+  "number": 50,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: categories for analysing narrative time?",
+  "options": [
+    "binary oppositions",
+    "order, duration and frequency",
+    "signifier and signified",
+    "langue and parole"
+  ],
+  "answerIndex": 1,
+  "explanation": "Use order, duration and frequency, associated with Gérard Genette. Genette distinguishes temporal order, narrative speed/duration and frequency of narration.",
+  "topic": "order, duration and frequency",
+  "kind": "question",
+  "scheduledAt": "2026-12-21T01:58:18.626Z"
+}

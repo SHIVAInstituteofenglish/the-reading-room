@@ -1,0 +1,17 @@
+{
+  "id": "f007194a966a7ec90aee21f30a45d397fb02e47f1cc1dad75b906f3cbaef49c3",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 44,
+  "question": "COMPARATIVE PASSAGE 9: The Borrowed Epic\nA hero sails beneath our stars,\nbut carries maps from older seas.\nThe singer changes where he lands\nand gives the conquered names their keys.\n\nA postcolonial rewriting of epic most often seeks to:",
+  "options": [
+    "Preserve imperial authority unchanged",
+    "Remove all historical references",
+    "Replace poetry with documentary prose",
+    "Expose or revise the power relations embedded in inherited narratives"
+  ],
+  "answerIndex": 3,
+  "explanation": "Postcolonial rewriting can contest who is represented as hero, whose land is claimed and whose voice narrates history. It does not merely reproduce inherited authority. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Borrowed Epic · Critical reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "56ffa62c871d7434a86457003c02cd9b127ca9246af6d5273570b5df8066e317",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 48,
+  "question": "Which statement best describes the role of supernatural elements in Coleridge's major poems?",
+  "options": [
+    "They are made psychologically and emotionally persuasive through human feeling and poetic atmosphere",
+    "They are included only for comic relief",
+    "They are always explained as scientific phenomena",
+    "They serve exclusively as allegories of party politics"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge's supernatural poetry seeks to make extraordinary events credible through emotional truth, atmosphere, symbolic ambiguity and the reader's imaginative participation.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T23:58:18.626Z"
+}

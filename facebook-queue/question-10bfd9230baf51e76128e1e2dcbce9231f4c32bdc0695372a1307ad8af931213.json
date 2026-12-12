@@ -1,0 +1,17 @@
+{
+  "id": "10bfd9230baf51e76128e1e2dcbce9231f4c32bdc0695372a1307ad8af931213",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 13,
+  "question": "Which organisation did Derozio help his students establish in 1828?",
+  "options": [
+    "Academic Association",
+    "Asiatic Society",
+    "Brahmo Samaj",
+    "Society for the Acquisition of General Knowledge"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Academic Association, founded in 1828 with Derozio’s encouragement, provided a forum for debate and intellectual discussion.",
+  "topic": "Young Bengal",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T00:58:18.626Z"
+}

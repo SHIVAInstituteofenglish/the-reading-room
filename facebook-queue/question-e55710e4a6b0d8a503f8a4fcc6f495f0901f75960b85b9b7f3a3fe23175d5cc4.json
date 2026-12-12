@@ -1,0 +1,17 @@
+{
+  "id": "e55710e4a6b0d8a503f8a4fcc6f495f0901f75960b85b9b7f3a3fe23175d5cc4",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 14,
+  "question": "A pastoral elegy combines mourning with",
+  "options": [
+    "mock-heroic battle",
+    "shepherd figures, pastoral landscape and lament or consolation",
+    "philosophical dialogue",
+    "unrelated epigrams"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pastoral elegy adapts shepherd-world conventions to mourning and consolation.",
+  "topic": "D",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T12:58:18.626Z"
+}

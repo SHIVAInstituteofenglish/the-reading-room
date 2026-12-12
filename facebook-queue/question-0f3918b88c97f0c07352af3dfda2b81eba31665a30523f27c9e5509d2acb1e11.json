@@ -1,0 +1,17 @@
+{
+  "id": "0f3918b88c97f0c07352af3dfda2b81eba31665a30523f27c9e5509d2acb1e11",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 29,
+  "question": "‘A River’ contrasts which conditions?",
+  "options": [
+    "Dry-season shallows and destructive flood water",
+    "Winter snow and summer drought",
+    "Sea tides and mountain streams",
+    "A dam and a canal"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem juxtaposes dry-season shallows with the destructive abundance of flood water.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T19:28:18.626Z"
+}

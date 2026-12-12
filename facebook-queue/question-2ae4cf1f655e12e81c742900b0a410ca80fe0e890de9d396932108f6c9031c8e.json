@@ -1,0 +1,17 @@
+{
+  "id": "2ae4cf1f655e12e81c742900b0a410ca80fe0e890de9d396932108f6c9031c8e",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 6,
+  "question": "Which friend preserved and later edited Hopkins’s poetry?",
+  "options": [
+    "Robert Bridges",
+    "Alfred Tennyson",
+    "Dante Gabriel Rossetti",
+    "A. C. Swinburne"
+  ],
+  "answerIndex": 0,
+  "explanation": "Robert Bridges, Hopkins’s close friend and fellow poet, arranged the posthumous publication of his poems.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T20:28:18.626Z"
+}

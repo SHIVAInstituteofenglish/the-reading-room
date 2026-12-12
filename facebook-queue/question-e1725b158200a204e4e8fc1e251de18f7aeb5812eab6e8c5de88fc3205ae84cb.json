@@ -1,0 +1,17 @@
+{
+  "id": "e1725b158200a204e4e8fc1e251de18f7aeb5812eab6e8c5de88fc3205ae84cb",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 44,
+  "question": "The appeal to love in “Dover Beach” is complicated by",
+  "options": [
+    "comic reversal",
+    "permanent calm",
+    "political victory",
+    "the bleak world beyond private commitment"
+  ],
+  "answerIndex": 3,
+  "explanation": "Intimacy offers refuge but cannot erase the vision of confusion.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T08:28:18.626Z"
+}

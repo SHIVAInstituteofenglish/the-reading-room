@@ -1,0 +1,17 @@
+{
+  "id": "53d22b098addf877023862f7488ce7d444f617f58a280386587068f3b8d5dd1d",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 19,
+  "question": "Which Das poem declares the speaker's name, language and identity in first person?",
+  "options": [
+    "The Old Playhouse",
+    "An Introduction",
+    "The Sunshine Cat",
+    "The Looking Glass"
+  ],
+  "answerIndex": 1,
+  "explanation": "An Introduction is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T13:28:18.626Z"
+}

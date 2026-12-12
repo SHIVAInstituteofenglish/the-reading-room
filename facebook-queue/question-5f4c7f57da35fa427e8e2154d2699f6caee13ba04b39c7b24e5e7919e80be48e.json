@@ -1,0 +1,17 @@
+{
+  "id": "5f4c7f57da35fa427e8e2154d2699f6caee13ba04b39c7b24e5e7919e80be48e",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 39,
+  "question": "Which best describes her handling of Indian stories?",
+  "options": [
+    "Avoidance of Indian themes",
+    "Literal copying without reshaping",
+    "Creative adaptation for English-language poetry",
+    "Exclusive use of European legends"
+  ],
+  "answerIndex": 2,
+  "explanation": "Her poems creatively bring Indian narratives into dialogue with English forms.",
+  "topic": "Literary project",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T00:28:18.626Z"
+}

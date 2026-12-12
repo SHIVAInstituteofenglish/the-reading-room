@@ -1,0 +1,17 @@
+{
+  "id": "6c7fd0726ed27463d2e2e2a8c73887beaaf1ec881d3346b41bb29774da5a762c",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 31,
+  "question": "The metaphor Time is a thief depends on",
+  "options": [
+    "explicit comparison with like or as",
+    "part-for-whole substitution",
+    "implied identification between unlike domains",
+    "human emotion attributed to nature"
+  ],
+  "answerIndex": 2,
+  "explanation": "Metaphor transfers associations by asserting or implying identity between unlike things.",
+  "topic": "M",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T21:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0119f3f41b5d3e3a503cd2ee34cfb2031d9ee83f99fe59fcb115e2362f427109",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 32,
+  "question": "The Japanese term yugen suggests",
+  "options": [
+    "Comic exaggeration",
+    "A strict end-rhyme scheme",
+    "A catalogue of heroic deeds",
+    "Profound, mysterious and partially veiled beauty"
+  ],
+  "answerIndex": 3,
+  "explanation": "Yugen names an elusive depth or mysterious beauty, often conveyed through restraint.",
+  "topic": "Japanese aesthetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T10:28:18.626Z"
+}

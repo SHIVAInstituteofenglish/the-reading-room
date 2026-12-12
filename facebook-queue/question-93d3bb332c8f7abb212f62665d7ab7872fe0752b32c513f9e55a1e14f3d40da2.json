@@ -1,0 +1,17 @@
+{
+  "id": "93d3bb332c8f7abb212f62665d7ab7872fe0752b32c513f9e55a1e14f3d40da2",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 16,
+  "question": "Who edited The Waste Land substantially?",
+  "options": [
+    "Wyndham Lewis",
+    "James Joyce",
+    "Virginia Woolf",
+    "Ezra Pound"
+  ],
+  "answerIndex": 3,
+  "explanation": "Pound made extensive cuts to the manuscript.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T11:58:18.626Z"
+}

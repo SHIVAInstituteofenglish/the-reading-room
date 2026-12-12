@@ -1,0 +1,17 @@
+{
+  "id": "4ac14a316895195271d92524c9ac0e91087f3587b0f9169ad1d666d27528a093",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 11,
+  "question": "A ruler is praised while details reveal frightened and hungry subjects. What tone emerges?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 2,
+  "explanation": "The discrepancy between praise and evidence produces irony.",
+  "topic": "Irony",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T02:58:18.626Z"
+}

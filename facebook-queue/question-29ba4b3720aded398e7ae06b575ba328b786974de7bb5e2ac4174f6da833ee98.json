@@ -1,0 +1,17 @@
+{
+  "id": "29ba4b3720aded398e7ae06b575ba328b786974de7bb5e2ac4174f6da833ee98",
+  "file": "western-literary-criticism-50-question-ugc-net-challenge.html",
+  "number": 2,
+  "question": "Which distinction best describes Aristotle's response to Plato on poetry?",
+  "options": [
+    "Poetry is inferior because it records only particular events.",
+    "Poetry can represent universals through probable or necessary action.",
+    "Poetry is valuable only when it teaches history.",
+    "Poetry must imitate ideal Forms directly."
+  ],
+  "answerIndex": 1,
+  "explanation": "In Poetics 9, Aristotle distinguishes poetry from history: poetry represents what may happen according to probability or necessity and can therefore express universals.",
+  "topic": "Aristotle · poetry and history",
+  "kind": "question",
+  "scheduledAt": "2027-04-15T06:28:18.626Z"
+}

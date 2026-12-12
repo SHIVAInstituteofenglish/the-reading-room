@@ -1,0 +1,17 @@
+{
+  "id": "eb5df83b8daac301381da95141e712827510e9e84372bab0bd2fbbd87e316a04",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 10,
+  "question": "COMPARATIVE PASSAGE 2: The Harlem Window\nA trumpet lifts the rented room;\nthe street replies in brass and feet.\nA window opens—not to leave,\nbut let the whole block find its beat.\n\nCompared with a solitary Romantic lyric speaker, this poem foregrounds:",
+  "options": [
+    "A solitary self in communion only with nature",
+    "A rejection of musical form",
+    "A speaker detached from historical conditions",
+    "A socially situated voice formed through collective urban sound"
+  ],
+  "answerIndex": 3,
+  "explanation": "The street answers the trumpet and contributes to the beat. The voice is relational and communal, unlike the solitary posture often associated with Romantic nature meditation. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Harlem Window · Comparison",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T22:28:18.626Z"
+}

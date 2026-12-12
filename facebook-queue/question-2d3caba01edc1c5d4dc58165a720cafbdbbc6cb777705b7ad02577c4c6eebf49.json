@@ -1,0 +1,17 @@
+{
+  "id": "2d3caba01edc1c5d4dc58165a720cafbdbbc6cb777705b7ad02577c4c6eebf49",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 42,
+  "question": "Which collection appeared in 1997?",
+  "options": [
+    "Life Signs",
+    "Shadow Space",
+    "Bare Face",
+    "Random Descent"
+  ],
+  "answerIndex": 1,
+  "explanation": "Shadow Space appeared in 1997, followed by Bare Face in 2000 and Random Descent in 2005.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T18:28:18.626Z"
+}

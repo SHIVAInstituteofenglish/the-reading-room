@@ -1,0 +1,17 @@
+{
+  "id": "5268276a4d1f87397f28fc33c165a678da82a98fb353850f5ffcf427a0817328",
+  "file": "ugc-net-english-june-2005-paper-ii.html",
+  "number": 21,
+  "question": "Choose the correct chronological order of publication, earliest to latest: Sense and Sensibility, Pride and Prejudice, Mansfield Park, Northanger Abbey.",
+  "options": [
+    "Northanger Abbey → Pride and Prejudice → Sense and Sensibility → Mansfield Park",
+    "Mansfield Park → Sense and Sensibility → Northanger Abbey → Pride and Prejudice",
+    "Pride and Prejudice → Northanger Abbey → Mansfield Park → Sense and Sensibility",
+    "Sense and Sensibility → Pride and Prejudice → Mansfield Park → Northanger Abbey"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sense and Sensibility appeared in 1811, Pride and Prejudice in 1813, Mansfield Park in 1814, and Northanger Abbey posthumously in 1817. The correct sequence is D.",
+  "topic": "Chronology: Jane Austen",
+  "kind": "question",
+  "scheduledAt": "2027-04-08T21:58:18.626Z"
+}

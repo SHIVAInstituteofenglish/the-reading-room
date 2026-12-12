@@ -1,0 +1,17 @@
+{
+  "id": "c9926afa2d9fb35f76f4ebb26bb16758a16a57806f007cdac6892d812e362660",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 42,
+  "question": "Which title is a selected-poems volume associated with Daruwalla?",
+  "options": [
+    "The Waste Land: Selected Poems",
+    "The Golden Threshold: Selected Poems",
+    "The Broken Wing: Selected Poems",
+    "The Glass-Blower: Selected Poems"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Glass-Blower: Selected Poems is a later selection of Daruwalla's poetry.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T00:28:18.626Z"
+}

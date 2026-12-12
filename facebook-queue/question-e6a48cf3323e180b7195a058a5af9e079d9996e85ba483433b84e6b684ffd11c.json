@@ -1,0 +1,17 @@
+{
+  "id": "e6a48cf3323e180b7195a058a5af9e079d9996e85ba483433b84e6b684ffd11c",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 31,
+  "question": "‘Sailing to Byzantium’ begins:",
+  "options": [
+    "The falcon cannot hear the falconer",
+    "A terrible beauty is born",
+    "That is no country for old men",
+    "I will arise and go now"
+  ],
+  "answerIndex": 2,
+  "explanation": "The opening introduces a contrast between sensual life and the search for enduring art.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T21:58:18.626Z"
+}

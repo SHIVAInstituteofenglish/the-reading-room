@@ -1,0 +1,17 @@
+{
+  "id": "611d30d943f0a8a49fb35b7a48c58b874fe0a4d97d4e1976d9ad456973e664a8",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 12,
+  "question": "Derozio’s students and intellectual followers came to be known as?",
+  "options": [
+    "The Lake Poets",
+    "The Brahmo Circle",
+    "The Bengal School",
+    "The Derozians or Young Bengal"
+  ],
+  "answerIndex": 3,
+  "explanation": "His students were associated with the Young Bengal movement and were also called Derozians.",
+  "topic": "Young Bengal",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T00:28:18.626Z"
+}

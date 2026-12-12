@@ -1,0 +1,17 @@
+{
+  "id": "5fbb848278c0e807ff8ee0e54e5c2369921eaf8292b7ea61a3a1b229494bdbf7",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 33,
+  "question": "The Rime of the Ancient Mariner is by:",
+  "options": [
+    "William Wordsworth",
+    "Samuel Taylor Coleridge",
+    "Lord Byron",
+    "Walter Scott"
+  ],
+  "answerIndex": 1,
+  "explanation": "Coleridge’s ballad appeared in the 1798 Lyrical Ballads and was revised for later editions.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T21:58:18.626Z"
+}

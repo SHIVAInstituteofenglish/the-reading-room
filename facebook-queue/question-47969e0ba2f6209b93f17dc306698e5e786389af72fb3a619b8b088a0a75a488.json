@@ -1,0 +1,17 @@
+{
+  "id": "47969e0ba2f6209b93f17dc306698e5e786389af72fb3a619b8b088a0a75a488",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 28,
+  "question": "Which literary tradition or movement is most closely associated with Hafez in this context?",
+  "options": [
+    "Negritude",
+    "Caribbean postcolonial epic",
+    "Latin American lyric",
+    "Persian ghazal"
+  ],
+  "answerIndex": 3,
+  "explanation": "Hafez’s ghazals layer love, wine, spiritual longing and ambiguity; the maqta may contain the poet’s pen name.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T10:58:18.626Z"
+}

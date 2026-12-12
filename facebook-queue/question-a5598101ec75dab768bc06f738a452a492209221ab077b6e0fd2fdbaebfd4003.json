@@ -1,0 +1,17 @@
+{
+  "id": "a5598101ec75dab768bc06f738a452a492209221ab077b6e0fd2fdbaebfd4003",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 46,
+  "question": "The Imagist movement is most strongly associated with which principle?",
+  "options": [
+    "Strict adherence to heroic couplets",
+    "Direct treatment of the ‘thing’ and precision of language",
+    "Exclusive use of allegorical dream vision",
+    "Avoidance of concrete imagery"
+  ],
+  "answerIndex": 1,
+  "explanation": "Imagism advocated direct treatment, precision, economy and rhythmic freedom; Ezra Pound was a central advocate.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T18:28:18.626Z"
+}

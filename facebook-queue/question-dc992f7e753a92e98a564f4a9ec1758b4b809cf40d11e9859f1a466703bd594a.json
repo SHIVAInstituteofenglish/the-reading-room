@@ -1,0 +1,17 @@
+{
+  "id": "dc992f7e753a92e98a564f4a9ec1758b4b809cf40d11e9859f1a466703bd594a",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 28,
+  "question": "A lai is most closely associated with",
+  "options": [
+    "a nineteen-line Italian form",
+    "an English epic in blank verse",
+    "a heroic couplet",
+    "a medieval narrative or lyric form, especially in French tradition"
+  ],
+  "answerIndex": 3,
+  "explanation": "The lai is a medieval verse genre, including Breton lais and the narrative lais associated with Marie de France.",
+  "topic": "L",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T19:58:18.626Z"
+}

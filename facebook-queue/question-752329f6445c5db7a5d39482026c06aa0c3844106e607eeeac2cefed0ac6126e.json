@@ -1,0 +1,17 @@
+{
+  "id": "752329f6445c5db7a5d39482026c06aa0c3844106e607eeeac2cefed0ac6126e",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 19,
+  "question": "‘The Forsaken Merman’ first appeared in:",
+  "options": [
+    "The Strayed Reveller and Other Poems (1849)",
+    "New Poems (1867)",
+    "Dramatis Personae (1864)",
+    "Poems (1853)"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘The Forsaken Merman’ appeared in Arnold’s first collection in 1849 and combines folklore, lyric movement and a contrast between sea and land.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T15:58:18.626Z"
+}

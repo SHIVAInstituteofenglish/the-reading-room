@@ -1,0 +1,17 @@
+{
+  "id": "1ac0e26442521fca2b1f2a2ad4acfa0b02bf7b3be675704cbb62b0336279468b",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 9,
+  "question": "Which Kolatkar collection won the Commonwealth Poetry Prize in 1977?",
+  "options": [
+    "Jejuri",
+    "Kala Ghoda Poems",
+    "The Boatride",
+    "The Alphabet of Touch"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jejuri is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T08:28:18.626Z"
+}

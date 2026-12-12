@@ -1,0 +1,17 @@
+{
+  "id": "c0dd6f6fdcc997f7e06946d82e5d6a332c916992d2a52f5f79fc69bc15ce25ed",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 9,
+  "question": "A regular iambic pentameter line places a heavily stressed monosyllable at an accusation. The effect may be:",
+  "options": [
+    "emphasis against metrical expectation.",
+    "proof the poem is non-metrical.",
+    "a shift to dactylic hexameter.",
+    "necessarily comic tone."
+  ],
+  "answerIndex": 0,
+  "explanation": "A metrical norm creates expectation; a strong stress can intensify a key word without abolishing the metre.",
+  "topic": "Prosody",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T17:28:18.626Z"
+}

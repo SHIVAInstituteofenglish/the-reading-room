@@ -1,0 +1,17 @@
+{
+  "id": "c2a909cbefcbfa918a89e0ea6d6a653cb269d40c997df2303b8bd387a94a85c3",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 42,
+  "question": "A regular metre breaks at a moment of crisis. What is the soundest inference?",
+  "options": [
+    "Any variation proves incompetence.",
+    "A break always symbolises death.",
+    "Prosody has no interpretive force.",
+    "The deviation may enact the crisis if the local pattern and context support it."
+  ],
+  "answerIndex": 3,
+  "explanation": "Prosodic interpretation relates deviation to an established pattern and avoids automatic symbolism.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T13:28:18.626Z"
+}

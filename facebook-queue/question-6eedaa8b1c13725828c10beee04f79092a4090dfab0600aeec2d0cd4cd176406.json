@@ -1,0 +1,17 @@
+{
+  "id": "6eedaa8b1c13725828c10beee04f79092a4090dfab0600aeec2d0cd4cd176406",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 10,
+  "question": "Syntax runs across stanza boundaries. What should be examined?",
+  "options": [
+    "Only rhyme.",
+    "Whether enjambment creates continuity, suspense or resistance to closure.",
+    "Whether the poem is a sonnet.",
+    "Whether punctuation is missing."
+  ],
+  "answerIndex": 1,
+  "explanation": "Enjambment can make thought press beyond visual divisions; its effect depends on syntax and lineation.",
+  "topic": "Form",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T17:58:18.626Z"
+}

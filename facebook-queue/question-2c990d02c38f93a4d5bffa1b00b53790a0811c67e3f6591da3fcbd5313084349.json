@@ -1,0 +1,17 @@
+{
+  "id": "2c990d02c38f93a4d5bffa1b00b53790a0811c67e3f6591da3fcbd5313084349",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 11,
+  "question": "‘Indian English poetry’ is best understood as",
+  "options": [
+    "Poetry only by British residents of India",
+    "One uniform style",
+    "Poetry in English shaped by diverse Indian histories, languages and cultural contexts",
+    "Only translations from Sanskrit"
+  ],
+  "answerIndex": 2,
+  "explanation": "The category is linguistically defined but internally diverse; poets negotiate regional languages, histories, identities, forms and transnational influences differently.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T01:58:18.626Z"
+}

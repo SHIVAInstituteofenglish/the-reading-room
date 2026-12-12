@@ -1,0 +1,17 @@
+{
+  "id": "5323adaa4836e45845e43e555101df870afa10b9edc3d7b6ec340e061531ecb7",
+  "file": "research-aptitude.html",
+  "number": 50,
+  "question": "A research report should",
+  "options": [
+    "Distinguish evidence from speculation",
+    "Hide limitations",
+    "Omit methods",
+    "Claim causation from correlation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Transparent reporting separates findings, interpretation and limitations.",
+  "topic": "Reporting",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T13:28:18.626Z"
+}

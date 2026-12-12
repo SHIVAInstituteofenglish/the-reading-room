@@ -1,0 +1,17 @@
+{
+  "id": "81d4eb596f886c3cade98a2ba4d4f8c9e2e2c32ddcb41282037cf3a9e46a52d9",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 25,
+  "question": "Europe a Prophecy appeared in:",
+  "options": [
+    "1794",
+    "1798",
+    "1804",
+    "1821"
+  ],
+  "answerIndex": 0,
+  "explanation": "Europe a Prophecy was published in 1794 as part of Blake's sequence of illuminated prophetic books.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T20:58:18.626Z"
+}

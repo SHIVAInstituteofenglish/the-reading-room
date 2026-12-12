@@ -1,0 +1,17 @@
+{
+  "id": "5c6b7b8f0624a65dddb6dd01bf2a866099797e42d050d8c65d7f3eaa4abf062f",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 18,
+  "question": "A childhood home appears through fragmented, nonchronological images. What can form enact?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 1,
+  "explanation": "Fragmentation may reproduce associative memory rather than linear recollection.",
+  "topic": "Memory",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "613a00da8b38a22261bf301437056b6066632dd539da108f75fecb46ee4dd67f",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 39,
+  "question": "‘The Dance of the Eunuchs’ presents:",
+  "options": [
+    "A prosody debate",
+    "A royal wedding",
+    "A marginalised group through bodily and ritual imagery",
+    "A pastoral landscape"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem depicts eunuchs dancing in the heat and evokes suffering and marginality.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T21:58:18.626Z"
+}

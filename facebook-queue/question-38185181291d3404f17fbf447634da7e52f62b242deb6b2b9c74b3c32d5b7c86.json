@@ -1,0 +1,17 @@
+{
+  "id": "38185181291d3404f17fbf447634da7e52f62b242deb6b2b9c74b3c32d5b7c86",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 22,
+  "question": "POEM 5: Mangrove Testimony\nThe mangrove holds the loosened shore\nwith thousands of uncounted hands.\nA dredger draws a silver scar;\nthe tide returns with altered sand.\nNo tree submits a written claim,\nyet every root records the cut.\n\nThe dredger's 'silver scar' frames development as:",
+  "options": [
+    "A wound inscribed upon an ecosystem",
+    "A harmless decoration",
+    "A natural feature of the tide",
+    "A sign of ecological recovery"
+  ],
+  "answerIndex": 0,
+  "explanation": "The scar metaphor presents dredging as damage rather than neutral improvement. Its metallic colour also evokes machinery and the visible incision made into the coastal landscape. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "Mangrove Testimony · Environmental imagery",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T14:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5f58bece10336fcd7863737996b6d5da0b8f34b7e36decc68425492c294b70cf",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 38,
+  "question": "The Indian Emperor (1665) concerns?",
+  "options": [
+    "Spanish conquest of Mexico",
+    "Norman conquest",
+    "Fall of Troy",
+    "English Civil War"
+  ],
+  "answerIndex": 0,
+  "explanation": "The play dramatises the Spanish conquest of Mexico.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T18:28:18.626Z"
+}

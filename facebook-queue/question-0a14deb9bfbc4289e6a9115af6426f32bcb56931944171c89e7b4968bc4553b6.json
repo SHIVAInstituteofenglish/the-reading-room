@@ -1,0 +1,17 @@
+{
+  "id": "0a14deb9bfbc4289e6a9115af6426f32bcb56931944171c89e7b4968bc4553b6",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 6,
+  "question": "BA and MA in English Literature were completed at:",
+  "options": [
+    "Birkbeck",
+    "Wilson College",
+    "Leeds",
+    "King’s College"
+  ],
+  "answerIndex": 1,
+  "explanation": "He completed his BA in 1945 and MA in 1947 at Wilson College, Bombay.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T10:28:18.626Z"
+}

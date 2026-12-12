@@ -1,0 +1,17 @@
+{
+  "id": "f3243ac1ee6eb82a36ea3198c57daf70d7fc2e6d4b21eca1018691c8e7bcad01",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 18,
+  "question": "Ramanujan's 'Obituary' treats his father's death through what?",
+  "options": [
+    "A heroic battlefield death",
+    "Ordinary material and familial details",
+    "A mythic underworld journey",
+    "A royal funeral"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ordinary material and familial details is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T12:58:18.626Z"
+}

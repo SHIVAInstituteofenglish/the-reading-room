@@ -1,0 +1,17 @@
+{
+  "id": "3908774c84672678e2004b00c0506edef8b62ccac09ee67ac7f93d14025bdf5f",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 29,
+  "question": "Which Hebrew poet's work did Moraes translate?",
+  "options": [
+    "T. Carmi",
+    "Yehuda Amichai",
+    "Natan Alterman",
+    "Amos Oz"
+  ],
+  "answerIndex": 0,
+  "explanation": "Moraes translated The Brass Serpent and other Hebrew poems by T. Carmi.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T04:28:18.626Z"
+}

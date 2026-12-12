@@ -1,0 +1,17 @@
+{
+  "id": "87f1c2fb390519e80f51ce6dca5b6b69e87ea8bf4d0c0c5c877794384334b866",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 24,
+  "question": "‘Things fall apart; the centre cannot hold’ occurs in:",
+  "options": [
+    "Easter, 1916",
+    "September 1913",
+    "Sailing to Byzantium",
+    "The Second Coming"
+  ],
+  "answerIndex": 3,
+  "explanation": "This famous line appears near the beginning of ‘The Second Coming’.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T18:28:18.626Z"
+}

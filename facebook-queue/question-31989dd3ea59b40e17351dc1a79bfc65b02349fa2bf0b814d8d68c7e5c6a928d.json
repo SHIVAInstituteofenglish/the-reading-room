@@ -1,0 +1,17 @@
+{
+  "id": "31989dd3ea59b40e17351dc1a79bfc65b02349fa2bf0b814d8d68c7e5c6a928d",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 9,
+  "question": "Which sequence gives the Spenserian sonnet scheme?",
+  "options": [
+    "ABAB BCBC CDCD EE",
+    "ABA BCB CDC DED",
+    "ABAB CDCD EFEF GG",
+    "ABBAABBA CDECDE"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser's pattern is ABAB BCBC CDCD EE.",
+  "topic": "Sonnet",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T15:58:18.626Z"
+}

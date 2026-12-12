@@ -1,0 +1,17 @@
+{
+  "id": "03152a999a0f78565728fd0793e8b656b0917ca6c1ab4f91f75eb8e281d173f9",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 31,
+  "question": "The phrase “Whatever is, is right” in An Essay on Man should be understood in relation to Pope's:",
+  "options": [
+    "Satire on court corruption",
+    "Argument about providential order and human limits of knowledge",
+    "Defence of absolute monarchy",
+    "Rejection of moral philosophy"
+  ],
+  "answerIndex": 1,
+  "explanation": "The phrase belongs to a philosophical argument about the limits of human perspective and the order of creation; it should not be reduced to approval of every human injustice.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T23:28:18.626Z"
+}

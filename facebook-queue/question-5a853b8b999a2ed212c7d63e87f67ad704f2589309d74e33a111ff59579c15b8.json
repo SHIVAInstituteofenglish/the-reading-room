@@ -1,0 +1,17 @@
+{
+  "id": "5a853b8b999a2ed212c7d63e87f67ad704f2589309d74e33a111ff59579c15b8",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 28,
+  "question": "Lycidas combines classical pastoral conventions with",
+  "options": [
+    "Christian consolation and criticism of corrupt clergy",
+    "a celebration of industrial progress",
+    "a defence of absolute monarchy",
+    "a comic account of courtship"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem transforms pastoral elegy through Christian hope and a sharp attack on negligent and corrupt clergy.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bf325ac3b2111d5da22cacbe04f76660b2a28ffce71e9d76cf9a37beddc1d4fd",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 19,
+  "question": "UNSEEN POEM 4: Museum of Dust\nBehind the glass, a soldier's shoe\nKeeps the shape of someone gone.\nThe label offers what is true;\nThe leather keeps what travelled on.\n\nThe poem's attitude to museums is best described as:",
+  "options": [
+    "They should never preserve objects",
+    "Labels cannot exhaust an object's human significance",
+    "They deliberately falsify every past",
+    "They are only decorative"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem does not reject preservation; it questions whether a label can contain the full life carried by an object. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Museum of Dust · Critical appreciation",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T00:58:18.626Z"
+}

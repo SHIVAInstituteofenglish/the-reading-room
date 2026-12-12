@@ -1,0 +1,17 @@
+{
+  "id": "3ba14165da2ab792f383548c537927fa04172fa447afb14d6d7115ee939d7cf5",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 48,
+  "question": "Which anthology did he edit?",
+  "options": [
+    "The Golden Treasury",
+    "Folktales from India",
+    "The Oxford Book of English Verse",
+    "Modern Indian Drama"
+  ],
+  "answerIndex": 1,
+  "explanation": "He edited Folktales from India, a wide-ranging selection of oral narratives from twenty-two languages.",
+  "topic": "Editing",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T04:58:18.626Z"
+}

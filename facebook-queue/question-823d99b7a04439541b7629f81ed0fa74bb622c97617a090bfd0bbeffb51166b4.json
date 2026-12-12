@@ -1,0 +1,17 @@
+{
+  "id": "823d99b7a04439541b7629f81ed0fa74bb622c97617a090bfd0bbeffb51166b4",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 14,
+  "question": "A beautiful landscape is described through decay, rust and exhausted labour. The reader should:",
+  "options": [
+    "assume the poet dislikes nature.",
+    "examine how material language unsettles idealised landscape beauty.",
+    "treat each image separately.",
+    "stop at the genre label."
+  ],
+  "answerIndex": 1,
+  "explanation": "The contrast complicates landscape conventions and may expose labour and time beneath idealised scenery.",
+  "topic": "Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T19:58:18.626Z"
+}

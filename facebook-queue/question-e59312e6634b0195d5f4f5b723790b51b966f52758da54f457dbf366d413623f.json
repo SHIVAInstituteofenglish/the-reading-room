@@ -1,0 +1,17 @@
+{
+  "id": "e59312e6634b0195d5f4f5b723790b51b966f52758da54f457dbf366d413623f",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 1,
+  "question": "COMPARATIVE PASSAGE 1: The Coast at Two O'Clock\nA gull divides the English fog;\na bus exhales beside the pier.\nAcross the water, bells are rung\nfor names the harbour cannot hear.\n\nWhich contrast most strongly shapes the poem's transnational perspective?",
+  "options": [
+    "Local soundscape versus histories carried across maritime space",
+    "Rural labour versus urban leisure",
+    "Religious faith versus scientific doubt",
+    "Private memory versus childhood fantasy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The English fog and pier establish a local scene, while the harbour's unheard names suggest histories that cross the water. The poem connects place with migration, memory and maritime exchange. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Coast at Two O'Clock · Comparative reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T17:58:18.626Z"
+}

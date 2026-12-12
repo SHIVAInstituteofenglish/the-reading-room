@@ -1,0 +1,17 @@
+{
+  "id": "15ddedb7a0c30383cf298ccc71ea656875598637837d2de5414d7f6a0dbb7341",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 3,
+  "question": "Eliot studied at:",
+  "options": [
+    "Yale",
+    "Oxford",
+    "Harvard",
+    "Princeton"
+  ],
+  "answerIndex": 2,
+  "explanation": "He studied at Harvard, including graduate work in philosophy.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T05:28:18.626Z"
+}

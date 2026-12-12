@@ -1,0 +1,17 @@
+{
+  "id": "14938c2233f8ec9e1d96494c872ceaa689ff1c507ab0a29ea1c73b8089947975",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 40,
+  "question": "Arnold’s essay ‘The Function of Criticism at the Present Time’ argues for:",
+  "options": [
+    "The importance of intellectual disinterestedness and the free play of ideas",
+    "The superiority of political propaganda over literature",
+    "The rejection of criticism in favour of biography",
+    "The exclusive study of contemporary popular taste"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold argues that criticism should create an intellectual climate by making ideas available and pursuing knowledge without immediate practical ends.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T02:28:18.626Z"
+}

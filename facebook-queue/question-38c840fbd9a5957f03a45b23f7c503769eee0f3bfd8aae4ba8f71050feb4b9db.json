@@ -1,0 +1,17 @@
+{
+  "id": "38c840fbd9a5957f03a45b23f7c503769eee0f3bfd8aae4ba8f71050feb4b9db",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 32,
+  "question": "Which critic’s “heresy of paraphrase” warns against reducing a poem to a prose summary?",
+  "options": [
+    "F. R. Leavis",
+    "William Empson",
+    "Cleanth Brooks",
+    "Allen Tate"
+  ],
+  "answerIndex": 2,
+  "explanation": "Brooks argues that a poem’s meaning is inseparable from its structure, tensions and verbal organisation.",
+  "topic": "New Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T17:58:18.626Z"
+}

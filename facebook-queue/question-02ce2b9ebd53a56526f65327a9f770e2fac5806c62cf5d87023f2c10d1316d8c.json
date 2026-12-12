@@ -1,0 +1,17 @@
+{
+  "id": "02ce2b9ebd53a56526f65327a9f770e2fac5806c62cf5d87023f2c10d1316d8c",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 45,
+  "question": "Which statement about Marvell's literary reputation is most accurate?",
+  "options": [
+    "He wrote only political prose",
+    "His lyric poetry was first widely collected after his death",
+    "He was a member of the Lake Poets",
+    "He published Paradise Lost"
+  ],
+  "answerIndex": 1,
+  "explanation": "Marvell's lyric collection Miscellaneous Poems appeared posthumously in 1681, helping shape his later reputation.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3f2f8f0bd9b887ee59a8ac46e55386afa8f3c5772fc70e4df29ec786d283c0cc",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 16,
+  "question": "The final image of ‘My Last Duchess’ is a bronze sculpture of:",
+  "options": [
+    "Neptune taming a sea-horse",
+    "Apollo pursuing Daphne",
+    "Mars holding a shield",
+    "Orpheus leading Eurydice"
+  ],
+  "answerIndex": 0,
+  "explanation": "The bronze of Neptune taming a sea-horse reinforces the Duke’s attraction to domination and control.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T06:58:18.626Z"
+}

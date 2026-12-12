@@ -1,0 +1,17 @@
+{
+  "id": "31cc5fcef83594002731f2ea7b5cda39245ab59ff12384f27e8e1fdb68e8352c",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 19,
+  "question": "Which sonnet opens 'That time of year thou mayst in me behold'?",
+  "options": [
+    "Sonnet 73",
+    "Sonnet 60",
+    "Sonnet 29",
+    "Sonnet 130"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sonnet 73 uses images of autumn, twilight and a dying fire to figure ageing and mortality.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T19:58:18.626Z"
+}

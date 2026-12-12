@@ -1,0 +1,17 @@
+{
+  "id": "e8a1f93596b400e9507c752e84c31eb55c79e0aa4997bcbf5987c03b79ec387a",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 40,
+  "question": "Which pair of words is synonymous? Word set: inconstancy, fickleness, steadfastness, constancy.",
+  "options": [
+    "steadfastness — constancy",
+    "inconstancy — steadfastness",
+    "fickleness — constancy",
+    "inconstancy — fickleness"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both mean unreliability or changeability.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T06:28:18.626Z"
+}

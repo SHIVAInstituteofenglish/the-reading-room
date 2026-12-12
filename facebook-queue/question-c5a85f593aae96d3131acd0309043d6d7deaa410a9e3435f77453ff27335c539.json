@@ -1,0 +1,17 @@
+{
+  "id": "c5a85f593aae96d3131acd0309043d6d7deaa410a9e3435f77453ff27335c539",
+  "file": "advanced-reader-response-literary-theory-50-question-challenge.html",
+  "number": 21,
+  "question": "Which scholar is most directly associated with transactional theory?",
+  "options": [
+    "Claude Lévi-Strauss",
+    "Vladimir Propp",
+    "Louise Rosenblatt",
+    "Ferdinand de Saussure"
+  ],
+  "answerIndex": 2,
+  "explanation": "Louise Rosenblatt is associated with transactional theory. Reading is neither solely in the text nor solely in the reader.",
+  "topic": "transactional theory",
+  "kind": "question",
+  "scheduledAt": "2026-12-19T10:28:18.626Z"
+}

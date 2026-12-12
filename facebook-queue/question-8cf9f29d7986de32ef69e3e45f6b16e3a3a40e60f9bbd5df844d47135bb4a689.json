@@ -1,0 +1,17 @@
+{
+  "id": "8cf9f29d7986de32ef69e3e45f6b16e3a3a40e60f9bbd5df844d47135bb4a689",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 30,
+  "question": "The rhyme scheme of ottava rima is:",
+  "options": [
+    "abababcc",
+    "ababbcbcc",
+    "ababcc",
+    "abba abba cde cde"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ottava rima consists of eight lines with the pattern abababcc.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f4829e0914f1254003dd7bd22b6f26c2ad9641b22ca2fca2913bc40ee67fb8bf",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 34,
+  "question": "Which poem celebrates the contemplative life associated with melancholy?",
+  "options": [
+    "L'Allegro",
+    "Il Penseroso",
+    "Lycidas",
+    "At a Solemn Music"
+  ],
+  "answerIndex": 1,
+  "explanation": "Il Penseroso values solitude, study, music and reflective engagement with art and nature.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T18:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "638ccdca582a4ed613397c9f8d4f41c003644894450a99643c717320871acf28",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 19,
+  "question": "‘September 1, 1939’ responds to the outbreak of",
+  "options": [
+    "The Spanish Civil War",
+    "The First World War",
+    "The Second World War in Europe",
+    "The Russian Revolution"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem’s date marks the German invasion of Poland and the beginning of the European war.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T16:58:18.626Z"
+}

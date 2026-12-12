@@ -1,0 +1,17 @@
+{
+  "id": "0124f0fb4a4e3d2c36ca8ab6c497da882f982b844d59a5941030a3791028e876",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 138,
+  "question": "A minimal pair consists of two words that:",
+  "options": [
+    "Differ in one phoneme and differ in meaning",
+    "Have identical spelling",
+    "Contain the same number of syllables",
+    "Differ in stress only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Minimal pairs establish phonemic contrasts by differing in a single sound in the same environment.",
+  "topic": "Phonology",
+  "kind": "question",
+  "scheduledAt": "2027-01-01T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "41581ec008bc06e1306dda7ffc574273b3fc61d4902e14c2d75fef518c17556e",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 42,
+  "question": "A recurring image of winter accompanying emotional withdrawal may function as",
+  "options": [
+    "A compulsory allegory with one fixed key",
+    "A motif whose contextual associations contribute to the poem's symbolic structure",
+    "An example of end rhyme",
+    "A metrical foot"
+  ],
+  "answerIndex": 1,
+  "explanation": "A motif is a recurring element; its changing context can develop associations without requiring a one-to-one allegorical code.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T10:28:18.626Z"
+}

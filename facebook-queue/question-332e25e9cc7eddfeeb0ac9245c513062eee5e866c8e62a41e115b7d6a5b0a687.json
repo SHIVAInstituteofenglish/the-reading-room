@@ -1,0 +1,17 @@
+{
+  "id": "332e25e9cc7eddfeeb0ac9245c513062eee5e866c8e62a41e115b7d6a5b0a687",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 21,
+  "question": "The Nayanars are traditionally associated with",
+  "options": [
+    "Shaiva devotional poetry in Tamil",
+    "Jain narrative poetry",
+    "Sufi Persian ghazals",
+    "Bengali mangalkavya"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Nayanars were Tamil Shaiva poet-saints whose hymns helped shape Tamil Shaivism and temple culture.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T06:58:18.626Z"
+}

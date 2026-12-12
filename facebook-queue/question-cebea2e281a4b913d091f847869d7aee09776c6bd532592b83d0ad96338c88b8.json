@@ -1,0 +1,17 @@
+{
+  "id": "cebea2e281a4b913d091f847869d7aee09776c6bd532592b83d0ad96338c88b8",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 38,
+  "question": "Tithonus is granted immortality but not:",
+  "options": [
+    "Wealth",
+    "Eternal youth",
+    "Kingship",
+    "Memory"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tithonus has immortality but continues to age, making eternal life a burden without eternal youth.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T03:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fd6f4b500a91e811b5a75083a110bb5d213f4f2148d28902204f706d051ea107",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 4,
+  "question": "Shelley was expelled from Oxford in 1811 after the circulation of:",
+  "options": [
+    "The Necessity of Atheism",
+    "A Defence of Poetry",
+    "The Rights of Man",
+    "The Condition of England"
+  ],
+  "answerIndex": 0,
+  "explanation": "The pamphlet The Necessity of Atheism, written with Thomas Jefferson Hogg, led to his expulsion after he refused to answer questions about authorship.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T10:28:18.626Z"
+}

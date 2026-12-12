@@ -1,0 +1,17 @@
+{
+  "id": "8428706885221b928431076f6d0fefefd415d7f70c0c728a4bbb1bf8863ff9ea",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 7,
+  "question": "Which poem by Coleridge appeared in the 1798 first edition of Lyrical Ballads?",
+  "options": [
+    "Christabel",
+    "The Rime of the Ancient Mariner",
+    "Dejection: An Ode",
+    "Frost at Midnight"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Rime of the Ancient Mariner was Coleridge's major contribution to the first edition of Lyrical Ballads in 1798.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T03:28:18.626Z"
+}

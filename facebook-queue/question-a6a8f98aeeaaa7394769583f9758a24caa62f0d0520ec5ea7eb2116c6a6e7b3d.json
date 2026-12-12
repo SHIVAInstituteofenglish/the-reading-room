@@ -1,0 +1,17 @@
+{
+  "id": "a6a8f98aeeaaa7394769583f9758a24caa62f0d0520ec5ea7eb2116c6a6e7b3d",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 31,
+  "question": "In the poem 'Migrations', which historical event is explicitly invoked as a force of displacement?",
+  "options": [
+    "The Russian Revolution of 1917",
+    "The American Civil War",
+    "The Partition of India in 1947",
+    "The French Revolution"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem invokes 1947 alongside drought and plague, treating migration as a force shaping histories.",
+  "topic": "Poem study",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T18:58:18.626Z"
+}

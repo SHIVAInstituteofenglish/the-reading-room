@@ -1,0 +1,17 @@
+{
+  "id": "2057d90c147150b1ae419773ab41fb522fe11c3184a3915a32862e47c15bdff0",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 7,
+  "question": "'All hands on deck' exemplifies",
+  "options": [
+    "Metonymy",
+    "Irony",
+    "Synecdoche",
+    "Antithesis"
+  ],
+  "answerIndex": 2,
+  "explanation": "A part (hands) represents the whole persons, which is synecdoche.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T17:58:18.626Z"
+}

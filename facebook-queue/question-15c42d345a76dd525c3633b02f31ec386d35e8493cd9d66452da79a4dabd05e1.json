@@ -1,0 +1,17 @@
+{
+  "id": "15c42d345a76dd525c3633b02f31ec386d35e8493cd9d66452da79a4dabd05e1",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 48,
+  "question": "Which statement about Byron’s death and legacy in Greece is correct?",
+  "options": [
+    "His death at Missolonghi made him a powerful symbol of philhellenism",
+    "He died in Greece after becoming its king",
+    "He led the Greek army to final victory in 1824",
+    "He was buried in Athens immediately after his death"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron’s commitment and death strengthened his symbolic place in the Greek independence movement.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T04:28:18.626Z"
+}

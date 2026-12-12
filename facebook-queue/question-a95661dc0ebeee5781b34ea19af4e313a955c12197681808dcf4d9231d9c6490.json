@@ -1,0 +1,17 @@
+{
+  "id": "a95661dc0ebeee5781b34ea19af4e313a955c12197681808dcf4d9231d9c6490",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 40,
+  "question": "Compared with The Canterbury Tales, Piers Plowman is primarily:",
+  "options": [
+    "An allegorical dream vision",
+    "A framed collection of pilgrim tales",
+    "A prose travelogue",
+    "A sonnet sequence"
+  ],
+  "answerIndex": 0,
+  "explanation": "Chaucer uses a pilgrimage frame; Langland structures his work through the dreamer's allegorical visions.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T05:28:18.626Z"
+}

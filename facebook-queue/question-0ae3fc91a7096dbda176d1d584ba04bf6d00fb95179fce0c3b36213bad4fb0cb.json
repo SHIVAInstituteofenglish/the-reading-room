@@ -1,0 +1,17 @@
+{
+  "id": "0ae3fc91a7096dbda176d1d584ba04bf6d00fb95179fce0c3b36213bad4fb0cb",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 40,
+  "question": "The Celtic Twilight is:",
+  "options": [
+    "A sonnet sequence",
+    "A verse drama",
+    "Political speeches",
+    "Prose exploring Irish folklore and the supernatural"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Celtic Twilight (1893) collects prose pieces rooted in Irish folk belief and supernatural lore.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T02:28:18.626Z"
+}

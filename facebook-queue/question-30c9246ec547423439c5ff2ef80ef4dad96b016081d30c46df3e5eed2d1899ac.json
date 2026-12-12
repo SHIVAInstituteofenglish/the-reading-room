@@ -1,0 +1,17 @@
+{
+  "id": "30c9246ec547423439c5ff2ef80ef4dad96b016081d30c46df3e5eed2d1899ac",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 48,
+  "question": "Which Sarojini Naidu collection appeared in 1917?",
+  "options": [
+    "The Bird of Time",
+    "The Golden Threshold",
+    "The Sceptred Flute",
+    "The Broken Wing"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Broken Wing is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T03:58:18.626Z"
+}

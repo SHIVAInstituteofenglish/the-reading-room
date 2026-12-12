@@ -1,0 +1,17 @@
+{
+  "id": "124492c12495597781a3481dbcd11dafc50c64577483f5573479b03eb44e75f6",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 10,
+  "question": "THEORY PASSAGE 2: The Mill Clock\nThe wheel turns gold from someone's day;\nthe ledger calls the surplus clean.\nA thousand hands go home in dust,\nthe owner's windows catch the green.\n\nA base/superstructure analysis would ask how the poem connects:",
+  "options": [
+    "The workers' clothing to rhyme",
+    "The owner's windows to weather alone",
+    "Economic relations to legitimising ideas and institutions",
+    "The river to unconscious desire"
+  ],
+  "answerIndex": 2,
+  "explanation": "Marxist base/superstructure analysis considers how material economic relations shape or are supported by legal, political and ideological forms. The ledger's language is part of that ideological work. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Mill Clock · Theory",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T07:28:18.626Z"
+}

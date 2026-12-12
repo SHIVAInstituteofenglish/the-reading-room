@@ -1,0 +1,17 @@
+{
+  "id": "d3e8301b61c1dd083124581fe2acb9795d470155055c7c010e686f25fa59389e",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 19,
+  "question": "The speaker's rhetorical strategy in To His Coy Mistress is best described as",
+  "options": [
+    "a syllogistic progression blending wit, hyperbole and urgency",
+    "an objective historical chronicle",
+    "a pastoral debate with no persuasive aim",
+    "a lament for a dead monarch"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker builds a persuasive argument through conditional reasoning, extravagant hyperbole, wit and a final appeal to urgency.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T19:28:18.626Z"
+}

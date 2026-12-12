@@ -1,0 +1,17 @@
+{
+  "id": "1f7309b247672fd1a6648cd0989c08bf05378a98ceb085bddc5e32655902fcd4",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 2,
+  "question": "Saussure treats the linguistic sign as arbitrary. Reason: no natural bond necessarily links signifier and signified.",
+  "options": [
+    "Both true; Reason explains Assertion",
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 0,
+  "explanation": "The relation between signifier and signified is conventional rather than natural.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T17:28:18.626Z"
+}

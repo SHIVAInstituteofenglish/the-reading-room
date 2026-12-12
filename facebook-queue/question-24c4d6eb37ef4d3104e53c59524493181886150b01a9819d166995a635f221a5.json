@@ -1,0 +1,17 @@
+{
+  "id": "24c4d6eb37ef4d3104e53c59524493181886150b01a9819d166995a635f221a5",
+  "file": "chronology-matching-set-2.html",
+  "number": 5,
+  "question": "Arrange the works by publication:",
+  "options": [
+    "Jane Eyre → Wuthering Heights → The Tenant of Wildfell Hall → Villette",
+    "Wuthering Heights → Jane Eyre → Villette → The Tenant of Wildfell Hall",
+    "Jane Eyre → The Tenant of Wildfell Hall → Wuthering Heights → Villette",
+    "Villette → Jane Eyre → Wuthering Heights → The Tenant of Wildfell Hall"
+  ],
+  "answerIndex": 0,
+  "explanation": "Jane Eyre and Wuthering Heights both appeared in 1847; Jane Eyre was published first. The Tenant of Wildfell Hall followed in 1848; Villette in 1853.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T03:58:18.626Z"
+}

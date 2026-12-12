@@ -1,0 +1,17 @@
+{
+  "id": "9db05b06b1332ec1766f7cdfa81550ed7302de2f0f565e4551df0c53564a7ca3",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 40,
+  "question": "Dante’s Divine Comedy is divided into",
+  "options": [
+    "Iliad, Odyssey and Aeneid",
+    "Heaven, Earth and Hell as plays",
+    "Prologue, Epilogue and Chorus",
+    "Inferno, Purgatorio and Paradiso"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Divine Comedy comprises Inferno, Purgatorio and Paradiso, tracing the pilgrim’s journey through Hell, Purgatory and Paradise.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T16:28:18.626Z"
+}

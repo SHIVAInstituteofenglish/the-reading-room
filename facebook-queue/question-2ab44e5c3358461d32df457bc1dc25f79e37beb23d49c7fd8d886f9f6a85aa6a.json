@@ -1,0 +1,17 @@
+{
+  "id": "2ab44e5c3358461d32df457bc1dc25f79e37beb23d49c7fd8d886f9f6a85aa6a",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 42,
+  "question": "Keats’s Hellenism is evident in his:",
+  "options": [
+    "Engagement with Greek myth, art, deities and classical narrative",
+    "Exclusive use of medieval English legends",
+    "Rejection of ancient sources",
+    "Parliamentary pamphlets"
+  ],
+  "answerIndex": 0,
+  "explanation": "Keats reimagines Greek myth and classical art to explore beauty, desire, mortality and change.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T21:28:18.626Z"
+}

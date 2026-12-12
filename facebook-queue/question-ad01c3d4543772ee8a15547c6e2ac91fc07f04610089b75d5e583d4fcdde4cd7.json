@@ -1,0 +1,17 @@
+{
+  "id": "ad01c3d4543772ee8a15547c6e2ac91fc07f04610089b75d5e583d4fcdde4cd7",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 9,
+  "question": "Which poet begins “Tyger Tyger, burning bright”?",
+  "options": [
+    "William Blake",
+    "Robert Burns",
+    "Samuel Taylor Coleridge",
+    "William Cowper"
+  ],
+  "answerIndex": 0,
+  "explanation": "The opening of Blake’s “The Tyger” frames the question of creation, power and fearful beauty.",
+  "topic": "Blake",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T20:58:18.626Z"
+}

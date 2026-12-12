@@ -1,0 +1,17 @@
+{
+  "id": "296046398e65c94c9ed74bbd97dd2f969d2cae5d9c3b7f34aad5785d3dbb3a26",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 9,
+  "question": "The term ‘Sangam’ refers to",
+  "options": [
+    "Early classical Tamil poetry",
+    "Medieval Assamese songs",
+    "Modern Urdu ghazals",
+    "Bengali nineteenth-century novels"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sangam literature is the corpus of early classical Tamil poetry, including akam and puram traditions.",
+  "topic": "Tamil traditions",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T22:28:18.626Z"
+}

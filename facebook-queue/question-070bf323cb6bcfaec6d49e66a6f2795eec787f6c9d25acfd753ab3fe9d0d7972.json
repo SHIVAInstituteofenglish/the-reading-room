@@ -1,0 +1,17 @@
+{
+  "id": "070bf323cb6bcfaec6d49e66a6f2795eec787f6c9d25acfd753ab3fe9d0d7972",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 39,
+  "question": "Which movement characterises many Herbert lyrics?",
+  "options": [
+    "Spiritual conflict towards grace or renewed faith",
+    "Rural innocence towards urban life",
+    "Satire towards conquest",
+    "Scepticism towards atheism"
+  ],
+  "answerIndex": 0,
+  "explanation": "Herbert often dramatizes inner conflict resolved through grace, surrender or renewed devotion.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T11:58:18.626Z"
+}

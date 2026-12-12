@@ -1,0 +1,17 @@
+{
+  "id": "44801a14f41072430bc00262d01702e707c9b32e96c6f3e5486ca735cdc37c25",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 11,
+  "question": "The poem The Tyger opens with which question?",
+  "options": [
+    "What immortal hand or eye / Could frame thy fearful symmetry?",
+    "How do I love thee? Let me count the ways",
+    "When I have fears that I may cease to be",
+    "Shall I compare thee to a summer's day?"
+  ],
+  "answerIndex": 0,
+  "explanation": "The opening asks what immortal creator could frame the tiger's fearful symmetry, raising questions about creation, power and moral complexity.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T13:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "38a5c855f7b7c67f20b7806c639b4927f96d4c64fe5bc420a22d9389d06ae6e3",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 40,
+  "question": "Who wrote The Road Not Taken?",
+  "options": [
+    "William Shakespeare",
+    "Percy Bysshe Shelley",
+    "John Keats",
+    "Robert Frost"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Road Not Taken is a major poem by Robert Frost.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T22:58:18.626Z"
+}

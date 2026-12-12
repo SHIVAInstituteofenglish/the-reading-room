@@ -1,0 +1,17 @@
+{
+  "id": "6bab3b5bc7fa354a2d79ef3f76ed0bee663fba4d0b8685e6ed7b9f311cddcaa6",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 27,
+  "question": "Who wrote Divan of Hafez?",
+  "options": [
+    "Mirza Ghalib",
+    "Faiz Ahmad Faiz",
+    "Hafez",
+    "Federico García Lorca"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hafez’s ghazals layer love, wine, spiritual longing and ambiguity; the maqta may contain the poet’s pen name.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T10:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "eb35312c65f745fd0454ab45d64679d13e18fdee81ed239db6be148371f63c5b",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 36,
+  "question": "The old woman argues gentility comes from?",
+  "options": [
+    "Virtue",
+    "Inherited wealth",
+    "Noble birth alone",
+    "Military victory"
+  ],
+  "answerIndex": 0,
+  "explanation": "True gentility derives from virtue rather than birth.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T09:28:18.626Z"
+}

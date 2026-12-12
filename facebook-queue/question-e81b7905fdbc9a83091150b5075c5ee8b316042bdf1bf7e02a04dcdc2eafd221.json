@@ -1,0 +1,17 @@
+{
+  "id": "e81b7905fdbc9a83091150b5075c5ee8b316042bdf1bf7e02a04dcdc2eafd221",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 5,
+  "question": "The Nobel citation praised his poetry for expressing:",
+  "options": [
+    "The spirit of a whole nation",
+    "The industrial revolution",
+    "Roman law",
+    "The English countryside"
+  ],
+  "answerIndex": 0,
+  "explanation": "The citation praised his inspired poetry and its artistic expression of the spirit of a whole nation.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T08:58:18.626Z"
+}

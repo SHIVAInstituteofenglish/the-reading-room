@@ -1,0 +1,17 @@
+{
+  "id": "ea96fcf6c467fd7c8a4507bbfd0b57d960105446deff64ca8e7de9ea52cdd0f8",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 43,
+  "question": "In 1884 Hopkins became professor of Greek at:",
+  "options": [
+    "University College Dublin",
+    "Balliol College, Oxford",
+    "King’s College, Cambridge",
+    "Trinity College, Oxford"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins moved to Dublin in 1884 to teach Greek at University College Dublin.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T14:58:18.626Z"
+}

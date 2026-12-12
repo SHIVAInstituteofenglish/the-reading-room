@@ -1,0 +1,17 @@
+{
+  "id": "ff50e5f62adc18f463a76c369ca67999e8b883325d1b571ac99b29b7bbcfd627",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 32,
+  "question": "Internal rhyme occurs when",
+  "options": [
+    "Only final words of two stanzas rhyme",
+    "Every line has identical metre",
+    "A consonant is repeated at the beginning of words",
+    "A word within a poetic line rhymes with another word in the same line"
+  ],
+  "answerIndex": 3,
+  "explanation": "Internal rhyme places rhyming words within the same line rather than relying solely on line endings.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T05:28:18.626Z"
+}

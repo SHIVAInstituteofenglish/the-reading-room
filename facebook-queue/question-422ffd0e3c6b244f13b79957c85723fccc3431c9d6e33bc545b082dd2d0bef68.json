@@ -1,0 +1,17 @@
+{
+  "id": "422ffd0e3c6b244f13b79957c85723fccc3431c9d6e33bc545b082dd2d0bef68",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 16,
+  "question": "The Fall of Hyperion differs from the earlier Hyperion chiefly through its:",
+  "options": [
+    "Dream-vision and visionary framework",
+    "Comic couplets",
+    "Removal of classical mythology",
+    "Narration by Fanny Brawne"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Fall of Hyperion reworks the material through a first-person dream vision involving the poet-speaker and Moneta.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "013bd00f5aa706940a01bcc0e6bef56dce121bb3157f62a7a7767d12c0f3ed83",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 50,
+  "question": "Who succeeded Dryden as Poet Laureate in 1689?",
+  "options": [
+    "Nahum Tate",
+    "Thomas Shadwell",
+    "Alexander Pope",
+    "Congreve"
+  ],
+  "answerIndex": 1,
+  "explanation": "Thomas Shadwell succeeded Dryden after the Revolution.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T00:28:18.626Z"
+}

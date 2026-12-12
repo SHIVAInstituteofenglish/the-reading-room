@@ -1,0 +1,17 @@
+{
+  "id": "0530ac3dcdbcb25919924996a35fbb75def174a4ca1f248225f8eb3c1e8196e1",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 7,
+  "question": "At what age did Derozio leave formal schooling?",
+  "options": [
+    "Twelve",
+    "Sixteen",
+    "Fourteen",
+    "Eighteen"
+  ],
+  "answerIndex": 2,
+  "explanation": "Biographical accounts state that Derozio left school at about fourteen and entered employment before developing his literary career.",
+  "topic": "Early life",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T21:58:18.626Z"
+}

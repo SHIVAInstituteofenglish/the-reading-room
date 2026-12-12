@@ -1,0 +1,17 @@
+{
+  "id": "f68f2bc68e9e8c5b132f86cd7dd7c17d60166bbde5b31ff2d569fdab0ee97800",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 22,
+  "question": "Fabula and syuzhet are terms associated with",
+  "options": [
+    "New Historicism",
+    "Russian Formalism",
+    "Reader-response criticism",
+    "Chicago School"
+  ],
+  "answerIndex": 1,
+  "explanation": "Russian Formalists distinguish chronological story-material from its artistic arrangement.",
+  "topic": "Narratology",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T05:28:18.626Z"
+}

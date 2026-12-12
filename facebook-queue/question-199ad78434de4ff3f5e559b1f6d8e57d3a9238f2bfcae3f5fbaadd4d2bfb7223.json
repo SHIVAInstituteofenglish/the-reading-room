@@ -1,0 +1,17 @@
+{
+  "id": "199ad78434de4ff3f5e559b1f6d8e57d3a9238f2bfcae3f5fbaadd4d2bfb7223",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 42,
+  "question": "Which statement about Coleridge's opium use is most accurate?",
+  "options": [
+    "He used opium for medical reasons and became dependent on it",
+    "He invented opium as a medicine",
+    "He never used opium",
+    "He used it only while writing Lyrical Ballads"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge used laudanum for medical relief, including pain, and developed a long-lasting dependency; this affected his health and working life.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T20:58:18.626Z"
+}

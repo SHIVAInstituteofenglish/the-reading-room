@@ -1,0 +1,17 @@
+{
+  "id": "cb5b3adc1ad52c16c72582ea18ae19f8a68f1aebd5b7af0c63d72e798d6a39d9",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 31,
+  "question": "Order works: Faerie Queene Book I; Paradise Lost; Essay on Criticism; Rape of the Lock (two-canto).",
+  "options": [
+    "Faerie Queene → Paradise Lost → Rape of the Lock → Essay on Criticism",
+    "Paradise Lost → Faerie Queene → Essay on Criticism → Rape of the Lock",
+    "Faerie Queene → Paradise Lost → Essay on Criticism → Rape of the Lock",
+    "Rape of the Lock → Essay on Criticism → Faerie Queene → Paradise Lost"
+  ],
+  "answerIndex": 2,
+  "explanation": "The dates are 1590, 1667, 1711 and 1712; Pope’s Essay precedes the two-canto Rape.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T07:58:18.626Z"
+}

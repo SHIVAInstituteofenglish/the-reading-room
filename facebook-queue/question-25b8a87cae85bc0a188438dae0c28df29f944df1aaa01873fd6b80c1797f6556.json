@@ -1,0 +1,17 @@
+{
+  "id": "25b8a87cae85bc0a188438dae0c28df29f944df1aaa01873fd6b80c1797f6556",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 44,
+  "question": "Which critic is associated with “the intentional structure of the literary work” in phenomenological criticism?",
+  "options": [
+    "Wolfgang Iser",
+    "Hans Robert Jauss",
+    "Stanley Fish",
+    "Roman Ingarden"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ingarden analyses the literary work as a structured intentional object with places of indeterminacy.",
+  "topic": "Phenomenology",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T23:58:18.626Z"
+}

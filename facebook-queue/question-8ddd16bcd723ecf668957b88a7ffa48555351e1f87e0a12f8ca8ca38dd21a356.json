@@ -1,0 +1,17 @@
+{
+  "id": "8ddd16bcd723ecf668957b88a7ffa48555351e1f87e0a12f8ca8ca38dd21a356",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 29,
+  "question": "PASSAGE 6: The Exile's Ghazal\nEach couplet shuts a separate door;\neach refrain returns me home.\nThe city changes every name;\nthe radif keeps the wound in time.\n\nChanging city names evoke:",
+  "options": [
+    "A stable and uncontested map",
+    "The absence of political history",
+    "A purely private romance",
+    "Displacement and contested place identity"
+  ],
+  "answerIndex": 3,
+  "explanation": "Changing names suggest political instability and exile. The repeated radif becomes a formal counter-memory amid changing public nomenclature. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Exile's Ghazal · Theme",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T07:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e1f8e4b9fe5fede76c1958dc1024c6176ef018d74f0379dd9a7ddfdef81d491d",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 22,
+  "question": "Who wrote Kanthapura?",
+  "options": [
+    "Mulk Raj Anand",
+    "Raja Rao",
+    "R. K. Narayan",
+    "Bhabani Bhattacharya"
+  ],
+  "answerIndex": 1,
+  "explanation": "Raja Rao's 1938 novel narrates Gandhian nationalism through an Indian village.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T14:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "008e6419149d7af25582d9ea0bce0f8e2ab17485eaefd6edfdc1f57f00670280",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 36,
+  "question": "Derozio’s poetry is historically significant chiefly because it?",
+  "options": [
+    "Established the first English university in India",
+    "Founded the Victorian dramatic monologue",
+    "Rejected all European literary forms",
+    "Helped inaugurate a modern Indian voice in English poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "His work is an early and influential contribution to Indian poetry in English, joining Romantic forms with Indian subjects and patriotic concerns.",
+  "topic": "Literary significance",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T12:28:18.626Z"
+}

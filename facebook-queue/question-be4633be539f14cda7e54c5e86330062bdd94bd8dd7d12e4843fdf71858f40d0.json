@@ -1,0 +1,17 @@
+{
+  "id": "be4633be539f14cda7e54c5e86330062bdd94bd8dd7d12e4843fdf71858f40d0",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 8,
+  "question": "Which Daruwalla collection won the Sahitya Akademi Award in 1984?",
+  "options": [
+    "The Keeper of the Dead",
+    "Under Orion",
+    "Landscapes",
+    "The Map-Maker"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Keeper of the Dead is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T07:58:18.626Z"
+}

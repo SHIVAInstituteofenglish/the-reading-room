@@ -1,0 +1,17 @@
+{
+  "id": "917800ba409ff0251d004131523fce0b612a5ad23796c710182e1aa99d859847",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 37,
+  "question": "Which poet did Coleridge discuss at length in his criticism of poetic diction in Biographia Literaria?",
+  "options": [
+    "William Wordsworth",
+    "Alexander Pope",
+    "John Dryden",
+    "Geoffrey Chaucer"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge examines Wordsworth's theories and practice, agreeing with much of the Preface while challenging some claims about poetic language and diction.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T18:28:18.626Z"
+}

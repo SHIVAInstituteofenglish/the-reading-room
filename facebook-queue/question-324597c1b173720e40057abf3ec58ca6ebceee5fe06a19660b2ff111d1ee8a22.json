@@ -1,0 +1,17 @@
+{
+  "id": "324597c1b173720e40057abf3ec58ca6ebceee5fe06a19660b2ff111d1ee8a22",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 1,
+  "question": "Browning’s first published work, Pauline, appeared in:",
+  "options": [
+    "1833",
+    "1835",
+    "1842",
+    "1845"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pauline: A Fragment of a Confession was published anonymously in 1833 and later acknowledged by Browning.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T23:28:18.626Z"
+}

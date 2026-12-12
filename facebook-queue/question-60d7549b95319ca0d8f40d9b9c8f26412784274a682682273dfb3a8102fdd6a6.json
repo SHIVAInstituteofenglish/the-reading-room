@@ -1,0 +1,17 @@
+{
+  "id": "60d7549b95319ca0d8f40d9b9c8f26412784274a682682273dfb3a8102fdd6a6",
+  "file": "people-development-environment.html",
+  "number": 25,
+  "question": "BOD indicates",
+  "options": [
+    "Oxygen required by microbes to decompose biodegradable organic matter",
+    "Total dissolved salts only",
+    "Water temperature",
+    "Suspended sand only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Biochemical oxygen demand estimates oxygen consumption during microbial decomposition.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T16:28:18.626Z"
+}

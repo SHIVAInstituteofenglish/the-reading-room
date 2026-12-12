@@ -1,0 +1,17 @@
+{
+  "id": "60f68f2ac8b648a6cff857c85440e88ba101b044630425275261d8f0a0af3698",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 37,
+  "question": "A sonnet’s volta is",
+  "options": [
+    "A rhetorical or argumentative turn, often aligned with a formal division",
+    "Always the final couplet",
+    "A villanelle refrain",
+    "An unstressed syllable"
+  ],
+  "answerIndex": 0,
+  "explanation": "The volta marks a shift in thought or tone; its placement varies across sonnet traditions.",
+  "topic": "Forms",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T23:58:18.626Z"
+}

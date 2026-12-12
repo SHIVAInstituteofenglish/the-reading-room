@@ -1,0 +1,17 @@
+{
+  "id": "0fbbbc0df19abe662565edfc279860aa3890892d3ac4ae2f415aa506896fee9f",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 20,
+  "question": "Ulysses is based most directly on the character from:",
+  "options": [
+    "Virgil’s Aeneid only",
+    "Homer’s Odyssey, reimagined through later traditions",
+    "Beowulf",
+    "The Mabinogion"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tennyson reimagines Odysseus after his return to Ithaca, drawing on Homeric and later classical traditions.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T18:58:18.626Z"
+}

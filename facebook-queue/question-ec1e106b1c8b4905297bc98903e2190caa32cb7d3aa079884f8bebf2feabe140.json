@@ -1,0 +1,17 @@
+{
+  "id": "ec1e106b1c8b4905297bc98903e2190caa32cb7d3aa079884f8bebf2feabe140",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 46,
+  "question": "Pathetic fallacy is the attribution of",
+  "options": [
+    "Animal characteristics to human characters only",
+    "Human feelings or responses to nature or inanimate phenomena",
+    "A historical source to a contemporary text",
+    "A metrical pattern to prose"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pathetic fallacy is a specific form of personification in which nature or inanimate things are given human emotions or responses.",
+  "topic": "Imagery & sensory language",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T12:28:18.626Z"
+}

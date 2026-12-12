@@ -1,0 +1,17 @@
+{
+  "id": "755ba8fc6a2ec16a4411d25748240ec8249e5d7f3e9c103aaea6b2208185223b",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 25,
+  "question": "An acephalous line",
+  "options": [
+    "Lacks the expected initial unstressed syllable",
+    "Has an extra syllable at the end",
+    "Contains six feet",
+    "Has no end-rhyme"
+  ],
+  "answerIndex": 0,
+  "explanation": "Acephalous means headless: the expected opening unstressed syllable is absent.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T10:28:18.626Z"
+}

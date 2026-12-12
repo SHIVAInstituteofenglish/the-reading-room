@@ -1,0 +1,17 @@
+{
+  "id": "ce76cdea1d2b0425a4e74077960f11c76f663029b8b07b8dff3bd68cb1aec8b4",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 11,
+  "question": "Who distinguished primary and secondary imagination in Biographia Literaria?",
+  "options": [
+    "William Wordsworth",
+    "John Keats",
+    "S. T. Coleridge",
+    "William Blake"
+  ],
+  "answerIndex": 2,
+  "explanation": "Secondary imagination is an artistic, conscious power; primary imagination is the living act of perception.",
+  "topic": "Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T06:58:18.626Z"
+}

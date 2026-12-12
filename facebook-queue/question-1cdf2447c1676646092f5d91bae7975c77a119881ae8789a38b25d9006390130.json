@@ -1,0 +1,17 @@
+{
+  "id": "1cdf2447c1676646092f5d91bae7975c77a119881ae8789a38b25d9006390130",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 16,
+  "question": "THEORY PASSAGE 4: The Locked Garden\nI water what I cannot keep;\na key turns softly in my sleep.\nThe gate is shut, the roots spread wide,\nand something blooms on either side.\n\nThe key, gate and garden may be read psychoanalytically as figures for:",
+  "options": [
+    "A straightforward agricultural report",
+    "The conflict between desire, prohibition and the unconscious",
+    "The history of public parks",
+    "A neutral description of gardening tools"
+  ],
+  "answerIndex": 1,
+  "explanation": "The locked gate suggests prohibition, while roots and blooming exceed its boundary. A psychoanalytic reading can explore desire and psychic processes that continue despite conscious restraint. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Locked Garden · Psychoanalytic reading",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T10:28:18.626Z"
+}

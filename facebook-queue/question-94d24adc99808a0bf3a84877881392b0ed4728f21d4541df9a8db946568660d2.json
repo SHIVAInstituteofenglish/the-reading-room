@@ -1,0 +1,17 @@
+{
+  "id": "94d24adc99808a0bf3a84877881392b0ed4728f21d4541df9a8db946568660d2",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 19,
+  "question": "At Harvard, Heaney held the title of?",
+  "options": [
+    "Professor of Anglo-Saxon",
+    "Regius Professor of Greek",
+    "Boylston Professor of Rhetoric and Oratory",
+    "Fellow in Medieval History"
+  ],
+  "answerIndex": 2,
+  "explanation": "Heaney held the Boylston Professorship of Rhetoric and Oratory at Harvard, in addition to other teaching roles there.",
+  "topic": "Academic career",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T11:28:18.626Z"
+}

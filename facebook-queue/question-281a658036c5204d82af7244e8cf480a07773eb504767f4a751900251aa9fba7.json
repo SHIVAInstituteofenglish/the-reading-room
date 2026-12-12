@@ -1,0 +1,17 @@
+{
+  "id": "281a658036c5204d82af7244e8cf480a07773eb504767f4a751900251aa9fba7",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 24,
+  "question": "A heroic couplet consists of",
+  "options": [
+    "two unrhymed irregular lines",
+    "two rhyming tetrameters",
+    "two lines ending every sonnet",
+    "two rhyming iambic pentameter lines"
+  ],
+  "answerIndex": 3,
+  "explanation": "The heroic couplet is a rhyming pair of iambic pentameter lines, prominent in Dryden and Pope.",
+  "topic": "H",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T17:58:18.626Z"
+}

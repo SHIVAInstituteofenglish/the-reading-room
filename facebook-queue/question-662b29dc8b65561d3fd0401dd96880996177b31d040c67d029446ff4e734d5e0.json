@@ -1,0 +1,17 @@
+{
+  "id": "662b29dc8b65561d3fd0401dd96880996177b31d040c67d029446ff4e734d5e0",
+  "file": "ugc-net-english-june-2012-paper-ii.html",
+  "number": 6,
+  "question": "Which poem by Chaucer was written on the death of Blanche, wife of John of Gaunt?",
+  "options": [
+    "Troilus and Criseyde",
+    "The House of Fame",
+    "The Book of the Duchess",
+    "The Legend of Good Women"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Book of the Duchess is an elegy commemorating Blanche of Lancaster (Blanche of Leicester in some older references).",
+  "topic": "Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-04-10T10:28:18.626Z"
+}

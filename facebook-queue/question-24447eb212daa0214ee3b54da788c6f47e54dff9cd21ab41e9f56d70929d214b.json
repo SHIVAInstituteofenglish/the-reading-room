@@ -1,0 +1,17 @@
+{
+  "id": "24447eb212daa0214ee3b54da788c6f47e54dff9cd21ab41e9f56d70929d214b",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 42,
+  "question": "Which description best captures the Young Bengal group’s intellectual orientation?",
+  "options": [
+    "A return to feudal hierarchy",
+    "Free thought, rational inquiry and criticism of social orthodoxy",
+    "Exclusive defence of ritual authority",
+    "A movement against modern education"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Derozians promoted questioning, rational discussion and social criticism, although the movement’s reach and practical impact have been debated.",
+  "topic": "Young Bengal",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4bbd900da3b464f2cc91157448985101977d4f15cdd3b340d876a19578f85d1b",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 8,
+  "question": "A key collaborator in Yeats’s theatre work was:",
+  "options": [
+    "Virginia Woolf",
+    "Ezra Pound",
+    "T. S. Eliot",
+    "Lady Gregory"
+  ],
+  "answerIndex": 3,
+  "explanation": "Lady Gregory collaborated with Yeats in founding and developing the Irish National Theatre movement.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T10:28:18.626Z"
+}

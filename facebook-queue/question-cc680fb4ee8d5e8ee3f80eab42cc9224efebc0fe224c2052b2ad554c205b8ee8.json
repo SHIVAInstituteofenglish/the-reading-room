@@ -1,0 +1,17 @@
+{
+  "id": "cc680fb4ee8d5e8ee3f80eab42cc9224efebc0fe224c2052b2ad554c205b8ee8",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 9,
+  "question": "Summer in Calcutta appeared in:",
+  "options": [
+    "1965",
+    "1958",
+    "1963",
+    "1969"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 1965 collection established her as a new voice in Indian English poetry.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T06:58:18.626Z"
+}

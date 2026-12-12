@@ -1,0 +1,17 @@
+{
+  "id": "9436ef28f4257c980f40860999aa19c4b38d54304df2b700d7ab798a404c6ac4",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 44,
+  "question": "Terza rima uses",
+  "options": [
+    "eight-line abababcc stanzas",
+    "six rotating end-words",
+    "unrhymed pentameter only",
+    "interlocking tercets, commonly aba bcb cdc"
+  ],
+  "answerIndex": 3,
+  "explanation": "Terza rima links tercets through the middle rhyme and may close with a line or couplet.",
+  "topic": "T",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T03:58:18.626Z"
+}

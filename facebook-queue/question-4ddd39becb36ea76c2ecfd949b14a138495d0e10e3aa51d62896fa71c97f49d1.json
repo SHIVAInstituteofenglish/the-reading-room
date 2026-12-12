@@ -1,0 +1,17 @@
+{
+  "id": "4ddd39becb36ea76c2ecfd949b14a138495d0e10e3aa51d62896fa71c97f49d1",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 47,
+  "question": "Which statement about Wordsworth and Coleridge's Lyrical Ballads is correct?",
+  "options": [
+    "It was a single-author collection by Coleridge",
+    "It was a collaborative volume whose poems explored ordinary life and renewed poetic language",
+    "It was published after The Prelude",
+    "It consisted entirely of sonnets"
+  ],
+  "answerIndex": 1,
+  "explanation": "The 1798 volume brought together poems by Wordsworth and Coleridge, including The Rime of the Ancient Mariner, and helped reshape Romantic poetry.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T10:58:18.626Z"
+}

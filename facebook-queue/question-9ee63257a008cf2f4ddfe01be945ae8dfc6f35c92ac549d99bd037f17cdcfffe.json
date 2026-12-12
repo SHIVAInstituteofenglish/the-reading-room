@@ -1,0 +1,17 @@
+{
+  "id": "9ee63257a008cf2f4ddfe01be945ae8dfc6f35c92ac549d99bd037f17cdcfffe",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 34,
+  "question": "Kalidasa’s Meghaduta centres on",
+  "options": [
+    "A debate between kings",
+    "A yaksha sending a message to his distant beloved through a cloud",
+    "Animal fables",
+    "A Mauryan chronicle"
+  ],
+  "answerIndex": 1,
+  "explanation": "In Meghaduta, an exiled yaksha asks a passing cloud to carry a message to his wife; the poem is celebrated for lyric landscape and separation.",
+  "topic": "Classical Indian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T13:28:18.626Z"
+}

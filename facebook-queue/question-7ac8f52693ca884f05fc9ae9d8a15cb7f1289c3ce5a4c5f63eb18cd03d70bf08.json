@@ -1,0 +1,17 @@
+{
+  "id": "7ac8f52693ca884f05fc9ae9d8a15cb7f1289c3ce5a4c5f63eb18cd03d70bf08",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 43,
+  "question": "Which pair of words is synonymous? Word set: indeterminate, vague, definite, precise.",
+  "options": [
+    "vague — definite",
+    "indeterminate — precise",
+    "indeterminate — vague",
+    "definite — precise"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both mean not clearly fixed or defined.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T07:58:18.626Z"
+}

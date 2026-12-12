@@ -1,0 +1,17 @@
+{
+  "id": "3e4f9fade2bc07b42ccf32eb68fe187d32ca76ebaf1deae334794a272824b21f",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 37,
+  "question": "Jayadeva’s Gita Govinda centres on",
+  "options": [
+    "Radha and Krishna’s love, expressed through lyrical song",
+    "Ashoka’s campaigns",
+    "The Buddha’s life",
+    "The Mughal empire"
+  ],
+  "answerIndex": 0,
+  "explanation": "The twelfth-century Gita Govinda is a Sanskrit lyrical work on Radha and Krishna, influential in devotional music, dance and visual culture.",
+  "topic": "Classical Indian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T14:58:18.626Z"
+}

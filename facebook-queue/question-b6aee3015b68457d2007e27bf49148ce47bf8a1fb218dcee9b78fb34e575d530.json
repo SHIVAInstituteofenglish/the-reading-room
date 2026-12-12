@@ -1,0 +1,17 @@
+{
+  "id": "b6aee3015b68457d2007e27bf49148ce47bf8a1fb218dcee9b78fb34e575d530",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 35,
+  "question": "Which Milton work is a companion to Paradise Lost and was published in 1671?",
+  "options": [
+    "Paradise Regained",
+    "The Faerie Queene",
+    "The Hind and the Panther",
+    "Absalom and Achitophel"
+  ],
+  "answerIndex": 0,
+  "explanation": "Paradise Regained, published in 1671, presents Christ's temptation in the wilderness and the victory of spiritual obedience.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T18:58:18.626Z"
+}

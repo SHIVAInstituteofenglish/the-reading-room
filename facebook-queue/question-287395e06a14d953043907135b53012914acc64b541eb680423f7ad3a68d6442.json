@@ -1,0 +1,17 @@
+{
+  "id": "287395e06a14d953043907135b53012914acc64b541eb680423f7ad3a68d6442",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 49,
+  "question": "Aposiopesis occurs when",
+  "options": [
+    "A speaker abruptly breaks off an utterance, leaving it unfinished",
+    "A line repeats its opening word",
+    "A poet exaggerates an emotion",
+    "A sentence is repeated in reverse"
+  ],
+  "answerIndex": 0,
+  "explanation": "Aposiopesis is a sudden rhetorical breaking-off, often suggesting emotion, threat or reluctance.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T14:58:18.626Z"
+}

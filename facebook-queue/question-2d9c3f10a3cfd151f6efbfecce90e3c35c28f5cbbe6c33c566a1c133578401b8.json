@@ -1,0 +1,17 @@
+{
+  "id": "2d9c3f10a3cfd151f6efbfecce90e3c35c28f5cbbe6c33c566a1c133578401b8",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 36,
+  "question": "Which critical idea is most closely associated with Coleridge's distinction between mechanical and organic form?",
+  "options": [
+    "A poem's form grows from its internal life and organising principle",
+    "Every poem must follow a fixed classical template",
+    "Poetic form is independent of subject",
+    "All poems should use heroic couplets"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge's organic conception treats form as developing from within, rather than being imposed externally like a mechanical arrangement.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T17:58:18.626Z"
+}

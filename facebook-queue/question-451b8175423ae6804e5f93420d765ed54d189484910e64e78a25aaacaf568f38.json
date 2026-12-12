@@ -1,0 +1,17 @@
+{
+  "id": "451b8175423ae6804e5f93420d765ed54d189484910e64e78a25aaacaf568f38",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 35,
+  "question": "‘Leda and the Swan’ reworks the myth of:",
+  "options": [
+    "Orpheus in Hades",
+    "Persephone",
+    "Zeus’s assault on Leda in swan form",
+    "The judgement of Paris"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sonnet revisits the myth of Zeus taking swan form to assault Leda.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T23:58:18.626Z"
+}

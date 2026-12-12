@@ -1,0 +1,17 @@
+{
+  "id": "00edadc728ac350ef020523c85a5d9e634c2f5a7599a32be9bb382a2348f81b0",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 20,
+  "question": "Which literary tradition or movement is most closely associated with Christopher Okigbo in this context?",
+  "options": [
+    "Progressive Urdu poetry",
+    "Generation of 1927",
+    "German-language modern poetry",
+    "Modern African poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Labyrinths appeared posthumously in 1971 and draws on Igbo, Christian and classical imagery.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T06:58:18.626Z"
+}

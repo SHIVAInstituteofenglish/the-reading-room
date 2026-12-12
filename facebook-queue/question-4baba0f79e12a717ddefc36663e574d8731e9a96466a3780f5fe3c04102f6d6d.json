@@ -1,0 +1,17 @@
+{
+  "id": "4baba0f79e12a717ddefc36663e574d8731e9a96466a3780f5fe3c04102f6d6d",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 29,
+  "question": "What is the title of Coleridge's major work of literary criticism published in 1817?",
+  "options": [
+    "Biographia Literaria",
+    "The Friend",
+    "Aids to Reflection",
+    "Table Talk"
+  ],
+  "answerIndex": 0,
+  "explanation": "Biographia Literaria; or, Biographical Sketches of My Literary Life and Opinions was published in 1817 and combines autobiography, philosophy and literary criticism.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T14:28:18.626Z"
+}

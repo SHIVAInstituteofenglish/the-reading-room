@@ -1,0 +1,17 @@
+{
+  "id": "56ad26cd2a25dcdaa2672777c60672099d9b815af0a8e93ea0544978bbd87dd7",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 38,
+  "question": "The phrase 'ravishing disunities' points to which formal principle?",
+  "options": [
+    "A single uninterrupted plot",
+    "The absence of rhyme and refrain",
+    "A strict unity of speaker and setting",
+    "The independence of couplets held together by an overarching pattern"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ghazal couplets can be discontinuous or semiautonomous, while formal patterning creates a larger coherence.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T01:58:18.626Z"
+}

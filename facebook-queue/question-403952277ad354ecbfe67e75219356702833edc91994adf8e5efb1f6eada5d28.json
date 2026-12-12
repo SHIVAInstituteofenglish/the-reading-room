@@ -1,0 +1,17 @@
+{
+  "id": "403952277ad354ecbfe67e75219356702833edc91994adf8e5efb1f6eada5d28",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 26,
+  "question": "No poets are careless readers means",
+  "options": [
+    "all careless readers are poets",
+    "no careless readers are poets",
+    "some poets are careless",
+    "all poets are perfect readers"
+  ],
+  "answerIndex": 1,
+  "explanation": "The negative relation is symmetric.",
+  "topic": "Logical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T05:28:18.626Z"
+}

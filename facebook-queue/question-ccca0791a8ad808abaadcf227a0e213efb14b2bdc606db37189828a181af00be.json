@@ -1,0 +1,17 @@
+{
+  "id": "ccca0791a8ad808abaadcf227a0e213efb14b2bdc606db37189828a181af00be",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 11,
+  "question": "UNSEEN POEM 3: Monsoon Ledger\nThe roof records the rain in taps;\nThe lane unlearns its dusty name.\nA child folds boats from old maps,\nAnd sends each country out in flame.\n\n'The roof records the rain in taps' chiefly uses:",
+  "options": [
+    "Litotes",
+    "Apostrophe",
+    "Personification",
+    "Euphemism"
+  ],
+  "answerIndex": 2,
+  "explanation": "The roof is assigned the human-like act of recording. The taps evoke sound, but 'records' makes personification the precise answer. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Monsoon Ledger · Figure",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T20:58:18.626Z"
+}

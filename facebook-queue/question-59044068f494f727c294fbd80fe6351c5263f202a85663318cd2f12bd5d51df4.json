@@ -1,0 +1,17 @@
+{
+  "id": "59044068f494f727c294fbd80fe6351c5263f202a85663318cd2f12bd5d51df4",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 13,
+  "question": "“Nature, red in tooth and claw” occurs in:",
+  "options": [
+    "Ulysses",
+    "In Memoriam A.H.H.",
+    "The Princess",
+    "Maud"
+  ],
+  "answerIndex": 1,
+  "explanation": "The phrase occurs in section 56 of In Memoriam and expresses nature’s violence in the context of Victorian scientific and religious doubt.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T15:28:18.626Z"
+}

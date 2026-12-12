@@ -1,0 +1,17 @@
+{
+  "id": "0a7da48f602b1753c8c9cef0233252e0d35501ccef470497a26d7905ab9a613e",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 41,
+  "question": "Which play did Yeats write with Lady Gregory?",
+  "options": [
+    "Cathleen ni Houlihan",
+    "The Playboy of the Western World",
+    "Purgatory",
+    "Deirdre"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cathleen ni Houlihan was written by Yeats and Lady Gregory and first performed in 1902.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T02:58:18.626Z"
+}

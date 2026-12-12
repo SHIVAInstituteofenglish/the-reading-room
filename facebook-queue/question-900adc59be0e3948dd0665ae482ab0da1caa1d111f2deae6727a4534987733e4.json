@@ -1,0 +1,17 @@
+{
+  "id": "900adc59be0e3948dd0665ae482ab0da1caa1d111f2deae6727a4534987733e4",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 45,
+  "question": "What can Laura’s tasting of the fruit represent?",
+  "options": [
+    "Temptation and desire, among other possible readings",
+    "1892",
+    "1866",
+    "1850"
+  ],
+  "answerIndex": 0,
+  "explanation": "The fruit invites readings of appetite and transgression without exhausting the poem’s meanings.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T10:28:18.626Z"
+}

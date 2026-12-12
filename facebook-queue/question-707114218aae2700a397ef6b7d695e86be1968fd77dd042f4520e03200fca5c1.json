@@ -1,0 +1,17 @@
+{
+  "id": "707114218aae2700a397ef6b7d695e86be1968fd77dd042f4520e03200fca5c1",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 40,
+  "question": "The central historical case in The Ring and the Book concerns:",
+  "options": [
+    "Count Guido Franceschini and Pompilia",
+    "Duke Alfonso and the Duchess",
+    "Fra Lippo and Brother Lawrence",
+    "Andrea del Sarto and Lucrezia"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem reconstructs the case involving Guido Franceschini, his wife Pompilia, and her parents, through multiple accounts.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T18:58:18.626Z"
+}

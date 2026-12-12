@@ -1,0 +1,17 @@
+{
+  "id": "18752284ea197d86d73cc275ab4fd50cb0e1aba4e8ab1f91161bbc1f0144e08a",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 27,
+  "question": "Funeral Blues was originally written for which dramatic work?",
+  "options": [
+    "The Dog Beneath the Skin",
+    "The Ascent of F6",
+    "The Dance of Death",
+    "The Orators"
+  ],
+  "answerIndex": 1,
+  "explanation": "The lyric originated in the play The Ascent of F6, written with Christopher Isherwood.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T20:58:18.626Z"
+}

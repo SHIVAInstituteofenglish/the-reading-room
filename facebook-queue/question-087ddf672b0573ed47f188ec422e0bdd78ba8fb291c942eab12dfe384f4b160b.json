@@ -1,0 +1,17 @@
+{
+  "id": "087ddf672b0573ed47f188ec422e0bdd78ba8fb291c942eab12dfe384f4b160b",
+  "file": "communication-ict-digital-learning.html",
+  "number": 46,
+  "question": "Strong password practice is",
+  "options": [
+    "Reuse one short password",
+    "Unique long passwords for each account",
+    "Share credentials",
+    "Publicly store passwords"
+  ],
+  "answerIndex": 1,
+  "explanation": "Unique long passwords reduce the impact of account compromise.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T18:28:18.626Z"
+}

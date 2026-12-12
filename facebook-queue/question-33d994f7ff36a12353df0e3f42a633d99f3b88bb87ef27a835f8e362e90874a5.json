@@ -1,0 +1,17 @@
+{
+  "id": "33d994f7ff36a12353df0e3f42a633d99f3b88bb87ef27a835f8e362e90874a5",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 49,
+  "question": "Milton died in which year?",
+  "options": [
+    "1660",
+    "1667",
+    "1671",
+    "1674"
+  ],
+  "answerIndex": 3,
+  "explanation": "Milton died on 8 November 1674 and was buried at St Giles-without-Cripplegate, London.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T01:58:18.626Z"
+}

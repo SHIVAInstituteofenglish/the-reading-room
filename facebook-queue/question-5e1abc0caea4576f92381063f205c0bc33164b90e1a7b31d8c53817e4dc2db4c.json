@@ -1,0 +1,17 @@
+{
+  "id": "5e1abc0caea4576f92381063f205c0bc33164b90e1a7b31d8c53817e4dc2db4c",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 47,
+  "question": "Heaney’s poetic engagement with bog bodies was partly prompted by the work of which scholar?",
+  "options": [
+    "James Frazer",
+    "Northrop Frye",
+    "P. V. Glob",
+    "F. R. Leavis"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Danish archaeologist P. V. Glob’s book The Bog People helped shape Heaney’s imaginative engagement with Iron Age bog bodies.",
+  "topic": "Sources and influences",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T01:28:18.626Z"
+}

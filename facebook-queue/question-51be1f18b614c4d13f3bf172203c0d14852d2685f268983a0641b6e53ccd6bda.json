@@ -1,0 +1,17 @@
+{
+  "id": "51be1f18b614c4d13f3bf172203c0d14852d2685f268983a0641b6e53ccd6bda",
+  "file": "research-aptitude.html",
+  "number": 47,
+  "question": "A p-value is",
+  "options": [
+    "Probability null is true",
+    "Probability under null assumptions of data at least as extreme",
+    "Effect size",
+    "Replication probability"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is conditional on the null model, not probability the null is true.",
+  "topic": "Analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T11:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "acefe48f646821443709409485da1c2c87a558cff9d4b70e5e7d8a4deb447e5c",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 15,
+  "question": "Enjambment occurs when",
+  "options": [
+    "a line ends with syntactic closure",
+    "initial consonants recur",
+    "syntax continues beyond the verse-line ending",
+    "a stanza repeats its first line"
+  ],
+  "answerIndex": 2,
+  "explanation": "Enjambment carries syntax across a line ending, delaying closure.",
+  "topic": "E",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T13:28:18.626Z"
+}

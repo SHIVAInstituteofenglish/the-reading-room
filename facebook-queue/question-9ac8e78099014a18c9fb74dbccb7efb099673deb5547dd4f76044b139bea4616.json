@@ -1,0 +1,17 @@
+{
+  "id": "9ac8e78099014a18c9fb74dbccb7efb099673deb5547dd4f76044b139bea4616",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 3,
+  "question": "A translation made by the author of the source text is called",
+  "options": [
+    "Relay translation",
+    "Back-translation",
+    "Self-translation",
+    "Machine translation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Self-translation occurs when authors translate their own works; Tagore’s English Gitanjali is a major example.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T19:28:18.626Z"
+}

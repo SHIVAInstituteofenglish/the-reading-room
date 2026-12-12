@@ -1,0 +1,17 @@
+{
+  "id": "051f61d164eae66684915731f952aad517f53d49b885a29f887ab822b367fc75",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 14,
+  "question": "Dryden said Donne affected",
+  "options": [
+    "The sublime",
+    "The metaphysics",
+    "The pastoral",
+    "The picturesque"
+  ],
+  "answerIndex": 1,
+  "explanation": "Dryden's comment predates Johnson's critical grouping.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T05:28:18.626Z"
+}

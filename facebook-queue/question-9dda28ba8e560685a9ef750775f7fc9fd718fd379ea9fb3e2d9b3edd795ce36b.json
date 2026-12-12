@@ -1,0 +1,17 @@
+{
+  "id": "9dda28ba8e560685a9ef750775f7fc9fd718fd379ea9fb3e2d9b3edd795ce36b",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 46,
+  "question": "The Rubaiyat tradition is associated with quatrains, especially those attributed to",
+  "options": [
+    "Geoffrey Chaucer",
+    "Omar Khayyam",
+    "Walt Whitman",
+    "Federico García Lorca"
+  ],
+  "answerIndex": 1,
+  "explanation": "Rubaiyat is the plural of rubai, a Persian quatrain form; Omar Khayyam’s quatrains became widely known in English through FitzGerald’s adaptation.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T19:28:18.626Z"
+}

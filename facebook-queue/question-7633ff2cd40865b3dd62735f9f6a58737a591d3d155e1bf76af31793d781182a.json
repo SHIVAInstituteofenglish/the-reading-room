@@ -1,0 +1,17 @@
+{
+  "id": "7633ff2cd40865b3dd62735f9f6a58737a591d3d155e1bf76af31793d781182a",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 64,
+  "question": "Plagiarism is",
+  "options": [
+    "Using a citation style",
+    "Presenting others' words or ideas as one's own without acknowledgement",
+    "Reporting null results",
+    "Using public data"
+  ],
+  "answerIndex": 1,
+  "explanation": "Plagiarism fails to acknowledge intellectual sources.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T11:28:18.626Z"
+}

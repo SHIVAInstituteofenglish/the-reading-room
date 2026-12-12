@@ -1,0 +1,17 @@
+{
+  "id": "1dfe6c5732094fbf855fee20d5708192d053a58bb0e6b592d4676eb0b6f2cdc7",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 49,
+  "question": "Shelley drowned in 1822 in the:",
+  "options": [
+    "Gulf of Spezia off the Italian coast",
+    "English Channel near Dover",
+    "Lake Geneva",
+    "Aegean Sea near Athens"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley drowned during a storm while sailing from Livorno toward Lerici in the Gulf of Spezia on 8 July 1822.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T08:58:18.626Z"
+}

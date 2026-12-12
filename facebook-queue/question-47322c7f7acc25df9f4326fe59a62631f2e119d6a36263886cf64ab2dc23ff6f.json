@@ -1,0 +1,17 @@
+{
+  "id": "47322c7f7acc25df9f4326fe59a62631f2e119d6a36263886cf64ab2dc23ff6f",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 33,
+  "question": "THEORY PASSAGE 7: The Empty Chair\nA chair remains beside the bed;\nno one explains the folded sheet.\nI set two cups at break of day,\nand hear the house repeat its feet.\n\nWhich term describes an object that condenses an emotional complex into a concrete image?",
+  "options": [
+    "Langue",
+    "Aporia",
+    "Objective correlative",
+    "Synecdoche"
+  ],
+  "answerIndex": 2,
+  "explanation": "The objective correlative, associated with T. S. Eliot, is a set of objects, situation or events that evokes a particular emotion. The chair and cups materialise grief without naming it directly. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Empty Chair · Critical concept",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T18:58:18.626Z"
+}

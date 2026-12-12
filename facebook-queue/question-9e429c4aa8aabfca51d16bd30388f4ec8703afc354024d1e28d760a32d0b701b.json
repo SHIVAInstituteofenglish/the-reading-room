@@ -1,0 +1,17 @@
+{
+  "id": "9e429c4aa8aabfca51d16bd30388f4ec8703afc354024d1e28d760a32d0b701b",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 45,
+  "question": "Which poet wrote ‘The Second Coming’?",
+  "options": [
+    "W. B. Yeats",
+    "T. S. Eliot",
+    "W. H. Auden",
+    "Dylan Thomas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Yeats’s ‘The Second Coming’ was written in 1919 and published in 1920; it uses the image of a widening gyre.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T17:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a7a840c43baa72311586af36ab63a1dca6efbca793c5a70687be5be75df7e0f1",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 37,
+  "question": "THEORY PASSAGE 8: The Market of Signs\nA red flag means a summer sale;\na red flag means the workers' call.\nThe colour stays; the meanings move\naccording to who owns the wall.\n\nThe line 'according to who owns the wall' connects signification to:",
+  "options": [
+    "Sound symbolism alone",
+    "Private emotion alone",
+    "Control over public representation",
+    "The biological origin of colour"
+  ],
+  "answerIndex": 2,
+  "explanation": "The wall is a medium of public display, and ownership affects which meanings become visible. The poem links signification to material power and access to representation. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Market of Signs · Ideology",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T20:58:18.626Z"
+}

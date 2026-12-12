@@ -1,0 +1,17 @@
+{
+  "id": "323fb678aec6526919d52f1d7c10704b50de599f3f0fb2e61bb327097ffa88c5",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 34,
+  "question": "What is a mock-epic?",
+  "options": [
+    "A poem without elevated language",
+    "A pastoral elegy",
+    "An epic without a hero",
+    "A poem using epic conventions for a limited or trivial subject"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mock-epic borrows epic grandeur to treat a small subject, often satirically.",
+  "topic": "Mock-epic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T04:28:18.626Z"
+}

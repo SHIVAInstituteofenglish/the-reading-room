@@ -1,0 +1,17 @@
+{
+  "id": "6ca00f148efad1ec9af9d798cb0e9464327102fb4c4b8d4e37c5fe9bfb0c4021",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 22,
+  "question": "Which later collection appeared in 2001?",
+  "options": [
+    "A Beginning",
+    "Poems 1955–1965",
+    "Beldam Etcetera",
+    "In Cinnamon Shade: New and Selected Poems"
+  ],
+  "answerIndex": 3,
+  "explanation": "In Cinnamon Shade: New and Selected Poems was published in 2001.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T00:58:18.626Z"
+}

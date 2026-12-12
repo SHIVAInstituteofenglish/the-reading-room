@@ -1,0 +1,17 @@
+{
+  "id": "cdf9f78cefc00e6b05d580cee2cdf4547347e1467a8af6e7f923c026ccf35958",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 13,
+  "question": "Shakespeare’s sonnet sequence was first published in:",
+  "options": [
+    "1599",
+    "1601",
+    "1609",
+    "1623"
+  ],
+  "answerIndex": 2,
+  "explanation": "The quarto edition of Shakespeare’s Sonnets appeared in 1609, though the poems may have circulated earlier.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T11:58:18.626Z"
+}

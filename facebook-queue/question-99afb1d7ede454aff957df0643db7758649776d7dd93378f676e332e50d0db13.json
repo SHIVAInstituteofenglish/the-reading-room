@@ -1,0 +1,17 @@
+{
+  "id": "99afb1d7ede454aff957df0643db7758649776d7dd93378f676e332e50d0db13",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 20,
+  "question": "Which poem includes “A terrible beauty is born”?",
+  "options": [
+    "Yeats’s “The Lake Isle of Innisfree”",
+    "Yeats’s “Easter 1916”",
+    "Heaney’s “Requiem for the Croppies”",
+    "Auden’s “Spain”"
+  ],
+  "answerIndex": 1,
+  "explanation": "The refrain in “Easter 1916” registers the transformation of political sacrifice into a troubling, ambiguous legacy.",
+  "topic": "Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T11:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a673a3e43ca132052e32fb493a187593c45823f543b13b647bd395279101672d",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 47,
+  "question": "A final stanza introduces a voice contradicting the speaker. Effect:",
+  "options": [
+    "Happy ending",
+    "Stable viewpoint",
+    "Reader’s understanding revised by competing perspectives",
+    "Sonnet form"
+  ],
+  "answerIndex": 2,
+  "explanation": "A new voice changes the evidentiary field and unsettles earlier claims.",
+  "topic": "Perspective",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T19:58:18.626Z"
+}

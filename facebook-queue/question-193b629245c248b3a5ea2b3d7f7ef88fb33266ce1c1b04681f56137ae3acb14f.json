@@ -1,0 +1,17 @@
+{
+  "id": "193b629245c248b3a5ea2b3d7f7ef88fb33266ce1c1b04681f56137ae3acb14f",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 1,
+  "question": "Who wrote 'The Harp of India'?",
+  "options": [
+    "H. L. V. Derozio",
+    "Toru Dutt",
+    "Sarojini Naidu",
+    "Michael Madhusudan Dutt"
+  ],
+  "answerIndex": 0,
+  "explanation": "H. L. V. Derozio is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T04:28:18.626Z"
+}

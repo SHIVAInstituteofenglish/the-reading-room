@@ -1,0 +1,17 @@
+{
+  "id": "a7e9e193de6a6e77bbbff7f737b0606f32967632600004e89468bd07278d24b4",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 25,
+  "question": "The Forge presents the blacksmith’s workplace as?",
+  "options": [
+    "A workshop of sound, heat and craft",
+    "A sacred landscape",
+    "A royal court",
+    "A modern factory"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Forge concentrates on the blacksmith’s craft, transforming a small rural workplace into a resonant poetic space.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T14:28:18.626Z"
+}

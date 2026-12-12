@@ -1,0 +1,17 @@
+{
+  "id": "c6b8dcaa04d0ebd4fc8ee57fac576b302d5fc5bad30f91304168930284a14ea3",
+  "file": "chronology-matching-set-3.html",
+  "number": 4,
+  "question": "Arrange these plays by first performance:",
+  "options": [
+    "The Playboy of the Western World → Pygmalion → The Emperor Jones → Murder in the Cathedral",
+    "The Emperor Jones → Playboy → Pygmalion → Murder in the Cathedral",
+    "Pygmalion → The Emperor Jones → Murder in the Cathedral → Playboy",
+    "Playboy → The Emperor Jones → Murder in the Cathedral → Pygmalion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Playboy of the Western World (1907), Pygmalion (1913), The Emperor Jones (1920), Murder in the Cathedral (1935).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T10:58:18.626Z"
+}

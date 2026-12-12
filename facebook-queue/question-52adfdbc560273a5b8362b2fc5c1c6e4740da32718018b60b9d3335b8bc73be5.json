@@ -1,0 +1,17 @@
+{
+  "id": "52adfdbc560273a5b8362b2fc5c1c6e4740da32718018b60b9d3335b8bc73be5",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 29,
+  "question": "UNSEEN POEM 6: River Census\nThe river counts the bridge's feet,\nThen loses numbers at the bend.\nA fisherman repairs his net;\nThe water will not name an end.\n\n'The water will not name an end' leaves meaning:",
+  "options": [
+    "Closed by a moral",
+    "Reduced to geography",
+    "Dependent on a spoken answer",
+    "Open and resistant to closure"
+  ],
+  "answerIndex": 3,
+  "explanation": "The water refuses a named endpoint. The ending preserves continuity rather than supplying a neat resolution. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "River Census · Closure",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T05:58:18.626Z"
+}

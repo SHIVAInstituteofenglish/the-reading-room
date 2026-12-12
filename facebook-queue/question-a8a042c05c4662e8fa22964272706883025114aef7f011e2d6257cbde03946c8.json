@@ -1,0 +1,17 @@
+{
+  "id": "a8a042c05c4662e8fa22964272706883025114aef7f011e2d6257cbde03946c8",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 28,
+  "question": "What does in medias res mean?",
+  "options": [
+    "Divine intervention",
+    "Beginning in the middle of the action",
+    "A rhetorical turn",
+    "A metrical foot"
+  ],
+  "answerIndex": 3,
+  "explanation": "In medias res means that the narrative begins after the action has already started.",
+  "topic": "Epic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T01:28:18.626Z"
+}

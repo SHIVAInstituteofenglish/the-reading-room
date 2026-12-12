@@ -1,0 +1,17 @@
+{
+  "id": "cb290c473d425757bfc85902d11f93ad707f73dd6e2339c626ff535d3136b63c",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 29,
+  "question": "The poetic form ‘kafi’ is especially associated with",
+  "options": [
+    "Punjabi and Sindhi Sufi and devotional traditions",
+    "English sonnet sequences",
+    "Greek choruses",
+    "French epic"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kafi is a lyric form associated with Sufi and devotional traditions in parts of South Asia, particularly Punjab and Sindh.",
+  "topic": "Sufi poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T10:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6e986ef85dd5f29de6c45706cffcf2ecdbed212d95efd023f9db8b9790ee298a",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 4,
+  "question": "An anapaest consists of",
+  "options": [
+    "Two stressed syllables",
+    "A stressed syllable followed by two unstressed syllables",
+    "Two unstressed syllables followed by a stressed syllable",
+    "Three equally stressed syllables"
+  ],
+  "answerIndex": 3,
+  "explanation": "An anapaest has the pattern x x /.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T23:58:18.626Z"
+}

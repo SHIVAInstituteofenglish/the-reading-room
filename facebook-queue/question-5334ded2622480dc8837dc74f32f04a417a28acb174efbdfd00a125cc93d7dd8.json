@@ -1,0 +1,17 @@
+{
+  "id": "5334ded2622480dc8837dc74f32f04a417a28acb174efbdfd00a125cc93d7dd8",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 40,
+  "question": "COMPARATIVE PASSAGE 8: The City and the Village\nThe city writes its speed in glass;\nthe village keeps a slower drum.\nOne sells the field to build a road;\none waits to hear the harvest come.\n\nThe poem's road is best interpreted as:",
+  "options": [
+    "An uncomplicated emblem of progress",
+    "An ambivalent sign of development and displacement",
+    "A purely mythological symbol",
+    "A guarantee of social equality"
+  ],
+  "answerIndex": 1,
+  "explanation": "The road may connect places, but it is built by selling a field. Its meaning is ambivalent because infrastructure can bring mobility while altering livelihoods and landscapes. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The City and the Village · Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T13:28:18.626Z"
+}

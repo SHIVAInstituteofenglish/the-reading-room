@@ -1,0 +1,17 @@
+{
+  "id": "2db87508cb6eaa0c69f713707c99db19a33acb0008411358f2c2a4c02ff1db4f",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 28,
+  "question": "In ‘Hunger’, the fisherman episode exposes:",
+  "options": [
+    "Rural prosperity",
+    "A conflict between kings",
+    "School nostalgia",
+    "The pressure of poverty on dignity and intimate relationships"
+  ],
+  "answerIndex": 3,
+  "explanation": "The encounter links bodily need and economic desperation, making poverty an ethical and emotional crisis.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T11:28:18.626Z"
+}

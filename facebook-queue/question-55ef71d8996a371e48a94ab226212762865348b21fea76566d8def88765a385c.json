@@ -1,0 +1,17 @@
+{
+  "id": "55ef71d8996a371e48a94ab226212762865348b21fea76566d8def88765a385c",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 49,
+  "question": "Confessional poetry is commonly associated with poets such as",
+  "options": [
+    "Sylvia Plath and Robert Lowell",
+    "Homer and Virgil",
+    "Pope and Dryden",
+    "Li Bai and Du Fu"
+  ],
+  "answerIndex": 0,
+  "explanation": "Confessional poetry, associated with Robert Lowell, Sylvia Plath and Anne Sexton, foregrounds intimate personal material while remaining crafted literary art.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T20:58:18.626Z"
+}

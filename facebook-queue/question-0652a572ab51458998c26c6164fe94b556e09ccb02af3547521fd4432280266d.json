@@ -1,0 +1,17 @@
+{
+  "id": "0652a572ab51458998c26c6164fe94b556e09ccb02af3547521fd4432280266d",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 20,
+  "question": "Which description best captures Ali's literary identity?",
+  "options": [
+    "A poet who wrote only in Kashmiri",
+    "A Kashmiri-American poet who identified as an American poet writing in English",
+    "An exclusively Urdu-language poet",
+    "A British Victorian poet"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ali identified himself as an American poet writing in English, while his poetry draws on Kashmiri and other cultural traditions.",
+  "topic": "Identity",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T16:58:18.626Z"
+}

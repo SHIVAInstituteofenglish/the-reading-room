@@ -1,0 +1,17 @@
+{
+  "id": "b98460a30608b0df49044f13fffd9720677bdc0c31c8775c370303b2e9950bdc",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 38,
+  "question": "Which event contributed to Byron’s departure from Britain in 1816?",
+  "options": [
+    "The public scandal surrounding the breakdown of his marriage",
+    "His appointment as Poet Laureate",
+    "The publication of Paradise Lost",
+    "His election to Parliament"
+  ],
+  "answerIndex": 0,
+  "explanation": "The collapse of his marriage and ensuing public scandal contributed to his self-imposed exile from Britain.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T23:28:18.626Z"
+}

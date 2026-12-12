@@ -1,0 +1,17 @@
+{
+  "id": "ec19fb27542704979a736a73f467fcf8f1f110138c2727e4669da17986c7722a",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 38,
+  "question": "The C-text is generally understood as:",
+  "options": [
+    "A further revised recension",
+    "The original Old English text",
+    "A translation by Gower",
+    "A modern abridgement"
+  ],
+  "answerIndex": 0,
+  "explanation": "The C-text is another major version in the poem's complex textual history.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T04:28:18.626Z"
+}

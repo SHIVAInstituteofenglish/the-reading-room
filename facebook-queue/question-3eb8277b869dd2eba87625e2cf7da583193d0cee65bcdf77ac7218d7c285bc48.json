@@ -1,0 +1,17 @@
+{
+  "id": "3eb8277b869dd2eba87625e2cf7da583193d0cee65bcdf77ac7218d7c285bc48",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 28,
+  "question": "'Michael' is best classified as:",
+  "options": [
+    "A pastoral narrative poem about a shepherd and his family",
+    "A sonnet on London",
+    "A mock-epic about a stolen lock",
+    "A verse drama about the French Revolution"
+  ],
+  "answerIndex": 0,
+  "explanation": "Michael is a narrative poem about a shepherd, his son Luke and the destruction of a family bond, set within a rural community.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T01:28:18.626Z"
+}

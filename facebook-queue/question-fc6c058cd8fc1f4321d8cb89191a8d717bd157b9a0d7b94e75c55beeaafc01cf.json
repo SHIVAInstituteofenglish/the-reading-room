@@ -1,0 +1,17 @@
+{
+  "id": "fc6c058cd8fc1f4321d8cb89191a8d717bd157b9a0d7b94e75c55beeaafc01cf",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 36,
+  "question": "A traditional Japanese haiku commonly follows which pattern of sound units?",
+  "options": [
+    "8–8–8",
+    "4–4–4–4",
+    "14 lines of iambic pentameter",
+    "5–7–5"
+  ],
+  "answerIndex": 3,
+  "explanation": "The conventional Japanese haiku pattern is 5–7–5 on; English-language haiku often adapt it.",
+  "topic": "Japanese poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T12:28:18.626Z"
+}

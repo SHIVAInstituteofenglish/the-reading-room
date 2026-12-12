@@ -1,0 +1,17 @@
+{
+  "id": "f6d7e54c2c3395c9298f3c01060f92213b501f43c712fddc99e0ca269c86a3d4",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 25,
+  "question": "[Comparative close reading: The Factory Clock and No Ledger for the Sea]\n\n[The Factory Clock]\nThe factory clock has no hands;\nStill every worker knows the hour.\nThe whistle cuts the morning open,\nAnd wages close the day like gates.\nWhich statement best identifies the central interpretive claim of this poem?\n\n[No Ledger for the Sea]\nThe sea keeps no ledger\nOf the boats that fail to return;\nThe harbour counts its lights at dusk,\nBut cannot count the names.\nWhich statement best identifies the central interpretive claim of this poem?\n\nWhich comparative claim most accurately distinguishes the two poems?",
+  "options": [
+    "The factory poem exposes industrial discipline through wages and routine, while the sea poem reveals the limits of counting and official records after collective loss.",
+    "The courtyard poem locates suppressed memory within domestic space, while the river poem exposes how official maps fail to settle territorial belonging.",
+    "The river poem contests the authority of cartographic borders, while the language poem treats linguistic inheritance as an unstable process of borrowing and adaptation.",
+    "The language poem explores identity through linguistic contact, whereas the cup poem makes intimate memory visible through a damaged domestic object."
+  ],
+  "answerIndex": 0,
+  "explanation": "The strongest comparison is: The factory poem exposes industrial discipline through wages and routine, while the sea poem reveals the limits of counting and official records after collective loss. This reading identifies a genuine point of contact between the poems while preserving their different emphases. The distractors describe other pairings in the assessment and therefore do not accurately account for the two passages named here. Effective comparative criticism does not simply list a shared theme: it explains how each poem's imagery, voice and structure shape that theme differently.",
+  "topic": "Comparative close reading · paired poems",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T04:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "92588e2a9427fad6d6d7770eabce27c8b2ea36998b63e20523f91a1b49896e65",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 18,
+  "question": "Blank verse differs from free verse because",
+  "options": [
+    "Both are unrhymed iambic pentameter",
+    "Blank verse is unrhymed iambic pentameter; free verse lacks a fixed metrical scheme",
+    "Free verse must rhyme",
+    "Blank verse is always tetrameter"
+  ],
+  "answerIndex": 1,
+  "explanation": "Blank verse traditionally uses unrhymed iambic pentameter; free verse has no fixed metrical pattern.",
+  "topic": "Prosody",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T14:28:18.626Z"
+}

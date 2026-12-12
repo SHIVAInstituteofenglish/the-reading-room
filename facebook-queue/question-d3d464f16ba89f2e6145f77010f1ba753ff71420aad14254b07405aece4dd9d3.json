@@ -1,0 +1,17 @@
+{
+  "id": "d3d464f16ba89f2e6145f77010f1ba753ff71420aad14254b07405aece4dd9d3",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 25,
+  "question": "Which pair of words is synonymous? Word set: impasse, deadlock, juncture, itinerary.",
+  "options": [
+    "impasse — deadlock",
+    "impasse — juncture",
+    "deadlock — juncture",
+    "juncture — itinerary"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean a stalemate with no apparent way forward.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T22:58:18.626Z"
+}

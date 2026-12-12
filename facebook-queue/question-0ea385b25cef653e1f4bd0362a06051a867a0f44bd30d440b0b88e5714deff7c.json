@@ -1,0 +1,17 @@
+{
+  "id": "0ea385b25cef653e1f4bd0362a06051a867a0f44bd30d440b0b88e5714deff7c",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 50,
+  "question": "What does Ali's poetry demonstrate about form and political witness?",
+  "options": [
+    "Form is decorative and unrelated to meaning",
+    "Political poetry must abandon inherited forms",
+    "Only free verse can express historical violence",
+    "Formal patterning can carry memory, rupture and political testimony"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ali's work shows that formal patterning and political witness can reinforce one another; the ghazal's repetitions and disunities can intensify memory and rupture.",
+  "topic": "Critical reading",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T07:58:18.626Z"
+}

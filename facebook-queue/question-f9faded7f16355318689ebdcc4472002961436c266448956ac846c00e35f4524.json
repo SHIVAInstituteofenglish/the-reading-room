@@ -1,0 +1,17 @@
+{
+  "id": "f9faded7f16355318689ebdcc4472002961436c266448956ac846c00e35f4524",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 12,
+  "question": "The famous opening line of In Memoriam is:",
+  "options": [
+    "“The woods decay, the woods decay and fall”",
+    "“Strong Son of God, immortal Love”",
+    "“’Tis better to have loved and lost”",
+    "“Ring out, wild bells, to the wild sky”"
+  ],
+  "answerIndex": 1,
+  "explanation": "The prologue begins “Strong Son of God, immortal Love”, addressing Christ while exploring limits of knowledge and faith.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T14:58:18.626Z"
+}

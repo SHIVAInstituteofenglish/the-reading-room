@@ -1,0 +1,17 @@
+{
+  "id": "f795c1a4e336ab18bf864537bd8b513c6f08ca588bf0d280c21cd1e23f94cd93",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 31,
+  "question": "Songs of Innocence (1789) and Songs of Experience (1794) were created by:",
+  "options": [
+    "William Blake",
+    "William Wordsworth",
+    "Robert Burns",
+    "Samuel Taylor Coleridge"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake’s illuminated poetry contrasts states of innocence and experience through text and image.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T20:58:18.626Z"
+}

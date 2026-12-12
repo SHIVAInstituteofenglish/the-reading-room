@@ -1,0 +1,17 @@
+{
+  "id": "ae820ce99cdd86b0e807af3b6632368dd98310f0edecc543f06220f899080eb2",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 15,
+  "question": "Which poet is associated with Idea, a sonnet sequence?",
+  "options": [
+    "Michael Drayton",
+    "Henry Howard",
+    "Thomas Wyatt",
+    "George Herbert"
+  ],
+  "answerIndex": 0,
+  "explanation": "Michael Drayton’s Idea includes the celebrated sonnet ‘Since there’s no help, come let us kiss and part’.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T12:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2fb39e761796e963feaa6233de06142e7c2854766531de9c1dd983409f5c2ef9",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 19,
+  "question": "Which character dominates the opening books of Paradise Lost through his rhetoric and rebellious energy?",
+  "options": [
+    "Adam",
+    "Raphael",
+    "Satan",
+    "Michael"
+  ],
+  "answerIndex": 2,
+  "explanation": "Satan's speeches and leadership dominate the opening movement, though the poem's moral design does not simply endorse him.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T10:58:18.626Z"
+}

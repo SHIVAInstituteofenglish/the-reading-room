@@ -1,0 +1,17 @@
+{
+  "id": "679a164a8a3895af1fe05b0fa12580c2e2632f4a018de30f7569e9c7db5d7309",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 28,
+  "question": "If P or Q is true and P is false, then",
+  "options": [
+    "Q is true",
+    "Q is false",
+    "both false",
+    "nothing follows"
+  ],
+  "answerIndex": 0,
+  "explanation": "For inclusive disjunction, Q must be true.",
+  "topic": "Logical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T06:28:18.626Z"
+}

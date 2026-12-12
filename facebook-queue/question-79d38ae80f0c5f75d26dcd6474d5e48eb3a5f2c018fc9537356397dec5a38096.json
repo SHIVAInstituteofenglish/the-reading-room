@@ -1,0 +1,17 @@
+{
+  "id": "79d38ae80f0c5f75d26dcd6474d5e48eb3a5f2c018fc9537356397dec5a38096",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 17,
+  "question": "Petrarchan sonnet typically has",
+  "options": [
+    "Octave often abbaabba and a variable sestet, with a volta",
+    "Three quatrains and a couplet",
+    "Nineteen lines and refrains",
+    "Eight unrhymed lines only"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Petrarchan sonnet divides into octave and sestet; the volta often marks a shift between them.",
+  "topic": "Forms",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T13:58:18.626Z"
+}

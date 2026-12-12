@@ -1,0 +1,17 @@
+{
+  "id": "cc794dfb745ca1c8b4d6887c66c05486d09285a0c95bc5024817ae8b7457233f",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 23,
+  "question": "The central setting of Manfred is the:",
+  "options": [
+    "Alps",
+    "Sahara",
+    "Scottish Highlands",
+    "Amazon basin"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Alpine landscape is integral to the poem’s sublime atmosphere and the protagonist’s isolation.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T15:58:18.626Z"
+}

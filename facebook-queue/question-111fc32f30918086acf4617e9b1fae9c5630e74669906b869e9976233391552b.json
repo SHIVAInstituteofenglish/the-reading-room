@@ -1,0 +1,17 @@
+{
+  "id": "111fc32f30918086acf4617e9b1fae9c5630e74669906b869e9976233391552b",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 38,
+  "question": "Auden’s long sequence Horae Canonicae is organised around",
+  "options": [
+    "The seasons",
+    "The seven deadly sins",
+    "The canonical hours",
+    "The stages of a journey"
+  ],
+  "answerIndex": 2,
+  "explanation": "Horae Canonicae takes its structure from the canonical hours of prayer.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T02:28:18.626Z"
+}

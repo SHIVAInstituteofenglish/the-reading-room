@@ -1,0 +1,17 @@
+{
+  "id": "1125d39cae7893e297e5368fb16fbf660142c38283a449fcba984ce0458a9711",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 1,
+  "question": "In English prosody, a foot is primarily",
+  "options": [
+    "A group of syllables organised around a stress pattern",
+    "A line ending in a rhyme",
+    "A complete stanza",
+    "A pause within a line"
+  ],
+  "answerIndex": 0,
+  "explanation": "A foot is a recurring unit of stressed and unstressed syllables.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T22:28:18.626Z"
+}

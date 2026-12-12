@@ -1,0 +1,17 @@
+{
+  "id": "05e37b9a320fb1ce7dda6742c0722bc375f96f45c977dc06a2db09f0821bd0a6",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 48,
+  "question": "Pope's use of mock-epic in The Rape of the Lock chiefly depends on:",
+  "options": [
+    "Treating a small social incident with the elevated conventions of epic",
+    "Replacing all classical references with slang",
+    "Using a tragic ending to condemn romance",
+    "Narrating a war in documentary prose"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem's comic disproportion between the cutting of a lock and epic-scale action generates its mock-heroic effect.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T07:58:18.626Z"
+}

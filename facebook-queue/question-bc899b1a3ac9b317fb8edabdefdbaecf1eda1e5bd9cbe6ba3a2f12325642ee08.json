@@ -1,0 +1,17 @@
+{
+  "id": "bc899b1a3ac9b317fb8edabdefdbaecf1eda1e5bd9cbe6ba3a2f12325642ee08",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 18,
+  "question": "In Aristotle’s Poetics, hamartia is best understood as",
+  "options": [
+    "Deliberate wickedness in every case",
+    "An error or mistake in judgement",
+    "A chorus song",
+    "Emotional purification"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hamartia is commonly an error contributing to reversal; it need not mean an inherited moral flaw.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T03:28:18.626Z"
+}

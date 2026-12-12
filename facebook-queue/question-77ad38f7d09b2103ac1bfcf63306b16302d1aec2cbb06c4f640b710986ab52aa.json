@@ -1,0 +1,17 @@
+{
+  "id": "77ad38f7d09b2103ac1bfcf63306b16302d1aec2cbb06c4f640b710986ab52aa",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 7,
+  "question": "A poem's 'you' shifts among intimate, public and abstract registers. The pronoun may be:",
+  "options": [
+    "a stable single addressee.",
+    "proof of an epic speaker.",
+    "deliberately mobile across possible addressees.",
+    "grammatically incorrect."
+  ],
+  "answerIndex": 2,
+  "explanation": "Changing registers can make the addressee a lover, reader, community, self or abstraction; textual cues guide the reading.",
+  "topic": "Address",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T16:28:18.626Z"
+}

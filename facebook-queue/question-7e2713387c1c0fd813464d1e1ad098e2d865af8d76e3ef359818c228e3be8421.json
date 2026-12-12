@@ -1,0 +1,17 @@
+{
+  "id": "7e2713387c1c0fd813464d1e1ad098e2d865af8d76e3ef359818c228e3be8421",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 3,
+  "question": "The pronoun “we” becomes “I” in the closing stanza. What interpretive issue arises?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 2,
+  "explanation": "The shift may expose tension between collective identity and individual responsibility.",
+  "topic": "Pronouns",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T22:58:18.626Z"
+}

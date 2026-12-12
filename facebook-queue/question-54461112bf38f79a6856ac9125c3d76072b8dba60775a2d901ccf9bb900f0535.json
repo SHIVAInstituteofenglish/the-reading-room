@@ -1,0 +1,17 @@
+{
+  "id": "54461112bf38f79a6856ac9125c3d76072b8dba60775a2d901ccf9bb900f0535",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 7,
+  "question": "A recurring object that develops associated meanings across a poem may function as",
+  "options": [
+    "A caesura",
+    "A rhyme scheme",
+    "A symbol or leitmotif",
+    "A metrical foot"
+  ],
+  "answerIndex": 2,
+  "explanation": "A recurring object can become a symbol or leitmotif as its appearances accumulate significance across the work.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T16:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0aee06618150d1805d2745422cddc1d853f377cea7c5ccbcc9ea5c41e3afcfc7",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 23,
+  "question": "Ode: Intimations of Immortality from Recollections of Early Childhood was published in its complete form in:",
+  "options": [
+    "1798",
+    "1802",
+    "1807",
+    "1815"
+  ],
+  "answerIndex": 2,
+  "explanation": "The ode appeared in Poems, in Two Volumes (1807). It meditates on childhood vision, loss, memory and the survival of spiritual intimations.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T22:58:18.626Z"
+}

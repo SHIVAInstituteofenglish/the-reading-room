@@ -1,0 +1,17 @@
+{
+  "id": "036db6a798a37d2619f2573043dbfddac8698e7a948f08ea6f5b77312f8356b2",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 49,
+  "question": "How does Arcadia extend the pastoral tradition?",
+  "options": [
+    "It combines pastoral materials with prose romance and political intrigue",
+    "It consists only of shepherd songs",
+    "It avoids power and succession",
+    "It is entirely a blank-verse drama"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arcadia develops pastoral conventions into a complex romance involving disguise, political crises and ethical dilemmas.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T03:28:18.626Z"
+}

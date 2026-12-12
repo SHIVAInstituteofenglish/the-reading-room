@@ -1,0 +1,17 @@
+{
+  "id": "708982c6ee5b3d015f7c119d79c5fd96796c6bd83f1482673b93e89cd7bc9f88",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 50,
+  "question": "A quotation is attributed to a poet solely because it appears on a quotation website. The best scholarly response is:",
+  "options": [
+    "Accept it if widely reposted",
+    "Use the earliest social-media post",
+    "Assume anonymous wording belongs to a famous poet",
+    "Verify it against an authoritative edition or reliable scholarly source"
+  ],
+  "answerIndex": 3,
+  "explanation": "Attribution requires verification against primary texts or reputable scholarly editions; repetition online does not establish authorship.",
+  "topic": "Research method",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T02:58:18.626Z"
+}

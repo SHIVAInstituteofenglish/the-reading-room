@@ -1,0 +1,17 @@
+{
+  "id": "c01c233741d38752ecbc28ec0afb72695c9281a3e44c79bd1ff78bbebf3a04e9",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 45,
+  "question": "Which statement about Byron’s political and literary identity is most accurate?",
+  "options": [
+    "He combined satirical criticism of power with practical support for Greek independence",
+    "He consistently defended every European monarchy",
+    "He rejected political themes in poetry",
+    "He served as Britain’s Poet Laureate"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron’s poetry and public actions reveal a sustained interest in liberty and resistance to tyranny.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T02:58:18.626Z"
+}

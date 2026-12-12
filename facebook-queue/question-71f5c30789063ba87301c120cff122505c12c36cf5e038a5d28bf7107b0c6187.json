@@ -1,0 +1,17 @@
+{
+  "id": "71f5c30789063ba87301c120cff122505c12c36cf5e038a5d28bf7107b0c6187",
+  "file": "linguistics-language/master-examination.html",
+  "number": 9,
+  "question": "[Foundations] Which is an inflectional suffix in English?",
+  "options": [
+    "-ness",
+    "-ment",
+    "-ed",
+    "-ize"
+  ],
+  "answerIndex": 2,
+  "explanation": "The past-tense suffix -ed marks grammatical inflection rather than creating a new lexical item.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-07T05:28:18.626Z"
+}

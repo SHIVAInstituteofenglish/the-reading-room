@@ -1,0 +1,17 @@
+{
+  "id": "6f47aa61be9364513fc24459782daa3142ded6d27ca8a61e3d11c7ff9fe35682",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 14,
+  "question": "What does the Mariner's blessing of the water-snakes mark in the poem?",
+  "options": [
+    "A renewed act of spontaneous love toward living creatures",
+    "His decision to abandon the ship",
+    "The return of the albatross",
+    "The beginning of the wedding feast"
+  ],
+  "answerIndex": 0,
+  "explanation": "When the Mariner blesses the water-snakes without conscious calculation, the albatross falls from his neck and the possibility of spiritual restoration begins.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T06:58:18.626Z"
+}

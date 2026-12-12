@@ -1,0 +1,17 @@
+{
+  "id": "b2bc1c0097785d38f43f931408faeeba031f0c3c2977290f681c8ef730790f41",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 39,
+  "question": "What does a lyric poem foreground?",
+  "options": [
+    "Emotion, thought or reflection",
+    "Stage directions",
+    "Comic courtship",
+    "Heroic narrative"
+  ],
+  "answerIndex": 2,
+  "explanation": "A lyric foregrounds a speaker's feeling, perception or reflection rather than extended narrative.",
+  "topic": "Lyric",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T06:58:18.626Z"
+}

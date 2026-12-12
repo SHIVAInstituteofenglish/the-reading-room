@@ -1,0 +1,17 @@
+{
+  "id": "be1f5d023ff45ecb3e57314a88c316e565678ca071849ac48afaf5e68d97ab11",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 50,
+  "question": "Which critical idea best describes Sidney's claim that literature can shape conduct through imaginative example?",
+  "options": [
+    "Moral didacticism",
+    "Objective correlative",
+    "Defamiliarisation",
+    "Stream of consciousness"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney argues that poetry's vivid examples can teach virtue and move readers beyond abstract instruction.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T03:58:18.626Z"
+}

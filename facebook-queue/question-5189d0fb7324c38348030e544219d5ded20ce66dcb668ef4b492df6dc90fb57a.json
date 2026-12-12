@@ -1,0 +1,17 @@
+{
+  "id": "5189d0fb7324c38348030e544219d5ded20ce66dcb668ef4b492df6dc90fb57a",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 19,
+  "question": "“Things fall apart; the centre cannot hold” is from:",
+  "options": [
+    "Yeats’s “Sailing to Byzantium”",
+    "W. B. Yeats’s “The Second Coming”",
+    "Eliot’s “Gerontion”",
+    "Auden’s “The Shield of Achilles”"
+  ],
+  "answerIndex": 1,
+  "explanation": "Yeats’s “The Second Coming” imagines historical crisis through gyres, disintegration and the arrival of a terrifying new age.",
+  "topic": "Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T11:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5bbd77ca53dcc939822828de256f7f2b02a59e2f42e4842a1e8f1cc8a9ce34f6",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 40,
+  "question": "To whom did Spenser dedicate The Shepheardes Calender?",
+  "options": [
+    "Sidney, praised as a noble and virtuous gentleman",
+    "Edmund Campion",
+    "Walter Raleigh",
+    "Robert Dudley"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser's 1579 work was dedicated to Sidney, alluded to through the pastoral dedication.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T22:58:18.626Z"
+}

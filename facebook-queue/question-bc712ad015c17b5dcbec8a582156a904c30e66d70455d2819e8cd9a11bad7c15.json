@@ -1,0 +1,17 @@
+{
+  "id": "bc712ad015c17b5dcbec8a582156a904c30e66d70455d2819e8cd9a11bad7c15",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 45,
+  "question": "Larkin’s poetry is recognised for?",
+  "options": [
+    "Formal control, conversational diction and unsentimental observation",
+    "Surrealist automatic writing",
+    "Epic scale and mythic allegory",
+    "Strict classical pastoral"
+  ],
+  "answerIndex": 0,
+  "explanation": "His poems combine traditional metre and rhyme with plain speech, irony and close observation.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T07:58:18.626Z"
+}

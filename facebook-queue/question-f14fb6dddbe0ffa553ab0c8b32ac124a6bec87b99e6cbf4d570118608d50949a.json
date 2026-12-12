@@ -1,0 +1,17 @@
+{
+  "id": "f14fb6dddbe0ffa553ab0c8b32ac124a6bec87b99e6cbf4d570118608d50949a",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 6,
+  "question": "Tennyson’s close friend whose death inspired In Memoriam A.H.H. was:",
+  "options": [
+    "Robert Browning",
+    "Arthur Henry Hallam",
+    "Edward FitzGerald",
+    "Alfred Domett"
+  ],
+  "answerIndex": 1,
+  "explanation": "Arthur Henry Hallam, Tennyson’s close friend and the fiancé of his sister Emily, died suddenly in 1833.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T11:58:18.626Z"
+}

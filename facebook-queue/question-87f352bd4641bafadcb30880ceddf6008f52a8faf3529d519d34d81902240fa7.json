@@ -1,0 +1,17 @@
+{
+  "id": "87f352bd4641bafadcb30880ceddf6008f52a8faf3529d519d34d81902240fa7",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 37,
+  "question": "Elegy to the Memory of an Unfortunate Lady is best described as:",
+  "options": [
+    "A mock-epic battle",
+    "A tragic and elegiac poem",
+    "A verse satire on critics",
+    "A pastoral comedy"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem mourns an unnamed woman and explores suffering, reputation, love and the ethics of remembrance.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T02:28:18.626Z"
+}

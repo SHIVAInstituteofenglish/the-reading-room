@@ -1,0 +1,17 @@
+{
+  "id": "c3de8655b3e1db74ad2609145cb81b31f6894765320338c893e430c02c22c0f4",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 23,
+  "question": "The allusion to Adam and Eve in The Garden helps the poem consider",
+  "options": [
+    "the origins of parliamentary law",
+    "innocence, desire and the relation between nature and human consciousness",
+    "the history of the English sonnet",
+    "the fall of the Roman republic"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Edenic allusion complicates the poem's meditation on solitude, innocence, desire and the human relation to nature.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T21:28:18.626Z"
+}

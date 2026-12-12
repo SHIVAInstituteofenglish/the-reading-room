@@ -1,0 +1,17 @@
+{
+  "id": "6a2407b7da90ecae35fc3bba3da4b7ce7327e7128e1c5a78873416b9171aa131",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 3,
+  "question": "She died in:",
+  "options": [
+    "Thiruvananthapuram",
+    "Mumbai",
+    "Pune",
+    "Kolkata"
+  ],
+  "answerIndex": 2,
+  "explanation": "Kamala Das died in Pune on 31 May 2009.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T03:58:18.626Z"
+}

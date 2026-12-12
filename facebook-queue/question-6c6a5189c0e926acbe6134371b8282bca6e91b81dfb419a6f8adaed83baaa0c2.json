@@ -1,0 +1,17 @@
+{
+  "id": "6c6a5189c0e926acbe6134371b8282bca6e91b81dfb419a6f8adaed83baaa0c2",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 50,
+  "question": "Which description best captures the tonal method of Don Juan?",
+  "options": [
+    "A shifting mixture of comedy, irony, pathos, digression and social criticism",
+    "Uninterrupted solemnity and moral certainty",
+    "A single speaker’s devotional meditation",
+    "A purely pastoral celebration of rural life"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem’s tonal mobility is central to its critique of social conventions and literary forms.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T05:28:18.626Z"
+}

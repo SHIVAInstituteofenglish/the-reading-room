@@ -1,0 +1,17 @@
+{
+  "id": "046474488226ebf18deba9a8b86e83675a5527f42dea7c27125208edc2ffee2c",
+  "file": "teaching-aptitude.html",
+  "number": 25,
+  "question": "Which is an example of active learning?",
+  "options": [
+    "Students compare interpretations and justify evidence",
+    "Students copy a slide silently for an hour",
+    "Teacher reads all answers aloud",
+    "Students receive marks without feedback"
+  ],
+  "answerIndex": 0,
+  "explanation": "Active learning requires learners to process, discuss, apply or create.",
+  "topic": "Methods",
+  "kind": "question",
+  "scheduledAt": "2027-03-25T01:58:18.626Z"
+}

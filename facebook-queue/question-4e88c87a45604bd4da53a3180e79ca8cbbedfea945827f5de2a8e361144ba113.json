@@ -1,0 +1,17 @@
+{
+  "id": "4e88c87a45604bd4da53a3180e79ca8cbbedfea945827f5de2a8e361144ba113",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 42,
+  "question": "The common metre of many English hymns alternates",
+  "options": [
+    "Two lines of pentameter",
+    "Iambic tetrameter and iambic trimeter",
+    "Dactylic hexameter and pentameter",
+    "Three lines of dimeter"
+  ],
+  "answerIndex": 1,
+  "explanation": "Common metre typically alternates 8.6.8.6 syllables, often iambic tetrameter and trimeter.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T18:58:18.626Z"
+}

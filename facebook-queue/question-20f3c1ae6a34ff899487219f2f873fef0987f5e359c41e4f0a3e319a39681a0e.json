@@ -1,0 +1,17 @@
+{
+  "id": "20f3c1ae6a34ff899487219f2f873fef0987f5e359c41e4f0a3e319a39681a0e",
+  "file": "people-development-environment.html",
+  "number": 31,
+  "question": "An endemic species is",
+  "options": [
+    "Native to and restricted to a particular area",
+    "Found naturally on every continent",
+    "Introduced everywhere",
+    "Extinct in the wild only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Endemic species have naturally restricted geographic distributions.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T19:28:18.626Z"
+}

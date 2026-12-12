@@ -1,0 +1,17 @@
+{
+  "id": "9c6f191f6082f4f86f25922c19a75ec78a2dd0a31ca963d96cc89784f49fbe4f",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 27,
+  "question": "Shabda and artha refer respectively to",
+  "options": [
+    "Plot and character",
+    "Actor and spectator",
+    "Word or verbal form and meaning",
+    "Emotion and action"
+  ],
+  "answerIndex": 2,
+  "explanation": "Shabda denotes the verbal sign, while artha denotes meaning or referent.",
+  "topic": "Indian aesthetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T07:58:18.626Z"
+}

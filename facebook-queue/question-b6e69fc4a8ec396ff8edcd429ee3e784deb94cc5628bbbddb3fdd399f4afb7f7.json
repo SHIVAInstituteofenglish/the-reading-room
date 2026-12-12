@@ -1,0 +1,17 @@
+{
+  "id": "b6e69fc4a8ec396ff8edcd429ee3e784deb94cc5628bbbddb3fdd399f4afb7f7",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 8,
+  "question": "Which collection followed Death of a Naturalist in 1969?",
+  "options": [
+    "Wintering Out",
+    "North",
+    "Field Work",
+    "Door into the Dark"
+  ],
+  "answerIndex": 3,
+  "explanation": "Door into the Dark appeared in 1969, extending Heaney’s attention to rural work, craft and place.",
+  "topic": "Collections",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T05:58:18.626Z"
+}

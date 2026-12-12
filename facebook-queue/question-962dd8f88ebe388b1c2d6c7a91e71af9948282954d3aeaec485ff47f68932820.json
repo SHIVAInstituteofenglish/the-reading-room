@@ -1,0 +1,17 @@
+{
+  "id": "962dd8f88ebe388b1c2d6c7a91e71af9948282954d3aeaec485ff47f68932820",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 19,
+  "question": "The Interior Landscape translates:",
+  "options": [
+    "Kannada vachanas",
+    "Modern Telugu short stories",
+    "Classical Tamil love poetry",
+    "Malayalam devotional songs"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Interior Landscape: Love Poems from a Classical Tamil Anthology appeared in 1967.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T14:28:18.626Z"
+}

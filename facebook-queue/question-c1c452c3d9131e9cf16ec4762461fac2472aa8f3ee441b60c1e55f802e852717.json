@@ -1,0 +1,17 @@
+{
+  "id": "c1c452c3d9131e9cf16ec4762461fac2472aa8f3ee441b60c1e55f802e852717",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 37,
+  "question": "Which Ramanujan collection appeared in 1976?",
+  "options": [
+    "The Striders",
+    "Second Sight",
+    "Relations",
+    "The Black Hen"
+  ],
+  "answerIndex": 2,
+  "explanation": "Relations is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T22:28:18.626Z"
+}

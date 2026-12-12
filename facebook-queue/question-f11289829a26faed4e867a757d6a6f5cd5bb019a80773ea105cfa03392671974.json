@@ -1,0 +1,17 @@
+{
+  "id": "f11289829a26faed4e867a757d6a6f5cd5bb019a80773ea105cfa03392671974",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 4,
+  "question": "Assertion (A): Longinus associates the sublime with transport. Reason (R): The sublime elevates and overwhelms an audience beyond ordinary persuasion.",
+  "options": [
+    "Both A and R are true, and R correctly explains A.",
+    "Both A and R are true, but R does not explain A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are accurate. The sublime elevates and overwhelms an audience beyond ordinary persuasion. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T18:28:18.626Z"
+}

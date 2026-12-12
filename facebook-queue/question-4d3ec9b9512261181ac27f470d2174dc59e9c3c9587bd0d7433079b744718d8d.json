@@ -1,0 +1,17 @@
+{
+  "id": "4d3ec9b9512261181ac27f470d2174dc59e9c3c9587bd0d7433079b744718d8d",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 14,
+  "question": "The term hexameter indicates",
+  "options": [
+    "Four feet",
+    "Six feet",
+    "Eight feet",
+    "Ten syllables"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hexameter is a line of six metrical feet.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T04:58:18.626Z"
+}

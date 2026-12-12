@@ -1,0 +1,17 @@
+{
+  "id": "f8d4271ccd003580890880a6e66fcda40956b81665d9c477459960d8d098f08f",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 14,
+  "question": "Which collection was Sarojini Naidu's first, published in 1905?",
+  "options": [
+    "The Bird of Time",
+    "The Golden Threshold",
+    "The Broken Wing",
+    "The Sceptred Flute"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Golden Threshold is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T10:58:18.626Z"
+}

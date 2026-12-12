@@ -1,0 +1,17 @@
+{
+  "id": "6c2f75fbe026d91f0770a560dfd41603bb68efd6c66b9233ee84fb00ea5b691f",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 39,
+  "question": "The Rose was published in:",
+  "options": [
+    "1889",
+    "1899",
+    "1893",
+    "1903"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Rose appeared in 1893 and gathers poems shaped by Irish myth and symbolism.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T01:58:18.626Z"
+}

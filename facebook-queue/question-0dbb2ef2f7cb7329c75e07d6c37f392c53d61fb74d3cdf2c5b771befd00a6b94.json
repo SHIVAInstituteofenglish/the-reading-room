@@ -1,0 +1,17 @@
+{
+  "id": "0dbb2ef2f7cb7329c75e07d6c37f392c53d61fb74d3cdf2c5b771befd00a6b94",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 18,
+  "question": "A doha is conventionally",
+  "options": [
+    "A fourteen-line Italian poem",
+    "A North Indian couplet with a moraic metrical pattern",
+    "A Japanese seventeen-syllable verse",
+    "An English pentameter couplet"
+  ],
+  "answerIndex": 1,
+  "explanation": "The doha is a couplet form governed by a traditional moraic pattern, widely used in devotional and gnomic poetry.",
+  "topic": "Poetic forms",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T02:58:18.626Z"
+}

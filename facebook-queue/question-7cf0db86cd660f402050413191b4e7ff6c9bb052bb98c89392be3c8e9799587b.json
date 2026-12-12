@@ -1,0 +1,17 @@
+{
+  "id": "7cf0db86cd660f402050413191b4e7ff6c9bb052bb98c89392be3c8e9799587b",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 27,
+  "question": "The Essay on Criticism (1711) is by:",
+  "options": [
+    "John Dryden",
+    "Alexander Pope",
+    "Joseph Addison",
+    "Samuel Johnson"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope’s didactic poem articulates neoclassical critical principles in heroic couplets.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T18:58:18.626Z"
+}

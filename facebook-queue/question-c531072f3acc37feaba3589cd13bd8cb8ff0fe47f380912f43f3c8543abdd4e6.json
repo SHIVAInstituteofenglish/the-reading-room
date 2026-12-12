@@ -1,0 +1,17 @@
+{
+  "id": "c531072f3acc37feaba3589cd13bd8cb8ff0fe47f380912f43f3c8543abdd4e6",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 25,
+  "question": "Plato’s critique of poetry in the Republic is linked to",
+  "options": [
+    "Mimesis and its ethical-political effects",
+    "Dhvani",
+    "Objective correlative",
+    "Negative capability"
+  ],
+  "answerIndex": 0,
+  "explanation": "Plato questions mimetic poetry’s epistemic status and its influence on emotion and civic order.",
+  "topic": "Plato",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T06:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f99efc0a926e3f8be06968ab8feef8078faea2f677e85c04c4f051d8eea2dcce",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 45,
+  "question": "Which pair of words is synonymous? Word set: inexorable, relentless, yielding, placable.",
+  "options": [
+    "inexorable — relentless",
+    "inexorable — yielding",
+    "relentless — yielding",
+    "yielding — placable"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean impossible to stop or persuade.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T08:58:18.626Z"
+}

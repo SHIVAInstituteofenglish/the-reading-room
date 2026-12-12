@@ -1,0 +1,17 @@
+{
+  "id": "b6e21c3bed61fa3747d93553acf20780824d146bff7a520dca21b6329ac76ba5",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 2,
+  "question": "Which statement accurately identifies Keats’s dates?",
+  "options": [
+    "1792–1822",
+    "1795–1821",
+    "1798–1834",
+    "1788–1824"
+  ],
+  "answerIndex": 1,
+  "explanation": "Keats lived from 31 October 1795 to 23 February 1821 and died in Rome at twenty-five.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T01:28:18.626Z"
+}

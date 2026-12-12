@@ -1,0 +1,17 @@
+{
+  "id": "861498f46670a61ad46a6adf29375d77a6b8e157650a1215f273a8fee12140d3",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 16,
+  "question": "Which interpretive principle best applies? A speaker praises a tyrant while imagery exposes cruelty. Distinguish",
+  "options": [
+    "The poet's biography from publication date",
+    "The title from the metre",
+    "The narrator from the editor",
+    "The speaker's stated values from the poem's larger organisation of meaning"
+  ],
+  "answerIndex": 3,
+  "explanation": "Irony may arise from a gap between a speaker's claims and evidence supplied by the poem.",
+  "topic": "Irony and speaker",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T22:28:18.626Z"
+}

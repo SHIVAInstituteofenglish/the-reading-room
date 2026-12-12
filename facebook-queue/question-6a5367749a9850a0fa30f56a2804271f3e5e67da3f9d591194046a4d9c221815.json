@@ -1,0 +1,17 @@
+{
+  "id": "6a5367749a9850a0fa30f56a2804271f3e5e67da3f9d591194046a4d9c221815",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 23,
+  "question": "A pause occurs precisely when the speaker refuses to name an event. What may it signify?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 2,
+  "explanation": "A caesura can make silence and withheld speech part of the poem’s meaning.",
+  "topic": "Caesura",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T08:58:18.626Z"
+}

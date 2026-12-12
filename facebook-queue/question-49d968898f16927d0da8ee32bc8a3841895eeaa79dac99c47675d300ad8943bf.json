@@ -1,0 +1,17 @@
+{
+  "id": "49d968898f16927d0da8ee32bc8a3841895eeaa79dac99c47675d300ad8943bf",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 19,
+  "question": "In a ghazal, radif refers to",
+  "options": [
+    "The poet’s pen name",
+    "The opening line",
+    "The repeated refrain following the rhyme",
+    "The metre of a marsiya"
+  ],
+  "answerIndex": 2,
+  "explanation": "Radif is the repeated word or phrase following qafia, beginning in both lines of the matla.",
+  "topic": "Poetic forms",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T03:28:18.626Z"
+}

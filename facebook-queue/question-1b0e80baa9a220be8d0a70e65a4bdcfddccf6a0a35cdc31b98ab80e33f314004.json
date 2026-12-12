@@ -1,0 +1,17 @@
+{
+  "id": "1b0e80baa9a220be8d0a70e65a4bdcfddccf6a0a35cdc31b98ab80e33f314004",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 6,
+  "question": "Brief scenes and recurring dialogue report a village disappearance. These support:",
+  "options": [
+    "Abstract meditation",
+    "Narrative sequence and mediated voices",
+    "Static description",
+    "Syllogistic argument"
+  ],
+  "answerIndex": 1,
+  "explanation": "Events, scenes and dialogue create temporal narrative movement. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Narrative poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T23:28:18.626Z"
+}

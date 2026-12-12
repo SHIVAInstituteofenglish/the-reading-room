@@ -1,0 +1,17 @@
+{
+  "id": "1ccd55000ff68a955510f09f47503bedc499a2983c717efd8298a74b6fb2fd76",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 33,
+  "question": "Quantitative metre is organised primarily by",
+  "options": [
+    "Syllable duration or quantity",
+    "Word meaning",
+    "Rhyme position",
+    "Number of clauses"
+  ],
+  "answerIndex": 0,
+  "explanation": "Classical quantitative metres distinguish long and short syllables rather than stress alone.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T14:28:18.626Z"
+}

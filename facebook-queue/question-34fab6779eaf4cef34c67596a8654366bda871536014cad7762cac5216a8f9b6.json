@@ -1,0 +1,17 @@
+{
+  "id": "34fab6779eaf4cef34c67596a8654366bda871536014cad7762cac5216a8f9b6",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 5,
+  "question": "Which collection marked Heaney’s major debut in 1966?",
+  "options": [
+    "Death of a Naturalist",
+    "North",
+    "Door into the Dark",
+    "Field Work"
+  ],
+  "answerIndex": 0,
+  "explanation": "Death of a Naturalist, published in 1966, was Heaney’s first major collection and won the Gregory Award.",
+  "topic": "Collections",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T04:28:18.626Z"
+}

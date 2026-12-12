@@ -1,0 +1,17 @@
+{
+  "id": "b81d5abb391559f61611844f8f48b84c727c18238fa68978167cb9cd9df62f0c",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 47,
+  "question": "A run-on line is another term commonly used for",
+  "options": [
+    "A catalectic line",
+    "A spondaic line",
+    "An enjambed line",
+    "A rhyming couplet"
+  ],
+  "answerIndex": 2,
+  "explanation": "A run-on line carries its syntax or sense over the line ending; it is enjambed.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T21:28:18.626Z"
+}

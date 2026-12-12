@@ -1,0 +1,17 @@
+{
+  "id": "deb271fccf129a3604dc98d838ccbb3e23007193e4363ee6306d9198f63c5d5b",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 36,
+  "question": "Aru Dutt died in which year?",
+  "options": [
+    "1877",
+    "1865",
+    "1870",
+    "1874"
+  ],
+  "answerIndex": 3,
+  "explanation": "Aru died on 23 July 1874; her death deeply affected Toru and informs the poem’s elegiac atmosphere.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T22:58:18.626Z"
+}

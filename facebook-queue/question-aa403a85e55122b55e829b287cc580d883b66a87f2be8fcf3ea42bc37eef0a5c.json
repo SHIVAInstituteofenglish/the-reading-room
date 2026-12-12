@@ -1,0 +1,17 @@
+{
+  "id": "aa403a85e55122b55e829b287cc580d883b66a87f2be8fcf3ea42bc37eef0a5c",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 8,
+  "question": "Sidney’s ‘golden world’ suggests that the poet",
+  "options": [
+    "Must copy historical events exactly",
+    "Should avoid moral instruction",
+    "Is inferior to the historian in every respect",
+    "Creates an imaginative world that can surpass ordinary nature"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sidney claims poetry combines examples and precepts, moving readers through delight toward virtue.",
+  "topic": "Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T05:28:18.626Z"
+}

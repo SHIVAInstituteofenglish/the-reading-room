@@ -1,0 +1,17 @@
+{
+  "id": "a6dd3891e5adf88fca5e3f3910aeeea69305a49252e79060165882468123dc62",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 4,
+  "question": "UNSEEN POEM 1: The Closed Platform\nAt dawn the platform holds its breath;\nA paper cup rolls past the rail.\nThe clock keeps all its little deaths,\nWhile one green signal lifts its veil.\n\nThe green signal lifting its veil suggests:",
+  "options": [
+    "A literal theatre curtain",
+    "Complete erasure of the mood",
+    "A warning of physical danger",
+    "Tentative possibility of movement or disclosure"
+  ],
+  "answerIndex": 3,
+  "explanation": "The signal hints at departure or revelation. The poem leaves the outcome open rather than narrating an arrival. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Closed Platform · Ending",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T17:28:18.626Z"
+}

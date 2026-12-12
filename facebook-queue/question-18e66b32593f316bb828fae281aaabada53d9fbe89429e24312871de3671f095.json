@@ -1,0 +1,17 @@
+{
+  "id": "18e66b32593f316bb828fae281aaabada53d9fbe89429e24312871de3671f095",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 7,
+  "question": "The “beauteous forms” matter because they",
+  "options": [
+    "are merely decorative",
+    "belong only to Dorothy",
+    "nourish the mind during absence",
+    "are false memories"
+  ],
+  "answerIndex": 2,
+  "explanation": "The remembered landscape becomes a sustaining inward presence.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T13:58:18.626Z"
+}

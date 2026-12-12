@@ -1,0 +1,17 @@
+{
+  "id": "eea6928616b02f0939f92fe710d1a0cac81418e55ce8fbce7fdbefeb41279138",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 48,
+  "question": "What does Wordsworth's use of remembered childhood experience in The Prelude primarily enable him to examine?",
+  "options": [
+    "The development of his imaginative and poetic consciousness",
+    "The chronology of English monarchs",
+    "The technical history of printing",
+    "The conventions of Restoration comedy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Prelude turns remembered experiences of childhood and youth into an account of how the poet's mind and imagination were formed.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T11:28:18.626Z"
+}

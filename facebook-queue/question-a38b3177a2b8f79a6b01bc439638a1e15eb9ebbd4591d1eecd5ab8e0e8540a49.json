@@ -1,0 +1,17 @@
+{
+  "id": "a38b3177a2b8f79a6b01bc439638a1e15eb9ebbd4591d1eecd5ab8e0e8540a49",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 24,
+  "question": "He became head of English at Mithibai College in:",
+  "options": [
+    "1952",
+    "1955",
+    "1972",
+    "1961"
+  ],
+  "answerIndex": 3,
+  "explanation": "He joined Mithibai College as lecturer and head of English in 1961.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0ec4ada035030ce56c68b9e19f33375d3f3e5ffdaed3c17b307060ab9ec9465e",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 38,
+  "question": "Which concerns recur in Rossetti’s poetry?",
+  "options": [
+    "1881",
+    "Desire, renunciation, mortality, faith and female experience",
+    "1892",
+    "1866"
+  ],
+  "answerIndex": 1,
+  "explanation": "These concerns recur across secular and devotional writing.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T06:58:18.626Z"
+}

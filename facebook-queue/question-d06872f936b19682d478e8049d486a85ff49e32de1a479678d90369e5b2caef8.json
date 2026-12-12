@@ -1,0 +1,17 @@
+{
+  "id": "d06872f936b19682d478e8049d486a85ff49e32de1a479678d90369e5b2caef8",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 1,
+  "question": "THEORY PASSAGE 1: The Portrait Room\nShe hangs her name behind the frame;\nthe family calls the room its own.\nHer painted eyes look past the wall,\nwhere every door has learned her tone.\n\nA feminist reading would most directly ask how the poem represents:",
+  "options": [
+    "The gendered ownership of domestic space and the woman's constrained self-representation",
+    "The technical history of portrait painting",
+    "The speaker's mastery of heroic couplets",
+    "The family's economic success"
+  ],
+  "answerIndex": 0,
+  "explanation": "The room is called the family's own while the woman's name is hidden behind the frame. A feminist reading asks how domestic authority, visibility and gendered space organise the woman's position. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Portrait Room · Feminist criticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T02:58:18.626Z"
+}

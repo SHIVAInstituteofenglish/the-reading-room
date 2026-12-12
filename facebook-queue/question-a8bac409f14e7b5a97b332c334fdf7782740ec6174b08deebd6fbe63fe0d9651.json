@@ -1,0 +1,17 @@
+{
+  "id": "a8bac409f14e7b5a97b332c334fdf7782740ec6174b08deebd6fbe63fe0d9651",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 38,
+  "question": "Samson Agonistes was published in the same year as",
+  "options": [
+    "Paradise Regained",
+    "Areopagitica",
+    "Lycidas",
+    "The Tenure of Kings and Magistrates"
+  ],
+  "answerIndex": 0,
+  "explanation": "Samson Agonistes and Paradise Regained were published together in 1671.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T20:28:18.626Z"
+}

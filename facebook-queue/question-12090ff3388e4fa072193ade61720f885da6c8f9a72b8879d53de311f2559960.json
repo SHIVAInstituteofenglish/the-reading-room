@@ -1,0 +1,17 @@
+{
+  "id": "12090ff3388e4fa072193ade61720f885da6c8f9a72b8879d53de311f2559960",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 38,
+  "question": "The Lake Isle of Innisfree is arranged in:",
+  "options": [
+    "Fourteen couplets",
+    "Three quatrains",
+    "Seven sestets",
+    "One stanza"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem consists of three quatrains with a musical, incantatory cadence.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T01:28:18.626Z"
+}

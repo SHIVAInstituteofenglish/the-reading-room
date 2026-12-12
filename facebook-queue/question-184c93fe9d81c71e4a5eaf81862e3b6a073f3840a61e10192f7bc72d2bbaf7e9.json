@@ -1,0 +1,17 @@
+{
+  "id": "184c93fe9d81c71e4a5eaf81862e3b6a073f3840a61e10192f7bc72d2bbaf7e9",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 43,
+  "question": "Which statement about Ali's language and influences is most accurate?",
+  "options": [
+    "He translates only from French",
+    "He rejects music and oral culture",
+    "His English converses with Urdu, Persianate and Kashmiri traditions",
+    "He writes without reference to other traditions"
+  ],
+  "answerIndex": 2,
+  "explanation": "His English-language poetry is enriched by Urdu and Persianate poetics, music, myth, history and Kashmiri memory.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T04:28:18.626Z"
+}

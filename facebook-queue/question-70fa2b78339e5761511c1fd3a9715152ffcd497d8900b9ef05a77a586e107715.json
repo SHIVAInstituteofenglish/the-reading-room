@@ -1,0 +1,17 @@
+{
+  "id": "70fa2b78339e5761511c1fd3a9715152ffcd497d8900b9ef05a77a586e107715",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 36,
+  "question": "For the Time Being is a long poem concerned with",
+  "options": [
+    "The Christmas story and the Incarnation",
+    "The Trojan War",
+    "The English Civil War",
+    "The life of Yeats"
+  ],
+  "answerIndex": 0,
+  "explanation": "For the Time Being: A Christmas Oratorio explores the Nativity and its theological implications.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T01:28:18.626Z"
+}

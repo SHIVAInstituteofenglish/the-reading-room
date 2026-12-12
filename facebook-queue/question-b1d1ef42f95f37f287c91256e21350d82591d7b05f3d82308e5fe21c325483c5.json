@@ -1,0 +1,17 @@
+{
+  "id": "b1d1ef42f95f37f287c91256e21350d82591d7b05f3d82308e5fe21c325483c5",
+  "file": "chronology-400-world-literature.html",
+  "number": 12,
+  "question": "In which year was Faust, Part One first published (or conventionally dated)?",
+  "options": [
+    "1808",
+    "1818",
+    "1798",
+    "1833"
+  ],
+  "answerIndex": 0,
+  "explanation": "Faust, Part One is conventionally dated to 1808. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T18:28:18.626Z"
+}

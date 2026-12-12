@@ -1,0 +1,17 @@
+{
+  "id": "69bc7c46fea32a46d6ae69d0f4a77f993ff6df5573e5ea71402c9c187b13ef8d",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 47,
+  "question": "Which statement about Blake's reception is most accurate?",
+  "options": [
+    "He was widely celebrated as a bestselling poet throughout his life",
+    "He was little recognised by the wider public in his lifetime and gained broader recognition later",
+    "He was appointed Poet Laureate in 1810",
+    "He abandoned engraving after 1790"
+  ],
+  "answerIndex": 1,
+  "explanation": "Although he had devoted supporters and patrons, Blake remained relatively marginal to mainstream literary culture during his lifetime.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T07:58:18.626Z"
+}

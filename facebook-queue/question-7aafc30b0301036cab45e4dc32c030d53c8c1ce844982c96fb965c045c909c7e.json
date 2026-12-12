@@ -1,0 +1,17 @@
+{
+  "id": "7aafc30b0301036cab45e4dc32c030d53c8c1ce844982c96fb965c045c909c7e",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 24,
+  "question": "The Unknown Citizen is presented as",
+  "options": [
+    "A pastoral speaker’s confession",
+    "A medieval ballad",
+    "A private love lyric",
+    "A bureaucratic public monument or report"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem satirises modern statistical conformity through the voice of an impersonal state or institution.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T19:28:18.626Z"
+}

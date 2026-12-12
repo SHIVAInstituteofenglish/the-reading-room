@@ -1,0 +1,17 @@
+{
+  "id": "9f3c59745e47a3e272a9ccda9edb0439c4530dd3996cb926289449b7a31fcc45",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 40,
+  "question": "Which statement about Wordsworth's relationship with the French Revolution is most accurate?",
+  "options": [
+    "He supported the Revolution's early ideals but later became disillusioned by its violence and political course",
+    "He never travelled to France",
+    "He wrote Lyrical Ballads as a direct response to the English Civil War",
+    "He was a royalist throughout the 1790s"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth visited France in the early 1790s and initially welcomed revolutionary ideals, but the Reign of Terror and subsequent events contributed to disillusionment.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T07:28:18.626Z"
+}

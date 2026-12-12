@@ -1,0 +1,17 @@
+{
+  "id": "a3967137b40d7cdbb72244f38213a61afb4c7504b107bb85feb2d4153b8967f8",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 16,
+  "question": "Principal source for Troilus and Criseyde?",
+  "options": [
+    "Boccaccio’s Il Filostrato",
+    "Dante’s Vita Nuova",
+    "Petrarch’s Africa",
+    "Virgil’s Eclogues"
+  ],
+  "answerIndex": 0,
+  "explanation": "Boccaccio’s Il Filostrato is its principal source.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T23:28:18.626Z"
+}

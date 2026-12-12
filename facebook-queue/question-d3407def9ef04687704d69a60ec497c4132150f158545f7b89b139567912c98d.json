@@ -1,0 +1,17 @@
+{
+  "id": "d3407def9ef04687704d69a60ec497c4132150f158545f7b89b139567912c98d",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 20,
+  "question": "The Romantic sublime is concerned with",
+  "options": [
+    "the exact imitation of classical decorum",
+    "the avoidance of emotional intensity",
+    "the superiority of urban industry",
+    "awe and imaginative confrontation with overwhelming power"
+  ],
+  "answerIndex": 3,
+  "explanation": "The sublime involves experiences of vastness, terror or power that exceed ordinary measure.",
+  "topic": "Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T13:58:18.626Z"
+}

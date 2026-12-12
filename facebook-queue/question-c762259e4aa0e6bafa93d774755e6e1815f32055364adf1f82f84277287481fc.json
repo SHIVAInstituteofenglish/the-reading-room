@@ -1,0 +1,17 @@
+{
+  "id": "c762259e4aa0e6bafa93d774755e6e1815f32055364adf1f82f84277287481fc",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 16,
+  "question": "In Ode to the West Wind, the wind is addressed as:",
+  "options": [
+    "Destroyer and preserver",
+    "A cruel tyrant only",
+    "A passive landscape feature",
+    "A personification of death without renewal"
+  ],
+  "answerIndex": 0,
+  "explanation": "The wind scatters dead leaves yet carries seeds toward spring, joining destruction with regeneration.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T16:28:18.626Z"
+}

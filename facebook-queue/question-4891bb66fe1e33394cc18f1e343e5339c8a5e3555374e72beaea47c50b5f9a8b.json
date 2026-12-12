@@ -1,0 +1,17 @@
+{
+  "id": "4891bb66fe1e33394cc18f1e343e5339c8a5e3555374e72beaea47c50b5f9a8b",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 11,
+  "question": "The Temple is best described as",
+  "options": [
+    "A sequence of devotional poems",
+    "A Civil War epic",
+    "A pastoral romance",
+    "Political satires"
+  ],
+  "answerIndex": 0,
+  "explanation": "It gathers devotional lyrics exploring faith, doubt, worship and spiritual discipline.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T21:58:18.626Z"
+}

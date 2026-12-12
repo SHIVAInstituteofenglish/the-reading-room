@@ -1,0 +1,17 @@
+{
+  "id": "0cb60c418ee8fb83f29fe6a5a876916a6a0d3fec139648f5ecf784ec40771f78",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 17,
+  "question": "In which month and year was Derozio dismissed from Hindu College?",
+  "options": [
+    "April 1831",
+    "December 1831",
+    "May 1826",
+    "January 1828"
+  ],
+  "answerIndex": 0,
+  "explanation": "Derozio was dismissed in April 1831 after controversy over his teaching and influence on students.",
+  "topic": "Teaching career",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T02:58:18.626Z"
+}

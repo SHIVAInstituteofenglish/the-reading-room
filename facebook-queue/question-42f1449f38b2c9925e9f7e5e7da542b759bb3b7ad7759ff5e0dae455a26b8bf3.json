@@ -1,0 +1,17 @@
+{
+  "id": "42f1449f38b2c9925e9f7e5e7da542b759bb3b7ad7759ff5e0dae455a26b8bf3",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 30,
+  "question": "The Nymph Complaining for the Death of Her Fawn is best described as",
+  "options": [
+    "a mock-heroic battle poem",
+    "a political panegyric",
+    "a pastoral lament that develops emotional and symbolic complexity",
+    "a sonnet sequence"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem uses the nymph's grief for a dead fawn to explore innocence, loss and vulnerability.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T00:58:18.626Z"
+}

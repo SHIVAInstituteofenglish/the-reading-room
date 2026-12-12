@@ -1,0 +1,17 @@
+{
+  "id": "d27f8c5c78f1afb0f64db1e0b2d405d0e0b434e4b4890642ad717a10903e5c36",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 31,
+  "question": "At the end of ‘Enterprise’, the group experiences:",
+  "options": [
+    "Triumphant fulfilment",
+    "Conquest",
+    "Disillusionment and diminished purpose",
+    "Coronation"
+  ],
+  "answerIndex": 2,
+  "explanation": "The final stanza exposes the collapse of the expedition’s grand expectations.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T22:58:18.626Z"
+}

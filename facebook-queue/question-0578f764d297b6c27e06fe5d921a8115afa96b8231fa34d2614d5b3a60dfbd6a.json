@@ -1,0 +1,17 @@
+{
+  "id": "0578f764d297b6c27e06fe5d921a8115afa96b8231fa34d2614d5b3a60dfbd6a",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 38,
+  "question": "‘The Patriot’ is notable for:",
+  "options": [
+    "Heroic couplets",
+    "Indian English speech and comic irony",
+    "Blank verse tragedy",
+    "Medieval allegory"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its speaker’s conspicuous Indian English idiom becomes a vehicle for satire.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T02:28:18.626Z"
+}

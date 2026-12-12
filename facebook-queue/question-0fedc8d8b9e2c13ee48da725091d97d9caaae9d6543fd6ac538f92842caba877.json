@@ -1,0 +1,17 @@
+{
+  "id": "0fedc8d8b9e2c13ee48da725091d97d9caaae9d6543fd6ac538f92842caba877",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 26,
+  "question": "PASSAGE 6: The Exile's Ghazal\nEach couplet shuts a separate door;\neach refrain returns me home.\nThe city changes every name;\nthe radif keeps the wound in time.\n\nThe returning radif in the ghazal symbolises:",
+  "options": [
+    "A refrain binding separate couplets through recurrence",
+    "A continuous narrative plot",
+    "A dramatic chorus",
+    "A fixed stanza of the English sonnet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Radif is a repeated word or phrase at the ends of relevant lines in a ghazal. Its recurrence binds couplets and becomes an image of memory. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Exile's Ghazal · Ghazal form",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T05:58:18.626Z"
+}

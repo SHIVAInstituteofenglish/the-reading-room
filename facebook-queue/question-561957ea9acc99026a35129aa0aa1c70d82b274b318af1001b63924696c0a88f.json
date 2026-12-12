@@ -1,0 +1,17 @@
+{
+  "id": "561957ea9acc99026a35129aa0aa1c70d82b274b318af1001b63924696c0a88f",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 44,
+  "question": "His poetic method is best described as:",
+  "options": [
+    "Romantic escapism",
+    "Nationalist celebration",
+    "Mythological allegory only",
+    "Self-scrutiny, irony, urban observation and craft"
+  ],
+  "answerIndex": 3,
+  "explanation": "His poetry combines introspection, irony, craft-consciousness and sceptical urban observation.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T05:28:18.626Z"
+}

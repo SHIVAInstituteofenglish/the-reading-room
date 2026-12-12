@@ -1,0 +1,17 @@
+{
+  "id": "2aa505bebab88c3a729806179136d7d46fa830ff65f165f5d2bf6bacad182e70",
+  "file": "communication-ict-digital-learning.html",
+  "number": 47,
+  "question": "Two-factor authentication requires",
+  "options": [
+    "A second verification factor",
+    "Public data",
+    "No encryption",
+    "One shared password"
+  ],
+  "answerIndex": 0,
+  "explanation": "2FA requires two distinct verification factors.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T18:58:18.626Z"
+}

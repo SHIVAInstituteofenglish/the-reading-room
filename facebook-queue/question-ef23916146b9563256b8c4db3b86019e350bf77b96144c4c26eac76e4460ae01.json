@@ -1,0 +1,17 @@
+{
+  "id": "ef23916146b9563256b8c4db3b86019e350bf77b96144c4c26eac76e4460ae01",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 6,
+  "question": "Which university did Moraes attend?",
+  "options": [
+    "University of Cambridge",
+    "University of London",
+    "University of Bombay",
+    "University of Oxford"
+  ],
+  "answerIndex": 3,
+  "explanation": "Moraes entered Oxford at eighteen and encountered influential writers there.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T16:58:18.626Z"
+}

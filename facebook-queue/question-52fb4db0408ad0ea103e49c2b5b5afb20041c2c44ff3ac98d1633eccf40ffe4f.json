@@ -1,0 +1,17 @@
+{
+  "id": "52fb4db0408ad0ea103e49c2b5b5afb20041c2c44ff3ac98d1633eccf40ffe4f",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 47,
+  "question": "Where did she die?",
+  "options": [
+    "Delhi",
+    "Hyderabad",
+    "Lucknow",
+    "Calcutta"
+  ],
+  "answerIndex": 2,
+  "explanation": "She died in Lucknow while serving as governor of the United Provinces.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T00:28:18.626Z"
+}

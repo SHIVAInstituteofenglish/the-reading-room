@@ -1,0 +1,17 @@
+{
+  "id": "fd3eb700e2e3d3f201c151c3fcf946d24995f116ca9c8ca56a75f9ecc4f066f1",
+  "file": "chronology-400-american-literature.html",
+  "number": 35,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: The Great Gatsby; The Sound and the Fury; The Grapes of Wrath; The Bluest Eye",
+  "options": [
+    "The Great Gatsby (1925) → The Sound and the Fury (1929) → The Grapes of Wrath (1939) → The Bluest Eye (1970)",
+    "The Bluest Eye (1970) → The Grapes of Wrath (1939) → The Sound and the Fury (1929) → The Great Gatsby (1925)",
+    "The Sound and the Fury (1929) → The Great Gatsby (1925) → The Grapes of Wrath (1939) → The Bluest Eye (1970)",
+    "The Great Gatsby (1925) → The Grapes of Wrath (1939) → The Sound and the Fury (1929) → The Bluest Eye (1970)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is The Great Gatsby (1925) → The Sound and the Fury (1929) → The Grapes of Wrath (1939) → The Bluest Eye (1970). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-21T19:28:18.626Z"
+}

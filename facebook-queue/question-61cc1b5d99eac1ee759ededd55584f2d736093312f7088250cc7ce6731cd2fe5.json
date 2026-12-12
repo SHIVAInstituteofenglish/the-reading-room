@@ -1,0 +1,17 @@
+{
+  "id": "61cc1b5d99eac1ee759ededd55584f2d736093312f7088250cc7ce6731cd2fe5",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 38,
+  "question": "Coleridge's periodical The Friend was first published in:",
+  "options": [
+    "1809",
+    "1798",
+    "1817",
+    "1825"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Friend appeared as a periodical from 1809 to 1810 and contained philosophical, political and literary essays.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T18:58:18.626Z"
+}

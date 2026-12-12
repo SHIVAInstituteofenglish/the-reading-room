@@ -1,0 +1,17 @@
+{
+  "id": "b52da943b9878b301ab0c90c06b7113397917e46ef1aad5707c4001f888d90ea",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 7,
+  "question": "Pyrrhic foot conventionally denotes",
+  "options": [
+    "Two stressed syllables",
+    "A long syllable followed by a short one",
+    "Two unstressed syllables",
+    "A stressed syllable between two unstressed syllables"
+  ],
+  "answerIndex": 2,
+  "explanation": "A pyrrhic foot has two unstressed syllables; it is often discussed in relation to neighbouring stresses.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T01:28:18.626Z"
+}

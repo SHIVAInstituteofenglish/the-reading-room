@@ -1,0 +1,15 @@
+{
+  "id": "74ddece620349061943c6fddc904af75771c85b170f852ccf38ce78b141ee713",
+  "file": "tests/indian-world-literature.html",
+  "number": 47,
+  "question": "Author of The Kite Runner?",
+  "options": [
+    "Jhumpa Lahiri",
+    "Khaled Hosseini"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-29T15:58:18.626Z"
+}

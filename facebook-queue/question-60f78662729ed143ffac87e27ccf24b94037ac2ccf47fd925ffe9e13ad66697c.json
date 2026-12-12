@@ -1,0 +1,17 @@
+{
+  "id": "60f78662729ed143ffac87e27ccf24b94037ac2ccf47fd925ffe9e13ad66697c",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 38,
+  "question": "Postcolonial poetry often interrogates",
+  "options": [
+    "the permanence of imperial hierarchies",
+    "colonial language, identity, history and cultural power",
+    "the irrelevance of migration",
+    "the impossibility of hybrid expression"
+  ],
+  "answerIndex": 1,
+  "explanation": "Postcolonial poets examine the afterlives of empire, language politics, identity and historical memory.",
+  "topic": "Contemporary",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T22:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ddace20c4f1b5dc35ff66f759b1ac0d366def7c8cafd789d3ea52c826ad65482",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 36,
+  "question": "Death in Dickinson’s carriage poem appears as",
+  "options": [
+    "a defeated warrior",
+    "a healing physician",
+    "a legal judge",
+    "a courteous carriage companion"
+  ],
+  "answerIndex": 3,
+  "explanation": "Personification makes the journey calm yet uncanny.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T04:28:18.626Z"
+}

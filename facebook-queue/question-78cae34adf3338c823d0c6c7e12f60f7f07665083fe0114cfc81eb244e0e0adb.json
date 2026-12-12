@@ -1,0 +1,17 @@
+{
+  "id": "78cae34adf3338c823d0c6c7e12f60f7f07665083fe0114cfc81eb244e0e0adb",
+  "file": "chronology-400-world-literature.html",
+  "number": 17,
+  "question": "In which year was War and Peace first published (or conventionally dated)?",
+  "options": [
+    "1869",
+    "1879",
+    "1859",
+    "1894"
+  ],
+  "answerIndex": 0,
+  "explanation": "War and Peace is conventionally dated to 1869. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T20:58:18.626Z"
+}

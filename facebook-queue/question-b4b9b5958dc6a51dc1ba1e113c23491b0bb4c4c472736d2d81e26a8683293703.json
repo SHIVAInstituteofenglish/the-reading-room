@@ -1,0 +1,17 @@
+{
+  "id": "b4b9b5958dc6a51dc1ba1e113c23491b0bb4c4c472736d2d81e26a8683293703",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 17,
+  "question": "Which title is associated with Moraes's 1966 verse pamphlet/collection?",
+  "options": [
+    "Beldam Etcetera",
+    "Serendip",
+    "Absences",
+    "A Beginning"
+  ],
+  "answerIndex": 0,
+  "explanation": "Beldam Etcetera appeared in 1966; some bibliographies use variant title forms.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T22:28:18.626Z"
+}

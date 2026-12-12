@@ -1,0 +1,17 @@
+{
+  "id": "ad7cccfe9a2abe9355bb9c838e33816a0d5122c2c1b71d3f8a52f84bc81d380f",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 4,
+  "question": "Tagore’s English Gitanjali is best described as",
+  "options": [
+    "A complete literal translation by W. B. Yeats",
+    "A collection first composed in English",
+    "A translation of the Mahabharata",
+    "A self-translated and reshaped selection from Bengali poems"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tagore selected and reshaped Bengali poems for the English volume; it is not a complete literal translation of the Bengali Gitanjali.",
+  "topic": "Self-translation",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T19:58:18.626Z"
+}

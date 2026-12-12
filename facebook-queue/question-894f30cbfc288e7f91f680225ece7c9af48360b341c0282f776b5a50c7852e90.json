@@ -1,0 +1,17 @@
+{
+  "id": "894f30cbfc288e7f91f680225ece7c9af48360b341c0282f776b5a50c7852e90",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 36,
+  "question": "‘A Prayer for My Daughter’ followed:",
+  "options": [
+    "Maud Gonne’s death",
+    "The Abbey opening",
+    "The Tower’s publication",
+    "The birth of Anne Yeats"
+  ],
+  "answerIndex": 3,
+  "explanation": "Yeats wrote the poem in 1919 after the birth of his daughter Anne.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T00:28:18.626Z"
+}

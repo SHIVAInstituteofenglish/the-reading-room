@@ -1,0 +1,17 @@
+{
+  "id": "48840b07600f886f531998cc8942dfd05f3934cdd6955c9f5074b1047c0f9e0f",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 5,
+  "question": "Which rasa is associated with the durable emotion shoka?",
+  "options": [
+    "Karuna",
+    "Hasya",
+    "Adbhuta",
+    "Vira"
+  ],
+  "answerIndex": 0,
+  "explanation": "Karuna-rasa arises from the aesthetic transformation of sorrow, not simply ordinary grief.",
+  "topic": "Rasa",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T20:58:18.626Z"
+}

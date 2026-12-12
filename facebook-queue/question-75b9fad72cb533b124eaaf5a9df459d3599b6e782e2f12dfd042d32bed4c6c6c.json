@@ -1,0 +1,17 @@
+{
+  "id": "75b9fad72cb533b124eaaf5a9df459d3599b6e782e2f12dfd042d32bed4c6c6c",
+  "file": "linguistics-language/master-examination.html",
+  "number": 1,
+  "question": "[Foundations] The smallest unit of language that carries meaning is the:",
+  "options": [
+    "Phoneme",
+    "Morpheme",
+    "Allophone",
+    "Syllable"
+  ],
+  "answerIndex": 1,
+  "explanation": "A morpheme is the smallest unit that carries lexical or grammatical meaning.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-07T01:28:18.626Z"
+}

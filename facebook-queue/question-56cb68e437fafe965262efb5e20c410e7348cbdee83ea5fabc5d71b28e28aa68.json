@@ -1,0 +1,17 @@
+{
+  "id": "56cb68e437fafe965262efb5e20c410e7348cbdee83ea5fabc5d71b28e28aa68",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 46,
+  "question": "Which collection is associated with the 2006 publication of his collected verse?",
+  "options": [
+    "Collected Stories 1950–1970",
+    "The Complete Plays",
+    "Selected Essays 1980–2005",
+    "Collected Poems 1970–2005"
+  ],
+  "answerIndex": 3,
+  "explanation": "Penguin India published Collected Poems 1970–2005 in 2006.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T02:28:18.626Z"
+}

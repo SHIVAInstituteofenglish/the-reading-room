@@ -1,0 +1,17 @@
+{
+  "id": "90ff42c15f5da53184248ff25c325f03c33babb7f0261cf092b32f75a572b81d",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 1,
+  "question": "A metaphor differs from a simile chiefly because it",
+  "options": [
+    "Makes an implicit identification or transfer without an explicit comparison marker",
+    "Always compares unlike objects using 'like'",
+    "Uses deliberate exaggeration",
+    "Addresses an absent person"
+  ],
+  "answerIndex": 0,
+  "explanation": "A metaphor identifies one thing with another; a simile explicitly signals comparison, commonly with like or as.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T14:58:18.626Z"
+}

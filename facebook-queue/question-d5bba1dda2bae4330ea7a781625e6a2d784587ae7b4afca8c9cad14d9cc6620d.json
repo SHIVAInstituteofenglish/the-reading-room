@@ -1,0 +1,17 @@
+{
+  "id": "d5bba1dda2bae4330ea7a781625e6a2d784587ae7b4afca8c9cad14d9cc6620d",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 36,
+  "question": "Who wrote 'Goodbye Party for Miss Pushpa T.S.'?",
+  "options": [
+    "A. K. Ramanujan",
+    "Dom Moraes",
+    "Nissim Ezekiel",
+    "Keki N. Daruwalla"
+  ],
+  "answerIndex": 2,
+  "explanation": "Nissim Ezekiel is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T21:58:18.626Z"
+}

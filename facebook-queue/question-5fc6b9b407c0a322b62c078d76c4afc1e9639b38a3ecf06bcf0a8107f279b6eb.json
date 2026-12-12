@@ -1,0 +1,17 @@
+{
+  "id": "5fc6b9b407c0a322b62c078d76c4afc1e9639b38a3ecf06bcf0a8107f279b6eb",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 41,
+  "question": "Which title is both a Moraes poem and the title of his first major Indian travel memoir?",
+  "options": [
+    "Gone Away",
+    "Never at Home",
+    "The Tempest Within",
+    "A Matter of People"
+  ],
+  "answerIndex": 0,
+  "explanation": "Gone Away appears as a poem title and as the title of his 1960 Indian journal/travel memoir.",
+  "topic": "Poem and prose",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T09:58:18.626Z"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "c6588997a8ddcdaadd19fd29a8b37413db79f8f17e6939d68680c1f6e9cb0755",
+  "file": "tests/fiction-prose.html",
+  "number": 2,
+  "question": "Author of Pamela?",
+  "options": [
+    "Henry Fielding",
+    "Samuel Richardson"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ea5339f073da67cf754a37ecf547b2f3e5e2da2c3928f833fd49e1580c647fb1",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 75,
+  "question": "The smallest unit of sound capable of distinguishing meaning in a language is a:",
+  "options": [
+    "Morpheme",
+    "Phoneme",
+    "Syllable",
+    "Grapheme"
+  ],
+  "answerIndex": 1,
+  "explanation": "A phoneme is a contrastive sound unit. A morpheme is the smallest meaningful unit.",
+  "topic": "Linguistics",
+  "kind": "question",
+  "scheduledAt": "2026-12-31T05:58:18.626Z"
+}

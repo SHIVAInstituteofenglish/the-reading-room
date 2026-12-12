@@ -1,0 +1,17 @@
+{
+  "id": "26820180934973ec10e05b55c43486aa1d60a9aede6a1b34531be4f8708c7fbd",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 44,
+  "question": "Browning’s ‘Epilogue’ to The Ring and the Book concludes with the image of:",
+  "options": [
+    "A ring and a book",
+    "A tower and a sword",
+    "A ship and a storm",
+    "A crown and a sceptre"
+  ],
+  "answerIndex": 0,
+  "explanation": "The closing image returns to the title’s metaphor of the goldsmith’s ring and the book as a shaping of material into art.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e6a3c1b12dc6fb088c07dcc3e67d9c14508ae82305bb7442afc5fef3a68d70fa",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 49,
+  "question": "A lullaby rhythm accompanies images of surveillance and fear. This:",
+  "options": [
+    "makes soothing form unsettling through conflict with subject.",
+    "proves it is for infants.",
+    "makes images literal instructions.",
+    "removes tonal complexity."
+  ],
+  "answerIndex": 0,
+  "explanation": "The lullaby's associations of safety are undermined by surveillance, creating tonal and ideological tension.",
+  "topic": "Sound",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T13:28:18.626Z"
+}

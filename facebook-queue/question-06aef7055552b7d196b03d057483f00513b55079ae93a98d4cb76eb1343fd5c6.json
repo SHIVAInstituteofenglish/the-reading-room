@@ -1,0 +1,17 @@
+{
+  "id": "06aef7055552b7d196b03d057483f00513b55079ae93a98d4cb76eb1343fd5c6",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 28,
+  "question": "Which book is Moraes's biography of Indira Gandhi?",
+  "options": [
+    "The Tempest Within",
+    "A Matter of People",
+    "Gone Away",
+    "Mrs. Gandhi / Indira Gandhi"
+  ],
+  "answerIndex": 1,
+  "explanation": "Moraes wrote a biography of Indira Gandhi, published in 1980 under titles including Mrs. Gandhi and Indira Gandhi.",
+  "topic": "Prose",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T03:58:18.626Z"
+}

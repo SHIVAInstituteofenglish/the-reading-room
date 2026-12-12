@@ -1,0 +1,17 @@
+{
+  "id": "6eeb8dd7b03cdb1672c2e485d500e611005b2e9d3b162bfa556c7f38ec4dbc58",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 32,
+  "question": "The rhyme scheme of the Spenserian stanza is:",
+  "options": [
+    "ababbcbcc",
+    "abab cdcd efef gg",
+    "ababbcc",
+    "aabbccdd"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Spenserian stanza rhymes ababbcbcc.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T05:28:18.626Z"
+}

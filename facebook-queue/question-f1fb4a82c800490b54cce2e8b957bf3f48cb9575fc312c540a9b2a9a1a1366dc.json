@@ -1,0 +1,17 @@
+{
+  "id": "f1fb4a82c800490b54cce2e8b957bf3f48cb9575fc312c540a9b2a9a1a1366dc",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 21,
+  "question": "The title The Country Without a Post Office most directly evokes what?",
+  "options": [
+    "Interrupted communication amid political conflict",
+    "The triumph of modern postal technology",
+    "A comic village misunderstanding",
+    "Victorian nostalgia"
+  ],
+  "answerIndex": 0,
+  "explanation": "The post office becomes an image of disrupted correspondence, absence and collective rupture.",
+  "topic": "The Country Without a Post Office",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T17:28:18.626Z"
+}

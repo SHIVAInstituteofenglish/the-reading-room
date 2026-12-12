@@ -1,0 +1,17 @@
+{
+  "id": "1681c0e308e19fd4e61030f3ab4a4b8839e556d8f220a48026df365f465439e1",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 49,
+  "question": "Which sequence correctly orders these major collections by first publication?",
+  "options": [
+    "Dramatic Lyrics → Men and Women → Dramatis Personae",
+    "Men and Women → Dramatic Lyrics → Dramatis Personae",
+    "Dramatis Personae → Men and Women → Dramatic Lyrics",
+    "Dramatic Lyrics → Dramatis Personae → Men and Women"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dramatic Lyrics appeared in 1842, Men and Women in 1855, and Dramatis Personae in 1864.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T23:28:18.626Z"
+}

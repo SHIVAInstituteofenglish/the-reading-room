@@ -1,0 +1,17 @@
+{
+  "id": "7d5a6424d10ec6c07699be5b2f979d21aa9aa3c0badebdbf94ff480db4f43766",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 32,
+  "question": "Metonymy differs from synecdoche because it uses",
+  "options": [
+    "initial sounds rather than vowels",
+    "cause for effect only",
+    "a symbol rather than a rhyme",
+    "association or contiguity, while synecdoche uses part–whole substitution"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Crown for monarchy is metonymy; hands for sailors is synecdoche.",
+  "topic": "M",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T21:58:18.626Z"
+}

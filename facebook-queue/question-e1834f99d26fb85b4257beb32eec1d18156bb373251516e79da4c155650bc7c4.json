@@ -1,0 +1,17 @@
+{
+  "id": "e1834f99d26fb85b4257beb32eec1d18156bb373251516e79da4c155650bc7c4",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 46,
+  "question": "Which interpretive principle best applies? A speaker is shaped by caste, gender and region simultaneously. Approach",
+  "options": [
+    "Single-axis formalism",
+    "Intersectional analysis",
+    "Biographical determinism",
+    "Paraphrase alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Intersectionality examines how systems of power and identity interact rather than treating categories in isolation.",
+  "topic": "Intersectionality",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T13:28:18.626Z"
+}

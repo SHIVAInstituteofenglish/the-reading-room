@@ -1,0 +1,17 @@
+{
+  "id": "5ecdd04c84a631979063635ead4a3ae4c9cea9b5e7c515b88c710bf3e48711f3",
+  "file": "chronology-matching-set-2.html",
+  "number": 10,
+  "question": "Match the poet with the work: (A) Spenser (B) Sidney (C) Donne (D) Herbert",
+  "options": [
+    "A–The Faerie Queene; B–Astrophil and Stella; C–Songs and Sonnets; D–The Temple",
+    "A–The Temple; B–The Faerie Queene; C–Astrophil and Stella; D–Songs and Sonnets",
+    "A–Astrophil and Stella; B–Songs and Sonnets; C–The Temple; D–The Faerie Queene",
+    "A–The Faerie Queene; B–The Temple; C–Astrophil and Stella; D–Songs and Sonnets"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser: The Faerie Queene; Sidney: Astrophil and Stella; Donne: Songs and Sonnets; Herbert: The Temple.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b1839bf0affd136dbd25456877daaee3b140e6f7983dd5ed3e2e9b860bb2e4ee",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 42,
+  "question": "Prufrock’s epigraph alludes to which episode in Dante?",
+  "options": [
+    "Ulysses’s voyage in Inferno XXVI",
+    "Guido da Montefeltro’s fraudulent counsel in Inferno XXVII",
+    "Paolo and Francesca in Inferno V",
+    "Dante’s meeting with Beatrice in Paradiso"
+  ],
+  "answerIndex": 1,
+  "explanation": "Eliot quotes Guido da Montefeltro in Inferno XXVII; the damned speaker’s guarded confession frames Prufrock’s dramatic monologue.",
+  "topic": "Dantean allusion",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T23:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "da3f6ba8def6065c7d4df943b9a0bf9a145c1a6a9118b50e6f3b998da66845ca",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 21,
+  "question": "Dramatic irony occurs when",
+  "options": [
+    "The audience knows something a character does not",
+    "A speaker praises an enemy",
+    "A word imitates a sound",
+    "A line contains a hidden rhyme"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dramatic irony depends on unequal knowledge between audience and character.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T00:58:18.626Z"
+}

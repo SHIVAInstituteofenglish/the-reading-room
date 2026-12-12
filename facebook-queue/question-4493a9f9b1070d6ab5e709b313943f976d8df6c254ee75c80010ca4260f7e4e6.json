@@ -1,0 +1,17 @@
+{
+  "id": "4493a9f9b1070d6ab5e709b313943f976d8df6c254ee75c80010ca4260f7e4e6",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 34,
+  "question": "The ‘old playhouse’ functions chiefly as an image of:",
+  "options": [
+    "A royal court",
+    "A marriage that confines and diminishes the speaker",
+    "A renovated public theatre",
+    "A childhood school"
+  ],
+  "answerIndex": 1,
+  "explanation": "The metaphor evokes a domestic relationship in which the speaker feels confined.",
+  "topic": "Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "017fff57c3d10d839c9f7ad69e2fee6d2c92fb99c951d4c08b5a7a5c6c19e656",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 5,
+  "question": "The comparison of a ruler to a shepherd who guides a people is an instance of",
+  "options": [
+    "Metaphor",
+    "Onomatopoeia",
+    "Chiasmus",
+    "Aposiopesis"
+  ],
+  "answerIndex": 0,
+  "explanation": "The ruler is figuratively identified with a shepherd, transferring the idea of guidance and care.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T16:58:18.626Z"
+}

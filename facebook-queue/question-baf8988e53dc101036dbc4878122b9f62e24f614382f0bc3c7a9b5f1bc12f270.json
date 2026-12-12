@@ -1,0 +1,17 @@
+{
+  "id": "baf8988e53dc101036dbc4878122b9f62e24f614382f0bc3c7a9b5f1bc12f270",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 47,
+  "question": "Which poem is associated with his treatment of hunger and exploitation?",
+  "options": [
+    "The Waste Land",
+    "The Scholar-Gipsy",
+    "Hunger",
+    "Dover Beach"
+  ],
+  "answerIndex": 2,
+  "explanation": "‘Hunger’ is one of his best-known poems and examines deprivation and poverty's human consequences.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T20:58:18.626Z"
+}

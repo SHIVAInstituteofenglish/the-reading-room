@@ -1,0 +1,17 @@
+{
+  "id": "f20326696b826c5951776d46d54ce669263d2e9409d6f30423d7717e4a19e01d",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 28,
+  "question": "Order movements by broad emergence: Metaphysical poetry; Romanticism; Symbolism; Imagism.",
+  "options": [
+    "Romantic → Metaphysical → Imagist → Symbolist",
+    "Metaphysical → Symbolist → Romantic → Imagist",
+    "Metaphysical → Romantic → Symbolist → Imagist",
+    "Symbolist → Metaphysical → Romantic → Imagist"
+  ],
+  "answerIndex": 2,
+  "explanation": "The broad sequence is seventeenth-century Metaphysical poetry, Romanticism, late nineteenth-century Symbolism and early twentieth-century Imagism.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T06:28:18.626Z"
+}

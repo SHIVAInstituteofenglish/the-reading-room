@@ -1,0 +1,17 @@
+{
+  "id": "2bd1b20afe9461dcdf19094ca9fe4551d6ed6775e35b1ee61db6e7aafdea398a",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 15,
+  "question": "A euphemism is used to",
+  "options": [
+    "Make a statement logically impossible",
+    "Repeat a phrase for emphasis",
+    "Replace an unpleasant or blunt expression with a milder one",
+    "Give human qualities to nature"
+  ],
+  "answerIndex": 2,
+  "explanation": "Euphemism softens an expression considered harsh, taboo or unpleasant.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T21:58:18.626Z"
+}

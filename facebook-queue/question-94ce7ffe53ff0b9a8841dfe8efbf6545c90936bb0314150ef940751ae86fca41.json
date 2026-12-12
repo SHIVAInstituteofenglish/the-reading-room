@@ -1,0 +1,17 @@
+{
+  "id": "94ce7ffe53ff0b9a8841dfe8efbf6545c90936bb0314150ef940751ae86fca41",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 47,
+  "question": "Which statement about Daruwalla's literary genres is accurate?",
+  "options": [
+    "He wrote only historical novels",
+    "He wrote drama but no poetry",
+    "He wrote poetry, short fiction, a novella and travel writing",
+    "He wrote only lyric poetry"
+  ],
+  "answerIndex": 2,
+  "explanation": "His output includes poetry, short stories, a novella, children's poetry and a travelogue.",
+  "topic": "Genres",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T02:58:18.626Z"
+}

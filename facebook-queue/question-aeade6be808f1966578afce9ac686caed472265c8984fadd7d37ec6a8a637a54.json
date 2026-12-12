@@ -1,0 +1,17 @@
+{
+  "id": "aeade6be808f1966578afce9ac686caed472265c8984fadd7d37ec6a8a637a54",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 23,
+  "question": "Storytelling contest proposed by?",
+  "options": [
+    "Harry Bailly, the Host",
+    "The Knight",
+    "The Parson",
+    "The Clerk"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Host proposes a tale-telling contest.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T02:58:18.626Z"
+}

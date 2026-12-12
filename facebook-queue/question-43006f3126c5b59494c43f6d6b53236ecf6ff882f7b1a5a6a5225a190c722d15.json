@@ -1,0 +1,17 @@
+{
+  "id": "43006f3126c5b59494c43f6d6b53236ecf6ff882f7b1a5a6a5225a190c722d15",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 5,
+  "question": "UNSEEN POEM 1: The Closed Platform\nAt dawn the platform holds its breath;\nA paper cup rolls past the rail.\nThe clock keeps all its little deaths,\nWhile one green signal lifts its veil.\n\nThe poem's structure moves from:",
+  "options": [
+    "Suspended stillness towards a slight opening",
+    "A journey completed in strict chronology",
+    "A circular argument repeated verbatim",
+    "Unrelated landscape fragments"
+  ],
+  "answerIndex": 0,
+  "explanation": "The opening establishes suspension, the clock deepens waiting, and the final signal introduces a small change. Its structure is atmospheric. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Closed Platform · Structure",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T17:58:18.626Z"
+}

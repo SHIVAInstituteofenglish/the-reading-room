@@ -1,0 +1,17 @@
+{
+  "id": "74dc64f6fc36bbe4f111b228707950b9590b39063839a84a051a1f40e4bacf2b",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 6,
+  "question": "Which statement about Beowulf is most accurate?",
+  "options": [
+    "It survives in a single manuscript witness",
+    "It was first printed in 1798",
+    "It is written in Middle English rhyming couplets",
+    "Its author is securely identified as Cynewulf"
+  ],
+  "answerIndex": 0,
+  "explanation": "Beowulf survives in the Nowell Codex, part of the Cotton Vitellius A.xv manuscript; its author is unknown.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T22:28:18.626Z"
+}

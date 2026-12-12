@@ -1,0 +1,17 @@
+{
+  "id": "2973d508c7aa45a1942dbc907bf747fa2dd9abfd637338282a570dccb7b7f388",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 19,
+  "question": "“My Last Duchess” is a dramatic monologue because",
+  "options": [
+    "the Duchess narrates",
+    "an omniscient narrator explains",
+    "the Duke’s address reveals character to an implied listener",
+    "two speakers debate equally"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Duke’s speech exposes possessiveness and power.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T19:58:18.626Z"
+}

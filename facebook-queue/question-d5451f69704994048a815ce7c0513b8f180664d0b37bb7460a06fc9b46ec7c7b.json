@@ -1,0 +1,17 @@
+{
+  "id": "d5451f69704994048a815ce7c0513b8f180664d0b37bb7460a06fc9b46ec7c7b",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 26,
+  "question": "Who describes poetry as “the spontaneous overflow of powerful feelings”?",
+  "options": [
+    "Samuel Taylor Coleridge",
+    "William Wordsworth",
+    "Matthew Arnold",
+    "P. B. Shelley"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wordsworth’s Preface to Lyrical Ballads defines poetry through powerful feeling recollected in tranquillity.",
+  "topic": "Romantic criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T14:58:18.626Z"
+}

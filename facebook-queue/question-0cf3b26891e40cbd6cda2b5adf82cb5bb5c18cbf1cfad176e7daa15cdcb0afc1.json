@@ -1,0 +1,17 @@
+{
+  "id": "0cf3b26891e40cbd6cda2b5adf82cb5bb5c18cbf1cfad176e7daa15cdcb0afc1",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 21,
+  "question": "Which tension is central to Ulysses?",
+  "options": [
+    "Adventure versus the duties of kingship and domestic life",
+    "Two rival sisters",
+    "A knight and a dragon",
+    "Science and industrialisation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ulysses is dissatisfied with static domestic and political life and longs for exploration, leaving Telemachus to govern.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T19:28:18.626Z"
+}

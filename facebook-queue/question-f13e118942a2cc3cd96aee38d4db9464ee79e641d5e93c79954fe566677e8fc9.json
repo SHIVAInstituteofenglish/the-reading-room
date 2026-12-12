@@ -1,0 +1,17 @@
+{
+  "id": "f13e118942a2cc3cd96aee38d4db9464ee79e641d5e93c79954fe566677e8fc9",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 20,
+  "question": "Mock-epic",
+  "options": [
+    "Is always prose",
+    "Rejects satire",
+    "Retells a national myth solemnly",
+    "Uses epic conventions to magnify a trivial subject for comic or satiric effect"
+  ],
+  "answerIndex": 3,
+  "explanation": "Mock-epic applies elevated epic machinery to an incongruous or trivial subject; Pope’s The Rape of the Lock is exemplary.",
+  "topic": "Genre",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T15:28:18.626Z"
+}

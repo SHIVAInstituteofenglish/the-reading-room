@@ -1,0 +1,17 @@
+{
+  "id": "7fd7c93abed1c0e11b80fb485110f1e8aa0b2319423597e6dc1b6b7d3155bd7b",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 7,
+  "question": "A. K. Ramanujan’s poetry is especially marked by",
+  "options": [
+    "Victorian diction",
+    "Heroic couplets",
+    "Memory, family, cultural inheritance and irony",
+    "Rejection of folklore"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ramanujan’s poems often examine family memory, cultural inheritance and tensions of modern identity through compressed irony.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T23:58:18.626Z"
+}

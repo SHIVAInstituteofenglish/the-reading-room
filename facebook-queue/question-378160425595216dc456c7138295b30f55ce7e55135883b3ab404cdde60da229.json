@@ -1,0 +1,17 @@
+{
+  "id": "378160425595216dc456c7138295b30f55ce7e55135883b3ab404cdde60da229",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 25,
+  "question": "Which statement about Astrophil and Stella's publication is correct?",
+  "options": [
+    "It appeared posthumously in 1591",
+    "It appeared in 1579 during Sidney's life",
+    "It first appeared with Shakespeare's Sonnets in 1609",
+    "It was printed with The Faerie Queene in 1590"
+  ],
+  "answerIndex": 0,
+  "explanation": "The first edition appeared in 1591, after Sidney's death in 1586.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T15:28:18.626Z"
+}

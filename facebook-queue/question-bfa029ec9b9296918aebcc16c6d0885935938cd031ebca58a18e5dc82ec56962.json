@@ -1,0 +1,17 @@
+{
+  "id": "bfa029ec9b9296918aebcc16c6d0885935938cd031ebca58a18e5dc82ec56962",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 2,
+  "question": "Who records the story of Cædmon’s divinely inspired vernacular hymn?",
+  "options": [
+    "Geoffrey Chaucer",
+    "William of Malmesbury",
+    "Bede",
+    "Alcuin"
+  ],
+  "answerIndex": 2,
+  "explanation": "Bede recounts Cædmon’s story in the Historia ecclesiastica gentis Anglorum, describing the hymn in praise of the Creator.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T20:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "56e538ac9f73e05177f3c124188fd6d81d8becedf57ed10591f2bf20410803d8",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 16,
+  "question": "Negative capability",
+  "options": [
+    "Lord Byron",
+    "William Blake",
+    "William Wordsworth",
+    "John Keats"
+  ],
+  "answerIndex": 3,
+  "explanation": "Keats used the term for the capacity to remain with uncertainties and mysteries without irritable fact-seeking.",
+  "topic": "Early modern schools",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T20:28:18.626Z"
+}

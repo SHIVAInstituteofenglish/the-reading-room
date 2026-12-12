@@ -1,0 +1,17 @@
+{
+  "id": "c36271b87a41627e5553892320f32c011d002e9f2efbfdfe219e19e9fd1b0761",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 40,
+  "question": "Prothalamion is associated with the marriages of:",
+  "options": [
+    "The two daughters of the Earl of Worcester",
+    "Spenser's own two daughters",
+    "Elizabeth I's ladies-in-waiting",
+    "Two shepherds in Arcadia"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem celebrates the marriages of the Earl of Worcester's daughters, using the refrain 'Sweet Thames, run softly'.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T09:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "88f8927280cafa678ca96a88182ad6c5dbb40f32623965fc77f718f3f1a816bf",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 38,
+  "question": "Which interpretive principle best applies? A sonnet delays its expected turn beyond line nine. Nuanced claim",
+  "options": [
+    "It cannot be a sonnet",
+    "The poem redistributes the conventional argumentative movement",
+    "The poet misunderstands the form",
+    "A volta must always be at line nine"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sonnets may delay, split or displace the volta; formal decisions shape the argument.",
+  "topic": "Form and convention",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T09:28:18.626Z"
+}

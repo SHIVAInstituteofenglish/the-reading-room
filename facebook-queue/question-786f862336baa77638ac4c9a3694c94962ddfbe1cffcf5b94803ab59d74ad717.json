@@ -1,0 +1,17 @@
+{
+  "id": "786f862336baa77638ac4c9a3694c94962ddfbe1cffcf5b94803ab59d74ad717",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 48,
+  "question": "What is notable about Shakespeare's treatment of the beloved in Sonnet 130?",
+  "options": [
+    "He resists Petrarchan hyperbole while affirming genuine love",
+    "He claims the beloved is literally a goddess",
+    "He rejects the beloved as unworthy",
+    "He describes her only through classical allegory"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sonnet 130 parodies extravagant comparisons but ends by affirming a love more truthful than false idealisation.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T10:28:18.626Z"
+}

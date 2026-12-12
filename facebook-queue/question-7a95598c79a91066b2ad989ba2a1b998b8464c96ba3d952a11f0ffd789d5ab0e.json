@@ -1,0 +1,17 @@
+{
+  "id": "7a95598c79a91066b2ad989ba2a1b998b8464c96ba3d952a11f0ffd789d5ab0e",
+  "file": "teaching-aptitude.html",
+  "number": 45,
+  "question": "Asynchronous learning allows learners to",
+  "options": [
+    "Engage at different times using prepared resources and activities",
+    "Attend only a live session",
+    "Avoid all deadlines automatically",
+    "Learn without materials"
+  ],
+  "answerIndex": 0,
+  "explanation": "Asynchronous learning is not bound to a single shared meeting time.",
+  "topic": "Technology",
+  "kind": "question",
+  "scheduledAt": "2027-03-25T11:58:18.626Z"
+}

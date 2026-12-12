@@ -1,0 +1,17 @@
+{
+  "id": "647be2ec7669da0ee78b30626a86c505f0f4c5fec498c71e0aaabe929dc570eb",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 46,
+  "question": "Arnold’s Literature and Dogma was published in:",
+  "options": [
+    "1873",
+    "1869",
+    "1861",
+    "1880"
+  ],
+  "answerIndex": 0,
+  "explanation": "Literature and Dogma (1873) explores religious language and belief, seeking to reinterpret biblical and theological terms in a modern intellectual context.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T05:28:18.626Z"
+}

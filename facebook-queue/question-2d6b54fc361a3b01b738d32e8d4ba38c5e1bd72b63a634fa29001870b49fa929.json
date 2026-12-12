@@ -1,0 +1,17 @@
+{
+  "id": "2d6b54fc361a3b01b738d32e8d4ba38c5e1bd72b63a634fa29001870b49fa929",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 1,
+  "question": "The quotation “Shall I compare thee to a summer’s day?” is from which poem?",
+  "options": [
+    "Sonnet 18",
+    "Sonnet 29",
+    "Sonnet 73",
+    "Sonnet 116"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sonnet 18 explores beauty’s endurance through verse.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T03:58:18.626Z"
+}

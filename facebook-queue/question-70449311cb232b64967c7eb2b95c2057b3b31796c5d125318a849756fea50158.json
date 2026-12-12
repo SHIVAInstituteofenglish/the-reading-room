@@ -1,0 +1,17 @@
+{
+  "id": "70449311cb232b64967c7eb2b95c2057b3b31796c5d125318a849756fea50158",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 44,
+  "question": "Blake produced a celebrated series of illustrations to Dante's:",
+  "options": [
+    "Divine Comedy",
+    "Inferno alone in a complete printed translation",
+    "Decameron",
+    "Canterbury Tales"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake worked on a series of watercolour illustrations to Dante's Divine Comedy near the end of his life; the project remained unfinished.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T06:28:18.626Z"
+}

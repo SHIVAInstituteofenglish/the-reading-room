@@ -1,0 +1,17 @@
+{
+  "id": "95423a9500a9268e1ff6c32d1bd2816b4f494328cabf97c31aac1b5cd6dcc2bf",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 28,
+  "question": "The broad aesthetic idea of rasa is",
+  "options": [
+    "A plot summary",
+    "A literal translation",
+    "A biographical fact",
+    "Aesthetic relish or experience"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rasa is aesthetic relish evoked in a responsive spectator through artistic representation.",
+  "topic": "Indian aesthetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ed7db22fc6fb60421f0af76d80ed7c20addaca11a30b4d2cd717ad3f9bfd8441",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 33,
+  "question": "What does the tree preserve for the speaker?",
+  "options": [
+    "Memories of childhood and loved ones",
+    "A colonial record",
+    "A botanical taxonomy",
+    "A history of wars"
+  ],
+  "answerIndex": 0,
+  "explanation": "The tree acts as a mnemonic centre for childhood and absent companions.",
+  "topic": "Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T21:28:18.626Z"
+}

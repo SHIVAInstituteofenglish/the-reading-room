@@ -1,0 +1,17 @@
+{
+  "id": "8c930d64afaf8701862e9e68a91c0b4317cccfc5b7e258c505946826b16121ae",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 45,
+  "question": "Which ancient poets does Arnold especially invoke as touchstones of poetic greatness?",
+  "options": [
+    "Homer and Sophocles",
+    "Ovid and Juvenal only",
+    "Pindar and Horace only",
+    "Plautus and Terence"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold repeatedly invokes Homer and Sophocles as exemplary poets whose work embodies enduring excellence and high seriousness.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T04:58:18.626Z"
+}

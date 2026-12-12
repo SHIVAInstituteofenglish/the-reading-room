@@ -1,0 +1,17 @@
+{
+  "id": "194b51d22fac593843052ea9aa30413637b33fee3fbe89d264fa9ec626b399bc",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 17,
+  "question": "Pandarus is who in Troilus and Criseyde?",
+  "options": [
+    "Criseyde’s uncle and intermediary",
+    "Troilus’s father",
+    "A Greek warrior",
+    "A priest of Apollo"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pandarus is Criseyde’s uncle and acts as go-between.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T23:58:18.626Z"
+}

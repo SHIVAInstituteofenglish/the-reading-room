@@ -1,0 +1,17 @@
+{
+  "id": "de8e22f4969b2187a5f4e6188da3ca946ba5de3d7841a9f591c6af4a6a615e9c",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 9,
+  "question": "Which statement correctly identifies year jejuri won the commonwealth poetry prize?",
+  "options": [
+    "1977",
+    "1976",
+    "1980",
+    "1985"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct answer is 1977. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Cultural context",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T15:28:18.626Z"
+}

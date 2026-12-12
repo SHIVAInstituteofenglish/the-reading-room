@@ -1,0 +1,17 @@
+{
+  "id": "ee0629b303b35cb8b609d23d6b7f6ae904e8a24da1bf40963125a1176df03d9f",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 29,
+  "question": "Bermudas is framed as",
+  "options": [
+    "a sailor's comic complaint",
+    "a hymn of gratitude for providential deliverance and abundance",
+    "a satire on London lawyers",
+    "a lament for Charles I"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bermudas celebrates a providentially blessed island through the voices of people who have crossed the sea.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T00:28:18.626Z"
+}

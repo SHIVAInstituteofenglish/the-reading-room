@@ -1,0 +1,17 @@
+{
+  "id": "ddf2c52d0a8d3704e201c05b4584a689a9f325e5cb7bbbddc3f3d6e29c13f5b2",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 8,
+  "question": "A characteristic feature of Cavalier poetry is",
+  "options": [
+    "epic invocation and supernatural machinery",
+    "fragmented urban montage",
+    "political documentary realism",
+    "carpe diem themes, sociability and polished lyric ease"
+  ],
+  "answerIndex": 3,
+  "explanation": "Cavalier poets often cultivate courtly sociability, love, loyalty and carpe diem motifs.",
+  "topic": "Seventeenth century",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T07:58:18.626Z"
+}

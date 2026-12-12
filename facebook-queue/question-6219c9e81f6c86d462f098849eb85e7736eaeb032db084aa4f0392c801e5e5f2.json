@@ -1,0 +1,17 @@
+{
+  "id": "6219c9e81f6c86d462f098849eb85e7736eaeb032db084aa4f0392c801e5e5f2",
+  "file": "chronology-400-british-literature.html",
+  "number": 27,
+  "question": "In which year was Robinson Crusoe first published (or conventionally dated)?",
+  "options": [
+    "1719",
+    "1729",
+    "1709",
+    "1744"
+  ],
+  "answerIndex": 0,
+  "explanation": "Robinson Crusoe is conventionally dated to 1719. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T09:58:18.626Z"
+}

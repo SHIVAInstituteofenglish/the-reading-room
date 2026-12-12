@@ -1,0 +1,17 @@
+{
+  "id": "32aa4e72a90767f88519383b71fa0a68f61bb3e81721a264c8ba2ba169aade8a",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 7,
+  "question": "PhD in Linguistics from:",
+  "options": [
+    "Harvard University",
+    "University of Mysore",
+    "Indiana University",
+    "University of Chicago"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ramanujan completed his PhD in Linguistics at Indiana University in 1963.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a6f6819905fe4d9517c52962e2a0b537404e56ec579fd5da3f46182325dffc6a",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 5,
+  "question": "A narrator withholds what the central character knows during a battle. This shapes:",
+  "options": [
+    "Reader access and suspense",
+    "Rhyme scheme",
+    "Composition date",
+    "Number of characters"
+  ],
+  "answerIndex": 0,
+  "explanation": "Narrative perspective controls information and suspense. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Narrative technique",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T22:58:18.626Z"
+}

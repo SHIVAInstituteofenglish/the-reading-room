@@ -1,0 +1,17 @@
+{
+  "id": "9259644fd2f2f0c5601d9cc7a6c940a9ebbeb75c95edecb33e6c87b44904dfe3",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 31,
+  "question": "Anthropological source acknowledged by Eliot?",
+  "options": [
+    "The Origin of Species",
+    "Elementary Forms",
+    "The Golden Bough",
+    "The Descent of Man"
+  ],
+  "answerIndex": 2,
+  "explanation": "Frazer’s study of myth and ritual is named in the notes.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T19:28:18.626Z"
+}

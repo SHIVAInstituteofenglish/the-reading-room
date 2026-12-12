@@ -1,0 +1,17 @@
+{
+  "id": "5b9d41ee01a71cccb0ca232a187890e73c6457c59d2b29a5e1a530fcbd6cc3e8",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 40,
+  "question": "“Ozymandias” is ironic because",
+  "options": [
+    "the sculptor preserves his voice",
+    "the traveller refuses to speak",
+    "the desert is prosperous",
+    "the ruler’s boast is contradicted by ruin"
+  ],
+  "answerIndex": 3,
+  "explanation": "The contrast exposes the fragility of power and reputation.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T06:28:18.626Z"
+}

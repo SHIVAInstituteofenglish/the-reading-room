@@ -1,0 +1,17 @@
+{
+  "id": "f57648bf1a4c8831a6acb7261067a40f1ef2cf83ac205e47c321a27ed68106bf",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 42,
+  "question": "Which poet is central to the Victorian dramatic monologue?",
+  "options": [
+    "Alexander Pope",
+    "Robert Browning",
+    "John Keats",
+    "William Blake"
+  ],
+  "answerIndex": 1,
+  "explanation": "Browning is central to the Victorian form, notably in My Last Duchess and Porphyria's Lover.",
+  "topic": "Dramatic monologue",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T08:28:18.626Z"
+}

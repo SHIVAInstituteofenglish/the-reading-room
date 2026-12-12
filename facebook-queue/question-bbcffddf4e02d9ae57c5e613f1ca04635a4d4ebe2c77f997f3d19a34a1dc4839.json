@@ -1,0 +1,17 @@
+{
+  "id": "bbcffddf4e02d9ae57c5e613f1ca04635a4d4ebe2c77f997f3d19a34a1dc4839",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 13,
+  "question": "[Borrowed Grammar]\nI inherit a language, but not its keys;\nI borrow its weather, alter its doors.\nEach word arrives with someone else's dust,\nAnd leaves my mouth changed by the road.\n\nWhat tension most clearly organises the poem's movement?",
+  "options": [
+    "The speaker inherits a language but cannot claim it as complete or unchanging possession.",
+    "The cup is damaged and practically useless, yet it retains an unexpected capacity to illuminate.",
+    "The clock cannot display time, yet workers remain governed by the factory's temporal system.",
+    "The harbour can measure visible lights but cannot recover the identities of those lost at sea."
+  ],
+  "answerIndex": 0,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The speaker inherits a language but cannot claim it as complete or unchanging possession. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in Borrowed Grammar. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "Borrowed Grammar · tension",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T22:28:18.626Z"
+}

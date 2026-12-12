@@ -1,0 +1,17 @@
+{
+  "id": "223d9c13cf1cbec2ddca94be8a2f785be3090380854ef62d57ab5594ad9110e3",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 35,
+  "question": "Which group of poets includes major Romantic influences on Derozio?",
+  "options": [
+    "Auden, Larkin and Hughes",
+    "Eliot, Pound and Yeats",
+    "Byron, Shelley and Keats",
+    "Pope, Dryden and Johnson"
+  ],
+  "answerIndex": 2,
+  "explanation": "Derozio read and responded to Romantic poets including Byron, Shelley and Keats, as well as other writers such as Thomas Moore and Walter Scott.",
+  "topic": "Literary influences",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T11:58:18.626Z"
+}

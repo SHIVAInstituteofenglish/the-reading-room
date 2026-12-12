@@ -1,0 +1,17 @@
+{
+  "id": "7321ced3985ca0150598264449b0e0d16e5a5e8c36caccb4a38523213f44743f",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 18,
+  "question": "A Vision is chiefly concerned with:",
+  "options": [
+    "The Irish famine",
+    "Cyclical historical and psychological phases",
+    "Maud Gonne’s biography",
+    "Dramatic technique"
+  ],
+  "answerIndex": 1,
+  "explanation": "A Vision presents Yeats’s cyclical model of history and personality.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d094ea2d65abd3228cb585836e4c200cc0118caa04c8322cc2693141c557a3d1",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 11,
+  "question": "COMPARATIVE PASSAGE 3: The Monsoon Ledger\nThe river enters the market lane;\nold debts dissolve against the stone.\nA grandmother counts the rain\nin measures older than the loan.\n\nThe grandmother's rain-counting connects ecological time with:",
+  "options": [
+    "Corporate financial forecasting alone",
+    "A universal clock without cultural context",
+    "Intergenerational knowledge and local systems of measure",
+    "A rejection of memory"
+  ],
+  "answerIndex": 2,
+  "explanation": "The grandmother measures rain through inherited measures older than a loan. The image connects ecological cycles with local knowledge and generations, while the loan introduces economic pressure. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Monsoon Ledger · Indian poetic context",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T22:58:18.626Z"
+}

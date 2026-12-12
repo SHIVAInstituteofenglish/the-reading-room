@@ -1,0 +1,17 @@
+{
+  "id": "4c02f6a734b0f0de715b3b42a2da04019497205c25c64b766d2e396a7a979a77",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 8,
+  "question": "What defines the Spenserian sonnet's rhyme pattern?",
+  "options": [
+    "A monorhyme octave",
+    "No end-rhyme",
+    "A refrain after every line",
+    "Interlocking quatrains"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Spenserian pattern interlocks its quatrains through linked rhymes.",
+  "topic": "Sonnet",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T15:28:18.626Z"
+}

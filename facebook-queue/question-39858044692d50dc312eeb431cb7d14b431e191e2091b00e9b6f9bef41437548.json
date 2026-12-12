@@ -1,0 +1,17 @@
+{
+  "id": "39858044692d50dc312eeb431cb7d14b431e191e2091b00e9b6f9bef41437548",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 49,
+  "question": "Which critic reviewed A Sheaf and wrote the memoir?",
+  "options": [
+    "Edmund Gosse",
+    "F. R. Leavis",
+    "I. A. Richards",
+    "T. S. Eliot"
+  ],
+  "answerIndex": 0,
+  "explanation": "Gosse reviewed A Sheaf and wrote the memoir for Ancient Ballads.",
+  "topic": "Reception",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T05:28:18.626Z"
+}

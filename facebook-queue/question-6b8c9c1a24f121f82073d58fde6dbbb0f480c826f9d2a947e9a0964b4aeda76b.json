@@ -1,0 +1,17 @@
+{
+  "id": "6b8c9c1a24f121f82073d58fde6dbbb0f480c826f9d2a947e9a0964b4aeda76b",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 5,
+  "question": "Which poet became a major influence on Larkin from 1946?",
+  "options": [
+    "Thomas Hardy",
+    "W. B. Yeats",
+    "Dylan Thomas",
+    "W. H. Auden"
+  ],
+  "answerIndex": 0,
+  "explanation": "Larkin discovered Hardy’s poetry in 1946 and admired its unsentimental treatment of ordinary life.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T11:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a90112f89c77f0f3efe26d96998d1b1b84ae8c53c56dda706337f7627e586f8f",
+  "file": "chronology-400-world-literature.html",
+  "number": 2,
+  "question": "In which year was The Divine Comedy first published (or conventionally dated)?",
+  "options": [
+    "1320",
+    "1330",
+    "1310",
+    "1345"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Divine Comedy is conventionally dated to 1320. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T13:28:18.626Z"
+}

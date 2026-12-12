@@ -1,0 +1,17 @@
+{
+  "id": "7b8656d765ebc94a434bb516c6606fafb9f0caf8a3f41d044f94bf96cd3bc7cd",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 20,
+  "question": "Philosophical perspective at the close of Troilus and Criseyde?",
+  "options": [
+    "Boethian",
+    "Hobbesian",
+    "Lockean",
+    "Kantian"
+  ],
+  "answerIndex": 0,
+  "explanation": "The ending turns toward a Boethian perspective.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T01:28:18.626Z"
+}

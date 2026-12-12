@@ -1,0 +1,17 @@
+{
+  "id": "e9af3cc6adcf87d3570ed2d7ef007a7748acd2e8441bfe147f4f8f871c7a5dfb",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 41,
+  "question": "Required Writing collects Larkin’s?",
+  "options": [
+    "Essays, reviews and miscellaneous prose",
+    "Novels and short stories",
+    "Jazz compositions",
+    "Dramatic monologues"
+  ],
+  "answerIndex": 0,
+  "explanation": "Required Writing: Miscellaneous Pieces 1955–1982 gathers his essays, reviews and other prose.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T05:58:18.626Z"
+}

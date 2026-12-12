@@ -1,0 +1,17 @@
+{
+  "id": "33005c8ee770e9657512c20d30ca0a31b6c7beb0feeb4e7ee74ce34ba778cd7b",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 46,
+  "question": "Which structure is typical of the English or Shakespearean sonnet?",
+  "options": [
+    "Three quatrains and a closing couplet",
+    "An octave and sestet only",
+    "A seven-line rhyme royal stanza",
+    "A nine-line Spenserian stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "The English sonnet typically has three quatrains and a couplet, though Sidney's sequence varies.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T01:58:18.626Z"
+}

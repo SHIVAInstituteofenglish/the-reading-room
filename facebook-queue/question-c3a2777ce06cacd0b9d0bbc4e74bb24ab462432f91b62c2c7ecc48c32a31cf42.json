@@ -1,0 +1,17 @@
+{
+  "id": "c3a2777ce06cacd0b9d0bbc4e74bb24ab462432f91b62c2c7ecc48c32a31cf42",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 21,
+  "question": "He translated U. R. Ananthamurthy’s novel:",
+  "options": [
+    "Samskara",
+    "Ghachar Ghochar",
+    "The Serpent and the Rope",
+    "The Guide"
+  ],
+  "answerIndex": 0,
+  "explanation": "His English translation of U. R. Ananthamurthy’s Kannada novel Samskara appeared in 1976.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6c618909a4064ff8612bef4afe79e80d03d5d55d6c8879722733c9874b4581b2",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 21,
+  "question": "Pastoral elegy conventionally",
+  "options": [
+    "Mourns the dead through shepherd-speaker and pastoral landscape conventions",
+    "Celebrates a wedding",
+    "Is a comic debate",
+    "Must be fourteen lines"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pastoral elegy adapts pastoral conventions to mourning, nature, ritual lament and consolation.",
+  "topic": "Genre",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T15:58:18.626Z"
+}

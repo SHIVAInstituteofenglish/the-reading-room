@@ -1,0 +1,17 @@
+{
+  "id": "eae97b4cf7ca21077b57efa0babf9002ca91c35e4eb73fc0f6ce94f8b423d14e",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 48,
+  "question": "Which statement about My Story is accurate?",
+  "options": [
+    "It was her only literary work",
+    "It is a biography of Balamani Amma",
+    "It was first written in English in 1965",
+    "It explores childhood, marriage, emotional life and the making of a writer"
+  ],
+  "answerIndex": 3,
+  "explanation": "My Story traces personal and literary experiences, but is one part of her varied output.",
+  "topic": "Autobiography",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T02:28:18.626Z"
+}

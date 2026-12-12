@@ -1,0 +1,17 @@
+{
+  "id": "feafb6ec180477aa8d3adc6911b172e4eed996d32a3ce756fdb891d84fcf4940",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 5,
+  "question": "Assertion (A): Sidney defends poetry as teaching through delight. Reason (R): The poet joins moral purpose with vivid imaginative examples that move readers.",
+  "options": [
+    "Both A and R are true, and R correctly explains A.",
+    "Both A and R are true, but R does not explain A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are accurate. The poet joins moral purpose with vivid imaginative examples that move readers. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T18:58:18.626Z"
+}

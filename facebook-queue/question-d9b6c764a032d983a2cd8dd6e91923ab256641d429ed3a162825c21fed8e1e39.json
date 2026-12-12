@@ -1,0 +1,17 @@
+{
+  "id": "d9b6c764a032d983a2cd8dd6e91923ab256641d429ed3a162825c21fed8e1e39",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 1,
+  "question": "A speaker calls time “a thief with silent shoes.” Which reading best accounts for the metaphor?",
+  "options": [
+    "A precise reading connects the textual feature to a plausible effect in context.",
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage."
+  ],
+  "answerIndex": 0,
+  "explanation": "Personification makes time an agent of unnoticed loss.",
+  "topic": "Figurative language",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T21:58:18.626Z"
+}

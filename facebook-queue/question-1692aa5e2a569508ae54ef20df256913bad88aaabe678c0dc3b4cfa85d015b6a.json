@@ -1,0 +1,17 @@
+{
+  "id": "1692aa5e2a569508ae54ef20df256913bad88aaabe678c0dc3b4cfa85d015b6a",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 39,
+  "question": "What connects Christina Rossetti to Pre-Raphaelitism?",
+  "options": [
+    "1850",
+    "A dramatic monologue",
+    "Her brother Dante Gabriel was a central figure in the movement",
+    "A mock-epic"
+  ],
+  "answerIndex": 2,
+  "explanation": "Her brother’s role connects her to the Pre-Raphaelite cultural milieu.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T07:28:18.626Z"
+}

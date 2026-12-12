@@ -1,0 +1,17 @@
+{
+  "id": "fd42440e92a846ee588c090655bdc5f453363a287cfc3acfabde37f3bc4fa941",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 4,
+  "question": "Which work first brought Spenser major literary recognition in 1579?",
+  "options": [
+    "The Shepheardes Calender",
+    "The Faerie Queene",
+    "Amoretti",
+    "Prothalamion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Shepheardes Calender appeared in 1579 and established Spenser's reputation.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T15:28:18.626Z"
+}

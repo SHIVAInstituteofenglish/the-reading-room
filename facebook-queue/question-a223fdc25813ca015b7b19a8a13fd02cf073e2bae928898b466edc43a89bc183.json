@@ -1,0 +1,17 @@
+{
+  "id": "a223fdc25813ca015b7b19a8a13fd02cf073e2bae928898b466edc43a89bc183",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 20,
+  "question": "The Altar is an example of",
+  "options": [
+    "Pattern poetry shaped like an altar",
+    "A sonnet sequence",
+    "A blank-verse sermon",
+    "Dramatic dialogue"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its typographical arrangement resembles an altar, reinforcing the idea of offering the heart to God.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T02:28:18.626Z"
+}

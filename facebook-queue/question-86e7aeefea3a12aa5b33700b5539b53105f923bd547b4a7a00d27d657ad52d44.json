@@ -1,0 +1,17 @@
+{
+  "id": "86e7aeefea3a12aa5b33700b5539b53105f923bd547b4a7a00d27d657ad52d44",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 15,
+  "question": "A speaker praises a tyrant while imagery exposes cruelty. Distinguish",
+  "options": [
+    "The poet's biography from publication date",
+    "The title from the metre",
+    "The speaker's stated values from the poem's larger organisation of meaning",
+    "The narrator from the editor"
+  ],
+  "answerIndex": 2,
+  "explanation": "Irony may arise from a gap between a speaker's claims and evidence supplied by the poem.",
+  "topic": "Irony and speaker",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T21:58:18.626Z"
+}

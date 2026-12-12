@@ -1,0 +1,17 @@
+{
+  "id": "6937e75c1a86544fa8dcb46e6b9f2db3c846433c35ce40cfecd9f0244730fb0d",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 27,
+  "question": "A single short line interrupts two long stanzas. What can its form do?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 2,
+  "explanation": "Its brevity can create emphasis, interruption or isolation.",
+  "topic": "Visual form",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T10:58:18.626Z"
+}

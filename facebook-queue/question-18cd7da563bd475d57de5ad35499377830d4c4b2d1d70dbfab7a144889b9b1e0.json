@@ -1,0 +1,17 @@
+{
+  "id": "18cd7da563bd475d57de5ad35499377830d4c4b2d1d70dbfab7a144889b9b1e0",
+  "file": "advanced-psychoanalysis-literary-theory-50-question-challenge.html",
+  "number": 30,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: the child's identification with an external image of bodily unity?",
+  "options": [
+    "binary oppositions",
+    "mirror stage",
+    "signifier and signified",
+    "langue and parole"
+  ],
+  "answerIndex": 1,
+  "explanation": "Use mirror stage, associated with Jacques Lacan. The mirror stage helps form the ego through an identification that is also misrecognition.",
+  "topic": "mirror stage",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T06:28:18.626Z"
+}

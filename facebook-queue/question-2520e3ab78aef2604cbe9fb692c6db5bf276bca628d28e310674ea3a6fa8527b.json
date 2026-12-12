@@ -1,0 +1,17 @@
+{
+  "id": "2520e3ab78aef2604cbe9fb692c6db5bf276bca628d28e310674ea3a6fa8527b",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 24,
+  "question": "‘Lakshman’ reworks an episode from:",
+  "options": [
+    "The Bhagavata Purana",
+    "The Mahabharata",
+    "The Iliad",
+    "The Ramayana"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem dramatises Sita’s appeal to Lakshmana in the Ramayana episode.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T16:58:18.626Z"
+}

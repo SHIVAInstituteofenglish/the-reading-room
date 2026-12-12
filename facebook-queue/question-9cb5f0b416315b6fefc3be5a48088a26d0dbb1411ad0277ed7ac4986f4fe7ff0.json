@@ -1,0 +1,17 @@
+{
+  "id": "9cb5f0b416315b6fefc3be5a48088a26d0dbb1411ad0277ed7ac4986f4fe7ff0",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 18,
+  "question": "'The child is father of the man' is a well-known example of",
+  "options": [
+    "Apostrophe",
+    "Paradox",
+    "Onomatopoeia",
+    "Euphemism"
+  ],
+  "answerIndex": 1,
+  "explanation": "Wordsworth's formulation reverses ordinary expectations to suggest childhood shapes adult identity.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T23:28:18.626Z"
+}

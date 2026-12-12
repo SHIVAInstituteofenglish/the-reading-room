@@ -1,0 +1,17 @@
+{
+  "id": "da7d97e9bdf75120f721c65c6564088cebb2c976efab8c518addcd6fd8f2144c",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 48,
+  "question": "Which pair of poems is by Jayanta Mahapatra?",
+  "options": [
+    "‘Prufrock’ and ‘The Hollow Men’",
+    "‘The Second Coming’ and ‘Sailing to Byzantium’",
+    "‘The Thought-Fox’ and ‘Digging’",
+    "‘Hunger’ and ‘Dawn at Puri’"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both ‘Hunger’ and ‘Dawn at Puri’ are well-known poems by Mahapatra.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T21:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "56b7b6c13feb7b50ebf7556c6fdb39b49a43ef2f0860fdd9ad6d14be85b50ac0",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 2,
+  "question": "Pope's Catholic family background most directly affected his opportunities because:",
+  "options": [
+    "Catholics were barred from writing poetry",
+    "Penal laws restricted Catholic education and access to certain professions and institutions",
+    "Catholics could not own printed books",
+    "Catholics were forbidden to translate classical texts"
+  ],
+  "answerIndex": 1,
+  "explanation": "Penal legislation constrained Catholic schooling and public life; Pope pursued much of his education privately and outside the universities.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T08:58:18.626Z"
+}

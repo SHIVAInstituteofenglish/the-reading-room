@@ -1,0 +1,17 @@
+{
+  "id": "a9df712dd45767cfb066aee2ef7fd4dd9cbd39438ab37f4d93cb433829f25e13",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 22,
+  "question": "Which poetic form is associated with Kashmiri mystic-poet Lal Ded?",
+  "options": [
+    "Gitanjali",
+    "Vakhs",
+    "Madhushala",
+    "Akbarnama"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lal Ded’s short mystic utterances, known as vakhs, are foundational to Kashmiri literary and spiritual traditions.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T07:28:18.626Z"
+}

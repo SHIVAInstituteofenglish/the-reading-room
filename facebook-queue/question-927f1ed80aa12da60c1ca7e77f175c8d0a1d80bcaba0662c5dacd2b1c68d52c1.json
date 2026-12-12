@@ -1,0 +1,17 @@
+{
+  "id": "927f1ed80aa12da60c1ca7e77f175c8d0a1d80bcaba0662c5dacd2b1c68d52c1",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 26,
+  "question": "Which poet is most closely associated with the phrase ‘To strive, to seek, to find, and not to yield’?",
+  "options": [
+    "John Milton",
+    "Alfred Tennyson",
+    "William Wordsworth",
+    "Alexander Pope"
+  ],
+  "answerIndex": 1,
+  "explanation": "The line concludes Tennyson’s ‘Ulysses’, a dramatic monologue published in the 1842 Poems.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T08:28:18.626Z"
+}

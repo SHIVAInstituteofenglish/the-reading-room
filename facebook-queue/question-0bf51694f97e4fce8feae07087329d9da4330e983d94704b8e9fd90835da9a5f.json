@@ -1,0 +1,17 @@
+{
+  "id": "0bf51694f97e4fce8feae07087329d9da4330e983d94704b8e9fd90835da9a5f",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 17,
+  "question": "Which pair appeared in 1980?",
+  "options": [
+    "The False Start and Relationship",
+    "Waiting and A Rain of Rites",
+    "Bare Face and Shadow Space",
+    "Life Signs and A Whiteness of Bone"
+  ],
+  "answerIndex": 0,
+  "explanation": "The False Start and Relationship both appeared in 1980.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T05:58:18.626Z"
+}

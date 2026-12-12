@@ -1,0 +1,17 @@
+{
+  "id": "721903ecc57873ee0989bee8cb890ada782a2ef7fcedcd4b77b19599df525a7f",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 31,
+  "question": "UNSEEN POEM 7: The Unsent Letter\nI wrote your address twice in rain,\nThen watched the ink become a shore.\nThe envelope grew light again;\nThe postman knocked at someone else's door.\n\nThe opening address written 'in rain' establishes:",
+  "options": [
+    "A successful delivery",
+    "Communication threatened by illegibility",
+    "A public announcement",
+    "A property dispute"
+  ],
+  "answerIndex": 1,
+  "explanation": "Rain blurs the address as it is written. The setting makes communication fragile and prepares the theme of failed transmission. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Unsent Letter · Situation",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T06:58:18.626Z"
+}

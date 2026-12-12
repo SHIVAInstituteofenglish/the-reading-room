@@ -1,0 +1,17 @@
+{
+  "id": "6c6ed3c58c419812a6ea2b410bb331aa6066183e605ac15a3f3a6dfd9e57b6f2",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 28,
+  "question": "UNSEEN POEM 6: River Census\nThe river counts the bridge's feet,\nThen loses numbers at the bend.\nA fisherman repairs his net;\nThe water will not name an end.\n\nThe fisherman repairing his net provides a counterpoint because he:",
+  "options": [
+    "Controls the river's course",
+    "Rejects nature",
+    "Makes a practical repair amid an uncontainable flow",
+    "Explains the river's destination"
+  ],
+  "answerIndex": 2,
+  "explanation": "The fisherman mends a finite tool while the river continues beyond counting. The juxtaposition sets labour against ongoing movement. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "River Census · Juxtaposition",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T05:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f6daa07fe5e2a77d910a7a98081d5f744356f84c366d58fdb410d7f182de9bdf",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 35,
+  "question": "In Sonnet 116, what does the 'ever-fixed mark' most strongly suggest?",
+  "options": [
+    "A steadfast guide or beacon",
+    "A changing fashion",
+    "A royal seal of ownership",
+    "A temporary passion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The image presents true love as a stable point that withstands storms and change.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T03:58:18.626Z"
+}

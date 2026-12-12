@@ -1,0 +1,17 @@
+{
+  "id": "ce58647fe2bd2a864d9499114c0a10a07d2b690a0aef06c8f456e87ce01267c5",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 43,
+  "question": "Auden’s early intellectual engagement was notably influenced by",
+  "options": [
+    "Only classical mythology",
+    "Only Christian theology",
+    "Only Renaissance humanism",
+    "Marx and Freud"
+  ],
+  "answerIndex": 3,
+  "explanation": "Marxist social analysis and Freudian psychology are important contexts for much of Auden’s early work.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T04:58:18.626Z"
+}

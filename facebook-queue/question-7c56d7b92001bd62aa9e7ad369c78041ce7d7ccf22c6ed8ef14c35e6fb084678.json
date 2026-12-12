@@ -1,0 +1,17 @@
+{
+  "id": "7c56d7b92001bd62aa9e7ad369c78041ce7d7ccf22c6ed8ef14c35e6fb084678",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 7,
+  "question": "The Book of the Duchess commemorates?",
+  "options": [
+    "Blanche of Lancaster",
+    "Anne of Bohemia",
+    "Philippa of Hainault",
+    "Joan of Kent"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is widely read as an elegy for Blanche, wife of John of Gaunt.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T18:58:18.626Z"
+}

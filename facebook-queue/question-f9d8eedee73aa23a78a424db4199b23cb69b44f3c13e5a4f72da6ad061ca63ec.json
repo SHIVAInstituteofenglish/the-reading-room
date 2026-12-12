@@ -1,0 +1,17 @@
+{
+  "id": "f9d8eedee73aa23a78a424db4199b23cb69b44f3c13e5a4f72da6ad061ca63ec",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 5,
+  "question": "The shifts in “Ode to a Nightingale” reveal",
+  "options": [
+    "a changing emotional and imaginative argument",
+    "a fixed allegorical code",
+    "a bird’s biography",
+    "no speaking consciousness"
+  ],
+  "answerIndex": 0,
+  "explanation": "The ode develops through shifts of mood and thought.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T12:58:18.626Z"
+}

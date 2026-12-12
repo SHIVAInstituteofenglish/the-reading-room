@@ -1,0 +1,17 @@
+{
+  "id": "070bf2197a06d27e11b7ca3fbdb411b751e1a5da3727168260a464335fc3c140",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 34,
+  "question": "Which statement best describes the “intentional fallacy”?",
+  "options": [
+    "A poem must be read only through biography",
+    "Every interpretation is equally valid",
+    "The author’s intention is not the final standard for judging a literary work",
+    "Historical context is irrelevant"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wimsatt and Beardsley argue that a work’s meaning and value cannot be settled simply by appealing to authorial intention.",
+  "topic": "New Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T18:58:18.626Z"
+}

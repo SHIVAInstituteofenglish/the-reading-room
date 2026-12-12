@@ -1,0 +1,17 @@
+{
+  "id": "7f5786fb8d452838bf122e56d95fe882d3b4133737f0c48f0e515697653d4322",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 42,
+  "question": "“Unheard melodies are sweeter” privileges",
+  "options": [
+    "historical sound records",
+    "sensory certainty",
+    "public performance",
+    "music imagined by the mind"
+  ],
+  "answerIndex": 3,
+  "explanation": "Keats contrasts sensory experience with ideal music conceived by imagination. This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T12:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6b4cae735d0beb9ba390f02b1d45bb588fa572447f29fdf7d03c98c8a38a6afb",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 34,
+  "question": "‘Background, Casually’ is primarily:",
+  "options": [
+    "Pastoral elegy",
+    "Autobiographical poem of identity and belonging",
+    "Royal monologue",
+    "Devotional hymn"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem surveys personal history, alienation, identity and acceptance of an Indian location.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T00:28:18.626Z"
+}

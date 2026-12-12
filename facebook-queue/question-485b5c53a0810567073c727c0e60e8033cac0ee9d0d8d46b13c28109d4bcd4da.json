@@ -1,0 +1,17 @@
+{
+  "id": "485b5c53a0810567073c727c0e60e8033cac0ee9d0d8d46b13c28109d4bcd4da",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 17,
+  "question": "A single 'chain' is taken as proof of political oppression. Best critical response?",
+  "options": [
+    "Test the claim against context, recurrence, agency and related details.",
+    "Accept the universal symbol.",
+    "Reject all political symbolism.",
+    "Replace it with biography."
+  ],
+  "answerIndex": 0,
+  "explanation": "Interpretive claims require converging evidence; one conventional association is not enough.",
+  "topic": "Method",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T21:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b34003ded0e3eb468693a8be99b8f63133201c0c731bca1b74e8b613c24ffae3",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 48,
+  "question": "Which pair of words is synonymous? Word set: inherent, intrinsic, extrinsic, incidental.",
+  "options": [
+    "extrinsic — incidental",
+    "inherent — extrinsic",
+    "intrinsic — incidental",
+    "inherent — intrinsic"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both mean belonging essentially to something.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T10:28:18.626Z"
+}

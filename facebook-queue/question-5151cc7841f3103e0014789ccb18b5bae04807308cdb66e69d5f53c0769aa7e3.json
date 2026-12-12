@@ -1,0 +1,17 @@
+{
+  "id": "5151cc7841f3103e0014789ccb18b5bae04807308cdb66e69d5f53c0769aa7e3",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 15,
+  "question": "“I celebrate myself, and sing myself” opens:",
+  "options": [
+    "Whitman’s “When Lilacs Last in the Dooryard Bloom’d”",
+    "Walt Whitman’s “Song of Myself”",
+    "Poe’s “The Raven”",
+    "Longfellow’s “A Psalm of Life”"
+  ],
+  "answerIndex": 1,
+  "explanation": "The opening of “Song of Myself” establishes Whitman’s expansive, democratic first-person voice.",
+  "topic": "Whitman",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T09:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "caca89fb164e6a1064e73328e77e2f6b22ae0a2f4c28c03df6c651fa31795c3d",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 43,
+  "question": "Yeats served as an Irish Free State senator from:",
+  "options": [
+    "1916 to 1920",
+    "1928 to 1939",
+    "1922 to 1928",
+    "1904 to 1910"
+  ],
+  "answerIndex": 2,
+  "explanation": "Yeats was appointed to the first Senate in 1922 and served until 1928.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T03:58:18.626Z"
+}

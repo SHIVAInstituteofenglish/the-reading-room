@@ -1,0 +1,17 @@
+{
+  "id": "6ade19b9a1f022ce05642a0bbd9deb68da93d7c89a882cdb5fc8eee67bcaa3c0",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 34,
+  "question": "In The Shield of Achilles, the shield is made by",
+  "options": [
+    "Ares",
+    "Apollo",
+    "Hephaestus",
+    "Hermes"
+  ],
+  "answerIndex": 2,
+  "explanation": "In Homer’s account Hephaestus forges Achilles’ shield; Auden reshapes the scene.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T00:28:18.626Z"
+}

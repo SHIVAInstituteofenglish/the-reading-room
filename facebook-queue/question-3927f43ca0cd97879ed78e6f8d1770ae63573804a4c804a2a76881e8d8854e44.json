@@ -1,0 +1,17 @@
+{
+  "id": "3927f43ca0cd97879ed78e6f8d1770ae63573804a4c804a2a76881e8d8854e44",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 3,
+  "question": "The Norman Conquest of England took place in:",
+  "options": [
+    "1016",
+    "1066",
+    "1215",
+    "1485"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Norman Conquest followed the Battle of Hastings in 1066.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T04:58:18.626Z"
+}

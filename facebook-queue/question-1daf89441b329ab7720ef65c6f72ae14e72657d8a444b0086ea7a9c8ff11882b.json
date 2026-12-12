@@ -1,0 +1,17 @@
+{
+  "id": "1daf89441b329ab7720ef65c6f72ae14e72657d8a444b0086ea7a9c8ff11882b",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 16,
+  "question": "Absalom represents?",
+  "options": [
+    "James Duke of York",
+    "Duke of Monmouth",
+    "Charles II",
+    "Shaftesbury"
+  ],
+  "answerIndex": 1,
+  "explanation": "Absalom represents James Scott, Duke of Monmouth.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T07:28:18.626Z"
+}

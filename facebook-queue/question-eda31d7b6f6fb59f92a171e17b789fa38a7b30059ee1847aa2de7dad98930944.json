@@ -1,0 +1,17 @@
+{
+  "id": "eda31d7b6f6fb59f92a171e17b789fa38a7b30059ee1847aa2de7dad98930944",
+  "file": "people-development-environment.html",
+  "number": 27,
+  "question": "PM2.5 refers to particles with aerodynamic diameter",
+  "options": [
+    "At or below about 2.5 micrometres",
+    "Exactly 25 micrometres",
+    "At least 100 micrometres",
+    "Visible to the naked eye only"
+  ],
+  "answerIndex": 0,
+  "explanation": "PM2.5 comprises fine inhalable particles 2.5 μm or smaller.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T17:28:18.626Z"
+}

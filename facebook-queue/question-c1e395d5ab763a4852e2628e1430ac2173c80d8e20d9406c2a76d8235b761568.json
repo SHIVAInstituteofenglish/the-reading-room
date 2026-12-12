@@ -1,0 +1,17 @@
+{
+  "id": "c1e395d5ab763a4852e2628e1430ac2173c80d8e20d9406c2a76d8235b761568",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 47,
+  "question": "POEM 10: Archive of Breath\nThe archive stores the ruler's speech\nin acid-free and numbered files.\nOutside, old women hum the tune\nthat never entered any book.\nA child records it on a phone;\nthe past acquires another shelf.\n\nThe acid-free files suggest that the archive's preservation is:",
+  "options": [
+    "Entirely neutral and inclusive",
+    "Materially careful but selective in what it records",
+    "A rejection of written documents",
+    "A form of oral performance"
+  ],
+  "answerIndex": 1,
+  "explanation": "The files are carefully preserved, yet the women's tune never entered the book. The poem distinguishes technical preservation from representational completeness: an archive can conserve what it has selected while excluding other voices. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "Archive of Breath · Archive critique",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T03:28:18.626Z"
+}

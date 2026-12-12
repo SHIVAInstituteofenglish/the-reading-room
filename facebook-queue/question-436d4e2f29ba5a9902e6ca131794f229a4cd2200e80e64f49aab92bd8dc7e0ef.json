@@ -1,0 +1,17 @@
+{
+  "id": "436d4e2f29ba5a9902e6ca131794f229a4cd2200e80e64f49aab92bd8dc7e0ef",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 32,
+  "question": "‘Binsey Poplars’ laments:",
+  "options": [
+    "The felling of a stand of poplar trees",
+    "The destruction of a cathedral",
+    "The loss of a ship at sea",
+    "The decline of Oxford University"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem mourns the cutting down of poplars near Binsey and the irreversible loss of their beauty.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T09:28:18.626Z"
+}

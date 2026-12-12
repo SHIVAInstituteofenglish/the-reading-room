@@ -1,0 +1,17 @@
+{
+  "id": "5af65b77a3eb23f3ccc7f6442fbbd67698b48a3fa83f890944aa5d13b850350b",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 12,
+  "question": "Vamana’s aphorism ‘Ritiratma kavyasya’ means",
+  "options": [
+    "Rasa is the only source of drama",
+    "Poetry must imitate history",
+    "Plot is the soul of tragedy",
+    "Riti is the soul of poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Vamana identifies riti, the distinctive configuration of style, as the soul of poetry.",
+  "topic": "Riti",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T00:28:18.626Z"
+}

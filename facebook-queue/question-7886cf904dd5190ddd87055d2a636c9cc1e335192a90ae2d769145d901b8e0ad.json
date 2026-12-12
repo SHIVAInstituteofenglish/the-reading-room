@@ -1,0 +1,17 @@
+{
+  "id": "7886cf904dd5190ddd87055d2a636c9cc1e335192a90ae2d769145d901b8e0ad",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 15,
+  "question": "A line of three feet is",
+  "options": [
+    "Dimeter",
+    "Tetrameter",
+    "Trimeter",
+    "Pentameter"
+  ],
+  "answerIndex": 2,
+  "explanation": "The prefix tri- means three; therefore trimeter contains three metrical feet in each line.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T05:28:18.626Z"
+}

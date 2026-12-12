@@ -1,0 +1,17 @@
+{
+  "id": "1963173cf1b96ace56d04c7393de738151fe966b0876c1f10088116e00780703",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 50,
+  "question": "Which Kamala Das collection appeared in 1973?",
+  "options": [
+    "Summer in Calcutta",
+    "The Descendants",
+    "The Golden Threshold",
+    "The Old Playhouse and Other Poems"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Old Playhouse and Other Poems is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T04:58:18.626Z"
+}

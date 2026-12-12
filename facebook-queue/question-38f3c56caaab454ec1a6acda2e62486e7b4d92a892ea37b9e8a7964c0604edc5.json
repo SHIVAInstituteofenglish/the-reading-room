@@ -1,0 +1,17 @@
+{
+  "id": "38f3c56caaab454ec1a6acda2e62486e7b4d92a892ea37b9e8a7964c0604edc5",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 34,
+  "question": "The Waste Land publication year",
+  "options": [
+    "1912",
+    "1922",
+    "1939",
+    "1945"
+  ],
+  "answerIndex": 1,
+  "explanation": "Eliot's The Waste Land appeared in 1922, a landmark year for modernism.",
+  "topic": "Victorian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T05:28:18.626Z"
+}

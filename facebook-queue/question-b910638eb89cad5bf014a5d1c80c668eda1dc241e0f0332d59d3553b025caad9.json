@@ -1,0 +1,17 @@
+{
+  "id": "b910638eb89cad5bf014a5d1c80c668eda1dc241e0f0332d59d3553b025caad9",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 41,
+  "question": "The maqta in a ghazal is",
+  "options": [
+    "The concluding couplet, often containing the takhallus",
+    "The first line",
+    "The recurring refrain",
+    "A sonnet stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "The maqta is the closing couplet and may include the poet’s pen name.",
+  "topic": "World forms",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T14:58:18.626Z"
+}

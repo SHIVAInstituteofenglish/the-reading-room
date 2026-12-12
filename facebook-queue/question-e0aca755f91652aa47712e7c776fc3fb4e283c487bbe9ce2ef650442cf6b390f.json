@@ -1,0 +1,17 @@
+{
+  "id": "e0aca755f91652aa47712e7c776fc3fb4e283c487bbe9ce2ef650442cf6b390f",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 28,
+  "question": "A metaphysical conceit is",
+  "options": [
+    "A repeated end-rhyme",
+    "An internal pause",
+    "An eight-line stanza",
+    "An elaborate, surprising comparison linking unlike domains"
+  ],
+  "answerIndex": 3,
+  "explanation": "The metaphysical conceit is an intricate comparison, as in Donne’s compass conceit in ‘A Valediction: Forbidding Mourning’.",
+  "topic": "Poetic techniques",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T19:28:18.626Z"
+}

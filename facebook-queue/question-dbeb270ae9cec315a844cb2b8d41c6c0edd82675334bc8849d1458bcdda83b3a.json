@@ -1,0 +1,17 @@
+{
+  "id": "dbeb270ae9cec315a844cb2b8d41c6c0edd82675334bc8849d1458bcdda83b3a",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 37,
+  "question": "‘An Irish Airman Foresees His Death’ commemorates:",
+  "options": [
+    "Robert Gregory",
+    "John Butler Yeats",
+    "J. M. Synge",
+    "John O’Leary"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem responds to the death of Robert Gregory, Lady Gregory’s son and an airman.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T00:58:18.626Z"
+}

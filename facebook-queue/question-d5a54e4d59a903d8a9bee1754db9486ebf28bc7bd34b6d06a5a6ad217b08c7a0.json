@@ -1,0 +1,17 @@
+{
+  "id": "d5a54e4d59a903d8a9bee1754db9486ebf28bc7bd34b6d06a5a6ad217b08c7a0",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 30,
+  "question": "Order collections by publication: The Golden Threshold; Ariel; The Striders; North.",
+  "options": [
+    "The Striders → The Golden Threshold → Ariel → North",
+    "The Golden Threshold → The Striders → Ariel → North",
+    "The Golden Threshold → Ariel → The Striders → North",
+    "Ariel → The Striders → The Golden Threshold → North"
+  ],
+  "answerIndex": 2,
+  "explanation": "Naidu’s collection appeared in 1905, Plath’s Ariel in 1965, Ramanujan’s The Striders in 1966 and Heaney’s North in 1975.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T07:28:18.626Z"
+}

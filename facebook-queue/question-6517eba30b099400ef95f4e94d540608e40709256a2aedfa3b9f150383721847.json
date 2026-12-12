@@ -1,0 +1,17 @@
+{
+  "id": "6517eba30b099400ef95f4e94d540608e40709256a2aedfa3b9f150383721847",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 12,
+  "question": "The 1948 Pulitzer Prize in Poetry was awarded to Auden for",
+  "options": [
+    "Another Time",
+    "New Year Letter",
+    "For the Time Being",
+    "The Age of Anxiety"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Pulitzer Prize’s official record names The Age of Anxiety as the 1948 Poetry winner.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T13:28:18.626Z"
+}

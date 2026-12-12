@@ -1,0 +1,17 @@
+{
+  "id": "d667c5c35e557f25420d1786c493392c105984ddc2c55f0f3af6c7ea2060f95e",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 27,
+  "question": "The Vision of Judgment (1822) satirises a poem by:",
+  "options": [
+    "Robert Southey",
+    "William Wordsworth",
+    "Samuel Taylor Coleridge",
+    "Walter Scott"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron’s satire attacks Southey’s A Vision of Judgement, written to celebrate George III.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T17:58:18.626Z"
+}

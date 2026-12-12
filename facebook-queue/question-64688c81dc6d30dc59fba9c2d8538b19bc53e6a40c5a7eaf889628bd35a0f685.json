@@ -1,0 +1,17 @@
+{
+  "id": "64688c81dc6d30dc59fba9c2d8538b19bc53e6a40c5a7eaf889628bd35a0f685",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 25,
+  "question": "Which collection explores Mumbai's urban spaces and marginal lives?",
+  "options": [
+    "The Striders",
+    "Kala Ghoda Poems",
+    "The Old Playhouse",
+    "The Descendants"
+  ],
+  "answerIndex": 1,
+  "explanation": "Kala Ghoda Poems is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T16:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f11b4a9d45907f12f9e4ba885adb498b01b2de6c663032f88f2dc2d71c60e775",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 28,
+  "question": "Rain means renewal in one poem and surveillance in another. Compare:",
+  "options": [
+    "Universal sadness",
+    "Weather-word count",
+    "Assumed influence",
+    "Image clusters, setting and tone"
+  ],
+  "answerIndex": 3,
+  "explanation": "The motif’s function depends on surrounding imagery and tone. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T10:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dd350fbff313e2450c66f73c23add1dbaceff0994ea4d9f174b251f8618b043d",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 25,
+  "question": "One poem presents exile as chosen, another imposed. Evidence:",
+  "options": [
+    "Verbs of agency and coercion in context",
+    "Birth dates",
+    "Length",
+    "Shared journey image"
+  ],
+  "answerIndex": 0,
+  "explanation": "Agency and constraint should be established through textual evidence.",
+  "topic": "Exile",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T08:58:18.626Z"
+}

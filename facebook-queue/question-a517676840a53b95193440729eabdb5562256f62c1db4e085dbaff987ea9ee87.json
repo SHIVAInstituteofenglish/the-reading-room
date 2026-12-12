@@ -1,0 +1,17 @@
+{
+  "id": "a517676840a53b95193440729eabdb5562256f62c1db4e085dbaff987ea9ee87",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 48,
+  "question": "Hugh Selwyn Mauberley (1920) was written by:",
+  "options": [
+    "T. S. Eliot",
+    "Ezra Pound",
+    "W. B. Yeats",
+    "D. H. Lawrence"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pound’s sequence critiques literary culture and modern society.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T05:28:18.626Z"
+}

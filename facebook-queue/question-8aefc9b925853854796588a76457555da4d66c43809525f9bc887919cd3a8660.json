@@ -1,0 +1,17 @@
+{
+  "id": "8aefc9b925853854796588a76457555da4d66c43809525f9bc887919cd3a8660",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 37,
+  "question": "The Beat poets are associated with",
+  "options": [
+    "experimentation, spontaneity and dissent from post-war conformity",
+    "Augustan decorum and closed couplets",
+    "courtly Petrarchan idealisation",
+    "Victorian faith in industrial progress"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Beat movement challenged conformity through spontaneous forms, performance, travel and countercultural critique.",
+  "topic": "Post-war",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T22:28:18.626Z"
+}

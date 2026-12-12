@@ -1,0 +1,17 @@
+{
+  "id": "f6b8057adf0124fc379e5f169a0b27cca2f9dff1fcfae6bfe7a23a414d7c1209",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 37,
+  "question": "Which stanza pattern is common in traditional ballads?",
+  "options": [
+    "Alternating four-stress and three-stress lines in a quatrain",
+    "Four lines of iambic pentameter",
+    "An octave and sestet",
+    "Eight lines ABABABCC"
+  ],
+  "answerIndex": 0,
+  "explanation": "The common ballad stanza alternates four-stress and three-stress lines.",
+  "topic": "Ballad",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T05:58:18.626Z"
+}

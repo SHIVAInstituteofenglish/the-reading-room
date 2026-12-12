@@ -1,0 +1,17 @@
+{
+  "id": "1f1933674bfb8c8fead36fee891eb06ea40896c780a73a280923d22e55befa99",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 33,
+  "question": "How does Coleridge distinguish fancy from imagination?",
+  "options": [
+    "Fancy is associative and mechanical, while imagination is vital and transformative",
+    "Fancy is moral, imagination is immoral",
+    "Fancy belongs only to prose, imagination only to verse",
+    "There is no distinction between them"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fancy is a fixed, aggregative power drawing on memory and association; imagination is organic and transformative, producing unity.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T16:28:18.626Z"
+}

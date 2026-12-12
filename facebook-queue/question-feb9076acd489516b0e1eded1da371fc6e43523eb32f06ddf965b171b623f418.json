@@ -1,0 +1,17 @@
+{
+  "id": "feb9076acd489516b0e1eded1da371fc6e43523eb32f06ddf965b171b623f418",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 3,
+  "question": "Toru Dutt’s ‘Our Casuarina Tree’ meditates especially on",
+  "options": [
+    "Industrial machinery",
+    "Court politics",
+    "Memory, childhood, loss and poetic remembrance",
+    "Urban bureaucracy"
+  ],
+  "answerIndex": 2,
+  "explanation": "The casuarina tree becomes a mnemonic and emotional centre, joining personal memory to elegiac reflection and poetic survival.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T21:58:18.626Z"
+}

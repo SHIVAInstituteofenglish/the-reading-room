@@ -1,0 +1,17 @@
+{
+  "id": "df9edd154cdb37efe4f2369b62d5d4bd8ff8ec7ffb9d8cd53ff21ec56b3c9887",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 46,
+  "question": "Which writer was a close friend and collaborator in Pope's Scriblerian circle?",
+  "options": [
+    "Jonathan Swift",
+    "William Wordsworth",
+    "Samuel Richardson",
+    "Thomas Gray"
+  ],
+  "answerIndex": 0,
+  "explanation": "Swift was one of Pope's important friends and fellow Scriblerians; their shared satirical interests shaped the period's literary culture.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T06:58:18.626Z"
+}

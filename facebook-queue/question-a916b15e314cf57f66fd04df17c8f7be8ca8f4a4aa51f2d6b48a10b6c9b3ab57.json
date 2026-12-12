@@ -1,0 +1,17 @@
+{
+  "id": "a916b15e314cf57f66fd04df17c8f7be8ca8f4a4aa51f2d6b48a10b6c9b3ab57",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 29,
+  "question": "A masculine line ending concludes with",
+  "options": [
+    "A stressed syllable",
+    "An unstressed syllable after the final stress",
+    "Two unstressed syllables",
+    "A feminine rhyme only"
+  ],
+  "answerIndex": 0,
+  "explanation": "A masculine ending closes on a stressed syllable.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T12:28:18.626Z"
+}

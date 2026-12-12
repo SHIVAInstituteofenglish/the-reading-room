@@ -1,0 +1,17 @@
+{
+  "id": "9d373afe36e7edb22801e3ef1e2963444c5e38f01c2351a8e1d8d281279c3ed5",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 49,
+  "question": "A postcolonial reading of a poem should first attend to",
+  "options": [
+    "how language, power, history and cultural location shape its meanings",
+    "the assumption that all speakers are autobiographical",
+    "metrical pattern alone",
+    "the removal of historical context"
+  ],
+  "answerIndex": 0,
+  "explanation": "Postcolonial interpretation relates textual choices to histories of empire, power and cultural negotiation without reducing the poem to context alone.",
+  "topic": "Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T04:28:18.626Z"
+}

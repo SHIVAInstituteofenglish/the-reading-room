@@ -1,0 +1,17 @@
+{
+  "id": "1bda11c57d9f729febbdcd5a270a4c8c522dd69f8acf965f8512a172bc7e8bd7",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 49,
+  "question": "A line break before a word with two possible grammatical functions may create",
+  "options": [
+    "A momentary syntactic ambiguity that the next line may resolve or complicate",
+    "A guarantee that every line has the same syllable count",
+    "The reader's freedom from interpreting syntax",
+    "A necessary example of prose poetry"
+  ],
+  "answerIndex": 0,
+  "explanation": "A strategically placed line break can suspend grammatical resolution and make the reader entertain competing parses.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T13:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5cf913fff8c5780bad99355f31f314b8ea08270985360b1b15cc2bc82cb1d94c",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 46,
+  "question": "What is the most accurate description of A Lover's Complaint?",
+  "options": [
+    "A narrative poem appended to the 1609 Sonnets quarto",
+    "A sonnet sequence published in 1593",
+    "A prose preface to Venus and Adonis",
+    "A play about the Roman republic"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Lover's Complaint is a 329-line narrative poem printed after the sonnets in the 1609 quarto.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T09:28:18.626Z"
+}

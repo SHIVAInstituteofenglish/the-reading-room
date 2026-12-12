@@ -1,0 +1,17 @@
+{
+  "id": "268a63b1f00097d63d17f3584058b579c347fa3f6f9551277546cdeebfe91fc4",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 38,
+  "question": "The Ring and the Book is based on:",
+  "options": [
+    "A seventeenth-century Roman murder case and its trial documents",
+    "The legend of King Arthur",
+    "The life of a medieval English king",
+    "A Greek tragedy by Sophocles"
+  ],
+  "answerIndex": 0,
+  "explanation": "Browning transformed the Old Yellow Book, a collection of documents about the 1698 Franceschini murder trial in Rome, into a long verse narrative.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T17:58:18.626Z"
+}

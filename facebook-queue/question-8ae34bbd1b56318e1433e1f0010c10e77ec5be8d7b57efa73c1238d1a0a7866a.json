@@ -1,0 +1,17 @@
+{
+  "id": "8ae34bbd1b56318e1433e1f0010c10e77ec5be8d7b57efa73c1238d1a0a7866a",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 43,
+  "question": "A useful distinction between a period label and a movement label is that",
+  "options": [
+    "both always describe a single year",
+    "a movement can only be defined by geography",
+    "a period marks a broad historical span, while a movement identifies shared artistic tendencies",
+    "a period is always a poetic form"
+  ],
+  "answerIndex": 2,
+  "explanation": "Historical periods and artistic movements overlap but describe different kinds of classification.",
+  "topic": "Historical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T01:28:18.626Z"
+}

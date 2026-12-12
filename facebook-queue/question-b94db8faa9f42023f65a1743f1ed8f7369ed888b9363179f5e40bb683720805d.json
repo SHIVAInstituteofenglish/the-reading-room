@@ -1,0 +1,17 @@
+{
+  "id": "b94db8faa9f42023f65a1743f1ed8f7369ed888b9363179f5e40bb683720805d",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 7,
+  "question": "Marvell's poetry collection was first published in book form",
+  "options": [
+    "during his Cambridge years",
+    "in 1650 under his supervision",
+    "posthumously in 1681",
+    "in 1700 by John Dryden"
+  ],
+  "answerIndex": 2,
+  "explanation": "Miscellaneous Poems appeared in 1681, three years after Marvell's death; his wife Mary was associated with its publication.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T13:28:18.626Z"
+}

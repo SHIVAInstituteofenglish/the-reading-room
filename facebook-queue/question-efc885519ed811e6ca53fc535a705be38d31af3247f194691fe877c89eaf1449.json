@@ -1,0 +1,17 @@
+{
+  "id": "efc885519ed811e6ca53fc535a705be38d31af3247f194691fe877c89eaf1449",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 33,
+  "question": "Which feature is especially characteristic of Don Juan’s narrator?",
+  "options": [
+    "Digressive, ironic self-conscious commentary",
+    "Complete narrative impersonality",
+    "Strict avoidance of contemporary politics",
+    "A consistently solemn epic register"
+  ],
+  "answerIndex": 0,
+  "explanation": "The narrator repeatedly interrupts the story with digressions, jokes, opinions and reflections on society.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T20:58:18.626Z"
+}

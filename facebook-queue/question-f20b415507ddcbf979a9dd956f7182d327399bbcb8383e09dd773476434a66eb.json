@@ -1,0 +1,17 @@
+{
+  "id": "f20b415507ddcbf979a9dd956f7182d327399bbcb8383e09dd773476434a66eb",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 27,
+  "question": "Deductive validity means",
+  "options": [
+    "conclusion necessarily follows",
+    "premises are popular",
+    "conclusion is persuasive",
+    "premises are true in fact"
+  ],
+  "answerIndex": 0,
+  "explanation": "Validity concerns entailment, not popularity or actual truth.",
+  "topic": "Logical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T05:58:18.626Z"
+}

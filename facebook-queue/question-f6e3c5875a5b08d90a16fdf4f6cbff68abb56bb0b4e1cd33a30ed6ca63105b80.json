@@ -1,0 +1,17 @@
+{
+  "id": "f6e3c5875a5b08d90a16fdf4f6cbff68abb56bb0b4e1cd33a30ed6ca63105b80",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 44,
+  "question": "A dead person is addressed in the present tense. This can:",
+  "options": [
+    "prove the addressee is alive.",
+    "make grammar invalid.",
+    "turn the poem into satire.",
+    "sustain imaginative relation while registering grief's persistence."
+  ],
+  "answerIndex": 3,
+  "explanation": "Present-tense address keeps the dead imaginatively present and resists ordinary temporal separation.",
+  "topic": "Elegy",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T10:58:18.626Z"
+}

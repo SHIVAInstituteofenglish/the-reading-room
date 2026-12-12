@@ -1,0 +1,17 @@
+{
+  "id": "7d72562da3d375e309cb2e4e564f606205a22e4120a5662dad5e8c0ac6098c22",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 26,
+  "question": "The fin de siècle atmosphere in late Victorian poetry often registers",
+  "options": [
+    "confidence in stable imperial progress only",
+    "decadence, uncertainty and aesthetic experimentation",
+    "a return to medieval alliterative verse exclusively",
+    "the disappearance of symbolism"
+  ],
+  "answerIndex": 1,
+  "explanation": "Late-century writing often explores cultural fatigue, instability, decadence and new aesthetic modes.",
+  "topic": "Victorian",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T16:58:18.626Z"
+}

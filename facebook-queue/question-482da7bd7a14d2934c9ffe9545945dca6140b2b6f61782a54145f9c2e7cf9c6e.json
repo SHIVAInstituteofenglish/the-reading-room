@@ -1,0 +1,17 @@
+{
+  "id": "482da7bd7a14d2934c9ffe9545945dca6140b2b6f61782a54145f9c2e7cf9c6e",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 21,
+  "question": "The calm narration in “Porphyria’s Lover” is disturbing because",
+  "options": [
+    "tone and violence expose an unreliable consciousness",
+    "the speaker shows remorse",
+    "a judge narrates",
+    "events are comic"
+  ],
+  "answerIndex": 0,
+  "explanation": "The composed voice makes the speaker’s rationalisations unsettling.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T20:58:18.626Z"
+}

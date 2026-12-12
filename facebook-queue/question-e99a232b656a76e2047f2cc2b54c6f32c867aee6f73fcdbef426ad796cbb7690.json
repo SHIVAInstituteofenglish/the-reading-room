@@ -1,0 +1,17 @@
+{
+  "id": "e99a232b656a76e2047f2cc2b54c6f32c867aee6f73fcdbef426ad796cbb7690",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 8,
+  "question": "Which work is a verse play by Auden and Isherwood?",
+  "options": [
+    "The Orators",
+    "The Age of Anxiety",
+    "For the Time Being",
+    "The Dog Beneath the Skin"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Dog Beneath the Skin (1935) was written collaboratively by Auden and Isherwood.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T11:28:18.626Z"
+}

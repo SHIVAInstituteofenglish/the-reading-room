@@ -1,0 +1,17 @@
+{
+  "id": "ea89588aadfbb8be7515dd3a98397d1a59772cdcf99c038fce99344ab2cdb6b2",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 35,
+  "question": "Harsh consonant clusters accompany machinery. This is:",
+  "options": [
+    "Always onomatopoeia",
+    "Proof of monologue",
+    "Sound patterning reinforcing mechanical texture",
+    "Metrical substitution"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sound texture may reinforce represented experience but needs contextual explanation.",
+  "topic": "Sound",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T13:58:18.626Z"
+}

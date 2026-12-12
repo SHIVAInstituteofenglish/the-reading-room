@@ -1,0 +1,17 @@
+{
+  "id": "151ceb8075868ec003dbc38bf6121a060bfaef94f802ce572ac9b303e5cdcf43",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 32,
+  "question": "Which literary tradition or movement is most closely associated with Faiz Ahmad Faiz in this context?",
+  "options": [
+    "Urdu and Persian ghazal",
+    "Generation of 1927",
+    "German-language modern poetry",
+    "Progressive Urdu poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Faiz fuses romantic lyric idioms with progressive politics and resistance to oppression.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T12:58:18.626Z"
+}

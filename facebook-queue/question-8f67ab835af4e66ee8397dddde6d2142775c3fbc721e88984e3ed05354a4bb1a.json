@@ -1,0 +1,17 @@
+{
+  "id": "8f67ab835af4e66ee8397dddde6d2142775c3fbc721e88984e3ed05354a4bb1a",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 36,
+  "question": "Who distinguishes between “the implied author” and the narrator in narrative theory?",
+  "options": [
+    "Gérard Genette",
+    "Mikhail Bakhtin",
+    "Wayne C. Booth",
+    "Northrop Frye"
+  ],
+  "answerIndex": 2,
+  "explanation": "Booth’s The Rhetoric of Fiction develops the implied author as an organising principle inferred from the work.",
+  "topic": "Narrative theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T19:58:18.626Z"
+}

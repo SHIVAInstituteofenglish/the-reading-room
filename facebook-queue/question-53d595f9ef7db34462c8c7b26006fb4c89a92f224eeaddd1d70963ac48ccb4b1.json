@@ -1,0 +1,17 @@
+{
+  "id": "53d595f9ef7db34462c8c7b26006fb4c89a92f224eeaddd1d70963ac48ccb4b1",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 33,
+  "question": "Clearances is a sonnet sequence associated with the death of Heaney’s?",
+  "options": [
+    "Mother",
+    "Brother",
+    "Father",
+    "Wife"
+  ],
+  "answerIndex": 0,
+  "explanation": "Clearances, in The Haw Lantern, is a sequence of sonnets remembering Heaney’s mother and their shared domestic life.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T18:28:18.626Z"
+}

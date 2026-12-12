@@ -1,0 +1,17 @@
+{
+  "id": "dd6e2fd34c336654c0255242efe91a134213561afb0a8f5f502bc912e068dc84",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 36,
+  "question": "The poem's composition is best understood as:",
+  "options": [
+    "A process involving stages and debated dates",
+    "A single securely dated year",
+    "A post-1600 project",
+    "A translation of Chaucer"
+  ],
+  "answerIndex": 0,
+  "explanation": "The multiple recensions suggest development over time; precise chronology remains debated.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T03:28:18.626Z"
+}

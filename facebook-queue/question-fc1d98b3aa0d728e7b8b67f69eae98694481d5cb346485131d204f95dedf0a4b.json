@@ -1,0 +1,17 @@
+{
+  "id": "fc1d98b3aa0d728e7b8b67f69eae98694481d5cb346485131d204f95dedf0a4b",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 35,
+  "question": "Central question in the Wife of Bath’s Tale?",
+  "options": [
+    "What women most desire",
+    "Who owns the land",
+    "Whether knights should fight",
+    "How kings gain fame"
+  ],
+  "answerIndex": 0,
+  "explanation": "The answer centres on sovereignty within marriage.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T08:58:18.626Z"
+}

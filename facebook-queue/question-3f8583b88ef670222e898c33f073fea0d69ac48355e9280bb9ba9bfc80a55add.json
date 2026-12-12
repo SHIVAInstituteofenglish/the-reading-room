@@ -1,0 +1,17 @@
+{
+  "id": "3f8583b88ef670222e898c33f073fea0d69ac48355e9280bb9ba9bfc80a55add",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 47,
+  "question": "Who wrote The Great Enigma?",
+  "options": [
+    "Kahlil Gibran",
+    "Tomas Tranströmer",
+    "Harlem Renaissance",
+    "Negritude"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tranströmer received the 2011 Nobel Prize for condensed images opening fresh perspectives on reality.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T20:28:18.626Z"
+}

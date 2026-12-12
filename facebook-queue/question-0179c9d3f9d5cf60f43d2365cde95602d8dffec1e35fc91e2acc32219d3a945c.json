@@ -1,0 +1,17 @@
+{
+  "id": "0179c9d3f9d5cf60f43d2365cde95602d8dffec1e35fc91e2acc32219d3a945c",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 31,
+  "question": "‘Love Came Down at Christmas’ is associated with which collection?",
+  "options": [
+    "1872",
+    "1881",
+    "Time Flies",
+    "1892"
+  ],
+  "answerIndex": 2,
+  "explanation": "The devotional lyric appears in Time Flies (1885).",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T03:28:18.626Z"
+}

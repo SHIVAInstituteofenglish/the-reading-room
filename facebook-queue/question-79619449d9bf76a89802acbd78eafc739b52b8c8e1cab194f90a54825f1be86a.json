@@ -1,0 +1,17 @@
+{
+  "id": "79619449d9bf76a89802acbd78eafc739b52b8c8e1cab194f90a54825f1be86a",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 10,
+  "question": "Which was among his first two poetry collections?",
+  "options": [
+    "Bare Face",
+    "Close the Sky, Ten by Ten",
+    "A Whiteness of Bone",
+    "Shadow Space"
+  ],
+  "answerIndex": 1,
+  "explanation": "Close the Sky, Ten by Ten was one of the first two volumes published in 1971.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T02:28:18.626Z"
+}

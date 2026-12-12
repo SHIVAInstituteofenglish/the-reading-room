@@ -1,0 +1,17 @@
+{
+  "id": "60f451d3f068d9e9be3152ea85a294068090c668d7af7f1d6b84b95454e2fc9c",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 3,
+  "question": "At the age of fourteen, Blake was apprenticed to:",
+  "options": [
+    "Thomas Phillips",
+    "James Basire",
+    "Joshua Reynolds",
+    "Henry Fuseli"
+  ],
+  "answerIndex": 1,
+  "explanation": "Blake became an apprentice to the engraver James Basire, gaining technical skills that shaped his later illuminated printing.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T09:58:18.626Z"
+}

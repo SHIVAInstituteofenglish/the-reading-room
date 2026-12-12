@@ -1,0 +1,17 @@
+{
+  "id": "51675e646f9aeb860b233fa4af4f14ecb88118d3b6c1f7f540bd74afed501afe",
+  "file": "chronology-400-british-literature.html",
+  "number": 25,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Paradise Lost; Robinson Crusoe; Pride and Prejudice; Oliver Twist",
+  "options": [
+    "Paradise Lost (1667) → Robinson Crusoe (1719) → Pride and Prejudice (1813) → Oliver Twist (1837)",
+    "Oliver Twist (1837) → Pride and Prejudice (1813) → Robinson Crusoe (1719) → Paradise Lost (1667)",
+    "Robinson Crusoe (1719) → Paradise Lost (1667) → Pride and Prejudice (1813) → Oliver Twist (1837)",
+    "Paradise Lost (1667) → Pride and Prejudice (1813) → Robinson Crusoe (1719) → Oliver Twist (1837)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Paradise Lost (1667) → Robinson Crusoe (1719) → Pride and Prejudice (1813) → Oliver Twist (1837). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T08:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "36663d56cf6c8a62db6e3daec3f87429d90b9f2b182756ee4b96cec1f98ad356",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 9,
+  "question": "The Shepheardes Calender (1579) was written by:",
+  "options": [
+    "Edmund Spenser",
+    "Christopher Marlowe",
+    "George Gascoigne",
+    "Walter Raleigh"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser’s twelve eclogues, one for each month, established his reputation and display pastoral and allegorical modes.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T09:58:18.626Z"
+}

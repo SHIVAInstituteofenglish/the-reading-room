@@ -1,0 +1,17 @@
+{
+  "id": "e964ae66319dd5b430781995f96093733d723e3edf42e7b3a973e9ee6b500a17",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 44,
+  "question": "A theme connecting her poetry and prose?",
+  "options": [
+    "Naval warfare",
+    "European feudal law",
+    "Roman architecture",
+    "The female self negotiating desire, identity and social constraint"
+  ],
+  "answerIndex": 3,
+  "explanation": "Across genres, Das returns to womanhood, desire, identity and social convention.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "336df4a8510ef014a38ecc0d3400cf81f82c432b4ea9f849ae4f0f71e27a3038",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 27,
+  "question": "‘What do you sell, O ye merchants?’ opens:",
+  "options": [
+    "The Soul’s Prayer",
+    "The Gift of India",
+    "In the Bazaars of Hyderabad",
+    "The Queen’s Rival"
+  ],
+  "answerIndex": 2,
+  "explanation": "The opening question establishes the call-and-response structure of the poem.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T14:28:18.626Z"
+}

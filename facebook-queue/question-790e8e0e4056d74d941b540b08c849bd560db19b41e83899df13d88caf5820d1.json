@@ -1,0 +1,17 @@
+{
+  "id": "790e8e0e4056d74d941b540b08c849bd560db19b41e83899df13d88caf5820d1",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 37,
+  "question": "A city is represented through fragments of overheard speech in several languages. What is the formal effect?",
+  "options": [
+    "A precise reading connects the textual feature to a plausible effect in context.",
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage."
+  ],
+  "answerIndex": 0,
+  "explanation": "Polyphony stages urban plurality without granting one voice complete authority.",
+  "topic": "Polyphony",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T15:58:18.626Z"
+}

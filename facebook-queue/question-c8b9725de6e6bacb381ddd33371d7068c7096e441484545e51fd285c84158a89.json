@@ -1,0 +1,17 @@
+{
+  "id": "c8b9725de6e6bacb381ddd33371d7068c7096e441484545e51fd285c84158a89",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 36,
+  "question": "The sole surviving Beowulf manuscript",
+  "options": [
+    "Is the Ellesmere manuscript",
+    "Was first printed in 1590",
+    "Is a Middle English romance",
+    "Is in the Nowell Codex, part of Cotton Vitellius A.xv"
+  ],
+  "answerIndex": 3,
+  "explanation": "The sole surviving Beowulf manuscript is in the Nowell Codex, bound within Cotton Vitellius A.xv.",
+  "topic": "Old English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T23:28:18.626Z"
+}

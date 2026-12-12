@@ -1,0 +1,17 @@
+{
+  "id": "f17b7e7de8b9791bebc121ff36189b4ff5d76ed4f1c85a78985a132517db08ba",
+  "file": "research-aptitude.html",
+  "number": 46,
+  "question": "Inferential statistics help",
+  "options": [
+    "Draw population conclusions from sample data",
+    "Describe one interview only",
+    "Remove uncertainty",
+    "Replace sampling"
+  ],
+  "answerIndex": 0,
+  "explanation": "Inference estimates or tests with uncertainty.",
+  "topic": "Analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T11:28:18.626Z"
+}

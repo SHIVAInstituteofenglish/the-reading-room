@@ -1,0 +1,17 @@
+{
+  "id": "7b3526aa1e53ae9eb1f9af8527f9b571d16c1cdf687ea929d2ef88f9a866f2a4",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 40,
+  "question": "Derozio’s public work combined poetry with which other occupations?",
+  "options": [
+    "Painting and architecture",
+    "Medicine and law",
+    "Military service and diplomacy",
+    "Journalism and teaching"
+  ],
+  "answerIndex": 3,
+  "explanation": "Derozio was a poet, teacher and journalist whose writing and educational work were closely connected to the intellectual life of Calcutta.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T14:28:18.626Z"
+}

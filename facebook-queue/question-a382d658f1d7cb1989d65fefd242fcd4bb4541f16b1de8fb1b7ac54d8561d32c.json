@@ -1,0 +1,17 @@
+{
+  "id": "a382d658f1d7cb1989d65fefd242fcd4bb4541f16b1de8fb1b7ac54d8561d32c",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 4,
+  "question": "Malayalam pen name?",
+  "options": [
+    "Sugathakumari",
+    "Lalithambika Antharjanam",
+    "Balamani Amma",
+    "Madhavikutty"
+  ],
+  "answerIndex": 3,
+  "explanation": "Madhavikutty was her Malayalam pen name; her English poetry appeared chiefly as Kamala Das.",
+  "topic": "Pseudonyms",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T04:28:18.626Z"
+}

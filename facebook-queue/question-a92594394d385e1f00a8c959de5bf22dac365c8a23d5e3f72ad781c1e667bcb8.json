@@ -1,0 +1,17 @@
+{
+  "id": "a92594394d385e1f00a8c959de5bf22dac365c8a23d5e3f72ad781c1e667bcb8",
+  "file": "research-aptitude.html",
+  "number": 2,
+  "question": "A problem statement should",
+  "options": [
+    "Report results",
+    "Define issue context and scope",
+    "List references",
+    "Replace objectives"
+  ],
+  "answerIndex": 1,
+  "explanation": "It establishes what is investigated and why.",
+  "topic": "Foundations",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T13:28:18.626Z"
+}

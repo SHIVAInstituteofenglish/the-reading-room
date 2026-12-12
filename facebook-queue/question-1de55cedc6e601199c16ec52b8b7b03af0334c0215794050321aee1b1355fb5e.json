@@ -1,0 +1,17 @@
+{
+  "id": "1de55cedc6e601199c16ec52b8b7b03af0334c0215794050321aee1b1355fb5e",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 36,
+  "question": "Syllabic verse is primarily regulated by",
+  "options": [
+    "The number of stressed syllables",
+    "The number of rhyming pairs",
+    "The number of feet",
+    "The number of syllables per line"
+  ],
+  "answerIndex": 3,
+  "explanation": "Syllabic verse is governed chiefly by syllable count rather than stress pattern.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T15:58:18.626Z"
+}

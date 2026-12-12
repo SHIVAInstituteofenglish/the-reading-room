@@ -1,0 +1,17 @@
+{
+  "id": "1b8dcb0d32af2d41d1054f7408f900c516b5d16ad706b590fb538205bcc452cf",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 13,
+  "question": "Which phrase best captures poetry's ethical purpose in Sidney?",
+  "options": [
+    "To instruct and delight",
+    "To entertain without consequence",
+    "To imitate without judgement",
+    "To preserve court gossip"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney draws on the Horatian principle that poetry should combine pleasure with instruction.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T09:28:18.626Z"
+}

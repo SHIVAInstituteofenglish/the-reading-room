@@ -1,0 +1,17 @@
+{
+  "id": "5ecdd088fe800676c7b802b0138657132cb9d8ac3742ba5cd02c53796253ef8b",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 13,
+  "question": "Wordsworth's 1800 Preface defines poetry as",
+  "options": [
+    "The spontaneous overflow of powerful feelings recollected in tranquillity",
+    "The best words in the best order",
+    "A criticism of life",
+    "A dream within a dream"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth links poetic creation to powerful emotion recollected and shaped through reflective tranquillity.",
+  "topic": "Romanticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T18:58:18.626Z"
+}

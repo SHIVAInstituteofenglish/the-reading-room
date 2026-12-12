@@ -1,0 +1,17 @@
+{
+  "id": "58d4727b7d235540fd4dc9960f97510af88ddf68953614a48eb66b79c7176429",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 41,
+  "question": "Three rioters seeking Death appear in?",
+  "options": [
+    "The Pardoner’s Tale",
+    "The Friar’s Tale",
+    "The Summoner’s Tale",
+    "The Monk’s Tale"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Pardoner’s exemplum follows three rioters who find treasure.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T11:58:18.626Z"
+}

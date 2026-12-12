@@ -1,0 +1,17 @@
+{
+  "id": "103c09fcbabbfa29d9f6b9c512b24a408953cd60830bbd10d3b6182da1431166",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 46,
+  "question": "Spivak’s essay interrogates",
+  "options": [
+    "Whether all speech is grammatical",
+    "Conditions under which marginalised subjects can be represented and heard",
+    "The origin of the English lyric",
+    "Oral poetry’s superiority"
+  ],
+  "answerIndex": 1,
+  "explanation": "Spivak questions structures of representation that mediate subaltern voices and the intellectual’s claim to speak for them.",
+  "topic": "Postcolonial criticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T00:28:18.626Z"
+}

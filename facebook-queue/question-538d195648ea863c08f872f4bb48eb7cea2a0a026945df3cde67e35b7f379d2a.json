@@ -1,0 +1,17 @@
+{
+  "id": "538d195648ea863c08f872f4bb48eb7cea2a0a026945df3cde67e35b7f379d2a",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 10,
+  "question": "“The Tyger” and “The Lamb” explore",
+  "options": [
+    "two monarchs",
+    "innocence, experience and creation",
+    "biographical chronology",
+    "metre alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "The paired poems complicate theology by placing gentleness and fearful energy together.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T15:28:18.626Z"
+}

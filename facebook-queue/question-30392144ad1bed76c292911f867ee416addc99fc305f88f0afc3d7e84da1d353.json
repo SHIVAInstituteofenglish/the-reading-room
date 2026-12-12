@@ -1,0 +1,17 @@
+{
+  "id": "30392144ad1bed76c292911f867ee416addc99fc305f88f0afc3d7e84da1d353",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 24,
+  "question": "Essay proposing context-sensitive thinking?",
+  "options": [
+    "Three Hundred Ramayanas",
+    "Is There an Indian Way of Thinking?",
+    "The Indian Literary Imagination",
+    "The Anxiety of Influence"
+  ],
+  "answerIndex": 1,
+  "explanation": "In this essay Ramanujan examines context-sensitive and context-free modes of thought.",
+  "topic": "Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T16:58:18.626Z"
+}

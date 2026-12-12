@@ -1,0 +1,17 @@
+{
+  "id": "946a3dbd1cf8a95f86f4f9fe68fb32d0b0f876d91081c81e44f0e41cee9ad91d",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 28,
+  "question": "Idylls of the King refers to:",
+  "options": [
+    "A sequence of Arthurian narrative poems",
+    "Greek pastoral songs",
+    "Political satires",
+    "Dramatic monologues about Tudor court"
+  ],
+  "answerIndex": 0,
+  "explanation": "Idylls of the King is Tennyson’s extended poetic reworking of Arthurian legend, published in stages and collected in final form in 1885.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T22:58:18.626Z"
+}

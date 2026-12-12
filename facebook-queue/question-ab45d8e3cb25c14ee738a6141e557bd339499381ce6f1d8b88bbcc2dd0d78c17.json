@@ -1,0 +1,17 @@
+{
+  "id": "ab45d8e3cb25c14ee738a6141e557bd339499381ce6f1d8b88bbcc2dd0d78c17",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 41,
+  "question": "Which publication includes The Eve of St Agnes and Lamia?",
+  "options": [
+    "Lamia, Isabella, The Eve of St Agnes, and Other Poems",
+    "The Examiner",
+    "Poems (1817)",
+    "The Poetical Register"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 1820 volume gathered major narrative poems and odes, including Lamia, Isabella, The Eve of St Agnes and To Autumn.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d59cac7e12fc178b96b3fe6235718f8f5d0f989e46e645788913dcb1073cc7a7",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 22,
+  "question": "Piers's social role is most closely connected with:",
+  "options": [
+    "Honest labour and communal service",
+    "Courtly entertainment",
+    "Military conquest",
+    "Commercial speculation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Piers represents productive work and responsibility within a Christian community.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T20:28:18.626Z"
+}

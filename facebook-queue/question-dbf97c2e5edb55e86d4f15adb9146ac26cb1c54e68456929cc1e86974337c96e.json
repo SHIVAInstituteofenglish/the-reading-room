@@ -1,0 +1,17 @@
+{
+  "id": "dbf97c2e5edb55e86d4f15adb9146ac26cb1c54e68456929cc1e86974337c96e",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 23,
+  "question": "The pardon episode raises questions about:",
+  "options": [
+    "Salvation, authority and the meaning of pardon",
+    "The origin of rhyme royal",
+    "The succession to the throne",
+    "The rules of pilgrimage"
+  ],
+  "answerIndex": 0,
+  "explanation": "The episode challenges simplistic claims about salvation and examines deeds, love and divine grace.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T20:58:18.626Z"
+}

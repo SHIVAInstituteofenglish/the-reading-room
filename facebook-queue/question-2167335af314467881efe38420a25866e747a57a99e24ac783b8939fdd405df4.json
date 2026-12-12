@@ -1,0 +1,17 @@
+{
+  "id": "2167335af314467881efe38420a25866e747a57a99e24ac783b8939fdd405df4",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 8,
+  "question": "Where did Derozio spend an important period of his youth before returning to Calcutta?",
+  "options": [
+    "Murshidabad",
+    "Chandernagore",
+    "Serampore",
+    "Bhagalpur"
+  ],
+  "answerIndex": 3,
+  "explanation": "He spent several years at his uncle’s indigo concern near Bhagalpur, where the landscape and local stories informed his writing.",
+  "topic": "Early life",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T22:28:18.626Z"
+}

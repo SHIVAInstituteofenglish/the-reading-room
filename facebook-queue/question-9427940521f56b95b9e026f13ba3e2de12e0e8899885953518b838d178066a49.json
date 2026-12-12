@@ -1,0 +1,17 @@
+{
+  "id": "9427940521f56b95b9e026f13ba3e2de12e0e8899885953518b838d178066a49",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 3,
+  "question": "Matthew Arnold was educated at Winchester College and:",
+  "options": [
+    "Rugby School and Balliol College, Oxford",
+    "Eton College and Trinity College, Cambridge",
+    "Harrow School and King's College, London",
+    "Charterhouse and Christ Church, Oxford"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold attended Winchester and Rugby before entering Balliol College, Oxford, where he won the Newdigate Prize.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T07:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d093c538fb1d5b04f08cb3ea2c625225c6f9e7229ec1c900a68d2257961412c5",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 18,
+  "question": "‘Pied Beauty’ celebrates:",
+  "options": [
+    "The variety and patterned diversity of creation",
+    "The destruction of nature by industry",
+    "The superiority of urban life",
+    "The speaker’s rejection of faith"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem praises ‘dappled things’ and the diverse, changing forms of the created world.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T02:28:18.626Z"
+}

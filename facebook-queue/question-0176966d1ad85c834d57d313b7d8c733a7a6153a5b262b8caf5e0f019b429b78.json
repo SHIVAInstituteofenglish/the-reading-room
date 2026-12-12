@@ -1,0 +1,17 @@
+{
+  "id": "0176966d1ad85c834d57d313b7d8c733a7a6153a5b262b8caf5e0f019b429b78",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 32,
+  "question": "The Knight’s Tale draws chiefly on?",
+  "options": [
+    "Boccaccio’s Teseida",
+    "Ovid’s Metamorphoses",
+    "Virgil’s Georgics",
+    "Dante’s Inferno"
+  ],
+  "answerIndex": 0,
+  "explanation": "The tale draws heavily on Boccaccio’s Teseida.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T07:28:18.626Z"
+}

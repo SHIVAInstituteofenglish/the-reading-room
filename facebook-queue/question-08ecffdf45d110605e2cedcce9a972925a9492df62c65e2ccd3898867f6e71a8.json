@@ -1,0 +1,17 @@
+{
+  "id": "08ecffdf45d110605e2cedcce9a972925a9492df62c65e2ccd3898867f6e71a8",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 44,
+  "question": "Which formal feature is especially important in Wordsworth's long autobiographical poem The Prelude?",
+  "options": [
+    "Blank verse",
+    "Spenserian stanza",
+    "Ottava rima",
+    "Heroic couplets"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Prelude is written predominantly in blank verse, unrhymed iambic pentameter, which supports its expansive reflective narrative.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T09:28:18.626Z"
+}

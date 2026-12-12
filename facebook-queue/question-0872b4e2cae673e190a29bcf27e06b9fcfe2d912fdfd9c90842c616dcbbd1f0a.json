@@ -1,0 +1,17 @@
+{
+  "id": "0872b4e2cae673e190a29bcf27e06b9fcfe2d912fdfd9c90842c616dcbbd1f0a",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 43,
+  "question": "Who wrote The Anxiety of Influence?",
+  "options": [
+    "M. H. Abrams",
+    "Northrop Frye",
+    "Cleanth Brooks",
+    "Harold Bloom"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bloom’s 1973 study develops six revisionary ratios through which later poets negotiate poetic predecessors.",
+  "topic": "Critical works",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T23:28:18.626Z"
+}

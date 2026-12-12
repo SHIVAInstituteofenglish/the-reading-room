@@ -1,0 +1,17 @@
+{
+  "id": "774fa3fa57c295d8b47d0981ae5217412e9a74ffa42952264d6f001bbe7a034c",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 18,
+  "question": "The opening of Kubla Khan describes:",
+  "options": [
+    "A pleasure-dome decreed by Kubla Khan in Xanadu",
+    "A ship caught in a polar storm",
+    "A wedding feast in a medieval town",
+    "A ruined abbey at midnight"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem begins with Kubla Khan's decree to build a stately pleasure-dome in Xanadu, introducing an imaginative landscape of gardens, rivers and caverns.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T08:58:18.626Z"
+}

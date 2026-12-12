@@ -1,0 +1,17 @@
+{
+  "id": "69cca04c561f37b8b55c122a4b6f2dc678c01886a410c97b5ae23925514bca11",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 18,
+  "question": "An English poem retains Odia kinship and food terms. A careful reader:",
+  "options": [
+    "Treats them as exotic",
+    "Considers cultural knowledge and audience",
+    "Denies it is English poetry",
+    "Replaces them with English"
+  ],
+  "answerIndex": 1,
+  "explanation": "Untranslated words can preserve specificity and resist easy equivalence.",
+  "topic": "Indian English",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T05:28:18.626Z"
+}

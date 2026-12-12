@@ -1,0 +1,17 @@
+{
+  "id": "8e29ed39ff162d68f4bd298cb6f3ad4b4324a1476ffc7cbb747590ef006600e2",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 48,
+  "question": "Donne's lyrics often progress by",
+  "options": [
+    "Testing a proposition through wit and analogy",
+    "Reporting events without address",
+    "Avoiding logic and allusion",
+    "Describing landscapes only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Many poems dramatise arguments through analogy, objection and reversal.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T22:28:18.626Z"
+}

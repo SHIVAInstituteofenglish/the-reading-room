@@ -1,0 +1,17 @@
+{
+  "id": "ea1b7069fd72062073453a220b4cf0bfe12fce414ab62b17907bc691c119813b",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 29,
+  "question": "Important qualification when reading confessional poems?",
+  "options": [
+    "Do not automatically equate poetic speaker and historical author",
+    "Every speaker is a literal transcript",
+    "All poems are documentary records",
+    "The poems have no constructed voice"
+  ],
+  "answerIndex": 0,
+  "explanation": "A first-person voice may draw on lived experience while remaining a crafted persona.",
+  "topic": "Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T16:58:18.626Z"
+}

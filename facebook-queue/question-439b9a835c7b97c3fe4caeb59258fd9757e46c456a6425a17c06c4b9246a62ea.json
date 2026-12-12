@@ -1,0 +1,17 @@
+{
+  "id": "439b9a835c7b97c3fe4caeb59258fd9757e46c456a6425a17c06c4b9246a62ea",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 12,
+  "question": "Which statement about free verse is most accurate?",
+  "options": [
+    "It must contain no rhythm",
+    "It always uses irregular rhyme",
+    "It is prose broken into lines",
+    "It is not governed by a regular metre or fixed rhyme scheme, but may be highly rhythmic"
+  ],
+  "answerIndex": 3,
+  "explanation": "Free verse rejects a fixed metrical scheme, not rhythm, pattern or craft.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T03:58:18.626Z"
+}

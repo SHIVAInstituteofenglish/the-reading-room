@@ -1,0 +1,17 @@
+{
+  "id": "4152f508e35c373e3d3336f93c5bc926fa4ae9d5e1aab8f1bd5552c61977e112",
+  "file": "linguistics-language/master-examination.html",
+  "number": 60,
+  "question": "[Learner language] Selinker's five processes include all except:",
+  "options": [
+    "Language transfer",
+    "Transfer of training",
+    "Overgeneralisation of target-language material",
+    "The phatic function"
+  ],
+  "answerIndex": 3,
+  "explanation": "The phatic function belongs to Jakobson's model of language functions, not Selinker's interlanguage processes.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T06:58:18.626Z"
+}

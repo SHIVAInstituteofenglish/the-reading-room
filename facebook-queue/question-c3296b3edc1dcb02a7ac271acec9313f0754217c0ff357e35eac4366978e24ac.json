@@ -1,0 +1,17 @@
+{
+  "id": "c3296b3edc1dcb02a7ac271acec9313f0754217c0ff357e35eac4366978e24ac",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 49,
+  "question": "The quotation “The old Lie: Dulce et decorum est” is from which poem?",
+  "options": [
+    "Dulce et Decorum Est",
+    "Anthem for Doomed Youth",
+    "Strange Meeting",
+    "Futility"
+  ],
+  "answerIndex": 0,
+  "explanation": "Owen exposes the patriotic slogan as false through the realities of war.",
+  "topic": "Wilfred Owen",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T03:28:18.626Z"
+}

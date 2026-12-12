@@ -1,0 +1,17 @@
+{
+  "id": "b692fd6349cbfe7b8f547215a4432837a3c08eae7810c8dbe1b4360353f3d9bc",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 10,
+  "question": "UNSEEN POEM 2: The Well\nA rope descends through rings of stone;\nThe bucket returns with borrowed sky.\nNo echo tells the depth alone,\nYet every lowered voice asks why.\n\nThe most relevant method for exploring the well's meanings is:",
+  "options": [
+    "Biographical speculation alone",
+    "Rhyme counting without semantics",
+    "Bibliographical collation",
+    "Symbolic close reading"
+  ],
+  "answerIndex": 3,
+  "explanation": "Symbolic close reading explains how the literal well gathers meanings of depth, reflection and unanswered inquiry. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Well · Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T20:28:18.626Z"
+}

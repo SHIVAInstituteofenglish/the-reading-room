@@ -1,0 +1,17 @@
+{
+  "id": "f55117f3ecf71ebd9f712ec895980b9e0ad69eb0ac4e11f9cbd891bf3f2e3b45",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 45,
+  "question": "“The Unknown Citizen” satirises bureaucracy by",
+  "options": [
+    "reducing a life to records and conformity",
+    "celebrating individuality",
+    "offering confession",
+    "rejecting documentary language"
+  ],
+  "answerIndex": 0,
+  "explanation": "The report exposes a society mistaking measurable conformity for fulfilment.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T08:58:18.626Z"
+}

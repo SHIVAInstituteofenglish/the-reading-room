@@ -1,0 +1,17 @@
+{
+  "id": "e352ad371c9c8faf363331a414ba0b4459c36c5ed40fd256e610954232c488db",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 61,
+  "question": "Which novel was written by George Eliot?",
+  "options": [
+    "The Mill on the Floss",
+    "Vanity Fair",
+    "Mary Barton",
+    "The Moonstone"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Mill on the Floss is George Eliot's 1860 novel. The other works are by Thackeray, Gaskell and Collins.",
+  "topic": "Victorian fiction",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T22:58:18.626Z"
+}

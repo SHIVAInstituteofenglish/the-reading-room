@@ -1,0 +1,17 @@
+{
+  "id": "b58555a9858584157df84e837dc2ac19de901e986a04865534129162c3608756",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 2,
+  "question": "UNSEEN POEM 1: The Closed Platform\nAt dawn the platform holds its breath;\nA paper cup rolls past the rail.\nThe clock keeps all its little deaths,\nWhile one green signal lifts its veil.\n\n'The clock keeps all its little deaths' makes time signify:",
+  "options": [
+    "Mechanical precision without emotion",
+    "Historical progress alone",
+    "A promise that no train will arrive",
+    "A sequence of small losses or endings"
+  ],
+  "answerIndex": 3,
+  "explanation": "The metaphor makes each passing moment feel like a minor ending. It links ordinary waiting with loss without specifying one bereavement. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Closed Platform · Metaphor",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T16:28:18.626Z"
+}

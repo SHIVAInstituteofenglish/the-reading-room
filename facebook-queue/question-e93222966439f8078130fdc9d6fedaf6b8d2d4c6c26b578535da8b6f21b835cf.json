@@ -1,0 +1,17 @@
+{
+  "id": "e93222966439f8078130fdc9d6fedaf6b8d2d4c6c26b578535da8b6f21b835cf",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 13,
+  "question": "‘Thyrsis’ (1866) is an elegy for:",
+  "options": [
+    "Arthur Hugh Clough",
+    "Thomas Arnold",
+    "William Wordsworth",
+    "Alfred Tennyson"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘Thyrsis’ commemorates Arnold’s friend and fellow poet Arthur Hugh Clough, who died in 1861; the poem revisits the Oxfordshire landscape.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T12:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a8c8a95d3fca4fda46b980d3ab7ed3a147491865a54c77581962a7c714755cc1",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 20,
+  "question": "Who wrote The Faerie Queene?",
+  "options": [
+    "Philip Sidney",
+    "Edmund Spenser",
+    "Christopher Marlowe",
+    "Michael Drayton"
+  ],
+  "answerIndex": 1,
+  "explanation": "Edmund Spenser’s unfinished allegorical epic appeared in 1590 (Books I–III) and 1596 (Books IV–VI).",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T05:28:18.626Z"
+}

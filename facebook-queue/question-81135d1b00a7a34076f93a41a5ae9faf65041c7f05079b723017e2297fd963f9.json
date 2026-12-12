@@ -1,0 +1,17 @@
+{
+  "id": "81135d1b00a7a34076f93a41a5ae9faf65041c7f05079b723017e2297fd963f9",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 46,
+  "question": "Which Indian poet wrote the collection The Map-Maker?",
+  "options": [
+    "Jayanta Mahapatra",
+    "A. K. Ramanujan",
+    "Nissim Ezekiel",
+    "Keki N. Daruwalla"
+  ],
+  "answerIndex": 3,
+  "explanation": "Keki N. Daruwalla is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T02:58:18.626Z"
+}

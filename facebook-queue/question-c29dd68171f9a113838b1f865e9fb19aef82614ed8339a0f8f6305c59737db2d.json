@@ -1,0 +1,17 @@
+{
+  "id": "c29dd68171f9a113838b1f865e9fb19aef82614ed8339a0f8f6305c59737db2d",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 14,
+  "question": "The Seven Deadly Sins appear prominently in:",
+  "options": [
+    "A confession episode",
+    "A battle catalogue",
+    "A court masque",
+    "A shipwreck"
+  ],
+  "answerIndex": 0,
+  "explanation": "The personified sins confess in an episode combining moral instruction and social satire.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T16:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f7112e02a6e272d942713107c32046ac6efff9a3672e46d0a94d99f9986cb746",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 36,
+  "question": "The poem's portrait of Charles I is often discussed for its",
+  "options": [
+    "complete absence from the poem",
+    "calm dignity and pathos at the moment of defeat",
+    "comic grotesquerie",
+    "association with pastoral shepherds"
+  ],
+  "answerIndex": 1,
+  "explanation": "Marvell gives Charles a composed and dignified presence, creating a striking contrast with Cromwell's dynamic force.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T03:58:18.626Z"
+}

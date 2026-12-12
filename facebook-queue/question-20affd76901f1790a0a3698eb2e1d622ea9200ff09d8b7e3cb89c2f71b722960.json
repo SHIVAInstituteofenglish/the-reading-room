@@ -1,0 +1,17 @@
+{
+  "id": "20affd76901f1790a0a3698eb2e1d622ea9200ff09d8b7e3cb89c2f71b722960",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 23,
+  "question": "A line break that delays completion of a phrase and prompts reinterpretation exploits",
+  "options": [
+    "A fixed refrain pattern",
+    "A stanzaic rhyme scheme only",
+    "The tension between verse line and grammatical unit",
+    "A shift from first person to third person"
+  ],
+  "answerIndex": 2,
+  "explanation": "A line break can create temporary ambiguity when the reader's initial syntactic expectation is revised by the continuation.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T00:58:18.626Z"
+}

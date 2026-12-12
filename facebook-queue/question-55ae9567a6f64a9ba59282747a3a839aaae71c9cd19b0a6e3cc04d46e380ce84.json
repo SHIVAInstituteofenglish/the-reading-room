@@ -1,0 +1,17 @@
+{
+  "id": "55ae9567a6f64a9ba59282747a3a839aaae71c9cd19b0a6e3cc04d46e380ce84",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 27,
+  "question": "The poem ‘Hunger’ is centrally concerned with:",
+  "options": [
+    "Royal power",
+    "A mountain pilgrimage",
+    "Poverty, deprivation and the commodification of human need",
+    "A harvest festival"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem uses a disturbing encounter to expose poverty and how material deprivation can deform relationships.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T10:58:18.626Z"
+}

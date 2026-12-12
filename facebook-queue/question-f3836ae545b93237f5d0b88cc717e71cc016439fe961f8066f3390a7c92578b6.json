@@ -1,0 +1,17 @@
+{
+  "id": "f3836ae545b93237f5d0b88cc717e71cc016439fe961f8066f3390a7c92578b6",
+  "file": "chronology-400-world-literature.html",
+  "number": 25,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: A Doll's House; The Metamorphosis; The Stranger; Things Fall Apart",
+  "options": [
+    "A Doll's House (1879) → The Metamorphosis (1915) → The Stranger (1942) → Things Fall Apart (1958)",
+    "Things Fall Apart (1958) → The Stranger (1942) → The Metamorphosis (1915) → A Doll's House (1879)",
+    "The Metamorphosis (1915) → A Doll's House (1879) → The Stranger (1942) → Things Fall Apart (1958)",
+    "A Doll's House (1879) → The Stranger (1942) → The Metamorphosis (1915) → Things Fall Apart (1958)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is A Doll's House (1879) → The Metamorphosis (1915) → The Stranger (1942) → Things Fall Apart (1958). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T00:58:18.626Z"
+}

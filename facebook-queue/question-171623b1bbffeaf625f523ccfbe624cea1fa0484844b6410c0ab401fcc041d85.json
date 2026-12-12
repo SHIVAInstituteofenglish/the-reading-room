@@ -1,0 +1,17 @@
+{
+  "id": "171623b1bbffeaf625f523ccfbe624cea1fa0484844b6410c0ab401fcc041d85",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 46,
+  "question": "Why is sisterhood central to Goblin Market?",
+  "options": [
+    "A dramatic monologue",
+    "Lizzie’s solidarity and sacrifice help Laura recover",
+    "A mock-epic",
+    "A pastoral elegy"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sisters’ bond is central to the poem’s emotional resolution.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T10:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "328043864f5973a7a2f0c3c4ec4f1257e7a9f152919af531718ad5e0e7f87b82",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 43,
+  "question": "The quotation “April is the cruellest month” is from which poem?",
+  "options": [
+    "Prufrock",
+    "The Hollow Men",
+    "The Waste Land",
+    "Four Quartets"
+  ],
+  "answerIndex": 2,
+  "explanation": "Eliot reverses spring’s conventional symbolism of renewal.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T00:28:18.626Z"
+}

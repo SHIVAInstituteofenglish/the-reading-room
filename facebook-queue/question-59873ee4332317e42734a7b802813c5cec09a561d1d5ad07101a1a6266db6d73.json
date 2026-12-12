@@ -1,0 +1,17 @@
+{
+  "id": "59873ee4332317e42734a7b802813c5cec09a561d1d5ad07101a1a6266db6d73",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 47,
+  "question": "Industrialisation and urbanisation shape Victorian poetry by",
+  "options": [
+    "removing social questions from literature",
+    "making all poetry pastoral",
+    "providing contexts for social critique, alienation and changing landscapes",
+    "ending religious debate"
+  ],
+  "answerIndex": 2,
+  "explanation": "Victorian poetry responds to industrial change, urban conditions, class relations and scientific developments.",
+  "topic": "Historical context",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T03:28:18.626Z"
+}

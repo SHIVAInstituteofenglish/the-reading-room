@@ -1,0 +1,17 @@
+{
+  "id": "ff79b2d9dadf2b15a1e532fbe4e288ae4c79ecccec6c3901c33b6207d3a14f1d",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 22,
+  "question": "Pilgrims travel to the shrine of?",
+  "options": [
+    "St Thomas Becket",
+    "St Augustine",
+    "St Edmund",
+    "St Cuthbert"
+  ],
+  "answerIndex": 0,
+  "explanation": "Their destination is Becket’s shrine at Canterbury Cathedral.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T02:28:18.626Z"
+}

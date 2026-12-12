@@ -1,0 +1,17 @@
+{
+  "id": "88be4ef1fbf6d177dff0402117d01e8c5942c59799ba739d07b772face6ee0e4",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 3,
+  "question": "'As brave as a lion' is an example of",
+  "options": [
+    "Synecdoche",
+    "Hyperbole",
+    "Simile",
+    "Oxymoron"
+  ],
+  "answerIndex": 2,
+  "explanation": "The comparison is explicitly signalled by 'as', making it a simile.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T15:58:18.626Z"
+}

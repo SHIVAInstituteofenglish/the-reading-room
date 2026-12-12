@@ -1,0 +1,17 @@
+{
+  "id": "167d1bbd45602298114325304323e9fd7aebe454ba51bd4ee89b456d92606aa2",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 30,
+  "question": "The recurrence of consonant sounds, especially at word endings or within words, is",
+  "options": [
+    "Assonance",
+    "Consonance",
+    "Apostrophe",
+    "Euphony"
+  ],
+  "answerIndex": 1,
+  "explanation": "Consonance involves repeated consonant sounds and may occur medially or finally, not only initially.",
+  "topic": "Sound & pattern",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T04:28:18.626Z"
+}

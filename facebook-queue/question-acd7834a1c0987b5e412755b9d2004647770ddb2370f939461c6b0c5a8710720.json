@@ -1,0 +1,17 @@
+{
+  "id": "acd7834a1c0987b5e412755b9d2004647770ddb2370f939461c6b0c5a8710720",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 26,
+  "question": "Which international fellowship did Daruwalla hold in Oxford in 1980–81?",
+  "options": [
+    "Rhodes Scholar at Balliol College",
+    "Fellow at All Souls College",
+    "Commonwealth Writer-in-Residence at Oxford Press",
+    "Visiting Fellow at Queen Elizabeth House"
+  ],
+  "answerIndex": 3,
+  "explanation": "He was a Visiting Fellow at Queen Elizabeth House, Oxford, under the Colombo Plan.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T16:28:18.626Z"
+}

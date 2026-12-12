@@ -1,0 +1,17 @@
+{
+  "id": "389af3c3869ddf79c9ee787add79285079fcdc58484dd86114d7ef7276acc73d",
+  "file": "teaching-aptitude.html",
+  "number": 42,
+  "question": "Technology integration is pedagogically sound when it",
+  "options": [
+    "Serves the learning objective and improves access or learning",
+    "Is used simply because it is new",
+    "Replaces all teacher judgement",
+    "Eliminates interaction"
+  ],
+  "answerIndex": 0,
+  "explanation": "Technology should be selected for its contribution to learning.",
+  "topic": "Technology",
+  "kind": "question",
+  "scheduledAt": "2027-03-25T10:28:18.626Z"
+}

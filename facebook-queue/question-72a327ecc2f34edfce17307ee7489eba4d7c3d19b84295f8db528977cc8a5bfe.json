@@ -1,0 +1,17 @@
+{
+  "id": "72a327ecc2f34edfce17307ee7489eba4d7c3d19b84295f8db528977cc8a5bfe",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 9,
+  "question": "Which Italian astronomer did Milton meet during his European travels?",
+  "options": [
+    "Galileo Galilei",
+    "Nicolaus Copernicus",
+    "Johannes Kepler",
+    "Giordano Bruno"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton records meeting Galileo, then under house arrest, in his account of the Italian journey.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T05:58:18.626Z"
+}

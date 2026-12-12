@@ -1,0 +1,17 @@
+{
+  "id": "261e5d0bdc20bcac54567b1ce51bfa9014679e18d75969c14ea4b5bb64c24da2",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 42,
+  "question": "‘The hyphen in Indo-American’ refers to:",
+  "options": [
+    "His punctuation preferences",
+    "His newspaper editing",
+    "His rejection of translation",
+    "His position between Indian and American cultural worlds"
+  ],
+  "answerIndex": 3,
+  "explanation": "The University of Chicago describes this witty self-characterisation of his cross-cultural position.",
+  "topic": "Identity",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T01:58:18.626Z"
+}

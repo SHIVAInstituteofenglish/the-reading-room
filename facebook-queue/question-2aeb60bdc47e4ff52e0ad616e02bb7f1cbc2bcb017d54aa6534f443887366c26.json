@@ -1,0 +1,17 @@
+{
+  "id": "2aeb60bdc47e4ff52e0ad616e02bb7f1cbc2bcb017d54aa6534f443887366c26",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 6,
+  "question": "Auden’s first major collection Poems appeared in",
+  "options": [
+    "1928",
+    "1930",
+    "1932",
+    "1936"
+  ],
+  "answerIndex": 1,
+  "explanation": "The 1930 Poems, distinct from the privately printed 1928 booklet, established Auden’s reputation.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T10:28:18.626Z"
+}

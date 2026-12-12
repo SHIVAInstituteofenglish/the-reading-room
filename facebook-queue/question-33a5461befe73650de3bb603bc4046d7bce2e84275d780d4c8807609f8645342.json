@@ -1,0 +1,17 @@
+{
+  "id": "33a5461befe73650de3bb603bc4046d7bce2e84275d780d4c8807609f8645342",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 46,
+  "question": "Which pair of words is synonymous? Word set: ingenuous, naive, cunning, guileful.",
+  "options": [
+    "ingenuous — cunning",
+    "ingenuous — naive",
+    "naive — guileful",
+    "cunning — guileful"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both can mean innocent or lacking worldly sophistication.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T09:28:18.626Z"
+}

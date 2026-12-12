@@ -1,0 +1,17 @@
+{
+  "id": "8c6ea0f364a18bb8123e1d69c1a548ddcfa5b818dbc3db34c07f506cb486ad45",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 1,
+  "question": "Arrange by first print publication: Shepheardes Calender; Faerie Queene I; Astrophil and Stella; Amoretti.",
+  "options": [
+    "1579, 1590, 1591, 1595",
+    "1590, 1579, 1595, 1591",
+    "1591, 1590, 1579, 1595",
+    "1579, 1591, 1590, 1595"
+  ],
+  "answerIndex": 0,
+  "explanation": "The works appeared in 1579, 1590, 1591 and 1595 respectively.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T06:28:18.626Z"
+}

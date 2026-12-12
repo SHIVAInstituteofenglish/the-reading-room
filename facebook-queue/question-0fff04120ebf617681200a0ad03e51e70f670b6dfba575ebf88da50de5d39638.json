@@ -1,0 +1,17 @@
+{
+  "id": "0fff04120ebf617681200a0ad03e51e70f670b6dfba575ebf88da50de5d39638",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 17,
+  "question": "The Nobel citation praised works that exalt which paired ideas?",
+  "options": [
+    "Everyday miracles and the living past",
+    "Reason and revolution",
+    "Science and progress",
+    "Empire and nation"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Nobel citation highlighted the exaltation of everyday miracles and the living past alongside lyrical beauty and ethical depth.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T10:28:18.626Z"
+}

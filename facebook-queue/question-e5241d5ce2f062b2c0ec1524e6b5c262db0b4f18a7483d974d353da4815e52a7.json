@@ -1,0 +1,17 @@
+{
+  "id": "e5241d5ce2f062b2c0ec1524e6b5c262db0b4f18a7483d974d353da4815e52a7",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 8,
+  "question": "Augustan correctness and polished couplet",
+  "options": [
+    "William Wordsworth",
+    "Percy Bysshe Shelley",
+    "W. B. Yeats",
+    "Alexander Pope"
+  ],
+  "answerIndex": 3,
+  "explanation": "Pope's couplets exemplify Augustan precision, balance, antithesis and rhetorical control.",
+  "topic": "Romanticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T16:28:18.626Z"
+}

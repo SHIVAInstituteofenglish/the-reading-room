@@ -1,0 +1,17 @@
+{
+  "id": "053858359071bd9b2c3ca5bf4b39da884ab21e9282e2754259f6ed721745f332",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 33,
+  "question": "L'Allegro and Il Penseroso are structured as",
+  "options": [
+    "contrasting companion poems",
+    "a single dramatic monologue",
+    "two political satires",
+    "a sonnet sequence"
+  ],
+  "answerIndex": 0,
+  "explanation": "The companion poems contrast the cheerful, sociable life of mirth with the contemplative, studious life of melancholy.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T17:58:18.626Z"
+}

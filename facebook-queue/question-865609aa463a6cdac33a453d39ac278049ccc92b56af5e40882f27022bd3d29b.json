@@ -1,0 +1,17 @@
+{
+  "id": "865609aa463a6cdac33a453d39ac278049ccc92b56af5e40882f27022bd3d29b",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 13,
+  "question": "The childlike voice in “The Lamb” links the creature with",
+  "options": [
+    "Christian creation and innocence",
+    "rejection of religion",
+    "industrial machinery",
+    "satire"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem connects lamb, maker and Christ through innocence.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T16:58:18.626Z"
+}

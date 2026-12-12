@@ -1,0 +1,17 @@
+{
+  "id": "00155108a5ab9338338d86722957efd3473beefe118d2f6f301af76b787a6b7a",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 7,
+  "question": "An aubade conventionally concerns",
+  "options": [
+    "a shepherd lamenting a poet",
+    "spring returning after winter",
+    "lovers parting at daybreak",
+    "a wedding ceremony"
+  ],
+  "answerIndex": 2,
+  "explanation": "An aubade is a dawn song, often about lovers separating at daybreak.",
+  "topic": "A",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T09:28:18.626Z"
+}

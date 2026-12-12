@@ -1,0 +1,17 @@
+{
+  "id": "1e9b191ae552ddc866bd979b31eb90ce8581a574e44960fe5a332aafb3d79d1d",
+  "file": "chronology-matching-practice.html",
+  "number": 23,
+  "question": "Arrange these African literary works by publication, earliest to latest:",
+  "options": [
+    "Things Fall Apart → A Grain of Wheat → Season of Migration to the North → Nervous Conditions",
+    "A Grain of Wheat → Things Fall Apart → Nervous Conditions → Season of Migration to the North",
+    "Things Fall Apart → Season of Migration to the North → A Grain of Wheat → Nervous Conditions",
+    "Nervous Conditions → Things Fall Apart → A Grain of Wheat → Season of Migration to the North"
+  ],
+  "answerIndex": 2,
+  "explanation": "Things Fall Apart (1958), Season of Migration to the North (1966), A Grain of Wheat (1967), and Nervous Conditions (1988).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T21:58:18.626Z"
+}

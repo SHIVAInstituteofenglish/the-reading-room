@@ -1,0 +1,17 @@
+{
+  "id": "84bdbf9c67440a4f46b668728ca8e78417d99a976806c9d8cebf2f85bc6ffa44",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 39,
+  "question": "Tithonus is most often classified as:",
+  "options": [
+    "A dramatic monologue",
+    "A sonnet sequence",
+    "A mock-epic",
+    "A verse chronicle"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem gives a sustained first-person speech to Tithonus, who reflects on immortality, ageing and separation from mortal nature.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T04:28:18.626Z"
+}

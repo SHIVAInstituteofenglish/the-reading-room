@@ -1,0 +1,17 @@
+{
+  "id": "3378531dd0929256991e9109d030218d2db108a3d96aeea63aaf547d50d99540",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 6,
+  "question": "An Essay on Criticism was published in:",
+  "options": [
+    "1704",
+    "1709",
+    "1711",
+    "1717"
+  ],
+  "answerIndex": 2,
+  "explanation": "An Essay on Criticism appeared in 1711; it is a verse essay on poetic judgement, rules, nature and taste.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T10:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ab173366b6c1dab6a40ea27afdcc2ba1f0ee5be876b9b5cfd06d832d4fb4d826",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 17,
+  "question": "‘Il miglior fabbro’ refers to:",
+  "options": [
+    "Ezra Pound",
+    "Dante",
+    "James Joyce",
+    "W. B. Yeats"
+  ],
+  "answerIndex": 0,
+  "explanation": "The dedication calls Pound ‘the better craftsman’.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T12:28:18.626Z"
+}

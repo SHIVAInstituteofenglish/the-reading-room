@@ -1,0 +1,17 @@
+{
+  "id": "4897c61da32428bbe0cb43a1d1cd8acdb1e8cbbd4ca7fcaf8e423e840fe8d82a",
+  "file": "chronology-400-world-literature.html",
+  "number": 32,
+  "question": "In which year was The Stranger first published (or conventionally dated)?",
+  "options": [
+    "1942",
+    "1952",
+    "1932",
+    "1967"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Stranger is conventionally dated to 1942. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T04:28:18.626Z"
+}

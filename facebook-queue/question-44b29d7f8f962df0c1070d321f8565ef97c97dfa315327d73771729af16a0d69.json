@@ -1,0 +1,17 @@
+{
+  "id": "44b29d7f8f962df0c1070d321f8565ef97c97dfa315327d73771729af16a0d69",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 2,
+  "question": "The recurrence of vowel sounds in nearby words is",
+  "options": [
+    "anaphora",
+    "assonance",
+    "epistrophe",
+    "onomatopoeia"
+  ],
+  "answerIndex": 1,
+  "explanation": "Assonance repeats vowel sounds, irrespective of spelling or exact rhyme.",
+  "topic": "A",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T06:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0e7c3688008bb975e30ac213c15915676adfc2ed288304faaaf40b0b40ce94dd",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 45,
+  "question": "Read: ‘At dusk the windows gather rain; / A yellow lamp rehearses dawn. / The empty road remembers names / The hurried feet have long withdrawn.’ Where is personification clearest?",
+  "options": [
+    "Second and third lines",
+    "First line only",
+    "Fourth line only",
+    "No personification"
+  ],
+  "answerIndex": 0,
+  "explanation": "The lamp is given the human action ‘rehearses’, and the road is given the capacity to ‘remember’.",
+  "topic": "Unseen poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T03:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b2dfd5d252a4cac4b1fa8e0f88ca1e413f809584e8d69bf23ebf2132de3c186c",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 15,
+  "question": "“In Memoriam A.H.H.” is",
+  "options": [
+    "a single monologue",
+    "a mock-epic",
+    "a sequence tracing grief, doubt and consolation",
+    "a prose biography"
+  ],
+  "answerIndex": 2,
+  "explanation": "Its linked lyrics register changing phases of mourning.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T17:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7eb43e0c905951adbc13d00eb3e9ae3053063a9a9fc7d0c88041a4a8a0e55f6e",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 48,
+  "question": "Langland's biography is:",
+  "options": [
+    "Sparsely documented and partly reconstructed",
+    "Fully recorded in a royal autobiography",
+    "Known from extensive diaries",
+    "Established by a single official biography"
+  ],
+  "answerIndex": 0,
+  "explanation": "Evidence for Langland's life is limited, so biographical claims require caution.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T09:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5074d1b9585dde8449ecc72107245f18158ce50856397e7b837a995a2400e357",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 44,
+  "question": "Which literary tradition or movement is most closely associated with Czesław Miłosz in this context?",
+  "options": [
+    "Persian ghazal",
+    "Urdu and Persian ghazal",
+    "Progressive Urdu poetry",
+    "Polish poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Miłosz’s poetry reflects history, ethics and metaphysical inquiry; his prose The Captive Mind studies intellectual life under totalitarianism.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T18:58:18.626Z"
+}

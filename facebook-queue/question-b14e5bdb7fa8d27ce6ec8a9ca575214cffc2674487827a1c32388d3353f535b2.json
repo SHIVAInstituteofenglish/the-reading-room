@@ -1,0 +1,17 @@
+{
+  "id": "b14e5bdb7fa8d27ce6ec8a9ca575214cffc2674487827a1c32388d3353f535b2",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 1,
+  "question": "Rossetti was born in which city?",
+  "options": [
+    "London",
+    "The Prince’s Progress and Other Poems",
+    "Sing-Song: A Nursery Rhyme Book",
+    "A Pageant and Other Poems"
+  ],
+  "answerIndex": 0,
+  "explanation": "She was born in London on 5 December 1830.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T12:28:18.626Z"
+}

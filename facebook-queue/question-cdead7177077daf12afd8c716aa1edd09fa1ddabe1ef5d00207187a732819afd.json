@@ -1,0 +1,17 @@
+{
+  "id": "cdead7177077daf12afd8c716aa1edd09fa1ddabe1ef5d00207187a732819afd",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 21,
+  "question": "The dreamer falls asleep beside:",
+  "options": [
+    "A stream beneath a broad bank",
+    "A palace throne",
+    "A church altar",
+    "A ship's mast"
+  ],
+  "answerIndex": 0,
+  "explanation": "The opening describes the dreamer resting beside a brook beneath a broad bank.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T19:58:18.626Z"
+}

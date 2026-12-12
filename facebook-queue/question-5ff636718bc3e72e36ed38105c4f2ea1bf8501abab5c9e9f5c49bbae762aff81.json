@@ -1,0 +1,17 @@
+{
+  "id": "5ff636718bc3e72e36ed38105c4f2ea1bf8501abab5c9e9f5c49bbae762aff81",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 3,
+  "question": "Auden’s birth year was",
+  "options": [
+    "1905",
+    "1906",
+    "1907",
+    "1908"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wystan Hugh Auden was born in 1907 and died in 1973.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T08:58:18.626Z"
+}

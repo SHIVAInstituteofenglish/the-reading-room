@@ -1,0 +1,17 @@
+{
+  "id": "abfbcdde89d20c7ae51dd591ad4318bd605b5cf2f36df8e574eae66251c5c3d5",
+  "file": "people-development-environment.html",
+  "number": 22,
+  "question": "Acid rain is mainly associated with emissions of",
+  "options": [
+    "Sulphur dioxide and nitrogen oxides",
+    "Oxygen and argon",
+    "Methane and helium",
+    "Hydrogen and neon"
+  ],
+  "answerIndex": 0,
+  "explanation": "SO2 and NOx form acids through atmospheric reactions and deposition.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T14:58:18.626Z"
+}

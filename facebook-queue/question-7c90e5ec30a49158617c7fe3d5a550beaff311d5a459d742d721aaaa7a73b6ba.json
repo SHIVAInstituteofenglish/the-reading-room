@@ -1,0 +1,17 @@
+{
+  "id": "7c90e5ec30a49158617c7fe3d5a550beaff311d5a459d742d721aaaa7a73b6ba",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 45,
+  "question": "Heaney’s Nobel lecture is titled?",
+  "options": [
+    "Crediting Poetry",
+    "The Redress of Poetry",
+    "The Government of the Tongue",
+    "Preoccupations"
+  ],
+  "answerIndex": 0,
+  "explanation": "Crediting Poetry was delivered as Heaney’s Nobel lecture in 1995 and reflects on poetry’s capacity to affirm and illuminate life.",
+  "topic": "Lectures and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T00:28:18.626Z"
+}

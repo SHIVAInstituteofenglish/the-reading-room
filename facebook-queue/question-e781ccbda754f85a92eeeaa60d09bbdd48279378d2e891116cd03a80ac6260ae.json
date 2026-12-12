@@ -1,0 +1,17 @@
+{
+  "id": "e781ccbda754f85a92eeeaa60d09bbdd48279378d2e891116cd03a80ac6260ae",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 17,
+  "question": "‘Porphyria’s Lover’ was first published in 1836 under the title:",
+  "options": [
+    "‘Porphyria’",
+    "‘The Lover’s Tragedy’",
+    "‘A Serenade’",
+    "‘The Confession’"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem appeared as ‘Porphyria’ in 1836 and was later retitled ‘Porphyria’s Lover’.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T07:28:18.626Z"
+}

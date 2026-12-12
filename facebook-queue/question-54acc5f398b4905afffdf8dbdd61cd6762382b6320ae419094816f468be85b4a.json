@@ -1,0 +1,17 @@
+{
+  "id": "54acc5f398b4905afffdf8dbdd61cd6762382b6320ae419094816f468be85b4a",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 35,
+  "question": "UNSEEN POEM 7: The Unsent Letter\nI wrote your address twice in rain,\nThen watched the ink become a shore.\nThe envelope grew light again;\nThe postman knocked at someone else's door.\n\nThe first-person voice is:",
+  "options": [
+    "Detached and documentary",
+    "Omniscient",
+    "Triumphant and persuasive",
+    "Intimate yet unable to secure contact"
+  ],
+  "answerIndex": 3,
+  "explanation": "The speaker recounts a personal act of writing, but the addressee remains unreachable. Intimacy is defined by failed communication. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Unsent Letter · Speaker",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T08:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d4a26d02a17201bda87e1f958099aeac84425b73d6a4d0bd2fcf1b31e7e50f26",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 18,
+  "question": "Which interpretive principle best applies? Syntax runs across a line ending. The technique is",
+  "options": [
+    "End-stopping",
+    "Enjambment",
+    "Caesura",
+    "Assonance"
+  ],
+  "answerIndex": 1,
+  "explanation": "Enjambment carries syntax across a line ending, creating momentum, suspense or ambiguity.",
+  "topic": "Lineation",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T23:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5fc97ec79f1da20f56bf8bf902da82cf1be4dbdaae4217335cddd769cddaeee7",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 13,
+  "question": "The Mask of Anarchy was first published in 1832 by:",
+  "options": [
+    "Leigh Hunt",
+    "Lord Byron",
+    "Mary Shelley",
+    "William Godwin"
+  ],
+  "answerIndex": 0,
+  "explanation": "Leigh Hunt published the poem posthumously in 1832 in The Masque of Anarchy.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T14:58:18.626Z"
+}

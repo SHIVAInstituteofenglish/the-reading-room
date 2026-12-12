@@ -1,0 +1,17 @@
+{
+  "id": "1523a4bf0b81dadf6a90da1dbfd55d715e19fef934545fd186cfa39cac1f29c4",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 20,
+  "question": "The weather at the opening of ‘Porphyria’s Lover’ helps establish:",
+  "options": [
+    "A stormy, isolated and unsettled atmosphere",
+    "A festive summer landscape",
+    "A bustling urban street",
+    "A pastoral harvest celebration"
+  ],
+  "answerIndex": 0,
+  "explanation": "The rain, wind and cold create a turbulent setting that contrasts with the speaker’s later stillness.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T08:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5ff25406d3729f850293928aba6eb8bbf41dcc7239f2cf13ad722945595b2fac",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 1,
+  "question": "In which year was William Shakespeare born, according to the traditional date?",
+  "options": [
+    "1564",
+    "1554",
+    "1572",
+    "1580"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shakespeare was baptised on 26 April 1564; 23 April is traditionally given as his birth date, though it is not documented.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T10:58:18.626Z"
+}

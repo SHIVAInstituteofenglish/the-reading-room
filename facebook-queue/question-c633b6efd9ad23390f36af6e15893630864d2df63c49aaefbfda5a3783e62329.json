@@ -1,0 +1,17 @@
+{
+  "id": "c633b6efd9ad23390f36af6e15893630864d2df63c49aaefbfda5a3783e62329",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 43,
+  "question": "Drought is represented through empty vessels rather than named directly. What is the strategy?",
+  "options": [
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "A precise reading connects the textual feature to a plausible effect in context.",
+    "One dictionary definition exhausts the passage."
+  ],
+  "answerIndex": 2,
+  "explanation": "Metonymic implication makes absence perceptible through associated objects.",
+  "topic": "Metonymy",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T18:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6d214b486bf4557fa06926d5197cdfd13ad1d5ce7f81fe75af6439faaf11ad56",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 12,
+  "question": "Assertion (A): The Petrarchan sonnet commonly turns between octave and sestet. Reason (R): The volta marks a shift in argument, perception or emotional direction.",
+  "options": [
+    "Both A and R are true, and R correctly explains A.",
+    "Both A and R are true, but R does not explain A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are accurate. The volta marks a shift in argument, perception or emotional direction. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T22:28:18.626Z"
+}

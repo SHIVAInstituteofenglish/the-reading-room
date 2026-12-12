@@ -1,0 +1,17 @@
+{
+  "id": "ff8491159d6c1902d7a243c0613bb3b8a33966731f0af52d7263d2a8df69414e",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 38,
+  "question": "Which Dom Moraes collection appeared in 1957 and won the Hawthornden Prize the following year?",
+  "options": [
+    "John Nobody",
+    "Serendip",
+    "A Beginning",
+    "Absences"
+  ],
+  "answerIndex": 2,
+  "explanation": "A Beginning is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T22:58:18.626Z"
+}

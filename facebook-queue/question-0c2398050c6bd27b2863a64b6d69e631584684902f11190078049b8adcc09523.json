@@ -1,0 +1,17 @@
+{
+  "id": "0c2398050c6bd27b2863a64b6d69e631584684902f11190078049b8adcc09523",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 3,
+  "question": "Piers Plowman survives in which principal textual versions?",
+  "options": [
+    "A, B and C texts",
+    "Q1 and Q2",
+    "Ur-Hamlet and Folio texts",
+    "The Ellesmere and Hengwrt texts"
+  ],
+  "answerIndex": 0,
+  "explanation": "Piers Plowman is known in three principal textual versions conventionally called A, B and C.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T06:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6d4a81c7f5fc16dc57a6de715ad515058d08f75711739ba854e71063e7b6901e",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 32,
+  "question": "In Sanskrit poetics, rasa refers most centrally to",
+  "options": [
+    "The number of syllables",
+    "A fixed end-rhyme",
+    "A manuscript date",
+    "Aesthetic relish or emotional flavour"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rasa theory, associated with Bharata’s Natyashastra and later theorists such as Abhinavagupta, explains aesthetic experience as a relishable emotional state.",
+  "topic": "Classical Indian poetics",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T12:28:18.626Z"
+}

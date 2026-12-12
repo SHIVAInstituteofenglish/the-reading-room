@@ -1,0 +1,17 @@
+{
+  "id": "4195b7d00765f5cf24c15512c74471e23e5714c1bbf579a4d1cf52ce5d06e0ce",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 43,
+  "question": "POEM 9: After the Flood\nThe river entered every room\nand left a line across the wall.\nThe map calls this a natural zone;\nthe tenants call it home, now gone.\nThey plant their names upon the steps\nand ask who owns the word 'rebuild'.\n\nThe question 'who owns the word rebuild?' shifts attention from reconstruction to:",
+  "options": [
+    "Architectural style",
+    "Control over the language and terms of recovery",
+    "The weather forecast",
+    "The history of river navigation"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem asks who has authority to define rebuilding. Recovery is not merely technical; it involves decisions about ownership, return, resources and whose account of home is recognised. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "After the Flood · Power",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T01:28:18.626Z"
+}

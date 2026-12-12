@@ -1,0 +1,17 @@
+{
+  "id": "f4735c681e43df239e8e45a4bd901aae17606d7c45b11f54908220277bd3f8f9",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 50,
+  "question": "An example of a transferred epithet is",
+  "options": [
+    "'The sea is blue'",
+    "'Sleepless night'",
+    "'The crown decided'",
+    "'The room laughed'"
+  ],
+  "answerIndex": 1,
+  "explanation": "In 'sleepless night', the human quality of sleeplessness is transferred to the night.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T15:28:18.626Z"
+}

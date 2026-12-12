@@ -1,0 +1,17 @@
+{
+  "id": "56bf8c33b8de7db1dbef9e2c7a0af142325bd2f76f6145352b21dc704ae3cdd8",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 23,
+  "question": "The opening of A Valediction compares parting to",
+  "options": [
+    "Public lament",
+    "Virtuous men dying quietly",
+    "A wedding feast",
+    "A military victory"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem rejects theatrical grief.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T09:58:18.626Z"
+}

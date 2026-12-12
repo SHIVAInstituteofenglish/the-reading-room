@@ -1,0 +1,17 @@
+{
+  "id": "f981f0104bb5e56cde1da1aa7a0f21ad6a5efd4eb13945a0d65f057eb6063979",
+  "file": "chronology-400-british-literature.html",
+  "number": 30,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Robinson Crusoe; Pride and Prejudice; Oliver Twist; Mrs Dalloway",
+  "options": [
+    "Robinson Crusoe (1719) → Pride and Prejudice (1813) → Oliver Twist (1837) → Mrs Dalloway (1925)",
+    "Mrs Dalloway (1925) → Oliver Twist (1837) → Pride and Prejudice (1813) → Robinson Crusoe (1719)",
+    "Pride and Prejudice (1813) → Robinson Crusoe (1719) → Oliver Twist (1837) → Mrs Dalloway (1925)",
+    "Robinson Crusoe (1719) → Oliver Twist (1837) → Pride and Prejudice (1813) → Mrs Dalloway (1925)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Robinson Crusoe (1719) → Pride and Prejudice (1813) → Oliver Twist (1837) → Mrs Dalloway (1925). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T11:28:18.626Z"
+}

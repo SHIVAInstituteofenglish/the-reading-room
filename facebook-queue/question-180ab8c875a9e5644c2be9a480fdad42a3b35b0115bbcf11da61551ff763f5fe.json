@@ -1,0 +1,17 @@
+{
+  "id": "180ab8c875a9e5644c2be9a480fdad42a3b35b0115bbcf11da61551ff763f5fe",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 48,
+  "question": "Which work by Charles Lyell shaped Victorian discussions of geological time?",
+  "options": [
+    "Principles of Geology",
+    "The Origin of Species",
+    "The Descent of Man",
+    "The Wealth of Nations"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lyell’s Principles of Geology (1830–33) argued for geological processes over immense spans of time, unsettling traditional chronologies.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T08:58:18.626Z"
+}

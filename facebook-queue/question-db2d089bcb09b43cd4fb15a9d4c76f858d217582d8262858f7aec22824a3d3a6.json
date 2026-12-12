@@ -1,0 +1,17 @@
+{
+  "id": "db2d089bcb09b43cd4fb15a9d4c76f858d217582d8262858f7aec22824a3d3a6",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 25,
+  "question": "The Hind and the Panther (1687) is a?",
+  "options": [
+    "Catholic religious allegory",
+    "Protestant dissent hymn",
+    "Mock epic",
+    "Pastoral elegy"
+  ],
+  "answerIndex": 0,
+  "explanation": "It defends Roman Catholicism through animal allegory.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T11:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "154f32392ca0be3451ddf01fa808926b704a75dc227d78820e07771702c9bda6",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 11,
+  "question": "Match critic and concept: A Shklovsky; B Genette; C Iser; D Bakhtin. 1 implied reader/gaps; 2 heteroglossia; 3 defamiliarisation; 4 focalisation.",
+  "options": [
+    "A–3, B–4, C–1, D–2",
+    "A–4, B–3, C–2, D–1",
+    "A–1, B–2, C–3, D–4",
+    "A–2, B–1, C–4, D–3"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shklovsky: defamiliarisation; Genette: focalisation; Iser: implied reader; Bakhtin: heteroglossia.",
+  "topic": "Match the following",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cbb232c146838a1e787d95f54833b328c9e8f6ab66447fb0b8ab64a10ffd859b",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 1,
+  "question": "Birth date?",
+  "options": [
+    "16 December 1924",
+    "9 January 1924",
+    "16 December 1925",
+    "9 January 2004"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ezekiel was born on 16 December 1924 in Bombay.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T07:58:18.626Z"
+}

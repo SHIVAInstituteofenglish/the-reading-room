@@ -1,0 +1,17 @@
+{
+  "id": "b47d3bdcec03a2397e4eca578fb4994d07db0db3a67cd0199ab67f1b20e8a7db",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 42,
+  "question": "Mask and opposition are developed in:",
+  "options": [
+    "Innisfree",
+    "Per Amica Silentia Lunae",
+    "The Wanderings of Oisin",
+    "The Celtic Twilight"
+  ],
+  "answerIndex": 1,
+  "explanation": "Per Amica Silentia Lunae (1918) develops ideas of mask, daimon and creative opposition.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T03:28:18.626Z"
+}

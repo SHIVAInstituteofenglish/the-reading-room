@@ -1,0 +1,17 @@
+{
+  "id": "9f35e7ccf50f3f171e685ba243da9d326767936e2c366c4668ebb31b21e4ee15",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 38,
+  "question": "In Hopkins's account of sprung rhythm, a foot is typically counted from",
+  "options": [
+    "Its final unstressed syllable",
+    "One stress to the next, with variable unstressed syllables",
+    "A fixed pair of syllables",
+    "Its rhyme word"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sprung rhythm is stress-based and permits varying numbers of unstressed syllables around the stress.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T16:58:18.626Z"
+}

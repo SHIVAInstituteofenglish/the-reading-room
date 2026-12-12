@@ -1,0 +1,17 @@
+{
+  "id": "24f16b1b87a4ccd961c76d2874c74a92164b17aca7ea3e5a80c710fa6510699c",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 9,
+  "question": "A line of iambic tetrameter normally contains",
+  "options": [
+    "Four iambs",
+    "Five iambs",
+    "Four trochees",
+    "Eight syllables irrespective of stress"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tetra- means four; iambic tetrameter has four iambic feet.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T02:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4729e0181457d46d40b5d6fcaea3ff468334e05d7ac56669d2ac76fcc6e7685d",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 46,
+  "question": "Who wrote The Second Coming and Sailing to Byzantium?",
+  "options": [
+    "W. B. Yeats",
+    "T. S. Eliot",
+    "Ezra Pound",
+    "W. H. Auden"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are major poems by Yeats; The Second Coming appeared in 1920 and Sailing to Byzantium in 1928.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T04:28:18.626Z"
+}

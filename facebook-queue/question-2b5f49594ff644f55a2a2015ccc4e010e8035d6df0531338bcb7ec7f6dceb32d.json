@@ -1,0 +1,17 @@
+{
+  "id": "2b5f49594ff644f55a2a2015ccc4e010e8035d6df0531338bcb7ec7f6dceb32d",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 1,
+  "question": "Who is generally regarded as the first major Indian English poet associated with Young Bengal?",
+  "options": [
+    "H. L. V. Derozio",
+    "Nissim Ezekiel",
+    "A. K. Ramanujan",
+    "Dom Moraes"
+  ],
+  "answerIndex": 0,
+  "explanation": "Derozio (1809–1831), author of The Fakeer of Jungheera and ‘The Harp of India’, is commonly identified as the earliest major Indian English poet and a figure associated with Young Bengal.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T20:58:18.626Z"
+}

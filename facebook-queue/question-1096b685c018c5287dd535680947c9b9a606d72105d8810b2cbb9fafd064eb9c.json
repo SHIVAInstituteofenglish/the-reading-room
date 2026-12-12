@@ -1,0 +1,17 @@
+{
+  "id": "1096b685c018c5287dd535680947c9b9a606d72105d8810b2cbb9fafd064eb9c",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 31,
+  "question": "Which statement best distinguishes rhythm from metre?",
+  "options": [
+    "They are exact synonyms",
+    "Rhythm applies only to prose",
+    "Metre is an abstract recurring pattern; rhythm is the realised movement in performance",
+    "Rhythm is counted by rhyme letters"
+  ],
+  "answerIndex": 2,
+  "explanation": "Metre is the underlying formal scheme; rhythm is the actual movement shaped by language and reading.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T13:28:18.626Z"
+}

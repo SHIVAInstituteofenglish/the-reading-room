@@ -1,0 +1,17 @@
+{
+  "id": "6edb01ba01af14c338fe4f6015f9b3018d52ec8b5ade733edca31ded760666e5",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 31,
+  "question": "The father in ‘Obituary’ is remembered as:",
+  "options": [
+    "A celebrated ruler",
+    "A wandering ascetic",
+    "A man who left debts and a changed household",
+    "A merchant prince"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem’s unsentimental details include debts, a changing family house and rituals after death.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T20:28:18.626Z"
+}

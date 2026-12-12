@@ -1,0 +1,17 @@
+{
+  "id": "c2c70d82eb3041f4e7366767c71b0b8f65b58e665573a8ae8d7e7cb2a44345cc",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 33,
+  "question": "A key quality in ‘Poet, Lover, Birdwatcher’ is:",
+  "options": [
+    "Patience and attentive perception",
+    "Speed",
+    "Fame",
+    "Political action"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem associates fulfilment with patient observation rather than forceful pursuit.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T23:58:18.626Z"
+}

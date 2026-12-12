@@ -1,0 +1,17 @@
+{
+  "id": "15c078c38d1571ff24d95d8c70768ef3e4d4188589cf202a10baae2d460632ce",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 44,
+  "question": "The Faerie Queene draws significantly on which classical epic poet?",
+  "options": [
+    "Virgil",
+    "Horace alone",
+    "Juvenal",
+    "Catullus"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser adapts epic conventions and models associated with Virgil, alongside Ariosto, Tasso and other traditions.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T11:28:18.626Z"
+}

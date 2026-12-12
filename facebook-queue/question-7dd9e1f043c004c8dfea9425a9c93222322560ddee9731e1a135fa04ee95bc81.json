@@ -1,0 +1,17 @@
+{
+  "id": "7dd9e1f043c004c8dfea9425a9c93222322560ddee9731e1a135fa04ee95bc81",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 34,
+  "question": "The Movement in post-war British poetry is often characterised by",
+  "options": [
+    "surrealist automatism",
+    "formal restraint, clarity and scepticism toward grand rhetoric",
+    "epic supernatural machinery",
+    "exclusive use of free verse"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Movement poets favoured accessible diction, formal control and resistance to rhetorical excess.",
+  "topic": "Post-war",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T20:58:18.626Z"
+}

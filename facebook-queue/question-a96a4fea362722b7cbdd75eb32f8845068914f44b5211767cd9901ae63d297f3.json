@@ -1,0 +1,17 @@
+{
+  "id": "a96a4fea362722b7cbdd75eb32f8845068914f44b5211767cd9901ae63d297f3",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 43,
+  "question": "Arnold’s ‘touchstone method’ proposes that critics should:",
+  "options": [
+    "Compare passages with exemplary lines from the greatest poets",
+    "Judge poems only by their sales",
+    "Assess poetry exclusively through biography",
+    "Count the number of metaphors in each poem"
+  ],
+  "answerIndex": 0,
+  "explanation": "The touchstone method uses short passages from great poets as standards against which the quality of other poetry may be tested.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T03:58:18.626Z"
+}

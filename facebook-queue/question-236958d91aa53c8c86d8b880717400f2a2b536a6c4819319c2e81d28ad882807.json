@@ -1,0 +1,17 @@
+{
+  "id": "236958d91aa53c8c86d8b880717400f2a2b536a6c4819319c2e81d28ad882807",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 2,
+  "question": "[The Courtyard Archive]\nAt noon the courtyard holds its breath;\nA neem leaf taps the rusted gate.\nThe house remembers every step,\nYet no one names the ones who wait.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "The folding map and rain-blurred name expose the instability of administrative boundaries.",
+    "The tapping neem leaf makes the rusted gate and its boundary perceptible.",
+    "Keys, doors and weather figure language as a place inhabited and altered by speakers.",
+    "The cracked cup catches dawn light even though it can no longer hold water."
+  ],
+  "answerIndex": 1,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The tapping neem leaf makes the rusted gate and its boundary perceptible. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The Courtyard Archive. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The Courtyard Archive · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T16:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7bbbd30dc30c309f8e1fabad76291f01a6a056d1cb948ee328faa41901fad5f3",
+  "file": "chronology-400-world-literature.html",
+  "number": 27,
+  "question": "In which year was The Metamorphosis first published (or conventionally dated)?",
+  "options": [
+    "1915",
+    "1925",
+    "1905",
+    "1940"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Metamorphosis is conventionally dated to 1915. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T01:58:18.626Z"
+}

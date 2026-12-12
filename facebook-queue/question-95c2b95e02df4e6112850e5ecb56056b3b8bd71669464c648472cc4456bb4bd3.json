@@ -1,0 +1,17 @@
+{
+  "id": "95c2b95e02df4e6112850e5ecb56056b3b8bd71669464c648472cc4456bb4bd3",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 21,
+  "question": "UNSEEN POEM 5: Night Orchard\nThe moon sifts silver through the leaves;\nAn owl rearranges the dark.\nBelow, the sleeping orchard breathes\nA sweetness no hand can mark.\n\n'Sifts' makes moonlight seem:",
+  "options": [
+    "Heavy blocks falling",
+    "Fine material passing through a sieve",
+    "A flash erasing the orchard",
+    "Sound travelling through branches"
+  ],
+  "answerIndex": 1,
+  "explanation": "'Sifts' suggests fine particles passing through a sieve, giving moonlight delicate texture and making leaves seem like filters. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Night Orchard · Imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T01:58:18.626Z"
+}

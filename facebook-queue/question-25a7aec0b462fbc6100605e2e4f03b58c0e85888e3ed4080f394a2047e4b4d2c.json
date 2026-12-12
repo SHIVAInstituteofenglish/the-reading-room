@@ -1,0 +1,17 @@
+{
+  "id": "25a7aec0b462fbc6100605e2e4f03b58c0e85888e3ed4080f394a2047e4b4d2c",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 36,
+  "question": "Chiasmus is characterised by",
+  "options": [
+    "A sequence of four rhyming lines",
+    "A deliberate exaggeration",
+    "An imitation of natural sound",
+    "A criss-cross arrangement of corresponding grammatical or conceptual elements"
+  ],
+  "answerIndex": 3,
+  "explanation": "Chiasmus reverses the order of corresponding elements, often producing an ABBA pattern.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T08:28:18.626Z"
+}

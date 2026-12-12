@@ -1,0 +1,17 @@
+{
+  "id": "962eed7653abe999eb600d23be1098ee6f4942878fbcc4a8107612fd1d1a573c",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 24,
+  "question": "Aestheticism’s slogan ‘art for art’s sake’ asserts",
+  "options": [
+    "that poetry must function as direct political instruction",
+    "that art should reproduce nature without selection",
+    "that moral utility is the sole test of art",
+    "the relative autonomy and intrinsic value of artistic experience"
+  ],
+  "answerIndex": 3,
+  "explanation": "Aestheticism resists reducing art to moral, didactic or utilitarian purposes.",
+  "topic": "Victorian",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T15:58:18.626Z"
+}

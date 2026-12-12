@@ -1,0 +1,17 @@
+{
+  "id": "8c238811033f1dfddc11430db10791060cf7b55ec990b57598eeb6651fe4d9bc",
+  "file": "chronology-400-criticism-theory.html",
+  "number": 45,
+  "question": "Arrange these works in chronological order of first publication: Matthew Arnold's Culture and Anarchy; Freud's The Interpretation of Dreams; Saussure's Course in General Linguistics; I. A. Richards's Practical Criticism",
+  "options": [
+    "Culture and Anarchy (1869) → The Interpretation of Dreams (1900) → Course in General Linguistics (1916) → Practical Criticism (1929)",
+    "The Interpretation of Dreams (1900) → Culture and Anarchy (1869) → Practical Criticism (1929) → Course in General Linguistics (1916)",
+    "Course in General Linguistics (1916) → The Interpretation of Dreams (1900) → Culture and Anarchy (1869) → Practical Criticism (1929)",
+    "Culture and Anarchy (1869) → Course in General Linguistics (1916) → The Interpretation of Dreams (1900) → Practical Criticism (1929)"
+  ],
+  "answerIndex": 0,
+  "explanation": "Culture and Anarchy appeared in 1869; Freud's book was published in 1900 (although it was issued in late 1899 with a 1900 title date); Saussure's Course in General Linguistics was published posthumously in 1916; and Practical Criticism appeared in 1929.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-24T16:58:18.626Z"
+}

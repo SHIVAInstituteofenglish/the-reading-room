@@ -1,0 +1,17 @@
+{
+  "id": "e63b374916e232f0b06097794a81630aba445e77e6870d2da8a04c7fefdb7682",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 43,
+  "question": "The field full of folk serves as:",
+  "options": [
+    "A microcosm of society",
+    "A private love garden",
+    "A classical battlefield",
+    "A royal coronation hall"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its varied people provide a compressed social world for the poem's critique.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T06:58:18.626Z"
+}

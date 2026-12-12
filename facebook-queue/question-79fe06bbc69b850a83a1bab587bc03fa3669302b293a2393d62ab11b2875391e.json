@@ -1,0 +1,17 @@
+{
+  "id": "79fe06bbc69b850a83a1bab587bc03fa3669302b293a2393d62ab11b2875391e",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 41,
+  "question": "‘The Looking Glass’ explores female experience through:",
+  "options": [
+    "Desire, intimacy and the body",
+    "Medieval quest",
+    "Agricultural policy",
+    "Heroic battle"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem addresses intimacy and desire through frank attention to the body.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T22:58:18.626Z"
+}

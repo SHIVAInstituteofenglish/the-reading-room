@@ -1,0 +1,17 @@
+{
+  "id": "34d4231f9cb10846db05973c45d94d7c2df7f5d2c7e04ee934649d51aefa356e",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 49,
+  "question": "The pulley in The Pulley figures",
+  "options": [
+    "Withheld rest drawing humanity towards God",
+    "Industrial capitalism",
+    "Social advancement",
+    "Destruction of the Church"
+  ],
+  "answerIndex": 0,
+  "explanation": "The metaphor explains why rest is withheld: it draws the human heart back to its source.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T16:58:18.626Z"
+}

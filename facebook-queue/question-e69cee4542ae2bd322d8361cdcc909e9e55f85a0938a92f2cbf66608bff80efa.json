@@ -1,0 +1,17 @@
+{
+  "id": "e69cee4542ae2bd322d8361cdcc909e9e55f85a0938a92f2cbf66608bff80efa",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 26,
+  "question": "‘Buttoo’ represents which figure?",
+  "options": [
+    "Karna",
+    "Ekalavya",
+    "Abhimanyu",
+    "Vidura"
+  ],
+  "answerIndex": 1,
+  "explanation": "‘Buttoo’ is Dutt’s poetic rendering of Ekalavya.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T17:58:18.626Z"
+}

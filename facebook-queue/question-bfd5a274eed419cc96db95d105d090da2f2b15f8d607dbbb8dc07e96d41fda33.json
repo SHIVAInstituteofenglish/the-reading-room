@@ -1,0 +1,17 @@
+{
+  "id": "bfd5a274eed419cc96db95d105d090da2f2b15f8d607dbbb8dc07e96d41fda33",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 35,
+  "question": "Which poem evokes bangles and their symbolic colours?",
+  "options": [
+    "The Lotus",
+    "The Snake Charmer",
+    "Bangle Sellers",
+    "The Pardah Nashin"
+  ],
+  "answerIndex": 2,
+  "explanation": "‘Bangle Sellers’ links coloured bangles to stages and experiences in women’s lives.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T18:28:18.626Z"
+}

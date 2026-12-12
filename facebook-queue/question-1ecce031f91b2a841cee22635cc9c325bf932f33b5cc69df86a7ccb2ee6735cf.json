@@ -1,0 +1,17 @@
+{
+  "id": "1ecce031f91b2a841cee22635cc9c325bf932f33b5cc69df86a7ccb2ee6735cf",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 50,
+  "question": "When assigning a poem to a movement, the strongest evidence is",
+  "options": [
+    "the poet’s birth date alone",
+    "textual features considered alongside publication history and historical context",
+    "a single shared theme",
+    "the title of a later anthology only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sound classification combines textual practice, chronology and context; no single feature is sufficient.",
+  "topic": "Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T04:58:18.626Z"
+}

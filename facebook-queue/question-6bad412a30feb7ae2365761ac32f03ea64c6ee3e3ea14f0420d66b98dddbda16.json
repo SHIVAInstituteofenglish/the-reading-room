@@ -1,0 +1,17 @@
+{
+  "id": "6bad412a30feb7ae2365761ac32f03ea64c6ee3e3ea14f0420d66b98dddbda16",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 5,
+  "question": "An opening object returns in the final stanza with altered significance. It functions as:",
+  "options": [
+    "a developing motif that frames the poem.",
+    "a random refrain.",
+    "a caesura.",
+    "a fixed allegorical code."
+  ],
+  "answerIndex": 0,
+  "explanation": "The returning object gathers new meaning through intervening events and makes readers reinterpret the opening.",
+  "topic": "Structure",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T15:28:18.626Z"
+}

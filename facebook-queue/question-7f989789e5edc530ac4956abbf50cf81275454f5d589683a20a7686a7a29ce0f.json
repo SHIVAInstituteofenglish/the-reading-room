@@ -1,0 +1,17 @@
+{
+  "id": "7f989789e5edc530ac4956abbf50cf81275454f5d589683a20a7686a7a29ce0f",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 23,
+  "question": "THEORY PASSAGE 5: The Mirror Grammar\nI say 'I' and hear a crowd;\nI say 'we' and lose my face.\nThe mirror keeps a borrowed mouth,\nand every pronoun shifts its place.\n\nWhich Saussurean distinction separates the general language system from an individual's utterance?",
+  "options": [
+    "Langue and parole",
+    "Signifier and signified",
+    "Metaphor and metonymy",
+    "Diachrony and synchrony"
+  ],
+  "answerIndex": 0,
+  "explanation": "Langue refers to the shared system of language; parole refers to individual acts of speech. The poem's shifting pronouns can be considered in relation to both system and utterance. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Mirror Grammar · Saussure",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T13:58:18.626Z"
+}

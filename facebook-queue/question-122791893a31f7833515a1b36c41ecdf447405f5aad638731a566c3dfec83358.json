@@ -1,0 +1,17 @@
+{
+  "id": "122791893a31f7833515a1b36c41ecdf447405f5aad638731a566c3dfec83358",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 32,
+  "question": "Which Sidney work is a pastoral entertainment for court performance?",
+  "options": [
+    "The Lady of May",
+    "The Spanish Tragedy",
+    "Endymion",
+    "The Old Wives' Tale"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lady of May is a pastoral entertainment associated with Elizabeth I's court.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T18:58:18.626Z"
+}

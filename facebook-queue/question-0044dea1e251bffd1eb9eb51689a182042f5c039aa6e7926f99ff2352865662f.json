@@ -1,0 +1,17 @@
+{
+  "id": "0044dea1e251bffd1eb9eb51689a182042f5c039aa6e7926f99ff2352865662f",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 34,
+  "question": "‘Small-Scale Reflections on a Great House’ focuses on:",
+  "options": [
+    "A royal palace under siege",
+    "A modern factory",
+    "A school examination",
+    "A porous, absorbing household and its inhabitants"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem presents a house that absorbs people, animals and objects in comic, culturally resonant ways.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T21:58:18.626Z"
+}

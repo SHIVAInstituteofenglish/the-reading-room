@@ -1,0 +1,17 @@
+{
+  "id": "e3faf0dc176b1cd2dfb52f13c2b344bdcce64af96c2e5ba000760dd56b0a24f0",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 4,
+  "question": "Which rhyme scheme is conventional for a Petrarchan octave?",
+  "options": [
+    "ABAB CDCD",
+    "ABAB BCBC",
+    "AABB CCDD",
+    "ABBAABBA"
+  ],
+  "answerIndex": 3,
+  "explanation": "The octave commonly follows ABBAABBA.",
+  "topic": "Sonnet",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T13:28:18.626Z"
+}

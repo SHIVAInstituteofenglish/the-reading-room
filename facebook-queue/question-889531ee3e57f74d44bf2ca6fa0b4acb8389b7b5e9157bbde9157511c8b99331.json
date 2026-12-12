@@ -1,0 +1,17 @@
+{
+  "id": "889531ee3e57f74d44bf2ca6fa0b4acb8389b7b5e9157bbde9157511c8b99331",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 49,
+  "question": "Keats’s grave inscription famously includes:",
+  "options": [
+    "Here lies One Whose Name was writ in Water",
+    "I have measured out my life with coffee spoons",
+    "Beauty is truth, truth beauty",
+    "To strive, to seek, to find, and not to yield"
+  ],
+  "answerIndex": 0,
+  "explanation": "The inscription includes “Here lies One Whose Name was writ in Water”, reflecting his sense of frustrated reputation.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T00:58:18.626Z"
+}

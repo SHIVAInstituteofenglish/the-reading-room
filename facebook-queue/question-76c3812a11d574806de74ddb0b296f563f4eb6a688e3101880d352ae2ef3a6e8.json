@@ -1,0 +1,17 @@
+{
+  "id": "76c3812a11d574806de74ddb0b296f563f4eb6a688e3101880d352ae2ef3a6e8",
+  "file": "chronology-400-british-literature.html",
+  "number": 20,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Hamlet; Paradise Lost; Robinson Crusoe; Pride and Prejudice",
+  "options": [
+    "Hamlet (1603) → Paradise Lost (1667) → Robinson Crusoe (1719) → Pride and Prejudice (1813)",
+    "Pride and Prejudice (1813) → Robinson Crusoe (1719) → Paradise Lost (1667) → Hamlet (1603)",
+    "Paradise Lost (1667) → Hamlet (1603) → Robinson Crusoe (1719) → Pride and Prejudice (1813)",
+    "Hamlet (1603) → Robinson Crusoe (1719) → Paradise Lost (1667) → Pride and Prejudice (1813)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Hamlet (1603) → Paradise Lost (1667) → Robinson Crusoe (1719) → Pride and Prejudice (1813). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T06:58:18.626Z"
+}

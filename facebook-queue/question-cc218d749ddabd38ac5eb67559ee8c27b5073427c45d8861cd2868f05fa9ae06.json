@@ -1,0 +1,17 @@
+{
+  "id": "cc218d749ddabd38ac5eb67559ee8c27b5073427c45d8861cd2868f05fa9ae06",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 19,
+  "question": "When was Sing-Song: A Nursery Rhyme Book published?",
+  "options": [
+    "A dramatic monologue",
+    "A mock-epic",
+    "1872",
+    "A pastoral elegy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sing-Song was published in 1872.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T21:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f83fdd02b7ff86697d5b4a883280e2de21322315e268fc302aa8a3c536335fb0",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 17,
+  "question": "The Movement reacted against which tendency?",
+  "options": [
+    "Neo-Romantic excess and rhetorical extravagance",
+    "All traditional metre",
+    "Realist subject matter",
+    "Ordinary speech"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Movement favoured clarity, restraint, empirical observation and suspicion of grandiose rhetoric.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T17:58:18.626Z"
+}

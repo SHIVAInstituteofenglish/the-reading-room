@@ -1,0 +1,17 @@
+{
+  "id": "4ef9b983f8cd7c85cc3d197815516853bb74cc1f7e777f5075f4485c8316a196",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 16,
+  "question": "Which pair of words is synonymous? Word set: hyperbole, exaggeration, understatement, précis.",
+  "options": [
+    "understatement — précis",
+    "hyperbole — understatement",
+    "exaggeration — précis",
+    "hyperbole — exaggeration"
+  ],
+  "answerIndex": 3,
+  "explanation": "Hyperbole is deliberate exaggeration.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T18:28:18.626Z"
+}

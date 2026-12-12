@@ -1,0 +1,17 @@
+{
+  "id": "d136c41896e63540cbacca470e8bcc21781e07078385d617672ce6bcb041fb55",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 25,
+  "question": "The poem Discipline asks God to combine",
+  "options": [
+    "Justice with mercy",
+    "War with victory",
+    "Wealth with power",
+    "Silence with oblivion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem seeks divine justice tempered by mercy.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T04:58:18.626Z"
+}

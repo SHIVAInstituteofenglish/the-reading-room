@@ -1,0 +1,17 @@
+{
+  "id": "1402da8af087925eec0efd3a5cfd8ee1a43905e81da8601344575911d98a43ff",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 29,
+  "question": "The Waste Land was published",
+  "options": [
+    "In 1922, dedicated ‘For Ezra Pound: il miglior fabbro’",
+    "In 1914, dedicated to Yeats",
+    "In 1925 in heroic couplets",
+    "In 1930 in terza rima"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Waste Land appeared in 1922 and acknowledges Pound’s editorial assistance in its dedication.",
+  "topic": "Modernism",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T19:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f9c87723a2aa6e49b7aa75dcc8bb47171a794b872e9902d4689c36bc3ecdc20f",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 44,
+  "question": "Which poem is a satirical response to the political climate following Peterloo?",
+  "options": [
+    "The Mask of Anarchy",
+    "Alastor",
+    "Epipsychidion",
+    "The Witch of Atlas"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Mask of Anarchy attacks political repression and imagines mass nonviolent resistance.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "db301cb90b562d8bd5582be8120f393d1ede19b52f832dc10e3cc8c254dbe4cc",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 41,
+  "question": "Which work by Hopkins is a sonnet addressed to Christ through the image of a falcon?",
+  "options": [
+    "The Windhover",
+    "Felix Randal",
+    "Binsey Poplars",
+    "The Bugler’s First Communion"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘The Windhover’ combines close observation of the kestrel with a devotional address to Christ.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T13:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8495817da1e451445b5bdc5d2874b206c0cab418ae91578d84faf6c129c7198e",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 42,
+  "question": "The Burial at Thebes translates which play by Sophocles?",
+  "options": [
+    "Electra",
+    "Antigone",
+    "Ajax",
+    "Oedipus at Colonus"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Burial at Thebes (2004) is Heaney’s verse translation of Sophocles’ Antigone.",
+  "topic": "Drama and translation",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T22:58:18.626Z"
+}

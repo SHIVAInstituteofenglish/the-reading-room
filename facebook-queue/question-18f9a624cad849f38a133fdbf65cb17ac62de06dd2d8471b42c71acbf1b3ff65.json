@@ -1,0 +1,17 @@
+{
+  "id": "18f9a624cad849f38a133fdbf65cb17ac62de06dd2d8471b42c71acbf1b3ff65",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 48,
+  "question": "The Latin phrase “Dulce et decorum est pro patria mori” is drawn from the poetry of",
+  "options": [
+    "Virgil",
+    "Ovid",
+    "Juvenal",
+    "Horace"
+  ],
+  "answerIndex": 3,
+  "explanation": "The phrase comes from Horace’s Odes 3.2; Wilfred Owen exposes its patriotic use as a lie.",
+  "topic": "Classical allusion",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T02:58:18.626Z"
+}

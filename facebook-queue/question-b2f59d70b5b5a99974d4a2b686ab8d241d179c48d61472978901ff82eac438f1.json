@@ -1,0 +1,17 @@
+{
+  "id": "b2f59d70b5b5a99974d4a2b686ab8d241d179c48d61472978901ff82eac438f1",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 15,
+  "question": "The famous closing question of Ode to the West Wind is:",
+  "options": [
+    "“If Winter comes, can Spring be far behind?”",
+    "“Was it a vision, or a waking dream?”",
+    "“Do I dare disturb the universe?”",
+    "“What if the sea should wash us away?”"
+  ],
+  "answerIndex": 0,
+  "explanation": "The final line turns seasonal renewal into a figure for political and spiritual hope.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T15:58:18.626Z"
+}

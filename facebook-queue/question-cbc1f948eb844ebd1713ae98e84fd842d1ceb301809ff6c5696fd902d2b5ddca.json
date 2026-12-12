@@ -1,0 +1,17 @@
+{
+  "id": "cbc1f948eb844ebd1713ae98e84fd842d1ceb301809ff6c5696fd902d2b5ddca",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 41,
+  "question": "Which verse form is characteristic of Shakespeare's plays?",
+  "options": [
+    "Blank verse, especially unrhymed iambic pentameter",
+    "Ottava rima throughout",
+    "Terza rima throughout",
+    "Syllabic haiku"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shakespeare frequently uses blank verse, though prose and other verse patterns also occur.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T18:28:18.626Z"
+}

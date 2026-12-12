@@ -1,0 +1,17 @@
+{
+  "id": "0a645c78cf882aa4156ec399ed0ffc88f8f87d81b18dc771cfe83950ae4fd97b",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 14,
+  "question": "An allusion differs from an explicit quotation because an allusion",
+  "options": [
+    "Must reproduce an entire passage verbatim",
+    "May evoke a source indirectly without reproducing its wording",
+    "Cannot refer to another literary work",
+    "Always names the author and title"
+  ],
+  "answerIndex": 1,
+  "explanation": "Allusion can be oblique and depends on recognition; quotation reproduces another source's wording.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T20:28:18.626Z"
+}

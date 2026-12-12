@@ -1,0 +1,17 @@
+{
+  "id": "fbb670d9c96161255625af18dc18ff3bf119d075ad5cd4d4c3fb7b2ce11e94eb",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 39,
+  "question": "The Persian-Arabic ghazal is chiefly organised through",
+  "options": [
+    "Continuous blank-verse narrative",
+    "A five-act structure",
+    "Autonomous yet thematically resonant couplets",
+    "Unrhymed tercets"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ghazal couplets can stand independently while participating in rhyme, refrain and thematic concerns.",
+  "topic": "World forms",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T13:58:18.626Z"
+}

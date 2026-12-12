@@ -1,0 +1,17 @@
+{
+  "id": "ae370bdde04ddb924b986fa09a3552b05b11565a370cb98f866f755d107b9dda",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 33,
+  "question": "Shelley’s ‘Ode to the West Wind’",
+  "options": [
+    "Uses five cantos with terza rima-like interlocking rhyme",
+    "Uses Spenserian stanzas",
+    "Is a Shakespearean sonnet",
+    "Uses only abcabc stanzas"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem’s five cantos use interlocking terza rima patterns adapted in English.",
+  "topic": "Romantic poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T21:58:18.626Z"
+}

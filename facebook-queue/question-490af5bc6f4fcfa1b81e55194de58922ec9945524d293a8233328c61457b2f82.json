@@ -1,0 +1,17 @@
+{
+  "id": "490af5bc6f4fcfa1b81e55194de58922ec9945524d293a8233328c61457b2f82",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 32,
+  "question": "Who wrote Sonnet 18?",
+  "options": [
+    "William Wordsworth",
+    "Percy Bysshe Shelley",
+    "William Shakespeare",
+    "John Keats"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sonnet 18 is a major poem by William Shakespeare. This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T07:28:18.626Z"
+}

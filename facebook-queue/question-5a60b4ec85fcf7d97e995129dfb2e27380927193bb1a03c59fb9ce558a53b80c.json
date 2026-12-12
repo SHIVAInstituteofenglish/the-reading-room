@@ -1,0 +1,17 @@
+{
+  "id": "5a60b4ec85fcf7d97e995129dfb2e27380927193bb1a03c59fb9ce558a53b80c",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 32,
+  "question": "Which Kannada poet is associated with the Navodaya movement and Naku Tanti?",
+  "options": [
+    "Kuvempu",
+    "Gopalakrishna Adiga",
+    "D. R. Bendre",
+    "K. S. Narasimhaswamy"
+  ],
+  "answerIndex": 2,
+  "explanation": "D. R. Bendre is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T19:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4b7935453babbb486fa72cb689561594d1ea0208edab57bd07081e145aae81a4",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 9,
+  "question": "“Emotion recollected in tranquillity” appears in",
+  "options": [
+    "Wordsworth’s Preface to Lyrical Ballads",
+    "Biographia Literaria",
+    "The Study of Poetry",
+    "Tradition and the Individual Talent"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth describes poetry as originating in emotion recollected in tranquillity.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T14:58:18.626Z"
+}

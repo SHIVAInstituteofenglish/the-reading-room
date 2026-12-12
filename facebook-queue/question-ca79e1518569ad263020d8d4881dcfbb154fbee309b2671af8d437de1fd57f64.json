@@ -1,0 +1,17 @@
+{
+  "id": "ca79e1518569ad263020d8d4881dcfbb154fbee309b2671af8d437de1fd57f64",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 5,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Beowulf; The Canterbury Tales; Hamlet; Paradise Lost",
+  "options": [
+    "Beowulf (1000) → The Canterbury Tales (1400) → Hamlet (1603) → Paradise Lost (1667)",
+    "Paradise Lost (1667) → Hamlet (1603) → The Canterbury Tales (1400) → Beowulf (1000)",
+    "The Canterbury Tales (1400) → Beowulf (1000) → Hamlet (1603) → Paradise Lost (1667)",
+    "Beowulf (1000) → Hamlet (1603) → The Canterbury Tales (1400) → Paradise Lost (1667)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Beowulf (1000) → The Canterbury Tales (1400) → Hamlet (1603) → Paradise Lost (1667). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T02:28:18.626Z"
+}

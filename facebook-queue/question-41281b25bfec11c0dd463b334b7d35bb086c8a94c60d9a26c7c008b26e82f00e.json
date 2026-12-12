@@ -1,0 +1,17 @@
+{
+  "id": "41281b25bfec11c0dd463b334b7d35bb086c8a94c60d9a26c7c008b26e82f00e",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 37,
+  "question": "Who co-authored The Madwoman in the Attic?",
+  "options": [
+    "Sandra Gilbert and Susan Gubar",
+    "Elaine Showalter and Kate Millett",
+    "Hélène Cixous and Luce Irigaray",
+    "Julia Kristeva and Toril Moi"
+  ],
+  "answerIndex": 0,
+  "explanation": "The book analyses how nineteenth-century women writers negotiated patriarchal conventions and figures such as the angel and madwoman.",
+  "topic": "Feminist criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T19:58:18.626Z"
+}

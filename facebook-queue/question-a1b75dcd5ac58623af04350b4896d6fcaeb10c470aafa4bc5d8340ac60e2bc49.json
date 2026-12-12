@@ -1,0 +1,17 @@
+{
+  "id": "a1b75dcd5ac58623af04350b4896d6fcaeb10c470aafa4bc5d8340ac60e2bc49",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 21,
+  "question": "Which line opens Astrophil and Stella?",
+  "options": [
+    "Loving in truth, and fain in verse my love to show",
+    "With how sad steps, O Moon, thou climb'st the skies",
+    "Come Sleep, O Sleep, the certain knot of peace",
+    "Leave me, O Love, which reachest but to dust"
+  ],
+  "answerIndex": 0,
+  "explanation": "The opening sonnet begins with the speaker's desire to express his love in verse.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "262ff9fc9d997a27b9ccc07499566ad7cf5a9a37d0c9bd5c336ba4195c09cb5d",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 31,
+  "question": "Coleridge defines primary imagination as:",
+  "options": [
+    "The living power and prime agent of all human perception",
+    "A deliberate mechanical rearrangement of images",
+    "A faculty limited to poets",
+    "The passive storage of memories"
+  ],
+  "answerIndex": 0,
+  "explanation": "Primary imagination is described as the living power and prime agent of all human perception, a repetition in the finite mind of the eternal act of creation.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T15:28:18.626Z"
+}

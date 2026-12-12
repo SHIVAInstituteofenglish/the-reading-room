@@ -1,0 +1,17 @@
+{
+  "id": "fb5264a633579f3a2ae0e3f12922a271df72aa4496e8e02adc5b906ea6f3e3d8",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 32,
+  "question": "The New Negro movement is closely linked with",
+  "options": [
+    "the Cavalier poets",
+    "the Lake Poets",
+    "the Movement poets",
+    "the Harlem Renaissance"
+  ],
+  "answerIndex": 3,
+  "explanation": "The New Negro movement, associated with Alain Locke, helped articulate the cultural politics of the Harlem Renaissance.",
+  "topic": "Modernist",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T19:58:18.626Z"
+}

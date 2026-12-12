@@ -1,0 +1,17 @@
+{
+  "id": "82888e191b7c20596dab16cfddb6cfe4a39b979ce04ff4cb8d79cf0ef0270b3f",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 8,
+  "question": "A line break separates a preposition from its object, briefly delaying syntax. What is involved?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary.",
+    "The pattern should be related to the poem’s developing argument and tone."
+  ],
+  "answerIndex": 3,
+  "explanation": "Enjambment carries grammatical sense across the line ending.",
+  "topic": "Lineation",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T01:28:18.626Z"
+}

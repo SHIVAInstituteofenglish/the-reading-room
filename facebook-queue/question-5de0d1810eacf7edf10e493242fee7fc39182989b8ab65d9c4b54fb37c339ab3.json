@@ -1,0 +1,17 @@
+{
+  "id": "5de0d1810eacf7edf10e493242fee7fc39182989b8ab65d9c4b54fb37c339ab3",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 26,
+  "question": "The refrain of ‘Easter, 1916’ is:",
+  "options": [
+    "Things fall apart",
+    "A terrible beauty is born",
+    "The centre cannot hold",
+    "Romantic Ireland’s dead and gone"
+  ],
+  "answerIndex": 1,
+  "explanation": "The refrain captures Yeats’s ambivalent response to revolutionary sacrifice.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d13c41bb76fbcf21988b51b023e7f5fea8d4c275e04546105c7d59ab21cb4a20",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 25,
+  "question": "The original hero of The Dunciad was:",
+  "options": [
+    "Colley Cibber",
+    "Lewis Theobald",
+    "John Dennis",
+    "Edmund Curll"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lewis Theobald was the hero of the 1728 Dunciad; Pope later substituted Colley Cibber in the 1743 version.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T20:28:18.626Z"
+}

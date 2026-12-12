@@ -1,0 +1,17 @@
+{
+  "id": "072ca10f63b034c8c0d119de60240eeaefb3065d89126a12f1d5a472048c664e",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 47,
+  "question": "The Collected Poems received which award?",
+  "options": [
+    "Jnanpith Award",
+    "Saraswati Samman",
+    "Sahitya Akademi Award",
+    "Vyas Samman"
+  ],
+  "answerIndex": 2,
+  "explanation": "The posthumous Collected Poems (1995) received the Sahitya Akademi Award.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T04:28:18.626Z"
+}

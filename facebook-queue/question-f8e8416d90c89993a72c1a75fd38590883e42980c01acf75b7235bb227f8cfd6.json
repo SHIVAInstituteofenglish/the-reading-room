@@ -1,0 +1,17 @@
+{
+  "id": "f8e8416d90c89993a72c1a75fd38590883e42980c01acf75b7235bb227f8cfd6",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 50,
+  "question": "Kant’s judgement of beauty emphasises",
+  "options": [
+    "Mimesis and catharsis",
+    "Disinterested pleasure and a claim to subjective universality",
+    "Rasa and vibhava",
+    "The three unities"
+  ],
+  "answerIndex": 1,
+  "explanation": "Kant characterises beauty by disinterested pleasure and subjective universal communicability.",
+  "topic": "Kant",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T19:28:18.626Z"
+}

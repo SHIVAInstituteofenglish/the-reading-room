@@ -1,0 +1,17 @@
+{
+  "id": "40bc3e4bfde50326461d979aaa14fa1c280e38651c3ca50894a6ab96de1dba13",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 42,
+  "question": "Maud is subtitled:",
+  "options": [
+    "A Monodrama",
+    "A Medley",
+    "A Pastoral Elegy",
+    "A Chronicle Play"
+  ],
+  "answerIndex": 0,
+  "explanation": "Maud (1855) is subtitled A Monodrama and presents a psychologically complex speaker through lyrics and dramatic episodes.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T05:58:18.626Z"
+}

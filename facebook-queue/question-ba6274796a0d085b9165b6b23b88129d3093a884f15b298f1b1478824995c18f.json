@@ -1,0 +1,17 @@
+{
+  "id": "ba6274796a0d085b9165b6b23b88129d3093a884f15b298f1b1478824995c18f",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 30,
+  "question": "Who wrote The Task (1785)?",
+  "options": [
+    "William Cowper",
+    "George Crabbe",
+    "Robert Burns",
+    "William Blake"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cowper’s blank-verse poem develops into reflections on domestic life, nature and society.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T20:28:18.626Z"
+}

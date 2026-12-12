@@ -1,0 +1,17 @@
+{
+  "id": "e87a3c7f5e050fc40f90aa8a03a08e58796dd9808bdfe88e7a20589c4181f273",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 9,
+  "question": "Arnold’s 1853 volume Poems is notable because its Preface:",
+  "options": [
+    "Sets out influential principles of poetic selection and criticism",
+    "Introduces the theory of sprung rhythm",
+    "Defines the objective correlative",
+    "Announces the Imagist movement"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 1853 Preface is a major statement of Arnold’s poetic principles, including the importance of subject and the classical ideal.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T10:58:18.626Z"
+}

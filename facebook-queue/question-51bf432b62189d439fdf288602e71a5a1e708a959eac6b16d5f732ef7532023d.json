@@ -1,0 +1,17 @@
+{
+  "id": "51bf432b62189d439fdf288602e71a5a1e708a959eac6b16d5f732ef7532023d",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 31,
+  "question": "A central tension in ‘Dawn at Puri’ is between:",
+  "options": [
+    "Courtly love and chivalry",
+    "City and machine age",
+    "Religious ritual, mortality and ordinary human suffering",
+    "Industrial progress and science"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem juxtaposes sacred geography and ritual with death and human vulnerability.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T12:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c7481bd78664670fbb98a1dbf8b1afbe087768110af4416d569a98cc0803eb17",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 32,
+  "question": "What was the title of Moraes's 1968 One Pair of Eyes episode?",
+  "options": [
+    "Return as a Stranger",
+    "India: The Bewildered Giant",
+    "Mighty and Mystical",
+    "One Black Englishman"
+  ],
+  "answerIndex": 1,
+  "explanation": "One Black Englishman was broadcast in 1968 and explored Moraes's experience as an outsider in Britain.",
+  "topic": "Broadcast work",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T05:58:18.626Z"
+}

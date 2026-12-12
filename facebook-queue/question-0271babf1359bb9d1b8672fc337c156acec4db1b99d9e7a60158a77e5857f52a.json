@@ -1,0 +1,17 @@
+{
+  "id": "0271babf1359bb9d1b8672fc337c156acec4db1b99d9e7a60158a77e5857f52a",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 12,
+  "question": "Which canto of Childe Harold’s Pilgrimage reflects particularly on Waterloo and the aftermath of the Napoleonic era?",
+  "options": [
+    "Canto I",
+    "Canto II",
+    "Canto III",
+    "Canto IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Canto III, published in 1816, includes reflections on Waterloo, European history and the poet’s exile.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T10:28:18.626Z"
+}

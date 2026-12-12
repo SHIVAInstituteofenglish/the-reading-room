@@ -1,0 +1,17 @@
+{
+  "id": "2699802d933ede12ed58923afc8f055bf516be0d8e8e7ad68ddd640f72b469d7",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 48,
+  "question": "A poem invokes a myth but reverses its usual moral emphasis. This is best read as",
+  "options": [
+    "Proof that the source has been copied inaccurately",
+    "A simple instance of end rhyme",
+    "A neutral reference without interpretive consequence",
+    "Transformative allusion that revises its source"
+  ],
+  "answerIndex": 3,
+  "explanation": "An allusion can revise or contest its source; transformation is often central to intertextual meaning.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T13:28:18.626Z"
+}

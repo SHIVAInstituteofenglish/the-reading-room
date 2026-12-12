@@ -1,0 +1,17 @@
+{
+  "id": "176959015e0643079089dba4e0ded324c897192ae055d645baee112fe3327a50",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 37,
+  "question": "Samson Agonistes is modelled chiefly on",
+  "options": [
+    "Greek tragedy",
+    "medieval morality drama",
+    "Elizabethan comedy",
+    "the Restoration comedy of manners"
+  ],
+  "answerIndex": 0,
+  "explanation": "Samson Agonistes adapts Greek tragic conventions to a biblical subject, including choruses and a tightly concentrated dramatic action.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T19:58:18.626Z"
+}

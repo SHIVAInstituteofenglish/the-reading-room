@@ -1,0 +1,17 @@
+{
+  "id": "318697c6e98ebbfa3ad1ee6e19d31375a8eb6acfe5e5b13c9afcfea261a716b2",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 29,
+  "question": "‘The Pied Piper of Hamelin’ is based on:",
+  "options": [
+    "A German legend associated with Hamelin",
+    "A Greek myth about Orpheus",
+    "A Scottish border ballad",
+    "A medieval account of Robin Hood"
+  ],
+  "answerIndex": 0,
+  "explanation": "Browning retells the traditional legend of the piper who rids Hamelin of rats and later leads away its children.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T13:28:18.626Z"
+}

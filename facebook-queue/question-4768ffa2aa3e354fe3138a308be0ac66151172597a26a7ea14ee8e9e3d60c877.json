@@ -1,0 +1,17 @@
+{
+  "id": "4768ffa2aa3e354fe3138a308be0ac66151172597a26a7ea14ee8e9e3d60c877",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 6,
+  "question": "Two distinct but textually supportable readings constitute",
+  "options": [
+    "bathos",
+    "ambiguity",
+    "euphony",
+    "catharsis"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ambiguity allows more than one plausible meaning and can be artistically productive.",
+  "topic": "A",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T08:58:18.626Z"
+}

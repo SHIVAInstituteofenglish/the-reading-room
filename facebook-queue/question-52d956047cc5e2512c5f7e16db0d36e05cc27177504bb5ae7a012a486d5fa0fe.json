@@ -1,0 +1,17 @@
+{
+  "id": "52d956047cc5e2512c5f7e16db0d36e05cc27177504bb5ae7a012a486d5fa0fe",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 39,
+  "question": "Which poem by Blake begins “To see a World in a Grain of Sand”?",
+  "options": [
+    "Auguries of Innocence",
+    "The Tyger",
+    "The Garden of Love",
+    "The School Boy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The famous opening belongs to Auguries of Innocence, a poem transmitted in manuscript and published posthumously in 1863.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T03:58:18.626Z"
+}

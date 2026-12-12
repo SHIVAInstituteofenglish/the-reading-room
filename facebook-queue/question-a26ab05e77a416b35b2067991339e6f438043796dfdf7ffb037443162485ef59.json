@@ -1,0 +1,17 @@
+{
+  "id": "a26ab05e77a416b35b2067991339e6f438043796dfdf7ffb037443162485ef59",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 42,
+  "question": "Which is a recurring concern in Shakespeare's sonnets?",
+  "options": [
+    "Time, mutability, love, beauty and poetic endurance",
+    "Industrialisation and urban poverty",
+    "The English Civil War",
+    "The Norman settlement"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sonnets repeatedly examine time, mortality, desire, betrayal, friendship and the power of verse.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T07:28:18.626Z"
+}

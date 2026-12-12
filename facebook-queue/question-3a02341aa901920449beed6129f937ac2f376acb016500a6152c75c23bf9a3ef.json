@@ -1,0 +1,17 @@
+{
+  "id": "3a02341aa901920449beed6129f937ac2f376acb016500a6152c75c23bf9a3ef",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 27,
+  "question": "Which work documents Moraes's experience as a war correspondent in East Pakistan?",
+  "options": [
+    "The Tempest Within",
+    "Serendip",
+    "A Beginning",
+    "Absences"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Tempest Within: An Account of East Pakistan is a nonfiction work published in 1971.",
+  "topic": "Prose",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T03:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b4db657089a5420a619f0de9b2fead2481d12d6d04e46b65c553708d61d87337",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 10,
+  "question": "Which pair of poems appears in both Songs of Innocence and of Experience, with contrasting versions?",
+  "options": [
+    "The Chimney Sweeper and Holy Thursday",
+    "The Tyger and London",
+    "The Sick Rose and The Garden of Love",
+    "The Clod and the Pebble and The Fly"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both The Chimney Sweeper and Holy Thursday have versions in the two sections, allowing Blake to expose contrasting social and spiritual perspectives.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T13:28:18.626Z"
+}

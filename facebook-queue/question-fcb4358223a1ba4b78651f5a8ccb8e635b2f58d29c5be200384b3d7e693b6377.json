@@ -1,0 +1,17 @@
+{
+  "id": "fcb4358223a1ba4b78651f5a8ccb8e635b2f58d29c5be200384b3d7e693b6377",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 19,
+  "question": "Which poem begins with the image of a mother’s or beloved’s departure and explores separation through memory?",
+  "options": [
+    "When We Two Parted",
+    "The Lamb",
+    "The Garden",
+    "The Darkling Thrush"
+  ],
+  "answerIndex": 0,
+  "explanation": "“When We Two Parted” is a lyric of secrecy, emotional injury and remembered separation.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T13:58:18.626Z"
+}

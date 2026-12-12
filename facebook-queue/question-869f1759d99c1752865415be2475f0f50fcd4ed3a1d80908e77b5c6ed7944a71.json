@@ -1,0 +1,17 @@
+{
+  "id": "869f1759d99c1752865415be2475f0f50fcd4ed3a1d80908e77b5c6ed7944a71",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 23,
+  "question": "Which description best characterises Daruwalla's professional life alongside poetry?",
+  "options": [
+    "He was a full-time theatre actor",
+    "He was a professional painter only",
+    "He served in the Indian Police Service and senior government positions",
+    "He worked exclusively as a university professor"
+  ],
+  "answerIndex": 2,
+  "explanation": "Daruwalla combined a substantial career in the IPS and government service with literary work.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T14:58:18.626Z"
+}

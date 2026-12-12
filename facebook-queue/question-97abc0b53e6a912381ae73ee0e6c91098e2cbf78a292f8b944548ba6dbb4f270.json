@@ -1,0 +1,17 @@
+{
+  "id": "97abc0b53e6a912381ae73ee0e6c91098e2cbf78a292f8b944548ba6dbb4f270",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 40,
+  "question": "Auden’s critical volume The Enchafed Flood is subtitled",
+  "options": [
+    "The Romantic Iconography of the Sea",
+    "Studies in English Prosody",
+    "The Poet and the City",
+    "A Study of the Modern Mind"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Enchafed Flood: The Romantic Iconography of the Sea grew out of Auden’s Page-Barbour lectures.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T03:28:18.626Z"
+}

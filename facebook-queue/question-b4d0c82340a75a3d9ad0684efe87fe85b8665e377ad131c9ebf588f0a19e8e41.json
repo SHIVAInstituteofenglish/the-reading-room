@@ -1,0 +1,17 @@
+{
+  "id": "b4d0c82340a75a3d9ad0684efe87fe85b8665e377ad131c9ebf588f0a19e8e41",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 11,
+  "question": "Conflicting voices recount one event. The structure resists:",
+  "options": [
+    "Sound pattern",
+    "Historical reference",
+    "A single authoritative account",
+    "Reader participation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Polyphony makes knowledge partial and contested. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Polyphony",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T01:58:18.626Z"
+}

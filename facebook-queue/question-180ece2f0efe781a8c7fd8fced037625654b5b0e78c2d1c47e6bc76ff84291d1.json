@@ -1,0 +1,17 @@
+{
+  "id": "180ece2f0efe781a8c7fd8fced037625654b5b0e78c2d1c47e6bc76ff84291d1",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 49,
+  "question": "Which statement best captures Pope's attitude to literary criticism in An Essay on Criticism?",
+  "options": [
+    "Rules are useless and should be ignored",
+    "Good criticism requires learning, judgement, humility and attention to nature",
+    "Only contemporary writers should be read",
+    "Taste is entirely arbitrary and cannot be cultivated"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope values informed judgement and disciplined taste, while warning against pedantry, pride and superficial learning.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T08:28:18.626Z"
+}

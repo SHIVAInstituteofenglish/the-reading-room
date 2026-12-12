@@ -1,0 +1,17 @@
+{
+  "id": "8f6a486471af0b0417a0ace93324aeb38987378f763236533e16cd1e911dc5c5",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 47,
+  "question": "Chaucer’s literary language is classified as?",
+  "options": [
+    "East Midlands Middle English",
+    "Northern Middle English",
+    "Kentish Old English",
+    "Early Modern English"
+  ],
+  "answerIndex": 0,
+  "explanation": "He wrote in a London variety of East Midlands Middle English.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T14:58:18.626Z"
+}

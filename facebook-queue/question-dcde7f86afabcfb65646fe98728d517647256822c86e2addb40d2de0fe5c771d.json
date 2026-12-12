@@ -1,0 +1,17 @@
+{
+  "id": "dcde7f86afabcfb65646fe98728d517647256822c86e2addb40d2de0fe5c771d",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 42,
+  "question": "Which critic’s “anxiety of influence” describes the struggle of poets with precursors?",
+  "options": [
+    "Northrop Frye",
+    "Geoffrey Hartman",
+    "Frank Kermode",
+    "Harold Bloom"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bloom’s theory presents poetic creation as a revisionary struggle with earlier poets.",
+  "topic": "Influence",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T22:58:18.626Z"
+}

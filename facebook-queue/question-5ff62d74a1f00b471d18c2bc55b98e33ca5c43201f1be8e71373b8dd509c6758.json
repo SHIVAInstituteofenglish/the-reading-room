@@ -1,0 +1,17 @@
+{
+  "id": "5ff62d74a1f00b471d18c2bc55b98e33ca5c43201f1be8e71373b8dd509c6758",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 41,
+  "question": "Who developed the influential analysis of Orientalism as a discourse of Western power and knowledge?",
+  "options": [
+    "Edward Said",
+    "Homi Bhabha",
+    "Frantz Fanon",
+    "Gayatri Chakravorty Spivak"
+  ],
+  "answerIndex": 0,
+  "explanation": "Said shows how Orientalist discourse produces the Orient through scholarly, literary and institutional forms of power/knowledge.",
+  "topic": "Postcolonial criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T21:58:18.626Z"
+}

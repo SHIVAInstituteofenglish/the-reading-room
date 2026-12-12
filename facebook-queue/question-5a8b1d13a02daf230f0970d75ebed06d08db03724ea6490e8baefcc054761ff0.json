@@ -1,0 +1,17 @@
+{
+  "id": "5a8b1d13a02daf230f0970d75ebed06d08db03724ea6490e8baefcc054761ff0",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 44,
+  "question": "Hopkins died in 1889 in:",
+  "options": [
+    "Dublin",
+    "London",
+    "Oxford",
+    "Liverpool"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins died of typhoid fever in Dublin in 1889, aged 44.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T15:28:18.626Z"
+}

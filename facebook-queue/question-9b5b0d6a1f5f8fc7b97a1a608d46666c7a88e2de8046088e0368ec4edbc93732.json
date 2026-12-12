@@ -1,0 +1,17 @@
+{
+  "id": "9b5b0d6a1f5f8fc7b97a1a608d46666c7a88e2de8046088e0368ec4edbc93732",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 47,
+  "question": "Which book retraces Thomas Coryat's journey from England to the Mughal court?",
+  "options": [
+    "The Long Strider",
+    "Riding the Himalayas",
+    "The Open Eyes",
+    "A Family in Goa"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Long Strider, co-authored with Sarayu Srivatsa, recounts Thomas Coryat's journey to the court of Jahangir.",
+  "topic": "Prose",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T12:28:18.626Z"
+}

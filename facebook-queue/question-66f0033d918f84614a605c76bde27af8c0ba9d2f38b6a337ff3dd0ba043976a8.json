@@ -1,0 +1,17 @@
+{
+  "id": "66f0033d918f84614a605c76bde27af8c0ba9d2f38b6a337ff3dd0ba043976a8",
+  "file": "ugc-net-english-june-2012-paper-ii.html",
+  "number": 31,
+  "question": "Examine the statements about Rudyard Kipling. Which one is NOT true?",
+  "options": [
+    "Kipling died in 1936.",
+    "He was born in India but schooled in England.",
+    "He returned to India as a police constable in Burma.",
+    "He wrote The Jungle Book and Barrack-Room Ballads."
+  ],
+  "answerIndex": 2,
+  "explanation": "Kipling returned to India as a journalist and newspaper editor, not as a police constable in Burma.",
+  "topic": "Kipling",
+  "kind": "question",
+  "scheduledAt": "2027-04-10T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6120832fdbdd365064b84a7cec4ab43831f98c42e74d640844f02b61c0f2cde5",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 13,
+  "question": "The phrase ‘That’s my last Duchess painted on the wall’ primarily introduces:",
+  "options": [
+    "A portrait that becomes the focus of the Duke’s controlling narrative",
+    "A landscape painting",
+    "A public religious icon",
+    "A portrait of the Duke’s mother"
+  ],
+  "answerIndex": 0,
+  "explanation": "The portrait allows the Duke to control access to the Duchess’s image and narrate her character on his terms.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T05:28:18.626Z"
+}

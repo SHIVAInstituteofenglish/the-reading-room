@@ -1,0 +1,17 @@
+{
+  "id": "042fd4c293b85256f20dc823e16839656998db8cf5a4cb2807bb1cb4c0aed2e7",
+  "file": "chronology-matching-set-3.html",
+  "number": 1,
+  "question": "Arrange by publication:",
+  "options": [
+    "Absalom and Achitophel → The Way of the World → The Dunciad → The Deserted Village",
+    "The Way of the World → Absalom and Achitophel → The Deserted Village → The Dunciad",
+    "The Dunciad → Absalom and Achitophel → The Way of the World → The Deserted Village",
+    "Absalom and Achitophel → The Dunciad → The Way of the World → The Deserted Village"
+  ],
+  "answerIndex": 0,
+  "explanation": "Absalom and Achitophel (1681), The Way of the World (1700), The Dunciad (1728), The Deserted Village (1770).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T09:28:18.626Z"
+}

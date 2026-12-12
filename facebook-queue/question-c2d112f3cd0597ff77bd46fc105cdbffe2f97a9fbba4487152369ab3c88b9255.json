@@ -1,0 +1,17 @@
+{
+  "id": "c2d112f3cd0597ff77bd46fc105cdbffe2f97a9fbba4487152369ab3c88b9255",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 38,
+  "question": "Confessional poetry associated with",
+  "options": [
+    "Pope, Dryden and Swift",
+    "Robert Lowell, Sylvia Plath, Anne Sexton and W. D. Snodgrass",
+    "Pound, H.D. and Aldington",
+    "Herrick, Lovelace and Carew"
+  ],
+  "answerIndex": 1,
+  "explanation": "Confessional poetry foregrounds personal experience and psychological conflict; Lowell's Life Studies was influential.",
+  "topic": "Romanticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T07:28:18.626Z"
+}

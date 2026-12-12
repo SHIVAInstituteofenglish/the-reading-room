@@ -1,0 +1,17 @@
+{
+  "id": "31e83ec2006699720d55b78a969dc1cfcd7336562bb2eafd9e5e8507a5265242",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 35,
+  "question": "What did Wordsworth undertake in the collaborative plan for Lyrical Ballads?",
+  "options": [
+    "Subjects from ordinary life presented with imaginative interest",
+    "Only supernatural legends",
+    "Political pamphlets in prose",
+    "Translations from German philosophy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth was to give the charm of novelty to everyday things and direct attention to ordinary life through imaginative language.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T17:28:18.626Z"
+}

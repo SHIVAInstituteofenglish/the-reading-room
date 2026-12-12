@@ -1,0 +1,17 @@
+{
+  "id": "d6a5502fa5eee8bd05d4ddcdf743598048324f1881224ec9e476852c44e17289",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 46,
+  "question": "The Collected Poems appeared in:",
+  "options": [
+    "1991",
+    "1993",
+    "1999",
+    "1995"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Collected Poems was published in 1995, two years after Ramanujan’s death.",
+  "topic": "Publication",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T03:58:18.626Z"
+}

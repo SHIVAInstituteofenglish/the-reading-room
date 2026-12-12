@@ -1,0 +1,17 @@
+{
+  "id": "9f1acdb30c6186d46a842a7456e90ded65406e9aaeb9d688fb6facffa1907018",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 34,
+  "question": "A complete final sentence is semantically unsettling and revises earlier images. This is:",
+  "options": [
+    "absence of closure.",
+    "retrospective destabilisation through closure.",
+    "a metrical cadence only.",
+    "an irrelevant epigraph."
+  ],
+  "answerIndex": 1,
+  "explanation": "A final line can close the form while opening new meaning and revising earlier details.",
+  "topic": "Closure",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T05:58:18.626Z"
+}

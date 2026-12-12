@@ -1,0 +1,17 @@
+{
+  "id": "85b8e95222874abe4c641789057107e9fcf8d8406ba5a87f34c56ef08c75e665",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 18,
+  "question": "A speaker remembers an event but repeatedly says 'perhaps' and 'I may have mistaken'. This foregrounds:",
+  "options": [
+    "perfect reliability.",
+    "the instability of recollection.",
+    "ornamental parentheses.",
+    "objective record."
+  ],
+  "answerIndex": 1,
+  "explanation": "Self-correction presents memory as uncertain reconstruction rather than transparent recovery.",
+  "topic": "Memory",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T21:58:18.626Z"
+}

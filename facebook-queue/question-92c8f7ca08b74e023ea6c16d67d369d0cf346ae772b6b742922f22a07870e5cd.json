@@ -1,0 +1,17 @@
+{
+  "id": "92c8f7ca08b74e023ea6c16d67d369d0cf346ae772b6b742922f22a07870e5cd",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 2,
+  "question": "Birthplace?",
+  "options": [
+    "Calcutta",
+    "Bombay",
+    "Pune",
+    "Hyderabad"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bombay was his birthplace and remained central to his poetic imagination.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T08:28:18.626Z"
+}

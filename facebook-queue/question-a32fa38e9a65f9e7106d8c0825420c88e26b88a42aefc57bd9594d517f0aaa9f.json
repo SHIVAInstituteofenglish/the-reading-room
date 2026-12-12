@@ -1,0 +1,17 @@
+{
+  "id": "a32fa38e9a65f9e7106d8c0825420c88e26b88a42aefc57bd9594d517f0aaa9f",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 28,
+  "question": "Which critical description is most closely associated with Daruwalla's poetic manner?",
+  "options": [
+    "Light comic verse with no social concern",
+    "Vigorous, immediate language and a sharply edged tone",
+    "Deliberately archaic diction and courtly decorum",
+    "Purely abstract language without concrete images"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Library of Congress profile stresses vigor, immediacy, a knife-edge tone and intense portrayals.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T17:28:18.626Z"
+}

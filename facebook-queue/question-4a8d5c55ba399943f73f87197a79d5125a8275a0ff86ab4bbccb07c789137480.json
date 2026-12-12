@@ -1,0 +1,17 @@
+{
+  "id": "4a8d5c55ba399943f73f87197a79d5125a8275a0ff86ab4bbccb07c789137480",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 18,
+  "question": "Which poetry collection marked Moraes's return to publishing verse in India in 1983?",
+  "options": [
+    "John Nobody",
+    "A Beginning",
+    "Poems",
+    "Absences"
+  ],
+  "answerIndex": 3,
+  "explanation": "Absences was published in Bombay in 1983 after a long hiatus in his poetry output.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T22:58:18.626Z"
+}

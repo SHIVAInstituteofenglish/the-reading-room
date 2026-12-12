@@ -1,0 +1,17 @@
+{
+  "id": "76ffa122826bbd2f5268eef21183b8b99409405272e02e151014504e3ed73106",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 70,
+  "question": "The measure least affected by outliers is",
+  "options": [
+    "Mean",
+    "Median",
+    "Range",
+    "Variance"
+  ],
+  "answerIndex": 1,
+  "explanation": "The median is resistant to extreme values.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T14:28:18.626Z"
+}

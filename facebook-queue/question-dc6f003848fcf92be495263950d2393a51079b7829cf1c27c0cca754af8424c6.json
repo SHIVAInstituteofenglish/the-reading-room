@@ -1,0 +1,17 @@
+{
+  "id": "dc6f003848fcf92be495263950d2393a51079b7829cf1c27c0cca754af8424c6",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 49,
+  "question": "Which sequence correctly orders these major Arnold publications?",
+  "options": [
+    "The Strayed Reveller (1849) → Poems (1853) → Essays in Criticism (1865) → Culture and Anarchy (1869)",
+    "Poems (1853) → The Strayed Reveller (1849) → Culture and Anarchy (1869) → Essays in Criticism (1865)",
+    "Essays in Criticism (1865) → The Strayed Reveller (1849) → Poems (1853) → Culture and Anarchy (1869)",
+    "Culture and Anarchy (1869) → Essays in Criticism (1865) → Poems (1853) → The Strayed Reveller (1849)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct publication sequence is 1849, 1853, 1865 and 1869, tracing Arnold’s development as poet and critic.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T06:58:18.626Z"
+}

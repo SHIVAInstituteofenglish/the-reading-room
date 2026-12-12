@@ -1,0 +1,17 @@
+{
+  "id": "7b19a4e82530ebbf607fd3210b2f4d65cb84703ff394cface7c0666804df070c",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 12,
+  "question": "In which year did Moraes receive the Hawthornden Prize?",
+  "options": [
+    "1957",
+    "1960",
+    "1965",
+    "1958"
+  ],
+  "answerIndex": 1,
+  "explanation": "The award followed the publication of A Beginning and was given in 1958.",
+  "topic": "Awards",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T19:58:18.626Z"
+}

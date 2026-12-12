@@ -1,0 +1,17 @@
+{
+  "id": "40f67e83a73be9b57569fbe68ab108bd7541c43ba81acc52bb991c4bffc635f9",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 47,
+  "question": "Look, Stranger! was published in the United States under the title",
+  "options": [
+    "The Double Man",
+    "On This Island",
+    "The Dyer’s Hand",
+    "The Sea and the Mirror"
+  ],
+  "answerIndex": 1,
+  "explanation": "The American edition of Look, Stranger! appeared as On This Island.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T06:58:18.626Z"
+}

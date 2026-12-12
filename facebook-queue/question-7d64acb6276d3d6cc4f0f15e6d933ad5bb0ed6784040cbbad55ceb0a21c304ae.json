@@ -1,0 +1,17 @@
+{
+  "id": "7d64acb6276d3d6cc4f0f15e6d933ad5bb0ed6784040cbbad55ceb0a21c304ae",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 2,
+  "question": "THEORY PASSAGE 1: The Portrait Room\nShe hangs her name behind the frame;\nthe family calls the room its own.\nHer painted eyes look past the wall,\nwhere every door has learned her tone.\n\nThe hidden name and painted eyes create a tension between:",
+  "options": [
+    "Visibility and erasure",
+    "Nature and technology",
+    "Comedy and tragedy",
+    "Rhyme and metre"
+  ],
+  "answerIndex": 0,
+  "explanation": "The portrait makes the woman visible as an image, yet her name is concealed. The contrast suggests that representation can display a person while withholding her agency and identity. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Portrait Room · Representation",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T03:28:18.626Z"
+}

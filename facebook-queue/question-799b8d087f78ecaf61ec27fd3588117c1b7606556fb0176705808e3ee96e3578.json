@@ -1,0 +1,17 @@
+{
+  "id": "799b8d087f78ecaf61ec27fd3588117c1b7606556fb0176705808e3ee96e3578",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 16,
+  "question": "‘No Lotus in the Navel’ translates:",
+  "options": [
+    "Mattu Itara Padyagalu",
+    "Hokkulalli Huvilla",
+    "Kuntobille",
+    "Second Sight"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hokkulalli Huvilla is rendered in English as No Lotus in the Navel.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T12:58:18.626Z"
+}

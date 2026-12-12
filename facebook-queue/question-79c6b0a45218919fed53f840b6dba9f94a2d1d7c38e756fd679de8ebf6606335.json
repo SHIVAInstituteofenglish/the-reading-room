@@ -1,0 +1,17 @@
+{
+  "id": "79c6b0a45218919fed53f840b6dba9f94a2d1d7c38e756fd679de8ebf6606335",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 17,
+  "question": "What was Ali's role in Ravishing Disunities: Real Ghazals in English (2000)?",
+  "options": [
+    "Editor",
+    "Translator of all poems",
+    "Sole author of all poems",
+    "Publisher"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ali edited this anthology, which presented real ghazals in English.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T15:28:18.626Z"
+}

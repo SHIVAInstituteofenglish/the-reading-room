@@ -1,0 +1,17 @@
+{
+  "id": "ccaca590a58c475c4d37acdb76bd7bdd50474465a4dd27d14cfbe79f7cb9d869",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 14,
+  "question": "Which sonnet opens the 1609 sequence?",
+  "options": [
+    "From fairest creatures we desire increase",
+    "Shall I compare thee to a summer's day?",
+    "When in disgrace with fortune and men's eyes",
+    "Let me not to the marriage of true minds"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sonnet 1 begins with the appeal that beauty should reproduce itself through offspring.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5bad4e0f5807606dfed217d444437512830ad9cb3c340dd3251a12f648d22ae0",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 39,
+  "question": "Which earlier poet helped introduce the Petrarchan sonnet into English?",
+  "options": [
+    "Thomas Wyatt",
+    "William Cowper",
+    "John Clare",
+    "Gerard Manley Hopkins"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wyatt adapted the Italian sonnet into English; Sidney later developed the sonnet sequence.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T22:28:18.626Z"
+}

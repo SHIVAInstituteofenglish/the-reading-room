@@ -1,0 +1,17 @@
+{
+  "id": "59708263becddbf2cca1d34f277fff694bf749c8849335b21fc83cdc826a1f89",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 32,
+  "question": "Order critical books: Practical Criticism; The Mirror and the Lamp; Anatomy of Criticism; Orientalism.",
+  "options": [
+    "The Mirror and the Lamp → Practical Criticism → Anatomy of Criticism → Orientalism",
+    "Practical Criticism → Anatomy of Criticism → The Mirror and the Lamp → Orientalism",
+    "Practical Criticism → The Mirror and the Lamp → Anatomy of Criticism → Orientalism",
+    "Orientalism → Anatomy of Criticism → The Mirror and the Lamp → Practical Criticism"
+  ],
+  "answerIndex": 2,
+  "explanation": "Richards (1929), Abrams (1953), Frye (1957) and Said (1978) establish the correct publication order.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T08:28:18.626Z"
+}

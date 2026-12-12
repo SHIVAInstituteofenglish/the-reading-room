@@ -1,0 +1,17 @@
+{
+  "id": "5c57b326c607f6406030db5de370ec051de19b30eeb4c2fc1de7cad63278be89",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 23,
+  "question": "Which was Daruwalla's debut collection, published in 1970?",
+  "options": [
+    "The Keeper of the Dead",
+    "Under Orion",
+    "Landscapes",
+    "The Map-Maker"
+  ],
+  "answerIndex": 1,
+  "explanation": "Under Orion is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T15:28:18.626Z"
+}

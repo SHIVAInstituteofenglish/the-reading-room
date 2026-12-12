@@ -1,0 +1,17 @@
+{
+  "id": "2fffaa6d03f826ddbb1939611e5cd515e197852c81e4681907c9fc564f5bf112",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 27,
+  "question": "Who wrote ‘The Death of the Author’, challenging authorial intention as the final authority?",
+  "options": [
+    "Jacques Derrida",
+    "Michel Foucault",
+    "Roland Barthes",
+    "Gérard Genette"
+  ],
+  "answerIndex": 2,
+  "explanation": "Barthes contests authorial intention as final authority, shifting emphasis to language, textual plurality and reading.",
+  "topic": "Structuralism and poststructuralism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T14:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "94a32f4a85d07eb1affae810018a3287c763c2b7a4e0fdb85b3653edcb6c5500",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 10,
+  "question": "In which year was A Beginning published?",
+  "options": [
+    "1955",
+    "1960",
+    "1965",
+    "1957"
+  ],
+  "answerIndex": 3,
+  "explanation": "A Beginning appeared in 1957.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T18:58:18.626Z"
+}

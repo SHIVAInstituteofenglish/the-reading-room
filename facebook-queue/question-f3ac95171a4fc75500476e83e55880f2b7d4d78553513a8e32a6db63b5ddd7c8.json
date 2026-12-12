@@ -1,0 +1,17 @@
+{
+  "id": "f3ac95171a4fc75500476e83e55880f2b7d4d78553513a8e32a6db63b5ddd7c8",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 21,
+  "question": "“The force that through the green fuse drives the flower” is by:",
+  "options": [
+    "Gerard Manley Hopkins",
+    "Dylan Thomas",
+    "Ted Hughes",
+    "Seamus Heaney"
+  ],
+  "answerIndex": 1,
+  "explanation": "Thomas’s poem links natural energy, bodily life and mortality through an extended metaphor.",
+  "topic": "Thomas",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T12:28:18.626Z"
+}

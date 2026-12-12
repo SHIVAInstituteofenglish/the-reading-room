@@ -1,0 +1,17 @@
+{
+  "id": "b3eabb5e725a48e367206ae50d9474acac019df99241261ff8f3ed73a982ae76",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 2,
+  "question": "In Venuti’s terminology, domestication tends to",
+  "options": [
+    "Preserve all source syntax regardless of effect",
+    "Align the translation with target-culture conventions",
+    "Avoid target-language fluency",
+    "Translate only the title"
+  ],
+  "answerIndex": 1,
+  "explanation": "Domestication reduces perceived foreignness by aligning a translation with target-language conventions and expectations.",
+  "topic": "Translation theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T18:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b291653d2d9529d29e92628d21d4a3d349f68760bb9c5a2decbfd58e9b39dbe9",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 31,
+  "question": "A poem's suspended clauses create syntactic difficulty. First step",
+  "options": [
+    "Assume the poem is meaningless",
+    "Replace unusual words with synonyms",
+    "Map grammatical relations before interpreting the effects",
+    "Ignore punctuation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mapping syntax clarifies agency and clause relations before interpreting how difficulty shapes reading.",
+  "topic": "Syntax and close reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T05:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6d1eebb39f39785deab130de5fd5811eb3a9afed380c112ff55e51449ac87bda",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 11,
+  "question": "Who wrote The Passionate Shepherd to His Love?",
+  "options": [
+    "Sir Walter Raleigh",
+    "Christopher Marlowe",
+    "Ben Jonson",
+    "John Donne"
+  ],
+  "answerIndex": 1,
+  "explanation": "Marlowe’s pastoral lyric begins ‘Come live with me and be my love’; Raleigh wrote the famous response.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T10:58:18.626Z"
+}

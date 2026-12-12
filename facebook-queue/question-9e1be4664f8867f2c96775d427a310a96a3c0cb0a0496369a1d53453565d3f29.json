@@ -1,0 +1,17 @@
+{
+  "id": "9e1be4664f8867f2c96775d427a310a96a3c0cb0a0496369a1d53453565d3f29",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 7,
+  "question": "COMPARATIVE PASSAGE 2: The Harlem Window\nA trumpet lifts the rented room;\nthe street replies in brass and feet.\nA window opens—not to leave,\nbut let the whole block find its beat.\n\nThe rented room places artistic expression within:",
+  "options": [
+    "An aristocratic court",
+    "A secluded rural estate",
+    "Precarious urban domestic space",
+    "A national monument"
+  ],
+  "answerIndex": 2,
+  "explanation": "The rented room signals ordinary and potentially insecure urban life. Music emerges from a lived neighbourhood rather than an elite institution. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Harlem Window · Social context",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T20:58:18.626Z"
+}

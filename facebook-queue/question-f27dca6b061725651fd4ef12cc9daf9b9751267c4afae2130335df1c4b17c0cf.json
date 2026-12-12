@@ -1,0 +1,17 @@
+{
+  "id": "f27dca6b061725651fd4ef12cc9daf9b9751267c4afae2130335df1c4b17c0cf",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 8,
+  "question": "First major English poetry collection?",
+  "options": [
+    "The Descendants",
+    "The Old Playhouse and Other Poems",
+    "Only the Soul Knows How to Sing",
+    "Summer in Calcutta"
+  ],
+  "answerIndex": 3,
+  "explanation": "Summer in Calcutta, published in 1965, was her first major English poetry collection.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T06:28:18.626Z"
+}

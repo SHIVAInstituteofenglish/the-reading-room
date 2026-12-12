@@ -1,0 +1,17 @@
+{
+  "id": "1da98d3e6d9c7e62cdd58cc7e33a85dc4c26cb3b8fa9921c8f64f6f2ba78e785",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 37,
+  "question": "POEM 8: The Ledger\nThe ledger balances every sack\nbut never weighs the bent back's cost.\nThe owner counts the harvest twice;\nthe picker counts the days unpaid.\nA grain escapes the storehouse seam\nand grows beside the workers' gate.\n\nThe owner counting the harvest twice while the picker counts unpaid days creates:",
+  "options": [
+    "A contrast between capital's accumulation and workers' deprivation",
+    "A shared celebration of abundance",
+    "A neutral difference in arithmetic",
+    "A conflict between two agricultural seasons"
+  ],
+  "answerIndex": 0,
+  "explanation": "The owner's repeated count suggests accumulation, while the picker counts days for which payment is missing. The parallel exposes unequal control over the value produced by labour. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "The Ledger · Marxist reading",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T22:28:18.626Z"
+}

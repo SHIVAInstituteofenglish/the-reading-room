@@ -1,0 +1,17 @@
+{
+  "id": "4626f03088cd01e9bf45a1d40e4091ec73ddec656a483a9cbd9948a817eaa428",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 19,
+  "question": "At which institution did he become University Librarian in 1955?",
+  "options": [
+    "University of Oxford",
+    "Queen’s University Belfast",
+    "University of Hull",
+    "University of Leicester"
+  ],
+  "answerIndex": 2,
+  "explanation": "He took up the post at the University of Hull in March 1955.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T18:58:18.626Z"
+}

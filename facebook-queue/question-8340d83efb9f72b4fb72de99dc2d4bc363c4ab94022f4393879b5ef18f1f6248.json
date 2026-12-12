@@ -1,0 +1,17 @@
+{
+  "id": "8340d83efb9f72b4fb72de99dc2d4bc363c4ab94022f4393879b5ef18f1f6248",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 50,
+  "question": "Who wrote Adonais, the pastoral elegy mourning Keats?",
+  "options": [
+    "Lord Byron",
+    "Percy Bysshe Shelley",
+    "William Wordsworth",
+    "Leigh Hunt"
+  ],
+  "answerIndex": 1,
+  "explanation": "Shelley’s Adonais (1821) mourns Keats and draws on the pastoral elegy tradition.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T01:28:18.626Z"
+}

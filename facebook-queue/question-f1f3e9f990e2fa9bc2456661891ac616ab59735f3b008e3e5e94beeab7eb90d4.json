@@ -1,0 +1,17 @@
+{
+  "id": "f1f3e9f990e2fa9bc2456661891ac616ab59735f3b008e3e5e94beeab7eb90d4",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 36,
+  "question": "The Explosion is set among?",
+  "options": [
+    "Sailors",
+    "Railway porters",
+    "Factory weavers",
+    "Coal miners"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem depicts miners at work and the aftermath of a mining disaster.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T03:28:18.626Z"
+}

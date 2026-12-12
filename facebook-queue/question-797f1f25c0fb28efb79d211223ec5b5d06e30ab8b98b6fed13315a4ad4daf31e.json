@@ -1,0 +1,17 @@
+{
+  "id": "797f1f25c0fb28efb79d211223ec5b5d06e30ab8b98b6fed13315a4ad4daf31e",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 38,
+  "question": "Which editor encouraged Derozio and supported the publication of his early poetry?",
+  "options": [
+    "James Mill",
+    "John Grant",
+    "Raja Rammohun Roy",
+    "David Hare"
+  ],
+  "answerIndex": 1,
+  "explanation": "John Grant, associated with the India Gazette, recognised Derozio’s writing and encouraged his early literary career.",
+  "topic": "Journalism",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T13:28:18.626Z"
+}

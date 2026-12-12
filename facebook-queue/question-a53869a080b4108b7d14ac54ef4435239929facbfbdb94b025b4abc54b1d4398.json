@@ -1,0 +1,17 @@
+{
+  "id": "a53869a080b4108b7d14ac54ef4435239929facbfbdb94b025b4abc54b1d4398",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 14,
+  "question": "Sidney's 'right poet' is distinguished by the ability to do what?",
+  "options": [
+    "Create imaginative examples rather than merely report facts",
+    "Record exact historical dates",
+    "Write only in heroic couplets",
+    "Avoid all moral questions"
+  ],
+  "answerIndex": 0,
+  "explanation": "The right poet fashions a golden world instead of merely recording the brazen world as it is.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T09:58:18.626Z"
+}

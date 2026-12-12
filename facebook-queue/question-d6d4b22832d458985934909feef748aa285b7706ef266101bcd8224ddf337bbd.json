@@ -1,0 +1,17 @@
+{
+  "id": "d6d4b22832d458985934909feef748aa285b7706ef266101bcd8224ddf337bbd",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 27,
+  "question": "Villagers in ‘Night of the Scorpion’ respond through:",
+  "options": [
+    "Scientific detachment",
+    "Indifference",
+    "Ritual, prayer and attempts to neutralise poison",
+    "Police investigation"
+  ],
+  "answerIndex": 2,
+  "explanation": "The villagers gather, chant and interpret the sting through religious and ritual beliefs.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T20:58:18.626Z"
+}

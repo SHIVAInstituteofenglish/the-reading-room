@@ -1,0 +1,17 @@
+{
+  "id": "8751103a36070e21c4b1ec6bbfb7e6f936f671478505cb4bfbb8675e73fb0612",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 8,
+  "question": "He attended philosophy classes at:",
+  "options": [
+    "Oxford",
+    "Cambridge",
+    "SOAS",
+    "Birkbeck, University of London"
+  ],
+  "answerIndex": 3,
+  "explanation": "He attended philosophy classes at Birkbeck but did not complete a degree there.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T11:28:18.626Z"
+}

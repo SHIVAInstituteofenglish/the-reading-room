@@ -1,0 +1,17 @@
+{
+  "id": "7f7f3bd25f4279eb09d966d24cb550071c1dc9b308e78422a627a88d44de8416",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 42,
+  "question": "In which year was Waiting for Godot first published (or conventionally dated)?",
+  "options": [
+    "1953",
+    "1963",
+    "1943",
+    "1978"
+  ],
+  "answerIndex": 0,
+  "explanation": "Waiting for Godot is conventionally dated to 1953. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T19:58:18.626Z"
+}

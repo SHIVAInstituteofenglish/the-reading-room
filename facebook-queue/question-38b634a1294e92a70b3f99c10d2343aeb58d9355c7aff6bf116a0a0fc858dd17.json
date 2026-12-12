@@ -1,0 +1,17 @@
+{
+  "id": "38b634a1294e92a70b3f99c10d2343aeb58d9355c7aff6bf116a0a0fc858dd17",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 10,
+  "question": "The Rape of the Lock is principally classified as a:",
+  "options": [
+    "Mock-epic",
+    "Pastoral elegy",
+    "Picaresque novel",
+    "Closet tragedy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pope applies epic conventions to a fashionable social incident, creating a mock-heroic contrast between elevated form and social triviality.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T12:58:18.626Z"
+}

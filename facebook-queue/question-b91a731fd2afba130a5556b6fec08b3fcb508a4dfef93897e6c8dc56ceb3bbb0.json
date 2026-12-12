@@ -1,0 +1,17 @@
+{
+  "id": "b91a731fd2afba130a5556b6fec08b3fcb508a4dfef93897e6c8dc56ceb3bbb0",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 50,
+  "question": "Which statement best captures Coleridge's contribution to Romantic literary criticism?",
+  "options": [
+    "He developed influential theories of imagination, organic form and poetic faith",
+    "He rejected imagination as irrelevant to poetry",
+    "He argued that poetry should be judged only by political utility",
+    "He established the rules of neoclassical decorum"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge's criticism shaped Romantic and later literary theory through its accounts of imagination, organic form, poetic faith and the nature of literary language.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T00:58:18.626Z"
+}

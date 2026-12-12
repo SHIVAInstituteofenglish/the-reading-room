@@ -1,0 +1,17 @@
+{
+  "id": "69ae9462c1896c72836a2438eabf8a2a204c95e16e4e4855583a68e3856ca816",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 50,
+  "question": "Donne's style is marked by",
+  "options": [
+    "Pastoral smoothness alone",
+    "Colloquial energy, allusion, paradox and compressed argument",
+    "No dramatic speakers",
+    "Only quantitative metres"
+  ],
+  "answerIndex": 1,
+  "explanation": "His style combines conversational immediacy with learned intellectual density.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T23:28:18.626Z"
+}

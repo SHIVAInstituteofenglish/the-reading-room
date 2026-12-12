@@ -1,0 +1,17 @@
+{
+  "id": "d79a5abd4c5f2f4e79c2a11d46a5302b40ecfc408b661aaccefa0de5f8fb66a9",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 38,
+  "question": "Murder in the Cathedral dramatises:",
+  "options": [
+    "Thomas More’s trial",
+    "Thomas Becket’s martyrdom",
+    "John the Baptist’s death",
+    "William Laud’s execution"
+  ],
+  "answerIndex": 1,
+  "explanation": "The play stages Becket’s assassination in Canterbury Cathedral in 1170.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T22:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0e3b1aa15623e4aae2fe4b3796071ee622a549977370df2507a792a7b53087eb",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 24,
+  "question": "Jakobson’s poetic function foregrounds",
+  "options": [
+    "The addressee’s biography",
+    "The external referent alone",
+    "The speaker’s social rank",
+    "The organisation and patterning of the verbal message"
+  ],
+  "answerIndex": 3,
+  "explanation": "Jakobson identifies the poetic function with orientation toward the message and patterns of equivalence.",
+  "topic": "Jakobson",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "41eaffa79fb8aa8d5901d8a4847efbc3ed40ba914397df8affaf35e6576f94a7",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 9,
+  "question": "Who encouraged his London journey and offered to pay his fare?",
+  "options": [
+    "Ebrahim Alkazi",
+    "Dom Moraes",
+    "P. Lal",
+    "M. N. Roy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ebrahim Alkazi encouraged him to join him in London and offered to pay his fare.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T11:58:18.626Z"
+}

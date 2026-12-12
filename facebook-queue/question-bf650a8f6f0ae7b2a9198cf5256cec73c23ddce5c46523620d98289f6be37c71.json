@@ -1,0 +1,17 @@
+{
+  "id": "bf650a8f6f0ae7b2a9198cf5256cec73c23ddce5c46523620d98289f6be37c71",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 19,
+  "question": "Yeats’s gyres are:",
+  "options": [
+    "A stanza form",
+    "An Irish instrument",
+    "Interpenetrating cones representing cycles and oppositions",
+    "A Sligo landmark"
+  ],
+  "answerIndex": 2,
+  "explanation": "The gyres model intersecting historical cycles and contrasting modes of personality.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T15:58:18.626Z"
+}

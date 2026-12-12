@@ -1,0 +1,17 @@
+{
+  "id": "f5a17b30af768a8befb7414e3c5d1680a6a36996ca3e26bb14ebcb54a3fed836",
+  "file": "chronology-matching-practice.html",
+  "number": 21,
+  "question": "Which sequence correctly orders these major theoretical publications?",
+  "options": [
+    "Course in General Linguistics → The Structure of Scientific Revolutions → Of Grammatology → Discipline and Punish",
+    "The Structure of Scientific Revolutions → Course in General Linguistics → Discipline and Punish → Of Grammatology",
+    "Course in General Linguistics → Of Grammatology → The Structure of Scientific Revolutions → Discipline and Punish",
+    "Discipline and Punish → Of Grammatology → Course in General Linguistics → The Structure of Scientific Revolutions"
+  ],
+  "answerIndex": 0,
+  "explanation": "Course in General Linguistics (1916), Kuhn's Structure (1962), Derrida's Of Grammatology (1967), Foucault's Discipline and Punish (1975).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T20:58:18.626Z"
+}

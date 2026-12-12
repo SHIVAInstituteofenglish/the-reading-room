@@ -1,0 +1,17 @@
+{
+  "id": "e6781a1f0a3548a3816d39ae4aa88da7b45829efa4b61a857b8694340a57ab51",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 20,
+  "question": "Ethical translation of Adivasi and Indigenous oral poetry requires attention to",
+  "options": [
+    "Treating knowledge as ownerless",
+    "Removing all speaker identities",
+    "Assuming every oral form is anonymous",
+    "Consent, attribution, community context and cultural protocols"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ethical practice respects community knowledge, attribution, consent, performance and cultural protocols.",
+  "topic": "Translation ethics",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T03:58:18.626Z"
+}

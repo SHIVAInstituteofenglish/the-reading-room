@@ -1,0 +1,17 @@
+{
+  "id": "2b5a7350e4750b275301cdfd5de9ff4df4e368f6ed55a3ee7198235d2f19d4d8",
+  "file": "research-aptitude.html",
+  "number": 7,
+  "question": "Exploratory research is useful when",
+  "options": [
+    "The issue is poorly understood",
+    "All variables are fixed",
+    "The conclusion is known",
+    "No question exists"
+  ],
+  "answerIndex": 0,
+  "explanation": "Exploration clarifies issues and develops questions.",
+  "topic": "Foundations",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T15:58:18.626Z"
+}

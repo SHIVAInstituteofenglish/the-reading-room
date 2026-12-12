@@ -1,0 +1,15 @@
+{
+  "id": "17b38ad0b138f8d527614b8043d9dd77a85a71d0adda0496337839299826a5b4",
+  "file": "tests/drama-theatre.html",
+  "number": 18,
+  "question": "Author of Ghosts?",
+  "options": [
+    "August Strindberg",
+    "Henrik Ibsen"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "23bd0c17a3e399ffffc870866e346ce4936abed0985df1bc8e8bdf615df69bff",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 12,
+  "question": "The poem The Lamb is associated most strongly with:",
+  "options": [
+    "Innocence, gentleness and Christian symbolism",
+    "Urban industrial alienation alone",
+    "The French Revolution's military history",
+    "The corruption of literary criticism"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lamb uses a child's voice and Christian imagery to connect the animal, the child and Christ.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T14:28:18.626Z"
+}

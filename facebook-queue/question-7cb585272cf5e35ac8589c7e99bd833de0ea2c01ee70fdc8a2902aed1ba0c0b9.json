@@ -1,0 +1,17 @@
+{
+  "id": "7cb585272cf5e35ac8589c7e99bd833de0ea2c01ee70fdc8a2902aed1ba0c0b9",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 20,
+  "question": "Stella is traditionally associated with which historical woman?",
+  "options": [
+    "Penelope Devereux",
+    "Mary Sidney",
+    "Elizabeth I",
+    "Anne Cecil"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stella is traditionally linked with Penelope Devereux, later Lady Rich, though the character remains a literary construction.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T12:58:18.626Z"
+}

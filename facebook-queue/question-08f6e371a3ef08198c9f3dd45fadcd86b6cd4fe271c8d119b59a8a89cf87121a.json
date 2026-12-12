@@ -1,0 +1,17 @@
+{
+  "id": "08f6e371a3ef08198c9f3dd45fadcd86b6cd4fe271c8d119b59a8a89cf87121a",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 5,
+  "question": "The group of Cambridge friends associated with Tennyson was known as:",
+  "options": [
+    "The Lake School",
+    "The Apostles",
+    "The Scriblerians",
+    "The Pre-Raphaelites"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tennyson and other undergraduates, including Arthur Hallam, were associated with the Cambridge Apostles, a debating society.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T11:28:18.626Z"
+}

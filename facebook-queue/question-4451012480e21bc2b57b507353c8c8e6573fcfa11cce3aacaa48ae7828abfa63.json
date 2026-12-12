@@ -1,0 +1,17 @@
+{
+  "id": "4451012480e21bc2b57b507353c8c8e6573fcfa11cce3aacaa48ae7828abfa63",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 44,
+  "question": "Which pair of words is synonymous? Word set: indolent, slothful, diligent, assiduous.",
+  "options": [
+    "diligent — assiduous",
+    "indolent — diligent",
+    "slothful — assiduous",
+    "indolent — slothful"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both mean lazy.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T08:28:18.626Z"
+}

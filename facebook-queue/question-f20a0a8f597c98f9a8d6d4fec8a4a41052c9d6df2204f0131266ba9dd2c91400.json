@@ -1,0 +1,17 @@
+{
+  "id": "f20a0a8f597c98f9a8d6d4fec8a4a41052c9d6df2204f0131266ba9dd2c91400",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 11,
+  "question": "The Restoration and Augustan preference for wit, balance and public satire is strongly represented by",
+  "options": [
+    "Wordsworth and Coleridge",
+    "Blake and Burns",
+    "Dryden and Pope",
+    "Hopkins and Hardy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Dryden and Pope exemplify the period’s satirical, rhetorical and neoclassical modes.",
+  "topic": "Restoration/Augustan",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T09:28:18.626Z"
+}

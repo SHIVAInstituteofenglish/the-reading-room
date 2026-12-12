@@ -1,0 +1,17 @@
+{
+  "id": "f94e3195a1f963d7fe8e63ad2c527b82773ef2342396c61d92d85e8cebb34c2e",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 44,
+  "question": "Which sonnet begins 'When I consider how my light is spent'?",
+  "options": [
+    "Sonnet 7",
+    "Sonnet 16",
+    "Sonnet 19",
+    "Sonnet 23"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sonnet is numbered XIX and reflects on blindness, service to God and patient acceptance.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T23:28:18.626Z"
+}

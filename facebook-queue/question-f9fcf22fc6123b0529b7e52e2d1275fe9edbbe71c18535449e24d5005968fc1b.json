@@ -1,0 +1,17 @@
+{
+  "id": "f9fcf22fc6123b0529b7e52e2d1275fe9edbbe71c18535449e24d5005968fc1b",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 25,
+  "question": "Which critic is associated with the phrase “dissociation of sensibility”?",
+  "options": [
+    "I. A. Richards",
+    "T. S. Eliot",
+    "F. R. Leavis",
+    "William Empson"
+  ],
+  "answerIndex": 1,
+  "explanation": "Eliot’s essay “The Metaphysical Poets” uses the phrase to describe a historical separation between thought and feeling.",
+  "topic": "Critical statements",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T14:28:18.626Z"
+}

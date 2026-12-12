@@ -1,0 +1,17 @@
+{
+  "id": "bd834fce5faa27c6402018842484c74d0f158f7f7f984842faeffe4911cf0893",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 30,
+  "question": "[Comparative close reading: No Ledger for the Sea and Departure Grammar]\n\n[No Ledger for the Sea]\nThe sea keeps no ledger\nOf the boats that fail to return;\nThe harbour counts its lights at dusk,\nBut cannot count the names.\nWhich statement best identifies the central interpretive claim of this poem?\n\n[Departure Grammar]\nWe carried the old names through the station,\nfolded them beneath the tickets—\nstill the loudspeaker called another city\nas if departure were a simple verb.\nWhich statement best identifies the central interpretive claim of this poem?\n\nWhich comparative claim most accurately distinguishes the two poems?",
+  "options": [
+    "The courtyard poem locates suppressed memory within domestic space, while the river poem exposes how official maps fail to settle territorial belonging.",
+    "The sea poem focuses on unrecorded loss and the limits of public counting, whereas the station poem examines migration through the conflict between documents and carried memory.",
+    "The river poem contests the authority of cartographic borders, while the language poem treats linguistic inheritance as an unstable process of borrowing and adaptation.",
+    "The language poem explores identity through linguistic contact, whereas the cup poem makes intimate memory visible through a damaged domestic object."
+  ],
+  "answerIndex": 1,
+  "explanation": "The strongest comparison is: The sea poem focuses on unrecorded loss and the limits of public counting, whereas the station poem examines migration through the conflict between documents and carried memory. This reading identifies a genuine point of contact between the poems while preserving their different emphases. The distractors describe other pairings in the assessment and therefore do not accurately account for the two passages named here. Effective comparative criticism does not simply list a shared theme: it explains how each poem's imagery, voice and structure shape that theme differently.",
+  "topic": "Comparative close reading · paired poems",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T06:58:18.626Z"
+}

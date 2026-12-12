@@ -1,0 +1,17 @@
+{
+  "id": "a65dc7fdb3c7171a93660784a6e807cb586db084f03c77cceb7d69abaf8103f8",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 16,
+  "question": "The game of ombre in The Rape of the Lock functions as:",
+  "options": [
+    "A realistic digression unrelated to the plot",
+    "A mock-battle rendered in epic language",
+    "A formal debate on criticism",
+    "A pastoral contest between shepherds"
+  ],
+  "answerIndex": 1,
+  "explanation": "The card game is described through the vocabulary and structure of epic warfare, elevating fashionable play into mock-heroic combat.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T15:58:18.626Z"
+}

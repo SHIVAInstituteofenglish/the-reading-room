@@ -1,0 +1,17 @@
+{
+  "id": "69ec261601ecdd39403aafd418c66b90cbfe5760276d904fda10e48537d066aa",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 45,
+  "question": "Which critical error should be avoided?",
+  "options": [
+    "Reducing every poem to literal autobiography",
+    "Considering imagery",
+    "Examining gender and power",
+    "Attending to the speaker’s voice"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each poem constructs a speaker and artistic form; literal biographical reduction is methodologically weak.",
+  "topic": "Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T00:58:18.626Z"
+}

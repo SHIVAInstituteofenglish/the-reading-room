@@ -1,0 +1,17 @@
+{
+  "id": "2efbbe354506c54d4b93167418a384dcd0f99640e49892fa8e95728dc0ea4754",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 38,
+  "question": "Which literary tradition or movement is most closely associated with Paul Celan in this context?",
+  "options": [
+    "Modern Nigerian poetry",
+    "Holocaust poetry",
+    "Modern African poetry",
+    "Indian lyric and spiritual poetry"
+  ],
+  "answerIndex": 1,
+  "explanation": "Celan’s Death Fugue confronts the Holocaust through musical structure, repetition and the image of black milk.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T15:58:18.626Z"
+}

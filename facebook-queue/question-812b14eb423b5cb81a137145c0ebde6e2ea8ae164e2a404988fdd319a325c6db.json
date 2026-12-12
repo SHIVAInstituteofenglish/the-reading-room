@@ -1,0 +1,17 @@
+{
+  "id": "812b14eb423b5cb81a137145c0ebde6e2ea8ae164e2a404988fdd319a325c6db",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 44,
+  "question": "Dryden's major satirical verse often uses?",
+  "options": [
+    "Heroic couplet",
+    "Blank verse",
+    "Ballad quatrain",
+    "Spenserian stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "The heroic couplet became a major vehicle for his satire and argument.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T21:28:18.626Z"
+}

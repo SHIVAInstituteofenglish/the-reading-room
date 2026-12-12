@@ -1,0 +1,17 @@
+{
+  "id": "ba68956181654fce91c7b5c01f6018a2c6d8df3b88b52986d7d7e8a570071f24",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 4,
+  "question": "A sustained metaphor developed through several lines or an entire poem is often called",
+  "options": [
+    "A pun",
+    "Anaphora",
+    "Euphemism",
+    "An extended metaphor"
+  ],
+  "answerIndex": 3,
+  "explanation": "An extended metaphor continues and elaborates a figurative comparison over a substantial passage.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T16:28:18.626Z"
+}

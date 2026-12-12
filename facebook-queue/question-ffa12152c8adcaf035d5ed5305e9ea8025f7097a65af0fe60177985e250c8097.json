@@ -1,0 +1,17 @@
+{
+  "id": "ffa12152c8adcaf035d5ed5305e9ea8025f7097a65af0fe60177985e250c8097",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 34,
+  "question": "Long lines alternate with one-word lines. Analyse:",
+  "options": [
+    "Whether metre was forgotten",
+    "Effects of line length and interruption",
+    "Whether one-word lines are always climactic",
+    "Prose conversion"
+  ],
+  "answerIndex": 1,
+  "explanation": "Line length shapes breath and emphasis; the effect is contextual.",
+  "topic": "Lineation",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T13:28:18.626Z"
+}

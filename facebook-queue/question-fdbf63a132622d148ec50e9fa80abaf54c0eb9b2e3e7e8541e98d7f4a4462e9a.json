@@ -1,0 +1,17 @@
+{
+  "id": "fdbf63a132622d148ec50e9fa80abaf54c0eb9b2e3e7e8541e98d7f4a4462e9a",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 9,
+  "question": "Speech acts: I. Locution concerns meaningful utterance production. II. Illocution concerns the act performed in saying it. III. Perlocution concerns effects on a hearer.",
+  "options": [
+    "I only",
+    "I and II only",
+    "II and III only",
+    "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three reflect Austin's distinctions.",
+  "topic": "Multiple statements",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T20:58:18.626Z"
+}

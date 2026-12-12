@@ -1,0 +1,17 @@
+{
+  "id": "e751f65b19526066e91424f840ce08fd4d030e94b0c031a5cd8a5096e9610c82",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 2,
+  "question": "The dominant verse form of Piers Plowman is:",
+  "options": [
+    "Alliterative long line",
+    "Heroic couplet",
+    "Blank verse",
+    "Ottava rima"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem uses unrhymed alliterative long lines, continuing an older English poetic tradition.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T10:28:18.626Z"
+}

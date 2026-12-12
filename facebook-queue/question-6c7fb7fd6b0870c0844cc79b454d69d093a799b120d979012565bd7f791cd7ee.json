@@ -1,0 +1,17 @@
+{
+  "id": "6c7fb7fd6b0870c0844cc79b454d69d093a799b120d979012565bd7f791cd7ee",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 1,
+  "question": "Bharata’s rasa-sutra identifies which three elements as central to rasa?",
+  "options": [
+    "Vibhava, anubhava and vyabhichari-bhava",
+    "Dhvani, vakrokti and aucitya",
+    "Alankara, riti and guna",
+    "Artha, shabda and lakshana"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bharata’s formula describes determinants, consequents and transitory states interacting with a durable emotion.",
+  "topic": "Rasa",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T18:58:18.626Z"
+}

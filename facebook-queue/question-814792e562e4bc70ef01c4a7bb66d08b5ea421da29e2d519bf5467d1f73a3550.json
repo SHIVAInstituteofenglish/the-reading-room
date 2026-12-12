@@ -1,0 +1,17 @@
+{
+  "id": "814792e562e4bc70ef01c4a7bb66d08b5ea421da29e2d519bf5467d1f73a3550",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 16,
+  "question": "Which 1966 collection brought together poems from Moraes's first decade of writing?",
+  "options": [
+    "Collected Poems 1957–1987",
+    "In Cinnamon Shade",
+    "Typed with One Finger",
+    "Poems 1955–1965"
+  ],
+  "answerIndex": 1,
+  "explanation": "Poems 1955–1965 appeared in 1966 and helped introduce his work to American readers.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "53645e8c6544ea018f748aa932964e0e13d5bb03c8afda0fc05c3d29dda2ca26",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 8,
+  "question": "Which work is by Jayanta Mahapatra?",
+  "options": [
+    "The Keeper of the Dead",
+    "Jejuri",
+    "The Country Without a Post Office",
+    "Relationship"
+  ],
+  "answerIndex": 3,
+  "explanation": "Relationship (1980) is Jayanta Mahapatra’s major collection; it received the Sahitya Akademi Award in 1981, the first such award for an English poetry collection.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T00:28:18.626Z"
+}

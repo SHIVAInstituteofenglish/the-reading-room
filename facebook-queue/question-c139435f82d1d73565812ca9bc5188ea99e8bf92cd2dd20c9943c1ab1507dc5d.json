@@ -1,0 +1,17 @@
+{
+  "id": "c139435f82d1d73565812ca9bc5188ea99e8bf92cd2dd20c9943c1ab1507dc5d",
+  "file": "people-development-environment.html",
+  "number": 15,
+  "question": "The greenhouse effect involves gases",
+  "options": [
+    "Absorbing and re-emitting infrared radiation",
+    "Reflecting all sunlight",
+    "Causing ocean tides",
+    "Changing Earth's magnetic field"
+  ],
+  "answerIndex": 0,
+  "explanation": "Greenhouse gases absorb and re-emit outgoing infrared radiation.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T11:28:18.626Z"
+}

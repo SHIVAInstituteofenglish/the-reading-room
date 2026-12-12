@@ -1,0 +1,17 @@
+{
+  "id": "5f76525cfead53fba215bc6ca64c71800a0c66f85f2408b6d173230004d9cc9c",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 44,
+  "question": "Crossing the Bar is commonly read as:",
+  "options": [
+    "A poem celebrating military conquest",
+    "A meditation on death as a passage into the unknown",
+    "A comic attack on clergy",
+    "A narrative of Arthur’s childhood"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sea imagery and calm tone present death as a crossing, with the hope of meeting the “Pilot” beyond the bar.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T06:58:18.626Z"
+}

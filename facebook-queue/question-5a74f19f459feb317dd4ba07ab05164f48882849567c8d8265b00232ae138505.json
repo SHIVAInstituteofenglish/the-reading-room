@@ -1,0 +1,17 @@
+{
+  "id": "5a74f19f459feb317dd4ba07ab05164f48882849567c8d8265b00232ae138505",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 27,
+  "question": "Which poem is especially associated with Derozio’s patriotic imagination?",
+  "options": [
+    "The Lotus-Eaters",
+    "The Scholar-Gipsy",
+    "To India—My Native Land",
+    "The Darkling Thrush"
+  ],
+  "answerIndex": 2,
+  "explanation": "To India—My Native Land looks back on India’s past glory and expresses a deeply patriotic desire to restore national dignity.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T07:58:18.626Z"
+}

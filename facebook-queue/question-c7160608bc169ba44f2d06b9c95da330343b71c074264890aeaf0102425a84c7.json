@@ -1,0 +1,17 @@
+{
+  "id": "c7160608bc169ba44f2d06b9c95da330343b71c074264890aeaf0102425a84c7",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 48,
+  "question": "Which best describes Dryden's career?",
+  "options": [
+    "Poet, dramatist, translator and critic",
+    "Poet only",
+    "Anti-theatrical pamphleteer only",
+    "Novelist only"
+  ],
+  "answerIndex": 0,
+  "explanation": "His work spans poetry, drama, translation and criticism.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T23:28:18.626Z"
+}

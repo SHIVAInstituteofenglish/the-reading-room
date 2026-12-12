@@ -1,0 +1,17 @@
+{
+  "id": "eb8910a2f664a6f68a13c7daa84dbb00686ae8e94dd24f1caefe4e2c927418fd",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 32,
+  "question": "Heteroglossia refers to",
+  "options": [
+    "A single unified voice",
+    "The absence of spoken language",
+    "A fixed metrical scheme",
+    "The coexistence of diverse social languages and speech types"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bakhtin describes the plurality of social languages and discourses interacting within the novel and other forms.",
+  "topic": "Bakhtin",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T17:28:18.626Z"
+}

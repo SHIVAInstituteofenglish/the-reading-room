@@ -1,0 +1,17 @@
+{
+  "id": "a4a4e8464fc96a8f6ebb2baa1d78a8b8284b1532df4a0b14954e27ff6127d6fd",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 2,
+  "question": "Father John Chaucer’s trade?",
+  "options": [
+    "Vintner",
+    "Physician",
+    "Clergyman",
+    "Soldier"
+  ],
+  "answerIndex": 0,
+  "explanation": "John Chaucer was a London vintner and wine merchant.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T16:28:18.626Z"
+}

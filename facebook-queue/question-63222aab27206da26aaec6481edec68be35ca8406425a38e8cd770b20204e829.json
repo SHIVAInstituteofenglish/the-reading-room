@@ -1,0 +1,17 @@
+{
+  "id": "63222aab27206da26aaec6481edec68be35ca8406425a38e8cd770b20204e829",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 26,
+  "question": "Dramatic irony arises when",
+  "options": [
+    "the speaker says the opposite of what is meant",
+    "the audience knows something a character does not",
+    "a text permits two meanings",
+    "an event ends unexpectedly"
+  ],
+  "answerIndex": 1,
+  "explanation": "Dramatic irony depends on an information gap between audience and character; verbal irony concerns utterance and intended meaning.",
+  "topic": "I",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T18:58:18.626Z"
+}

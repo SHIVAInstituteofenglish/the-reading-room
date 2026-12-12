@@ -1,0 +1,17 @@
+{
+  "id": "76de650fd6d9a0c55cb3e5c5970ae9716d0346ef3523f201a15898dd2cea3f1d",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 1,
+  "question": "POEM 1: The Kitchen Window\nBefore the bell, she measures dawn\nin cups of tea and school-bus time.\nHer name is stitched inside each shirt;\nthe timetable leaves no line for hers.\nAt dusk she opens one small book\nbeside the sink, and reads aloud.\n\nWhich gendered division is most clearly exposed?",
+  "options": [
+    "Domestic and care labour is treated as natural and therefore uncounted",
+    "Women are excluded from all forms of literacy",
+    "School timetables are designed only for mothers",
+    "The speaker rejects education as unnecessary"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker measures dawn through tea, school transport and clothing, then notices that the timetable has no space for her own time. The poem exposes how care work structures the day while remaining invisible in formal schedules. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "The Kitchen Window · Gender and labour",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T04:28:18.626Z"
+}

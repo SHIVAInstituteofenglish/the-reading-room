@@ -1,0 +1,17 @@
+{
+  "id": "eb22c0cbb140965aa9756fb98b2f7add99b5020f2bf172bfdd0290fbd90bf1c8",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 42,
+  "question": "POEM 9: After the Flood\nThe river entered every room\nand left a line across the wall.\nThe map calls this a natural zone;\nthe tenants call it home, now gone.\nThey plant their names upon the steps\nand ask who owns the word 'rebuild'.\n\nPlanting names upon the steps is best read as:",
+  "options": [
+    "An agricultural experiment",
+    "A decorative memorial without political force",
+    "A claim to presence and belonging after displacement",
+    "A request for tourist attention"
+  ],
+  "answerIndex": 2,
+  "explanation": "The names mark people on the very steps left by the flood. This act reasserts presence and memory where official mapping has reduced a lived home to a zone. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "After the Flood · Resistance",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T00:58:18.626Z"
+}

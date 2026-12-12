@@ -1,0 +1,17 @@
+{
+  "id": "5863034839ddc677cf3afe85ec52eae866bdcbc60275b304dd50bb6316d56a5e",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 20,
+  "question": "‘Dover Beach’ was published in:",
+  "options": [
+    "New Poems (1867)",
+    "The Strayed Reveller (1849)",
+    "Poems (1853)",
+    "Empedocles on Etna (1852)"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘Dover Beach’ appeared in New Poems in 1867, although its composition is generally dated earlier, around the early 1850s.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T16:28:18.626Z"
+}

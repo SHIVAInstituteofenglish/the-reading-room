@@ -1,0 +1,17 @@
+{
+  "id": "eaec27b395d00c2aeb85238dd2af49dc8f4b75dc3429ca30e6505fec8c538412",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 44,
+  "question": "PASSAGE 9: The Borrowed Epic\nA singer takes an ancient bow,\nthen gives the archer other eyes.\nThe palace loses centre stage;\nthe forest speaks its own replies.\n\nA regional Ramayana or Mahabharata retelling is best approached as:",
+  "options": [
+    "A corrupted copy of one authoritative text",
+    "Judged only by fidelity",
+    "Evidence regional languages lack originality",
+    "A situated interpretation shaped by local performance, language and values"
+  ],
+  "answerIndex": 3,
+  "explanation": "Regional retellings are creative interpretations shaped by language, performance and context, not defective copies of a single version. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Borrowed Epic · Indian literary traditions",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T14:58:18.626Z"
+}

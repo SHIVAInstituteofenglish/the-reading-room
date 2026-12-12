@@ -1,0 +1,17 @@
+{
+  "id": "f8063505d985b375adb78dcd47ff728466246b3cefb891cb3df0dc5839fc8877",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 34,
+  "question": "The poem’s closing wish is to:",
+  "options": [
+    "Make it a political emblem",
+    "Preserve the tree from oblivion through poetry",
+    "Cut it down",
+    "Replace it with a European landscape"
+  ],
+  "answerIndex": 1,
+  "explanation": "The speaker hopes verse will protect the tree from oblivion.",
+  "topic": "Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T21:58:18.626Z"
+}

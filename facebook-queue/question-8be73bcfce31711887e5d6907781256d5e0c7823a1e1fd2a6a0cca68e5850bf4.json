@@ -1,0 +1,17 @@
+{
+  "id": "8be73bcfce31711887e5d6907781256d5e0c7823a1e1fd2a6a0cca68e5850bf4",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 38,
+  "question": "Who wrote She Walks in Beauty?",
+  "options": [
+    "William Shakespeare",
+    "Lord Byron",
+    "Percy Bysshe Shelley",
+    "John Keats"
+  ],
+  "answerIndex": 1,
+  "explanation": "She Walks in Beauty is a major poem by Lord Byron.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T21:58:18.626Z"
+}

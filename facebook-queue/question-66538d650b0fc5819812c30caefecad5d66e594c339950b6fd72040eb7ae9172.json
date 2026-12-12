@@ -1,0 +1,17 @@
+{
+  "id": "66538d650b0fc5819812c30caefecad5d66e594c339950b6fd72040eb7ae9172",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 33,
+  "question": "Who wrote Seven Types of Ambiguity?",
+  "options": [
+    "I. A. Richards",
+    "John Crowe Ransom",
+    "William Empson",
+    "T. S. Eliot"
+  ],
+  "answerIndex": 2,
+  "explanation": "Empson’s study analyses multiple forms of verbal complexity and ambiguity in literary language.",
+  "topic": "Critical works",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T18:28:18.626Z"
+}

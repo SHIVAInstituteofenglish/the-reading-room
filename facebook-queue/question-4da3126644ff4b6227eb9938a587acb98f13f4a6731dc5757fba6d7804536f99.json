@@ -1,0 +1,17 @@
+{
+  "id": "4da3126644ff4b6227eb9938a587acb98f13f4a6731dc5757fba6d7804536f99",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 28,
+  "question": "Of Dramatic Poesy appeared in?",
+  "options": [
+    "1660",
+    "1667",
+    "1668",
+    "1678"
+  ],
+  "answerIndex": 2,
+  "explanation": "Dryden's major critical dialogue appeared in 1668.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T13:28:18.626Z"
+}

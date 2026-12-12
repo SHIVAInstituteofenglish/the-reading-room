@@ -1,0 +1,17 @@
+{
+  "id": "8397dd0baa4aa23a158565623ca9dde3dc6a7f65f1065ee10bac6b695e663d78",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 23,
+  "question": "He worked as art critic for:",
+  "options": [
+    "The Hindu",
+    "The Statesman",
+    "The Times of India",
+    "The Indian Express"
+  ],
+  "answerIndex": 2,
+  "explanation": "He wrote art criticism for The Times of India, especially from 1964 to 1966.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T18:58:18.626Z"
+}

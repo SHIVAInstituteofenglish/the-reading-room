@@ -1,0 +1,17 @@
+{
+  "id": "5e544aeb777e1adf1681f8382d8ce7c892d98610f3317164dc57a7668c9f11b1",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 38,
+  "question": "Their study examines",
+  "options": [
+    "Only modernist male poets",
+    "Nineteenth-century women writers and gendered literary conventions",
+    "The history of the English sonnet",
+    "Postcolonial travel writing"
+  ],
+  "answerIndex": 1,
+  "explanation": "The book analyses how nineteenth-century women writers negotiated patriarchal conventions and figures such as the angel and madwoman.",
+  "topic": "Feminist criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T20:28:18.626Z"
+}

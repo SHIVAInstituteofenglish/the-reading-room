@@ -1,0 +1,17 @@
+{
+  "id": "cbc8d35fb92d03c37d1adcc6b42933e185ac7dc4680be6007fdb71cb032b5641",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 45,
+  "question": "A remembered village and present city are distinguished by tense and senses. Explore:",
+  "options": [
+    "How memory and identity are shaped by temporal contrast",
+    "Geography only",
+    "Travel-guide function",
+    "Proper-noun count"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tense and sensory detail distinguish recollection from present perception.",
+  "topic": "Memory",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T18:58:18.626Z"
+}

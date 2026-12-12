@@ -1,0 +1,17 @@
+{
+  "id": "23016c9633b467afcc54e3fef89c55138cbb80a9a1bc9878a53f613ffb929e63",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 8,
+  "question": "Who wrote Astrophil and Stella?",
+  "options": [
+    "Edmund Spenser",
+    "Sir Philip Sidney",
+    "Michael Drayton",
+    "Samuel Daniel"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sidney’s Astrophil and Stella, published posthumously in 1591, is a major Elizabethan sonnet sequence.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T09:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d3c448febd57b6448bfd81489954e72a81ae7f2d4dcdfe6d96f3953ab93814db",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 12,
+  "question": "The heroic couplet is characterised by",
+  "options": [
+    "two unrhymed lines of variable length",
+    "a four-line stanza with alternate rhyme",
+    "a repeated refrain after each stanza",
+    "rhyming pairs of iambic pentameter lines"
+  ],
+  "answerIndex": 3,
+  "explanation": "The closed heroic couplet became a dominant vehicle for Augustan satire and argument.",
+  "topic": "Restoration/Augustan",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T09:58:18.626Z"
+}

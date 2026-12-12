@@ -1,0 +1,17 @@
+{
+  "id": "f85c7719de0a1a5df9816b9d121f015a2046c5dd47a724b9c4f4d364fe18883e",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 32,
+  "question": "Which concept is especially associated with Coleridge’s account of poetic imagination?",
+  "options": [
+    "Objective correlative",
+    "Willing suspension of disbelief",
+    "Negative capability",
+    "Inscape"
+  ],
+  "answerIndex": 1,
+  "explanation": "Coleridge’s Biographia Literaria (1817) discusses the ‘willing suspension of disbelief’ in relation to poetic faith.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T11:28:18.626Z"
+}

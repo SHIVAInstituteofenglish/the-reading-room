@@ -1,0 +1,17 @@
+{
+  "id": "561f59019480265c505b3cf55a23126721a7208652adc672578aa6e8f727b8b0",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 46,
+  "question": "Which phrase is repeated in The Charge of the Light Brigade?",
+  "options": [
+    "“Half a league, half a league”",
+    "“Water, water, every where”",
+    "“The force that through the green fuse”",
+    "“Tyger Tyger, burning bright”"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem’s opening repetition establishes the rhythm of the cavalry movement and its relentless forward motion.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T07:58:18.626Z"
+}

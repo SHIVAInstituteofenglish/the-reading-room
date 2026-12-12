@@ -1,0 +1,17 @@
+{
+  "id": "eed2d16814fc7c9a42dba713dcd26e1cd8d6fe1a96b8be4381188656567e2a7a",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 26,
+  "question": "Which poem title invokes a fine textile associated with Dhaka?",
+  "options": [
+    "Postcard from Kashmir",
+    "In Arabic",
+    "Lenox Hill",
+    "The Dacca Gauzes"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Dacca Gauzes draws on the historical associations of fine gauze and explores fragility, craft and loss.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T19:58:18.626Z"
+}

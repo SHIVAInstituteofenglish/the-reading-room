@@ -1,0 +1,17 @@
+{
+  "id": "9a07bde62143d27f0f3e11885c583736563cf782c5ca0479974bd222cdbc94f3",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 47,
+  "question": "Which publication sequence is correct?",
+  "options": [
+    "The Old Playhouse → The Descendants → Summer in Calcutta",
+    "My Story → Summer in Calcutta → The Descendants",
+    "Summer in Calcutta → The Descendants → The Old Playhouse and Other Poems",
+    "The Descendants → Summer in Calcutta → The Old Playhouse"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sequence is 1965, 1967 and 1973: Summer in Calcutta, The Descendants, then The Old Playhouse.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T01:58:18.626Z"
+}

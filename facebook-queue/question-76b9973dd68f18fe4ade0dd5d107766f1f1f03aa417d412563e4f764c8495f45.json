@@ -1,0 +1,17 @@
+{
+  "id": "76b9973dd68f18fe4ade0dd5d107766f1f1f03aa417d412563e4f764c8495f45",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 27,
+  "question": "‘The Last Ride Together’ presents a speaker who:",
+  "options": [
+    "Accepts a final ride with the woman who has rejected him",
+    "Plans an elopement with his beloved",
+    "Recalls a childhood journey",
+    "Celebrates a military victory"
+  ],
+  "answerIndex": 0,
+  "explanation": "The rejected lover turns a final ride into an occasion for reflection on desire, failure, time and fulfilment.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T12:28:18.626Z"
+}

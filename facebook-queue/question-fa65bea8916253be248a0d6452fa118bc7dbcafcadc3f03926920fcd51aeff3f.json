@@ -1,0 +1,15 @@
+{
+  "id": "fa65bea8916253be248a0d6452fa118bc7dbcafcadc3f03926920fcd51aeff3f",
+  "file": "tests/linguistics-language.html",
+  "number": 50,
+  "question": "A pair of words differing in one phoneme?",
+  "options": [
+    "Phonetics",
+    "Minimal pair"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-30T17:58:18.626Z"
+}

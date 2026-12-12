@@ -1,0 +1,17 @@
+{
+  "id": "7261efceb8cda7c8696f68b34984d36868748dc050da2aef899e7fe89232ec27",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 30,
+  "question": "Which statement correctly identifies marathi collection receiving sahitya akademi award?",
+  "options": [
+    "Chirimiri",
+    "Bhijki Vahi",
+    "Droan",
+    "Arun Kolatkarchya Kavita"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct answer is Bhijki Vahi. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Literary context",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T01:58:18.626Z"
+}

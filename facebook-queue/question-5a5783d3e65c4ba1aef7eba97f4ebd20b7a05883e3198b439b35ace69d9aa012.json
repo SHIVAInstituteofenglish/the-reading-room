@@ -1,0 +1,17 @@
+{
+  "id": "5a5783d3e65c4ba1aef7eba97f4ebd20b7a05883e3198b439b35ace69d9aa012",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 20,
+  "question": "Christabel remained:",
+  "options": [
+    "A completed five-act verse drama",
+    "An unfinished narrative poem published in two parts",
+    "A sonnet sequence",
+    "A prose romance completed in 1816"
+  ],
+  "answerIndex": 1,
+  "explanation": "Christabel is an unfinished narrative poem. Part I appeared in 1816 and Part II in 1816; the poem's unresolved narrative has invited extensive interpretation.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T09:58:18.626Z"
+}

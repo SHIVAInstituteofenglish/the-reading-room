@@ -1,0 +1,17 @@
+{
+  "id": "5b1078ca4045df2c8403e7f2908b58856589642a00bc5750c06e2be14e9cfcf7",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 22,
+  "question": "An ode is",
+  "options": [
+    "A fixed nineteen-line form",
+    "A lyric of elevated address or meditation with variable structures",
+    "A narrative epic only",
+    "Comic prose"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pindaric, Horatian and irregular odes vary structurally; the ode is a lyric mode of elevated address or reflection.",
+  "topic": "Genre",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T16:28:18.626Z"
+}

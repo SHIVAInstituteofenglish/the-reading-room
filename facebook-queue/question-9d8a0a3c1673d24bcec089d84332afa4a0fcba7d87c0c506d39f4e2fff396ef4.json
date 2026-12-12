@@ -1,0 +1,17 @@
+{
+  "id": "9d8a0a3c1673d24bcec089d84332afa4a0fcba7d87c0c506d39f4e2fff396ef4",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 14,
+  "question": "London, in Songs of Experience, is marked by the image of:",
+  "options": [
+    "Charter'd streets and the mind-forg'd manacles",
+    "A green field and a laughing child",
+    "A palace of crystal and gold",
+    "A shepherd leading his flock"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem's urban speaker hears marks of suffering and sees restrictions imposed by political, religious and social systems.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "175dc60127801550a3acdf37f723a88bc0561a17a6a1f294d8b264cecc5872fd",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 11,
+  "question": "Which Ali collection is centrally associated with Kashmir and disappearance?",
+  "options": [
+    "The Country Without a Post Office",
+    "The Half-Inch Himalayas",
+    "The Beloved Witness",
+    "Rooms Are Never Finished"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Country Without a Post Office is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T09:28:18.626Z"
+}

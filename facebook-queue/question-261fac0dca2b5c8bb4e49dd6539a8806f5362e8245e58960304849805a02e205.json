@@ -1,0 +1,17 @@
+{
+  "id": "261fac0dca2b5c8bb4e49dd6539a8806f5362e8245e58960304849805a02e205",
+  "file": "chronology-matching-set-2.html",
+  "number": 2,
+  "question": "Arrange the authors by birth:",
+  "options": [
+    "Donne → Milton → Dryden → Pope",
+    "Milton → Donne → Dryden → Pope",
+    "Donne → Dryden → Milton → Pope",
+    "Pope → Dryden → Milton → Donne"
+  ],
+  "answerIndex": 0,
+  "explanation": "John Donne (1572), John Milton (1608), John Dryden (1631), Alexander Pope (1688).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T02:28:18.626Z"
+}

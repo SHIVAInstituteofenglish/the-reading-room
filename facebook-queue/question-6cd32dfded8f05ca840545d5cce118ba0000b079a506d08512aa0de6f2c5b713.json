@@ -1,0 +1,17 @@
+{
+  "id": "6cd32dfded8f05ca840545d5cce118ba0000b079a506d08512aa0de6f2c5b713",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 49,
+  "question": "The later poem continues to explore:",
+  "options": [
+    "Do-well, Do-better and Do-best",
+    "A marriage between Will and Meed",
+    "Piers's coronation",
+    "A dragon's defeat"
+  ],
+  "answerIndex": 0,
+  "explanation": "The later visions continue the search for ethical and spiritual excellence without a simple closed resolution.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T09:58:18.626Z"
+}

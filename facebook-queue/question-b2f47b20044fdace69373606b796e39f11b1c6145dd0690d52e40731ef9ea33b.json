@@ -1,0 +1,17 @@
+{
+  "id": "b2f47b20044fdace69373606b796e39f11b1c6145dd0690d52e40731ef9ea33b",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 26,
+  "question": "In 'I Wandered Lonely as a Cloud', what does the 'inward eye' signify?",
+  "options": [
+    "A literal telescope",
+    "The mind's capacity to recall and re-experience the daffodils",
+    "The poet's eyesight failing",
+    "A supernatural vision unrelated to memory"
+  ],
+  "answerIndex": 1,
+  "explanation": "The inward eye represents imaginative memory: the remembered scene returns in solitude and fills the speaker's heart with pleasure.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T00:28:18.626Z"
+}

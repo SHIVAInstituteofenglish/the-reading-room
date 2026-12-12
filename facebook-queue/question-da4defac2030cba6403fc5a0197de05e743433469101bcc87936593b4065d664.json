@@ -1,0 +1,17 @@
+{
+  "id": "da4defac2030cba6403fc5a0197de05e743433469101bcc87936593b4065d664",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 18,
+  "question": "The opening invocation of Paradise Lost appeals to",
+  "options": [
+    "the Heavenly Muse",
+    "Apollo alone",
+    "the ghost of Virgil",
+    "the goddess of Fortune"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton invokes the Heavenly Muse, transforming the classical epic invocation through Christian theology.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T10:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "088bf0bc91a42cdc2a430aea8a0a4b24b07fc3feff52c5499c154546391f52aa",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 4,
+  "question": "Blake attended drawing school at:",
+  "options": [
+    "Pars's drawing school",
+    "The Royal Academy as a student",
+    "Westminster School",
+    "St Martin's Lane Academy under Hogarth"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake attended Henry Pars's drawing school before beginning his apprenticeship with Basire.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T10:28:18.626Z"
+}

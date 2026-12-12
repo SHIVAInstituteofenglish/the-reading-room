@@ -1,0 +1,17 @@
+{
+  "id": "0079d3eb203235b6c916f9af04460125c732fbde27378e4df50c3affd73a973f",
+  "file": "chronology-matching-practice.html",
+  "number": 20,
+  "question": "Match the theorist with the concept: (A) Saussure (B) Bakhtin (C) Derrida (D) Foucault",
+  "options": [
+    "A–Signifier/signified; B–Dialogism; C–Différance; D–Author-function",
+    "A–Dialogism; B–Différance; C–Author-function; D–Signifier/signified",
+    "A–Différance; B–Author-function; C–Dialogism; D–Signifier/signified",
+    "A–Author-function; B–Signifier/signified; C–Différance; D–Dialogism"
+  ],
+  "answerIndex": 0,
+  "explanation": "Saussure: signifier/signified; Bakhtin: dialogism; Derrida: différance; Foucault: author-function.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T20:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "741293ea6d204522afdd8b14f54a2b060fc440222ee37bdf99768a95c51d3a96",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 28,
+  "question": "What does the title Rooms Are Never Finished suggest?",
+  "options": [
+    "The poems reject personal experience",
+    "Mourning and memory remain unfinished processes",
+    "Architecture is the only subject",
+    "The book is an interior-design manual"
+  ],
+  "answerIndex": 1,
+  "explanation": "The title evokes the incompletion of grief and the continual reopening of memory.",
+  "topic": "Rooms Are Never Finished",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T20:58:18.626Z"
+}

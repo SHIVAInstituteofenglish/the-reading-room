@@ -1,0 +1,17 @@
+{
+  "id": "5aae6e327c5946a983af1a0ff62c189bf157bb8d58e9fbb36fc933db9875c19c",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 8,
+  "question": "The first edition of Lyrical Ballads was published by:",
+  "options": [
+    "Joseph Cottle",
+    "John Murray",
+    "Longman",
+    "William Blackwood"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bristol bookseller Joseph Cottle published the first edition in 1798. It appeared anonymously and was associated with both Wordsworth and Coleridge.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T03:58:18.626Z"
+}

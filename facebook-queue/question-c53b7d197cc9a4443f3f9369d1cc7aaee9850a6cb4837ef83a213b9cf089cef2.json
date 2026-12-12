@@ -1,0 +1,17 @@
+{
+  "id": "c53b7d197cc9a4443f3f9369d1cc7aaee9850a6cb4837ef83a213b9cf089cef2",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 27,
+  "question": "Enjambment occurs when",
+  "options": [
+    "A line ends with a full stop",
+    "A stanza repeats its opening line",
+    "A sentence or phrase runs beyond the end of a verse line",
+    "Two consecutive lines rhyme"
+  ],
+  "answerIndex": 2,
+  "explanation": "Enjambment carries syntax or sense across a line ending without a terminal pause.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T11:28:18.626Z"
+}

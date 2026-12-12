@@ -1,0 +1,17 @@
+{
+  "id": "10f96c42b515c187e467475e22d58618fec98d275d8668adaf6f37fece3017ec",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 25,
+  "question": "All critics are readers; some readers are translators. Necessary conclusion",
+  "options": [
+    "some critics are translators",
+    "all translators are critics",
+    "all critics are readers",
+    "no reader is a critic"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only the first premise's universal conclusion is guaranteed.",
+  "topic": "Logical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T04:58:18.626Z"
+}

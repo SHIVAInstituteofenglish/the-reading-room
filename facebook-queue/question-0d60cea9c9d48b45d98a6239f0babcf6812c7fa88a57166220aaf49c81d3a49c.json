@@ -1,0 +1,17 @@
+{
+  "id": "0d60cea9c9d48b45d98a6239f0babcf6812c7fa88a57166220aaf49c81d3a49c",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 3,
+  "question": "Which pair of words is synonymous? Word set: halcyon, placid, turbulent, irascible.",
+  "options": [
+    "placid — turbulent",
+    "halcyon — irascible",
+    "halcyon — placid",
+    "turbulent — irascible"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both mean calm and peaceful.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T11:58:18.626Z"
+}

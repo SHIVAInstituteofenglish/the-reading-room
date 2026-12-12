@@ -1,0 +1,17 @@
+{
+  "id": "bc2a7997fd81cb8ec3df2760b7a184018f1d2b16a1af3af8df296d7a0db78c63",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 29,
+  "question": "Which Tagore collection's English version was published as Song Offerings in 1912?",
+  "options": [
+    "The Post Office",
+    "Chitra",
+    "Gitanjali",
+    "The Home and the World"
+  ],
+  "answerIndex": 2,
+  "explanation": "Gitanjali is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T18:28:18.626Z"
+}

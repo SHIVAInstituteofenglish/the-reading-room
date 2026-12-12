@@ -1,0 +1,17 @@
+{
+  "id": "ad96358330e9e417578e879e490655786028cc19e18b8a73f66b15fe220f526c",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 18,
+  "question": "The poem combines:",
+  "options": [
+    "Allegory, theology, debate and social satire",
+    "Only courtly love lyrics",
+    "Classical tragedy and chorus",
+    "Prose history and travel"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its shifting episodes combine personification, doctrinal reflection, debate and social observation.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T18:28:18.626Z"
+}

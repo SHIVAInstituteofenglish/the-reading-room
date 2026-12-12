@@ -1,0 +1,17 @@
+{
+  "id": "34d280cf4cef7a63f1a44746891465682253c8d3939b3dd5ee3e711fae27d54e",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 39,
+  "question": "UNSEEN POEM 8: City at Five\nThe shutters rise like tired eyes;\nA kettle starts its small monsoon.\nThe buses comb the waking skies,\nAnd night withdraws without a tune.\n\nNight withdrawing 'without a tune' implies:",
+  "options": [
+    "A loud celebration",
+    "A violent storm",
+    "A ban on music",
+    "A quiet, unceremonious transition to day"
+  ],
+  "answerIndex": 3,
+  "explanation": "Night departs without music or spectacle. The understated ending matches the ordinary urban awakening. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "City at Five · Tone",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T10:58:18.626Z"
+}

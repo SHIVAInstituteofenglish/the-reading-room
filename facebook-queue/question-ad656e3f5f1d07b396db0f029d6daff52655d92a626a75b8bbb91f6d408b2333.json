@@ -1,0 +1,17 @@
+{
+  "id": "ad656e3f5f1d07b396db0f029d6daff52655d92a626a75b8bbb91f6d408b2333",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 30,
+  "question": "Punishment juxtaposes the bog body with which contemporary context?",
+  "options": [
+    "The French Revolution",
+    "The Irish Troubles and communal punishment",
+    "The First World War",
+    "The Industrial Revolution"
+  ],
+  "answerIndex": 1,
+  "explanation": "Punishment compares the ancient bog victim with women punished during the Troubles, while exposing the speaker’s conflicted complicity.",
+  "topic": "Bog poems and politics",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T16:58:18.626Z"
+}

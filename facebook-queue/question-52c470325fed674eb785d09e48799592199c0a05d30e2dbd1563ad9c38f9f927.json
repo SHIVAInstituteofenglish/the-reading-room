@@ -1,0 +1,17 @@
+{
+  "id": "52c470325fed674eb785d09e48799592199c0a05d30e2dbd1563ad9c38f9f927",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 20,
+  "question": "Why can a metrical foot differ from a word?",
+  "options": [
+    "Feet always coincide with word boundaries",
+    "A foot contains exactly one word",
+    "A word cannot be divided in scansion",
+    "Metrical feet may cross word boundaries"
+  ],
+  "answerIndex": 3,
+  "explanation": "Metrical units are rhythmic rather than grammatical; a foot may span adjacent words.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T07:58:18.626Z"
+}

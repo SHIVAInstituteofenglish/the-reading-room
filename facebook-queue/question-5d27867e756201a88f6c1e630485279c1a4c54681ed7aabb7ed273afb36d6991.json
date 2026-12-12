@@ -1,0 +1,17 @@
+{
+  "id": "5d27867e756201a88f6c1e630485279c1a4c54681ed7aabb7ed273afb36d6991",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 34,
+  "question": "Which British Romantic poet is particularly associated with Derozio’s influence?",
+  "options": [
+    "Philip Larkin",
+    "Lord Byron",
+    "T. S. Eliot",
+    "John Betjeman"
+  ],
+  "answerIndex": 1,
+  "explanation": "Byron’s romantic narrative manner and rebellious persona are important points of comparison in discussions of Derozio’s poetry.",
+  "topic": "Literary influences",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T11:28:18.626Z"
+}

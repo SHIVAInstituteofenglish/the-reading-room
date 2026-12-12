@@ -1,0 +1,17 @@
+{
+  "id": "03c2855417d4521889ed4315188df8446156c7f8ecaa7cddadb818cc125634e0",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 10,
+  "question": "Many of Donne's poems first circulated",
+  "options": [
+    "Only in authorised print",
+    "In manuscript networks",
+    "As street ballads only",
+    "In textbooks only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Manuscript circulation preceded posthumous printed collections.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T03:28:18.626Z"
+}

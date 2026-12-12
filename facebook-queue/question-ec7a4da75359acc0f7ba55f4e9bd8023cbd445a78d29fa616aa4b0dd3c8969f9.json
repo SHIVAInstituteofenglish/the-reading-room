@@ -1,0 +1,17 @@
+{
+  "id": "ec7a4da75359acc0f7ba55f4e9bd8023cbd445a78d29fa616aa4b0dd3c8969f9",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 5,
+  "question": "Which prose work by Sidney defends imaginative literature?",
+  "options": [
+    "The Advancement of Learning",
+    "The Defence of Poesy",
+    "The Arte of English Poesie",
+    "The Anatomy of Melancholy"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Defence of Poesy, also called An Apology for Poetry, is Sidney's influential critical defence.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T05:28:18.626Z"
+}

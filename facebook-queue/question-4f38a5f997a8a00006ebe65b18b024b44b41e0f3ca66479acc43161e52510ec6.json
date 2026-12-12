@@ -1,0 +1,17 @@
+{
+  "id": "4f38a5f997a8a00006ebe65b18b024b44b41e0f3ca66479acc43161e52510ec6",
+  "file": "linguistics-language/master-examination.html",
+  "number": 94,
+  "question": "[Assertion–Reason] Assertion: Code-switching should automatically be treated as evidence of deficient language competence. Reason: Speakers may switch codes for identity, audience design, emphasis or discourse management.",
+  "options": [
+    "Both are true, and the reason explains the assertion",
+    "Both are true, but the reason does not explain the assertion",
+    "Assertion true, reason false",
+    "Assertion false, reason true"
+  ],
+  "answerIndex": 3,
+  "explanation": "The assertion is false; the reason is true. Code-switching can be a skilled, purposeful communicative resource.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T23:58:18.626Z"
+}

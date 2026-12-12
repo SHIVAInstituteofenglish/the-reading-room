@@ -1,0 +1,17 @@
+{
+  "id": "d157df17e941df9da7a0e1635f195291fb99af3dfd2e5ad42b125f35641a87ac",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 2,
+  "question": "PASSAGE 1: The Weaver's Song\nThe shuttle crosses, thread by thread;\nno king can wear the cloth alone.\nThe loom remembers every hand,\nthough ledgers write the merchant's name.\n\n'No king can wear the cloth alone' works as:",
+  "options": [
+    "A literal account of royal dress",
+    "A pastoral description",
+    "A celebration of hereditary privilege",
+    "A challenge to hierarchy through interdependence"
+  ],
+  "answerIndex": 3,
+  "explanation": "The cloth is materially collective: no ruler can produce it without others' labour. The image challenges the fantasy of self-sufficient power. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Weaver's Song · Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T17:58:18.626Z"
+}

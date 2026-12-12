@@ -1,0 +1,17 @@
+{
+  "id": "e1d209fd5ccd0be23cc338caaf50a2ce618e3557d906bb930c8017906b833b0b",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 31,
+  "question": "Which formal feature characterises the classical ghazal?",
+  "options": [
+    "Unrhymed five-line stanzas",
+    "A Shakespearean octave and sestet",
+    "Autonomous or semi-autonomous couplets linked by rhyme and refrain",
+    "A continuous narrative in blank verse"
+  ],
+  "answerIndex": 2,
+  "explanation": "The ghazal is built from couplets that can be relatively independent yet are connected by formal conventions.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T22:28:18.626Z"
+}

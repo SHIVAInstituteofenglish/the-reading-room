@@ -1,0 +1,17 @@
+{
+  "id": "4c806e90a851c64846a41b020b93a7b9d625b60b908c6ab3594ebe2b48578bca",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 38,
+  "question": "Which pair of words is synonymous? Word set: inchoate, incipient, mature, complete.",
+  "options": [
+    "inchoate — mature",
+    "inchoate — incipient",
+    "incipient — complete",
+    "mature — complete"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both refer to something just beginning or undeveloped.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T05:28:18.626Z"
+}

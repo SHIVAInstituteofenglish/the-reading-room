@@ -1,0 +1,17 @@
+{
+  "id": "d8bd8bf9557d7b92e7d3dccb59497e274923379a2a627e110b7afd134ec7bb96",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 12,
+  "question": "The Faerie Queene was planned as a poem of:",
+  "options": [
+    "Twelve books",
+    "Three books",
+    "Six books only",
+    "Twenty-four sonnets"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser's prefatory letter describes a projected twelve-book structure, though only six complete books and the Mutability Cantos survive.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b6c6d6b4ddfd6cfb4a4f9bcb1df0cb5233b778fef33df7885d774852f6e9fefd",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 23,
+  "question": "Which tradition strongly informs Astrophil and Stella?",
+  "options": [
+    "Petrarchan love poetry",
+    "Old English heroic verse",
+    "Estates satire",
+    "Augustan mock-epic"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney adapts and interrogates Petrarchan conventions of idealised love, frustration and paradox.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T14:28:18.626Z"
+}

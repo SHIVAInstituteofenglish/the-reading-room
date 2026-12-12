@@ -1,0 +1,17 @@
+{
+  "id": "e99194c16670e9182b78479814484135c92e090961de0af7c326a44264348e9b",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 4,
+  "question": "Which distinction between poet and speaker is sound?",
+  "options": [
+    "They are identical in every first-person poem.",
+    "The speaker is always fictional.",
+    "The poet is the reader's interpretation.",
+    "The speaker is the textual voice; the poet is the historical author."
+  ],
+  "answerIndex": 3,
+  "explanation": "A lyric voice is constructed by the text. Autobiographical resemblance does not establish identity.",
+  "topic": "Voice",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T14:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "943da24327ea52f59ab57d4c1a3ebefc718e4f0ea30a343b9a8f78485593184c",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 6,
+  "question": "A Petrarchan sonnet is typically organised into:",
+  "options": [
+    "Three quatrains and a couplet",
+    "An octave and a sestet",
+    "Four tercets and a couplet",
+    "Seven couplets"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Italian/Petrarchan sonnet traditionally has an octave (often ABBAABBA) and a sestet with variable patterns.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T06:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "56e02aba187c023fdacabb83e1a8a63df6e62b770118425726d28ee2cbf8c20a",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 7,
+  "question": "UNSEEN POEM 2: The Well\nA rope descends through rings of stone;\nThe bucket returns with borrowed sky.\nNo echo tells the depth alone,\nYet every lowered voice asks why.\n\n'No echo tells the depth alone' implies that:",
+  "options": [
+    "Sound is louder than sight",
+    "The well has no measurable depth",
+    "One sign cannot secure complete knowledge of depth",
+    "The speaker refuses to hear anyone"
+  ],
+  "answerIndex": 2,
+  "explanation": "The line questions whether an echo can explain depth. It distinguishes measurable space from fuller, uncertain knowledge. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Well · Ambiguity",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T18:58:18.626Z"
+}

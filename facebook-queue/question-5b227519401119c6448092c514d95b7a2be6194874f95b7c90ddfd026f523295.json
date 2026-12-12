@@ -1,0 +1,17 @@
+{
+  "id": "5b227519401119c6448092c514d95b7a2be6194874f95b7c90ddfd026f523295",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 81,
+  "question": "A learning outcome should be",
+  "options": [
+    "Unobservable",
+    "Specific and measurable",
+    "A chapter title",
+    "Unrelated to assessment"
+  ],
+  "answerIndex": 1,
+  "explanation": "Observable outcomes align teaching and assessment.",
+  "topic": "Teaching Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T19:58:18.626Z"
+}

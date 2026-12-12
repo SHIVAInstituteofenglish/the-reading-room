@@ -1,0 +1,17 @@
+{
+  "id": "bb47b007a80809ec11094945715faa857463767eaa0eeedfd1329f631f43ca09",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 39,
+  "question": "Auden’s critical prose collection The Dyer’s Hand appeared in",
+  "options": [
+    "1948",
+    "1950",
+    "1958",
+    "1962"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Dyer’s Hand and Other Essays was published in 1962.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T02:58:18.626Z"
+}

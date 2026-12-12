@@ -1,0 +1,17 @@
+{
+  "id": "d2a2d861d19215d7aeccf5cec86f8fc4c36e181287d62742d5f4bf202f3688ed",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 46,
+  "question": "Eliot’s ‘historical sense’ means:",
+  "options": [
+    "Imitating only recent poets",
+    "The past and present literary order are simultaneously perceived",
+    "Rejecting earlier literature",
+    "Writing without historical knowledge"
+  ],
+  "answerIndex": 1,
+  "explanation": "Eliot’s historical sense perceives both the pastness and continuing presence of tradition.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T02:58:18.626Z"
+}

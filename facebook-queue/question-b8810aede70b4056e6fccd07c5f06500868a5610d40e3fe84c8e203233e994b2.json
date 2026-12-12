@@ -1,0 +1,17 @@
+{
+  "id": "b8810aede70b4056e6fccd07c5f06500868a5610d40e3fe84c8e203233e994b2",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 11,
+  "question": "The other 1971 collection was:",
+  "options": [
+    "Waiting",
+    "A Rain of Rites",
+    "Svayamvara and Other Poems",
+    "Relationship"
+  ],
+  "answerIndex": 2,
+  "explanation": "Svayamvara and Other Poems also appeared in 1971.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T02:58:18.626Z"
+}

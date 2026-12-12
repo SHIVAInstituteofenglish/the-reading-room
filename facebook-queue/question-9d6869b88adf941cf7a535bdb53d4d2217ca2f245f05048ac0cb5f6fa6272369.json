@@ -1,0 +1,17 @@
+{
+  "id": "9d6869b88adf941cf7a535bdb53d4d2217ca2f245f05048ac0cb5f6fa6272369",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 127,
+  "question": "Death of a Salesman is a play by:",
+  "options": [
+    "Arthur Miller",
+    "Tennessee Williams",
+    "Eugene O'Neill",
+    "Edward Albee"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arthur Miller's Death of a Salesman (1949) critiques the American Dream through Willy Loman's tragedy.",
+  "topic": "American drama",
+  "kind": "question",
+  "scheduledAt": "2027-01-01T07:58:18.626Z"
+}

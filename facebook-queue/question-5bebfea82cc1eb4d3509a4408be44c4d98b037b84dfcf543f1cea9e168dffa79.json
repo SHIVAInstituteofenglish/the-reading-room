@@ -1,0 +1,17 @@
+{
+  "id": "5bebfea82cc1eb4d3509a4408be44c4d98b037b84dfcf543f1cea9e168dffa79",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 20,
+  "question": "Pope's translation of Homer's Iliad was published across:",
+  "options": [
+    "1709–1711",
+    "1715–1720",
+    "1725–1726",
+    "1733–1734"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope's Iliad appeared in six volumes between 1715 and 1720 and brought him substantial financial independence.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T17:58:18.626Z"
+}

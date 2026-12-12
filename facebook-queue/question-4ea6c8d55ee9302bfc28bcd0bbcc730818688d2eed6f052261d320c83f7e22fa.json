@@ -1,0 +1,17 @@
+{
+  "id": "4ea6c8d55ee9302bfc28bcd0bbcc730818688d2eed6f052261d320c83f7e22fa",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 25,
+  "question": "In ‘Sita’, who tells the tale to children?",
+  "options": [
+    "A mother figure",
+    "Lakshmana",
+    "A travelling bard",
+    "Savitri"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem frames the epic story through a mother narrating to children.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T17:28:18.626Z"
+}

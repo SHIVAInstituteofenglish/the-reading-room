@@ -1,0 +1,17 @@
+{
+  "id": "54a48b2b1e80578465bab33784405bfe6c4902248935abc11c342e7f61f02b9f",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 41,
+  "question": "Milton's argument in Areopagitica is best summarised as",
+  "options": [
+    "a defence of unlicensed printing and the testing of ideas",
+    "a demand that all books be destroyed",
+    "a defence of absolute censorship",
+    "a rejection of reading and education"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton opposes prior licensing and argues that truth can be tested through the encounter with competing ideas.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T21:58:18.626Z"
+}

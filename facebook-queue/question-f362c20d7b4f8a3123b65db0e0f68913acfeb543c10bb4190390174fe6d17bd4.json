@@ -1,0 +1,17 @@
+{
+  "id": "f362c20d7b4f8a3123b65db0e0f68913acfeb543c10bb4190390174fe6d17bd4",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 29,
+  "question": "An image supports incompatible readings without resolution. The term is",
+  "options": [
+    "Ambiguity",
+    "Tautology",
+    "Paraphrase",
+    "Prosody"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ambiguity allows multiple meanings to coexist; analysis should show how the text sustains them.",
+  "topic": "Ambiguity",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T04:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4c3d038c1983285902482d598007f6723c3bac51f3854a5187b9a2d8b6c28918",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 47,
+  "question": "Order the Romantic publications: Lyrical Ballads; Don Juan; Adonais; The Prelude.",
+  "options": [
+    "Adonais, Lyrical Ballads, The Prelude, Don Juan",
+    "Don Juan, Lyrical Ballads, The Prelude, Adonais",
+    "The Prelude, Lyrical Ballads, Don Juan, Adonais",
+    "Lyrical Ballads, Don Juan, Adonais, The Prelude"
+  ],
+  "answerIndex": 3,
+  "explanation": "Lyrical Ballads (1798), Don Juan (1819), Adonais (1821), The Prelude (1850). This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T14:28:18.626Z"
+}

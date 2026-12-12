@@ -1,0 +1,17 @@
+{
+  "id": "456e31c9f486b5056749300a07059cd658bd2d17c58fc13697e76f2777f70581",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 41,
+  "question": "An unchanged refrain follows stanzas whose situations differ. What should be analysed?",
+  "options": [
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 0,
+  "explanation": "Each new context alters the implications of the repeated words.",
+  "topic": "Refrain",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T17:58:18.626Z"
+}

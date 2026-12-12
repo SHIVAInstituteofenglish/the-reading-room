@@ -1,0 +1,17 @@
+{
+  "id": "e15c64b3725af97751073719efdf14cd2bc1ff26447cf14ac93bde78900e6edc",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 32,
+  "question": "A poem ends with a colon rather than a full stop. What may punctuation do?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary.",
+    "The pattern should be related to the poem’s developing argument and tone."
+  ],
+  "answerIndex": 3,
+  "explanation": "The colon can leave syntax or thought open towards continuation.",
+  "topic": "Punctuation",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "59498c4917b66e602eb3ce53f3c3144dc1f46bdce9c548887afc1d01954c305a",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 26,
+  "question": "Andrea del Sarto’s central predicament involves:",
+  "options": [
+    "Technical mastery without corresponding spiritual or imaginative greatness",
+    "Lack of any painting skill",
+    "A refusal to work for patrons",
+    "A conflict between sculpture and architecture"
+  ],
+  "answerIndex": 0,
+  "explanation": "Andrea recognises his flawless technique but feels he has not achieved the imaginative height of greater artists.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T11:58:18.626Z"
+}

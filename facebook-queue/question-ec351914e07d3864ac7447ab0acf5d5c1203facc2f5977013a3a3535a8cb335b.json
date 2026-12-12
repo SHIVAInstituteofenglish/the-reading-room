@@ -1,0 +1,17 @@
+{
+  "id": "ec351914e07d3864ac7447ab0acf5d5c1203facc2f5977013a3a3535a8cb335b",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 27,
+  "question": "Order critical works: Poetics; Defence of Poesy; Wordsworth’s Preface; The Sacred Wood.",
+  "options": [
+    "Sidney → Aristotle → Wordsworth → Eliot",
+    "Aristotle → Wordsworth → Sidney → Eliot",
+    "Aristotle → Sidney → Wordsworth → Eliot",
+    "Wordsworth → Sidney → Aristotle → Eliot"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sequence moves from classical antiquity to Sidney’s sixteenth century, Wordsworth’s 1800 Preface and Eliot’s 1920 collection.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T05:58:18.626Z"
+}

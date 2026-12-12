@@ -1,0 +1,17 @@
+{
+  "id": "bb57f599bd1ddf073f0ee758545c4bdc4ac4240b2fdc123ee72b3318bdf2af03",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 30,
+  "question": "MCMXIV chiefly evokes?",
+  "options": [
+    "The end of the Second World War",
+    "Pre-war England before the First World War",
+    "Elizabeth II’s coronation",
+    "The Industrial Revolution"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem juxtaposes pre-war confidence with knowledge of the catastrophe that followed.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T00:28:18.626Z"
+}

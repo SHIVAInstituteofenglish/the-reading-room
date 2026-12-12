@@ -1,0 +1,17 @@
+{
+  "id": "2343e253e358ea090c72403d36806615713f2207a449d09ee1c4e325fc3d3aee",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 21,
+  "question": "A pause within a verse line, often marked by punctuation, is",
+  "options": [
+    "Caesura",
+    "Enjambment",
+    "Anaphora",
+    "Refrain"
+  ],
+  "answerIndex": 0,
+  "explanation": "A caesura is a pause within a verse line; it may divide the rhythm or create emphasis.",
+  "topic": "Imagery & sensory language",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T23:58:18.626Z"
+}

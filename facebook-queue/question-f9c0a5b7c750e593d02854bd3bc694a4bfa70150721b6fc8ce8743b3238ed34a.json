@@ -1,0 +1,17 @@
+{
+  "id": "f9c0a5b7c750e593d02854bd3bc694a4bfa70150721b6fc8ce8743b3238ed34a",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 20,
+  "question": "Piers Plowman is a major work of the:",
+  "options": [
+    "Alliterative Revival",
+    "Cavalier movement",
+    "Pre-Raphaelite movement",
+    "Imagist movement"
+  ],
+  "answerIndex": 0,
+  "explanation": "It exemplifies the later medieval revival or flourishing of alliterative verse in English.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T19:28:18.626Z"
+}

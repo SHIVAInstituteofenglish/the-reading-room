@@ -1,0 +1,15 @@
+{
+  "id": "ef90ab2dcc03ce54457a157dfb049cfee0f1ede6d9269d008cd087ecfb5c41c9",
+  "file": "tests/literary-criticism-theory.html",
+  "number": 37,
+  "question": "Author of The Madwoman in the Attic?",
+  "options": [
+    "Sandra Gilbert and Susan Gubar",
+    "Fredric Jameson"
+  ],
+  "answerIndex": 0,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-01T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7e49c3e9fb7cada4a5d814fcda2db4deff1eb4e342d453ad89a7f1951c1a151a",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 29,
+  "question": "Which metrical form is central to Don Juan?",
+  "options": [
+    "Ottava rima",
+    "Spenserian stanza",
+    "Blank verse",
+    "Rhyme royal"
+  ],
+  "answerIndex": 0,
+  "explanation": "Don Juan is written in ottava rima, the eight-line stanza rhyming abababcc.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T18:58:18.626Z"
+}

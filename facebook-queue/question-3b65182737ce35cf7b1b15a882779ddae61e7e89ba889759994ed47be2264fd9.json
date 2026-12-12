@@ -1,0 +1,17 @@
+{
+  "id": "3b65182737ce35cf7b1b15a882779ddae61e7e89ba889759994ed47be2264fd9",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 17,
+  "question": "Who wrote The Collar and Easter Wings?",
+  "options": [
+    "Henry Vaughan",
+    "George Herbert",
+    "Thomas Traherne",
+    "Richard Crashaw"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both poems are by George Herbert and appear in The Temple (1633); Easter Wings uses shaped poetry.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T13:58:18.626Z"
+}

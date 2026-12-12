@@ -1,0 +1,17 @@
+{
+  "id": "446e80328883bf330599d652c5b34b6fa9de3b864f86e8e3cf00cec0f6663444",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 45,
+  "question": "The Squire’s Tale begins at the court of?",
+  "options": [
+    "Cambyuskan",
+    "Arthur",
+    "Charlemagne",
+    "Theseus"
+  ],
+  "answerIndex": 0,
+  "explanation": "The unfinished romance begins with Cambyuskan and marvellous gifts.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T13:58:18.626Z"
+}

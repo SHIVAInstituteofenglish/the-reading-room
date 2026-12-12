@@ -1,0 +1,17 @@
+{
+  "id": "a73a641ba4d25faf5b336e68a38019db8ab8f29b2160d0754897aa93cab7da26",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 10,
+  "question": "The Scholar-Gipsy first appeared in:",
+  "options": [
+    "Poems (1853)",
+    "The Strayed Reveller (1849)",
+    "New Poems (1867)",
+    "Empedocles on Etna (1852)"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘The Scholar-Gipsy’ was published in the 1853 Poems and draws on a seventeenth-century account of an Oxford student who joins gypsies.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T11:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a9e00536c7d46e81c835f9090873295ecb686531cd077cd75556c89319a9e882",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 14,
+  "question": "Which narrative poem belongs to Byron’s series of Oriental tales?",
+  "options": [
+    "The Giaour",
+    "In Memoriam",
+    "The Prelude",
+    "The Excursion"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Giaour (1813) is one of Byron’s popular verse tales drawing on Ottoman and Eastern settings.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T11:28:18.626Z"
+}

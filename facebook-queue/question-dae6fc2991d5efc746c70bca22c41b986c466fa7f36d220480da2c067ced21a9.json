@@ -1,0 +1,17 @@
+{
+  "id": "dae6fc2991d5efc746c70bca22c41b986c466fa7f36d220480da2c067ced21a9",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 22,
+  "question": "Lineation refers to",
+  "options": [
+    "The total number of syllables in a stanza only",
+    "The arrangement and division of a poem into lines",
+    "The pattern of end-rhymes alone",
+    "The historical order of a poet's publications"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lineation concerns how a poem is broken into lines, including line length, breaks and visual arrangement.",
+  "topic": "Symbolism & motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T00:28:18.626Z"
+}

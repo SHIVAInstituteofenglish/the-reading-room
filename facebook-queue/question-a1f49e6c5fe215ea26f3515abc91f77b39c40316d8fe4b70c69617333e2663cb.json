@@ -1,0 +1,17 @@
+{
+  "id": "a1f49e6c5fe215ea26f3515abc91f77b39c40316d8fe4b70c69617333e2663cb",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 9,
+  "question": "A river is said to remember every bridge built across it. What does this personification suggest?",
+  "options": [
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 0,
+  "explanation": "The river becomes an imagined bearer of accumulated human history.",
+  "topic": "Ecocriticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T01:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "01bd84f53b22de6a03a7be67575182eb2686e2989c778fce8c2fd7c4ca8354bc",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 26,
+  "question": "The 'shaping spirit of Imagination' is discussed in which poem?",
+  "options": [
+    "Dejection: An Ode",
+    "The Rime of the Ancient Mariner",
+    "The Nightingale",
+    "The Three Graves"
+  ],
+  "answerIndex": 0,
+  "explanation": "In Dejection, Coleridge describes the mind's shaping power and laments that he can perceive beauty in nature but cannot inwardly animate it as before.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T12:58:18.626Z"
+}

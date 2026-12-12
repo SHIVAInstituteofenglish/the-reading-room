@@ -1,0 +1,17 @@
+{
+  "id": "68e3a5f1741dc64c34b4867dcf4b584184da912a242e4a4be8b959f452cde257",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 6,
+  "question": "'An Introduction' appears in which Kamala Das collection?",
+  "options": [
+    "Summer in Calcutta",
+    "The Descendants",
+    "The Old Playhouse and Other Poems",
+    "Only the Soul Knows How to Sing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Summer in Calcutta is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T06:58:18.626Z"
+}

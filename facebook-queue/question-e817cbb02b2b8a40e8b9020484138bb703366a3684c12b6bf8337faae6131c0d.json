@@ -1,0 +1,17 @@
+{
+  "id": "e817cbb02b2b8a40e8b9020484138bb703366a3684c12b6bf8337faae6131c0d",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 15,
+  "question": "The Faerie Queene is dedicated to:",
+  "options": [
+    "Queen Elizabeth I",
+    "Queen Victoria",
+    "Mary, Queen of Scots",
+    "Anne Boleyn"
+  ],
+  "answerIndex": 0,
+  "explanation": "Spenser dedicates the epic to Queen Elizabeth I, who is also represented through the figure of Gloriana.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T20:58:18.626Z"
+}

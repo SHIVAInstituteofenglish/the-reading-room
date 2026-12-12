@@ -1,0 +1,17 @@
+{
+  "id": "644eecde2f82de36aa31cc4a19fb465a229790972280b7eda76508d37973ac98",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 7,
+  "question": "Which poet was among the important literary figures who encouraged Moraes at Oxford?",
+  "options": [
+    "Stephen Spender",
+    "T. S. Eliot",
+    "W. H. Davies",
+    "Philip Larkin"
+  ],
+  "answerIndex": 2,
+  "explanation": "Stephen Spender encouraged Moraes's work; Moraes's first published poem appeared in Spender's magazine Encounter.",
+  "topic": "Literary contacts",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T17:28:18.626Z"
+}

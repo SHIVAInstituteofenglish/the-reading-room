@@ -1,0 +1,17 @@
+{
+  "id": "058cd31584acde0c2ca552fd7eed090a6a0d0e28c49a041650416d8931fd35cf",
+  "file": "teaching-aptitude.html",
+  "number": 4,
+  "question": "Teaching and learning are related because",
+  "options": [
+    "Teaching guarantees learning",
+    "Learning occurs only in classrooms",
+    "Teaching creates conditions that support learning",
+    "They are identical processes"
+  ],
+  "answerIndex": 2,
+  "explanation": "Teaching can support learning, but learning also depends on prior knowledge, context and learner engagement.",
+  "topic": "Foundations",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T15:28:18.626Z"
+}

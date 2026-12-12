@@ -1,0 +1,17 @@
+{
+  "id": "794c861705f63c9e2c826fe712ce94eab002eda0899c0c08eb712a6eb0cd1513",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 43,
+  "question": "Assertion: A sestina uses six recurring end-words. Reason: They rotate in a prescribed permutation across six stanzas.",
+  "options": [
+    "Both true; Reason does not explain Assertion",
+    "Assertion true; Reason false",
+    "Both true; Reason correctly explains Assertion",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both are true. The sestina rotates six end-words through six six-line stanzas, often followed by an envoi.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T02:58:18.626Z"
+}

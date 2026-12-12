@@ -1,0 +1,17 @@
+{
+  "id": "7a93311cdceebe9ed30feae4f4a4236e14babff48f823e4f8a67719a7e9adce7",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 10,
+  "question": "The poem's social panorama is often interpreted as:",
+  "options": [
+    "Estates satire and social criticism",
+    "A celebration of aristocratic life only",
+    "A pastoral love story",
+    "A travel guide"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem scrutinises social roles, occupations, duties and abuses across the estates.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T14:28:18.626Z"
+}

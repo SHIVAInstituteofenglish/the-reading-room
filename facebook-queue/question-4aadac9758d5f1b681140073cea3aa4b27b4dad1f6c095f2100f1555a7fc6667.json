@@ -1,0 +1,17 @@
+{
+  "id": "4aadac9758d5f1b681140073cea3aa4b27b4dad1f6c095f2100f1555a7fc6667",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 29,
+  "question": "Litotes",
+  "options": [
+    "affirms by negating the contrary, as in not uncommon",
+    "exaggerates a claim",
+    "substitutes an associated name",
+    "repeats beginnings"
+  ],
+  "answerIndex": 0,
+  "explanation": "Litotes is understatement by negation of the opposite and can create restraint or irony.",
+  "topic": "L",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T20:28:18.626Z"
+}

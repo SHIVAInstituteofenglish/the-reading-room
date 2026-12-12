@@ -1,0 +1,17 @@
+{
+  "id": "a070ec96fdbb466c4e19df0b4254569736ba0b6ac7a5c2052f41ddf32ae14823",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 24,
+  "question": "Who wrote An Apology for Poetry (also known as The Defence of Poesy)?",
+  "options": [
+    "Philip Sidney",
+    "Ben Jonson",
+    "John Dryden",
+    "Samuel Johnson"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney's Defence argues for poetry's moral and imaginative value.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a0284e5747b9b44836fd338d465be55bf0ba7b98067edbe1e3db38a2cb747a80",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 12,
+  "question": "Hyperbole is",
+  "options": [
+    "A mild substitution for a harsh term",
+    "A contradiction that reveals truth",
+    "A statement whose literal meaning is opposite",
+    "Deliberate exaggeration for emphasis or effect"
+  ],
+  "answerIndex": 3,
+  "explanation": "Hyperbole intensifies through extravagant exaggeration, not intended as literal fact.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T20:28:18.626Z"
+}

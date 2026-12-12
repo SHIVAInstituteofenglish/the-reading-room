@@ -1,0 +1,17 @@
+{
+  "id": "c08443965e4bf87d7975ca4273c8c3fc81732a2ce7098349590de64ff41a86fb",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 24,
+  "question": "Milton's epic similes are indebted especially to",
+  "options": [
+    "Homer and Virgil",
+    "Chaucer and Langland",
+    "Petrarch and Boccaccio",
+    "Spenser and Sidney"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton adapts the extended similes of Homer and Virgil while giving them distinctive scale and theological resonance.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T13:28:18.626Z"
+}

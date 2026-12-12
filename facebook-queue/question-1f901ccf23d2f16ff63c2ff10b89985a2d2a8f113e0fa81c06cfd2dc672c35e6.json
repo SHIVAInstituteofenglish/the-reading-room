@@ -1,0 +1,17 @@
+{
+  "id": "1f901ccf23d2f16ff63c2ff10b89985a2d2a8f113e0fa81c06cfd2dc672c35e6",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 48,
+  "question": "Seamus Heaney’s North (1975) is particularly known for poems engaging with:",
+  "options": [
+    "the Norman Conquest",
+    "bog bodies, history and the Northern Irish Troubles",
+    "the English Civil War",
+    "the French Revolution"
+  ],
+  "answerIndex": 1,
+  "explanation": "North uses bog-body imagery and archaeological analogy to explore violence, memory, history and the Troubles.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T19:28:18.626Z"
+}

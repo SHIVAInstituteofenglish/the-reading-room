@@ -1,0 +1,17 @@
+{
+  "id": "39add16ab9526c9edae5de8f6b67751157fb0ac8791a8e8fcd0e7f7729b5f67c",
+  "file": "research-aptitude.html",
+  "number": 33,
+  "question": "A Likert-type item commonly records",
+  "options": [
+    "Agreement on ordered categories",
+    "Random interval",
+    "Temperature",
+    "Citation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Response categories are ordered.",
+  "topic": "Instruments",
+  "kind": "question",
+  "scheduledAt": "2027-03-24T04:58:18.626Z"
+}

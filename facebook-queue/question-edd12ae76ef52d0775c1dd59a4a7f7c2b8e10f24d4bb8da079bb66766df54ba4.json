@@ -1,0 +1,17 @@
+{
+  "id": "edd12ae76ef52d0775c1dd59a4a7f7c2b8e10f24d4bb8da079bb66766df54ba4",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 21,
+  "question": "The quotation “I wander thro’ each charter’d street” is from which poem?",
+  "options": [
+    "London",
+    "The Garden of Love",
+    "The Sick Rose",
+    "The Chimney Sweeper"
+  ],
+  "answerIndex": 0,
+  "explanation": "London depicts social constraint and urban suffering.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T13:28:18.626Z"
+}

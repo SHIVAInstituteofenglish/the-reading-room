@@ -1,0 +1,17 @@
+{
+  "id": "a9f451426fef0c287fe282e62ffec9ce357c9d17e010522321d262596e5f0598",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 27,
+  "question": "Which poem imagines friends, including Charles Lamb, walking while Coleridge remains at home with an injured foot?",
+  "options": [
+    "This Lime-Tree Bower My Prison",
+    "Frost at Midnight",
+    "The Nightingale",
+    "The Pains of Sleep"
+  ],
+  "answerIndex": 0,
+  "explanation": "This Lime-Tree Bower My Prison imagines the walk taken by Charles Lamb and other friends while Coleridge stays behind because of an injured foot.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T13:28:18.626Z"
+}

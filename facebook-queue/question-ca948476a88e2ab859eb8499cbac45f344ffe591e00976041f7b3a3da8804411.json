@@ -1,0 +1,17 @@
+{
+  "id": "ca948476a88e2ab859eb8499cbac45f344ffe591e00976041f7b3a3da8804411",
+  "file": "ugc-net-english-june-2007-paper-ii.html",
+  "number": 32,
+  "question": "'The page is printed'. This is the last line in a poem by:",
+  "options": [
+    "Sylvia Plath",
+    "Dylan Thomas",
+    "Philip Larkin",
+    "Ted Hughes"
+  ],
+  "answerIndex": 2,
+  "explanation": "The supplied question is keyed to Philip Larkin, but the quoted line should be checked against the original paper/source before treating this attribution as definitive.",
+  "topic": "Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-04-09T22:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d9309f51ed29ace30c7a542fb7717a0b47258ec00051ab9a7a7784d01abb4265",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 5,
+  "question": "Which fellow writer privately printed Auden’s 1928 collection?",
+  "options": [
+    "Stephen Spender",
+    "Louis MacNeice",
+    "Christopher Isherwood",
+    "Cecil Day-Lewis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stephen Spender privately printed Auden’s early collection in 1928.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T09:58:18.626Z"
+}

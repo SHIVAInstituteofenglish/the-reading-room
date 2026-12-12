@@ -1,0 +1,17 @@
+{
+  "id": "8176a6fb49cca513949b2629b8a6d3c940256d2dd1e5dfaf08b532b601fa886c",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 42,
+  "question": "Repeated unanswered questions become more specific. This suggests:",
+  "options": [
+    "meaningless repetition.",
+    "inquiry sharpens while certainty remains unavailable.",
+    "the problem is solved.",
+    "a shift to prose."
+  ],
+  "answerIndex": 1,
+  "explanation": "The progression shows intellectual movement without resolution, dramatising inquiry itself.",
+  "topic": "Argument",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T09:58:18.626Z"
+}

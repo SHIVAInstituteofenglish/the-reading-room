@@ -1,0 +1,17 @@
+{
+  "id": "5f2fb79f52031a66d121fb2114977cbe7227e1ccf85289afd0e8bd1c56b55af8",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 10,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: The Canterbury Tales; Hamlet; Paradise Lost; Gulliver's Travels",
+  "options": [
+    "The Canterbury Tales (1400) → Hamlet (1603) → Paradise Lost (1667) → Gulliver's Travels (1726)",
+    "Gulliver's Travels (1726) → Paradise Lost (1667) → Hamlet (1603) → The Canterbury Tales (1400)",
+    "Hamlet (1603) → The Canterbury Tales (1400) → Paradise Lost (1667) → Gulliver's Travels (1726)",
+    "The Canterbury Tales (1400) → Paradise Lost (1667) → Hamlet (1603) → Gulliver's Travels (1726)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is The Canterbury Tales (1400) → Hamlet (1603) → Paradise Lost (1667) → Gulliver's Travels (1726). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T04:58:18.626Z"
+}

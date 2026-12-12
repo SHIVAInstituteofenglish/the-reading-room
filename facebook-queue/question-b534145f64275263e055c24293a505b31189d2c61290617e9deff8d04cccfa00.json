@@ -1,0 +1,17 @@
+{
+  "id": "b534145f64275263e055c24293a505b31189d2c61290617e9deff8d04cccfa00",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 8,
+  "question": "Which statement about the textual tradition is correct?",
+  "options": [
+    "It survives in many manuscripts and versions",
+    "It survives in one authorial copy only",
+    "It was first written in print",
+    "It has no textual variants"
+  ],
+  "answerIndex": 0,
+  "explanation": "Numerous manuscripts and distinct versions make the poem's textual history complex.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e14b928a7040324305f661ce585fe3e503dd38d9c0b7dee6409984b4136cfaff",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 34,
+  "question": "‘Among School Children’ grew from a visit to:",
+  "options": [
+    "A Sligo school",
+    "A convent school in Waterford",
+    "Trinity College",
+    "A London school"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem grew out of Yeats’s 1926 visit to a convent school in Waterford.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T23:28:18.626Z"
+}

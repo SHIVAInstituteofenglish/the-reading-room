@@ -1,0 +1,17 @@
+{
+  "id": "b7cef239dcada70c8c628a647210440328b36555836cd1d5c979724516efc936",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 7,
+  "question": "In a typical Browning dramatic monologue, the silent auditor is important because:",
+  "options": [
+    "The speaker’s remarks respond to an implied listener and situation",
+    "The auditor narrates the poem",
+    "The auditor supplies the poem’s rhyme scheme",
+    "The auditor always contradicts every statement"
+  ],
+  "answerIndex": 0,
+  "explanation": "An implied listener helps establish the dramatic occasion and shapes what the speaker chooses to say.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T02:28:18.626Z"
+}

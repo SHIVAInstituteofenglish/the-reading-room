@@ -1,0 +1,17 @@
+{
+  "id": "bbdae1fe3e054b49f5e2a01c69400013a49363cef6afb9b81f0d4748a3890471",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 50,
+  "question": "What distinguishes her two early collections?",
+  "options": [
+    "William Michael Rossetti",
+    "Goblin Market (1862) precedes The Prince’s Progress (1866)",
+    "George Herbert",
+    "Elizabeth Barrett Browning"
+  ],
+  "answerIndex": 1,
+  "explanation": "The first volume appeared in 1862 and the second in 1866.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T12:58:18.626Z"
+}

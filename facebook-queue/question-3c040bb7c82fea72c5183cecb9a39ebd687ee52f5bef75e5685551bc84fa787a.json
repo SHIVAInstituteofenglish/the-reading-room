@@ -1,0 +1,17 @@
+{
+  "id": "3c040bb7c82fea72c5183cecb9a39ebd687ee52f5bef75e5685551bc84fa787a",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 12,
+  "question": "Who published the 1609 quarto of Shakespeare's Sonnets?",
+  "options": [
+    "Thomas Thorpe",
+    "Richard Field",
+    "William Jaggard",
+    "Edward Blount"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 1609 quarto was issued by the publisher Thomas Thorpe.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T16:28:18.626Z"
+}

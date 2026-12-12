@@ -1,0 +1,17 @@
+{
+  "id": "feb4411d8c424f9aa4f52298fecac454798998cb25748ee99609ab90a4447795",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 35,
+  "question": "Epanalepsis is a figure in which",
+  "options": [
+    "A phrase is repeated in reverse order",
+    "A word is omitted but understood",
+    "The opening word or phrase is repeated at the end of the same clause or sentence",
+    "A question is asked without an answer"
+  ],
+  "answerIndex": 2,
+  "explanation": "Epanalepsis returns to the opening word or phrase at the end of a syntactic unit.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T07:58:18.626Z"
+}

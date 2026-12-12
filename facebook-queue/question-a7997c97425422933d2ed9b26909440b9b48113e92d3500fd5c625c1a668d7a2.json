@@ -1,0 +1,17 @@
+{
+  "id": "a7997c97425422933d2ed9b26909440b9b48113e92d3500fd5c625c1a668d7a2",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 34,
+  "question": "The Black Death is relevant as:",
+  "options": [
+    "Part of the social and labour context",
+    "The poem's sole subject",
+    "An event of the seventeenth century",
+    "A battle described by Will"
+  ],
+  "answerIndex": 0,
+  "explanation": "Post-plague demographic and labour changes form part of the historical context for its social concerns.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T02:28:18.626Z"
+}

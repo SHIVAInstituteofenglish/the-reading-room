@@ -1,0 +1,17 @@
+{
+  "id": "bd12ee2e8794ca84347edad15ab4e687cd8065a26cec1c721e5b8f8d04c9ef4b",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 22,
+  "question": "Which statement correctly identifies publication year of kala ghoda poems?",
+  "options": [
+    "1976",
+    "2004",
+    "1981",
+    "1992"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct answer is 2004. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6b35d677a3ba31df59d168b9a65b461cc6eaa8389ba8fd2c35401057a8337ad2",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 37,
+  "question": "A poem delays verbs until the ends of stanzas. This primarily affects:",
+  "options": [
+    "agency, action and syntactic expectation.",
+    "genre alone.",
+    "the author's biography.",
+    "rhyme only."
+  ],
+  "answerIndex": 0,
+  "explanation": "Delayed verbs postpone action and agency, creating suspense through syntax.",
+  "topic": "Syntax",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T07:28:18.626Z"
+}

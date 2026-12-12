@@ -1,0 +1,17 @@
+{
+  "id": "6845288700eee9604ade5a10b3b2010d189c4f93425aa0470dd27c22252fdaab",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 12,
+  "question": "Which literary tradition or movement is most closely associated with Pablo Neruda in this context?",
+  "options": [
+    "Arabic-American prose poetry",
+    "Modern Nigerian poetry",
+    "Modern African poetry",
+    "Latin American lyric"
+  ],
+  "answerIndex": 3,
+  "explanation": "Published in 1924, Neruda’s collection established his early reputation through sensuous, passionate lyricism.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T02:58:18.626Z"
+}

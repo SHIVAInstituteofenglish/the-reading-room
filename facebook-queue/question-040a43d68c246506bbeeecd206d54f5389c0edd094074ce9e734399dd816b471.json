@@ -1,0 +1,17 @@
+{
+  "id": "040a43d68c246506bbeeecd206d54f5389c0edd094074ce9e734399dd816b471",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 34,
+  "question": "Accentual-syllabic metre organises verse by",
+  "options": [
+    "Rhyme and stanza only",
+    "Both the number of syllables and their stress pattern",
+    "Only the number of stressed words",
+    "Only vowel length"
+  ],
+  "answerIndex": 1,
+  "explanation": "English accentual-syllabic verse regulates both syllable count and stress arrangement.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T14:58:18.626Z"
+}

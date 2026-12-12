@@ -1,0 +1,17 @@
+{
+  "id": "c5ae12e3d640190ca4618287a8b9550577c84e7dd684e0002ac63e2b52b6b542",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 43,
+  "question": "How does Sidney use classical authorities in the Defence?",
+  "options": [
+    "He adapts them to a Christian humanist defence of poetry",
+    "He rejects all Greek and Roman writers",
+    "He accepts Plato without qualification",
+    "He considers classical literature irrelevant"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney draws on Plato, Aristotle, Horace and others while shaping a Renaissance Christian humanist argument.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6e5d1964b79bafb0cc21327996204c68ff24858e046a03eeb08fa56ae37f0644",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 33,
+  "question": "The decline of Arthur’s kingdom is closely linked to:",
+  "options": [
+    "The collapse of moral integrity and betrayal of the Round Table ideal",
+    "A volcanic eruption",
+    "The arrival of Romans",
+    "A Tudor succession dispute"
+  ],
+  "answerIndex": 0,
+  "explanation": "The cycle connects the fall of the kingdom with adultery, betrayal, pride and erosion of the fellowship’s moral code.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T01:28:18.626Z"
+}

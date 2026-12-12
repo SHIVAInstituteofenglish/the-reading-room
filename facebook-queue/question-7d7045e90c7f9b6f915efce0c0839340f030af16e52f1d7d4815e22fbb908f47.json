@@ -1,0 +1,17 @@
+{
+  "id": "7d7045e90c7f9b6f915efce0c0839340f030af16e52f1d7d4815e22fbb908f47",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 22,
+  "question": "Which anthology did Daruwalla edit?",
+  "options": [
+    "The Golden Treasury of English Verse",
+    "An Anthology of Modern American Poetry",
+    "The Oxford Book of Victorian Verse",
+    "Two Decades of Indian Poetry: 1960–80"
+  ],
+  "answerIndex": 3,
+  "explanation": "Daruwalla edited Two Decades of Indian Poetry: 1960–80.",
+  "topic": "Editing",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T14:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c1d0b62f77566431e495cd3c66b4a9eace74846e9576bb404a686ab70d567a01",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 14,
+  "question": "Which pair of words is synonymous? Word set: hoodwink, deceive, enlighten, inform.",
+  "options": [
+    "hoodwink — enlighten",
+    "hoodwink — deceive",
+    "deceive — inform",
+    "enlighten — inform"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both mean to trick or mislead.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T17:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "85184700e291014c85c2e5367cd0e8438bf5f8c104cadbc779fe969580f5b527",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 17,
+  "question": "The quotation “He prayeth best, who loveth best” is from which poem?",
+  "options": [
+    "The Rime of the Ancient Mariner",
+    "Christabel",
+    "The Nightingale",
+    "The Eolian Harp"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Mariner’s tale ends with love for all creatures.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T11:28:18.626Z"
+}

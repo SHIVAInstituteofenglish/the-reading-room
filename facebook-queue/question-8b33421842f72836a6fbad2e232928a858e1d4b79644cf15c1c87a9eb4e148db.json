@@ -1,0 +1,17 @@
+{
+  "id": "8b33421842f72836a6fbad2e232928a858e1d4b79644cf15c1c87a9eb4e148db",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 12,
+  "question": "A cracked clock recurs without explanation. Best method:",
+  "options": [
+    "Give it one universal meaning",
+    "Ignore it",
+    "Treat it as a biographical code",
+    "Trace contexts and changing associations"
+  ],
+  "answerIndex": 3,
+  "explanation": "A motif gains meaning through recurrence and variation. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Motif",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T02:28:18.626Z"
+}

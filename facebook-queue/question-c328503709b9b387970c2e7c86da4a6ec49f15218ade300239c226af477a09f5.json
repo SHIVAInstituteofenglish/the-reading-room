@@ -1,0 +1,17 @@
+{
+  "id": "c328503709b9b387970c2e7c86da4a6ec49f15218ade300239c226af477a09f5",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 108,
+  "question": "Which pair consists of voiced dental fricatives and their voiceless counterpart, respectively?",
+  "options": [
+    "/θ/ and /ð/",
+    "/ð/ and /θ/",
+    "/s/ and /z/",
+    "/f/ and /v/"
+  ],
+  "answerIndex": 1,
+  "explanation": "/ð/ is the voiced dental fricative, while /θ/ is its voiceless counterpart.",
+  "topic": "Phonetics",
+  "kind": "question",
+  "scheduledAt": "2026-12-31T22:28:18.626Z"
+}

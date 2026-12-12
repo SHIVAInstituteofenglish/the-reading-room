@@ -1,0 +1,17 @@
+{
+  "id": "23dc81e18af38f199a8131948e092575be4b21ddf27a1e402ab85ab0fbfbe9db",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 42,
+  "question": "The poor and needy are considered through the ethics of:",
+  "options": [
+    "Charity, work and discernment",
+    "Military service",
+    "Courtly love",
+    "Dynastic inheritance"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem asks how charity and genuine need should be understood within a just community.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T06:28:18.626Z"
+}

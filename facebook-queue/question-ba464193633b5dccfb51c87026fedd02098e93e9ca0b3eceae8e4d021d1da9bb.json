@@ -1,0 +1,17 @@
+{
+  "id": "ba464193633b5dccfb51c87026fedd02098e93e9ca0b3eceae8e4d021d1da9bb",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 13,
+  "question": "‘The Collar’ is a poem by:",
+  "options": [
+    "George Herbert",
+    "Richard Crashaw",
+    "John Milton",
+    "Thomas Traherne"
+  ],
+  "answerIndex": 0,
+  "explanation": "George Herbert's ‘The Collar’ dramatises spiritual frustration and submission.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T09:58:18.626Z"
+}

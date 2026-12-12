@@ -1,0 +1,17 @@
+{
+  "id": "666f42d1dc27017a8606955e490048282548662bad91b7aefcb1dc16095a2f2c",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 49,
+  "question": "Donne frequently fuses",
+  "options": [
+    "Physical and spiritual realms",
+    "Medieval and prehistoric only",
+    "Comic and epic only",
+    "Rural and industrial only"
+  ],
+  "answerIndex": 0,
+  "explanation": "His work connects bodily experience, intellect, religion and spiritual aspiration.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T22:58:18.626Z"
+}

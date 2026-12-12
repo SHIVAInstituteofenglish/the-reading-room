@@ -1,0 +1,17 @@
+{
+  "id": "bb4388e6acfff664230089d7a4e8ed1d3014446bb1ef47f0a5a2e69b61da39e5",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 13,
+  "question": "“I wandered lonely as a cloud” is the opening of:",
+  "options": [
+    "Wordsworth’s “I Wandered Lonely as a Cloud”",
+    "Shelley’s “The Cloud”",
+    "Coleridge’s “Dejection: An Ode”",
+    "Blake’s “The Garden of Love”"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth’s lyric transforms a remembered encounter with daffodils into an inward resource of recollection.",
+  "topic": "Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T08:28:18.626Z"
+}

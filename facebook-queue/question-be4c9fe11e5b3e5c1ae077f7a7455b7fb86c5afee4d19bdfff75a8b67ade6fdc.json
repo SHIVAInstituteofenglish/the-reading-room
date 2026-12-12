@@ -1,0 +1,17 @@
+{
+  "id": "be4c9fe11e5b3e5c1ae077f7a7455b7fb86c5afee4d19bdfff75a8b67ade6fdc",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 26,
+  "question": "[No Ledger for the Sea]\nThe sea keeps no ledger\nOf the boats that fail to return;\nThe harbour counts its lights at dusk,\nBut cannot count the names.\n\nWhich statement best identifies the central interpretive claim of this poem?",
+  "options": [
+    "Migration is a complex negotiation between bureaucratic movement and carried memory.",
+    "Public counting and official records cannot fully represent individual human loss.",
+    "Nonhuman life persists and unsettles the city's claim to complete control of space.",
+    "Identity exceeds the social labels through which others attempt to define the self."
+  ],
+  "answerIndex": 1,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: Public counting and official records cannot fully represent individual human loss. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in No Ledger for the Sea. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "No Ledger for the Sea · central meaning",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T04:58:18.626Z"
+}

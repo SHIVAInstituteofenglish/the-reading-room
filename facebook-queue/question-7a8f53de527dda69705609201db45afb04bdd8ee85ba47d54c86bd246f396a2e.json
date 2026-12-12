@@ -1,0 +1,17 @@
+{
+  "id": "7a8f53de527dda69705609201db45afb04bdd8ee85ba47d54c86bd246f396a2e",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 29,
+  "question": "Pope's An Essay on Man was published principally in:",
+  "options": [
+    "1711–1714",
+    "1728–1729",
+    "1733–1734",
+    "1740–1744"
+  ],
+  "answerIndex": 2,
+  "explanation": "An Essay on Man appeared in four epistles between 1733 and 1734 and addresses humanity's place in the universe and moral order.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T22:28:18.626Z"
+}

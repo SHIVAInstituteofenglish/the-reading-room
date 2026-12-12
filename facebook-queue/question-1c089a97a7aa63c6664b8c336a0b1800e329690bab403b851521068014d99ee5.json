@@ -1,0 +1,17 @@
+{
+  "id": "1c089a97a7aa63c6664b8c336a0b1800e329690bab403b851521068014d99ee5",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 17,
+  "question": "The Spenserian stanza consists of:",
+  "options": [
+    "eight pentameter lines and a final alexandrine",
+    "seven lines in iambic tetrameter",
+    "fourteen lines in two quatrains and two tercets",
+    "six lines of alternating trimeter and pentameter"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Spenserian stanza has nine lines: eight iambic pentameters followed by an alexandrine, rhyming ababbcbcc.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T03:58:18.626Z"
+}

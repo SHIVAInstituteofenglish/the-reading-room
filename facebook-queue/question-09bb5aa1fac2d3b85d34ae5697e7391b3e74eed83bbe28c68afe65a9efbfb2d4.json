@@ -1,0 +1,17 @@
+{
+  "id": "09bb5aa1fac2d3b85d34ae5697e7391b3e74eed83bbe28c68afe65a9efbfb2d4",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 28,
+  "question": "Damon the Mower is notable for combining pastoral convention with",
+  "options": [
+    "a mower's unrequited love and emotional disturbance",
+    "a royal coronation",
+    "a voyage to the New World",
+    "a debate on grammar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Damon's mowing and emotional distress intertwine, unsettling the idealised conventions of pastoral poetry.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T23:58:18.626Z"
+}

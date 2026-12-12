@@ -1,0 +1,17 @@
+{
+  "id": "734065825cf0be614e3bac6af203c2bf521d69ea5642f63a4756ab7cc64c18da",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 35,
+  "question": "Sidney's contrast between poet and historian privileges the poet's capacity for what?",
+  "options": [
+    "Imaginative and moral shaping",
+    "Exact documentation",
+    "Neutral transcription",
+    "Statistical verification"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poet can fashion exemplary possibilities, whereas the historian is tied to particular events.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T20:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a52e6fe42f66939f892ae8b31d13780b3f479280d1cbc097ab82c7b4fff881c7",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 23,
+  "question": "The final stanza reverses a key word in the title. Best strategy?",
+  "options": [
+    "Ignore the title.",
+    "Assume an editorial error.",
+    "Read the ending retrospectively against the title.",
+    "Interpret only biographically."
+  ],
+  "answerIndex": 2,
+  "explanation": "The ending can revise the title's apparent meaning and reframe the poem as a whole.",
+  "topic": "Title",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4d87f060d8e2a6aca0ef1a31b98c5d23a54ab61601cd6bc9d6aa0f62b7ec0262",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 3,
+  "question": "Who defines tragedy through the representation of a serious, complete action arousing pity and fear?",
+  "options": [
+    "Plato",
+    "Sidney",
+    "Aristotle",
+    "Longinus"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hamartia is commonly understood as an error or frailty rather than an inherited moral defect; it helps generate tragic reversal.",
+  "topic": "Aristotle",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T03:28:18.626Z"
+}

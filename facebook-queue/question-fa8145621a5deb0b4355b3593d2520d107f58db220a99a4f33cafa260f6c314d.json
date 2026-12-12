@@ -1,0 +1,17 @@
+{
+  "id": "fa8145621a5deb0b4355b3593d2520d107f58db220a99a4f33cafa260f6c314d",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 41,
+  "question": "Scansion is",
+  "options": [
+    "marking and analysing the metrical pattern of a verse line",
+    "classifying a poem only by subject",
+    "counting stanzas without rhythm analysis",
+    "identifying an author from handwriting"
+  ],
+  "answerIndex": 0,
+  "explanation": "Scansion analyses metrical organisation by marking stresses, feet and variations.",
+  "topic": "S",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T02:28:18.626Z"
+}

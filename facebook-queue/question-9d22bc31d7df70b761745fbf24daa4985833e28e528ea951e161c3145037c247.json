@@ -1,0 +1,17 @@
+{
+  "id": "9d22bc31d7df70b761745fbf24daa4985833e28e528ea951e161c3145037c247",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 42,
+  "question": "THEORY PASSAGE 9: The Borrowed Voice\nI speak the words my teacher gave,\nbut change the stress upon the name.\nThe sentence travels through my mouth\nand leaves the classroom not the same.\n\nThe sentence leaving the classroom 'not the same' suggests that language:",
+  "options": [
+    "Can be transformed through situated use",
+    "Remains unchanged in every context",
+    "Has no relation to power",
+    "Is only a written system"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sentence travels through a different voice and emphasis. Its meaning is reshaped by context and speaker, demonstrating that language is not merely copied unchanged. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Borrowed Voice · Bakhtinian reading",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T23:28:18.626Z"
+}

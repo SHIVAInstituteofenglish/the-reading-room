@@ -1,0 +1,17 @@
+{
+  "id": "b73274423542fe9304ce1afb2e160aec162b39e5ae2b4f2be6ae4be7394a9fbd",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 7,
+  "question": "Which writer was a frequent collaborator with Auden in plays?",
+  "options": [
+    "T. S. Eliot",
+    "Louis MacNeice",
+    "Christopher Isherwood",
+    "Stephen Spender"
+  ],
+  "answerIndex": 2,
+  "explanation": "Christopher Isherwood collaborated with Auden on several plays during the 1930s.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T10:58:18.626Z"
+}

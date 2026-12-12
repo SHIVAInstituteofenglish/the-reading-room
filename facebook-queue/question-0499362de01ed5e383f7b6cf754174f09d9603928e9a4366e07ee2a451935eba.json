@@ -1,0 +1,17 @@
+{
+  "id": "0499362de01ed5e383f7b6cf754174f09d9603928e9a4366e07ee2a451935eba",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 34,
+  "question": "How does Sidney answer the charge that poets are liars?",
+  "options": [
+    "Poets do not assert factual truth as historians do",
+    "Every poetic statement is literal fact",
+    "Poets are exempt from ethics",
+    "Poetry contains no representation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney argues that poets do not affirm invented narratives as literal historical truth.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T19:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4f34a465944f5441e1f888619daa92b917b21a436a6658ae9737f82797932d03",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 16,
+  "question": "An epigram is",
+  "options": [
+    "a long blank-verse narrative",
+    "a dawn song",
+    "an ottava rima stanza",
+    "a short, pointed and often witty statement or poem"
+  ],
+  "answerIndex": 3,
+  "explanation": "An epigram is concise and pointed, often ending in a witty or satirical turn.",
+  "topic": "E",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T13:58:18.626Z"
+}

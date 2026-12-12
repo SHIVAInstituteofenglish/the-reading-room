@@ -1,0 +1,17 @@
+{
+  "id": "b52f40b04b819840c40fb1b03e101de7f12218ecc268274f524df11c85fc35cf",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 4,
+  "question": "Year Chaucer was captured in France?",
+  "options": [
+    "1359",
+    "1381",
+    "1399",
+    "1415"
+  ],
+  "answerIndex": 0,
+  "explanation": "He was captured in France in 1359 and later ransomed.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T17:28:18.626Z"
+}

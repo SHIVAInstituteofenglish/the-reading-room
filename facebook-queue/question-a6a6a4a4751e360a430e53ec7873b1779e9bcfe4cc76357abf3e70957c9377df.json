@@ -1,0 +1,17 @@
+{
+  "id": "a6a6a4a4751e360a430e53ec7873b1779e9bcfe4cc76357abf3e70957c9377df",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 24,
+  "question": "Which literary tradition or movement is most closely associated with Claude McKay in this context?",
+  "options": [
+    "Urdu and Persian ghazal",
+    "Harlem Renaissance",
+    "Progressive Urdu poetry",
+    "Generation of 1927"
+  ],
+  "answerIndex": 1,
+  "explanation": "McKay’s Harlem Shadows (1922) helped establish his reputation and includes poems shaped by racial injustice and urban life.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T04:28:18.626Z"
+}

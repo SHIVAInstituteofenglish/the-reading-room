@@ -1,0 +1,17 @@
+{
+  "id": "cb64cc2e1bda120e2e5e97b9aa11b2d6fdab1296866d70d52ab35df4033c2f1d",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 21,
+  "question": "Who wrote the introductory memoir to Ancient Ballads?",
+  "options": [
+    "Edmund Gosse",
+    "Matthew Arnold",
+    "Swinburne",
+    "John Ruskin"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 1882 volume included an introductory memoir by Edmund Gosse.",
+  "topic": "Reception",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T15:28:18.626Z"
+}

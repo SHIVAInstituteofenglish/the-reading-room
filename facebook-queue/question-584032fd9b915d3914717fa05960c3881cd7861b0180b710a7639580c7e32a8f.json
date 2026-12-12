@@ -1,0 +1,17 @@
+{
+  "id": "584032fd9b915d3914717fa05960c3881cd7861b0180b710a7639580c7e32a8f",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 46,
+  "question": "Which feature of Derozio’s writing is particularly important in the context of early Indian English literature?",
+  "options": [
+    "The invention of free verse",
+    "The blending of English Romantic forms with Indian themes and historical consciousness",
+    "The rejection of lyric poetry",
+    "The use of stream of consciousness"
+  ],
+  "answerIndex": 1,
+  "explanation": "Derozio adapts Romantic-era English poetic modes to Indian subjects, national memory and contemporary social concerns.",
+  "topic": "Literary significance",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T17:28:18.626Z"
+}

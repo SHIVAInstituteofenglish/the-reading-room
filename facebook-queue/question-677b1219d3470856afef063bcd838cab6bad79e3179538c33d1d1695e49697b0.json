@@ -1,0 +1,17 @@
+{
+  "id": "677b1219d3470856afef063bcd838cab6bad79e3179538c33d1d1695e49697b0",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 49,
+  "question": "A critic claims that a poem’s speaker, imagery and stanza pattern jointly create its meaning. This is closest to:",
+  "options": [
+    "Purely biographical criticism",
+    "Source hunting alone",
+    "Mechanical historical dating",
+    "Organic or formalist reading"
+  ],
+  "answerIndex": 3,
+  "explanation": "An organic or formalist approach examines how parts interact to produce the whole rather than treating form as detachable ornament.",
+  "topic": "Interpretive method",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T02:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a45a14de869eb7666ca4ebc30a934440d69bc7f953cc6009c78de9ee70278c70",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 49,
+  "question": "Tennyson’s relation to evolution and progress is best described as:",
+  "options": [
+    "Simple rejection of science",
+    "A complex negotiation between scientific evidence, faith, doubt and hope",
+    "Indifference to scientific debate",
+    "Endorsement of social Darwinism"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tennyson’s poetry registers anxiety about nature and change while searching for spiritual hope and moral progress.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T09:28:18.626Z"
+}

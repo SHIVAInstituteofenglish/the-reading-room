@@ -1,0 +1,17 @@
+{
+  "id": "0f1fb6a478d690204a9796774350fed2c5b1a64bb5e632a0c45a684fb11caecd",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 5,
+  "question": "The Shepheardes Calender is organised as:",
+  "options": [
+    "Twelve eclogues associated with the months",
+    "Four books of heroic couplets",
+    "A sequence of 89 sonnets",
+    "Nine cantos"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem comprises twelve eclogues, each associated with a month and a pastoral mode or argument.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T15:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ab2a9d336e15296d7dac7a8fea082615d37f0f031760407f37c5e6945362b0e8",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 38,
+  "question": "Which poem is a notable autobiographical address to Moraes's mother?",
+  "options": [
+    "A Letter",
+    "Sinbad",
+    "Tribals",
+    "Letter to My Mother"
+  ],
+  "answerIndex": 3,
+  "explanation": "Letter to My Mother is a direct, emotionally intense poem associated with his difficult childhood and his mother's illness.",
+  "topic": "Poem study",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T08:28:18.626Z"
+}

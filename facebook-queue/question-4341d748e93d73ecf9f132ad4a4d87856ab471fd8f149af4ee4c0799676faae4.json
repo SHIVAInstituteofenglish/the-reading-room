@@ -1,0 +1,17 @@
+{
+  "id": "4341d748e93d73ecf9f132ad4a4d87856ab471fd8f149af4ee4c0799676faae4",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 24,
+  "question": "Which poem begins with the speaker reflecting on the sound of an owl and the quiet of a winter night?",
+  "options": [
+    "Frost at Midnight",
+    "The Eolian Harp",
+    "Dejection: An Ode",
+    "The Nightingale"
+  ],
+  "answerIndex": 0,
+  "explanation": "Frost at Midnight opens with the frost performing its secret ministry while the household is still, and an owl's cry breaks the silence.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T11:58:18.626Z"
+}

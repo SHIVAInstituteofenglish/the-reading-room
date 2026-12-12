@@ -1,0 +1,17 @@
+{
+  "id": "87ea077676773656dd3d13cf438f0ec643618f8da4427bd9db7f7806f4d49f10",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 23,
+  "question": "Horace’s Ars Poetica advises poets to seek",
+  "options": [
+    "Abolition of compositional rules",
+    "Obscurity over clarity",
+    "Unity and decorum",
+    "Avoidance of revision"
+  ],
+  "answerIndex": 2,
+  "explanation": "Horace emphasises unity, decorum, craft, audience response and instruction with delight.",
+  "topic": "Horace",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T05:58:18.626Z"
+}

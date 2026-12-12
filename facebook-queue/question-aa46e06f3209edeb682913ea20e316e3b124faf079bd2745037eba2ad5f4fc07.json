@@ -1,0 +1,17 @@
+{
+  "id": "aa46e06f3209edeb682913ea20e316e3b124faf079bd2745037eba2ad5f4fc07",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 8,
+  "question": "Which pair of words is synonymous? Word set: hedge, prevaricate, clarify, recant.",
+  "options": [
+    "clarify — recant",
+    "hedge — clarify",
+    "prevaricate — recant",
+    "hedge — prevaricate"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both involve evasion or avoiding a direct commitment.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T14:28:18.626Z"
+}

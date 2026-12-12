@@ -1,0 +1,17 @@
+{
+  "id": "f87f61ab381152770b0dd2faca1c15090ebe04030536fcd19f51217dda89e108",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 10,
+  "question": "A nursery rhyme appears beside urban poverty. It may:",
+  "options": [
+    "Make the poem children’s literature",
+    "Contrast remembered innocence with deprivation",
+    "Cancel the setting",
+    "Create pastoral idyll"
+  ],
+  "answerIndex": 1,
+  "explanation": "A familiar cultural fragment produces irony beside material hardship.",
+  "topic": "Allusion",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T01:28:18.626Z"
+}

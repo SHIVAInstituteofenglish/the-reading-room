@@ -1,0 +1,17 @@
+{
+  "id": "d89d968c06df7600ae96bd35d27a98e5e7b2b7f5bf6a1d30052cce4190eaf3be",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 30,
+  "question": "Which critic’s “objective correlative” concerns a set of objects, situation or events that evokes an emotion?",
+  "options": [
+    "I. A. Richards",
+    "John Crowe Ransom",
+    "T. S. Eliot",
+    "Northrop Frye"
+  ],
+  "answerIndex": 2,
+  "explanation": "Eliot uses the term in “Hamlet and His Problems” for an external equivalent capable of expressing emotion artistically.",
+  "topic": "Critical statements",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T16:58:18.626Z"
+}

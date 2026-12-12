@@ -1,0 +1,17 @@
+{
+  "id": "71781e813608b9ca0898ac8d889b1525e23413d31f1a6fa2533a6a8dab5ecaec",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 46,
+  "question": "Which poet is most closely associated with Hopkins’s posthumous literary reputation?",
+  "options": [
+    "Robert Bridges",
+    "Matthew Arnold",
+    "John Dryden",
+    "William Morris"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bridges preserved Hopkins’s manuscripts and helped bring his poetry to readers after his death.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T16:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a7c6284dd83ef9318afe9e8429471a3b37a69bde89d519f938a7f0f7af649148",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 37,
+  "question": "His poetic treatment of Odisha often includes:",
+  "options": [
+    "Local geography, rituals, myths and historical memory",
+    "Only abstract European landscapes",
+    "Rejection of regional identity",
+    "Urban technology alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "Places such as Cuttack, Puri and Konark provide cultural and historical coordinates for his imagination.",
+  "topic": "Themes",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T15:58:18.626Z"
+}

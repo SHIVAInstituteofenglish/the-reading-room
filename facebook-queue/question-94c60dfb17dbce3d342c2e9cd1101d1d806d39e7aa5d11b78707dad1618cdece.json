@@ -1,0 +1,17 @@
+{
+  "id": "94c60dfb17dbce3d342c2e9cd1101d1d806d39e7aa5d11b78707dad1618cdece",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 4,
+  "question": "Which narrative poem was Shakespeare's first published work?",
+  "options": [
+    "Venus and Adonis",
+    "The Rape of Lucrece",
+    "The Phoenix and the Turtle",
+    "A Lover's Complaint"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus and Adonis appeared in 1593 and is generally regarded as Shakespeare's first published work.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T12:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f8f04244367de6419b161f42bb7b7c1f292388d953161c28e2b2dca98e96aa64",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 43,
+  "question": "Allegory differs from symbol in that allegory typically",
+  "options": [
+    "Uses only one isolated sensory impression",
+    "Cannot contain symbols",
+    "Develops a sustained parallel between a narrative or image-system and another level of meaning",
+    "Is always expressed in a single metaphor"
+  ],
+  "answerIndex": 2,
+  "explanation": "Allegory sustains correspondences across a narrative or structure, whereas a symbol may be a concentrated element with layered meanings.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T10:58:18.626Z"
+}

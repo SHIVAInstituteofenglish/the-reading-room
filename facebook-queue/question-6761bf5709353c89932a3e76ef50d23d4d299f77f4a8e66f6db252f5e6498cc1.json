@@ -1,0 +1,17 @@
+{
+  "id": "6761bf5709353c89932a3e76ef50d23d4d299f77f4a8e66f6db252f5e6498cc1",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 41,
+  "question": "‘Goodbye Party for Miss Pushpa T.S.’ satirises:",
+  "options": [
+    "Indian English public speech conventions",
+    "Medieval romance",
+    "Scientific language",
+    "Greek metre"
+  ],
+  "answerIndex": 0,
+  "explanation": "It playfully exposes formulaic expressions and ceremonial rhetoric in Indian English speech.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T03:58:18.626Z"
+}

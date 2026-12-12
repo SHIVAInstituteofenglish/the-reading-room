@@ -1,0 +1,17 @@
+{
+  "id": "d39aa9ceea4040c7cdb9ca30de3c724148a9fcc5ae4745ded845a4eef95dc3b4",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 16,
+  "question": "Who wrote A Valediction: Forbidding Mourning?",
+  "options": [
+    "George Herbert",
+    "John Donne",
+    "Andrew Marvell",
+    "Richard Crashaw"
+  ],
+  "answerIndex": 1,
+  "explanation": "Donne compares separated lovers to the two legs of a geometrical compass, an exemplary metaphysical conceit.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0e30ff80468428ca15a3f2166a4f348b5160a6a7c766c4f423a90514d410ecfc",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 46,
+  "question": "‘Meeting at Night’ and ‘Parting at Morning’ form:",
+  "options": [
+    "A paired sequence depicting a clandestine meeting and its aftermath",
+    "Two unrelated political satires",
+    "A pair of sonnets on old age",
+    "A narrative about the Pied Piper"
+  ],
+  "answerIndex": 0,
+  "explanation": "The companion lyrics move from nocturnal anticipation and reunion to the morning’s separation and practical world.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T21:58:18.626Z"
+}

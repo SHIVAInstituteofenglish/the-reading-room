@@ -1,0 +1,17 @@
+{
+  "id": "df80cab484999ea03b0492b2fec5a3e85cd566e3d71e4bb2fdaccea0c39c1e76",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 12,
+  "question": "In which year was Hamlet first published (or conventionally dated)?",
+  "options": [
+    "1603",
+    "1613",
+    "1593",
+    "1628"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hamlet is conventionally dated to 1603. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T05:58:18.626Z"
+}

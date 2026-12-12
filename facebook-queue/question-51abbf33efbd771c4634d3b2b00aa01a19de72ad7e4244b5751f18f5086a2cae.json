@@ -1,0 +1,17 @@
+{
+  "id": "51abbf33efbd771c4634d3b2b00aa01a19de72ad7e4244b5751f18f5086a2cae",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 47,
+  "question": "Larkin’s mature style is often described as?",
+  "options": [
+    "Mystical and visionary",
+    "Militant and propagandistic",
+    "Austere, ironic and attentive to ordinary experience",
+    "Ornate and allegorical"
+  ],
+  "answerIndex": 2,
+  "explanation": "His mature style is marked by precise observation, irony and scepticism toward easy consolations.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T08:58:18.626Z"
+}

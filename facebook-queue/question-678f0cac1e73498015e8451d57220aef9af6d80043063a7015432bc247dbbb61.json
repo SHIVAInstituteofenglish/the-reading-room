@@ -1,0 +1,17 @@
+{
+  "id": "678f0cac1e73498015e8451d57220aef9af6d80043063a7015432bc247dbbb61",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 38,
+  "question": "The Songs of Innocence and of Experience are best approached as:",
+  "options": [
+    "A dialectical exploration of contrasting states, not a simple moral split",
+    "A chronological biography of Blake",
+    "A sequence of political speeches only",
+    "A translation of biblical psalms"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake's paired states interact and complicate one another; innocence and experience are interpretive perspectives, not merely good and evil labels.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T03:28:18.626Z"
+}

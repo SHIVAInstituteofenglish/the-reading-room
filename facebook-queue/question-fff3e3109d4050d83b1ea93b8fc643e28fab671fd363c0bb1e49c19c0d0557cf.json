@@ -1,0 +1,17 @@
+{
+  "id": "fff3e3109d4050d83b1ea93b8fc643e28fab671fd363c0bb1e49c19c0d0557cf",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 13,
+  "question": "Invoking Icarus to suggest ambition and disastrous overreaching uses",
+  "options": [
+    "A classical mythological allusion",
+    "A metrical inversion",
+    "An elegiac refrain",
+    "A transferred epithet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Icarus is a mythological figure whose flight and fall conventionally evoke ambition, hubris and risk.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T19:58:18.626Z"
+}

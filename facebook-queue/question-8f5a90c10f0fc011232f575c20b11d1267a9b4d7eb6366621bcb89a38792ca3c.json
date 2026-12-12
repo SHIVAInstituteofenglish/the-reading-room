@@ -1,0 +1,17 @@
+{
+  "id": "8f5a90c10f0fc011232f575c20b11d1267a9b4d7eb6366621bcb89a38792ca3c",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 46,
+  "question": "Which work did Moraes co-author with Sarayu Srivatsa about travel in India?",
+  "options": [
+    "The Tempest Within",
+    "Gone Away",
+    "The Open Eyes",
+    "Out of God's Oven: Travels in a Fractured Land"
+  ],
+  "answerIndex": 3,
+  "explanation": "Out of God's Oven, published in 2002, was co-authored with Sarayu Srivatsa.",
+  "topic": "Prose",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T11:58:18.626Z"
+}

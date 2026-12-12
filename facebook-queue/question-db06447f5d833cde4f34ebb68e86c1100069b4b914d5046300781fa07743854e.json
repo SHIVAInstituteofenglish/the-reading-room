@@ -1,0 +1,17 @@
+{
+  "id": "db06447f5d833cde4f34ebb68e86c1100069b4b914d5046300781fa07743854e",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 40,
+  "question": "What is pastoral poetry primarily concerned with?",
+  "options": [
+    "Urban bureaucracy alone",
+    "Epic warfare",
+    "Sonnet rhyme rules",
+    "Rural life, idealised or critically examined"
+  ],
+  "answerIndex": 3,
+  "explanation": "Pastoral represents rural life and may idealise it or critique urban and courtly society.",
+  "topic": "Pastoral",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T07:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4e15f56c1222026aaac57aff012b5fe35eef5277effe11043b735e7e200f81df",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 6,
+  "question": "Which poet’s influence is evident in The North Ship?",
+  "options": [
+    "John Donne",
+    "W. B. Yeats",
+    "John Clare",
+    "Gerard Manley Hopkins"
+  ],
+  "answerIndex": 1,
+  "explanation": "The North Ship shows Yeats’s influence before Larkin developed his mature style.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T12:28:18.626Z"
+}

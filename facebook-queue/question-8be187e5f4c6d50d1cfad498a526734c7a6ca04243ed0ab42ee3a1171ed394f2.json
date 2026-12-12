@@ -1,0 +1,17 @@
+{
+  "id": "8be187e5f4c6d50d1cfad498a526734c7a6ca04243ed0ab42ee3a1171ed394f2",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 33,
+  "question": "The Holy Sonnets' ordering",
+  "options": [
+    "Is authorially fixed in one surviving edition",
+    "Varies across manuscript witnesses and editions",
+    "Was published by Donne in 1609",
+    "Appears in The Faerie Queene"
+  ],
+  "answerIndex": 1,
+  "explanation": "Manuscript variants produce differing editorial orders and numbering.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T14:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0171061ac972d9652265e47881668ffc494568ff263e21b11cd4c33f35a4e0db",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 30,
+  "question": "The clock’s voice in As I Walked Out One Evening chiefly challenges",
+  "options": [
+    "The power of romantic love",
+    "The authority of the church",
+    "The transience of human love and life",
+    "The reliability of historical records"
+  ],
+  "answerIndex": 2,
+  "explanation": "The clock counters the lovers’ promises with the relentless passage of time.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T22:28:18.626Z"
+}

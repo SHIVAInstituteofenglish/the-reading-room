@@ -1,0 +1,17 @@
+{
+  "id": "a3ae8d9ee71cbd5adb3bd490ac95b34b3f05e74de381a1fbbcc495227f140d16",
+  "file": "chronology-400-british-literature.html",
+  "number": 9,
+  "question": "Match each author with the correct work: A. Thomas More; B. Edmund Spenser; C. William Shakespeare; D. John Milton",
+  "options": [
+    "Thomas More — Utopia; Edmund Spenser — The Faerie Queene; William Shakespeare — Hamlet; John Milton — Paradise Lost",
+    "Edmund Spenser — Utopia; Thomas More — The Faerie Queene; William Shakespeare — Hamlet; John Milton — Paradise Lost",
+    "Thomas More — Hamlet; Edmund Spenser — Utopia; William Shakespeare — The Faerie Queene; John Milton — Paradise Lost",
+    "John Milton — Paradise Lost; William Shakespeare — Hamlet; Edmund Spenser — The Faerie Queene; Thomas More — Utopia"
+  ],
+  "answerIndex": 0,
+  "explanation": "Correct matches: Thomas More — Utopia; Edmund Spenser — The Faerie Queene; William Shakespeare — Hamlet; John Milton — Paradise Lost.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T01:58:18.626Z"
+}

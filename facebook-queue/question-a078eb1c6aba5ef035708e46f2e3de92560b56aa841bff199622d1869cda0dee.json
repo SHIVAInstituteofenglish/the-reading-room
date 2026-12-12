@@ -1,0 +1,17 @@
+{
+  "id": "a078eb1c6aba5ef035708e46f2e3de92560b56aa841bff199622d1869cda0dee",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 34,
+  "question": "Arnold’s Essays in Criticism first appeared in:",
+  "options": [
+    "1865",
+    "1857",
+    "1869",
+    "1888"
+  ],
+  "answerIndex": 0,
+  "explanation": "Essays in Criticism (1865) collects influential essays, including ‘The Function of Criticism at the Present Time’.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T23:28:18.626Z"
+}

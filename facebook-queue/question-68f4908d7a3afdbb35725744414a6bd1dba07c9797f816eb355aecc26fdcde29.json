@@ -1,0 +1,17 @@
+{
+  "id": "68f4908d7a3afdbb35725744414a6bd1dba07c9797f816eb355aecc26fdcde29",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 16,
+  "question": "In Ezekiel's 'Enterprise', the journey becomes an allegory of what?",
+  "options": [
+    "Imperial conquest",
+    "The complications of a collective quest",
+    "A pilgrimage ending in certainty",
+    "The rejection of community"
+  ],
+  "answerIndex": 1,
+  "explanation": "The complications of a collective quest is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T11:58:18.626Z"
+}

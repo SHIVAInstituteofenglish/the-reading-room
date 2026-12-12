@@ -1,0 +1,17 @@
+{
+  "id": "0f4d8d028fdc5e1d41dd5860c7135a9056a5d4c040a9f807c10b4938f8d8cadf",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 22,
+  "question": "The Hesperides (1648) is a major collection by:",
+  "options": [
+    "Robert Herrick",
+    "Andrew Marvell",
+    "John Milton",
+    "Edmund Waller"
+  ],
+  "answerIndex": 0,
+  "explanation": "Herrick’s Hesperides gathers secular and occasional lyrics, including To the Virgins, to Make Much of Time.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T16:28:18.626Z"
+}

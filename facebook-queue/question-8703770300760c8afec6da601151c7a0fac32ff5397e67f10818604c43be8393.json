@@ -1,0 +1,17 @@
+{
+  "id": "8703770300760c8afec6da601151c7a0fac32ff5397e67f10818604c43be8393",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 5,
+  "question": "Who wrote Confessio Amantis?",
+  "options": [
+    "John Lydgate",
+    "John Gower",
+    "Thomas Hoccleve",
+    "William Langland"
+  ],
+  "answerIndex": 1,
+  "explanation": "John Gower’s Confessio Amantis is a major Middle English poem framed as a confession to Genius.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T07:58:18.626Z"
+}

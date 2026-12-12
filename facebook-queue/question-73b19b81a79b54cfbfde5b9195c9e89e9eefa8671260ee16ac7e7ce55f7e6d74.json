@@ -1,0 +1,17 @@
+{
+  "id": "73b19b81a79b54cfbfde5b9195c9e89e9eefa8671260ee16ac7e7ce55f7e6d74",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 27,
+  "question": "Hafez is most closely associated with the Persian",
+  "options": [
+    "Epic romance in ottava rima",
+    "Japanese tanka",
+    "Ghazal",
+    "Old English elegy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hafez is celebrated for Persian ghazals whose imagery of wine, beloved, tavern and garden supports mystical, lyrical and political readings.",
+  "topic": "Sufi poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T09:58:18.626Z"
+}

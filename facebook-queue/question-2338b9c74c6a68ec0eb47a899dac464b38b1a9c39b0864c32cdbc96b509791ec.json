@@ -1,0 +1,17 @@
+{
+  "id": "2338b9c74c6a68ec0eb47a899dac464b38b1a9c39b0864c32cdbc96b509791ec",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 6,
+  "question": "Coleridge: I. Primary imagination is the living power of perception. II. Secondary imagination is an echo of the primary. III. Fancy is identical with secondary imagination.",
+  "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "I and II are correct. Coleridge distinguishes fancy from imagination.",
+  "topic": "Multiple statements",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e8fb170cf0ba93e6217bb04fae5f832b83a9ecd0d191486b9d4612648b1fbe77",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 27,
+  "question": "Both poems use “we,” but one includes and one excludes. This concerns:",
+  "options": [
+    "Grammar only",
+    "Nationality",
+    "Collective identity and authority",
+    "Rhyme and metre"
+  ],
+  "answerIndex": 2,
+  "explanation": "Pronouns can construct inclusion, exclusion and political authority.",
+  "topic": "Pronouns",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T09:58:18.626Z"
+}

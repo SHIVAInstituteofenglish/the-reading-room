@@ -1,0 +1,17 @@
+{
+  "id": "7b1906316ccea96fcea842e34a42c0ff38152b2f7bf58c88065e3335582e5d1c",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 44,
+  "question": "Begum Akhtar's presence in Ali's work signals engagement with which tradition?",
+  "options": [
+    "Classical Greek tragedy",
+    "Ghazal and North Indian musical traditions such as thumri",
+    "Japanese Noh theatre",
+    "European opera alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Begum Akhtar's singing and the ghazal tradition are important cultural and aesthetic presences in Ali's work.",
+  "topic": "Influences",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T04:58:18.626Z"
+}

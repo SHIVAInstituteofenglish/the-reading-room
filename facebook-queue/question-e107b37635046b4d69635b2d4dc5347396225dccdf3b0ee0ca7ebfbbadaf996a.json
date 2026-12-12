@@ -1,0 +1,17 @@
+{
+  "id": "e107b37635046b4d69635b2d4dc5347396225dccdf3b0ee0ca7ebfbbadaf996a",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 38,
+  "question": "The traditional tanka pattern is",
+  "options": [
+    "5–7–5 only",
+    "5–7–5–7–7",
+    "Four rhyming couplets",
+    "A fourteen-line sonnet"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tanka traditionally follows a 5–7–5–7–7 mora pattern.",
+  "topic": "Japanese poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "307db8d1bc189ac4982d40df739b7bf4b854c9f9063f62cb1a1c71093d6b1e47",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 48,
+  "question": "Browning’s poem ‘A Toccata of Galuppi’s’ uses music to prompt reflection on:",
+  "options": [
+    "Venetian pleasure, mortality and the vanished world of the past",
+    "The triumph of English nationalism",
+    "The origins of Greek tragedy",
+    "The life of a medieval monk"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker hears the music of Baldassare Galuppi and imagines the vanished society of eighteenth-century Venice.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T22:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c8f312188280d3b642a60273b7d49af6e1bbaa2da8130d2439ae80bd576dfcc5",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 2,
+  "question": "“Unheard melodies are sweeter” privileges",
+  "options": [
+    "public performance",
+    "music imagined by the mind",
+    "historical sound records",
+    "sensory certainty"
+  ],
+  "answerIndex": 1,
+  "explanation": "Keats contrasts sensory experience with ideal music conceived by imagination.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T11:28:18.626Z"
+}

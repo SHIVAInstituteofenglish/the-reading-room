@@ -1,0 +1,17 @@
+{
+  "id": "ded1385b0153135d1f1cf6c30de269de83e6966309f9706c92d8481035974c62",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 24,
+  "question": "Victorian dramatic monologue",
+  "options": [
+    "William Blake",
+    "John Clare",
+    "John Dryden",
+    "Robert Browning"
+  ],
+  "answerIndex": 3,
+  "explanation": "Browning developed the dramatic monologue in which a speaker reveals character, often unintentionally.",
+  "topic": "Victorian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T00:28:18.626Z"
+}

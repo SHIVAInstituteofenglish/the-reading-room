@@ -1,0 +1,17 @@
+{
+  "id": "7cb45c93d865f94407eb46a944b0007aa8014317619289f52ae8e7fb55cfc95f",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 19,
+  "question": "The name Astrophil is commonly interpreted as what?",
+  "options": [
+    "Lover of the stars",
+    "Friend of wisdom",
+    "Servant of the king",
+    "Enemy of fortune"
+  ],
+  "answerIndex": 0,
+  "explanation": "Astrophil combines Greek elements commonly glossed as star-lover; Stella means star.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T12:28:18.626Z"
+}

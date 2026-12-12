@@ -1,0 +1,17 @@
+{
+  "id": "6233a6c6781c4b5c55565ee2856393613102f9c327cdbec83a0c3f20f7988776",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 13,
+  "question": "Who argues in Republic that poetry’s imitative nature may distance audiences from truth?",
+  "options": [
+    "Plato",
+    "Aristotle",
+    "Longinus",
+    "Horace"
+  ],
+  "answerIndex": 0,
+  "explanation": "Plato questions poetry’s moral influence and its distance from truth because imitation represents appearances rather than knowledge.",
+  "topic": "Classical criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T22:58:18.626Z"
+}

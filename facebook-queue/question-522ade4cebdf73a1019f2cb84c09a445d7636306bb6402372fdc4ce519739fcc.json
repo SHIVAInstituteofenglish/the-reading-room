@@ -1,0 +1,17 @@
+{
+  "id": "522ade4cebdf73a1019f2cb84c09a445d7636306bb6402372fdc4ce519739fcc",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 49,
+  "question": "Another Harmony: New Essays on the Folklore of India was:",
+  "options": [
+    "Co-edited by Ramanujan",
+    "His first English poetry collection",
+    "A Kannada novel he translated",
+    "A play"
+  ],
+  "answerIndex": 0,
+  "explanation": "The MacArthur Foundation lists Another Harmony (1986) as a volume he co-edited.",
+  "topic": "Editing",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T05:28:18.626Z"
+}

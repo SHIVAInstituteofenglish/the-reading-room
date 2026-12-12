@@ -1,0 +1,17 @@
+{
+  "id": "fea53e8a173c86161f3b0705fcd747abf4f167b1e10ce2f0e5a4ad564ac0bc46",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 32,
+  "question": "Which poem is addressed to the murdered relative Colum McCartney?",
+  "options": [
+    "Casualty",
+    "The Skunk",
+    "Clearances",
+    "The Strand at Lough Beg"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Strand at Lough Beg is an elegy for Heaney’s cousin Colum McCartney, killed during the Troubles.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T17:58:18.626Z"
+}

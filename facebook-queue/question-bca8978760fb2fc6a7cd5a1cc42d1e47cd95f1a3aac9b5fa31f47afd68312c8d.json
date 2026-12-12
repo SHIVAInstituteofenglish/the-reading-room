@@ -1,0 +1,17 @@
+{
+  "id": "bca8978760fb2fc6a7cd5a1cc42d1e47cd95f1a3aac9b5fa31f47afd68312c8d",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 45,
+  "question": "The Charge of the Light Brigade commemorates:",
+  "options": [
+    "The Battle of Waterloo",
+    "The cavalry charge at Balaclava during the Crimean War",
+    "The Battle of Hastings",
+    "The Indian Rebellion of 1857"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tennyson’s 1854 poem responds to the disastrous cavalry charge at Balaclava during the Crimean War.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T07:28:18.626Z"
+}

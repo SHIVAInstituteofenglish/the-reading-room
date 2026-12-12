@@ -1,0 +1,17 @@
+{
+  "id": "db89cf239e1002d9856da74b173b97d73a45ab89ae408c6f16496287e8479002",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 6,
+  "question": "Which poet wrote ‘An Introduction’, asserting a woman’s speaking self and challenging linguistic prescription?",
+  "options": [
+    "Toru Dutt",
+    "Kamala Das",
+    "Sarojini Naidu",
+    "Eunice de Souza"
+  ],
+  "answerIndex": 1,
+  "explanation": "‘An Introduction’, in Summer in Calcutta (1965), is a landmark poem of self-definition, language, gender and voice.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T23:28:18.626Z"
+}

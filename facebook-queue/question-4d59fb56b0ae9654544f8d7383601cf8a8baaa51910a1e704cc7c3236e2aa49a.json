@@ -1,0 +1,17 @@
+{
+  "id": "4d59fb56b0ae9654544f8d7383601cf8a8baaa51910a1e704cc7c3236e2aa49a",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 27,
+  "question": "Which description of Herbert's poetic form is accurate?",
+  "options": [
+    "Varied stanza forms and patterned structures",
+    "Only heroic couplets",
+    "No rhyme in The Temple",
+    "Only Spenserian stanzas"
+  ],
+  "answerIndex": 0,
+  "explanation": "Herbert uses short lyrics, varied metres and intricate stanza designs.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T05:58:18.626Z"
+}

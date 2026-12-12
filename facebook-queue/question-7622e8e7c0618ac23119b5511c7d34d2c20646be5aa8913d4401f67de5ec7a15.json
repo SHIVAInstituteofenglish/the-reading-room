@@ -1,0 +1,17 @@
+{
+  "id": "7622e8e7c0618ac23119b5511c7d34d2c20646be5aa8913d4401f67de5ec7a15",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 39,
+  "question": "Which statement best describes Ali's adaptation of the ghazal?",
+  "options": [
+    "He uses ghazal only to mean love poetry",
+    "He treats every couplet as a sonnet stanza",
+    "He engages its inherited conventions and cultural history rather than reducing it to a theme",
+    "He removes all repetition and rhyme"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ali adapts a form with its own compositional logic and cultural history; it is not merely a synonym for a love lyric.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T02:28:18.626Z"
+}

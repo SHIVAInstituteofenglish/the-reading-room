@@ -1,0 +1,17 @@
+{
+  "id": "f4ec75030608efd1638c4a038b71f3afaa0d345395032d42eb35c9f09d938791",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 29,
+  "question": "Which distinction is accurate?",
+  "options": [
+    "Alliteration repeats initial consonant sounds; assonance repeats vowel sounds",
+    "Assonance repeats initial consonants; consonance repeats vowels",
+    "Consonance is identical to rhyme in every case",
+    "Alliteration requires exact repetition of whole words"
+  ],
+  "answerIndex": 0,
+  "explanation": "These sound devices differ by the sound repeated and its position.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T04:58:18.626Z"
+}

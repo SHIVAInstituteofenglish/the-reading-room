@@ -1,0 +1,17 @@
+{
+  "id": "d0b83aeaf2b5f7f95e0879882080a94710188aed3ef95d274acda581b73dc8e2",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 42,
+  "question": "The phrase ‘poetry is a criticism of life’ is associated with:",
+  "options": [
+    "Matthew Arnold",
+    "John Ruskin",
+    "Walter Pater",
+    "Thomas Carlyle"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold’s ‘The Study of Poetry’ states that poetry is a criticism of life, with the criticism governed by poetic laws and the highest standards of truth and seriousness.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T03:28:18.626Z"
+}

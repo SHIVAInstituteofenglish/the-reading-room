@@ -1,0 +1,17 @@
+{
+  "id": "86ad22e53115c5b3ab94026b484852988dd72795c55e4b462936732cc7075b68",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 39,
+  "question": "Coleridge's Lectures on Shakespeare and other poets are associated with his role as:",
+  "options": [
+    "A major Romantic literary critic and lecturer",
+    "A professional actor",
+    "A publisher of medieval manuscripts",
+    "A political party leader"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge's lectures and conversations on Shakespeare became influential for their account of dramatic imagination, character and organic unity.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T19:28:18.626Z"
+}

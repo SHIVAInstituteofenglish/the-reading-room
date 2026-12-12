@@ -1,0 +1,17 @@
+{
+  "id": "709a3004f9040da0b1916871887d8021d4bb50594d1adb95d953c76ff30a7ae7",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 3,
+  "question": "Which pattern represents a trochee?",
+  "options": [
+    "x /",
+    "x x",
+    "/ x",
+    "/ /"
+  ],
+  "answerIndex": 2,
+  "explanation": "A trochee begins with a stressed syllable followed by an unstressed syllable.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T23:28:18.626Z"
+}

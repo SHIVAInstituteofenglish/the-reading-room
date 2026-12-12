@@ -1,0 +1,17 @@
+{
+  "id": "4ed3213e066d5780180925f5503fc4fc5c7353407ffc762389a1cfcaebbced33",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 19,
+  "question": "Pre-Raphaelite Brotherhood founders",
+  "options": [
+    "Arnold, Clough and Browning",
+    "Tennyson, Swinburne and Morris",
+    "Dante Gabriel Rossetti, William Holman Hunt and John Everett Millais",
+    "Pound, Eliot and Yeats"
+  ],
+  "answerIndex": 2,
+  "explanation": "The PRB was founded in 1848 by Rossetti, Hunt, Millais and fellow artists.",
+  "topic": "Victorian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T21:58:18.626Z"
+}

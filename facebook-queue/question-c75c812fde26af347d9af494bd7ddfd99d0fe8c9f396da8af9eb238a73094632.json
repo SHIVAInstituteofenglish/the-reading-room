@@ -1,0 +1,17 @@
+{
+  "id": "c75c812fde26af347d9af494bd7ddfd99d0fe8c9f396da8af9eb238a73094632",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 3,
+  "question": "A recurring cluster of rust, dust and exhausted machinery shapes a city poem. Best method?",
+  "options": [
+    "Treat each image as unrelated ornament",
+    "Assume the city is literally deserted",
+    "Trace how the images accumulate into a pattern of urban decay",
+    "Use dictionary meanings only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Motifs acquire force through recurrence and variation; the pattern builds a symbolic account of urban life.",
+  "topic": "Imagery and motifs",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T15:58:18.626Z"
+}

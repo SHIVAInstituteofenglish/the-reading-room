@@ -1,0 +1,17 @@
+{
+  "id": "b96a216deef1d57c2d3f7f5664caa05c4a4e1e3edf8f4afeca94decb02bb6672",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 25,
+  "question": "‘Memorial Verses’ (1850) responds to the death of:",
+  "options": [
+    "William Wordsworth",
+    "Lord Byron",
+    "John Keats",
+    "Samuel Taylor Coleridge"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold wrote ‘Memorial Verses’ in response to Wordsworth’s death in 1850, considering the roles of Byron, Goethe and Wordsworth in modern culture.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T18:58:18.626Z"
+}

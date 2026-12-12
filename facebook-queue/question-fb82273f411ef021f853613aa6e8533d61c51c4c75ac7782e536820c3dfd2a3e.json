@@ -1,0 +1,15 @@
+{
+  "id": "fb82273f411ef021f853613aa6e8533d61c51c4c75ac7782e536820c3dfd2a3e",
+  "file": "tests/linguistics-language.html",
+  "number": 46,
+  "question": "A word’s dictionary meaning?",
+  "options": [
+    "Connotation",
+    "Denotation"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-30T15:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "982a4987456f129305622ae5915f0e42d8eba8c043428f5394994e30c1b65939",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 12,
+  "question": "The argument of To His Coy Mistress proceeds chiefly through",
+  "options": [
+    "a three-part conditional argument",
+    "a sequence of unrelated anecdotes",
+    "a dialogue between two shepherds",
+    "a narrative of a failed expedition"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem moves from imagined unlimited time, to the reality of mortality, and finally to an urgent proposal to seize the present.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T15:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "afd2a2e5d020c1fb3d8b9c621bc9ea5e12677824e124a342fde744eb161a773d",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 17,
+  "question": "Who wrote Idanre and Other Poems?",
+  "options": [
+    "Wole Soyinka",
+    "Christopher Okigbo",
+    "Li Bai",
+    "Du Fu"
+  ],
+  "answerIndex": 0,
+  "explanation": "Soyinka’s poetry draws on Yoruba cosmology and modern political experience; he received the 1986 Nobel Prize.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T05:28:18.626Z"
+}

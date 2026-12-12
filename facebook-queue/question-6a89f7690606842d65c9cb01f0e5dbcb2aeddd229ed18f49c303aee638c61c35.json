@@ -1,0 +1,17 @@
+{
+  "id": "6a89f7690606842d65c9cb01f0e5dbcb2aeddd229ed18f49c303aee638c61c35",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 45,
+  "question": "A speaker is shaped by caste, gender and region simultaneously. Approach",
+  "options": [
+    "Intersectional analysis",
+    "Single-axis formalism",
+    "Biographical determinism",
+    "Paraphrase alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "Intersectionality examines how systems of power and identity interact rather than treating categories in isolation.",
+  "topic": "Intersectionality",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T12:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "9319f529f4ae4be50b4821949798f30c17a216403a3c7ed998852e07f67bc581",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 12,
+  "question": "A passage contains striking images but no stable speaker. What is the soundest first move?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant.",
+    "The claim must be tested against recurrence, contrast and local evidence."
+  ],
+  "answerIndex": 3,
+  "explanation": "Map patterns and shifts before proposing a unified situation or speaker.",
+  "topic": "Method",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T03:28:18.626Z"
+}

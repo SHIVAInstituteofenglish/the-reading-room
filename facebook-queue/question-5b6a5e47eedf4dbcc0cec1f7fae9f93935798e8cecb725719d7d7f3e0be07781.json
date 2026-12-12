@@ -1,0 +1,17 @@
+{
+  "id": "5b6a5e47eedf4dbcc0cec1f7fae9f93935798e8cecb725719d7d7f3e0be07781",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 17,
+  "question": "Automatic writing with his wife contributed to:",
+  "options": [
+    "A Vision",
+    "The Tower",
+    "The Green Helmet",
+    "The Celtic Twilight"
+  ],
+  "answerIndex": 0,
+  "explanation": "The automatic writing sessions with Georgie Hyde-Lees helped generate the system of A Vision.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T14:58:18.626Z"
+}

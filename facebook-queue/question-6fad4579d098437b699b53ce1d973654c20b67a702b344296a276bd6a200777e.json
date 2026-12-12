@@ -1,0 +1,17 @@
+{
+  "id": "6fad4579d098437b699b53ce1d973654c20b67a702b344296a276bd6a200777e",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 22,
+  "question": "A ghazal is traditionally",
+  "options": [
+    "a continuous blank-verse narrative",
+    "a sequence of couplets linked by conventions such as qafia and radif",
+    "six stanzas rotating six end-words",
+    "three quatrains and a couplet"
+  ],
+  "answerIndex": 1,
+  "explanation": "The ghazal consists of autonomous or semi-autonomous couplets, often governed by rhyme and refrain.",
+  "topic": "G",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T16:58:18.626Z"
+}

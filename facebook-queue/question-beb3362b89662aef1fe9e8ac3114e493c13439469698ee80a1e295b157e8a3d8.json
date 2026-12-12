@@ -1,0 +1,17 @@
+{
+  "id": "beb3362b89662aef1fe9e8ac3114e493c13439469698ee80a1e295b157e8a3d8",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 39,
+  "question": "Heaney’s Beowulf translation won which major award?",
+  "options": [
+    "Booker Prize",
+    "T. S. Eliot Prize",
+    "Whitbread Book of the Year",
+    "Costa Novel Award"
+  ],
+  "answerIndex": 2,
+  "explanation": "The translation won the Whitbread Book of the Year award in 1999, following The Spirit Level’s award in 1996.",
+  "topic": "Translation and awards",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T21:28:18.626Z"
+}

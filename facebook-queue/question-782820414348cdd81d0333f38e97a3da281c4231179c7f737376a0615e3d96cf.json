@@ -1,0 +1,17 @@
+{
+  "id": "782820414348cdd81d0333f38e97a3da281c4231179c7f737376a0615e3d96cf",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 28,
+  "question": "Which poet wrote The Seasons?",
+  "options": [
+    "James Thomson",
+    "Thomas Gray",
+    "Edward Young",
+    "Oliver Goldsmith"
+  ],
+  "answerIndex": 0,
+  "explanation": "Thomson’s The Seasons appeared in separate parts from 1726 to 1730.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T19:28:18.626Z"
+}

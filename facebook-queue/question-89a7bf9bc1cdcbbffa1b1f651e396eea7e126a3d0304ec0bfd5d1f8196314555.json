@@ -1,0 +1,17 @@
+{
+  "id": "89a7bf9bc1cdcbbffa1b1f651e396eea7e126a3d0304ec0bfd5d1f8196314555",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 18,
+  "question": "What is the most responsible way to identify a possible allusion?",
+  "options": [
+    "Assume every resemblance proves direct borrowing",
+    "Show specific verbal or thematic cues and explain how the source illuminates the passage",
+    "Identify a source solely because it is famous",
+    "Ignore the poem's immediate context"
+  ],
+  "answerIndex": 1,
+  "explanation": "A sound interpretation needs identifiable cues and a meaningful relation between source and present text, not resemblance alone.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T22:28:18.626Z"
+}

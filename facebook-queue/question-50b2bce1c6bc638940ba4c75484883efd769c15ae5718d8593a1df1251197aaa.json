@@ -1,0 +1,17 @@
+{
+  "id": "50b2bce1c6bc638940ba4c75484883efd769c15ae5718d8593a1df1251197aaa",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 26,
+  "question": "Who wrote The Country Without a Post Office?",
+  "options": [
+    "Dom Moraes",
+    "Agha Shahid Ali",
+    "Jayanta Mahapatra",
+    "Keki N. Daruwalla"
+  ],
+  "answerIndex": 1,
+  "explanation": "Agha Shahid Ali is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T16:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e845c72d962ab74101e2bed437365e48d6c066239453cfe414ffc7ed912c7dc8",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 43,
+  "question": "Keats’s treatment of classical mythology is best described as:",
+  "options": [
+    "Mechanical imitation",
+    "Imaginative transformation of inherited myths to explore emotional and philosophical concerns",
+    "Literal reconstruction of ritual",
+    "Rejection of sensory imagery"
+  ],
+  "answerIndex": 1,
+  "explanation": "Keats adapts classical stories freely to examine psychological experience, aesthetic perception and desire.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T21:58:18.626Z"
+}

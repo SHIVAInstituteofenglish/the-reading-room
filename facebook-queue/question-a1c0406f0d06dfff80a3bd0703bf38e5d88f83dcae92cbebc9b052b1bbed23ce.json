@@ -1,0 +1,17 @@
+{
+  "id": "a1c0406f0d06dfff80a3bd0703bf38e5d88f83dcae92cbebc9b052b1bbed23ce",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 37,
+  "question": "A kigo in haiku is",
+  "options": [
+    "A seasonal word or reference",
+    "The poet’s pen name",
+    "A concluding couplet",
+    "A prose preface"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kigo anchors a haiku in a season and activates associated cultural meanings.",
+  "topic": "Japanese poetry",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T12:58:18.626Z"
+}

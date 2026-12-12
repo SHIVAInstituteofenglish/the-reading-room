@@ -1,0 +1,17 @@
+{
+  "id": "3ea2d017b523519eb753406d1c35878c44b08ba71a12e6f3975cc129c28a589b",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 14,
+  "question": "UNSEEN POEM 3: Monsoon Ledger\nThe roof records the rain in taps;\nThe lane unlearns its dusty name.\nA child folds boats from old maps,\nAnd sends each country out in flame.\n\n'Sends each country out in flame' is best read as:",
+  "options": [
+    "A factual report of countries burning",
+    "A fireworks display",
+    "A claim about map accuracy",
+    "A startling figurative image joining play, danger and change"
+  ],
+  "answerIndex": 3,
+  "explanation": "The phrase is figurative and unstable. 'Flame' may suggest colour, energy or destruction; the poem does not specify a literal event. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Monsoon Ledger · Ambiguity",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T22:28:18.626Z"
+}

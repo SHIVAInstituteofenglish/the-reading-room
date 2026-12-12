@@ -1,0 +1,17 @@
+{
+  "id": "5f267361b4b0cd8f9751bf524426e4b3be93fd56e3ce34556f25bdb431a92186",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 37,
+  "question": "Which poem presents mariners who have drunk from the river of forgetfulness?",
+  "options": [
+    "The Lotos-Eaters",
+    "Ulysses",
+    "Tithonus",
+    "Tiresias"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lotos-Eaters presents mariners under the influence of the lotus, longing for rest and escape from labour and return.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T03:28:18.626Z"
+}

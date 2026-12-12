@@ -1,0 +1,17 @@
+{
+  "id": "bae171825a77dc3417eeba07e0cc0389ca0472a9f81cc4220a2d597401ab1800",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 14,
+  "question": "Who wrote the sonnet sequence Delia?",
+  "options": [
+    "Samuel Daniel",
+    "Michael Drayton",
+    "Thomas Watson",
+    "Fulke Greville"
+  ],
+  "answerIndex": 0,
+  "explanation": "Samuel Daniel’s Delia appeared in 1592 and is one of the notable Elizabethan sonnet sequences.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T12:28:18.626Z"
+}

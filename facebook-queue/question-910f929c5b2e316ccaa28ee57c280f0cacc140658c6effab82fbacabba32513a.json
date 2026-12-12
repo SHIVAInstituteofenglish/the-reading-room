@@ -1,0 +1,17 @@
+{
+  "id": "910f929c5b2e316ccaa28ee57c280f0cacc140658c6effab82fbacabba32513a",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 39,
+  "question": "The Ring and the Book was published in:",
+  "options": [
+    "1868–1869",
+    "1842–1843",
+    "1855–1856",
+    "1879–1880"
+  ],
+  "answerIndex": 0,
+  "explanation": "The long poem appeared in four volumes across 1868 and 1869.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T18:28:18.626Z"
+}

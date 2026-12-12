@@ -1,0 +1,17 @@
+{
+  "id": "f3cd9c7ae529cbd573dcac4789b24bfd835d2939ea9ac42f4862d7926243af9d",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 22,
+  "question": "[The Factory Clock]\nThe factory clock has no hands;\nStill every worker knows the hour.\nThe whistle cuts the morning open,\nAnd wages close the day like gates.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "Countable harbour lights contrast with the uncountable names of the missing.",
+    "The handless clock and regulating whistle embody time as an industrial discipline.",
+    "Folded names beneath travel tickets join personal identity to the documents of mobility.",
+    "The seed and roots turn ecological growth into an argument against the finished urban surface."
+  ],
+  "answerIndex": 1,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The handless clock and regulating whistle embody time as an industrial discipline. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The Factory Clock. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The Factory Clock · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T02:58:18.626Z"
+}

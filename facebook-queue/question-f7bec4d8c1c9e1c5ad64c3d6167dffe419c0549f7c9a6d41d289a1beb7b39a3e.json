@@ -1,0 +1,17 @@
+{
+  "id": "f7bec4d8c1c9e1c5ad64c3d6167dffe419c0549f7c9a6d41d289a1beb7b39a3e",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 15,
+  "question": "What is the central ethical claim of Sidney's Defence?",
+  "options": [
+    "Poetry can move readers towards virtuous action",
+    "Poetry necessarily makes every reader virtuous",
+    "Poetry has no relation to ethics",
+    "Poetry should replace philosophy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney argues that poetry's vivid examples can move readers towards virtue through delight.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T10:28:18.626Z"
+}

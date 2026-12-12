@@ -1,0 +1,17 @@
+{
+  "id": "bd9f54f32e2fce934c08209acf82fcc3d10cbc6d5fe047dd4f258c8f7196dd22",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 37,
+  "question": "Which Renaissance ideal is evident in Sidney's critical argument?",
+  "options": [
+    "Eloquence, learning and moral action work together",
+    "Classical education should be rejected",
+    "Literature must be separated from ethics",
+    "Science should replace imagination"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sidney's humanist criticism treats eloquence and literature as instruments of ethical formation.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T21:28:18.626Z"
+}

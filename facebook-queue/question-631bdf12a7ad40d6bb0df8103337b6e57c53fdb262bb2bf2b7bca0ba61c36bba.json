@@ -1,0 +1,17 @@
+{
+  "id": "631bdf12a7ad40d6bb0df8103337b6e57c53fdb262bb2bf2b7bca0ba61c36bba",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 28,
+  "question": "Barthes’s essay shifts critical emphasis toward",
+  "options": [
+    "The author’s private intention",
+    "Biographical certainty",
+    "The rejection of readers",
+    "Language, textual plurality and reading"
+  ],
+  "answerIndex": 3,
+  "explanation": "Barthes contests authorial intention as final authority, shifting emphasis to language, textual plurality and reading.",
+  "topic": "Structuralism and poststructuralism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T15:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5cf540586f94dffd293ff9ac3ee50cef139e39c67b76a14ce474ace11f00928a",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 12,
+  "question": "Which work brought Tagore Nobel recognition in 1913?",
+  "options": [
+    "Gitanjali: Song Offerings",
+    "The Gardener",
+    "The Crescent Moon",
+    "Fruit-Gathering"
+  ],
+  "answerIndex": 0,
+  "explanation": "Gitanjali: Song Offerings is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T09:58:18.626Z"
+}

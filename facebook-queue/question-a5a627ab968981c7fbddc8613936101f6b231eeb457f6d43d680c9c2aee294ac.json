@@ -1,0 +1,17 @@
+{
+  "id": "a5a627ab968981c7fbddc8613936101f6b231eeb457f6d43d680c9c2aee294ac",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 26,
+  "question": "The Movement in British poetry is associated with",
+  "options": [
+    "Imagism in 1912",
+    "Post-war restraint and clarity; New Lines appeared in 1956",
+    "Old English alliterative verse",
+    "American Beat poetry"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Movement includes Larkin and Kingsley Amis; New Lines (1956) became a defining anthology.",
+  "topic": "Movements",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T18:28:18.626Z"
+}

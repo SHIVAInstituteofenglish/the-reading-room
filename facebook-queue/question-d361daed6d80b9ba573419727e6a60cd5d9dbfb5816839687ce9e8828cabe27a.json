@@ -1,0 +1,17 @@
+{
+  "id": "d361daed6d80b9ba573419727e6a60cd5d9dbfb5816839687ce9e8828cabe27a",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 48,
+  "question": "Which critical lens best illuminates Postcard from Kashmir?",
+  "options": [
+    "A literal travel document reading only",
+    "Representation, scale, memory and the limits of the tourist image",
+    "Medieval English alliterative metre alone",
+    "Biography without attention to imagery"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem explores how the postcard compresses and idealises a place that exceeds its miniature image.",
+  "topic": "Critical reading",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T06:58:18.626Z"
+}

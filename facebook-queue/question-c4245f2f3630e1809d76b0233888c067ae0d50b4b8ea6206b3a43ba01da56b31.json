@@ -1,0 +1,17 @@
+{
+  "id": "c4245f2f3630e1809d76b0233888c067ae0d50b4b8ea6206b3a43ba01da56b31",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 47,
+  "question": "The volta in a sonnet is",
+  "options": [
+    "a sestina end-word",
+    "a metrical foot",
+    "a turn in argument, perspective or emotional direction",
+    "the final rhyme scheme only"
+  ],
+  "answerIndex": 2,
+  "explanation": "The volta is a rhetorical or conceptual turn; its position varies across sonnet traditions.",
+  "topic": "V",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T05:28:18.626Z"
+}

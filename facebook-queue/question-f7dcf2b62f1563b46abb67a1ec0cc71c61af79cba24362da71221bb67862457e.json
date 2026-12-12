@@ -1,0 +1,17 @@
+{
+  "id": "f7dcf2b62f1563b46abb67a1ec0cc71c61af79cba24362da71221bb67862457e",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 26,
+  "question": "In the 1743 Dunciad, the central dunce-hero became:",
+  "options": [
+    "Lewis Theobald",
+    "Thomas Shadwell",
+    "Colley Cibber",
+    "John Dennis"
+  ],
+  "answerIndex": 2,
+  "explanation": "Pope's final major revision made Colley Cibber the hero, changing the poem's satirical target.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "da28cfc9e4cf5fe043cf0112349575ca9d47eca1eef78e61c3f7402f6a3fbece",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 10,
+  "question": "Kuntaka’s vakrokti theory locates poetic power in",
+  "options": [
+    "The poet’s biography",
+    "Oblique or distinctive expression at multiple linguistic levels",
+    "A fixed syllable count",
+    "Untransformed imitation of nature"
+  ],
+  "answerIndex": 1,
+  "explanation": "Vakrokti identifies poetic beauty with oblique expression from sound to composition.",
+  "topic": "Vakrokti",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T23:28:18.626Z"
+}

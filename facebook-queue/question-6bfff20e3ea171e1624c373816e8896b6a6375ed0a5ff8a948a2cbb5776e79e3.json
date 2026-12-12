@@ -1,0 +1,17 @@
+{
+  "id": "6bfff20e3ea171e1624c373816e8896b6a6375ed0a5ff8a948a2cbb5776e79e3",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 20,
+  "question": "Poems of Love and War draws on:",
+  "options": [
+    "Medieval Kannada epics",
+    "Classical Tamil anthologies",
+    "Modern Bengali novels",
+    "Sanskrit court drama"
+  ],
+  "answerIndex": 1,
+  "explanation": "The 1985 volume translates poems from the Eight Anthologies and Ten Long Poems of classical Tamil.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T14:58:18.626Z"
+}

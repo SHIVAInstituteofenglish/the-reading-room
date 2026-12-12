@@ -1,0 +1,17 @@
+{
+  "id": "e71f849a224ed4f969a9c0a5f5d9cad9492c0691a55eabc84d1cc4ffbbd88322",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 22,
+  "question": "Situational irony is based on",
+  "options": [
+    "A repeated syntactic structure",
+    "An outcome that contrasts sharply with what is expected",
+    "A direct address to nature",
+    "A comparison using 'like'"
+  ],
+  "answerIndex": 1,
+  "explanation": "Situational irony arises when events turn out contrary to reasonable expectation.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T01:28:18.626Z"
+}

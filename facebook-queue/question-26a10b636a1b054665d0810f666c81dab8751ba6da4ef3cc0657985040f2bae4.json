@@ -1,0 +1,17 @@
+{
+  "id": "26a10b636a1b054665d0810f666c81dab8751ba6da4ef3cc0657985040f2bae4",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 44,
+  "question": "A recurring concern of Astrophil and Stella is the conflict between what?",
+  "options": [
+    "Reason, desire and poetic self-fashioning",
+    "Industrial labour and capital",
+    "The Norman Conquest and feudalism",
+    "Civil War and monarchy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sequence stages divided consciousness, desire, self-criticism and the struggle to write.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T00:58:18.626Z"
+}

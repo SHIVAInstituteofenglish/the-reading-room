@@ -1,0 +1,17 @@
+{
+  "id": "852f1dc0334faf151e173067358a0751922da411857f847f61292f5351075f24",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 40,
+  "question": "Which work is devotional prose rather than a poetry collection?",
+  "options": [
+    "A heroic couplet sequence",
+    "A prose devotional commentary",
+    "Seek and Find",
+    "The Face of the Deep"
+  ],
+  "answerIndex": 3,
+  "explanation": "It is a prose commentary on Revelation.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T07:58:18.626Z"
+}

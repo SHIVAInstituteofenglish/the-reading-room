@@ -1,0 +1,17 @@
+{
+  "id": "040b8522313355db5d2c619c6469219a2e84be64f633b8ae2ab70507ec223dac",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 38,
+  "question": "THEORY PASSAGE 8: The Market of Signs\nA red flag means a summer sale;\na red flag means the workers' call.\nThe colour stays; the meanings move\naccording to who owns the wall.\n\nWhich term names the material or perceptible side of a linguistic sign in Saussure's model?",
+  "options": [
+    "Signifier",
+    "Signified",
+    "Referent",
+    "Archetype"
+  ],
+  "answerIndex": 0,
+  "explanation": "The signifier is the sound-image or perceptible form of a sign; the signified is the concept. The poem's visible red flag is the signifier whose meanings vary by context. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Market of Signs · Semiotics",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T21:28:18.626Z"
+}

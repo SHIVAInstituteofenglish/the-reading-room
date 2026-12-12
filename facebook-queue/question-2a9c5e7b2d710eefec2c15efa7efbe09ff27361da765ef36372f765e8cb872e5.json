@@ -1,0 +1,17 @@
+{
+  "id": "2a9c5e7b2d710eefec2c15efa7efbe09ff27361da765ef36372f765e8cb872e5",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 40,
+  "question": "The title Areopagitica alludes to",
+  "options": [
+    "an oration by Isocrates and the Athenian Areopagus",
+    "Virgil's Georgics",
+    "Cicero's De Officiis",
+    "Aristotle's Poetics"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton's title invokes the classical tradition of public oratory associated with the Athenian Areopagus and Isocrates' Areopagiticus.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T21:28:18.626Z"
+}

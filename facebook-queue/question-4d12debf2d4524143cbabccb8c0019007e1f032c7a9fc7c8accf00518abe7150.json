@@ -1,0 +1,17 @@
+{
+  "id": "4d12debf2d4524143cbabccb8c0019007e1f032c7a9fc7c8accf00518abe7150",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 46,
+  "question": "A seed shifts from potential to buried evidence to sprout. This shows:",
+  "options": [
+    "A fixed universal symbol",
+    "A motif developing through sequence",
+    "A literal report only",
+    "Narrator change"
+  ],
+  "answerIndex": 1,
+  "explanation": "The seed’s associations develop; sequence makes the symbol dynamic.",
+  "topic": "Symbol",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T19:28:18.626Z"
+}

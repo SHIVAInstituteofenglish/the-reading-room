@@ -1,0 +1,17 @@
+{
+  "id": "23e0b98f05b8b4c2f02d10c04a60156fbd97fe9221bf9bf6b8da897718ed7bfa",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 39,
+  "question": "Which Agha Shahid Ali collection appeared in 1962?",
+  "options": [
+    "The Country Without a Post Office",
+    "Rooms Are Never Finished",
+    "The Beloved Witness",
+    "The Half-Inch Himalayas"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Half-Inch Himalayas is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T23:28:18.626Z"
+}

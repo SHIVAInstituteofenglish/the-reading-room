@@ -1,0 +1,17 @@
+{
+  "id": "694f4c3814173a5aa886723f6644e112f0c2effacf0ce8e8cfab59bb1be08367",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 18,
+  "question": "Scansion is the process of",
+  "options": [
+    "Identifying a poem's speaker",
+    "Analysing the metrical pattern of a line",
+    "Counting only its rhymes",
+    "Determining its publication date"
+  ],
+  "answerIndex": 1,
+  "explanation": "Scansion marks syllables and stresses to analyse a poem's metrical organisation.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T06:58:18.626Z"
+}

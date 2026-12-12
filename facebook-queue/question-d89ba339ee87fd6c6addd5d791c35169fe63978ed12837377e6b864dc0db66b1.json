@@ -1,0 +1,17 @@
+{
+  "id": "d89ba339ee87fd6c6addd5d791c35169fe63978ed12837377e6b864dc0db66b1",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 7,
+  "question": "Heroic couplet prominent through",
+  "options": [
+    "William Blake and John Clare",
+    "Hopkins and Dylan Thomas",
+    "John Dryden and Alexander Pope",
+    "Ezra Pound and H.D."
+  ],
+  "answerIndex": 2,
+  "explanation": "Dryden and Pope established the closed heroic couplet as a dominant form for satire, argument and narrative.",
+  "topic": "Neoclassical & pre-Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T15:58:18.626Z"
+}

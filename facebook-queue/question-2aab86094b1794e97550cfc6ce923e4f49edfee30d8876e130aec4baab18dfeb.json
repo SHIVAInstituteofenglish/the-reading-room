@@ -1,0 +1,17 @@
+{
+  "id": "2aab86094b1794e97550cfc6ce923e4f49edfee30d8876e130aec4baab18dfeb",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 29,
+  "question": "The figure of St Peter in Lycidas is associated with",
+  "options": [
+    "the rebuke of corrupt clergy",
+    "the founding of Pandemonium",
+    "the temptation of Eve",
+    "the execution of Charles I"
+  ],
+  "answerIndex": 0,
+  "explanation": "St Peter's prophetic voice condemns those who neglect their pastoral responsibilities and exploit the Church.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T15:58:18.626Z"
+}

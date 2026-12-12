@@ -1,0 +1,17 @@
+{
+  "id": "897c90a8727d55ba7aec8c5578b59a8af34e95d42a69f63b50cafb55e7660e94",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 4,
+  "question": "Academic specialisation?",
+  "options": [
+    "History",
+    "Economics",
+    "Philosophy",
+    "Physics"
+  ],
+  "answerIndex": 3,
+  "explanation": "He completed postgraduate study in physics and taught the subject for much of his working life.",
+  "topic": "Education",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T23:28:18.626Z"
+}

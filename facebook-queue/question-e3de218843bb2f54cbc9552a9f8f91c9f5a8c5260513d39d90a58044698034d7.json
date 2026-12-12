@@ -1,0 +1,17 @@
+{
+  "id": "e3de218843bb2f54cbc9552a9f8f91c9f5a8c5260513d39d90a58044698034d7",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 40,
+  "question": "His poetry is often described as:",
+  "options": [
+    "Purely sentimental and devotional",
+    "Ironical, ambiguous and formally controlled",
+    "Political slogans",
+    "Strictly neoclassical and didactic"
+  ],
+  "answerIndex": 1,
+  "explanation": "Critics note his irony, ambiguity, compact form and alertness to cultural context.",
+  "topic": "Style",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T00:58:18.626Z"
+}

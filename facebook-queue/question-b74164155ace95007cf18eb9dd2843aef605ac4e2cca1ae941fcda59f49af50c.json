@@ -1,0 +1,17 @@
+{
+  "id": "b74164155ace95007cf18eb9dd2843aef605ac4e2cca1ae941fcda59f49af50c",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 50,
+  "question": "New Historicism reads literature as",
+  "options": [
+    "Autonomous objects outside history",
+    "Embedded in networks of historical power, discourse and cultural exchange",
+    "Transparent records of authorial intention",
+    "Purely linguistic structures"
+  ],
+  "answerIndex": 1,
+  "explanation": "New Historicism reads literary works alongside non-literary documents to explore reciprocal relations between texts and historical power.",
+  "topic": "New Historicism",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T02:28:18.626Z"
+}

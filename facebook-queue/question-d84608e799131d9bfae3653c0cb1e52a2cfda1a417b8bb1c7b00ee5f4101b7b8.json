@@ -1,0 +1,17 @@
+{
+  "id": "d84608e799131d9bfae3653c0cb1e52a2cfda1a417b8bb1c7b00ee5f4101b7b8",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 28,
+  "question": "The widening gyre in “The Second Coming” suggests",
+  "options": [
+    "stable harmony",
+    "planetary science",
+    "domestic comedy",
+    "disintegration of established order"
+  ],
+  "answerIndex": 3,
+  "explanation": "The gyre figures historical cycles whose widening signals upheaval.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T00:28:18.626Z"
+}

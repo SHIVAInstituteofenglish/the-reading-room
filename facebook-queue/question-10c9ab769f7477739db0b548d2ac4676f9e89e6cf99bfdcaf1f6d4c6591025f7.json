@@ -1,0 +1,17 @@
+{
+  "id": "10c9ab769f7477739db0b548d2ac4676f9e89e6cf99bfdcaf1f6d4c6591025f7",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 23,
+  "question": "A dramatic monologue typically",
+  "options": [
+    "Has no constructed persona",
+    "Requires two equal speakers",
+    "Has a speaker addressing a silent auditor, revealing character indirectly",
+    "Is identical to a stage soliloquy"
+  ],
+  "answerIndex": 2,
+  "explanation": "The implied listener and the speaker’s indirect self-revelation are central features of the dramatic monologue.",
+  "topic": "Genre",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T16:58:18.626Z"
+}

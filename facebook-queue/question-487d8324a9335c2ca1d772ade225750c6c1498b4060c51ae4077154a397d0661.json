@@ -1,0 +1,17 @@
+{
+  "id": "487d8324a9335c2ca1d772ade225750c6c1498b4060c51ae4077154a397d0661",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 47,
+  "question": "Rhetorical question is asked chiefly",
+  "options": [
+    "To obtain factual information from a listener",
+    "To create a rhyme scheme",
+    "For persuasive or emphatic effect rather than to solicit an answer",
+    "To introduce a new speaker"
+  ],
+  "answerIndex": 2,
+  "explanation": "A rhetorical question makes a point or prompts reflection without requiring an actual answer.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T13:58:18.626Z"
+}

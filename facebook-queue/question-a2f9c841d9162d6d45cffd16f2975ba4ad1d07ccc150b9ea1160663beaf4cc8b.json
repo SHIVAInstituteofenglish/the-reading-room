@@ -1,0 +1,17 @@
+{
+  "id": "a2f9c841d9162d6d45cffd16f2975ba4ad1d07ccc150b9ea1160663beaf4cc8b",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 26,
+  "question": "Who wrote The Dunciad?",
+  "options": [
+    "Jonathan Swift",
+    "Alexander Pope",
+    "John Gay",
+    "Samuel Johnson"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope’s The Dunciad satirises dullness and literary culture; it appeared in versions beginning in 1728.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T18:28:18.626Z"
+}

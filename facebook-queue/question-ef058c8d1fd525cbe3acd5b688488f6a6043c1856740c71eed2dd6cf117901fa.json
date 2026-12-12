@@ -1,0 +1,17 @@
+{
+  "id": "ef058c8d1fd525cbe3acd5b688488f6a6043c1856740c71eed2dd6cf117901fa",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 49,
+  "question": "Which Toru Dutt volume appeared in 1876?",
+  "options": [
+    "Ancient Ballads and Legends of Hindustan",
+    "The Golden Threshold",
+    "The Striders",
+    "A Sheaf Gleaned in French Fields"
+  ],
+  "answerIndex": 3,
+  "explanation": "A Sheaf Gleaned in French Fields is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T04:28:18.626Z"
+}

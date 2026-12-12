@@ -1,0 +1,17 @@
+{
+  "id": "ae377a2244ba9bcf07f4f237d9b94083985e5ab34d6dc04ec07f415fa9cc3fe5",
+  "file": "research-aptitude.html",
+  "number": 9,
+  "question": "Deduction moves from",
+  "options": [
+    "Observations to theory",
+    "Theory to testable expectations",
+    "Sample to census",
+    "Conclusion to data"
+  ],
+  "answerIndex": 1,
+  "explanation": "Deduction derives specific expectations from general propositions.",
+  "topic": "Approaches",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T16:58:18.626Z"
+}

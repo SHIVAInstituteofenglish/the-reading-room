@@ -1,0 +1,17 @@
+{
+  "id": "b3c96355bf4196350cd6dbdd7a5902c20e5ae21efdfa189cead516784b21df17",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 43,
+  "question": "What role does the final couplet often play in a Shakespearean sonnet?",
+  "options": [
+    "It offers a turn, conclusion or epigrammatic emphasis",
+    "It repeats the first quatrain verbatim",
+    "It introduces a new speaker in dialogue",
+    "It functions as a separate title"
+  ],
+  "answerIndex": 0,
+  "explanation": "The closing couplet often sharpens, complicates or summarises the argument developed in the quatrains.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T07:58:18.626Z"
+}

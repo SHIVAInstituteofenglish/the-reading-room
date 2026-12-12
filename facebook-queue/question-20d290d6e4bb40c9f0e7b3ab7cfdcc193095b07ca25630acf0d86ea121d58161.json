@@ -1,0 +1,17 @@
+{
+  "id": "20d290d6e4bb40c9f0e7b3ab7cfdcc193095b07ca25630acf0d86ea121d58161",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 32,
+  "question": "Language discussion in ‘An Introduction’ challenges:",
+  "options": [
+    "Metaphor in poetry",
+    "Regional languages",
+    "The sonnet form",
+    "The idea that English belongs exclusively to one national or social group"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem questions linguistic gatekeeping and asserts the speaker’s right to shape English.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T18:28:18.626Z"
+}

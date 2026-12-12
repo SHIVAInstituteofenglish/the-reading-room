@@ -1,0 +1,17 @@
+{
+  "id": "7369efdcf87f9834bc41a02988b1839ffe3e826c9c238a0859dab49f982964ba",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 20,
+  "question": "'The Old Playhouse' develops marriage as what metaphor?",
+  "options": [
+    "A celebration of royal power",
+    "A space diminishing the woman's independent self",
+    "An uncomplicated childhood paradise",
+    "A symbol of national unity"
+  ],
+  "answerIndex": 1,
+  "explanation": "A space diminishing the woman's independent self is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T13:58:18.626Z"
+}

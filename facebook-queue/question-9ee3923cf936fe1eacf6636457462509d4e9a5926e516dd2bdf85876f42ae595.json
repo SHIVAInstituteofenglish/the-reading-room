@@ -1,0 +1,17 @@
+{
+  "id": "9ee3923cf936fe1eacf6636457462509d4e9a5926e516dd2bdf85876f42ae595",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 46,
+  "question": "A closed couplet usually?",
+  "options": [
+    "Completes sense and syntax at line two",
+    "Never rhymes",
+    "Has no punctuation",
+    "Contains six lines"
+  ],
+  "answerIndex": 0,
+  "explanation": "A closed couplet completes a grammatical and rhetorical unit at the pair's end.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T22:28:18.626Z"
+}

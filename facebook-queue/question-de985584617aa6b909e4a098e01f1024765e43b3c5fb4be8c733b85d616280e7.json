@@ -1,0 +1,17 @@
+{
+  "id": "de985584617aa6b909e4a098e01f1024765e43b3c5fb4be8c733b85d616280e7",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 26,
+  "question": "Pathetic fallacy coined by",
+  "options": [
+    "Matthew Arnold",
+    "John Ruskin",
+    "Walter Pater",
+    "Thomas Carlyle"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ruskin introduced the term in Modern Painters to criticise the attribution of human emotion to nature.",
+  "topic": "Early modern schools",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T01:28:18.626Z"
+}

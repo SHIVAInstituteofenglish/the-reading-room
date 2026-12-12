@@ -1,0 +1,17 @@
+{
+  "id": "bf93c2bd3d1f4ae11f23917abd5fdd8ac13b2755784f325732fb5f2f9c232734",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 42,
+  "question": "Which literary tradition or movement is most closely associated with Wisława Szymborska in this context?",
+  "options": [
+    "Latin American lyric",
+    "Polish poetry",
+    "Tang dynasty Chinese poetry",
+    "Japanese haibun and haiku"
+  ],
+  "answerIndex": 1,
+  "explanation": "Szymborska received the 1996 Nobel Prize for poetry marked by precision, irony and philosophical inquiry.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T17:58:18.626Z"
+}

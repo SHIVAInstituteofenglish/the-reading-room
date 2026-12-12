@@ -1,0 +1,17 @@
+{
+  "id": "e809e07d6b46deeaf466bd2d3475c13c84eab5c8ed5ee0bb750173e885adc9a2",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 24,
+  "question": "The pardon is interpreted in relation to:",
+  "options": [
+    "Doing well and loving others",
+    "Winning a battle",
+    "Owning land",
+    "Reciting Latin alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "The pardon's meaning is linked to ethical conduct and the command to love others.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T21:28:18.626Z"
+}

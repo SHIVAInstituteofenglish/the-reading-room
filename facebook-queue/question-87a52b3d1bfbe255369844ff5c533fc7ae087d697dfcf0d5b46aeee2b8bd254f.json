@@ -1,0 +1,17 @@
+{
+  "id": "87a52b3d1bfbe255369844ff5c533fc7ae087d697dfcf0d5b46aeee2b8bd254f",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 11,
+  "question": "Which subjects did Derozio teach at Hindu College?",
+  "options": [
+    "Sanskrit and Persian",
+    "Mathematics and astronomy",
+    "English literature and history",
+    "Law and political economy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Banglapedia records that Derozio taught English literature and history at Hindu College.",
+  "topic": "Teaching career",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T23:58:18.626Z"
+}

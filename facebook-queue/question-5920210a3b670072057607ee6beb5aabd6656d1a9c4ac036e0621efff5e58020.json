@@ -1,0 +1,17 @@
+{
+  "id": "5920210a3b670072057607ee6beb5aabd6656d1a9c4ac036e0621efff5e58020",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 28,
+  "question": "Which pair of words is synonymous? Word set: impede, obstruct, facilitate, expedite.",
+  "options": [
+    "facilitate — expedite",
+    "impede — facilitate",
+    "obstruct — expedite",
+    "impede — obstruct"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both mean to hinder progress.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T00:28:18.626Z"
+}

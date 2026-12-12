@@ -1,0 +1,17 @@
+{
+  "id": "fbf4a13b8a7c46ba1c354298f32463610101bc921168e0faccfa8dcd1213cbc8",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 12,
+  "question": "Which phrase is associated with the albatross in the poem's later reception?",
+  "options": [
+    "A crown of thorns",
+    "An albatross around one's neck",
+    "A green world",
+    "A golden bough"
+  ],
+  "answerIndex": 1,
+  "explanation": "The phrase 'an albatross around one's neck' derives from the poem's image of the dead bird hung around the Mariner's neck as a sign of guilt and burden.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T05:58:18.626Z"
+}

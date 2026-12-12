@@ -1,0 +1,17 @@
+{
+  "id": "2fc192a4acfc13877382dfee5a826d564e67b9af914b73414dd8bda89463f221",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 37,
+  "question": "Pathetic fallacy is",
+  "options": [
+    "attributing human feelings or qualities to nature or inanimate things",
+    "a mistake in syllable counting",
+    "a comic descent in style",
+    "concealing the audience"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pathetic fallacy projects human emotion onto the non-human world, a specific form of personification.",
+  "topic": "P",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T00:28:18.626Z"
+}

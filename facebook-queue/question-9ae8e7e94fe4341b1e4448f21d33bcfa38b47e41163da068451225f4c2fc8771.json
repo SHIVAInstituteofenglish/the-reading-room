@@ -1,0 +1,17 @@
+{
+  "id": "9ae8e7e94fe4341b1e4448f21d33bcfa38b47e41163da068451225f4c2fc8771",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 39,
+  "question": "A quatrain is",
+  "options": [
+    "a two-line stanza",
+    "a six-line stanza",
+    "a four-line stanza or poem",
+    "a fourteen-line poem"
+  ],
+  "answerIndex": 2,
+  "explanation": "A quatrain has four lines; its metre and rhyme scheme may vary.",
+  "topic": "Q",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T01:28:18.626Z"
+}

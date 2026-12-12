@@ -1,0 +1,17 @@
+{
+  "id": "d2a77f438fcf66ed78527d341634796aba6f7080097d985b753291559b8441ee",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 4,
+  "question": "A title promises spring while the poem describes drought and dust. What effect may result?",
+  "options": [
+    "The feature should be treated as an isolated ornament.",
+    "The poet’s biography alone determines the meaning.",
+    "One dictionary definition exhausts the passage.",
+    "A precise reading connects the textual feature to a plausible effect in context."
+  ],
+  "answerIndex": 3,
+  "explanation": "The contrast destabilises seasonal expectations and creates irony.",
+  "topic": "Title and irony",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T23:28:18.626Z"
+}

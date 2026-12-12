@@ -1,0 +1,17 @@
+{
+  "id": "653db7fb0b2bffc42bd4843453cba58046efd3e2347a3bb31dc4b77e36a2fa16",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 19,
+  "question": "Which statement best describes the range of an ode?",
+  "options": [
+    "It can only praise monarchs",
+    "It must be comic",
+    "It may praise, question, lament or meditate",
+    "It must narrate a battle"
+  ],
+  "answerIndex": 2,
+  "explanation": "An ode can express praise, doubt, lament and philosophical reflection.",
+  "topic": "Ode",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T20:58:18.626Z"
+}

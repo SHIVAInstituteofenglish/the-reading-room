@@ -1,0 +1,17 @@
+{
+  "id": "19b23e8f7ac654ee9be9a34103b606bef595c9f3951d4720a0072a4dc48df654",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 46,
+  "question": "A villanelle traditionally has",
+  "options": [
+    "fourteen lines in octave and sestet",
+    "nineteen lines, five tercets and a quatrain, two refrains and two rhymes",
+    "six sestets and a couplet",
+    "eight lines in ottava rima"
+  ],
+  "answerIndex": 1,
+  "explanation": "The standard villanelle has five tercets and a quatrain; two lines recur as refrains.",
+  "topic": "V",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T04:58:18.626Z"
+}

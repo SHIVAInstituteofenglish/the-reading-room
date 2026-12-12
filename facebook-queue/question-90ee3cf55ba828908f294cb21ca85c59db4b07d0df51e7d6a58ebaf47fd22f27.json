@@ -1,0 +1,17 @@
+{
+  "id": "90ee3cf55ba828908f294cb21ca85c59db4b07d0df51e7d6a58ebaf47fd22f27",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 2,
+  "question": "A lyric shifts from 'I' to 'we'. What should be examined first?",
+  "options": [
+    "Whether the poem becomes an epic.",
+    "Whether the shift moves from private experience to collective identity.",
+    "Whether 'we' means the poet's family.",
+    "Whether the speaker becomes omniscient."
+  ],
+  "answerIndex": 1,
+  "explanation": "Pronoun shifts can enlarge a lyric's scope; the referent of the collective voice must be established from context.",
+  "topic": "Voice",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T13:58:18.626Z"
+}

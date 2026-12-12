@@ -1,0 +1,17 @@
+{
+  "id": "69b29aa1c5a247e90ed3c64129beef2c2f17185e80622d4eaa60354760fd8fdd",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 16,
+  "question": "Which writer is commonly grouped with Larkin as a Movement poet?",
+  "options": [
+    "Dylan Thomas",
+    "Ted Hughes",
+    "Geoffrey Hill",
+    "Kingsley Amis"
+  ],
+  "answerIndex": 3,
+  "explanation": "Kingsley Amis was a close friend of Larkin and a central figure associated with The Movement.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T17:28:18.626Z"
+}

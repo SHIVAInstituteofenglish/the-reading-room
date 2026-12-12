@@ -1,0 +1,17 @@
+{
+  "id": "6f114c474c3fdd79718bd7a3d53763dc41c79262d8b18fae151498f872372fc5",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 26,
+  "question": "The Saussurean sign consists of",
+  "options": [
+    "Author and narrator",
+    "Signifier and signified",
+    "Metre and rhyme",
+    "Langue and parole only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Saussure’s sign unites a sound-image (signifier) and a concept (signified), whose relation is conventional.",
+  "topic": "Structuralism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T14:28:18.626Z"
+}

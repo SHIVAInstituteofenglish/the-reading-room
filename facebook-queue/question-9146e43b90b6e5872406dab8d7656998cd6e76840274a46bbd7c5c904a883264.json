@@ -1,0 +1,17 @@
+{
+  "id": "9146e43b90b6e5872406dab8d7656998cd6e76840274a46bbd7c5c904a883264",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 26,
+  "question": "UNSEEN POEM 6: River Census\nThe river counts the bridge's feet,\nThen loses numbers at the bend.\nA fisherman repairs his net;\nThe water will not name an end.\n\nThe river that 'counts' uses:",
+  "options": [
+    "Personification",
+    "Paradox",
+    "Euphemism",
+    "Transferred epithet"
+  ],
+  "answerIndex": 0,
+  "explanation": "The river is assigned the human act of counting, while bridge supports become 'feet'. The image animates the landscape. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "River Census · Figure",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T04:28:18.626Z"
+}

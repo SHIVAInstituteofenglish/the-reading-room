@@ -1,0 +1,17 @@
+{
+  "id": "bd57cae7fb578cc3dfbc3fe1c5732c202c409f27b651a93839186f4626ae63e9",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 40,
+  "question": "Which genre best describes Venus and Adonis?",
+  "options": [
+    "Ovidian erotic narrative poem",
+    "Pastoral elegy",
+    "Mock-epic",
+    "Verse satire"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem is a narrative poem shaped by Ovidian mythological and erotic material.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T06:28:18.626Z"
+}

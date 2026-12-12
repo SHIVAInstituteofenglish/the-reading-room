@@ -1,0 +1,17 @@
+{
+  "id": "f4ede6faa2724f75d03ff0fcf282f92a28412c24f2630884acfdcc3a3bb92648",
+  "file": "chronology-matching-set-2.html",
+  "number": 9,
+  "question": "Arrange Indian English novels by publication:",
+  "options": [
+    "Untouchable → Kanthapura → The Guide → Midnight’s Children",
+    "Kanthapura → Untouchable → Midnight’s Children → The Guide",
+    "The Guide → Untouchable → Kanthapura → Midnight’s Children",
+    "Untouchable → The Guide → Kanthapura → Midnight’s Children"
+  ],
+  "answerIndex": 0,
+  "explanation": "Untouchable (1935), Kanthapura (1938), The Guide (1958), Midnight’s Children (1981).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T05:58:18.626Z"
+}

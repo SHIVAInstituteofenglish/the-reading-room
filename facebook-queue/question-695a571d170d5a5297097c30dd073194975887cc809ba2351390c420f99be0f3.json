@@ -1,0 +1,17 @@
+{
+  "id": "695a571d170d5a5297097c30dd073194975887cc809ba2351390c420f99be0f3",
+  "file": "communication-ict-digital-learning.html",
+  "number": 32,
+  "question": "A recorded lecture is usually",
+  "options": [
+    "Synchronous",
+    "Asynchronous",
+    "Face-to-face only",
+    "A live broadcast"
+  ],
+  "answerIndex": 1,
+  "explanation": "Learners can access recorded lectures at different times.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T11:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "75d1f75db4123c4a95676cdc425166d96ec0cf15df5902ff94764d1784b54406",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 42,
+  "question": "British Movement poets",
+  "options": [
+    "Surrealist automatism",
+    "Clarity, restraint, irony and suspicion of grand rhetorical excess",
+    "Medieval allegory revival",
+    "Rejection of ordinary speech"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Movement, including Larkin and Kingsley Amis, favoured accessible diction, formal control and scepticism.",
+  "topic": "Neoclassical & pre-Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T09:28:18.626Z"
+}

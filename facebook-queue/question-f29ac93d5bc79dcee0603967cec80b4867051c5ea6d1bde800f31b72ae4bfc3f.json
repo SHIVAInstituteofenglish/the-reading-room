@@ -1,0 +1,17 @@
+{
+  "id": "f29ac93d5bc79dcee0603967cec80b4867051c5ea6d1bde800f31b72ae4bfc3f",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 12,
+  "question": "[Borrowed Grammar]\nI inherit a language, but not its keys;\nI borrow its weather, alter its doors.\nEach word arrives with someone else's dust,\nAnd leaves my mouth changed by the road.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "The cracked cup catches dawn light even though it can no longer hold water.",
+    "The handless clock and regulating whistle embody time as an industrial discipline.",
+    "Countable harbour lights contrast with the uncountable names of the missing.",
+    "Keys, doors and weather figure language as a place inhabited and altered by speakers."
+  ],
+  "answerIndex": 3,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: Keys, doors and weather figure language as a place inhabited and altered by speakers. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in Borrowed Grammar. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "Borrowed Grammar · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T21:58:18.626Z"
+}

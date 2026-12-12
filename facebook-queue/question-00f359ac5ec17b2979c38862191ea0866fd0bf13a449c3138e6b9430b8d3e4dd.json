@@ -1,0 +1,17 @@
+{
+  "id": "00f359ac5ec17b2979c38862191ea0866fd0bf13a449c3138e6b9430b8d3e4dd",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 39,
+  "question": "‘The Leaden Echo and the Golden Echo’ chiefly meditates on:",
+  "options": [
+    "Beauty, time, loss and the promise of spiritual renewal",
+    "The pleasures of hunting",
+    "The life of a medieval king",
+    "The history of Oxford"
+  ],
+  "answerIndex": 0,
+  "explanation": "The paired lyrics consider the fading of physical beauty and the possibility of its spiritual transfiguration.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T12:58:18.626Z"
+}

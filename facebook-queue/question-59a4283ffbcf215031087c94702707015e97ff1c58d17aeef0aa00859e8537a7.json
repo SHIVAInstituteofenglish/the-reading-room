@@ -1,0 +1,17 @@
+{
+  "id": "59a4283ffbcf215031087c94702707015e97ff1c58d17aeef0aa00859e8537a7",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 11,
+  "question": "The five tinai in Sangam poetics are",
+  "options": [
+    "Five Sanskrit metres",
+    "Five stages of translation",
+    "Landscape-linked poetic situations",
+    "Five dramatic genres"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tinai links kurinji, mullai, marutam, neytal and palai landscapes with characteristic situations and moods.",
+  "topic": "Tamil poetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T23:28:18.626Z"
+}

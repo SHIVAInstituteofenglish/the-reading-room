@@ -1,0 +1,17 @@
+{
+  "id": "8a12295fc4ee2f6a2ec5ba663180b4cf891cc2c8de90ffcfcb6b7d9bbc8e5ab7",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 37,
+  "question": "The Large Cool Store examines?",
+  "options": [
+    "Consumer goods, clothing and class",
+    "A rural parish",
+    "Classical epic",
+    "Seafaring decline"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem observes cheap clothes in a shop and the social aspirations attached to them.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T03:58:18.626Z"
+}

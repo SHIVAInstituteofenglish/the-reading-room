@@ -1,0 +1,17 @@
+{
+  "id": "7a7fd706d2625e4b7a10759e7c3636ae88e214c65b867dd63217fdc59774ffee",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 41,
+  "question": "Comic understatement recounts devastating loss. The contrast can:",
+  "options": [
+    "intensify grief through emotional restraint.",
+    "prove the loss is insignificant.",
+    "make the poem purely comic.",
+    "show the speaker feels nothing."
+  ],
+  "answerIndex": 0,
+  "explanation": "Understatement may be defensive or controlled; restraint can intensify rather than cancel grief.",
+  "topic": "Affect",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T09:28:18.626Z"
+}

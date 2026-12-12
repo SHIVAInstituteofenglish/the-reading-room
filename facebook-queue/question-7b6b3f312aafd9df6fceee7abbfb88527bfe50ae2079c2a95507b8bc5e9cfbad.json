@@ -1,0 +1,17 @@
+{
+  "id": "7b6b3f312aafd9df6fceee7abbfb88527bfe50ae2079c2a95507b8bc5e9cfbad",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 21,
+  "question": "Which pair of words is synonymous? Word set: imbue, permeate, efface, jettison.",
+  "options": [
+    "imbue — permeate",
+    "imbue — efface",
+    "permeate — efface",
+    "efface — jettison"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both convey spreading or saturating throughout.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T20:58:18.626Z"
+}

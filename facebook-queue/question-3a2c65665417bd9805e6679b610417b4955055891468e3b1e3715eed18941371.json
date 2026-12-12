@@ -1,0 +1,17 @@
+{
+  "id": "3a2c65665417bd9805e6679b610417b4955055891468e3b1e3715eed18941371",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 24,
+  "question": "The Lady of Shalott weaves images she sees through:",
+  "options": [
+    "A magic mirror",
+    "A stained-glass window",
+    "A telescope",
+    "A crystal ball"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Lady watches reflections in a mirror and weaves their images into her web, forbidden to look directly at the outside world.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T20:58:18.626Z"
+}

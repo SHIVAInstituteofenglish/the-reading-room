@@ -1,0 +1,17 @@
+{
+  "id": "6c4159294800f47bd8d51b4cd5298accb15edcb8429fd6d305acb1955720374b",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 7,
+  "question": "Who is credited with introducing blank verse into English poetry?",
+  "options": [
+    "Thomas Wyatt",
+    "Henry Howard, Earl of Surrey",
+    "Edmund Spenser",
+    "Philip Sidney"
+  ],
+  "answerIndex": 1,
+  "explanation": "Surrey’s translations of Books II and IV of the Aeneid are early landmark uses of unrhymed iambic pentameter in English.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T08:58:18.626Z"
+}

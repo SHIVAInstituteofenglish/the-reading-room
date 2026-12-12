@@ -1,0 +1,17 @@
+{
+  "id": "811fb5745b080132e941c743715cb5ccabb0a178a8da1ad14b9ec920949c1dec",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 19,
+  "question": "Which poem evokes bearers carrying a woman in a palanquin?",
+  "options": [
+    "Village Song",
+    "Indian Weavers",
+    "Palanquin Bearers",
+    "The Pardah Nashin"
+  ],
+  "answerIndex": 2,
+  "explanation": "‘Palanquin Bearers’ evokes the rhythmic movement of bearers carrying a woman.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T10:28:18.626Z"
+}

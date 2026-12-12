@@ -1,0 +1,17 @@
+{
+  "id": "c4d907672f9fc01650bc632b510f48f71941e7b2d9844627396dbf3b3c5ae9c4",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 19,
+  "question": "Empty homes, changed signs and unfamiliar ships represent migration. Read these as:",
+  "options": [
+    "Rhyme evidence",
+    "Biography only",
+    "Spatial signs of community change",
+    "Pastoral stasis"
+  ],
+  "answerIndex": 2,
+  "explanation": "The built environment registers migration through absence and transformation.",
+  "topic": "Place",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T05:58:18.626Z"
+}

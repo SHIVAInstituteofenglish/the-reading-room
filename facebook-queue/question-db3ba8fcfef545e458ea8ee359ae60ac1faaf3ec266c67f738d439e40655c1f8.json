@@ -1,0 +1,17 @@
+{
+  "id": "db3ba8fcfef545e458ea8ee359ae60ac1faaf3ec266c67f738d439e40655c1f8",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 24,
+  "question": "Which figure in Manfred is associated with the protagonist’s lost love and secret past?",
+  "options": [
+    "Astarte",
+    "Una",
+    "Claribel",
+    "Belinda"
+  ],
+  "answerIndex": 0,
+  "explanation": "Astarte is the dead beloved whose name Manfred invokes in the supernatural scenes.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T16:28:18.626Z"
+}

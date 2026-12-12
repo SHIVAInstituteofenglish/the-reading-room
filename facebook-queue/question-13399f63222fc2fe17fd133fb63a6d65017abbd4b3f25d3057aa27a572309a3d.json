@@ -1,0 +1,17 @@
+{
+  "id": "13399f63222fc2fe17fd133fb63a6d65017abbd4b3f25d3057aa27a572309a3d",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 48,
+  "question": "How many lines are in ottava rima, and what is its scheme?",
+  "options": [
+    "Six lines, AABBCC",
+    "Eight lines, ABABABCC",
+    "Ten lines, ABAB CDCD EE",
+    "Four lines, ABCB"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ottava rima is an eight-line stanza, usually rhyming ABABABCC.",
+  "topic": "Ottava rima",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T11:28:18.626Z"
+}

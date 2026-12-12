@@ -1,0 +1,17 @@
+{
+  "id": "54e5fb5a7d75c9f77ed119854bafc378a18356325f91a72cf31ad72ccaebcad1",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 29,
+  "question": "The central insight of ‘Spring and Fall’ is that:",
+  "options": [
+    "Grief for seasonal change anticipates grief for human mortality",
+    "Children are incapable of sorrow",
+    "Nature is unaffected by death",
+    "The speaker rejects all religious belief"
+  ],
+  "answerIndex": 0,
+  "explanation": "The child’s sadness about falling leaves becomes a sign of the deeper human awareness of mortality.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T07:58:18.626Z"
+}

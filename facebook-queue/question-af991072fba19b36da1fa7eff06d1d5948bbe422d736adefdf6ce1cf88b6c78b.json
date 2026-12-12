@@ -1,0 +1,17 @@
+{
+  "id": "af991072fba19b36da1fa7eff06d1d5948bbe422d736adefdf6ce1cf88b6c78b",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 23,
+  "question": "PASSAGE 5: The Monsoon Classroom\nThe blackboard clouds with maps of rain;\na child translates the falling sky.\nThe textbook names a distant stream;\nthe village well replies nearby.\n\nWhich concept names knowledge developed through long relationships with local environments?:",
+  "options": [
+    "Objective correlative",
+    "Inscape",
+    "Traditional ecological knowledge",
+    "Negative capability"
+  ],
+  "answerIndex": 2,
+  "explanation": "Traditional ecological knowledge refers to knowledge developed through sustained relationships with local environments. The well and village memory represent situated understanding. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Monsoon Classroom · Ecocriticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T04:28:18.626Z"
+}

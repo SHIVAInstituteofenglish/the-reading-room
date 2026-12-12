@@ -1,0 +1,17 @@
+{
+  "id": "248ec2f1ea7840817f79eb55caa2adf9cf460ebcc9b18a4fb250d8351febf24d",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 38,
+  "question": "Who wrote Ulysses (1842), the dramatic monologue?",
+  "options": [
+    "Robert Browning",
+    "Alfred, Lord Tennyson",
+    "Matthew Arnold",
+    "Dante Gabriel Rossetti"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tennyson’s Ulysses appeared in the 1842 volume and presents the ageing hero’s desire for continued experience.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T00:28:18.626Z"
+}

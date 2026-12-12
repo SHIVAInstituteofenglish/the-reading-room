@@ -1,0 +1,17 @@
+{
+  "id": "65237bd7086f950faf90513e7beb4bb0f18d17784bb70c725bf8feb6036754fa",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 42,
+  "question": "The Country Parson chiefly concerns",
+  "options": [
+    "The duties of an ideal parish priest",
+    "Education of a prince",
+    "Courtly love",
+    "English monarchy"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Priest to the Temple describes pastoral responsibilities and conduct.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T13:28:18.626Z"
+}

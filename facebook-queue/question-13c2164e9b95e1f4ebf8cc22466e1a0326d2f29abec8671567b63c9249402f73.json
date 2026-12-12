@@ -1,0 +1,17 @@
+{
+  "id": "13c2164e9b95e1f4ebf8cc22466e1a0326d2f29abec8671567b63c9249402f73",
+  "file": "research-aptitude.html",
+  "number": 17,
+  "question": "In that study, writing score is",
+  "options": [
+    "Dependent variable",
+    "Independent variable",
+    "Sampling frame",
+    "Control group"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is the measured outcome.",
+  "topic": "Variables",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T20:58:18.626Z"
+}

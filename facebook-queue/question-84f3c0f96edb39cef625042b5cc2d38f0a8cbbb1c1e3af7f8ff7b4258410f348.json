@@ -1,0 +1,17 @@
+{
+  "id": "84f3c0f96edb39cef625042b5cc2d38f0a8cbbb1c1e3af7f8ff7b4258410f348",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 35,
+  "question": "Tamil Sangam poetry is conventionally divided into akam and puram, where akam concerns",
+  "options": [
+    "Religious law and grammar",
+    "Only agriculture",
+    "Interior or love experience; puram concerns public life, war and praise",
+    "Comedy and tragedy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Akam explores interior, especially erotic and emotional, experience through landscape conventions; puram treats public, ethical, martial and social themes.",
+  "topic": "Classical Indian poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T13:58:18.626Z"
+}

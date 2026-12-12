@@ -1,0 +1,17 @@
+{
+  "id": "efa8bb728ff9b2fe1d302ec0d552bfc5ac39d9cbe7db6c56a24f1e7e7eddf830",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 6,
+  "question": "Thomas Wyatt is especially important for:",
+  "options": [
+    "introducing and adapting the Petrarchan sonnet",
+    "inventing blank verse for epic",
+    "creating the Spenserian stanza",
+    "establishing the heroic couplet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wyatt adapted Italian and Petrarchan sonnet conventions into English, helping establish the sonnet tradition.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T08:28:18.626Z"
+}

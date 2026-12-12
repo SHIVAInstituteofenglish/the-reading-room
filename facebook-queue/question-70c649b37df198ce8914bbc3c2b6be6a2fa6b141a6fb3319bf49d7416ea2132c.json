@@ -1,0 +1,17 @@
+{
+  "id": "70c649b37df198ce8914bbc3c2b6be6a2fa6b141a6fb3319bf49d7416ea2132c",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 24,
+  "question": "Which tradition does Monna Innominata respond to?",
+  "options": [
+    "Elizabeth Barrett Browning",
+    "1872",
+    "1881",
+    "Petrarchan and Italian love poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rossetti reimagines the voice of the idealised female beloved.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-18T23:58:18.626Z"
+}

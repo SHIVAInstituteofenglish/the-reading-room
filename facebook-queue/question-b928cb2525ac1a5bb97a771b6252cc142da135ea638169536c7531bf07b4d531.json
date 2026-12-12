@@ -1,0 +1,17 @@
+{
+  "id": "b928cb2525ac1a5bb97a771b6252cc142da135ea638169536c7531bf07b4d531",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 34,
+  "question": "UNSEEN POEM 7: The Unsent Letter\nI wrote your address twice in rain,\nThen watched the ink become a shore.\nThe envelope grew light again;\nThe postman knocked at someone else's door.\n\nThe postman's arrival at someone else's door creates:",
+  "options": [
+    "A happy reunion",
+    "A comic confirmation",
+    "Quiet displacement and failed connection",
+    "A supernatural explanation"
+  ],
+  "answerIndex": 2,
+  "explanation": "The postman reaches another door. This small misdirection becomes an image of emotional and communicative displacement. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Unsent Letter · Ending",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T08:28:18.626Z"
+}

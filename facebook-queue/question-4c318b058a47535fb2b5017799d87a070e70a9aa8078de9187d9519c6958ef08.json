@@ -1,0 +1,17 @@
+{
+  "id": "4c318b058a47535fb2b5017799d87a070e70a9aa8078de9187d9519c6958ef08",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 8,
+  "question": "A major difficulty in translating oral poetry is that",
+  "options": [
+    "Oral poetry has no formal structure",
+    "One transcript always captures every version",
+    "Sound is irrelevant",
+    "Performance, memory, audience and variation may shape the text"
+  ],
+  "answerIndex": 3,
+  "explanation": "Oral poetry is shaped by performance and transmission; transcription may not preserve sound, gesture, audience interaction or variants.",
+  "topic": "Orality",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T21:58:18.626Z"
+}

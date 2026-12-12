@@ -1,0 +1,17 @@
+{
+  "id": "1c348d07fc73eaacea8f484cb573e7a03b4b0eea0e1dac4930c6b9ebfed96cf1",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 10,
+  "question": "Which Spenser work is an allegorical epic celebrating virtues through knights’ adventures?",
+  "options": [
+    "Muiopotmos",
+    "The Faerie Queene",
+    "Colin Clouts Come Home Againe",
+    "The Ruines of Time"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Faerie Queene is Spenser’s major unfinished allegorical epic; its first three books appeared in 1590 and three more in 1596.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T10:28:18.626Z"
+}

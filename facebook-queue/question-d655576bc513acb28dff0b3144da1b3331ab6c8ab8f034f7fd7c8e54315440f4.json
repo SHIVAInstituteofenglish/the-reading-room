@@ -1,0 +1,17 @@
+{
+  "id": "d655576bc513acb28dff0b3144da1b3331ab6c8ab8f034f7fd7c8e54315440f4",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 5,
+  "question": "A translator’s explanatory note is an example of",
+  "options": [
+    "Paratextual mediation",
+    "Metrical substitution",
+    "Dramatic irony",
+    "Free indirect discourse"
+  ],
+  "answerIndex": 0,
+  "explanation": "A translator’s note is paratextual material that provides context beyond the translated poem itself.",
+  "topic": "Translation theory",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T20:28:18.626Z"
+}

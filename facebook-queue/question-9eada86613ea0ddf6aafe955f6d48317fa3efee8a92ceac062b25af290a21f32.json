@@ -1,0 +1,17 @@
+{
+  "id": "9eada86613ea0ddf6aafe955f6d48317fa3efee8a92ceac062b25af290a21f32",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 16,
+  "question": "Which is the conventional scansion mark for a stressed syllable?",
+  "options": [
+    "x",
+    "u",
+    "∪",
+    "/"
+  ],
+  "answerIndex": 3,
+  "explanation": "A slash commonly marks a stressed syllable; x or breve marks an unstressed one.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T05:58:18.626Z"
+}

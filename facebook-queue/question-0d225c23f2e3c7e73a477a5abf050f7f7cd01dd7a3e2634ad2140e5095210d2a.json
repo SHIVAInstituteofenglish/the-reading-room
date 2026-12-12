@@ -1,0 +1,17 @@
+{
+  "id": "0d225c23f2e3c7e73a477a5abf050f7f7cd01dd7a3e2634ad2140e5095210d2a",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 19,
+  "question": "Euphuism is associated with",
+  "options": [
+    "plain Old English diction",
+    "Imagist economy",
+    "John Lyly’s elaborate, balanced and patterned prose style",
+    "Browning’s dramatic monologues"
+  ],
+  "answerIndex": 2,
+  "explanation": "Euphuism takes its name from Lyly’s Euphues and uses balanced clauses, antithesis and verbal ornament.",
+  "topic": "E",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T15:28:18.626Z"
+}

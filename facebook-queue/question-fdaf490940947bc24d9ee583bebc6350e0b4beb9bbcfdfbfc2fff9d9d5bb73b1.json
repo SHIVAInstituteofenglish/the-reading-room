@@ -1,0 +1,17 @@
+{
+  "id": "fdaf490940947bc24d9ee583bebc6350e0b4beb9bbcfdfbfc2fff9d9d5bb73b1",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 32,
+  "question": "Which poem explores a woman’s secluded life behind purdah?",
+  "options": [
+    "Village Song",
+    "Indian Weavers",
+    "The Lotus",
+    "The Pardah Nashin"
+  ],
+  "answerIndex": 3,
+  "explanation": "‘The Pardah Nashin’ explores the protected yet constrained life of a woman behind purdah.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T16:58:18.626Z"
+}

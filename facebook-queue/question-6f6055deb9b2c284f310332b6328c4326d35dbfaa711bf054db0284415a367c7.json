@@ -1,0 +1,17 @@
+{
+  "id": "6f6055deb9b2c284f310332b6328c4326d35dbfaa711bf054db0284415a367c7",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 23,
+  "question": "Match poet and collection: Plath; Heaney; Ramanujan; Mahapatra.",
+  "options": [
+    "North; Ariel; Relationship; The Striders",
+    "Ariel; North; The Striders; Relationship",
+    "The Striders; Relationship; Ariel; North",
+    "Relationship; The Striders; North; Ariel"
+  ],
+  "answerIndex": 1,
+  "explanation": "The collections are Ariel, North, The Striders and Relationship respectively; note that Ariel predates The Striders.",
+  "topic": "Match the Following",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T03:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "afc03a476a4479508fa7daea2a680bf0c0c8d4f6a2ec55ae610d9239dcbcb7b6",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 19,
+  "question": "Which pair of words is synonymous? Word set: idyllic, pastoral, lugubrious, maelstrom.",
+  "options": [
+    "pastoral — lugubrious",
+    "idyllic — maelstrom",
+    "idyllic — pastoral",
+    "lugubrious — maelstrom"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both can describe an idealised peaceful rural scene.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T19:58:18.626Z"
+}

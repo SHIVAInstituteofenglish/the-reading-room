@@ -1,0 +1,17 @@
+{
+  "id": "e573db60181e183c2b90f4a2196e73ad5fc01261517393b2a9ef284e91f6b9ba",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 34,
+  "question": "The Trees presents spring as?",
+  "options": [
+    "An escape from time",
+    "Renewal complicated by ageing and mortality",
+    "A warning against urban life",
+    "A political revolution"
+  ],
+  "answerIndex": 1,
+  "explanation": "Seasonal renewal is complicated by the trees’ own ageing and the passage of time.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T02:28:18.626Z"
+}

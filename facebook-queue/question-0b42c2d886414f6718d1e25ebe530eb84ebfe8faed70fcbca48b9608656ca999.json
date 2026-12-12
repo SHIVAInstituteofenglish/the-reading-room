@@ -1,0 +1,17 @@
+{
+  "id": "0b42c2d886414f6718d1e25ebe530eb84ebfe8faed70fcbca48b9608656ca999",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 28,
+  "question": "Sadharanikarana denotes",
+  "options": [
+    "A Sanskrit metre",
+    "Division of a play into acts",
+    "Aesthetic universalisation beyond private attachment",
+    "Literal imitation of an individual’s feelings"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sadharanikarana makes represented emotions universally available by loosening narrowly personal interests.",
+  "topic": "Rasa",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T05:28:18.626Z"
+}

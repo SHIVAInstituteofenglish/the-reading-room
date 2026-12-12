@@ -1,0 +1,17 @@
+{
+  "id": "fed31c4024312f5ca07c4e20808031dd1efe8ed9879e3c3ae3be750a425429c2",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 43,
+  "question": "UNSEEN POEM 9: Salt Wind\nThe salt wind worries at the gate;\nA boat returns without its sail.\nWe leave one lamp awake till late,\nThough no one asks about the gale.\n\nThe lamp kept awake until late most plausibly signifies:",
+  "options": [
+    "Commercial prosperity",
+    "A warning to ships only",
+    "Waiting, care or hope",
+    "Electrical infrastructure"
+  ],
+  "answerIndex": 2,
+  "explanation": "The lamp remains lit without a direct request. It suggests vigilance and emotional readiness, though the awaited person is unnamed. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Salt Wind · Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T12:58:18.626Z"
+}

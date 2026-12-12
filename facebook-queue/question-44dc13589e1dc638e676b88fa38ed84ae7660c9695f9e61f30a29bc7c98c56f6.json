@@ -1,0 +1,17 @@
+{
+  "id": "44dc13589e1dc638e676b88fa38ed84ae7660c9695f9e61f30a29bc7c98c56f6",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 46,
+  "question": "How was Ancient Ballads first published?",
+  "options": [
+    "In 1876 with A Sheaf",
+    "Posthumously in 1882 with Gosse’s memoir",
+    "In French in 1879",
+    "By Dutt in 1877"
+  ],
+  "answerIndex": 1,
+  "explanation": "The 1882 collection was accompanied by Edmund Gosse’s introductory memoir.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T03:58:18.626Z"
+}

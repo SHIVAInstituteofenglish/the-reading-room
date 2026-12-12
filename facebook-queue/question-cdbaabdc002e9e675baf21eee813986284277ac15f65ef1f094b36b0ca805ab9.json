@@ -1,0 +1,17 @@
+{
+  "id": "cdbaabdc002e9e675baf21eee813986284277ac15f65ef1f094b36b0ca805ab9",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 25,
+  "question": "Which statement about Satan in Paradise Lost is most critically responsible?",
+  "options": [
+    "He is the poem's uncomplicated moral hero",
+    "His rhetorical grandeur is compelling but morally compromised",
+    "He is absent after Book I",
+    "He is presented only as comic relief"
+  ],
+  "answerIndex": 1,
+  "explanation": "Satan's charisma and eloquence can attract readers, but the poem exposes the pride, self-deception and destructive consequences beneath them.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T13:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e35ad5978a40ffb61f0f320cecb3c29ddb82c909594b761cda8d04d4d97da142",
+  "file": "chronology-matching-practice.html",
+  "number": 11,
+  "question": "Which sequence correctly orders these novels?",
+  "options": [
+    "Heart of Darkness → A Portrait of the Artist as a Young Man → Mrs Dalloway → To the Lighthouse",
+    "A Portrait of the Artist as a Young Man → Heart of Darkness → To the Lighthouse → Mrs Dalloway",
+    "Mrs Dalloway → Heart of Darkness → A Portrait of the Artist → To the Lighthouse",
+    "To the Lighthouse → Mrs Dalloway → Heart of Darkness → A Portrait of the Artist"
+  ],
+  "answerIndex": 0,
+  "explanation": "Heart of Darkness (1899), A Portrait (1916), Mrs Dalloway (1925), To the Lighthouse (1927).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T15:58:18.626Z"
+}

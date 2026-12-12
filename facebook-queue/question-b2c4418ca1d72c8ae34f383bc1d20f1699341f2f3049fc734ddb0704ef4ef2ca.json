@@ -1,0 +1,17 @@
+{
+  "id": "b2c4418ca1d72c8ae34f383bc1d20f1699341f2f3049fc734ddb0704ef4ef2ca",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 14,
+  "question": "In Plato’s critique, what is a central danger of poetic imitation?",
+  "options": [
+    "It always produces scientific knowledge",
+    "It can shape the emotions and beliefs while remaining distant from knowledge",
+    "It eliminates the influence of emotion",
+    "It is incapable of representing action"
+  ],
+  "answerIndex": 1,
+  "explanation": "Plato questions poetry’s moral influence and its distance from truth because imitation represents appearances rather than knowledge.",
+  "topic": "Classical criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T23:28:18.626Z"
+}

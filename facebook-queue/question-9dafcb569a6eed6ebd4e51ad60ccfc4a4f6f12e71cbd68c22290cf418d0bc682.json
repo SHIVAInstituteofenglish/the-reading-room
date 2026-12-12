@@ -1,0 +1,17 @@
+{
+  "id": "9dafcb569a6eed6ebd4e51ad60ccfc4a4f6f12e71cbd68c22290cf418d0bc682",
+  "file": "chronology-400-world-literature.html",
+  "number": 15,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Faust, Part One; War and Peace; A Doll's House; The Metamorphosis",
+  "options": [
+    "Faust, Part One (1808) → War and Peace (1869) → A Doll's House (1879) → The Metamorphosis (1915)",
+    "The Metamorphosis (1915) → A Doll's House (1879) → War and Peace (1869) → Faust, Part One (1808)",
+    "War and Peace (1869) → Faust, Part One (1808) → A Doll's House (1879) → The Metamorphosis (1915)",
+    "Faust, Part One (1808) → A Doll's House (1879) → War and Peace (1869) → The Metamorphosis (1915)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Faust, Part One (1808) → War and Peace (1869) → A Doll's House (1879) → The Metamorphosis (1915). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T19:58:18.626Z"
+}

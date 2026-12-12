@@ -1,0 +1,17 @@
+{
+  "id": "f9c2ebc4853f839ad44ed40a4f6109ead9656d0bec278df8ec21574d2bf25dcd",
+  "file": "poetry-prosody/tests/toru-dutt.html",
+  "number": 23,
+  "question": "‘Savitri’ derives from a story in:",
+  "options": [
+    "The Jataka tales",
+    "The Iliad",
+    "The Mahabharata",
+    "The Aeneid"
+  ],
+  "answerIndex": 2,
+  "explanation": "Savitri and Satyavan is a narrative in the Mahabharata.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T16:28:18.626Z"
+}

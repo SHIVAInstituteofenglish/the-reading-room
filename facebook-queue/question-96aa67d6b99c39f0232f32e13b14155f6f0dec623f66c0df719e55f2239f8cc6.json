@@ -1,0 +1,17 @@
+{
+  "id": "96aa67d6b99c39f0232f32e13b14155f6f0dec623f66c0df719e55f2239f8cc6",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 21,
+  "question": "Pope's Odyssey translation (1725–26) involved collaboration with:",
+  "options": [
+    "Jonathan Swift and John Gay",
+    "William Broome and Elijah Fenton",
+    "Joseph Addison and Richard Steele",
+    "Thomas Parnell and Matthew Prior"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope translated the Odyssey with the assistance of William Broome and Elijah Fenton, who translated portions of the poem.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T18:28:18.626Z"
+}

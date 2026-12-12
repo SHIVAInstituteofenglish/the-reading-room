@@ -1,0 +1,17 @@
+{
+  "id": "18f052740d16fbe335d1310a3a7a9cdddf0f78ca50e4ac2d66d2365a665faec5",
+  "file": "poetry-prosody/tests/john-donne.html",
+  "number": 29,
+  "question": "In 'Batter my heart', the speaker asks God to",
+  "options": [
+    "Leave him alone",
+    "Break and remake him",
+    "Give political power",
+    "Restore his estates"
+  ],
+  "answerIndex": 1,
+  "explanation": "The paradoxical prayer seeks forceful spiritual liberation.",
+  "topic": "John Donne",
+  "kind": "question",
+  "scheduledAt": "2027-01-31T12:58:18.626Z"
+}

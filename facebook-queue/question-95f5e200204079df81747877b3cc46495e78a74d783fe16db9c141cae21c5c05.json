@@ -1,0 +1,17 @@
+{
+  "id": "95f5e200204079df81747877b3cc46495e78a74d783fe16db9c141cae21c5c05",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 13,
+  "question": "THEORY PASSAGE 3: The Surveyor's Song\nHe drew a border through the field\nand named the line a natural seam.\nThe old road kept its older word;\nthe map grew certain as a dream.\n\nWhich concept is most useful for analysing the authority to name and represent colonised spaces?",
+  "options": [
+    "Objective correlative",
+    "Intentional fallacy",
+    "Colonial discourse",
+    "Affective fallacy"
+  ],
+  "answerIndex": 2,
+  "explanation": "Colonial discourse describes systems of representation through which colonial power classifies, names and claims authority over people and places. The surveyor's map performs this kind of ordering. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Surveyor's Song · Concept",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T08:58:18.626Z"
+}

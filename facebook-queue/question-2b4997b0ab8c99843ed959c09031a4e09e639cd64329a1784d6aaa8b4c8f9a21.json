@@ -1,0 +1,17 @@
+{
+  "id": "2b4997b0ab8c99843ed959c09031a4e09e639cd64329a1784d6aaa8b4c8f9a21",
+  "file": "chronology-400-world-literature.html",
+  "number": 1,
+  "question": "Who wrote The Divine Comedy?",
+  "options": [
+    "Dante Alighieri",
+    "Miguel de Cervantes",
+    "Johann Wolfgang von Goethe",
+    "Leo Tolstoy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dante Alighieri is the author of The Divine Comedy. This work is associated with Medieval Italian literature.",
+  "topic": "Author and work",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T12:58:18.626Z"
+}

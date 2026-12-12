@@ -1,0 +1,17 @@
+{
+  "id": "42907daef92c59faefc26573e568730703b599bee49399ac269745e07301d42e",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 29,
+  "question": "35 percent of 800 equals",
+  "options": [
+    "240",
+    "260",
+    "280",
+    "320"
+  ],
+  "answerIndex": 2,
+  "explanation": "0.35 multiplied by 800 equals 280.",
+  "topic": "Data interpretation",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T06:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "151cdabd2506e9b6780b936b0e4813432d6ed5d38ef5bc3041cc7b55e50a111a",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 16,
+  "question": "The In Memoriam stanza uses",
+  "options": [
+    "unrhymed pentameter",
+    "terza rima",
+    "ottava rima",
+    "ABBA rhyme and iambic tetrameter"
+  ],
+  "answerIndex": 3,
+  "explanation": "The ABBA quatrain gives the sequence its meditative form.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T18:28:18.626Z"
+}

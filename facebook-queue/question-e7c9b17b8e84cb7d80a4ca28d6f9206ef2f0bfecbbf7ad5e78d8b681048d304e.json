@@ -1,0 +1,17 @@
+{
+  "id": "e7c9b17b8e84cb7d80a4ca28d6f9206ef2f0bfecbbf7ad5e78d8b681048d304e",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 27,
+  "question": "Which Wordsworth poem begins with the speaker comparing himself to a solitary figure among Highland reapers?",
+  "options": [
+    "Michael",
+    "The Solitary Reaper",
+    "Resolution and Independence",
+    "The Female Vagrant"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Solitary Reaper presents a Highland girl singing while she reaps; the speaker carries the song's remembered music away.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T00:58:18.626Z"
+}

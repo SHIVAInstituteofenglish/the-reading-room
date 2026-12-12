@@ -1,0 +1,17 @@
+{
+  "id": "4d2bec998adc6a70092e546ba14020536c7c2f40bb2f2eaa06f623cef2ef1683",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 29,
+  "question": "The “rough beast” is ominous because it",
+  "options": [
+    "turns revelation into a threatening annunciation",
+    "is a benevolent angel",
+    "is certainly one historical person",
+    "restores pastoral peace"
+  ],
+  "answerIndex": 0,
+  "explanation": "The beast makes the language of revelation unsettling and ambiguous.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T00:58:18.626Z"
+}

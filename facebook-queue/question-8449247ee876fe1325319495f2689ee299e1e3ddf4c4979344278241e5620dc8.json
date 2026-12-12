@@ -1,0 +1,17 @@
+{
+  "id": "8449247ee876fe1325319495f2689ee299e1e3ddf4c4979344278241e5620dc8",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-voices-translation.html",
+  "number": 12,
+  "question": "Amrita Pritam’s ‘Ajj Aakhaan Waris Shah Nu’ invokes Waris Shah in response to",
+  "options": [
+    "The Bengal Renaissance",
+    "The Emergency of 1975",
+    "The Non-Cooperation Movement",
+    "The violence and displacement of Partition"
+  ],
+  "answerIndex": 3,
+  "explanation": "Pritam addresses the Punjabi Sufi poet Waris Shah as witness to the suffering of Punjab during Partition.",
+  "topic": "Regional voices",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T23:58:18.626Z"
+}

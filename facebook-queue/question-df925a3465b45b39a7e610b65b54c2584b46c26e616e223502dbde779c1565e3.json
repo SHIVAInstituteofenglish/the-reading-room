@@ -1,0 +1,17 @@
+{
+  "id": "df925a3465b45b39a7e610b65b54c2584b46c26e616e223502dbde779c1565e3",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 17,
+  "question": "Arnold’s Balder Dead (1855) is based on:",
+  "options": [
+    "Norse mythology",
+    "Arthurian romance",
+    "The Mahabharata",
+    "The biblical Book of Job"
+  ],
+  "answerIndex": 0,
+  "explanation": "Balder Dead adapts the Norse myth of Balder’s death and the failure of the gods to secure his return.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T14:58:18.626Z"
+}

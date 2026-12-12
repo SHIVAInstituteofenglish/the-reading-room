@@ -1,0 +1,17 @@
+{
+  "id": "c3cacd428b24fa06b6eb53d7e28d0eea58d8342b96ca2a2c6a7da56bf6d73570",
+  "file": "poetry-prosody/tests/poetry-major-poems-quotations-allusions.html",
+  "number": 32,
+  "question": "Who wrote Love (III)?",
+  "options": [
+    "William Shakespeare",
+    "Percy Bysshe Shelley",
+    "John Keats",
+    "George Herbert"
+  ],
+  "answerIndex": 3,
+  "explanation": "Love (III) is a major poem by George Herbert.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-03-02T18:58:18.626Z"
+}

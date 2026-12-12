@@ -1,0 +1,17 @@
+{
+  "id": "37ff4b9ef115996054bf913e6a060888685eebc592a401a3b8f96ce17fc448d4",
+  "file": "poetry-prosody/tests/jayanta-mahapatra.html",
+  "number": 50,
+  "question": "How should Mahapatra's first-person speakers be read?",
+  "options": [
+    "As narrators without uncertainty",
+    "As crafted poetic voices that may draw on experience but are not automatically identical with the author",
+    "As legally verified transcripts",
+    "As always unrelated fictional characters"
+  ],
+  "answerIndex": 1,
+  "explanation": "His poetry can be intimate in resonance, but close reading must attend to poetic construction and voice.",
+  "topic": "Critical method",
+  "kind": "question",
+  "scheduledAt": "2027-01-30T22:28:18.626Z"
+}

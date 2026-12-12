@@ -1,0 +1,17 @@
+{
+  "id": "0f0b736bda0a2d54073581c9d30a8a5f0288876af68ee7c130fe98321e7e67f9",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 41,
+  "question": "The Defence of Guenevere (1858) was written by:",
+  "options": [
+    "Dante Gabriel Rossetti",
+    "William Morris",
+    "Christina Rossetti",
+    "Algernon Swinburne"
+  ],
+  "answerIndex": 1,
+  "explanation": "William Morris’s first volume, The Defence of Guenevere and Other Poems, appeared in 1858.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T01:58:18.626Z"
+}

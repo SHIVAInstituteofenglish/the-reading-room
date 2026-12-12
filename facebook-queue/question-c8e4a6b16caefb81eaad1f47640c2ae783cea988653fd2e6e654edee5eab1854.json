@@ -1,0 +1,17 @@
+{
+  "id": "c8e4a6b16caefb81eaad1f47640c2ae783cea988653fd2e6e654edee5eab1854",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 18,
+  "question": "Which university appointed Heaney Professor of Poetry?",
+  "options": [
+    "Cambridge",
+    "Oxford",
+    "Harvard",
+    "Queen’s University Belfast"
+  ],
+  "answerIndex": 1,
+  "explanation": "Heaney served as Professor of Poetry at the University of Oxford from 1989 to 1994.",
+  "topic": "Academic career",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T10:58:18.626Z"
+}

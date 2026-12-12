@@ -1,0 +1,17 @@
+{
+  "id": "9bb33597c578495f9e3b8ee627dca75a491e7f2b6dc174ad89e92ef56d91e4fb",
+  "file": "advanced-psychoanalysis-literary-theory-50-question-challenge.html",
+  "number": 50,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: a recurrent primordial pattern or image in the collective unconscious?",
+  "options": [
+    "binary oppositions",
+    "archetype",
+    "signifier and signified",
+    "langue and parole"
+  ],
+  "answerIndex": 1,
+  "explanation": "Use archetype, associated with Carl Jung. Archetypes are formal predispositions that appear through culturally varied images.",
+  "topic": "archetype",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T16:28:18.626Z"
+}

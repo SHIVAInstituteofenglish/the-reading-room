@@ -1,0 +1,17 @@
+{
+  "id": "13165620065031ca6dfc3a9f00cfe4057454ac62edfe286bfeaba9acc4a73373",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 49,
+  "question": "Who wrote The Orators (1932) and Another Time (1940)?",
+  "options": [
+    "W. H. Auden",
+    "Stephen Spender",
+    "Louis MacNeice",
+    "Cecil Day-Lewis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both works are by W. H. Auden, a central figure among the 1930s poets.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T05:58:18.626Z"
+}

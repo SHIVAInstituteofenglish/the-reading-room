@@ -1,0 +1,17 @@
+{
+  "id": "d140fa61780ae9bc2a1b7d8427002347da09942fb4ee87ea3250a967162fc71a",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 36,
+  "question": "Which interpretive principle best applies? An object gradually evokes grief without naming it. Eliot's concept",
+  "options": [
+    "Pathetic fallacy",
+    "Zeugma",
+    "Ballad metre",
+    "Objective correlative"
+  ],
+  "answerIndex": 3,
+  "explanation": "An objective correlative is a set of objects, situation or events that embodies an emotion.",
+  "topic": "Eliot and emotion",
+  "kind": "question",
+  "scheduledAt": "2027-02-17T08:28:18.626Z"
+}

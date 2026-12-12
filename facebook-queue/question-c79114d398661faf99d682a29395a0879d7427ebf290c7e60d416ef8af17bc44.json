@@ -1,0 +1,17 @@
+{
+  "id": "c79114d398661faf99d682a29395a0879d7427ebf290c7e60d416ef8af17bc44",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 26,
+  "question": "One poem ends in a closed couplet, another in a question. Compare:",
+  "options": [
+    "Line count",
+    "How closure shapes final judgement",
+    "Memorability",
+    "Punctuation alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Formal endings guide interpretation; openness can leave meaning unresolved.",
+  "topic": "Closure",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T09:28:18.626Z"
+}

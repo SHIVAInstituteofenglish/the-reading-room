@@ -1,0 +1,17 @@
+{
+  "id": "95ebfab2ee6bdeb79555086ccb177a12b64919846c75b246eb8dda0940e8056d",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 18,
+  "question": "Astrophil and Stella was first published in which year?",
+  "options": [
+    "1580",
+    "1586",
+    "1591",
+    "1598"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sequence appeared in print in 1591, five years after Sidney's death.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T11:58:18.626Z"
+}

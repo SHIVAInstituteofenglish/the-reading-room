@@ -1,0 +1,17 @@
+{
+  "id": "73b139b229132795a1fff9c0b030c31440da4076a3c6206e308f22350bc2d7a9",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 11,
+  "question": "British Romantic movement",
+  "options": [
+    "Classical rules and decorum",
+    "Rejection of nature",
+    "Imagination, emotion, nature, individual experience and creative freedom",
+    "Public political satire alone"
+  ],
+  "answerIndex": 2,
+  "explanation": "British Romanticism challenged neoclassical priorities and explored imagination, nature, subjectivity and memory.",
+  "topic": "Early modern schools",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T17:58:18.626Z"
+}

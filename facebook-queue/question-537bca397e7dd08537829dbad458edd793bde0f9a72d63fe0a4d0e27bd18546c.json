@@ -1,0 +1,17 @@
+{
+  "id": "537bca397e7dd08537829dbad458edd793bde0f9a72d63fe0a4d0e27bd18546c",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 15,
+  "question": "The Renaissance sonnet in English was significantly developed by:",
+  "options": [
+    "Thomas Wyatt and Henry Howard, Earl of Surrey",
+    "John Dryden and Alexander Pope",
+    "Wordsworth and Coleridge",
+    "Tennyson and Browning"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wyatt adapted Italian sonnet forms into English, while Surrey helped shape the English sonnet and blank verse.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T02:58:18.626Z"
+}

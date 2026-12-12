@@ -1,0 +1,17 @@
+{
+  "id": "d849b25738c0c6ef975682030d9e5306d1ae864afd5eac6620d4994b3b3a0cd6",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 14,
+  "question": "Which literary tradition or movement is most closely associated with Gabriela Mistral in this context?",
+  "options": [
+    "Modern African poetry",
+    "Latin American poetry",
+    "Indian lyric and spiritual poetry",
+    "Harlem Renaissance"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mistral’s Desolación appeared in 1922; she received the Nobel Prize in Literature in 1945.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T03:58:18.626Z"
+}

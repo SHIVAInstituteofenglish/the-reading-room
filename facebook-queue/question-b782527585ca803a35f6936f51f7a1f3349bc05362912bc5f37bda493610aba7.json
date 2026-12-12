@@ -1,0 +1,17 @@
+{
+  "id": "b782527585ca803a35f6936f51f7a1f3349bc05362912bc5f37bda493610aba7",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 46,
+  "question": "A comparison of rasa and catharsis should recognise that",
+  "options": [
+    "They are identical terms coined by Aristotle",
+    "They arise from different frameworks and are not simple equivalents",
+    "Both refer only to authorial intention",
+    "Neither concerns audiences"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both concern aesthetic experience but belong to different conceptual histories and are not synonyms.",
+  "topic": "Comparative aesthetics",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T17:28:18.626Z"
+}

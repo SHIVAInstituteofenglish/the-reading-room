@@ -1,0 +1,17 @@
+{
+  "id": "4d3052a2e79d5ba246377ad99c18fe0773b8c24f5a7673c2443c330a5d110294",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 50,
+  "question": "‘Dissociation of sensibility’ means:",
+  "options": [
+    "A split of rhyme and metre",
+    "Separation of thought and feeling",
+    "Drama divided into acts",
+    "Prose distinguished from verse"
+  ],
+  "answerIndex": 1,
+  "explanation": "Eliot argued that thought and feeling became separated after the metaphysical period.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-15T04:58:18.626Z"
+}

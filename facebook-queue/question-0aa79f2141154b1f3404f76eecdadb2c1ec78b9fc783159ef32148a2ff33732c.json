@@ -1,0 +1,17 @@
+{
+  "id": "0aa79f2141154b1f3404f76eecdadb2c1ec78b9fc783159ef32148a2ff33732c",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 42,
+  "question": "A border is “a line drawn by someone who never walked it.” Issue:",
+  "options": [
+    "Lyric and epic",
+    "Abstract boundaries versus lived experience",
+    "Internal rhyme",
+    "Elegy"
+  ],
+  "answerIndex": 1,
+  "explanation": "The line contrasts political abstraction with embodied movement. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Politics",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T17:28:18.626Z"
+}

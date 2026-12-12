@@ -1,0 +1,17 @@
+{
+  "id": "1edccffb812662626522dd8f1acf46534e4b6fc144f485a1a3e686ec4d5b1bf2",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 38,
+  "question": "Which feature is characteristic of many traditional ballads?",
+  "options": [
+    "Terza rima",
+    "Repetition and dialogue",
+    "A volta at line nine",
+    "A heroic couplet in every stanza"
+  ],
+  "answerIndex": 1,
+  "explanation": "Repetition, dialogue and incremental repetition are common ballad devices.",
+  "topic": "Ballad",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T06:28:18.626Z"
+}

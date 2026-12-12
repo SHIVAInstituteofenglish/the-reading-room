@@ -1,0 +1,17 @@
+{
+  "id": "2ef730aab37fab213e61a133e0adb4afe742ff087b5520f6f180824d11657c2a",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 34,
+  "question": "Archetypal criticism investigates",
+  "options": [
+    "Only author biography",
+    "Recurring myths, symbols and narrative patterns",
+    "Printing technology",
+    "Reader response without textual patterns"
+  ],
+  "answerIndex": 1,
+  "explanation": "Frye relates literary modes, symbols, myths and genres to recurring structures across literary history.",
+  "topic": "Archetypal criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T18:28:18.626Z"
+}

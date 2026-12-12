@@ -1,0 +1,17 @@
+{
+  "id": "5425b960a35dac62c91ccd43522f35e2623133a579db05a77f05cc04457bfb60",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 30,
+  "question": "Which poem in Rooms Are Never Finished takes its title from a New York hospital?",
+  "options": [
+    "Postcard from Kashmir",
+    "The Dacca Gauzes",
+    "A Nostalgist's Map",
+    "Lenox Hill"
+  ],
+  "answerIndex": 3,
+  "explanation": "Lenox Hill belongs to the elegiac and autobiographical world of Rooms Are Never Finished.",
+  "topic": "Rooms Are Never Finished",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T21:58:18.626Z"
+}

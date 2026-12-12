@@ -1,0 +1,17 @@
+{
+  "id": "edad2b382163745243739b75ef286976d4ab3d9b151110f62c65d1e986c8c7b2",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 37,
+  "question": "UNSEEN POEM 8: City at Five\nThe shutters rise like tired eyes;\nA kettle starts its small monsoon.\nThe buses comb the waking skies,\nAnd night withdraws without a tune.\n\nThe kettle's 'small monsoon' works by:",
+  "options": [
+    "Reporting a literal indoor flood",
+    "Using domestic sound to echo a larger weather cycle",
+    "Describing its manufacture",
+    "Rejecting the urban setting"
+  ],
+  "answerIndex": 1,
+  "explanation": "The kettle's hiss or boil becomes miniature weather. A seasonal phenomenon is compressed into ordinary domestic sound. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "City at Five · Metaphor",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T09:58:18.626Z"
+}

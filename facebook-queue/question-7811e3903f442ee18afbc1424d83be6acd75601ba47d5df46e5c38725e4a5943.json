@@ -1,0 +1,17 @@
+{
+  "id": "7811e3903f442ee18afbc1424d83be6acd75601ba47d5df46e5c38725e4a5943",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 66,
+  "question": "A p-value assumes the null is true and estimates probability of",
+  "options": [
+    "Alternative hypothesis being true",
+    "Data at least as extreme as observed",
+    "Sample being representative",
+    "Study being replicated"
+  ],
+  "answerIndex": 1,
+  "explanation": "A p-value is conditional on the null model.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T12:28:18.626Z"
+}

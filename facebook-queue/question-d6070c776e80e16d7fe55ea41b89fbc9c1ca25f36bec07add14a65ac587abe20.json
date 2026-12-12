@@ -1,0 +1,17 @@
+{
+  "id": "d6070c776e80e16d7fe55ea41b89fbc9c1ca25f36bec07add14a65ac587abe20",
+  "file": "poetry-prosody/tests/h-l-v-derozio.html",
+  "number": 50,
+  "question": "Which statement best summarises Derozio’s literary and historical importance?",
+  "options": [
+    "A late Victorian poet who founded Imagism",
+    "An early Indian English poet whose Romantic verse, patriotism and teaching helped shape Young Bengal",
+    "A Restoration dramatist known for heroic couplets",
+    "A modernist critic of the objective correlative"
+  ],
+  "answerIndex": 1,
+  "explanation": "Derozio’s importance lies in his early Indian English poetry, patriotic imagination, Romantic inheritance and influence as a radical teacher in colonial Calcutta.",
+  "topic": "Synthesis",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T19:28:18.626Z"
+}

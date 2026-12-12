@@ -1,0 +1,17 @@
+{
+  "id": "d9b7284be20d9222a048159943795644c853ccdeca9b5cd411b2723b582eeefa",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 17,
+  "question": "In scansion, the symbol x most commonly represents",
+  "options": [
+    "An unstressed syllable",
+    "A caesura",
+    "A rhyme",
+    "A foot boundary"
+  ],
+  "answerIndex": 0,
+  "explanation": "The x symbol conventionally marks an unstressed syllable.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T06:28:18.626Z"
+}

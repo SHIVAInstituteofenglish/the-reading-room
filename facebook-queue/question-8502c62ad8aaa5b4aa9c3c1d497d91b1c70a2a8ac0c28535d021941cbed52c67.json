@@ -1,0 +1,17 @@
+{
+  "id": "8502c62ad8aaa5b4aa9c3c1d497d91b1c70a2a8ac0c28535d021941cbed52c67",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 1,
+  "question": "Which feature most characteristically organises the Old English alliterative long line?",
+  "options": [
+    "A regular end-rhyme scheme",
+    "Two half-lines linked by alliteration and divided by a caesura",
+    "A fixed iambic pentameter pattern",
+    "A sequence of rhyming couplets"
+  ],
+  "answerIndex": 1,
+  "explanation": "The traditional Old English line has two half-lines separated by a caesura; stressed syllables and alliteration bind the structure.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T19:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "36c9c8a5a28b58f4bc19969ce0040d8d7cd39018c460fb1b3c825211ba06b89f",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 43,
+  "question": "[A Borrowed Face]\nThe mirror gives back a borrowed face;\nI test my name against its glass.\nOne voice says daughter, one says stranger,\nAnd neither fits the mouth I have.\n\nWhat tension most clearly organises the poem's movement?",
+  "options": [
+    "The city's development plan conflicts with the material persistence of older lives and nonhuman growth.",
+    "The house remembers while the people whose histories it holds remain unnamed.",
+    "The labels 'daughter' and 'stranger' compete, but neither adequately describes the speaker.",
+    "The surveyor's fixed line conflicts with the boatman's question about ownership and belonging."
+  ],
+  "answerIndex": 2,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The labels 'daughter' and 'stranger' compete, but neither adequately describes the speaker. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in A Borrowed Face. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "A Borrowed Face · tension",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T13:28:18.626Z"
+}

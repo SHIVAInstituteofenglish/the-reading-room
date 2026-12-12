@@ -1,0 +1,17 @@
+{
+  "id": "279147cee6b6290805612bcca438aa54d848d8b4d70455668d68869f6942ceb5",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 17,
+  "question": "Match Indian aesthetician and concept: Anandavardhana; Kuntaka; Vāmana; Kshemendra.",
+  "options": [
+    "Anandavardhana—Rīti; Kuntaka—Dhvani; Vāmana—Aucitya; Kshemendra—Vakrokti",
+    "Anandavardhana—Dhvani; Kuntaka—Vakrokti; Vāmana—Rīti; Kshemendra—Aucitya",
+    "Anandavardhana—Vakrokti; Kuntaka—Aucitya; Vāmana—Dhvani; Kshemendra—Rīti",
+    "Anandavardhana—Aucitya; Kuntaka—Rīti; Vāmana—Vakrokti; Kshemendra—Dhvani"
+  ],
+  "answerIndex": 1,
+  "explanation": "The four pairings respectively identify suggestion, oblique expression, style and propriety in classical Indian poetics.",
+  "topic": "Match the Following",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T00:58:18.626Z"
+}

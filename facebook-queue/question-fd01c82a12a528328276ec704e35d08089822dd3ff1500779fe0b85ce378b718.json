@@ -1,0 +1,17 @@
+{
+  "id": "fd01c82a12a528328276ec704e35d08089822dd3ff1500779fe0b85ce378b718",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 26,
+  "question": "Multiple voices in “The Waste Land” create",
+  "options": [
+    "one stable autobiography",
+    "fragmented modernist montage",
+    "a linear single-perspective plot",
+    "rejection of allusion"
+  ],
+  "answerIndex": 1,
+  "explanation": "The montage stages cultural discontinuity and partial connection.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T23:28:18.626Z"
+}

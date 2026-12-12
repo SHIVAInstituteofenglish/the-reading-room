@@ -1,0 +1,17 @@
+{
+  "id": "eb803d8b9ca9f90dd78c8f38710b4c060600e569a86ed16974ba3a4b7c7110b4",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 9,
+  "question": "The Rime of the Ancient Mariner was substantially revised for which edition of Lyrical Ballads?",
+  "options": [
+    "1800",
+    "1802",
+    "1805",
+    "1815"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coleridge revised the poem for the 1800 edition, adding marginal glosses and making other changes that altered the reading experience.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T04:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0c1439e054f5600869d994b84d4166f74c886974d15c2be857d7ee02fc0c3bf0",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 48,
+  "question": "Which literary tradition or movement is most closely associated with Tomas Tranströmer in this context?",
+  "options": [
+    "Russian poetry under Stalinism",
+    "Polish poetry",
+    "Russian Futurism",
+    "Swedish modern poetry"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tranströmer received the 2011 Nobel Prize for condensed images opening fresh perspectives on reality.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T20:58:18.626Z"
+}

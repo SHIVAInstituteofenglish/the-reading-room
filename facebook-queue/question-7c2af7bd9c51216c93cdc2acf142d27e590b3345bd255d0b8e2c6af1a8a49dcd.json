@@ -1,0 +1,17 @@
+{
+  "id": "7c2af7bd9c51216c93cdc2acf142d27e590b3345bd255d0b8e2c6af1a8a49dcd",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 24,
+  "question": "Two poems use a river, one for livelihood and one for historical violence. Compare:",
+  "options": [
+    "Same symbol means same thing",
+    "Count occurrences",
+    "Rank emotion",
+    "How context and voice shape distinct meanings"
+  ],
+  "answerIndex": 3,
+  "explanation": "Shared imagery does not guarantee shared meaning. The interpretation is grounded in the wording and immediate context rather than an unsupported universal assumption.",
+  "topic": "Comparison",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T08:28:18.626Z"
+}

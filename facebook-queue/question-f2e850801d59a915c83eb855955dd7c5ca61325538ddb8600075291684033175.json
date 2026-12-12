@@ -1,0 +1,17 @@
+{
+  "id": "f2e850801d59a915c83eb855955dd7c5ca61325538ddb8600075291684033175",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 23,
+  "question": "Which pair of words is synonymous? Word set: immutable, unchangeable, mercurial, malleable.",
+  "options": [
+    "unchangeable — mercurial",
+    "immutable — malleable",
+    "immutable — unchangeable",
+    "mercurial — malleable"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both mean incapable of change.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T21:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0fad40356c2c0665eee1cfd04aeb74402f48b432bcfce7d9f38d73763ed1efbe",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 39,
+  "question": "PASSAGE 8: The Hill's Testimony\nThe road arrives with numbered stones;\nthe forest loses one more name.\nA grandmother knows each bend;\nthe surveyor calls them all the same.\n\nThe grandmother's knowledge is:",
+  "options": [
+    "A universal survey grid",
+    "A nostalgic fantasy",
+    "Embodied, place-specific memory",
+    "Official cartography"
+  ],
+  "answerIndex": 2,
+  "explanation": "Her knowledge is tied to repeated experience of particular bends and paths. It is embodied and local rather than an abstract grid. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Hill's Testimony · Knowledge systems",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T12:28:18.626Z"
+}

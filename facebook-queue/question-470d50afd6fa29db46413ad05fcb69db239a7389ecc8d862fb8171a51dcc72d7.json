@@ -1,0 +1,17 @@
+{
+  "id": "470d50afd6fa29db46413ad05fcb69db239a7389ecc8d862fb8171a51dcc72d7",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 10,
+  "question": "Which collection by Agha Shahid Ali explores Kashmir, absence, political violence and exile?",
+  "options": [
+    "Under Orion",
+    "The Country Without a Post Office",
+    "The Waste Land",
+    "The Golden Threshold"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Country Without a Post Office (1997) makes Kashmir central to a poetics of loss, memory, political violence and displacement.",
+  "topic": "Indian English poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T01:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "9c3bed2e5b5bd3a807c1b318adf6ccf95aa47dd41f1c0f10b3bea77493bfc6f2",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 14,
+  "question": "Match each author with the correct work: A. William Shakespeare; B. John Milton; C. Jonathan Swift; D. Mary Shelley",
+  "options": [
+    "William Shakespeare — Hamlet; John Milton — Paradise Lost; Jonathan Swift — Gulliver's Travels; Mary Shelley — Frankenstein",
+    "John Milton — Hamlet; William Shakespeare — Paradise Lost; Jonathan Swift — Gulliver's Travels; Mary Shelley — Frankenstein",
+    "William Shakespeare — Gulliver's Travels; John Milton — Hamlet; Jonathan Swift — Paradise Lost; Mary Shelley — Frankenstein",
+    "Mary Shelley — Frankenstein; Jonathan Swift — Gulliver's Travels; John Milton — Paradise Lost; William Shakespeare — Hamlet"
+  ],
+  "answerIndex": 0,
+  "explanation": "Correct matches: William Shakespeare — Hamlet; John Milton — Paradise Lost; Jonathan Swift — Gulliver's Travels; Mary Shelley — Frankenstein.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T06:58:18.626Z"
+}

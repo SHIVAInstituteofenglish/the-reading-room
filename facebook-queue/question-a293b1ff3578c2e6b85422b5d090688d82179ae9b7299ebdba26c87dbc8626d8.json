@@ -1,0 +1,17 @@
+{
+  "id": "a293b1ff3578c2e6b85422b5d090688d82179ae9b7299ebdba26c87dbc8626d8",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 35,
+  "question": "Which pair of words is synonymous? Word set: imprecation, malediction, benediction, panegyric.",
+  "options": [
+    "malediction — benediction",
+    "imprecation — panegyric",
+    "imprecation — malediction",
+    "benediction — panegyric"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both mean a curse.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T03:58:18.626Z"
+}

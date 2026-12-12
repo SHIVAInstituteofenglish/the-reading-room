@@ -1,0 +1,17 @@
+{
+  "id": "0a9367578cf9a1fc173781d8951943b95d51be765656f6bed93e9e4feced9903",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 13,
+  "question": "Who was the first Indian Nobel laureate in Literature?",
+  "options": [
+    "Rabindranath Tagore",
+    "Sarojini Naidu",
+    "Sri Aurobindo",
+    "R. K. Narayan"
+  ],
+  "answerIndex": 0,
+  "explanation": "Rabindranath Tagore is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T10:28:18.626Z"
+}

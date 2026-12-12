@@ -1,0 +1,15 @@
+{
+  "id": "b732043bef73beb9da3e971434ba5539b7827a2eea3f537b4f5ca9aa350ee813",
+  "file": "tests/poetry-prosody.html",
+  "number": 2,
+  "question": "Rhyme scheme of Shakespearean sonnet?",
+  "options": [
+    "ABBAABBA followed by varied sestet",
+    "ABAB CDCD EFEF GG"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-01T20:58:18.626Z"
+}

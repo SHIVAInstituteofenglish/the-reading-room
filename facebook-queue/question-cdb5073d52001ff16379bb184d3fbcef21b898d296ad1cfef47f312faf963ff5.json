@@ -1,0 +1,17 @@
+{
+  "id": "cdb5073d52001ff16379bb184d3fbcef21b898d296ad1cfef47f312faf963ff5",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 74,
+  "question": "A DOI provides",
+  "options": [
+    "Sample size",
+    "Persistent identifier for a digital scholarly object",
+    "Journal impact",
+    "Participant names"
+  ],
+  "answerIndex": 1,
+  "explanation": "A DOI persistently identifies a scholarly object.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T16:28:18.626Z"
+}

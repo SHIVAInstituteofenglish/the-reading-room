@@ -1,0 +1,17 @@
+{
+  "id": "00f65e202482bc913a0c3d5143a57e4fede9a49cc2432d7da66b6eeded87c14e",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 43,
+  "question": "Who theorised hybridity as a key feature of colonial cultural negotiation?",
+  "options": [
+    "Edward Said",
+    "Frantz Fanon",
+    "Homi K. Bhabha",
+    "Ngũgĩ wa Thiong’o"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hybridity describes ambivalent, negotiated cultural forms produced in colonial encounters and unsettles claims to cultural purity.",
+  "topic": "Postcolonial criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T22:58:18.626Z"
+}

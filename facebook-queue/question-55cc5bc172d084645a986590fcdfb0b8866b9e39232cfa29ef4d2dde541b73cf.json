@@ -1,0 +1,17 @@
+{
+  "id": "55cc5bc172d084645a986590fcdfb0b8866b9e39232cfa29ef4d2dde541b73cf",
+  "file": "poetry-prosody/tests/nissim-ezekiel.html",
+  "number": 42,
+  "question": "‘Babu English’ refers generally to:",
+  "options": [
+    "Sanskrit drama",
+    "Indian English shaped by local idiom",
+    "Old English dialect",
+    "American slang"
+  ],
+  "answerIndex": 1,
+  "explanation": "The term refers to locally inflected Indian English, used by Ezekiel for comic and social effects.",
+  "topic": "Language",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T04:28:18.626Z"
+}

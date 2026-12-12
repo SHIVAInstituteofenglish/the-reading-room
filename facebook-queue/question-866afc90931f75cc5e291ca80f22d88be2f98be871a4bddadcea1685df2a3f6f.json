@@ -1,0 +1,17 @@
+{
+  "id": "866afc90931f75cc5e291ca80f22d88be2f98be871a4bddadcea1685df2a3f6f",
+  "file": "chronology-matching-practice.html",
+  "number": 29,
+  "question": "Arrange these major English-language novels by publication, earliest to latest:",
+  "options": [
+    "Frankenstein → Jane Eyre → The Picture of Dorian Gray → Heart of Darkness",
+    "Jane Eyre → Frankenstein → Heart of Darkness → The Picture of Dorian Gray",
+    "Frankenstein → Jane Eyre → The Picture of Dorian Gray → Heart of Darkness",
+    "The Picture of Dorian Gray → Frankenstein → Jane Eyre → Heart of Darkness"
+  ],
+  "answerIndex": 0,
+  "explanation": "Frankenstein (1818), Jane Eyre (1847), Heart of Darkness (1899), and The Picture of Dorian Gray (1890/91). Chronologically, Dorian Gray precedes Heart of Darkness; therefore the correct order is Frankenstein, Jane Eyre, Dorian Gray, Heart of Darkness.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T00:58:18.626Z"
+}

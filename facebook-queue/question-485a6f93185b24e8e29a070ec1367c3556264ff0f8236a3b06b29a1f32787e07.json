@@ -1,0 +1,17 @@
+{
+  "id": "485a6f93185b24e8e29a070ec1367c3556264ff0f8236a3b06b29a1f32787e07",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 8,
+  "question": "“The child is father of the man” appears in which poem?",
+  "options": [
+    "“My Heart Leaps Up”",
+    "“Tintern Abbey”",
+    "“Ode to a Nightingale”",
+    "“The Prelude”"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wordsworth’s “My Heart Leaps Up” links childhood experience with the continuity of adult identity.",
+  "topic": "Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-02-21T20:28:18.626Z"
+}

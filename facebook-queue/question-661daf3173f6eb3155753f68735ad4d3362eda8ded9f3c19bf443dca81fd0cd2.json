@@ -1,0 +1,17 @@
+{
+  "id": "661daf3173f6eb3155753f68735ad4d3362eda8ded9f3c19bf443dca81fd0cd2",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 3,
+  "question": "Which Old English poem is generally classified as an elegy rather than a heroic narrative?",
+  "options": [
+    "The Wanderer",
+    "The Battle of Maldon",
+    "Beowulf",
+    "The Finnesburh Fragment"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Wanderer is an Old English elegy reflecting on exile, loss, transience and the search for stability.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T20:58:18.626Z"
+}

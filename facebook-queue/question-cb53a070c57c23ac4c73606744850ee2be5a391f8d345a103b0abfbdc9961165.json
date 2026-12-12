@@ -1,0 +1,17 @@
+{
+  "id": "cb53a070c57c23ac4c73606744850ee2be5a391f8d345a103b0abfbdc9961165",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 3,
+  "question": "Browning’s first verse drama, Strafford, was staged in:",
+  "options": [
+    "1837",
+    "1842",
+    "1849",
+    "1855"
+  ],
+  "answerIndex": 0,
+  "explanation": "Strafford was produced at the Covent Garden Theatre in 1837, with William Charles Macready in the title role.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T00:28:18.626Z"
+}

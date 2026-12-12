@@ -1,0 +1,17 @@
+{
+  "id": "c5d16e1be0099200d22dcd3f6f1895d301e2d3e66d9393c21c6dcf9d02cd21b1",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 17,
+  "question": "What was the publication status of The Prelude during Wordsworth's lifetime?",
+  "options": [
+    "Published in 1805",
+    "Published in 1814",
+    "Published posthumously in 1850",
+    "Published anonymously in 1798"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wordsworth worked on the poem for decades but did not publish it. His widow arranged its posthumous publication in 1850.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T19:58:18.626Z"
+}

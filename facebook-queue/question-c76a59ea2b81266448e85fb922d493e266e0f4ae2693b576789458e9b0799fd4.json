@@ -1,0 +1,17 @@
+{
+  "id": "c76a59ea2b81266448e85fb922d493e266e0f4ae2693b576789458e9b0799fd4",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 11,
+  "question": "Internal validity is strengthened by",
+  "options": [
+    "controlling confounds",
+    "larger fonts",
+    "prestigious journals",
+    "longer abstracts"
+  ],
+  "answerIndex": 0,
+  "explanation": "Controlling confounds improves causal inference.",
+  "topic": "Research",
+  "kind": "question",
+  "scheduledAt": "2026-12-29T21:58:18.626Z"
+}

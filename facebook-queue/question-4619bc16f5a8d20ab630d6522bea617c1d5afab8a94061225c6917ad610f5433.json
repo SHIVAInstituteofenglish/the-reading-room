@@ -1,0 +1,17 @@
+{
+  "id": "4619bc16f5a8d20ab630d6522bea617c1d5afab8a94061225c6917ad610f5433",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 35,
+  "question": "Which process forms ‘brunch’ from ‘breakfast’ and ‘lunch’?",
+  "options": [
+    "Backformation",
+    "Blending",
+    "Clipping",
+    "Conversion"
+  ],
+  "answerIndex": 1,
+  "explanation": "Blending combines parts of two words to form a new lexical item.",
+  "topic": "Linguistics",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T20:58:18.626Z"
+}

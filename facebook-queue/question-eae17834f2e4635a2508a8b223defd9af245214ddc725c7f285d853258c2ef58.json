@@ -1,0 +1,17 @@
+{
+  "id": "eae17834f2e4635a2508a8b223defd9af245214ddc725c7f285d853258c2ef58",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 1,
+  "question": "Chaucer’s memorial dream-vision for Blanche of Lancaster is:",
+  "options": [
+    "The House of Fame",
+    "The Book of the Duchess",
+    "The Parliament of Fowls",
+    "Troilus and Criseyde"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Book of the Duchess (c. 1368–72) is generally read as a memorial dream-vision for Blanche, wife of John of Gaunt.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T05:58:18.626Z"
+}

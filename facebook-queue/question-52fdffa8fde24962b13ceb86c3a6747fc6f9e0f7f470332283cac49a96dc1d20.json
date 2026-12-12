@@ -1,0 +1,17 @@
+{
+  "id": "52fdffa8fde24962b13ceb86c3a6747fc6f9e0f7f470332283cac49a96dc1d20",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 34,
+  "question": "All for Love reworks which Shakespeare play?",
+  "options": [
+    "Hamlet",
+    "Othello",
+    "Antony and Cleopatra",
+    "King Lear"
+  ],
+  "answerIndex": 2,
+  "explanation": "All for Love adapts Shakespeare's Antony and Cleopatra.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T16:28:18.626Z"
+}

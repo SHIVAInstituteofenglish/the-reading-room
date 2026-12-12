@@ -1,0 +1,17 @@
+{
+  "id": "2ba48cf6c118f1b1b7d36e969db66f23964fbc4fbb8c848ef0171d2d75645d6e",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 48,
+  "question": "The First World War is a crucial context for",
+  "options": [
+    "the emergence of the Spenserian stanza",
+    "the founding of the Pre-Raphaelite Brotherhood",
+    "the rise of the metaphysical poets",
+    "war poetry and Modernist disillusionment"
+  ],
+  "answerIndex": 3,
+  "explanation": "The war transformed literary responses to violence, nationhood and the breakdown of inherited ideals.",
+  "topic": "Historical context",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T03:58:18.626Z"
+}

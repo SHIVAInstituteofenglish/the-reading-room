@@ -1,0 +1,17 @@
+{
+  "id": "60f94ed0cd4c4c8af8c1e09cef673e181dad6e5d1b3c3fff9fd03d589a94d9b6",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 15,
+  "question": "Match term: enjambment; caesura; anaphora; synecdoche. I part for whole; II internal pause; III syntax across line-end; IV repeated beginnings.",
+  "options": [
+    "II, III, I, IV",
+    "IV, I, II, III",
+    "III, II, IV, I",
+    "I, IV, III, II"
+  ],
+  "answerIndex": 2,
+  "explanation": "Enjambment crosses line-end; caesura is internal pause; anaphora repeats beginnings; synecdoche uses part for whole or vice versa.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T12:58:18.626Z"
+}

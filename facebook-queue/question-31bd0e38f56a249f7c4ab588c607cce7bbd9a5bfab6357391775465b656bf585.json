@@ -1,0 +1,17 @@
+{
+  "id": "31bd0e38f56a249f7c4ab588c607cce7bbd9a5bfab6357391775465b656bf585",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 2,
+  "question": "Which statement accurately identifies Tennyson’s life dates?",
+  "options": [
+    "1809–1892",
+    "1795–1821",
+    "1812–1889",
+    "1805–1875"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tennyson lived from 1809 to 1892 and became one of the most influential Victorian poets.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T09:58:18.626Z"
+}

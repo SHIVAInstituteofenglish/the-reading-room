@@ -1,0 +1,15 @@
+{
+  "id": "5ae0c8176aaff3b6f12cf9960f291c1216f941af5264ceb071f1f40e365befad",
+  "file": "tests/literary-criticism-theory.html",
+  "number": 48,
+  "question": "Author of The Death of the Author?",
+  "options": [
+    "Jean-François Lyotard",
+    "Roland Barthes"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-04-01T18:58:18.626Z"
+}

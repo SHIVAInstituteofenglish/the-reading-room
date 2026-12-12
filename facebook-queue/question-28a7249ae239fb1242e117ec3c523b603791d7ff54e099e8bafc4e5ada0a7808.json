@@ -1,0 +1,17 @@
+{
+  "id": "28a7249ae239fb1242e117ec3c523b603791d7ff54e099e8bafc4e5ada0a7808",
+  "file": "poetry-prosody/tests/edmund-spenser.html",
+  "number": 18,
+  "question": "Duessa functions chiefly as an emblem of:",
+  "options": [
+    "Falsehood and deceptive appearance",
+    "Chastity",
+    "Temperance",
+    "True religion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Duessa is associated with falsehood, deception and misleading appearances.",
+  "topic": "Edmund Spenser",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T22:28:18.626Z"
+}

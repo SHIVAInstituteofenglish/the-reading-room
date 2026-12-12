@@ -1,0 +1,17 @@
+{
+  "id": "79b5e246c877969a7f9ebc8608aca43bdab0cfce7e811d05d305e60c389464e7",
+  "file": "poetry-prosody/tests/poetry-world-poetry-nobel-laureates-global-movements.html",
+  "number": 49,
+  "question": "Who wrote The Prophet?",
+  "options": [
+    "Kahlil Gibran",
+    "Harlem Renaissance",
+    "Negritude",
+    "Caribbean postcolonial epic"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Prophet (1923) is a sequence of poetic prose meditations on love, freedom, work, joy and sorrow.",
+  "topic": "Poets and major works",
+  "kind": "question",
+  "scheduledAt": "2027-03-07T21:28:18.626Z"
+}

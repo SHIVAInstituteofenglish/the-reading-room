@@ -1,0 +1,17 @@
+{
+  "id": "1cb509e04ff228ed63ef553e123ce102afbc532c2adc1c1ec8928b28630066c2",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 35,
+  "question": "The “affective fallacy” is associated with:",
+  "options": [
+    "Brooks and Warren",
+    "Richards and Ogden",
+    "Wimsatt and Beardsley",
+    "Leavis and Thompson"
+  ],
+  "answerIndex": 2,
+  "explanation": "Wimsatt and Beardsley warn against treating readers’ emotional effects as the standard for analysing a poem.",
+  "topic": "New Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T19:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e6189fadd40dbd4c5fb541908857ae42d3bc13a16a176a033ce56e730aeadfc3",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 35,
+  "question": "‘A Hindu to His Body’ explores:",
+  "options": [
+    "The body as a machine only",
+    "A conversion narrative",
+    "The body through Hindu cultural and philosophical inheritance",
+    "A soldier’s training"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem uses Hindu concepts and bodily imagery to consider identity and cultural inheritance.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T22:28:18.626Z"
+}

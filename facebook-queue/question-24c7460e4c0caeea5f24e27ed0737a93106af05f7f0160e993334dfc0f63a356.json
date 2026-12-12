@@ -1,0 +1,17 @@
+{
+  "id": "24c7460e4c0caeea5f24e27ed0737a93106af05f7f0160e993334dfc0f63a356",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 23,
+  "question": "Which volume of new and selected poems was published in 2002?",
+  "options": [
+    "Typed with One Finger",
+    "Serendip",
+    "Absences",
+    "John Nobody"
+  ],
+  "answerIndex": 2,
+  "explanation": "Typed with One Finger: New and Selected Poems appeared in 2002.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-21T01:28:18.626Z"
+}

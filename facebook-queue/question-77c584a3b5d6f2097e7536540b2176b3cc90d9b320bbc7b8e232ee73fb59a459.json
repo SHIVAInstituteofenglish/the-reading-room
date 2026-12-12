@@ -1,0 +1,17 @@
+{
+  "id": "77c584a3b5d6f2097e7536540b2176b3cc90d9b320bbc7b8e232ee73fb59a459",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 33,
+  "question": "A speaker describes a portrait, then addresses the painted figure. Which modes intersect?",
+  "options": [
+    "The claim must be tested against recurrence, contrast and local evidence.",
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant."
+  ],
+  "answerIndex": 0,
+  "explanation": "Ekphrasis moves towards apostrophe as the represented figure is addressed.",
+  "topic": "Ekphrasis",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T13:58:18.626Z"
+}

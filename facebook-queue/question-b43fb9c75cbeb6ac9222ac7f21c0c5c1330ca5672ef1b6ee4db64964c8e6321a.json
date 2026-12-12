@@ -1,0 +1,17 @@
+{
+  "id": "b43fb9c75cbeb6ac9222ac7f21c0c5c1330ca5672ef1b6ee4db64964c8e6321a",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 17,
+  "question": "Who conducted the experiments in Practical Criticism using poems without authorial or contextual cues?",
+  "options": [
+    "I. A. Richards",
+    "Cleanth Brooks",
+    "William Empson",
+    "F. R. Leavis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Richards presented poems without names or contexts to investigate interpretive habits and common misreadings.",
+  "topic": "Practical Criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T09:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "430bf0702b86eb3e2c3f7ec321e66074345c6433e5fe1a0baa4a852a93950228",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 46,
+  "question": "Which statement about Keats’s critical reception is responsible?",
+  "options": [
+    "Hostile reviews are discussed but are not a proven sole cause of his death",
+    "The Quarterly Review directly caused his tuberculosis",
+    "He was universally praised",
+    "He stopped writing after his first volume"
+  ],
+  "answerIndex": 0,
+  "explanation": "Keats received severe reviews, but his fatal illness was tuberculosis; criticism alone did not cause his death.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T23:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e3b47ba6f85bb4b114394715131296bb68a3d2fc7bab84b480033db09e8977d7",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 6,
+  "question": "What is the conventional structure of a Shakespearean sonnet?",
+  "options": [
+    "Four quatrains",
+    "Three quatrains and a closing couplet",
+    "Two sestets and a couplet",
+    "An octave and a sestet"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Shakespearean sonnet consists of three quatrains and a final couplet.",
+  "topic": "Sonnet",
+  "kind": "question",
+  "scheduledAt": "2027-02-13T14:28:18.626Z"
+}

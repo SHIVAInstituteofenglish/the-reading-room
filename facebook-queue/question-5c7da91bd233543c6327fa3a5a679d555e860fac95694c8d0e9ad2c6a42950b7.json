@@ -1,0 +1,17 @@
+{
+  "id": "5c7da91bd233543c6327fa3a5a679d555e860fac95694c8d0e9ad2c6a42950b7",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 40,
+  "question": "The metre of Paradise Lost is predominantly",
+  "options": [
+    "Heroic couplets",
+    "Rhymed trochaic tetrameter",
+    "Free verse",
+    "Unrhymed iambic pentameter"
+  ],
+  "answerIndex": 3,
+  "explanation": "Milton's epic is written in blank verse: unrhymed iambic pentameter.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T17:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e58ddc1d3cefe8e3068797e56bac830ac67bdad77165ace8aefc399d3e8ec672",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 47,
+  "question": "A poem ends with an image rather than a moral. The reader should:",
+  "options": [
+    "supply any preferred moral.",
+    "treat it as decoration.",
+    "infer implications from the image's relation to the whole text.",
+    "assume there is no argument."
+  ],
+  "answerIndex": 2,
+  "explanation": "An imagistic ending leaves meaning open but should be interpreted through patterns established across the poem.",
+  "topic": "Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T12:28:18.626Z"
+}

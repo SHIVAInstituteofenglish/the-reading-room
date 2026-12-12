@@ -1,0 +1,17 @@
+{
+  "id": "54ce6c6abe3a0dca30df14f2afbeeebcb1a06c0f36a35404e95358e1439b5d32",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 6,
+  "question": "English Bards and Scotch Reviewers (1809) is primarily a:",
+  "options": [
+    "Pastoral elegy",
+    "Satirical verse attack on contemporary writers and critics",
+    "Religious epic",
+    "Sonnet sequence"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem is a satirical response to literary criticism and targets several contemporary poets and reviewers.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T07:28:18.626Z"
+}

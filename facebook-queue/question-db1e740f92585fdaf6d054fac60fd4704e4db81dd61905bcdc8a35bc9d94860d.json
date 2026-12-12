@@ -1,0 +1,17 @@
+{
+  "id": "db1e740f92585fdaf6d054fac60fd4704e4db81dd61905bcdc8a35bc9d94860d",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 25,
+  "question": "In which year did Daruwalla retire from government service?",
+  "options": [
+    "1995",
+    "1987",
+    "1990",
+    "2000"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Sahitya Akademi chronology records his retirement in 1995.",
+  "topic": "Career",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T15:58:18.626Z"
+}

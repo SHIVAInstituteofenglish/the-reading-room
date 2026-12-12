@@ -1,0 +1,17 @@
+{
+  "id": "75b3371101973b7e7ef82885ec8e208cab0a701626795f0fbf2ff238802054aa",
+  "file": "poetry-prosody/tests/arun-kolatkar.html",
+  "number": 5,
+  "question": "Which statement correctly identifies art school attended?",
+  "options": [
+    "Sir J. J. School of Art, Bombay",
+    "Government College of Art, Calcutta",
+    "Mayo School, Lahore",
+    "Benares Hindu University"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct answer is Sir J. J. School of Art, Bombay. This detail is important for understanding Kolatkar's bilingual modernism, the publication history of his work, and its literary or cultural context.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-01-17T13:28:18.626Z"
+}

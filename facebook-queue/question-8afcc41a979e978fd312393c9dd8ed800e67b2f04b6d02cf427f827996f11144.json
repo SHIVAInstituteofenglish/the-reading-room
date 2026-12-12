@@ -1,0 +1,17 @@
+{
+  "id": "8afcc41a979e978fd312393c9dd8ed800e67b2f04b6d02cf427f827996f11144",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 46,
+  "question": "The signifier/signified distinction belongs to:",
+  "options": [
+    "Peirce",
+    "Saussure",
+    "Austin",
+    "Grice"
+  ],
+  "answerIndex": 1,
+  "explanation": "Saussure's linguistic sign joins a signifier (sound-image) and signified (concept).",
+  "topic": "Linguistics",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T02:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d470adf8bb00cdd067da68e1ea2075eb54f94c566c4e72f76e9ff141e945cd5f",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 4,
+  "question": "What was the name of the political and communal experiment Coleridge planned with Robert Southey?",
+  "options": [
+    "The Lake School",
+    "Pantisocracy",
+    "The Recluse",
+    "The Cisalpine Republic"
+  ],
+  "answerIndex": 1,
+  "explanation": "Coleridge and Southey planned a utopian community called Pantisocracy, intended to be established in America; the scheme was never realised.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T01:58:18.626Z"
+}

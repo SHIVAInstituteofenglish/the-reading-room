@@ -1,0 +1,17 @@
+{
+  "id": "01b8732ed255d4f1cea8fc9c053335397be592014205f4472c098dff91717d1b",
+  "file": "advanced-poststructuralism-literary-theory-50-question-challenge.html",
+  "number": 36,
+  "question": "Which scholar is most directly associated with power/knowledge?",
+  "options": [
+    "Claude Lévi-Strauss",
+    "Vladimir Propp",
+    "Michel Foucault",
+    "Ferdinand de Saussure"
+  ],
+  "answerIndex": 2,
+  "explanation": "Michel Foucault is associated with power/knowledge. Power produces forms of knowledge, while knowledge sustains relations of power.",
+  "topic": "power/knowledge",
+  "kind": "question",
+  "scheduledAt": "2026-12-17T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "6021c73aaafd4d630975248f45473bb5f1e3223fae50329706c6a9f69c0e4ba7",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 17,
+  "question": "Which pair of words is synonymous? Word set: idiosyncrasy, quirk, uniformity, monotony.",
+  "options": [
+    "idiosyncrasy — quirk",
+    "idiosyncrasy — uniformity",
+    "quirk — uniformity",
+    "uniformity — monotony"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean a peculiar personal characteristic.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-12T18:58:18.626Z"
+}

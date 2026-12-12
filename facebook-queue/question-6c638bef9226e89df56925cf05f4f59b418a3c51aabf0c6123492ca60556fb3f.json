@@ -1,0 +1,17 @@
+{
+  "id": "6c638bef9226e89df56925cf05f4f59b418a3c51aabf0c6123492ca60556fb3f",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 34,
+  "question": "Which pair of words is synonymous? Word set: implicit, tacit, explicit, overt.",
+  "options": [
+    "implicit — explicit",
+    "implicit — tacit",
+    "tacit — overt",
+    "explicit — overt"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both mean understood without being directly stated.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T03:28:18.626Z"
+}

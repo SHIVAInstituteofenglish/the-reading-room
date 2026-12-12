@@ -1,0 +1,17 @@
+{
+  "id": "4adf344695790d2949dfc16d33acc0b7f2155a0a7dfe294b3825d0aada3e57ef",
+  "file": "poetry-prosody/tests/poetry-indian-poets-works-chronology-awards-critical-interpretation.html",
+  "number": 34,
+  "question": "Who wrote the Tamil nationalist poem 'Achamillai, Achamillai'?",
+  "options": [
+    "Bharathidasan",
+    "C. S. Chellappa",
+    "Subramania Bharati",
+    "Vairamuthu"
+  ],
+  "answerIndex": 2,
+  "explanation": "Subramania Bharati is correct. The question tests the connection between an author's identity, a named poem or collection, its publication context and the relevant literary-historical record. Distinguish first editions, later collections, translations and award dates when revising this topic.",
+  "topic": "Indian poets · works, chronology and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-25T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4a25e4e3d08e3478e25b38141533b39fdd2360d2b32bc0f164342e4b24a50944",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 16,
+  "question": "A refrain returns unchanged while the narrative darkens. It may:",
+  "options": [
+    "retain exactly the same meaning.",
+    "make the poem non-lyrical.",
+    "show the speaker forgets earlier stanzas.",
+    "gain irony or altered force through context."
+  ],
+  "answerIndex": 3,
+  "explanation": "Repetition is context-sensitive; an unchanged phrase can become ominous or bitter as circumstances change.",
+  "topic": "Refrain",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T20:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ae442370ddd4d486511d8def9e7228e1e2cf85532d27533210bb9b507e3a2b2c",
+  "file": "linguistics-language/master-examination.html",
+  "number": 93,
+  "question": "[Assertion–Reason] Assertion: A reliable test is necessarily valid. Reason: Reliability concerns score consistency, whereas validity concerns the interpretation and use of scores.",
+  "options": [
+    "Both are true, and the reason explains the assertion",
+    "Both are true, but the reason does not explain the assertion",
+    "Assertion true, reason false",
+    "Assertion false, reason true"
+  ],
+  "answerIndex": 3,
+  "explanation": "The assertion is false: consistency does not guarantee that a test measures the intended construct. The reason is true.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-08T23:28:18.626Z"
+}

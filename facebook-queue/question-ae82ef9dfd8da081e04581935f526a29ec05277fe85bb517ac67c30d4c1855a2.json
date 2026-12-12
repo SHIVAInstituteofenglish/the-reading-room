@@ -1,0 +1,17 @@
+{
+  "id": "ae82ef9dfd8da081e04581935f526a29ec05277fe85bb517ac67c30d4c1855a2",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-readings-feminist-marxist-postcolonial-psychoanalytic-structuralist-ecocritical.html",
+  "number": 31,
+  "question": "THEORY PASSAGE 7: The Empty Chair\nA chair remains beside the bed;\nno one explains the folded sheet.\nI set two cups at break of day,\nand hear the house repeat its feet.\n\nThe two cups and empty chair are best understood as:",
+  "options": [
+    "A symbolic pattern of grief and continuing attachment",
+    "A proof of a dinner party",
+    "A neutral inventory of furniture",
+    "A comic domestic scene"
+  ],
+  "answerIndex": 0,
+  "explanation": "The empty chair, folded sheet and paired cups evoke absence through ordinary domestic objects. The speaker's repeated gesture suggests grief expressed indirectly through routine. The best answer accounts for the passage's exact wording and its theoretical implications while avoiding a reductive one-theory-fits-all reading.",
+  "topic": "The Empty Chair · Psychoanalytic/affective reading",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T17:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2deb3c625d49585e603f4af3a693d7e4745cb0f6d4f49a46cf2ff8a9c7b2a896",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 25,
+  "question": "Mr Bleaney presents?",
+  "options": [
+    "A former lodger whose room the speaker occupies",
+    "A retired soldier returning home",
+    "A farmer losing his land",
+    "A schoolmaster recalling childhood"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker imagines the former occupant through sparse details of his rented room.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-11T21:58:18.626Z"
+}

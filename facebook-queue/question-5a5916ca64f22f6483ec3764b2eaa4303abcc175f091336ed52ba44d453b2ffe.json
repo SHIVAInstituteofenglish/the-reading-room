@@ -1,0 +1,17 @@
+{
+  "id": "5a5916ca64f22f6483ec3764b2eaa4303abcc175f091336ed52ba44d453b2ffe",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 50,
+  "question": "Which comparison is most accurate?",
+  "options": [
+    "Ghazal and haiku are fixed English stanza forms",
+    "The sonnet conventionally has fourteen lines; the ghazal is organised in couplets with rhyme and refrain",
+    "The epic is always shorter than the lyric",
+    "The ode must be free verse"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sonnet is conventionally fourteen lines with variable rhyme schemes; the ghazal is built from couplets structured by rhyme and refrain conventions.",
+  "topic": "Comparative forms",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T21:28:18.626Z"
+}

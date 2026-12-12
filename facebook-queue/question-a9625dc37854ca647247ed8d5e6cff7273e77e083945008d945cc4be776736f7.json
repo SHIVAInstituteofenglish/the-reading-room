@@ -1,0 +1,17 @@
+{
+  "id": "a9625dc37854ca647247ed8d5e6cff7273e77e083945008d945cc4be776736f7",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 32,
+  "question": "Byron’s Don Juan differs from the conventional legendary seducer chiefly because Juan is often portrayed as:",
+  "options": [
+    "A comparatively passive figure swept along by events",
+    "A supernatural demon",
+    "A monk who rejects society",
+    "A victorious military commander"
+  ],
+  "answerIndex": 0,
+  "explanation": "Byron’s Juan is frequently acted upon rather than presented as the calculating seducer of conventional legend.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T20:28:18.626Z"
+}

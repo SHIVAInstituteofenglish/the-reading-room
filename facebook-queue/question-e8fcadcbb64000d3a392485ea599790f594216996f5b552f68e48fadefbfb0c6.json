@@ -1,0 +1,17 @@
+{
+  "id": "e8fcadcbb64000d3a392485ea599790f594216996f5b552f68e48fadefbfb0c6",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 45,
+  "question": "Negative Capability is most closely connected with a poetry that:",
+  "options": [
+    "Inhabits complexity without forcing premature resolution",
+    "Gives a moral lesson in every stanza",
+    "Avoids sensory detail",
+    "Imitates one fixed metre"
+  ],
+  "answerIndex": 0,
+  "explanation": "The concept supports receptivity and allows mystery and contradiction to remain active in poetic experience.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T22:58:18.626Z"
+}

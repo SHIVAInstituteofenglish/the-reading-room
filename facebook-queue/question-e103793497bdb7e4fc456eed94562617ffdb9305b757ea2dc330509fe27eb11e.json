@@ -1,0 +1,17 @@
+{
+  "id": "e103793497bdb7e4fc456eed94562617ffdb9305b757ea2dc330509fe27eb11e",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 36,
+  "question": "First-person testimony alternates with impersonal documentary fragments. The form may:",
+  "options": [
+    "prove there are two authors.",
+    "make testimony irrelevant.",
+    "show official language is neutral.",
+    "test lived experience against institutional language."
+  ],
+  "answerIndex": 3,
+  "explanation": "The juxtaposition stages friction between personal experience and official record, including what each mode suppresses.",
+  "topic": "Perspective",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T06:58:18.626Z"
+}

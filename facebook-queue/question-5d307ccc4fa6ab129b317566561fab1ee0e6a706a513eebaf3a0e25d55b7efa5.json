@@ -1,0 +1,17 @@
+{
+  "id": "5d307ccc4fa6ab129b317566561fab1ee0e6a706a513eebaf3a0e25d55b7efa5",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 14,
+  "question": "The touchstone method recommends",
+  "options": [
+    "Counting metaphors in every stanza",
+    "Comparing poems with brief passages of recognised excellence",
+    "Judging poems by sales",
+    "Reading only the poet’s biography"
+  ],
+  "answerIndex": 1,
+  "explanation": "Arnold proposes comparison with brief passages of recognised excellence as a means of evaluating poetic quality.",
+  "topic": "Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T08:28:18.626Z"
+}

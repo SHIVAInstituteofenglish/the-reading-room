@@ -1,0 +1,17 @@
+{
+  "id": "a449a9b15e54444a718e1fddf94060a48781f732341b2900b4cb2d3cefd8a74f",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 26,
+  "question": "Funeral Blues is also known by the opening words",
+  "options": [
+    "Stop all the clocks",
+    "Lay your sleeping head",
+    "O tell me the truth about love",
+    "If I could tell you"
+  ],
+  "answerIndex": 1,
+  "explanation": "‘Stop all the clocks’ is the familiar opening of Funeral Blues.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T20:28:18.626Z"
+}

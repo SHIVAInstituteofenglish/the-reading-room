@@ -1,0 +1,17 @@
+{
+  "id": "bc65323b2c9b26d01daaa94a8bbb41f231a09fef6348a4e54dd41cbcabfa6a77",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 35,
+  "question": "What is the matla?",
+  "options": [
+    "A prose introduction",
+    "The refrain alone",
+    "The opening couplet that establishes the rhyme-refrain pattern",
+    "The final couplet"
+  ],
+  "answerIndex": 2,
+  "explanation": "The matla is the opening couplet; both lines establish the pattern followed in subsequent second lines.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T00:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7090b6ba8a14b5c053fc11c0e9fc4bcd518ec8adef035b0742a162d6d788de4b",
+  "file": "research-aptitude.html",
+  "number": 23,
+  "question": "A sampling frame is",
+  "options": [
+    "Source list for selecting units",
+    "Results table",
+    "Statistical test",
+    "Questionnaire instructions"
+  ],
+  "answerIndex": 0,
+  "explanation": "It identifies units available for selection.",
+  "topic": "Sampling",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T23:58:18.626Z"
+}

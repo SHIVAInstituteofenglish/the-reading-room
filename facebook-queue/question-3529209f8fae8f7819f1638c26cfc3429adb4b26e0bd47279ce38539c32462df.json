@@ -1,0 +1,17 @@
+{
+  "id": "3529209f8fae8f7819f1638c26cfc3429adb4b26e0bd47279ce38539c32462df",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 48,
+  "question": "Auden’s poem The More Loving One meditates on",
+  "options": [
+    "The failure of political revolution",
+    "The violence of industrialisation",
+    "The impossibility of historical knowledge",
+    "Unrequited love and the emotional asymmetry of affection"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem reflects on loving more deeply than one is loved, using the stars as its central image.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T07:28:18.626Z"
+}

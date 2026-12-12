@@ -1,0 +1,17 @@
+{
+  "id": "e81d086b56a0b8433cba18525c253ff8ac4864f5b02fad8881f6159ae8d447ff",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 38,
+  "question": "Keats’s ‘negative capability’ describes",
+  "options": [
+    "Suspension of disbelief",
+    "Remaining in uncertainties and doubts without irritable reaching after fact and reason",
+    "Wordsworth’s spots of time",
+    "Arnold’s touchstone method"
+  ],
+  "answerIndex": 1,
+  "explanation": "Keats coined the phrase in an 1817 letter to describe the capacity to remain with uncertainty and mystery.",
+  "topic": "Romantic poetry",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T00:28:18.626Z"
+}

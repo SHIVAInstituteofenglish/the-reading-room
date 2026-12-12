@@ -1,0 +1,17 @@
+{
+  "id": "17eb4d3d3ebd77fc3ad51dbd69b824a4b651e4ce08ea54ebf46f2fc7ff1aa9de",
+  "file": "poetry-prosody/tests/john-dryden.html",
+  "number": 19,
+  "question": "The Exclusion Crisis sought to exclude from succession?",
+  "options": [
+    "Charles II",
+    "James Duke of York",
+    "Monmouth",
+    "Cromwell"
+  ],
+  "answerIndex": 1,
+  "explanation": "The crisis concerned preventing the Catholic James from succeeding Charles II.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-01T08:58:18.626Z"
+}

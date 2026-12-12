@@ -1,0 +1,17 @@
+{
+  "id": "7e38349591406853f7aebd0f3d54a0a5fcfee99c06b30ebe3ec5e642bfcabc86",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 38,
+  "question": "Who is associated with “defamiliarisation” in Russian Formalism?",
+  "options": [
+    "Roman Jakobson",
+    "Boris Eichenbaum",
+    "Viktor Shklovsky",
+    "Yuri Tynianov"
+  ],
+  "answerIndex": 2,
+  "explanation": "Shklovsky’s “Art as Technique” argues that art renews perception by making familiar objects strange.",
+  "topic": "Formalism",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T20:58:18.626Z"
+}

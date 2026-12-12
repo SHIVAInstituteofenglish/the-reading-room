@@ -1,0 +1,17 @@
+{
+  "id": "726794adbb6d49189326a80f627a9a5adbe93a1b9ddfb4a0799a85222ea4071e",
+  "file": "people-development-environment.html",
+  "number": 28,
+  "question": "The Air Quality Index communicates",
+  "options": [
+    "Air quality and associated health concern",
+    "Earthquake magnitude",
+    "River discharge",
+    "Soil fertility"
+  ],
+  "answerIndex": 0,
+  "explanation": "AQI communicates air pollution levels in a public-facing form.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-10T17:58:18.626Z"
+}

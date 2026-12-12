@@ -1,0 +1,17 @@
+{
+  "id": "2e7d76d3b152ecb60c6958dda019e7769f2eb560f68b88394570a60ef82522b9",
+  "file": "chronology-400-author-work-chronology.html",
+  "number": 30,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Frankenstein; Wuthering Heights; Ulysses; Waiting for Godot",
+  "options": [
+    "Frankenstein (1818) → Wuthering Heights (1847) → Ulysses (1922) → Waiting for Godot (1953)",
+    "Waiting for Godot (1953) → Ulysses (1922) → Wuthering Heights (1847) → Frankenstein (1818)",
+    "Wuthering Heights (1847) → Frankenstein (1818) → Ulysses (1922) → Waiting for Godot (1953)",
+    "Frankenstein (1818) → Ulysses (1922) → Wuthering Heights (1847) → Waiting for Godot (1953)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Frankenstein (1818) → Wuthering Heights (1847) → Ulysses (1922) → Waiting for Godot (1953). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T14:58:18.626Z"
+}

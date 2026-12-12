@@ -1,0 +1,17 @@
+{
+  "id": "9330938b02e53f64935e446c1e2731cc88d7e0a9b836211d7817607130a5c79a",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 24,
+  "question": "If A:B=3:5 and B:C=10:7, A:C is",
+  "options": [
+    "3:7",
+    "6:7",
+    "5:7",
+    "6:5"
+  ],
+  "answerIndex": 1,
+  "explanation": "Equalise B: A:B=6:10, hence A:C=6:7.",
+  "topic": "Mathematical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T04:28:18.626Z"
+}

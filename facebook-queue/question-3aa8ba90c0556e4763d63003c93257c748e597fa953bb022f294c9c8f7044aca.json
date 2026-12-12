@@ -1,0 +1,17 @@
+{
+  "id": "3aa8ba90c0556e4763d63003c93257c748e597fa953bb022f294c9c8f7044aca",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 39,
+  "question": "Which poet is strongly associated with the quantitative experiment in English verse called classical hexameters?",
+  "options": [
+    "Alexander Pope",
+    "John Milton",
+    "Henry Wadsworth Longfellow",
+    "William Blake"
+  ],
+  "answerIndex": 2,
+  "explanation": "Longfellow's Evangeline is a notable English-language experiment in dactylic hexameter.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T17:28:18.626Z"
+}

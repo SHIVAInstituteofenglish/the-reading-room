@@ -1,0 +1,17 @@
+{
+  "id": "956971790fd2d8011f8b5970329ddaa7c68f45c9ce7b40625173836ee1a2ee08",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 39,
+  "question": "Which pair of words is synonymous? Word set: incongruous, discordant, harmonious, consonant.",
+  "options": [
+    "discordant — harmonious",
+    "incongruous — consonant",
+    "incongruous — discordant",
+    "harmonious — consonant"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both describe things that do not fit or agree.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T05:58:18.626Z"
+}

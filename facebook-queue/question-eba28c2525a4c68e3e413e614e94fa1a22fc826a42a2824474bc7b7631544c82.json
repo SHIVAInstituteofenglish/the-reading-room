@@ -1,0 +1,17 @@
+{
+  "id": "eba28c2525a4c68e3e413e614e94fa1a22fc826a42a2824474bc7b7631544c82",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 7,
+  "question": "Who wrote “ water, water, every where, / Nor any drop to drink”?",
+  "options": [
+    "Samuel Taylor Coleridge",
+    "William Wordsworth",
+    "John Milton",
+    "Robert Southey"
+  ],
+  "answerIndex": 0,
+  "explanation": "The lines occur in “The Rime of the Ancient Mariner,” where the paradox intensifies the mariner’s punishment.",
+  "topic": "Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T05:28:18.626Z"
+}

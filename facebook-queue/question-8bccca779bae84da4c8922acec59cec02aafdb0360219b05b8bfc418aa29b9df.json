@@ -1,0 +1,17 @@
+{
+  "id": "8bccca779bae84da4c8922acec59cec02aafdb0360219b05b8bfc418aa29b9df",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 35,
+  "question": "An absolute spreadsheet reference is",
+  "options": [
+    "A1",
+    "$A$1",
+    "A$1 only",
+    "#A1"
+  ],
+  "answerIndex": 1,
+  "explanation": "Dollar signs lock both row and column.",
+  "topic": "ICT",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T09:58:18.626Z"
+}

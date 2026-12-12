@@ -1,0 +1,17 @@
+{
+  "id": "e2cb55071dbc1fd1fe5cf89b935a0512fac4bcd0966f7ada561f36ec71c42ee6",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 35,
+  "question": "Adonais, an elegy on the death of John Keats, was written by:",
+  "options": [
+    "Lord Byron",
+    "P. B. Shelley",
+    "William Wordsworth",
+    "Leigh Hunt"
+  ],
+  "answerIndex": 1,
+  "explanation": "Shelley’s Adonais (1821) mourns Keats and draws on the pastoral elegy tradition.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T12:58:18.626Z"
+}

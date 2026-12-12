@@ -1,0 +1,17 @@
+{
+  "id": "1e2380caaa14b0ee9a70bd9cdbd7a233662aa3e4a3107534dd8c374f73bdec21",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 42,
+  "question": "[A Borrowed Face]\nThe mirror gives back a borrowed face;\nI test my name against its glass.\nOne voice says daughter, one says stranger,\nAnd neither fits the mouth I have.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "New towers above and stubborn roots below create a vertical image of unequal urban change.",
+    "The mirror and reflected face stage the conflict between self-perception and imposed identity.",
+    "The tapping neem leaf makes the rusted gate and its boundary perceptible.",
+    "The folding map and rain-blurred name expose the instability of administrative boundaries."
+  ],
+  "answerIndex": 1,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The mirror and reflected face stage the conflict between self-perception and imposed identity. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in A Borrowed Face. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "A Borrowed Face · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T12:58:18.626Z"
+}

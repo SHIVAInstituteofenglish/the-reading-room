@@ -1,0 +1,17 @@
+{
+  "id": "dbdb8b4921a72b3f5cc6cab90b1830a13959e53bae82d81d229e75059e684f2d",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 16,
+  "question": "COMPARATIVE PASSAGE 4: The Border Postcard\nI send you half a mountain's line,\nthe stamp declares the country whole.\nYour language crosses in the fold;\nmy address cannot contain the soul.\n\nThe postcard's stamp declaring the country whole while the speaker sends half a mountain foregrounds:",
+  "options": [
+    "A simple travel advertisement",
+    "The gap between cartographic claims and divided lived experience",
+    "A celebration of border bureaucracy",
+    "The disappearance of language"
+  ],
+  "answerIndex": 1,
+  "explanation": "The stamp presents national wholeness, while the mountain is divided in the sender's representation. Official borders can simplify complex lived geographies. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Border Postcard · Postcolonial reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T01:28:18.626Z"
+}

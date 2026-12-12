@@ -1,0 +1,17 @@
+{
+  "id": "5ccd16890a09741aa41c4051f87a0d8803baec388aa86aa3015c17787b5852f2",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 47,
+  "question": "[The Unfinished Street]\nAt dusk the pavement keeps the heat;\nA vendor folds the day's last cloth.\nAbove, the new towers catch the moon,\nBelow, old roots refuse the plan.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "The tapping neem leaf makes the rusted gate and its boundary perceptible.",
+    "The folding map and rain-blurred name expose the instability of administrative boundaries.",
+    "New towers above and stubborn roots below create a vertical image of unequal urban change.",
+    "Keys, doors and weather figure language as a place inhabited and altered by speakers."
+  ],
+  "answerIndex": 2,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: New towers above and stubborn roots below create a vertical image of unequal urban change. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The Unfinished Street. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The Unfinished Street · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T15:28:18.626Z"
+}

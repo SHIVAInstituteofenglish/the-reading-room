@@ -1,0 +1,17 @@
+{
+  "id": "a617c750486a45f1ab8b2990d7c792c054c9db37305965ce0eba71ebac838264",
+  "file": "ugc-net-english-june-2005-paper-ii.html",
+  "number": 25,
+  "question": "Choose the correct chronological order by birth, earliest to latest: Thomas Kyd, Christopher Marlowe, Thomas Nashe, Ben Jonson.",
+  "options": [
+    "Thomas Nashe → Ben Jonson → Kyd → Marlowe",
+    "Ben Jonson → Thomas Kyd → Marlowe → Thomas Nashe",
+    "Thomas Kyd → Marlowe → Thomas Nashe → Ben Jonson",
+    "Marlowe → Thomas Nashe → Thomas Kyd → Ben Jonson"
+  ],
+  "answerIndex": 2,
+  "explanation": "The approximate birth sequence is Thomas Kyd (1558), Christopher Marlowe (1564), Thomas Nashe (1567) and Ben Jonson (1572). Option C is correct.",
+  "topic": "Chronology: Elizabethan/Jacobean writers",
+  "kind": "question",
+  "scheduledAt": "2027-04-08T23:28:18.626Z"
+}

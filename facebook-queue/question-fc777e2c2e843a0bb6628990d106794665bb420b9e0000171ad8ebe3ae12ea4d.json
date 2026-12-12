@@ -1,0 +1,17 @@
+{
+  "id": "fc777e2c2e843a0bb6628990d106794665bb420b9e0000171ad8ebe3ae12ea4d",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 3,
+  "question": "Birthplace?",
+  "options": [
+    "Bangalore",
+    "Madras",
+    "Mysore",
+    "Pune"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mysore, now in Karnataka, was his birthplace and an important imaginative location.",
+  "topic": "Biography",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T06:28:18.626Z"
+}

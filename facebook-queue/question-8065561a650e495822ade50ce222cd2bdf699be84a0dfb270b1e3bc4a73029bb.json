@@ -1,0 +1,17 @@
+{
+  "id": "8065561a650e495822ade50ce222cd2bdf699be84a0dfb270b1e3bc4a73029bb",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 6,
+  "question": "Milton's early education included study at",
+  "options": [
+    "St Paul's School, London",
+    "Westminster School only",
+    "Eton College",
+    "Merchant Taylors' School"
+  ],
+  "answerIndex": 0,
+  "explanation": "Milton attended St Paul's School in London before entering Christ's College, Cambridge.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T04:28:18.626Z"
+}

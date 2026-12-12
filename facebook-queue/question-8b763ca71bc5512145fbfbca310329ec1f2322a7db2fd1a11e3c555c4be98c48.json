@@ -1,0 +1,17 @@
+{
+  "id": "8b763ca71bc5512145fbfbca310329ec1f2322a7db2fd1a11e3c555c4be98c48",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 10,
+  "question": "Which interpretive principle best applies? Irregular rhythm intensifies at moments of crisis. Strongest claim?",
+  "options": [
+    "The poet cannot scan",
+    "Metrical variation participates in meaning in context",
+    "All irregularity is free verse",
+    "Rhythm is separate from semantics"
+  ],
+  "answerIndex": 1,
+  "explanation": "Prosodic departures can create emphasis or disruption; their significance depends on local patterns.",
+  "topic": "Prosody and meaning",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T19:28:18.626Z"
+}

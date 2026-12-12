@@ -1,0 +1,17 @@
+{
+  "id": "a8643e43cc429bafe735322e1af40e977c7549e14db7053362553fc33f09943a",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 1,
+  "question": "A drawer holds “unfinished letters” as evening falls. The image suggests?",
+  "options": [
+    "Deferred communication and contained emotion",
+    "A literal storage of sunlight",
+    "A letter addressed to dusk",
+    "A purely realistic setting"
+  ],
+  "answerIndex": 0,
+  "explanation": "The drawer gives postponement a physical form; evening suggests passing time.",
+  "topic": "Lyric imagery",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T20:58:18.626Z"
+}

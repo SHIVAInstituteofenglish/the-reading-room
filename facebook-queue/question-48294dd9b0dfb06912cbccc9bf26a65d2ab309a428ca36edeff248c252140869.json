@@ -1,0 +1,17 @@
+{
+  "id": "48294dd9b0dfb06912cbccc9bf26a65d2ab309a428ca36edeff248c252140869",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 23,
+  "question": "The final garment in ‘Indian Weavers’ is associated with:",
+  "options": [
+    "A bride",
+    "A child",
+    "A dead person",
+    "A soldier"
+  ],
+  "answerIndex": 2,
+  "explanation": "The final stanza’s white shroud is woven for a dead person at night.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T12:28:18.626Z"
+}

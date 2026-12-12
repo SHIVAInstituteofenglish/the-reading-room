@@ -1,0 +1,17 @@
+{
+  "id": "f73f3178a14426983edf3a142fe132648f31d240c57df0ecb295900a4e0bc178",
+  "file": "poetry-prosody/tests/george-herbert.html",
+  "number": 38,
+  "question": "The final 'You must sit down' in Love (III) conveys",
+  "options": [
+    "Divine grace and acceptance",
+    "Rejection of communion",
+    "Social rank",
+    "A warning against hospitality"
+  ],
+  "answerIndex": 0,
+  "explanation": "The invitation overcomes the speaker's sense of unworthiness.",
+  "topic": "George Herbert",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T11:28:18.626Z"
+}

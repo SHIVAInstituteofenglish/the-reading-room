@@ -1,0 +1,17 @@
+{
+  "id": "3dd81d54983b0e644dac0120078178e0b5ac175f54b22b10b851559c62baa0cf",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 37,
+  "question": "Which pair of words is synonymous? Word set: inadvertent, unintentional, deliberate, premeditated.",
+  "options": [
+    "inadvertent — unintentional",
+    "inadvertent — deliberate",
+    "unintentional — deliberate",
+    "deliberate — premeditated"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both mean not done on purpose.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T04:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e30e1721f3948ca645e749827acdcc9e08eb54081a31a5ae7820e027832a9235",
+  "file": "chronology-400-british-literature.html",
+  "number": 12,
+  "question": "In which year was The Faerie Queene first published (or conventionally dated)?",
+  "options": [
+    "1590",
+    "1600",
+    "1580",
+    "1615"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Faerie Queene is conventionally dated to 1590. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T03:28:18.626Z"
+}

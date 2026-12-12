@@ -1,0 +1,17 @@
+{
+  "id": "2eba255fbb5da09d5f0b0c3e8700bcad9751447ac160f33905541bfe06373901",
+  "file": "chronology-400-world-literature.html",
+  "number": 6,
+  "question": "Who wrote Don Quixote?",
+  "options": [
+    "Miguel de Cervantes",
+    "Johann Wolfgang von Goethe",
+    "Leo Tolstoy",
+    "Henrik Ibsen"
+  ],
+  "answerIndex": 0,
+  "explanation": "Miguel de Cervantes is the author of Don Quixote. This work is associated with Spanish Golden Age.",
+  "topic": "Author and work",
+  "kind": "question",
+  "scheduledAt": "2026-12-27T15:28:18.626Z"
+}

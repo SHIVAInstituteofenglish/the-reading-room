@@ -1,0 +1,17 @@
+{
+  "id": "8c44559036cb1f71783bcbdd28315b32c73e1024f6467574d3b2e8dae869ad7e",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 33,
+  "question": "Rhyme is determined primarily by",
+  "options": [
+    "Sound correspondence from the final stressed vowel onward, not spelling alone",
+    "The visual similarity of word endings",
+    "The number of letters in the words",
+    "The initial consonants of words"
+  ],
+  "answerIndex": 0,
+  "explanation": "Rhyme is determined by sound from the final stressed vowel onward; spelling is not decisive.",
+  "topic": "Allusion & intertextuality",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T05:58:18.626Z"
+}

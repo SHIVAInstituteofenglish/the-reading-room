@@ -1,0 +1,17 @@
+{
+  "id": "e1528689f4124a436f06198ad6a1f6224f05ac78d2fb053177bcc96d26c5bcc2",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 50,
+  "question": "The Less Deceived (1955) is by:",
+  "options": [
+    "Philip Larkin",
+    "Ted Hughes",
+    "Thom Gunn",
+    "Donald Davie"
+  ],
+  "answerIndex": 0,
+  "explanation": "Larkin’s collection established his mature poetic voice and includes Church Going.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T06:28:18.626Z"
+}

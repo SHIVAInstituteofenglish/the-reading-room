@@ -1,0 +1,17 @@
+{
+  "id": "e7b0dfd80a099a67156367031eabb757332bffc5d273a628d618d0d70c739623",
+  "file": "poetry-prosody/tests/andrew-marvell.html",
+  "number": 18,
+  "question": "The phrase 'vegetable love' in To His Coy Mistress suggests",
+  "options": [
+    "a purely political alliance",
+    "a love that grows slowly and expansively",
+    "a rejection of natural imagery",
+    "a love without duration"
+  ],
+  "answerIndex": 1,
+  "explanation": "The deliberately striking conceit imagines love growing vast and organic over an immense span of time.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T18:58:18.626Z"
+}

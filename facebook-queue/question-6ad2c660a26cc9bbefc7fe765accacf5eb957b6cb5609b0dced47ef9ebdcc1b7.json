@@ -1,0 +1,17 @@
+{
+  "id": "6ad2c660a26cc9bbefc7fe765accacf5eb957b6cb5609b0dced47ef9ebdcc1b7",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 1,
+  "question": "Pope's dates are correctly given as:",
+  "options": [
+    "1668–1724",
+    "1688–1744",
+    "1698–1754",
+    "1700–1760"
+  ],
+  "answerIndex": 1,
+  "explanation": "Alexander Pope was born in 1688 and died in 1744; he became the defining English poet of the Augustan age.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T08:28:18.626Z"
+}

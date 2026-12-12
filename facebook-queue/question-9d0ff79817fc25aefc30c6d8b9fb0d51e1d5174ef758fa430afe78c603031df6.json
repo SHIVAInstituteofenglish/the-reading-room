@@ -1,0 +1,17 @@
+{
+  "id": "9d0ff79817fc25aefc30c6d8b9fb0d51e1d5174ef758fa430afe78c603031df6",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 46,
+  "question": "Which of these works was published in 1796 as Coleridge's first major poetry collection?",
+  "options": [
+    "Poems on Various Subjects",
+    "Sibylline Leaves",
+    "The Watchman",
+    "Aids to Reflection"
+  ],
+  "answerIndex": 0,
+  "explanation": "Poems on Various Subjects appeared in 1796 and included early poems; a second edition followed in 1797.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T22:58:18.626Z"
+}

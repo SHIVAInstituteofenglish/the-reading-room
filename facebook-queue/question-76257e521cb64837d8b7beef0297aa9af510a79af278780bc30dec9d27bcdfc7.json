@@ -1,0 +1,17 @@
+{
+  "id": "76257e521cb64837d8b7beef0297aa9af510a79af278780bc30dec9d27bcdfc7",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 42,
+  "question": "Which pair of words is synonymous? Word set: indefatigable, untiring, weary, exhausted.",
+  "options": [
+    "indefatigable — weary",
+    "indefatigable — untiring",
+    "untiring — exhausted",
+    "weary — exhausted"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both mean incapable of becoming tired.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T07:28:18.626Z"
+}

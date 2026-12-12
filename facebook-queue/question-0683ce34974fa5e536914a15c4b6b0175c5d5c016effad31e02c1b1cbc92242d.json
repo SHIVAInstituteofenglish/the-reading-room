@@ -1,0 +1,17 @@
+{
+  "id": "0683ce34974fa5e536914a15c4b6b0175c5d5c016effad31e02c1b1cbc92242d",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 50,
+  "question": "Which statement best describes Browning’s contribution to Victorian poetry?",
+  "options": [
+    "He expanded the dramatic monologue into a powerful method of psychological and ethical inquiry",
+    "He revived Old English alliterative verse as his principal form",
+    "He wrote exclusively in the sonnet form",
+    "He rejected dramatic speakers in favour of impersonal lyric"
+  ],
+  "answerIndex": 0,
+  "explanation": "Browning’s dramatic monologues explore character, motive, self-deception and moral ambiguity through distinct voices and situations.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T23:58:18.626Z"
+}

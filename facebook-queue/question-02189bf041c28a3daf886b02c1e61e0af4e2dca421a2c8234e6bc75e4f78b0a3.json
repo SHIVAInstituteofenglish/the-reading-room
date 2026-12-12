@@ -1,0 +1,17 @@
+{
+  "id": "02189bf041c28a3daf886b02c1e61e0af4e2dca421a2c8234e6bc75e4f78b0a3",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 40,
+  "question": "A closed couplet is one in which:",
+  "options": [
+    "The syntax and sense reach a strong completion at the couplet boundary",
+    "The second line has no rhyme",
+    "The thought continues across several stanzas",
+    "The poem avoids punctuation"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pope's polished couplets often use end-stopped syntax, balance and closure, though he also varies the form for expressive effects.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-15T03:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5216bced71f38c1588d1d895b2b687c9cdee0da7de5b68f1f6f0905fbf45946d",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 1,
+  "question": "Auden’s full name is",
+  "options": [
+    "Wystan Hugh Auden",
+    "William Hugh Auden",
+    "Walter Henry Auden",
+    "Winston Harold Auden"
+  ],
+  "answerIndex": 0,
+  "explanation": "His full name was Wystan Hugh Auden, as recorded by major literary reference sources.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T07:58:18.626Z"
+}

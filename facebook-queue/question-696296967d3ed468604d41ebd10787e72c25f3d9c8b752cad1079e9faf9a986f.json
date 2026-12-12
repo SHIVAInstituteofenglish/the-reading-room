@@ -1,0 +1,17 @@
+{
+  "id": "696296967d3ed468604d41ebd10787e72c25f3d9c8b752cad1079e9faf9a986f",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 47,
+  "question": "‘Under Ben Bulben’ concerns:",
+  "options": [
+    "The Trojan War",
+    "The Abbey’s founding",
+    "Art, Irish identity and Yeats’s burial place",
+    "Maud Gonne’s life"
+  ],
+  "answerIndex": 2,
+  "explanation": "This late poem expresses Yeats’s artistic and cultural vision and includes instructions for his epitaph.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-18T05:58:18.626Z"
+}

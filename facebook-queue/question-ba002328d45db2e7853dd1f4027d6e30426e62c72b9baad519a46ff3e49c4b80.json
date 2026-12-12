@@ -1,0 +1,17 @@
+{
+  "id": "ba002328d45db2e7853dd1f4027d6e30426e62c72b9baad519a46ff3e49c4b80",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 21,
+  "question": "PASSAGE 5: The Monsoon Classroom\nThe blackboard clouds with maps of rain;\na child translates the falling sky.\nThe textbook names a distant stream;\nthe village well replies nearby.\n\nThe child's translation of the sky presents education as:",
+  "options": [
+    "A one-way transfer from textbook authority",
+    "A process excluding local knowledge",
+    "A dialogue between formal knowledge and lived environment",
+    "A rejection of literacy"
+  ],
+  "answerIndex": 2,
+  "explanation": "The textbook names a distant stream, while the nearby well replies. The child mediates between formal curriculum and local ecological knowledge. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Monsoon Classroom · Education and ecology",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T03:28:18.626Z"
+}

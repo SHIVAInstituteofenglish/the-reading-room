@@ -1,0 +1,17 @@
+{
+  "id": "7ccaae5c1b609d5e9a835edd6c200ba17934da2c8ce69fe5e6cc6b28cc5de220",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 36,
+  "question": "The alliterative long line of Middle English poetry is most clearly exemplified by",
+  "options": [
+    "The Rape of the Lock and The Dunciad",
+    "The Waste Land and Four Quartets",
+    "Piers Plowman and Sir Gawain and the Green Knight",
+    "The Faerie Queene and Astrophil and Stella"
+  ],
+  "answerIndex": 2,
+  "explanation": "The alliterative revival sustains a native stress-based long-line tradition in major fourteenth-century poems.",
+  "topic": "Medieval",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T09:28:18.626Z"
+}

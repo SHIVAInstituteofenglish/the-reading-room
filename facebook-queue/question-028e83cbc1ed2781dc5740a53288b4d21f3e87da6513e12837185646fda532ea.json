@@ -1,0 +1,17 @@
+{
+  "id": "028e83cbc1ed2781dc5740a53288b4d21f3e87da6513e12837185646fda532ea",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 8,
+  "question": "Which pair of poetry collections appeared in 1987?",
+  "options": [
+    "A Nostalgist's Map and Call Me Ishmael Tonight",
+    "The Half-Inch Himalayas and A Walk Through the Yellow Pages",
+    "The Country Without a Post Office and Rooms Are Never Finished",
+    "Bone Sculpture and The Beloved Witness"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both The Half-Inch Himalayas and A Walk Through the Yellow Pages are dated 1987 in the Academy of American Poets bibliography.",
+  "topic": "Bibliography",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T10:58:18.626Z"
+}

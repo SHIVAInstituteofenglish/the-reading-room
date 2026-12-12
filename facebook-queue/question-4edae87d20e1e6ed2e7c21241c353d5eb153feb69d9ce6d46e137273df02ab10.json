@@ -1,0 +1,17 @@
+{
+  "id": "4edae87d20e1e6ed2e7c21241c353d5eb153feb69d9ce6d46e137273df02ab10",
+  "file": "poetry-prosody/tests/william-shakespeare.html",
+  "number": 41,
+  "question": "Which description best fits The Rape of Lucrece?",
+  "options": [
+    "A serious historical-mythological complaint poem",
+    "A pastoral comedy",
+    "A sonnet sequence",
+    "A dramatic history play"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem treats a Roman legendary episode in a serious narrative and rhetorical mode.",
+  "topic": "William Shakespeare",
+  "kind": "question",
+  "scheduledAt": "2027-03-22T06:58:18.626Z"
+}

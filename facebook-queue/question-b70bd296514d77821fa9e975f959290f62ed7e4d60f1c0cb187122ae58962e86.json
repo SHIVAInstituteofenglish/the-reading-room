@@ -1,0 +1,17 @@
+{
+  "id": "b70bd296514d77821fa9e975f959290f62ed7e4d60f1c0cb187122ae58962e86",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 10,
+  "question": "The House of Fame opens by reworking?",
+  "options": [
+    "Virgil’s Aeneid",
+    "Ovid’s Ars Amatoria",
+    "Dante’s Inferno",
+    "Lucan’s Pharsalia"
+  ],
+  "answerIndex": 0,
+  "explanation": "It retells the Aeneas-Dido episode from Virgil.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T20:28:18.626Z"
+}

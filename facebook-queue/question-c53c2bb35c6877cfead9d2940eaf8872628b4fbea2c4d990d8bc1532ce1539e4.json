@@ -1,0 +1,17 @@
+{
+  "id": "c53c2bb35c6877cfead9d2940eaf8872628b4fbea2c4d990d8bc1532ce1539e4",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 14,
+  "question": "The graveyard poets anticipate Romanticism through their emphasis on",
+  "options": [
+    "urban commerce and scientific progress",
+    "mortality, melancholy and meditation on the grave",
+    "courtly love alone",
+    "mechanical rules of decorum"
+  ],
+  "answerIndex": 1,
+  "explanation": "Graveyard poetry foregrounds death, transience and reflective melancholy, preparing Romantic concerns.",
+  "topic": "Eighteenth century",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T10:58:18.626Z"
+}

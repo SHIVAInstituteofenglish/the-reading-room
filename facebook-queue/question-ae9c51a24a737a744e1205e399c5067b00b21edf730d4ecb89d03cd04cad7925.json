@@ -1,0 +1,17 @@
+{
+  "id": "ae9c51a24a737a744e1205e399c5067b00b21edf730d4ecb89d03cd04cad7925",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 35,
+  "question": "Confessional poetry is strongly associated with",
+  "options": [
+    "Alexander Pope and John Dryden",
+    "Edmund Spenser and Philip Sidney",
+    "Sylvia Plath, Robert Lowell and Anne Sexton",
+    "Geoffrey Chaucer and William Langland"
+  ],
+  "answerIndex": 2,
+  "explanation": "Confessional poetry foregrounds intimate psychological and autobiographical material, though always through poetic construction.",
+  "topic": "Post-war",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T21:28:18.626Z"
+}

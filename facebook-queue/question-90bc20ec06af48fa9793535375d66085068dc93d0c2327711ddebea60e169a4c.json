@@ -1,0 +1,17 @@
+{
+  "id": "90bc20ec06af48fa9793535375d66085068dc93d0c2327711ddebea60e169a4c",
+  "file": "chronology-matching-practice.html",
+  "number": 5,
+  "question": "Arrange the following novels by publication, earliest to latest:",
+  "options": [
+    "Robinson Crusoe → Pamela → Tom Jones → Evelina",
+    "Pamela → Robinson Crusoe → Evelina → Tom Jones",
+    "Tom Jones → Pamela → Robinson Crusoe → Evelina",
+    "Robinson Crusoe → Tom Jones → Pamela → Evelina"
+  ],
+  "answerIndex": 0,
+  "explanation": "Robinson Crusoe (1719), Pamela (1740), Tom Jones (1749), Evelina (1778).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T12:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "91a78055f1f3e60bfb8f4f62f1232697c50befcb5b4bdbc38c2d5d0b041d7014",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 27,
+  "question": "Lycidas was first published in",
+  "options": [
+    "Poems of Mr John Milton (1645)",
+    "Justa Edouardo King Naufrago (1638)",
+    "Paradise Lost (1667)",
+    "The Temple (1633)"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lycidas appeared in the 1638 memorial volume Justa Edouardo King Naufrago, dedicated to Edward King.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T14:58:18.626Z"
+}

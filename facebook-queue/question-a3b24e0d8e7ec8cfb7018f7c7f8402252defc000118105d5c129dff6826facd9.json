@@ -1,0 +1,17 @@
+{
+  "id": "a3b24e0d8e7ec8cfb7018f7c7f8402252defc000118105d5c129dff6826facd9",
+  "file": "advanced-question-types-ugc-net.html",
+  "number": 15,
+  "question": "A high Cronbach alpha proves construct validity. Reason: internal consistency is one aspect of reliability and does not establish construct validity alone.",
+  "options": [
+    "Both statements are true and the Reason explains the Assertion",
+    "Both statements are true but the Reason does not explain the Assertion",
+    "Assertion is true but Reason is false",
+    "Assertion is false but Reason is true"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Assertion is false. High internal consistency does not prove the intended construct is being measured.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2026-12-18T23:58:18.626Z"
+}

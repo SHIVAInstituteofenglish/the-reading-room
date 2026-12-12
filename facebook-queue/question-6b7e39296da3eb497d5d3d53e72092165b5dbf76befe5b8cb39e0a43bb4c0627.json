@@ -1,0 +1,17 @@
+{
+  "id": "6b7e39296da3eb497d5d3d53e72092165b5dbf76befe5b8cb39e0a43bb4c0627",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 32,
+  "question": "Secondary imagination, in Coleridge's account, differs from primary imagination because it:",
+  "options": [
+    "Differs in degree and mode of operation and dissolves and recreates",
+    "Is identical to memory",
+    "Is purely mechanical and passive",
+    "Exists only in dreams"
+  ],
+  "answerIndex": 0,
+  "explanation": "Secondary imagination coexists with conscious will and works upon materials of perception, dissolving, diffusing and dissipating in order to recreate.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-10T15:58:18.626Z"
+}

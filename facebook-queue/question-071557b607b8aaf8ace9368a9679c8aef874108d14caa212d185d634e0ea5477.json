@@ -1,0 +1,17 @@
+{
+  "id": "071557b607b8aaf8ace9368a9679c8aef874108d14caa212d185d634e0ea5477",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 54,
+  "question": "The measured outcome is the",
+  "options": [
+    "Independent variable",
+    "Dependent variable",
+    "Control variable",
+    "Confounder"
+  ],
+  "answerIndex": 1,
+  "explanation": "The dependent variable is the outcome measured.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T06:28:18.626Z"
+}

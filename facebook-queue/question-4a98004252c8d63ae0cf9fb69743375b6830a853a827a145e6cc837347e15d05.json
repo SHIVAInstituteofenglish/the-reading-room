@@ -1,0 +1,17 @@
+{
+  "id": "4a98004252c8d63ae0cf9fb69743375b6830a853a827a145e6cc837347e15d05",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 50,
+  "question": "A poem reuses quotations from earlier texts but changes their context. Which concept applies?",
+  "options": [
+    "Catharsis",
+    "Affective fallacy",
+    "Synaesthesia",
+    "Intertextuality"
+  ],
+  "answerIndex": 3,
+  "explanation": "Intertextuality describes relations among texts; quotation and allusion transform earlier language in new settings.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T17:28:18.626Z"
+}

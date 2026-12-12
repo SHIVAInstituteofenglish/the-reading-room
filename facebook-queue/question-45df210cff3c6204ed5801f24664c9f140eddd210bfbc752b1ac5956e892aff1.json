@@ -1,0 +1,17 @@
+{
+  "id": "45df210cff3c6204ed5801f24664c9f140eddd210bfbc752b1ac5956e892aff1",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 3,
+  "question": "Which monarch's court shaped Sidney's public career?",
+  "options": [
+    "James I",
+    "Elizabeth I",
+    "Mary I",
+    "Charles I"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sidney's career unfolded at the court of Elizabeth I.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T04:28:18.626Z"
+}

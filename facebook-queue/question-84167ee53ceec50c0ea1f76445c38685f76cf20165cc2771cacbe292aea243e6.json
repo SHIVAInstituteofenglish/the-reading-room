@@ -1,0 +1,17 @@
+{
+  "id": "84167ee53ceec50c0ea1f76445c38685f76cf20165cc2771cacbe292aea243e6",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 13,
+  "question": "The fourth canto of Childe Harold’s Pilgrimage is especially associated with:",
+  "options": [
+    "Italy and its historical and cultural landscapes",
+    "The American Revolution",
+    "The Crusades in the Holy Land",
+    "The English Civil War"
+  ],
+  "answerIndex": 0,
+  "explanation": "Canto IV, published in 1818, turns to Italian settings and reflections on art, history and political liberty.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T10:58:18.626Z"
+}

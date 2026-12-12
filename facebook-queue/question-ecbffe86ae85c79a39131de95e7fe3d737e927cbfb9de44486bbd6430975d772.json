@@ -1,0 +1,17 @@
+{
+  "id": "ecbffe86ae85c79a39131de95e7fe3d737e927cbfb9de44486bbd6430975d772",
+  "file": "poetry-prosody/tests/sarojini-naidu.html",
+  "number": 36,
+  "question": "In ‘Bangle Sellers’, bridal bangles suggest:",
+  "options": [
+    "Monastic austerity",
+    "Old age alone",
+    "War and revolution",
+    "Marriage, joy and fulfilment of womanhood"
+  ],
+  "answerIndex": 3,
+  "explanation": "The poem associates bridal bangles with dreams, passion and marital fulfilment.",
+  "topic": "Poems",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T18:58:18.626Z"
+}

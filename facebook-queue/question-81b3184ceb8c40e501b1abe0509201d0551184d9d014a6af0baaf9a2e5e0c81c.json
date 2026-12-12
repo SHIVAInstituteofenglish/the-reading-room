@@ -1,0 +1,17 @@
+{
+  "id": "81b3184ceb8c40e501b1abe0509201d0551184d9d014a6af0baaf9a2e5e0c81c",
+  "file": "poetry-prosody/tests/poetry-comparative-poetics-indian-aesthetics-world-traditions.html",
+  "number": 8,
+  "question": "Rasadhvani refers to",
+  "options": [
+    "Dictionary meaning alone",
+    "A pun based only on sound",
+    "A metrical substitution",
+    "The suggestion of aesthetic mood or rasa"
+  ],
+  "answerIndex": 3,
+  "explanation": "Rasadhvani occurs when rasa is suggested rather than directly stated.",
+  "topic": "Dhvani",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T22:28:18.626Z"
+}

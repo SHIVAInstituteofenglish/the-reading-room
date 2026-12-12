@@ -1,0 +1,17 @@
+{
+  "id": "8142e463a33bfea0e9f8422fb2ef05aee7825c6eca4b64abe3b229aab8140625",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 27,
+  "question": "The Imagists advocated",
+  "options": [
+    "ornate abstraction and elaborate sentiment",
+    "regular heroic couplets in every poem",
+    "direct treatment, precision and economy of language",
+    "narrative epic as the only valid form"
+  ],
+  "answerIndex": 2,
+  "explanation": "Imagist principles emphasised direct treatment, precision, rhythm shaped by musical phrase and economy.",
+  "topic": "Modernist",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T17:28:18.626Z"
+}

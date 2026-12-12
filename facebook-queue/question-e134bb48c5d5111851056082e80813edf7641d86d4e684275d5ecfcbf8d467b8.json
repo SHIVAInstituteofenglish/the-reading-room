@@ -1,0 +1,17 @@
+{
+  "id": "e134bb48c5d5111851056082e80813edf7641d86d4e684275d5ecfcbf8d467b8",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 49,
+  "question": "UNSEEN POEM 10: The Seed\nA seed divides the patient ground;\nNo trumpet marks its hidden art.\nThe dark is not a wall of sound,\nBut soil that lends the root a start.\n\nThe final 'soil that lends the root a start' recasts darkness as:",
+  "options": [
+    "An absolute threat",
+    "Permanent confinement",
+    "Meaningless absence",
+    "A sustaining condition for emergence"
+  ],
+  "answerIndex": 3,
+  "explanation": "Soil is dark but productive. The ending revises darkness as a condition from which growth can begin. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "The Seed · Reversal",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T15:58:18.626Z"
+}

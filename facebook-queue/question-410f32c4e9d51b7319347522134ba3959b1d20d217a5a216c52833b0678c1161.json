@@ -1,0 +1,17 @@
+{
+  "id": "410f32c4e9d51b7319347522134ba3959b1d20d217a5a216c52833b0678c1161",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 14,
+  "question": "Which poetic form is particularly associated with Chaucer’s Troilus and Criseyde?",
+  "options": [
+    "Ottava rima",
+    "Rhyme royal",
+    "Spenserian stanza",
+    "Terza rima"
+  ],
+  "answerIndex": 1,
+  "explanation": "Chaucer’s Troilus and Criseyde uses rhyme royal, a seven-line stanza rhyming ababbcc.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T02:28:18.626Z"
+}

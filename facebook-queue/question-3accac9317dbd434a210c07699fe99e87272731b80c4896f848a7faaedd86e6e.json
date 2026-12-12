@@ -1,0 +1,17 @@
+{
+  "id": "3accac9317dbd434a210c07699fe99e87272731b80c4896f848a7faaedd86e6e",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 36,
+  "question": "Why is Ali's ghazal practice important in English-language poetry?",
+  "options": [
+    "He translated every classical Urdu ghazal",
+    "He helped renew and popularise the form while emphasising its formal conventions",
+    "He invented the ghazal",
+    "He rejected all inherited forms"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ali was a major advocate and practitioner of the English-language ghazal, stressing its structures rather than treating it as a loose lyric label.",
+  "topic": "Ghazal",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T00:58:18.626Z"
+}

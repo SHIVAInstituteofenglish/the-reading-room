@@ -1,0 +1,17 @@
+{
+  "id": "345fa301b27ba8965f16191b1b0f71d9786551b3db3ad173d8504f38e4598f9f",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 47,
+  "question": "Who accompanied Keats to Italy and cared for him during his final illness?",
+  "options": [
+    "Joseph Severn",
+    "Leigh Hunt",
+    "William Wordsworth",
+    "Charles Lamb"
+  ],
+  "answerIndex": 0,
+  "explanation": "Painter Joseph Severn travelled with Keats to Italy and nursed him in Rome.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T23:58:18.626Z"
+}

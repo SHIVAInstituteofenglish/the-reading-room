@@ -1,0 +1,17 @@
+{
+  "id": "e6b7e32f5e7acf4f881c66d13f9ed1939e2c2f2656dee356342500047e8270d9",
+  "file": "poetry-prosody/tests/christina-rossetti.html",
+  "number": 35,
+  "question": "What contrast shapes ‘The World’?",
+  "options": [
+    "A Pageant and Other Poems",
+    "Time Flies: A Reading Diary",
+    "Seductive beauty and spiritual danger",
+    "The Face of the Deep"
+  ],
+  "answerIndex": 2,
+  "explanation": "The sonnet depicts worldly allure as concealing spiritual peril.",
+  "topic": "Christina Rossetti",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T05:28:18.626Z"
+}

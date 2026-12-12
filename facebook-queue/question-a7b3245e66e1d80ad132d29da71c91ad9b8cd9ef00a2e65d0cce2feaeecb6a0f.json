@@ -1,0 +1,17 @@
+{
+  "id": "a7b3245e66e1d80ad132d29da71c91ad9b8cd9ef00a2e65d0cce2feaeecb6a0f",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 13,
+  "question": "Assertion (A): A villanelle’s refrains accumulate changing meanings. Reason (R): Repeated lines recur in a fixed pattern but acquire altered force through context.",
+  "options": [
+    "Both A and R are true, and R correctly explains A.",
+    "Both A and R are true, but R does not explain A.",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are accurate. Repeated lines recur in a fixed pattern but acquire altered force through context. This connection explains the assertion rather than merely accompanying it.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T22:58:18.626Z"
+}

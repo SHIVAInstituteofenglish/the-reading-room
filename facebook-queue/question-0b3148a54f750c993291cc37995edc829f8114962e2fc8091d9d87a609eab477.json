@@ -1,0 +1,17 @@
+{
+  "id": "0b3148a54f750c993291cc37995edc829f8114962e2fc8091d9d87a609eab477",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 4,
+  "question": "PASSAGE 1: The Weaver's Song\nThe shuttle crosses, thread by thread;\nno king can wear the cloth alone.\nThe loom remembers every hand,\nthough ledgers write the merchant's name.\n\nThe ledger symbolises:",
+  "options": [
+    "Spiritual liberation",
+    "Unmediated oral memory",
+    "Natural abundance",
+    "Institutional recording that may erase workers' contributions"
+  ],
+  "answerIndex": 3,
+  "explanation": "The ledger preserves the merchant's name while the loom remembers every hand. Official records may privilege ownership over labour. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Weaver's Song · Symbolism",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T18:58:18.626Z"
+}

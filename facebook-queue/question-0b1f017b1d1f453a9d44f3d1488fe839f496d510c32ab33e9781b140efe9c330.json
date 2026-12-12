@@ -1,0 +1,17 @@
+{
+  "id": "0b1f017b1d1f453a9d44f3d1488fe839f496d510c32ab33e9781b140efe9c330",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 17,
+  "question": "[The Blue Cup]\nMy mother kept the cracked blue cup\nBeside the window facing east.\nIt held no water after the fall,\nYet every dawn it caught the light.\n\nWhich image carries the most important symbolic or figurative work?",
+  "options": [
+    "The cracked cup catches dawn light even though it can no longer hold water.",
+    "The handless clock and regulating whistle embody time as an industrial discipline.",
+    "Countable harbour lights contrast with the uncountable names of the missing.",
+    "Folded names beneath travel tickets join personal identity to the documents of mobility."
+  ],
+  "answerIndex": 0,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The cracked cup catches dawn light even though it can no longer hold water. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The Blue Cup. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The Blue Cup · imagery",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T00:28:18.626Z"
+}

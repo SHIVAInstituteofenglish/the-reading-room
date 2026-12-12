@@ -1,0 +1,17 @@
+{
+  "id": "42f461e7a2ca649df9f0dc38bb44577b57871303ca422e0e8898d1c7de688bb1",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 42,
+  "question": "Which political prose work defends the people's right to depose a tyrannical ruler?",
+  "options": [
+    "The Tenure of Kings and Magistrates",
+    "The Doctrine and Discipline of Divorce",
+    "Of Education",
+    "The Reason of Church-Government"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Tenure of Kings and Magistrates (1649) argues that rulers are accountable to the people and may be resisted or deposed.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T22:28:18.626Z"
+}

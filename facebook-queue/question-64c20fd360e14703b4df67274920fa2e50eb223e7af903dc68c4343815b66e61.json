@@ -1,0 +1,17 @@
+{
+  "id": "64c20fd360e14703b4df67274920fa2e50eb223e7af903dc68c4343815b66e61",
+  "file": "poetry-prosody/tests/a-k-ramanujan.html",
+  "number": 36,
+  "question": "‘Love Poem for a Wife’ belongs to:",
+  "options": [
+    "The Striders",
+    "Relations",
+    "Second Sight",
+    "The Black Hen"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem belongs to Relations (1971), a collection attentive to family and intimate relationships.",
+  "topic": "Works",
+  "kind": "question",
+  "scheduledAt": "2027-01-11T22:58:18.626Z"
+}

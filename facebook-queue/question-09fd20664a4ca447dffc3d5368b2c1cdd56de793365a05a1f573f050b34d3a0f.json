@@ -1,0 +1,17 @@
+{
+  "id": "09fd20664a4ca447dffc3d5368b2c1cdd56de793365a05a1f573f050b34d3a0f",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 2,
+  "question": "Which work followed Pauline in Browning’s early poetic career and appeared in 1835?",
+  "options": [
+    "Paracelsus",
+    "Sordello",
+    "Bells and Pomegranates",
+    "Men and Women"
+  ],
+  "answerIndex": 0,
+  "explanation": "Paracelsus (1835), a dramatic poem about the Renaissance scholar, helped establish Browning’s early reputation.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T23:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "50fd22c77d9b76d7218fcb90794b240ecd450705f5d330922bc34f8a00086660",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 23,
+  "question": "The final appeal in ‘Dover Beach’ asks the beloved to:",
+  "options": [
+    "Be true to one another amid a world of uncertainty",
+    "Join a political revolution",
+    "Return to the security of childhood",
+    "Reject all forms of human attachment"
+  ],
+  "answerIndex": 0,
+  "explanation": "The speaker turns to personal fidelity as a fragile refuge in a world that seems to have lost stable meaning and moral assurance.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T17:58:18.626Z"
+}

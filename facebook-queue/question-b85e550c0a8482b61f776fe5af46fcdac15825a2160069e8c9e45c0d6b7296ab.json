@@ -1,0 +1,17 @@
+{
+  "id": "b85e550c0a8482b61f776fe5af46fcdac15825a2160069e8c9e45c0d6b7296ab",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 23,
+  "question": "Mean of five numbers is 18. Removing 26 leaves mean",
+  "options": [
+    "15",
+    "16",
+    "17",
+    "18"
+  ],
+  "answerIndex": 1,
+  "explanation": "Total 90; remaining 64 divided by 4 is 16.",
+  "topic": "Mathematical reasoning",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T03:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4a8108995dd1c6a66d16a27ebe31bb7c34da9bf2e73f0bc037428931d0e88436",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 39,
+  "question": "The phrase ‘to see the object as in itself it really is’ is associated with Arnold’s idea of:",
+  "options": [
+    "Disinterestedness in criticism",
+    "Negative Capability",
+    "The objective correlative",
+    "The pathetic fallacy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold’s ideal of critical disinterestedness asks the critic to approach the object without allowing personal, political or practical preconceptions to distort judgement.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T01:58:18.626Z"
+}

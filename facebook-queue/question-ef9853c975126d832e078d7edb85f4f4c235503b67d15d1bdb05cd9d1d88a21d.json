@@ -1,0 +1,17 @@
+{
+  "id": "ef9853c975126d832e078d7edb85f4f4c235503b67d15d1bdb05cd9d1d88a21d",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 15,
+  "question": "A praised monument is revealed to contain stones taken from homes. The turn creates:",
+  "options": [
+    "Epic convention",
+    "Consonance",
+    "Irony about public memory",
+    "Architectural ornament"
+  ],
+  "answerIndex": 2,
+  "explanation": "The new detail revises praise by exposing dispossession beneath grandeur.",
+  "topic": "Irony",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T03:58:18.626Z"
+}

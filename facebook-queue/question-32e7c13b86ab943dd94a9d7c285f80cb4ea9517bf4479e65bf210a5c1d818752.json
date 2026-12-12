@@ -1,0 +1,17 @@
+{
+  "id": "32e7c13b86ab943dd94a9d7c285f80cb4ea9517bf4479e65bf210a5c1d818752",
+  "file": "chronology-matching-practice.html",
+  "number": 15,
+  "question": "Which sequence correctly orders these plays by first performance/publication era?",
+  "options": [
+    "A Doll's House → The Importance of Being Earnest → The Cherry Orchard → Waiting for Godot",
+    "The Importance of Being Earnest → A Doll's House → Waiting for Godot → The Cherry Orchard",
+    "The Cherry Orchard → A Doll's House → The Importance of Being Earnest → Waiting for Godot",
+    "Waiting for Godot → The Cherry Orchard → A Doll's House → The Importance of Being Earnest"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ibsen's A Doll's House (1879), Wilde's The Importance of Being Earnest (1895), Chekhov's The Cherry Orchard (1904), Beckett's Waiting for Godot (1953).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T17:58:18.626Z"
+}

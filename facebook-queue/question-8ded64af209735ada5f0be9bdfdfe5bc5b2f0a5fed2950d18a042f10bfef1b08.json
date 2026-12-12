@@ -1,0 +1,17 @@
+{
+  "id": "8ded64af209735ada5f0be9bdfdfe5bc5b2f0a5fed2950d18a042f10bfef1b08",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 44,
+  "question": "Assertion: Eliot introduced ‘objective correlative’ in ‘Hamlet and His Problems’. Reason: The essay appears in The Sacred Wood.",
+  "options": [
+    "Both true; Reason correctly explains Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true",
+    "Both true; Reason does not explain Assertion"
+  ],
+  "answerIndex": 3,
+  "explanation": "Both are true, but the publication fact does not explain the definition itself; the essay appears in The Sacred Wood (1920).",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T03:28:18.626Z"
+}

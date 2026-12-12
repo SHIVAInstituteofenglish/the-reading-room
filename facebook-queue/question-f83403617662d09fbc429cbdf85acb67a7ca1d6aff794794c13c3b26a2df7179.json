@@ -1,0 +1,17 @@
+{
+  "id": "f83403617662d09fbc429cbdf85acb67a7ca1d6aff794794c13c3b26a2df7179",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 23,
+  "question": "George Herbert’s The Temple is a collection of:",
+  "options": [
+    "political satires",
+    "devotional poems",
+    "mock-epic narratives",
+    "medieval romances"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Temple (1633) gathers Herbert’s religious and devotional lyrics, notable for formal and visual inventiveness.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T06:58:18.626Z"
+}

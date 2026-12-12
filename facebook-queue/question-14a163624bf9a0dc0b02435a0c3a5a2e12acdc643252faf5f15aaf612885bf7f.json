@@ -1,0 +1,17 @@
+{
+  "id": "14a163624bf9a0dc0b02435a0c3a5a2e12acdc643252faf5f15aaf612885bf7f",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 20,
+  "question": "Which Heaney prose collection includes essays on poetry and poetic responsibility?",
+  "options": [
+    "The Common Reader",
+    "The Dyer’s Hand",
+    "The Sacred Wood",
+    "Preoccupations"
+  ],
+  "answerIndex": 3,
+  "explanation": "Preoccupations (1980) gathers essays and reflections on poetry, language, literary influence and Heaney’s own formation.",
+  "topic": "Prose and criticism",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T11:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "060e50c9cda771d53e02b9256e7787f6631090da793185d28a53da27ce122d30",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 19,
+  "question": "COMPARATIVE PASSAGE 4: The Border Postcard\nI send you half a mountain's line,\nthe stamp declares the country whole.\nYour language crosses in the fold;\nmy address cannot contain the soul.\n\nThe phrase 'my address cannot contain the soul' challenges the assumption that:",
+  "options": [
+    "Postcards can be mailed",
+    "A person can have more than one language",
+    "Maps use symbols",
+    "Identity is fully fixed by national location"
+  ],
+  "answerIndex": 3,
+  "explanation": "The address is a fixed location, but the speaker's identity exceeds it. The poem resists reducing belonging to a single territorial label. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Border Postcard · Identity",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T02:58:18.626Z"
+}

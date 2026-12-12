@@ -1,0 +1,17 @@
+{
+  "id": "a576f42f93771109be0b357ab5b0d0e54407f2be40f9878813243493460e245c",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 17,
+  "question": "Byronic hero",
+  "options": [
+    "A proud, brooding, alienated figure marked by transgression and defiance",
+    "A comic servant devoted to harmony",
+    "A passive pastoral shepherd",
+    "An embodiment of Augustan decorum"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Byronic hero is often rebellious, isolated, charismatic and burdened by a troubled past.",
+  "topic": "Neoclassical & pre-Romantic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T20:58:18.626Z"
+}

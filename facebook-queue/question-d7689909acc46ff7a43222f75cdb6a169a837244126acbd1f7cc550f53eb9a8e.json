@@ -1,0 +1,17 @@
+{
+  "id": "d7689909acc46ff7a43222f75cdb6a169a837244126acbd1f7cc550f53eb9a8e",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 14,
+  "question": "The final stanza returns to an opening image, now visibly damaged. What does this structure achieve?",
+  "options": [
+    "The surrounding lines should be ignored.",
+    "The pattern should be related to the poem’s developing argument and tone.",
+    "The device has one fixed meaning in every poem.",
+    "Paraphrase makes formal analysis unnecessary."
+  ],
+  "answerIndex": 1,
+  "explanation": "Circular return registers transformation and makes the intervening experience matter.",
+  "topic": "Structure",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T04:28:18.626Z"
+}

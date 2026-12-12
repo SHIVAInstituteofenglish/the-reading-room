@@ -1,0 +1,17 @@
+{
+  "id": "63216f0fcaecc75f671b276a2b99409255d591a9fb74ef4bda5d312e2a7712ad",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 4,
+  "question": "Arnold won the Oxford Newdigate Prize in 1843 for a poem on:",
+  "options": [
+    "Cromwell",
+    "The Battle of Waterloo",
+    "The Scholar-Gipsy",
+    "The Death of Socrates"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold won the Newdigate Prize in 1843 with a poem on Cromwell, an early sign of his literary promise.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T08:28:18.626Z"
+}

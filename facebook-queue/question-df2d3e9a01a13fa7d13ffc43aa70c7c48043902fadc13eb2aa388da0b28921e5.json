@@ -1,0 +1,17 @@
+{
+  "id": "df2d3e9a01a13fa7d13ffc43aa70c7c48043902fadc13eb2aa388da0b28921e5",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 23,
+  "question": "Visions of the Daughters of Albion (1793) is centrally concerned with:",
+  "options": [
+    "Oppression, sexuality and the condition of women",
+    "The restoration of the Stuart monarchy",
+    "The history of the English sonnet",
+    "The foundation of the Royal Academy"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem explores sexual coercion, patriarchal power, liberty and the constraints imposed on women.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T19:58:18.626Z"
+}

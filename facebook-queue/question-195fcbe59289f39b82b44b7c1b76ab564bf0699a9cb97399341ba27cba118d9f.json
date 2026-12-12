@@ -1,0 +1,17 @@
+{
+  "id": "195fcbe59289f39b82b44b7c1b76ab564bf0699a9cb97399341ba27cba118d9f",
+  "file": "poetry-prosody/tests/poetry-unseen-passages-practical-criticism-advanced-interpretive-exercises.html",
+  "number": 24,
+  "question": "A child’s hand is contrasted with a vast imperial map. What relation is foregrounded?",
+  "options": [
+    "Authorial intention is the only valid evidence.",
+    "The detail should be assumed accidental.",
+    "Historical and rhetorical situation is irrelevant.",
+    "The claim must be tested against recurrence, contrast and local evidence."
+  ],
+  "answerIndex": 3,
+  "explanation": "Scale links intimate life with systems of power and imperial abstraction.",
+  "topic": "Scale",
+  "kind": "question",
+  "scheduledAt": "2027-03-06T09:28:18.626Z"
+}

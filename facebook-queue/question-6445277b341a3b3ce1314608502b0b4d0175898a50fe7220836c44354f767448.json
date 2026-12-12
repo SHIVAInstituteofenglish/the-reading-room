@@ -1,0 +1,17 @@
+{
+  "id": "6445277b341a3b3ce1314608502b0b4d0175898a50fe7220836c44354f767448",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 48,
+  "question": "Arnold’s Essays in Criticism: Second Series appeared in:",
+  "options": [
+    "1888",
+    "1865",
+    "1869",
+    "1873"
+  ],
+  "answerIndex": 0,
+  "explanation": "Essays in Criticism: Second Series was published in 1888, the year of Arnold’s death.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-09T06:28:18.626Z"
+}

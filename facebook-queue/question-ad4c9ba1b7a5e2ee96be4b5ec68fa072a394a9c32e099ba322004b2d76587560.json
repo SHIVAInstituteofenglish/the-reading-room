@@ -1,0 +1,17 @@
+{
+  "id": "ad4c9ba1b7a5e2ee96be4b5ec68fa072a394a9c32e099ba322004b2d76587560",
+  "file": "poetry-prosody/tests/w-b-yeats.html",
+  "number": 27,
+  "question": "‘September 1913’ attacks:",
+  "options": [
+    "The Abbey acting style",
+    "The Irish landscape",
+    "Philistinism and commercial materialism in Dublin",
+    "Symbolism"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem criticises money-minded Dublin and contrasts it with remembered heroic figures.",
+  "topic": "W. B. Yeats",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T19:58:18.626Z"
+}

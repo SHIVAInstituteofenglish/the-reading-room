@@ -1,0 +1,17 @@
+{
+  "id": "b4f18c50cfcc5f071c26d88b3c474abc84948d70f52479a82f368fcece499e99",
+  "file": "chronology-400-british-literature.html",
+  "number": 5,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: The Canterbury Tales; Utopia; The Faerie Queene; Hamlet",
+  "options": [
+    "The Canterbury Tales (1400) → Utopia (1516) → The Faerie Queene (1590) → Hamlet (1603)",
+    "Hamlet (1603) → The Faerie Queene (1590) → Utopia (1516) → The Canterbury Tales (1400)",
+    "Utopia (1516) → The Canterbury Tales (1400) → The Faerie Queene (1590) → Hamlet (1603)",
+    "The Canterbury Tales (1400) → The Faerie Queene (1590) → Utopia (1516) → Hamlet (1603)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is The Canterbury Tales (1400) → Utopia (1516) → The Faerie Queene (1590) → Hamlet (1603). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-22T23:58:18.626Z"
+}

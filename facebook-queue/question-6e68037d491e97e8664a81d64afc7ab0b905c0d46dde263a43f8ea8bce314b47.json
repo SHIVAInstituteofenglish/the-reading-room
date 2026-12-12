@@ -1,0 +1,17 @@
+{
+  "id": "6e68037d491e97e8664a81d64afc7ab0b905c0d46dde263a43f8ea8bce314b47",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 40,
+  "question": "The speaker of Mariana is characterised by:",
+  "options": [
+    "Joyful anticipation of a wedding",
+    "Despairing isolation and repetitive waiting",
+    "Political ambition",
+    "A triumphant return from war"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mariana’s repetitive setting and refrain dramatise loneliness, abandonment and psychological stagnation.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T04:58:18.626Z"
+}

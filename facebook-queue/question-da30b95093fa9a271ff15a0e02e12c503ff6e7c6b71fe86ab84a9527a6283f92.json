@@ -1,0 +1,17 @@
+{
+  "id": "da30b95093fa9a271ff15a0e02e12c503ff6e7c6b71fe86ab84a9527a6283f92",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 42,
+  "question": "UNSEEN POEM 9: Salt Wind\nThe salt wind worries at the gate;\nA boat returns without its sail.\nWe leave one lamp awake till late,\nThough no one asks about the gale.\n\nA boat returning without its sail introduces:",
+  "options": [
+    "A complete homecoming",
+    "Unresolved loss or disruption",
+    "Successful fishing",
+    "A technical repair manual"
+  ],
+  "answerIndex": 1,
+  "explanation": "The boat returns but lacks something essential. The image suggests damage or loss while withholding its cause. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "Salt Wind · Inference",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T12:28:18.626Z"
+}

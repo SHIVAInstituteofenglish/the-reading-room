@@ -1,0 +1,17 @@
+{
+  "id": "651bb998c0071a661bfbbb42825d1a747cc5e78bfbb26fc60bd5d83efa906073",
+  "file": "poetry-prosody/tests/samuel-taylor-coleridge.html",
+  "number": 49,
+  "question": "Which pair of terms belongs to Coleridge's philosophical account of poetic creativity?",
+  "options": [
+    "Primary imagination and secondary imagination",
+    "Objective correlative and dissociation of sensibility",
+    "Negative capability and chameleon poet",
+    "Defamiliarisation and literariness"
+  ],
+  "answerIndex": 0,
+  "explanation": "Primary and secondary imagination are central to Biographia Literaria; Coleridge distinguishes them from fancy.",
+  "topic": "Samuel Taylor Coleridge",
+  "kind": "question",
+  "scheduledAt": "2027-03-11T00:28:18.626Z"
+}

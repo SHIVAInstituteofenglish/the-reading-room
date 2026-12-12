@@ -1,0 +1,17 @@
+{
+  "id": "2c7b7dd90f1b7da008b43a5fbb838dab2a960e407f26410faa6d49555670c173",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 48,
+  "question": "Which stylistic feature is especially prominent in Hopkins’s verse?",
+  "options": [
+    "Dense alliteration, sprung rhythm, compound words and vivid sound patterning",
+    "Unvarying iambic pentameter",
+    "Strict heroic couplets in every poem",
+    "Minimal use of imagery"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins’s distinctive sound textures and rhythmic experiments make his verse immediately recognisable.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T17:28:18.626Z"
+}

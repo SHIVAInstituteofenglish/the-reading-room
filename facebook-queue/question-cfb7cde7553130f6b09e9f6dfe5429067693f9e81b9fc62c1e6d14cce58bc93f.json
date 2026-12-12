@@ -1,0 +1,17 @@
+{
+  "id": "cfb7cde7553130f6b09e9f6dfe5429067693f9e81b9fc62c1e6d14cce58bc93f",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 37,
+  "question": "The B-text is generally:",
+  "options": [
+    "A substantial expanded recension",
+    "A seventeenth-century prose version",
+    "A French translation",
+    "A dramatic sequel"
+  ],
+  "answerIndex": 0,
+  "explanation": "The B-text is a major expanded form and is often used as a principal reading text.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-21T03:58:18.626Z"
+}

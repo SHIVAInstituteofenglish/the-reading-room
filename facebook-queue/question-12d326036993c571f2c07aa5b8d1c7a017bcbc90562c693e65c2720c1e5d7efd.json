@@ -1,0 +1,17 @@
+{
+  "id": "12d326036993c571f2c07aa5b8d1c7a017bcbc90562c693e65c2720c1e5d7efd",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 14,
+  "question": "The Duke’s complaint that the Duchess smiled too readily suggests his:",
+  "options": [
+    "Jealousy and possessive demand for exclusive attention",
+    "Humility and self-doubt",
+    "Indifference to social rank",
+    "Desire for public reconciliation"
+  ],
+  "answerIndex": 0,
+  "explanation": "He resents her capacity to appreciate ordinary pleasures and treats her independent responses as an affront.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T05:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "0642ff3eb5f37a6a366901591e0ce26b117ed27b27936138671f5380219fea80",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 43,
+  "question": "Haiku is most closely associated with",
+  "options": [
+    "Greek dactylic hexameter",
+    "Persian qasida",
+    "Japan and a compact pattern conventionally counted 5–7–5 in Japanese sound units",
+    "Italian terza rima"
+  ],
+  "answerIndex": 2,
+  "explanation": "Haiku developed in Japan; the familiar 5–7–5 counts on (morae), not exactly English syllables, and modern haiku may depart from it.",
+  "topic": "World poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T17:58:18.626Z"
+}

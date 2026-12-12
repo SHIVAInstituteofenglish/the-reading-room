@@ -1,0 +1,17 @@
+{
+  "id": "dd703c30799562e2c412e4759eeab4515f100db48b9c05a2ead2d1986fbf77e9",
+  "file": "poetry-prosody/tests/poetry-advanced-close-reading-comparative-interpretation-critical-application.html",
+  "number": 2,
+  "question": "Which interpretive principle best applies? A lyric speaker revises an earlier confident claim. What does this reveal?",
+  "options": [
+    "The poet has made a factual error",
+    "The voice stages thought as provisional and changing",
+    "The poem is necessarily autobiographical",
+    "The revision is decorative only"
+  ],
+  "answerIndex": 1,
+  "explanation": "A lyric speaker is a constructed voice; self-correction can dramatise uncertainty or changing consciousness.",
+  "topic": "Speaker and voice",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T15:28:18.626Z"
+}

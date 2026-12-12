@@ -1,0 +1,17 @@
+{
+  "id": "0356916b5a0c6f2a9d3d4c1fe80aea1e64e7a7ac3554aeaf6ea78320c1819a47",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 6,
+  "question": "Which poem opens Death of a Naturalist?",
+  "options": [
+    "Follower",
+    "Digging",
+    "Blackberry-Picking",
+    "Mid-Term Break"
+  ],
+  "answerIndex": 1,
+  "explanation": "The opening poem, Digging, establishes the pen as the poet’s instrument while honouring the labour of his father and grandfather.",
+  "topic": "Poem analysis",
+  "kind": "question",
+  "scheduledAt": "2027-03-12T04:58:18.626Z"
+}

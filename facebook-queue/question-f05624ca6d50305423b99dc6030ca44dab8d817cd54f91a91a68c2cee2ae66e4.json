@@ -1,0 +1,17 @@
+{
+  "id": "f05624ca6d50305423b99dc6030ca44dab8d817cd54f91a91a68c2cee2ae66e4",
+  "file": "chronology-matching-practice.html",
+  "number": 12,
+  "question": "Match the modernist author with the work: (A) James Joyce (B) Virginia Woolf (C) D. H. Lawrence (D) E. M. Forster",
+  "options": [
+    "A–Ulysses; B–The Waves; C–Women in Love; D–A Passage to India",
+    "A–The Waves; B–Ulysses; C–A Passage to India; D–Women in Love",
+    "A–Women in Love; B–The Waves; C–Ulysses; D–A Passage to India",
+    "A–Ulysses; B–Women in Love; C–The Waves; D–A Passage to India"
+  ],
+  "answerIndex": 0,
+  "explanation": "Joyce wrote Ulysses; Woolf The Waves; Lawrence Women in Love; Forster A Passage to India.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T16:28:18.626Z"
+}

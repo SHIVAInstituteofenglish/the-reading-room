@@ -1,0 +1,17 @@
+{
+  "id": "971764fa276c3e7035880b783445ea25c7d40cbac59fa65a6a8f889f57e6c7e9",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 8,
+  "question": "A Spenserian sonnet is distinguished by:",
+  "options": [
+    "Interlocking quatrains and a final couplet",
+    "An octave and sestet",
+    "Fourteen unrhymed lines",
+    "A repeated refrain after every stanza"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its rhyme scheme ABAB BCBC CDCD EE links the quatrains.",
+  "topic": "Literature",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T07:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8a737c78829d908fdb56f178af2cc219fb41d3dfc829e1c42bfe018d668466a0",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 28,
+  "question": "Which branch studies the organisation of sounds in a particular language?",
+  "options": [
+    "Phonology",
+    "Phonetics",
+    "Syntax",
+    "Semantics"
+  ],
+  "answerIndex": 0,
+  "explanation": "Phonology analyses sound systems and patterns, including contrast and distribution.",
+  "topic": "Linguistics",
+  "kind": "question",
+  "scheduledAt": "2027-04-13T17:28:18.626Z"
+}

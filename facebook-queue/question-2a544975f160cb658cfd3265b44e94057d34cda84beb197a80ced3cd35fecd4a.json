@@ -1,0 +1,17 @@
+{
+  "id": "2a544975f160cb658cfd3265b44e94057d34cda84beb197a80ced3cd35fecd4a",
+  "file": "poetry-prosody/tests/seamus-heaney.html",
+  "number": 48,
+  "question": "Which statement best describes Heaney’s use of rural experience?",
+  "options": [
+    "It functions only as nostalgic decoration",
+    "It is used solely to imitate pastoral conventions",
+    "It excludes political questions entirely",
+    "It is transformed into explorations of memory, language, history and identity"
+  ],
+  "answerIndex": 3,
+  "explanation": "Heaney’s rural settings are never merely decorative; work, landscape and objects become ways to examine memory, language and public history.",
+  "topic": "Critical interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T01:58:18.626Z"
+}

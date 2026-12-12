@@ -1,0 +1,17 @@
+{
+  "id": "c58d7a734fab36c1a581bc90fe138a389372f623e9243a500ee4c587c0fd5893",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 31,
+  "question": "Comus is best classified as a",
+  "options": [
+    "masque",
+    "revenge tragedy",
+    "mock epic",
+    "chronicle history"
+  ],
+  "answerIndex": 0,
+  "explanation": "Comus is a masque, combining poetry, music, dance and spectacle around a moral allegory of chastity and virtue.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T16:58:18.626Z"
+}

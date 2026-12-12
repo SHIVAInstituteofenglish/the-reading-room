@@ -1,0 +1,17 @@
+{
+  "id": "70eaf5bf906ec3dd5cfb365bd897eeac6ba1594ad62057fe5a6a1583f80084b3",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 11,
+  "question": "Donne’s compass comparison is an example of",
+  "options": [
+    "pathetic fallacy",
+    "kenning",
+    "metaphysical conceit",
+    "litotes"
+  ],
+  "answerIndex": 2,
+  "explanation": "A metaphysical conceit is an elaborate comparison between unlike things; Donne’s compass is exemplary.",
+  "topic": "C",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T11:28:18.626Z"
+}

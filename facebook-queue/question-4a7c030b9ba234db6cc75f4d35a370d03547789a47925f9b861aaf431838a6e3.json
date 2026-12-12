@@ -1,0 +1,17 @@
+{
+  "id": "4a7c030b9ba234db6cc75f4d35a370d03547789a47925f9b861aaf431838a6e3",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 19,
+  "question": "Irony most generally involves",
+  "options": [
+    "A literal comparison",
+    "A sequence of rhyming words",
+    "A discrepancy between appearance, expectation or statement and underlying reality",
+    "A repeated vowel sound"
+  ],
+  "answerIndex": 2,
+  "explanation": "Irony depends on a meaningful gap between what is said or expected and what is meant or occurs.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T23:58:18.626Z"
+}

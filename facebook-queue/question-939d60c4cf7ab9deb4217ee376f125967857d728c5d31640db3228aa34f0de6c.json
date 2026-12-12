@@ -1,0 +1,17 @@
+{
+  "id": "939d60c4cf7ab9deb4217ee376f125967857d728c5d31640db3228aa34f0de6c",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 38,
+  "question": "A poetic persona is",
+  "options": [
+    "the publisher",
+    "the constructed speaking voice adopted by the poem",
+    "the author’s legal name",
+    "the implied reader of a footnote"
+  ],
+  "answerIndex": 1,
+  "explanation": "Persona names the textual speaker or adopted role; it should not automatically be equated with the historical author.",
+  "topic": "P",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T00:58:18.626Z"
+}

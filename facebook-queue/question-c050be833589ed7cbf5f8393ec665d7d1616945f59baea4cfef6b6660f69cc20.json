@@ -1,0 +1,17 @@
+{
+  "id": "c050be833589ed7cbf5f8393ec665d7d1616945f59baea4cfef6b6660f69cc20",
+  "file": "ugc-net-english-june-2012-paper-ii.html",
+  "number": 40,
+  "question": "Which novel has more than one ending?",
+  "options": [
+    "Lucky Jim",
+    "The Prime of Miss Jean Brodie",
+    "The French Lieutenant's Woman",
+    "A Clockwork Orange"
+  ],
+  "answerIndex": 2,
+  "explanation": "John Fowles's The French Lieutenant's Woman famously offers alternative endings.",
+  "topic": "Fowles",
+  "kind": "question",
+  "scheduledAt": "2027-04-11T01:28:18.626Z"
+}

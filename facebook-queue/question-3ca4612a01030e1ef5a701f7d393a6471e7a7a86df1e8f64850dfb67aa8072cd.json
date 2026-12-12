@@ -1,0 +1,17 @@
+{
+  "id": "3ca4612a01030e1ef5a701f7d393a6471e7a7a86df1e8f64850dfb67aa8072cd",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 13,
+  "question": "Who proposed the touchstone method for evaluating poetry?",
+  "options": [
+    "Matthew Arnold",
+    "T. S. Eliot",
+    "I. A. Richards",
+    "F. R. Leavis"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arnold proposes comparison with brief passages of recognised excellence as a means of evaluating poetic quality.",
+  "topic": "Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T07:58:18.626Z"
+}

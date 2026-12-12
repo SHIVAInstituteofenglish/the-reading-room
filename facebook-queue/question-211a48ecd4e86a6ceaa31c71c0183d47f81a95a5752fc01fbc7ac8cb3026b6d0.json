@@ -1,0 +1,17 @@
+{
+  "id": "211a48ecd4e86a6ceaa31c71c0183d47f81a95a5752fc01fbc7ac8cb3026b6d0",
+  "file": "poetry-prosody/tests/john-milton.html",
+  "number": 17,
+  "question": "The principal biblical source for Paradise Lost is",
+  "options": [
+    "The Book of Genesis",
+    "The Book of Esther",
+    "The Acts of the Apostles",
+    "The Book of Revelation alone"
+  ],
+  "answerIndex": 0,
+  "explanation": "The epic's central narrative draws on Genesis 1–3, especially creation, temptation and the Fall.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-02-03T09:58:18.626Z"
+}

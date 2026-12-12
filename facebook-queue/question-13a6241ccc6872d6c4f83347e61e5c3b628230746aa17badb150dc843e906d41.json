@@ -1,0 +1,17 @@
+{
+  "id": "13a6241ccc6872d6c4f83347e61e5c3b628230746aa17badb150dc843e906d41",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 42,
+  "question": "A sestina is",
+  "options": [
+    "six lines with aabbcc rhyme",
+    "six six-line stanzas rotating six end-words, usually followed by an envoi",
+    "seven stanzas repeating the first line",
+    "three quatrains and a couplet"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sestina rotates six end-words through six sestets according to a fixed permutation, often ending in an envoi.",
+  "topic": "S",
+  "kind": "question",
+  "scheduledAt": "2027-01-13T02:58:18.626Z"
+}

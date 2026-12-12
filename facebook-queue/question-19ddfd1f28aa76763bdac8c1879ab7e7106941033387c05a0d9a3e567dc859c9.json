@@ -1,0 +1,17 @@
+{
+  "id": "19ddfd1f28aa76763bdac8c1879ab7e7106941033387c05a0d9a3e567dc859c9",
+  "file": "poetry-prosody/tests/keki-n-daruwalla.html",
+  "number": 21,
+  "question": "Which travelogue is associated with Daruwalla's Himalayan journey?",
+  "options": [
+    "Riding the Himalayas",
+    "The Map-maker",
+    "Winter Poems",
+    "The Glass-Blower"
+  ],
+  "answerIndex": 0,
+  "explanation": "Riding the Himalayas is a travelogue describing a journey along the Himalayan arc.",
+  "topic": "Prose",
+  "kind": "question",
+  "scheduledAt": "2027-02-05T13:58:18.626Z"
+}

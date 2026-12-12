@@ -1,0 +1,17 @@
+{
+  "id": "76142b0122a5035e6813baf29f2be8f2489b67d2c785df4ac5dd5c65da748261",
+  "file": "poetry-prosody/tests/alexander-pope.html",
+  "number": 28,
+  "question": "The Dunciad is most accurately described as:",
+  "options": [
+    "A pastoral romance",
+    "A mock-epic satire on cultural dullness and literary corruption",
+    "A devotional sequence",
+    "A domestic tragedy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pope uses epic scale and machinery to satirise hack writing, bad criticism, intellectual pretension and cultural decline.",
+  "topic": "Alexander Pope",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T21:58:18.626Z"
+}

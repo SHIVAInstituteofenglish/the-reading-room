@@ -1,0 +1,17 @@
+{
+  "id": "93a1b59581eec402e27d18ed6c364229936fae9713eabb1ab2bbd334a574966e",
+  "file": "poetry-prosody/tests/poetry-ugc-net-previous-year-questions-master-compilation.html",
+  "number": 19,
+  "question": "Who wrote Defence of Poesy, arguing that poetry teaches by delighting?",
+  "options": [
+    "John Dryden",
+    "Philip Sidney",
+    "Samuel Johnson",
+    "Ben Jonson"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sidney claims poetry combines examples and precepts, moving readers through delight toward virtue.",
+  "topic": "Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-04T07:58:18.626Z"
+}

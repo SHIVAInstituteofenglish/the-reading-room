@@ -1,0 +1,17 @@
+{
+  "id": "9e9fdf5089ef4d292ec19ba6b952e72be2a0882800f2e745a99bf585c54e9f1c",
+  "file": "chronology-matching-practice.html",
+  "number": 6,
+  "question": "Select the correct publication sequence, earliest to latest:",
+  "options": [
+    "Lyrical Ballads → Endymion → Don Juan (first cantos) → Prometheus Unbound",
+    "Endymion → Lyrical Ballads → Prometheus Unbound → Don Juan",
+    "Don Juan → Prometheus Unbound → Lyrical Ballads → Endymion",
+    "Prometheus Unbound → Endymion → Don Juan → Lyrical Ballads"
+  ],
+  "answerIndex": 0,
+  "explanation": "Lyrical Ballads (1798), Endymion (1818), Don Juan (1819 onward), and Prometheus Unbound (1820).",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-28T13:28:18.626Z"
+}

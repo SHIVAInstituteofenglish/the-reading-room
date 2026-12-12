@@ -1,0 +1,17 @@
+{
+  "id": "b5ed4ae85107e9d53cd2b488e02881145c26b8142fe5e33578bc20ca6caf01c7",
+  "file": "poetry-prosody/tests/kamala-das.html",
+  "number": 31,
+  "question": "Central concern of ‘An Introduction’?",
+  "options": [
+    "Printing history",
+    "Epic invocation",
+    "Female identity, language and self-definition",
+    "Pastoral elegy"
+  ],
+  "answerIndex": 2,
+  "explanation": "The poem asserts a woman’s right to define herself, language and experience.",
+  "topic": "Poem",
+  "kind": "question",
+  "scheduledAt": "2027-02-04T17:58:18.626Z"
+}

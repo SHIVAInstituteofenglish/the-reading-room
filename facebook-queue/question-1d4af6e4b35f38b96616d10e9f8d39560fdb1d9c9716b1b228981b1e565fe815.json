@@ -1,0 +1,17 @@
+{
+  "id": "1d4af6e4b35f38b96616d10e9f8d39560fdb1d9c9716b1b228981b1e565fe815",
+  "file": "poetry-prosody/tests/poetry-poetry-society-ideology-gender-caste-class-ecology-resistance.html",
+  "number": 39,
+  "question": "POEM 8: The Ledger\nThe ledger balances every sack\nbut never weighs the bent back's cost.\nThe owner counts the harvest twice;\nthe picker counts the days unpaid.\nA grain escapes the storehouse seam\nand grows beside the workers' gate.\n\nWhich term best describes the poem's focus on how value is produced and distributed?",
+  "options": [
+    "Catharsis",
+    "Political economy",
+    "Defamiliarisation alone",
+    "Affective fallacy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Political economy studies production, ownership and distribution. The poem's ledger, harvest, owner and picker make the unequal accounting of labour and value central. The interpretation follows the poem's specific images and power relations; it avoids reducing the passage to a slogan or treating its social context as incidental.",
+  "topic": "The Ledger · Concept",
+  "kind": "question",
+  "scheduledAt": "2027-03-03T23:28:18.626Z"
+}

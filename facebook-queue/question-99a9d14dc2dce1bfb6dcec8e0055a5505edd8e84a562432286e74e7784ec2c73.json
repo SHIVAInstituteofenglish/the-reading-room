@@ -1,0 +1,17 @@
+{
+  "id": "99a9d14dc2dce1bfb6dcec8e0055a5505edd8e84a562432286e74e7784ec2c73",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 27,
+  "question": "The poem ‘The Buried Life’ explores:",
+  "options": [
+    "The hidden inner self and the difficulty of discovering authentic identity",
+    "A soldier’s return from battle",
+    "The decline of an ancient empire",
+    "The life of a medieval hermit"
+  ],
+  "answerIndex": 0,
+  "explanation": "‘The Buried Life’ meditates on the concealed depths of personality and the rare moments when a person feels in touch with an authentic self.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T19:58:18.626Z"
+}

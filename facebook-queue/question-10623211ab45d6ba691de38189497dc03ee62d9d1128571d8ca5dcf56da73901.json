@@ -1,0 +1,17 @@
+{
+  "id": "10623211ab45d6ba691de38189497dc03ee62d9d1128571d8ca5dcf56da73901",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 33,
+  "question": "The illuminated books are distinctive because:",
+  "options": [
+    "Text and image form an integrated artistic whole",
+    "The illustrations were added by later publishers",
+    "They contain no written language",
+    "They were printed only in Latin"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake designed text, image, page layout and colouring as an integrated work rather than treating illustration as decoration.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T00:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "29a788ac6729ba606ff8ca7dae7b5817e63c368919b8203a0fe58b273fab5ba3",
+  "file": "poetry-prosody/tests/philip-larkin.html",
+  "number": 48,
+  "question": "Which collection includes Church Going?",
+  "options": [
+    "The North Ship",
+    "High Windows",
+    "The Whitsun Weddings",
+    "The Less Deceived"
+  ],
+  "answerIndex": 3,
+  "explanation": "Church Going appears in The Less Deceived (1955), one of Larkin’s defining collections.",
+  "topic": "Philip Larkin",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T09:28:18.626Z"
+}

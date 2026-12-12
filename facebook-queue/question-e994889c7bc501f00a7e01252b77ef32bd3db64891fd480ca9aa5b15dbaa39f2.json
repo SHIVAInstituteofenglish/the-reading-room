@@ -1,0 +1,17 @@
+{
+  "id": "e994889c7bc501f00a7e01252b77ef32bd3db64891fd480ca9aa5b15dbaa39f2",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 47,
+  "question": "COMPARATIVE PASSAGE 10: The Last Reading\nA poem travels hand to hand;\nits first room cannot be retrieved.\nEach reader adds a window there,\nyet not all meanings are believed.\n\nThe first room being unrecoverable suggests that:",
+  "options": [
+    "Historical context matters but cannot be fully restored by later readers",
+    "All original contexts are irrelevant",
+    "The poem has no stable verbal form",
+    "Every interpretation is equally valid"
+  ],
+  "answerIndex": 0,
+  "explanation": "The first room cannot be retrieved, acknowledging the limits of historical reconstruction. Yet the poem still carries language and form that constrain later readings. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Last Reading · Hermeneutics",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T16:58:18.626Z"
+}

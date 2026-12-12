@@ -1,0 +1,17 @@
+{
+  "id": "4c8b91d1e1013db6297c3d9c3394a73b798123dd7a248b9116091b216b199e11",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 37,
+  "question": "‘That Nature is a Heraclitean Fire and of the Comfort of the Resurrection’ was written in:",
+  "options": [
+    "1888",
+    "1875",
+    "1862",
+    "1866"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem belongs to Hopkins’s late work of 1888 and meditates on change, destruction and resurrection.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-26T11:58:18.626Z"
+}

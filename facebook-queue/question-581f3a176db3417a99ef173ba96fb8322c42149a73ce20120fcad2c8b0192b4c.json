@@ -1,0 +1,17 @@
+{
+  "id": "581f3a176db3417a99ef173ba96fb8322c42149a73ce20120fcad2c8b0192b4c",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 8,
+  "question": "Empedocles on Etna was first published in:",
+  "options": [
+    "1852",
+    "1849",
+    "1855",
+    "1867"
+  ],
+  "answerIndex": 0,
+  "explanation": "Empedocles on Etna appeared in 1852; Arnold later omitted it from the 1853 Poems because he felt its dramatic situation did not sustain tragic action.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T10:28:18.626Z"
+}

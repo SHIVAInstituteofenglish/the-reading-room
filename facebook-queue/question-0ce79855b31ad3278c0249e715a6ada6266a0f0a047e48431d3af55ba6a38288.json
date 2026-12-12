@@ -1,0 +1,17 @@
+{
+  "id": "0ce79855b31ad3278c0249e715a6ada6266a0f0a047e48431d3af55ba6a38288",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 27,
+  "question": "What is an epic?",
+  "options": [
+    "A long narrative poem of heroic or cultural significance",
+    "A short poem with two refrains",
+    "A dramatic speech",
+    "A fourteen-line lyric"
+  ],
+  "answerIndex": 2,
+  "explanation": "An epic is an extended narrative of heroic action or culturally significant struggle.",
+  "topic": "Epic",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T00:58:18.626Z"
+}

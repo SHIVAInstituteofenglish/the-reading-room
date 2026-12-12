@@ -1,0 +1,17 @@
+{
+  "id": "4f3a474822bd4b4dc9694c74666b868416492c3711e1f98482d089767be7ca42",
+  "file": "poetry-prosody/tests/critical-appreciation-interpretation.html",
+  "number": 21,
+  "question": "Violence is described in passive constructions: 'the village was emptied'. This may:",
+  "options": [
+    "obscure agents and complicate responsibility.",
+    "indicate innocence.",
+    "be a grammatical mistake.",
+    "prove past tense."
+  ],
+  "answerIndex": 0,
+  "explanation": "Passive voice can suppress agency; readers should ask who acts and who is omitted.",
+  "topic": "Diction",
+  "kind": "question",
+  "scheduledAt": "2027-01-19T23:28:18.626Z"
+}

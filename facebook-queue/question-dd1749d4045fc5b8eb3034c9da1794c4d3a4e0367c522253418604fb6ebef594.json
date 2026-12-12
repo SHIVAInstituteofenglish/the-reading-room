@@ -1,0 +1,17 @@
+{
+  "id": "dd1749d4045fc5b8eb3034c9da1794c4d3a4e0367c522253418604fb6ebef594",
+  "file": "poetry-prosody/tests/indian-world-poetry.html",
+  "number": 14,
+  "question": "The Bhakti movement is broadly associated with",
+  "options": [
+    "One Sanskrit courtly school",
+    "Personal devotion and vernacular expression, often challenging ritual hierarchy",
+    "Rejection of vernacular languages",
+    "Persian masnavi alone"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bhakti traditions are diverse, but many foreground personal devotion, vernacular expression and critiques of caste, ritualism or institutional authority.",
+  "topic": "Bhakti poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-29T03:28:18.626Z"
+}

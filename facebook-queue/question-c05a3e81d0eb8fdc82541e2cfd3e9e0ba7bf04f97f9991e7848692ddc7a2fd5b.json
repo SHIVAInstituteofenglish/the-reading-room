@@ -1,0 +1,17 @@
+{
+  "id": "c05a3e81d0eb8fdc82541e2cfd3e9e0ba7bf04f97f9991e7848692ddc7a2fd5b",
+  "file": "50-synonym-pair-challenge.html",
+  "number": 47,
+  "question": "Which pair of words is synonymous? Word set: ingrained, deep-rooted, superficial, fleeting.",
+  "options": [
+    "deep-rooted — superficial",
+    "ingrained — fleeting",
+    "ingrained — deep-rooted",
+    "superficial — fleeting"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both describe something firmly established.",
+  "topic": "Vocabulary · synonym pairs",
+  "kind": "question",
+  "scheduledAt": "2026-12-13T09:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2b33b600e7f5b21e6be64dd14d8f6c0953f3fcf7ee8c569907a67d91aa3e3774",
+  "file": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
+  "number": 27,
+  "question": "COMPARATIVE PASSAGE 6: The Museum of Rain\nA label fixes every mask;\na child asks who has named the rain.\nThe guide repeats the date and place;\nthe roof remembers another name.\n\nThe roof remembering another name most strongly suggests:",
+  "options": [
+    "That buildings possess literal human memory",
+    "That official labels exhaust the meaning of objects",
+    "A counter-memory persisting beyond institutional description",
+    "That history is irrelevant to objects"
+  ],
+  "answerIndex": 2,
+  "explanation": "The roof carries an alternative name absent from the guide's account. Material and local memory exceeds the museum's authorised narrative. A strong comparative answer preserves cultural and historical specificity while identifying the formal or thematic relation that makes comparison meaningful.",
+  "topic": "The Museum of Rain · Memory",
+  "kind": "question",
+  "scheduledAt": "2027-02-20T06:58:18.626Z"
+}

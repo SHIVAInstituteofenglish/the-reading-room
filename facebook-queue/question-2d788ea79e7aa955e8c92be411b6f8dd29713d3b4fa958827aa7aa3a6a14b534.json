@@ -1,0 +1,17 @@
+{
+  "id": "2d788ea79e7aa955e8c92be411b6f8dd29713d3b4fa958827aa7aa3a6a14b534",
+  "file": "poetry-prosody/tests/poetic-forms-genres.html",
+  "number": 36,
+  "question": "A ballad is best described as what?",
+  "options": [
+    "A fourteen-line lyric",
+    "An extended heroic epic",
+    "A poem only about mourning",
+    "A narrative song, often orally transmitted"
+  ],
+  "answerIndex": 3,
+  "explanation": "Ballads are narrative songs, often featuring repetition, dialogue and dramatic action.",
+  "topic": "Ballad",
+  "kind": "question",
+  "scheduledAt": "2027-02-14T05:28:18.626Z"
+}

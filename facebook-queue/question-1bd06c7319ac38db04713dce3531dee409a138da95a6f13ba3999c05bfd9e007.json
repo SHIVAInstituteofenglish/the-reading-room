@@ -1,0 +1,15 @@
+{
+  "id": "1bd06c7319ac38db04713dce3531dee409a138da95a6f13ba3999c05bfd9e007",
+  "file": "tests/drama-theatre.html",
+  "number": 42,
+  "question": "A character whose nature remains unchanged?",
+  "options": [
+    "Dynamic character",
+    "Static character"
+  ],
+  "answerIndex": 1,
+  "explanation": "",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-03-27T12:28:18.626Z"
+}

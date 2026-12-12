@@ -1,0 +1,17 @@
+{
+  "id": "221a5091e5295bd15e47665f19effac2047e1d17e08a2b052ce509137c2911d9",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 19,
+  "question": "Which date is associated with the publication of Shakespeare’s Sonnets?",
+  "options": [
+    "1593",
+    "1598",
+    "1609",
+    "1623"
+  ],
+  "answerIndex": 2,
+  "explanation": "The quarto edition of Shakespeare’s Sonnets was published in 1609; the narrative poems appeared earlier.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T04:58:18.626Z"
+}

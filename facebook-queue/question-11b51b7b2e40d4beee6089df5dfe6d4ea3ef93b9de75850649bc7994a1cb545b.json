@@ -1,0 +1,17 @@
+{
+  "id": "11b51b7b2e40d4beee6089df5dfe6d4ea3ef93b9de75850649bc7994a1cb545b",
+  "file": "poetry-prosody/tests/poetry-unseen-passage-sets-comparative-close-reading-integrated-mock-examination.html",
+  "number": 32,
+  "question": "Paraphrase without sound, syntax or structure lacks:",
+  "options": [
+    "Vocabulary knowledge",
+    "Biography",
+    "Publication chronology",
+    "Analysis of how form produces meaning"
+  ],
+  "answerIndex": 3,
+  "explanation": "Practical criticism explains how formal choices shape sense beyond paraphrase.",
+  "topic": "Method",
+  "kind": "question",
+  "scheduledAt": "2027-03-05T12:28:18.626Z"
+}

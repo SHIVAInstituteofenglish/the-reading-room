@@ -1,0 +1,17 @@
+{
+  "id": "b75907caa682571da495c3daa08c3ad03387b2f5b9c3792dc51484740b37a8d9",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 15,
+  "question": "Who formulated the concept of the objective correlative in literary criticism?",
+  "options": [
+    "I. A. Richards",
+    "Cleanth Brooks",
+    "T. S. Eliot",
+    "William Empson"
+  ],
+  "answerIndex": 2,
+  "explanation": "Eliot’s phrase names an external equivalent through which an emotion is artistically embodied and made communicable.",
+  "topic": "Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-02-28T08:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1afcfe8971cb812eec6e957813dff98ba93904923bb40d17d24cc2b820c17d18",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 22,
+  "question": "Which literary tradition or movement is most closely associated with Langston Hughes in this context?",
+  "options": [
+    "Persian ghazal",
+    "Harlem Renaissance",
+    "Tang dynasty Chinese poetry",
+    "Japanese haibun and haiku"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hughes’s collection The Weary Blues (1926) is a landmark of the Harlem Renaissance and draws on blues and jazz.",
+  "topic": "Movements and traditions",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T03:28:18.626Z"
+}

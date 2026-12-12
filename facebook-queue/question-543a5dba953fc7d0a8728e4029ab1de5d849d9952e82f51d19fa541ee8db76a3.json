@@ -1,0 +1,17 @@
+{
+  "id": "543a5dba953fc7d0a8728e4029ab1de5d849d9952e82f51d19fa541ee8db76a3",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 11,
+  "question": "Match: Pound; Larkin; Ginsberg; Yeats. I Beat; II Imagism; III Celtic Revival/Modernism; IV Movement.",
+  "options": [
+    "IV, I, III, II",
+    "I, III, II, IV",
+    "II, IV, I, III",
+    "III, II, IV, I"
+  ],
+  "answerIndex": 2,
+  "explanation": "Pound was central to Imagism; Larkin to The Movement; Ginsberg to the Beat Generation; Yeats spans Celtic Revival and Modernism.",
+  "topic": "Matching",
+  "kind": "question",
+  "scheduledAt": "2027-03-16T10:58:18.626Z"
+}

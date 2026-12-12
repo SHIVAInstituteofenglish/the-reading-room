@@ -1,0 +1,17 @@
+{
+  "id": "3533c25b119a9e516e2c593539f7a18f4a831a96f583f850b0ed594552cee378",
+  "file": "chronology-400-british-literature.html",
+  "number": 37,
+  "question": "In which year was Oliver Twist first published (or conventionally dated)?",
+  "options": [
+    "1837",
+    "1847",
+    "1827",
+    "1862"
+  ],
+  "answerIndex": 0,
+  "explanation": "Oliver Twist is conventionally dated to 1837. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T14:58:18.626Z"
+}

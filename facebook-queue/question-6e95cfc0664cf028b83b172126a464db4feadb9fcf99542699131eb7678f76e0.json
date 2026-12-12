@@ -1,0 +1,17 @@
+{
+  "id": "6e95cfc0664cf028b83b172126a464db4feadb9fcf99542699131eb7678f76e0",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 35,
+  "question": "Which feature is central to To Autumn?",
+  "options": [
+    "Personification of ripening, harvesting and seasonal decline",
+    "A debate between two kings",
+    "Supernatural revenge",
+    "Heroic couplets"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poem personifies autumn and attends to ripeness, labour, stillness and seasonal change without reducing it to simple decay.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T17:58:18.626Z"
+}

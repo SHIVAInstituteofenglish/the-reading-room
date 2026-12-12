@@ -1,0 +1,17 @@
+{
+  "id": "ae9b7f3a01a383a3cfa520a18738c4b5567bf875175c78ca111130a783c27f35",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 12,
+  "question": "Chaucer’s translation of Boethius?",
+  "options": [
+    "Boece",
+    "The Astrolabe",
+    "The Romaunt",
+    "The Legend"
+  ],
+  "answerIndex": 0,
+  "explanation": "Boece translates Boethius’s Consolation of Philosophy.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-23T21:28:18.626Z"
+}

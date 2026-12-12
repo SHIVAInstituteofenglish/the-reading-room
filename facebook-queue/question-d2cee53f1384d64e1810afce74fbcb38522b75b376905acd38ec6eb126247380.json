@@ -1,0 +1,17 @@
+{
+  "id": "d2cee53f1384d64e1810afce74fbcb38522b75b376905acd38ec6eb126247380",
+  "file": "poetry-prosody/tests/poetry-literary-movements-periods-contexts.html",
+  "number": 30,
+  "question": "The Georgian poets are generally associated with",
+  "options": [
+    "experimental concrete poetry",
+    "early twentieth-century lyricism and often pastoral or traditional forms",
+    "post-war confessionalism",
+    "the Harlem Renaissance"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Georgian anthologies promoted accessible lyric poetry, frequently traditional in form and pastoral in subject.",
+  "topic": "Modernist",
+  "kind": "question",
+  "scheduledAt": "2027-02-26T18:58:18.626Z"
+}

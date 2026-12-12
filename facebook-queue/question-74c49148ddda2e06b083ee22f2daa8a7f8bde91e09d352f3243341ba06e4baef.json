@@ -1,0 +1,17 @@
+{
+  "id": "74c49148ddda2e06b083ee22f2daa8a7f8bde91e09d352f3243341ba06e4baef",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 40,
+  "question": "The poem The Garden of Love appears in:",
+  "options": [
+    "Songs of Experience",
+    "Songs of Innocence only",
+    "Poetical Sketches",
+    "Milton"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Garden of Love is in Songs of Experience and critiques institutional religion through the altered landscape of a once-loved garden.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T04:28:18.626Z"
+}

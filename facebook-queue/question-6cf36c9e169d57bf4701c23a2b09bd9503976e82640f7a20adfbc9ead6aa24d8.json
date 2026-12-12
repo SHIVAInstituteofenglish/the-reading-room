@@ -1,0 +1,17 @@
+{
+  "id": "6cf36c9e169d57bf4701c23a2b09bd9503976e82640f7a20adfbc9ead6aa24d8",
+  "file": "combined-paper-i-paper-ii-mock.html",
+  "number": 32,
+  "question": "The Internet is ___ while the Web is",
+  "options": [
+    "network infrastructure; a service using it",
+    "a browser; hardware",
+    "a website; a cable",
+    "an email; a server"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Web is an information system operating over the Internet.",
+  "topic": "ICT",
+  "kind": "question",
+  "scheduledAt": "2026-12-30T08:28:18.626Z"
+}

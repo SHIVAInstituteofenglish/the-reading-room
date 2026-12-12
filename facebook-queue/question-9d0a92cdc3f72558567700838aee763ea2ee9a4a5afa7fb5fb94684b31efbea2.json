@@ -1,0 +1,17 @@
+{
+  "id": "9d0a92cdc3f72558567700838aee763ea2ee9a4a5afa7fb5fb94684b31efbea2",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 24,
+  "question": "A catalectic line is one that",
+  "options": [
+    "Has an extra unstressed syllable at the beginning",
+    "Contains internal rhyme",
+    "Has a caesura at its centre",
+    "Lacks one or more syllables expected in its final foot"
+  ],
+  "answerIndex": 3,
+  "explanation": "Catalexis is the omission of an expected syllable, usually at the end of a line.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T09:58:18.626Z"
+}

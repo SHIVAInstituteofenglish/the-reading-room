@@ -1,0 +1,17 @@
+{
+  "id": "098b59c679bb8128b8eb18e3977b16b4003512f163a4aa4119466f7d08c2c116",
+  "file": "poetry-prosody/tests/william-langland.html",
+  "number": 25,
+  "question": "The poem criticises abuses among:",
+  "options": [
+    "Clergy and other social groups",
+    "Only foreign soldiers",
+    "Only peasants",
+    "Only court musicians"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its reformist satire addresses failures across social estates, including clerical hypocrisy.",
+  "topic": "William Langland",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T21:58:18.626Z"
+}

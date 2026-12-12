@@ -1,0 +1,17 @@
+{
+  "id": "36435bfcc95fc3735778b4a76cbb4558ad18b837408c661eba25ea6a08b93bf0",
+  "file": "poetry-prosody/tests/ugc-net-poetry-practice.html",
+  "number": 42,
+  "question": "Assertion: ‘The Second Coming’ is a poem of historical crisis. Reason: Its gyre imagery and apocalyptic vision figure the collapse of an established order.",
+  "options": [
+    "Both true; Reason does not explain Assertion",
+    "Both true; Reason correctly explains Assertion",
+    "Assertion true; Reason false",
+    "Assertion false; Reason true"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both are true. Yeats’s gyres and apocalyptic imagery render historical transition as violent disintegration.",
+  "topic": "Assertion–Reason",
+  "kind": "question",
+  "scheduledAt": "2027-03-17T02:28:18.626Z"
+}

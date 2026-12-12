@@ -1,0 +1,17 @@
+{
+  "id": "92a027010dd2b530dc51e22ab9fce2a4ff31dea71691642b34b1a2417efee0ed",
+  "file": "poetry-prosody/tests/alfred-lord-tennyson.html",
+  "number": 47,
+  "question": "In Memoriam reflects Victorian doubt partly by confronting the implications of:",
+  "options": [
+    "Darwin’s Origin of Species, already published",
+    "Geology and evolutionary thought alongside religious debate",
+    "The Rosetta Stone alone",
+    "The printing press"
+  ],
+  "answerIndex": 1,
+  "explanation": "The poem predates Darwin’s Origin of Species (1859), but engages with geological deep time and scientific thought that challenged traditional assumptions.",
+  "topic": "Alfred, Lord Tennyson",
+  "kind": "question",
+  "scheduledAt": "2027-01-16T08:28:18.626Z"
+}

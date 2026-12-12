@@ -1,0 +1,17 @@
+{
+  "id": "960441327cd8294de2621afef0731874c9f3c29000c11b3fe23de37d99452ea5",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 29,
+  "question": "The repetition of vowel sounds within nearby words is",
+  "options": [
+    "Assonance",
+    "Alliteration",
+    "Consonance",
+    "Onomatopoeia"
+  ],
+  "answerIndex": 0,
+  "explanation": "Assonance is repeated vowel sound, as distinct from consonantal repetition.",
+  "topic": "Lineation & syntax",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T03:58:18.626Z"
+}

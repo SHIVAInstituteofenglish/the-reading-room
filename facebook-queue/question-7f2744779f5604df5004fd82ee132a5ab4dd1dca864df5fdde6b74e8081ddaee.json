@@ -1,0 +1,17 @@
+{
+  "id": "7f2744779f5604df5004fd82ee132a5ab4dd1dca864df5fdde6b74e8081ddaee",
+  "file": "ugc-net-grand-mock-test/index.html",
+  "number": 68,
+  "question": "Type II error occurs when a researcher",
+  "options": [
+    "Rejects a true null",
+    "Fails to reject a false null",
+    "Finds significance",
+    "Uses random assignment"
+  ],
+  "answerIndex": 1,
+  "explanation": "Type II error is a false negative.",
+  "topic": "Research Aptitude",
+  "kind": "question",
+  "scheduledAt": "2027-04-14T13:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8c1694016c61123b4a8b48eaf9bf0a0ab3ca1a03a53c3883dc32dffd4accb1a5",
+  "file": "poetry-prosody/tests/prosody-metre-rhythm-scansion.html",
+  "number": 43,
+  "question": "The ballad metre is commonly described as",
+  "options": [
+    "Five lines of pentameter",
+    "Four lines of hexameter",
+    "Alternating iambic tetrameter and trimeter",
+    "Four lines of trochaic pentameter"
+  ],
+  "answerIndex": 2,
+  "explanation": "The traditional ballad stanza often alternates four-stress and three-stress lines, commonly realised as iambic tetrameter and trimeter.",
+  "topic": "Prosody & Scansion",
+  "kind": "question",
+  "scheduledAt": "2027-03-08T19:28:18.626Z"
+}

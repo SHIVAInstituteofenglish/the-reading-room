@@ -1,0 +1,17 @@
+{
+  "id": "06b950d0c69e534107165204478805add9806703d5f66d6d3ead1cb5b55d1b41",
+  "file": "chronology-400-american-literature.html",
+  "number": 25,
+  "question": "Arrange these works in chronological order of publication or conventional textual dating: Leaves of Grass; Adventures of Huckleberry Finn; The Great Gatsby; The Sound and the Fury",
+  "options": [
+    "Leaves of Grass (1855) → Adventures of Huckleberry Finn (1884) → The Great Gatsby (1925) → The Sound and the Fury (1929)",
+    "The Sound and the Fury (1929) → The Great Gatsby (1925) → Adventures of Huckleberry Finn (1884) → Leaves of Grass (1855)",
+    "Adventures of Huckleberry Finn (1884) → Leaves of Grass (1855) → The Great Gatsby (1925) → The Sound and the Fury (1929)",
+    "Leaves of Grass (1855) → The Great Gatsby (1925) → Adventures of Huckleberry Finn (1884) → The Sound and the Fury (1929)"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct sequence is Leaves of Grass (1855) → Adventures of Huckleberry Finn (1884) → The Great Gatsby (1925) → The Sound and the Fury (1929). Ancient and medieval dates may be approximate; later publication dates are generally more securely documented.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2026-12-21T14:28:18.626Z"
+}

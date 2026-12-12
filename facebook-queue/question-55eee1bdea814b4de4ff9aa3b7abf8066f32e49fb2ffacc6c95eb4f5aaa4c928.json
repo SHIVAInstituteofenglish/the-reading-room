@@ -1,0 +1,17 @@
+{
+  "id": "55eee1bdea814b4de4ff9aa3b7abf8066f32e49fb2ffacc6c95eb4f5aaa4c928",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 41,
+  "question": "A poem's sound pattern should be interpreted by",
+  "options": [
+    "Relating sound effects to rhythm, syntax, tone and meaning in context",
+    "Assigning a fixed emotion to each consonant",
+    "Counting letters rather than listening to sounds",
+    "Treating sound as decorative and irrelevant"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sound is meaningful in relation to context; no phoneme or device has a universal emotional meaning.",
+  "topic": "Imagery & sensory language",
+  "kind": "question",
+  "scheduledAt": "2027-02-16T09:58:18.626Z"
+}

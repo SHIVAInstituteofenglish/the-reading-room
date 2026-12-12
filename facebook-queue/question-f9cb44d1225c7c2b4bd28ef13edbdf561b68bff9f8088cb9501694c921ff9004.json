@@ -1,0 +1,17 @@
+{
+  "id": "f9cb44d1225c7c2b4bd28ef13edbdf561b68bff9f8088cb9501694c921ff9004",
+  "file": "poetry-prosody/tests/poetry-literary-theory-critical-approaches-contemporary-poetics.html",
+  "number": 49,
+  "question": "Who is associated with New Historicism and Renaissance self-fashioning?",
+  "options": [
+    "Stephen Greenblatt",
+    "Raymond Williams",
+    "Louis Althusser",
+    "Terry Eagleton"
+  ],
+  "answerIndex": 0,
+  "explanation": "New Historicism reads literary works alongside non-literary documents to explore reciprocal relations between texts and historical power.",
+  "topic": "New Historicism",
+  "kind": "question",
+  "scheduledAt": "2027-03-01T01:58:18.626Z"
+}

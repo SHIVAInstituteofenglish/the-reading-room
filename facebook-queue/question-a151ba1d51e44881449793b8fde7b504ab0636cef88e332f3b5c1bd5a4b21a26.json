@@ -1,0 +1,17 @@
+{
+  "id": "a151ba1d51e44881449793b8fde7b504ab0636cef88e332f3b5c1bd5a4b21a26",
+  "file": "poetry-prosody/tests/agha-shahid-ali.html",
+  "number": 46,
+  "question": "Which work is a translation rather than an original poetry collection?",
+  "options": [
+    "A Nostalgist's Map of America",
+    "The Country Without a Post Office",
+    "Rooms Are Never Finished",
+    "The Rebel's Silhouette"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Rebel's Silhouette is Ali's translation of selected poems by Faiz Ahmed Faiz.",
+  "topic": "Translation",
+  "kind": "question",
+  "scheduledAt": "2027-01-14T05:58:18.626Z"
+}

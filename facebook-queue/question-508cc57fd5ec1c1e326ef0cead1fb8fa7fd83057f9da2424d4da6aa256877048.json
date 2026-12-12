@@ -1,0 +1,17 @@
+{
+  "id": "508cc57fd5ec1c1e326ef0cead1fb8fa7fd83057f9da2424d4da6aa256877048",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 10,
+  "question": "Apostrophe as a rhetorical figure involves",
+  "options": [
+    "A repeated initial consonant",
+    "Direct address to an absent person, abstraction or non-human entity",
+    "A deliberate understatement",
+    "A reversal of grammatical order"
+  ],
+  "answerIndex": 1,
+  "explanation": "Apostrophe addresses someone absent or something abstract or non-human as if present.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T19:28:18.626Z"
+}

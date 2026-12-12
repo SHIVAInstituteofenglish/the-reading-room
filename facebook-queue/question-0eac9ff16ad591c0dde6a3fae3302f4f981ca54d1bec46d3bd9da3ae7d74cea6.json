@@ -1,0 +1,17 @@
+{
+  "id": "0eac9ff16ad591c0dde6a3fae3302f4f981ca54d1bec46d3bd9da3ae7d74cea6",
+  "file": "poetry-prosody/tests/poetry-indian-english-regional-bhakti-sufi-modern-movements.html",
+  "number": 24,
+  "question": "PASSAGE 5: The Monsoon Classroom\nThe blackboard clouds with maps of rain;\na child translates the falling sky.\nThe textbook names a distant stream;\nthe village well replies nearby.\n\nThe map of rain stages a tension between:",
+  "options": [
+    "Comedy and tragedy",
+    "Centralised abstraction and local lived geography",
+    "Epic and lyric",
+    "Blank verse and free verse"
+  ],
+  "answerIndex": 1,
+  "explanation": "The textbook's distant map contrasts with the nearby well. The poem asks how knowledge changes when generalised representations meet particular places. Interpretive accuracy requires attention to the passage's precise images and historical context; avoid treating India's diverse languages and devotional traditions as one uniform literary culture.",
+  "topic": "The Monsoon Classroom · Interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-24T04:58:18.626Z"
+}

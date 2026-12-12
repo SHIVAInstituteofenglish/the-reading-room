@@ -1,0 +1,17 @@
+{
+  "id": "a93c085ba2ffdaf806b479ea846db7fc83934e26cedf4473f9b41d8b6107c224",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 37,
+  "question": "The Pearl-poet’s stanzaic practice is distinctive for its",
+  "options": [
+    "free verse",
+    "unrhymed heroic couplets",
+    "intricate stanza form and linked concatenation",
+    "Spenserian stanza"
+  ],
+  "answerIndex": 2,
+  "explanation": "Pearl uses elaborate stanzaic patterning and concatenation, not couplets or free verse.",
+  "topic": "Medieval",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T09:58:18.626Z"
+}

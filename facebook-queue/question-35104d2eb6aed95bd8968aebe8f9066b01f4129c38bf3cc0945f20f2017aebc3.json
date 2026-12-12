@@ -1,0 +1,17 @@
+{
+  "id": "35104d2eb6aed95bd8968aebe8f9066b01f4129c38bf3cc0945f20f2017aebc3",
+  "file": "poetry-prosody/tests/figures-of-speech-rhetoric.html",
+  "number": 17,
+  "question": "A paradox differs from an oxymoron because a paradox",
+  "options": [
+    "Presents an apparently self-contradictory statement that may disclose a truth",
+    "Must consist of two adjectives",
+    "Always uses a pun",
+    "Is merely an exaggerated simile"
+  ],
+  "answerIndex": 0,
+  "explanation": "A paradox is a statement or proposition that seems contradictory but invites deeper interpretation.",
+  "topic": "Figures of Speech & Rhetoric",
+  "kind": "question",
+  "scheduledAt": "2027-01-22T22:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a02b37c95e8eb81e7d30455f0854aa7cadcaf12d9328babcd9d3ec3b4fcdb4ca",
+  "file": "poetry-prosody/tests/poetry-literary-quotations-critical-statements-attribution-contextual-interpretation.html",
+  "number": 41,
+  "question": "Who asks “What is an author?” in an influential essay on authorship and discourse?",
+  "options": [
+    "Roland Barthes",
+    "Jacques Lacan",
+    "Louis Althusser",
+    "Michel Foucault"
+  ],
+  "answerIndex": 3,
+  "explanation": "Foucault’s essay examines the author-function: how discourse classifies, circulates and regulates texts.",
+  "topic": "Critical statements",
+  "kind": "question",
+  "scheduledAt": "2027-02-27T22:28:18.626Z"
+}

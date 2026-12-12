@@ -1,0 +1,17 @@
+{
+  "id": "1ef517bacda2e80f3e6ffc512642db7eef9740479ca44cccaaf1f85d2297823c",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 7,
+  "question": "The Norman Conquest of 1066 contributed to English literary history chiefly by:",
+  "options": [
+    "ending all vernacular writing",
+    "introducing French linguistic and literary influences into England",
+    "replacing poetry with prose",
+    "establishing the sonnet in English"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Conquest intensified contact with Anglo-Norman French and Latin cultures, reshaping vocabulary, genres and literary institutions.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-27T22:58:18.626Z"
+}

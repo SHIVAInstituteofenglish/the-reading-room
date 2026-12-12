@@ -1,0 +1,17 @@
+{
+  "id": "aaee6d1d8df56fbd8a93a7bf83a784337a8e89d18fa73c9888a69147a409e109",
+  "file": "poetry-prosody/tests/sir-philip-sidney.html",
+  "number": 12,
+  "question": "What can the poet do that the historian is constrained from doing?",
+  "options": [
+    "Fashion an idealised golden world",
+    "Record events without selection",
+    "Avoid moral purpose",
+    "Replace philosophy with experiment"
+  ],
+  "answerIndex": 0,
+  "explanation": "The poet is not bound to factual particularity and can fashion exemplary possibilities.",
+  "topic": "Sir Philip Sidney",
+  "kind": "question",
+  "scheduledAt": "2027-03-13T08:58:18.626Z"
+}

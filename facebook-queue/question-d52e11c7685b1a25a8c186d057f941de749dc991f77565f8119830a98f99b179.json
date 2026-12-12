@@ -1,0 +1,17 @@
+{
+  "id": "d52e11c7685b1a25a8c186d057f941de749dc991f77565f8119830a98f99b179",
+  "file": "poetry-prosody/tests/geoffrey-chaucer.html",
+  "number": 43,
+  "question": "The Canon’s Yeoman exposes fraud in?",
+  "options": [
+    "Alchemy",
+    "Astrology",
+    "Medicine",
+    "Law"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Yeoman reveals the deceptive practices of an alchemist.",
+  "topic": "Geoffrey Chaucer",
+  "kind": "question",
+  "scheduledAt": "2027-01-24T12:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "d8b434f8a729574467f3a11c912e27c492ea86f083f8a587b087bf8f90873944",
+  "file": "poetry-prosody/tests/poems-close-reading-analysis.html",
+  "number": 14,
+  "question": "Ulysses’s “not to yield” expresses",
+  "options": [
+    "rejection of knowledge",
+    "aspiration despite age and limits",
+    "abandonment of travel",
+    "domestic retreat"
+  ],
+  "answerIndex": 1,
+  "explanation": "The line asserts endurance while the monologue permits scrutiny of Ulysses.",
+  "topic": "Close Reading",
+  "kind": "question",
+  "scheduledAt": "2027-02-12T17:28:18.626Z"
+}

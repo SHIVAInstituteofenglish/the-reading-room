@@ -1,0 +1,17 @@
+{
+  "id": "a1c466efa65701d4c23e58cff7ee19cc9e97f5138cfa7bb9607dddc779fc4a87",
+  "file": "poetry-prosody/tests/gerard-manley-hopkins.html",
+  "number": 8,
+  "question": "Why was much of Hopkins’s poetry unpublished during his lifetime?",
+  "options": [
+    "He often withheld it through religious humility and uncertainty about publication",
+    "All publishers rejected every manuscript",
+    "He wrote only in Latin",
+    "He destroyed every poem immediately"
+  ],
+  "answerIndex": 0,
+  "explanation": "Hopkins was reluctant to publish much of his experimental poetry, partly from religious self-discipline and doubts about its public value.",
+  "topic": "Gerard Manley Hopkins",
+  "kind": "question",
+  "scheduledAt": "2027-01-25T21:28:18.626Z"
+}

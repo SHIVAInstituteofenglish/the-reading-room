@@ -1,0 +1,17 @@
+{
+  "id": "42407d845f29fcf8fcf4eb72afc27b843567821b39d7f609470cca3a35ca976a",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 35,
+  "question": "Which work was published in 1814 as part of Wordsworth's larger projected philosophical poem The Recluse?",
+  "options": [
+    "The Excursion",
+    "The Prelude",
+    "The Borderers",
+    "The White Doe of Rylstone"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Excursion appeared in 1814 and was conceived as a component of the larger, unfinished philosophical project The Recluse.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T04:58:18.626Z"
+}

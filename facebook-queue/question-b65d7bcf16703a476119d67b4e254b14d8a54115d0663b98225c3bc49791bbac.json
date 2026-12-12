@@ -1,0 +1,17 @@
+{
+  "id": "b65d7bcf16703a476119d67b4e254b14d8a54115d0663b98225c3bc49791bbac",
+  "file": "poetry-prosody/tests/poetic-movements-schools.html",
+  "number": 48,
+  "question": "Irish Literary Revival",
+  "options": [
+    "English Augustan satire",
+    "Harlem Renaissance",
+    "American Beat counterculture",
+    "Renewed interest in Irish myth, folklore, language and national identity"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Irish Revival drew on Gaelic heritage, folklore and national culture; Yeats and Lady Gregory were central.",
+  "topic": "Romanticism",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T12:28:18.626Z"
+}

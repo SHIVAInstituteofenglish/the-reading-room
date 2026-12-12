@@ -1,0 +1,17 @@
+{
+  "id": "44a4b00378c0c49c77866b502e0aa3dd52d46c7ed2b3058bdf4f764edde2dc2a",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 44,
+  "question": "Who wrote A Shropshire Lad (1896)?",
+  "options": [
+    "Thomas Hardy",
+    "A. E. Housman",
+    "Robert Bridges",
+    "Rudyard Kipling"
+  ],
+  "answerIndex": 1,
+  "explanation": "Housman’s collection became influential for lyrics of youth, mortality, loss and rural settings.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T03:28:18.626Z"
+}

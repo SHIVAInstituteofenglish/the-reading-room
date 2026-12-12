@@ -1,0 +1,17 @@
+{
+  "id": "f2ad7f7e28fdadc66d2977e66aa504e9b8a9e039349a5a852306e977dfaf0028",
+  "file": "poetry-prosody/tests/history-of-english-poetry.html",
+  "number": 21,
+  "question": "Which description best characterises the metaphysical poets?",
+  "options": [
+    "They avoid intellectual argument and elaborate comparisons",
+    "They combine intellectual wit, paradox and striking conceits",
+    "They write exclusively in heroic couplets",
+    "They reject religious subjects"
+  ],
+  "answerIndex": 1,
+  "explanation": "Metaphysical poetry is often marked by argumentative movement, paradox, wit and extended conceits; Donne and Herbert are central examples.",
+  "topic": "History of English Poetry",
+  "kind": "question",
+  "scheduledAt": "2027-01-28T05:58:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f3407ddf79f668ada08099ba5df8d55cd72a8e92c0dd50d82010fec631285d91",
+  "file": "poetry-prosody/tests/matthew-arnold.html",
+  "number": 33,
+  "question": "Arnold’s critical essay On Translating Homer was published in:",
+  "options": [
+    "1861",
+    "1853",
+    "1865",
+    "1873"
+  ],
+  "answerIndex": 0,
+  "explanation": "On Translating Homer (1861) develops Arnold’s account of Homeric qualities and the proper aims of translation.",
+  "topic": "Matthew Arnold",
+  "kind": "question",
+  "scheduledAt": "2027-02-08T22:58:18.626Z"
+}

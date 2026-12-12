@@ -1,0 +1,17 @@
+{
+  "id": "9de081fe706120c526d75d842ead11941cb316f8e727f95e7415d91e52573df6",
+  "file": "poetry-prosody/tests/poetry-advanced-passage-based-unseen-poems-critical-appreciation.html",
+  "number": 30,
+  "question": "UNSEEN POEM 6: River Census\nThe river counts the bridge's feet,\nThen loses numbers at the bend.\nA fisherman repairs his net;\nThe water will not name an end.\n\nThe implicit contrast is between:",
+  "options": [
+    "Human counting and repair versus nature's unbounded movement",
+    "Urban life and rural education",
+    "Childhood and adult ambition",
+    "War and peace"
+  ],
+  "answerIndex": 0,
+  "explanation": "The bridge is counted and the net repaired, both finite acts. The river exceeds these systems of human ordering. This interpretation is grounded in the poem's specific diction and image pattern rather than a generalised paraphrase.",
+  "topic": "River Census · Theme",
+  "kind": "question",
+  "scheduledAt": "2027-02-18T06:28:18.626Z"
+}

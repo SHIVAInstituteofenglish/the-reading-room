@@ -1,0 +1,17 @@
+{
+  "id": "c1cc2841903a3bd60246c55c9d97fa26b4b99b271c4e6629248872766f8979a0",
+  "file": "poetry-prosody/tests/a-z-poetic-glossary.html",
+  "number": 36,
+  "question": "A palinode is",
+  "options": [
+    "a wedding poem",
+    "a choral refrain",
+    "a satirical epitaph",
+    "a poem or passage retracting an earlier position"
+  ],
+  "answerIndex": 3,
+  "explanation": "A palinode is a recantation, often in verse, withdrawing or revising an earlier claim.",
+  "topic": "P",
+  "kind": "question",
+  "scheduledAt": "2027-01-12T23:58:18.626Z"
+}

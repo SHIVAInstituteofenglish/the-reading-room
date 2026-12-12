@@ -1,0 +1,17 @@
+{
+  "id": "84ac3c72d6e06df02c84320c2a8c92e1cad182cb65dcfd0a69d269b879c88acc",
+  "file": "communication-ict-digital-learning.html",
+  "number": 29,
+  "question": "Cloud computing provides",
+  "options": [
+    "Only local storage",
+    "Remote computing resources over a network",
+    "A weather forecast",
+    "No network services"
+  ],
+  "answerIndex": 1,
+  "explanation": "Cloud computing provides remote storage, software or processing.",
+  "topic": "",
+  "kind": "question",
+  "scheduledAt": "2027-01-02T09:58:18.626Z"
+}

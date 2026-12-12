@@ -1,0 +1,17 @@
+{
+  "id": "00446863b9d05345400448869b7c4dcd96d8dae9a84beb82b48bc86737327595",
+  "file": "poetry-prosody/tests/t-s-eliot.html",
+  "number": 24,
+  "question": "Eliot’s notes to The Waste Land chiefly identify:",
+  "options": [
+    "Metre only",
+    "Every speaker",
+    "A prose paraphrase",
+    "Sources and allusions"
+  ],
+  "answerIndex": 3,
+  "explanation": "The notes identify some of the poem’s sources and allusions.",
+  "topic": "T. S. Eliot",
+  "kind": "question",
+  "scheduledAt": "2027-03-14T15:58:18.626Z"
+}

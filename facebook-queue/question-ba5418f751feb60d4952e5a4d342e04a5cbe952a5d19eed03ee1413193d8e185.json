@@ -1,0 +1,17 @@
+{
+  "id": "ba5418f751feb60d4952e5a4d342e04a5cbe952a5d19eed03ee1413193d8e185",
+  "file": "poetry-prosody/tests/william-wordsworth.html",
+  "number": 50,
+  "question": "Which statement best explains the significance of Dorothy Wordsworth to Wordsworth's poetic practice?",
+  "options": [
+    "Her journals and companionship helped preserve experiences and landscapes that informed his poetry",
+    "She wrote the Preface to Lyrical Ballads",
+    "She edited the 1850 Prelude alone",
+    "She was the author of The Excursion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dorothy's close companionship, observations and journals provide important records of shared experiences and the natural scenes that entered Wordsworth's poetry.",
+  "topic": "William Wordsworth",
+  "kind": "question",
+  "scheduledAt": "2027-03-23T12:28:18.626Z"
+}

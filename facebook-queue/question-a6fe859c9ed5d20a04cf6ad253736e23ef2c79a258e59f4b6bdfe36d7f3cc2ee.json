@@ -1,0 +1,17 @@
+{
+  "id": "a6fe859c9ed5d20a04cf6ad253736e23ef2c79a258e59f4b6bdfe36d7f3cc2ee",
+  "file": "poetry-prosody/tests/percy-bysshe-shelley.html",
+  "number": 12,
+  "question": "The Mask of Anarchy was written in response to:",
+  "options": [
+    "The Peterloo Massacre",
+    "The French Revolution of 1789",
+    "The execution of Charles I",
+    "The Peterloo trial of 1821"
+  ],
+  "answerIndex": 0,
+  "explanation": "Shelley wrote the poem in 1819 after the violent dispersal of a reform meeting at St Peter’s Field, Manchester.",
+  "topic": "Percy Bysshe Shelley",
+  "kind": "question",
+  "scheduledAt": "2027-02-10T14:28:18.626Z"
+}

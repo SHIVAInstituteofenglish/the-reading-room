@@ -1,0 +1,17 @@
+{
+  "id": "504d2041b4dcbb1c9aa342368f0ee48dc5850c04299c1d757e27f22384d9abf9",
+  "file": "chronology-400-british-literature.html",
+  "number": 32,
+  "question": "In which year was Pride and Prejudice first published (or conventionally dated)?",
+  "options": [
+    "1813",
+    "1823",
+    "1803",
+    "1838"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pride and Prejudice is conventionally dated to 1813. For ancient texts, dates are approximate and may refer to composition or surviving textual tradition.",
+  "topic": "Publication date",
+  "kind": "question",
+  "scheduledAt": "2026-12-23T12:28:18.626Z"
+}

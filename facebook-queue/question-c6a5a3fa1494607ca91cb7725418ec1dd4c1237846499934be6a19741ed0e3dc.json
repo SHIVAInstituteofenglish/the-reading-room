@@ -1,0 +1,17 @@
+{
+  "id": "c6a5a3fa1494607ca91cb7725418ec1dd4c1237846499934be6a19741ed0e3dc",
+  "file": "poetry-prosody/tests/william-blake.html",
+  "number": 49,
+  "question": "Which description best captures Blake's place in literary history?",
+  "options": [
+    "A Romantic poet and artist whose illuminated books unite verbal and visual imagination",
+    "A Restoration dramatist who perfected heroic couplets",
+    "A medieval alliterative poet known as the Pearl Poet",
+    "An Augustan critic who wrote An Essay on Criticism"
+  ],
+  "answerIndex": 0,
+  "explanation": "Blake is a major Romantic-era poet, printmaker and visual artist whose innovative books combine poetry, design, symbolism and radical thought.",
+  "topic": "William Blake",
+  "kind": "question",
+  "scheduledAt": "2027-03-20T08:58:18.626Z"
+}

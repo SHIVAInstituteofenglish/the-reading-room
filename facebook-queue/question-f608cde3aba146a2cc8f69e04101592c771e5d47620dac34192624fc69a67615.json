@@ -1,0 +1,17 @@
+{
+  "id": "f608cde3aba146a2cc8f69e04101592c771e5d47620dac34192624fc69a67615",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 3,
+  "question": "[The Courtyard Archive]\nAt noon the courtyard holds its breath;\nA neem leaf taps the rusted gate.\nThe house remembers every step,\nYet no one names the ones who wait.\n\nWhat tension most clearly organises the poem's movement?",
+  "options": [
+    "The surveyor's fixed line conflicts with the boatman's question about ownership and belonging.",
+    "The speaker inherits a language but cannot claim it as complete or unchanging possession.",
+    "The house remembers while the people whose histories it holds remain unnamed.",
+    "The cup is damaged and practically useless, yet it retains an unexpected capacity to illuminate."
+  ],
+  "answerIndex": 2,
+  "explanation": "The best answer is the one that follows the poem's specific language and structure: The house remembers while the people whose histories it holds remain unnamed. The distractors describe interpretive claims drawn from other poems in this assessment. They may be meaningful in their own contexts, but they do not account for the distinctive evidence in The Courtyard Archive. A strong close reading tests every claim against diction, imagery, voice, lineation and the poem's overall movement rather than selecting a familiar theme by association.",
+  "topic": "The Courtyard Archive · tension",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T17:28:18.626Z"
+}

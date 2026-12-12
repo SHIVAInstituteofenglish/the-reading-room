@@ -1,0 +1,17 @@
+{
+  "id": "4b93172c7eb9c7e9720353c925bded44616beea3ce81a4efb43066f06ec2ce57",
+  "file": "advanced-structuralism-literary-theory-50-question-challenge.html",
+  "number": 25,
+  "question": "In a literary-critical analysis, which term would be most useful for investigating the following idea: a minimal unit of mythic structure?",
+  "options": [
+    "mytheme",
+    "signifier and signified",
+    "langue and parole",
+    "binary oppositions"
+  ],
+  "answerIndex": 0,
+  "explanation": "Use mytheme, associated with Claude Lévi-Strauss. Mythemes are analysed through their relations and transformations.",
+  "topic": "mytheme",
+  "kind": "question",
+  "scheduledAt": "2026-12-20T13:28:18.626Z"
+}

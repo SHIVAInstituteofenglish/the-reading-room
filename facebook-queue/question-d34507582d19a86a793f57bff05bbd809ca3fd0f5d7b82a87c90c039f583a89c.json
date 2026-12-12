@@ -1,0 +1,17 @@
+{
+  "id": "d34507582d19a86a793f57bff05bbd809ca3fd0f5d7b82a87c90c039f583a89c",
+  "file": "poetry-prosody/tests/w-h-auden.html",
+  "number": 41,
+  "question": "Auden’s early poetry is often associated with",
+  "options": [
+    "Pure pastoral escapism",
+    "Political and social analysis shaped by psychology",
+    "Strict neoclassical decorum",
+    "Exclusive medieval religious allegory"
+  ],
+  "answerIndex": 1,
+  "explanation": "Early Auden frequently engages political crisis, social structures and psychological theories.",
+  "topic": "W. H. Auden",
+  "kind": "question",
+  "scheduledAt": "2027-03-19T03:58:18.626Z"
+}

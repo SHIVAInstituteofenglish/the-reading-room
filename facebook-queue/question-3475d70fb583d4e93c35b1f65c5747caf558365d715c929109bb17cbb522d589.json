@@ -1,0 +1,17 @@
+{
+  "id": "3475d70fb583d4e93c35b1f65c5747caf558365d715c929109bb17cbb522d589",
+  "file": "poetry-prosody/tests/poetry-assertion-reason-matching-chronology-higher-order-ugc-net.html",
+  "number": 45,
+  "question": "A poem retells a myth by granting a silenced female figure narrative agency. Which lens is especially useful?",
+  "options": [
+    "Purely phonological criticism",
+    "Biographical positivism alone",
+    "Scansion without interpretation",
+    "Feminist revisionary myth criticism"
+  ],
+  "answerIndex": 3,
+  "explanation": "Revisionary myth interrogates inherited gendered narratives and redistributes voice and agency.",
+  "topic": "Higher-order interpretation",
+  "kind": "question",
+  "scheduledAt": "2027-02-19T14:58:18.626Z"
+}

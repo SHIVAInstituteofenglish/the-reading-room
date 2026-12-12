@@ -1,0 +1,17 @@
+{
+  "id": "c7e26a831dc50324eb20ef5fd684e533348cb12b9a3642f134327f8e1fa4295f",
+  "file": "poetry-prosody/tests/dom-moraes.html",
+  "number": 9,
+  "question": "What was the title of Moraes's first poetry collection?",
+  "options": [
+    "A Beginning",
+    "Poems",
+    "John Nobody",
+    "Absences"
+  ],
+  "answerIndex": 0,
+  "explanation": "A Beginning was published in 1957 and established Moraes as a precocious poet.",
+  "topic": "Chronology",
+  "kind": "question",
+  "scheduledAt": "2027-01-20T18:28:18.626Z"
+}

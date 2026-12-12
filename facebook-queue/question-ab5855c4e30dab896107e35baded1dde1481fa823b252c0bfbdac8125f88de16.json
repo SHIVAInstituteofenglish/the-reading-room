@@ -1,0 +1,17 @@
+{
+  "id": "ab5855c4e30dab896107e35baded1dde1481fa823b252c0bfbdac8125f88de16",
+  "file": "poetry-prosody/tests/poetry-indian-english-advanced-close-reading-unseen-poems-comparative-analysis.html",
+  "number": 50,
+  "question": "[Comparative close reading: The Unfinished Street and The Courtyard Archive]\n\n[The Unfinished Street]\nAt dusk the pavement keeps the heat;\nA vendor folds the day's last cloth.\nAbove, the new towers catch the moon,\nBelow, old roots refuse the plan.\nWhich statement best identifies the central interpretive claim of this poem?\n\n[The Courtyard Archive]\nAt noon the courtyard holds its breath;\nA neem leaf taps the rusted gate.\nThe house remembers every step,\nYet no one names the ones who wait.\nWhich statement best identifies the central interpretive claim of this poem?\n\nWhich comparative claim most accurately distinguishes the two poems?",
+  "options": [
+    "The courtyard poem locates suppressed memory within domestic space, while the river poem exposes how official maps fail to settle territorial belonging.",
+    "The street poem juxtaposes urban development with overlooked labour and roots, while the courtyard poem turns domestic space into an archive of unnamed histories.",
+    "The river poem contests the authority of cartographic borders, while the language poem treats linguistic inheritance as an unstable process of borrowing and adaptation.",
+    "The language poem explores identity through linguistic contact, whereas the cup poem makes intimate memory visible through a damaged domestic object."
+  ],
+  "answerIndex": 1,
+  "explanation": "The strongest comparison is: The street poem juxtaposes urban development with overlooked labour and roots, while the courtyard poem turns domestic space into an archive of unnamed histories. This reading identifies a genuine point of contact between the poems while preserving their different emphases. The distractors describe other pairings in the assessment and therefore do not accurately account for the two passages named here. Effective comparative criticism does not simply list a shared theme: it explains how each poem's imagery, voice and structure shape that theme differently.",
+  "topic": "Comparative close reading · paired poems",
+  "kind": "question",
+  "scheduledAt": "2027-02-23T16:58:18.626Z"
+}

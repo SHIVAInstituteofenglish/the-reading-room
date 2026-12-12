@@ -1,0 +1,17 @@
+{
+  "id": "41d758899f3b759fd12e1fa7db4912a6edca09e6507da9fdce3c2a271b092433",
+  "file": "poetry-prosody/tests/major-poets-authors-works-dates.html",
+  "number": 2,
+  "question": "Which Chaucerian work is written largely in rhyme royal?",
+  "options": [
+    "The Canterbury Tales",
+    "Troilus and Criseyde",
+    "The Romaunt of the Rose",
+    "The Legend of Good Women"
+  ],
+  "answerIndex": 1,
+  "explanation": "Troilus and Criseyde is composed in rhyme royal, the seven-line stanza ababbcc.",
+  "topic": "Major Poets: Authors, Works & Dates",
+  "kind": "question",
+  "scheduledAt": "2027-02-07T06:28:18.626Z"
+}

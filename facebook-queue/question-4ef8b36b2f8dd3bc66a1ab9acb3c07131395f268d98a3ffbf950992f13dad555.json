@@ -1,0 +1,17 @@
+{
+  "id": "4ef8b36b2f8dd3bc66a1ab9acb3c07131395f268d98a3ffbf950992f13dad555",
+  "file": "poetry-prosody/tests/poetic-techniques.html",
+  "number": 20,
+  "question": "An end-stopped line is one in which",
+  "options": [
+    "The sentence must continue into the next line",
+    "The final word is always rhymed",
+    "The line contains no punctuation",
+    "The line's syntax or sense comes to a pause at its end"
+  ],
+  "answerIndex": 3,
+  "explanation": "An end-stopped line reaches a syntactic or rhetorical pause at the line ending, often reinforced by punctuation.",
+  "topic": "Sound & pattern",
+  "kind": "question",
+  "scheduledAt": "2027-02-15T23:28:18.626Z"
+}

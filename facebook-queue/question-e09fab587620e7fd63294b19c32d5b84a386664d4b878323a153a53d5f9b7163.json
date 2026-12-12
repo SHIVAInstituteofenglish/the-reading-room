@@ -1,0 +1,17 @@
+{
+  "id": "e09fab587620e7fd63294b19c32d5b84a386664d4b878323a153a53d5f9b7163",
+  "file": "poetry-prosody/tests/poetry-comprehensive-ugc-net-grand-mock-test.html",
+  "number": 34,
+  "question": "Who wrote Ozymandias?",
+  "options": [
+    "John Keats",
+    "William Wordsworth",
+    "Percy Bysshe Shelley",
+    "William Shakespeare"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ozymandias is a major poem by Percy Bysshe Shelley. This distinction matters because UGC NET questions test the relationship between the concept, its historical framework and its precise application to poetic language; avoid treating related terms as interchangeable.",
+  "topic": "Poet–work identification",
+  "kind": "question",
+  "scheduledAt": "2027-02-22T08:28:18.626Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ee2cb0a8f5e27fea5400a46b82c262cf758a1ab45172a669ce9d9212f5202e91",
+  "file": "poetry-prosody/tests/lord-byron.html",
+  "number": 26,
+  "question": "Which work presents a dramatic treatment of the biblical conflict between Cain and Abel?",
+  "options": [
+    "Cain",
+    "The Island",
+    "Lara",
+    "The Bride of Abydos"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cain: A Mystery (1821) reimagines the biblical narrative through philosophical dialogue and sceptical questioning.",
+  "topic": "Lord Byron",
+  "kind": "question",
+  "scheduledAt": "2027-02-06T17:28:18.626Z"
+}

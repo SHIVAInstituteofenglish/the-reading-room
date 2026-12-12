@@ -1,0 +1,17 @@
+{
+  "id": "19acabae68171d2c2ffdc258ef62c46694dc4161475f1f749e7a87d22e0a8919",
+  "file": "poetry-prosody/tests/john-keats.html",
+  "number": 39,
+  "question": "When I Have Fears That I May Cease to Be concerns:",
+  "options": [
+    "Death interrupting poetic achievement and fulfilment in love",
+    "A sailor’s return from war",
+    "A monarch’s triumph",
+    "Rejection of classical learning"
+  ],
+  "answerIndex": 0,
+  "explanation": "The sonnet imagines death interrupting the poet’s capacity to write, gather experience and contemplate the beloved.",
+  "topic": "John Keats",
+  "kind": "question",
+  "scheduledAt": "2027-02-02T19:58:18.626Z"
+}

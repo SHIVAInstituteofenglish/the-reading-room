@@ -1,0 +1,17 @@
+{
+  "id": "4ed18539f384cf3e2f625a3b15107fa5e0c7b56ab97cfa8abad98e1f478d5e38",
+  "file": "poetry-prosody/tests/robert-browning.html",
+  "number": 11,
+  "question": "The Duke in ‘My Last Duchess’ addresses an envoy negotiating:",
+  "options": [
+    "A marriage with the Duke’s next bride",
+    "A treaty with Venice",
+    "The sale of his palace",
+    "A military alliance with France"
+  ],
+  "answerIndex": 0,
+  "explanation": "The envoy represents the family of the Duke’s prospective bride, and the Duke discusses dowry and marriage arrangements.",
+  "topic": "Robert Browning",
+  "kind": "question",
+  "scheduledAt": "2027-03-09T04:28:18.626Z"
+}
