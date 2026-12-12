@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A one-question UGC NET English practice challenge on literary criticism.">
+<title>Literary Criticism Quick Challenge | The Reading Room</title>
+<style>
+:root{--navy:#14243a;--gold:#c6a15b;--ivory:#f8f5ed;--ink:#252a32;--muted:#667085}
+*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 Georgia,serif}
+header{background:var(--navy);color:#fff;padding:22px 5%;border-bottom:4px solid var(--gold)}
+.brand{max-width:850px;margin:auto;letter-spacing:.08em;font:700 14px Arial,sans-serif;text-transform:uppercase}
+.brand small{display:block;color:#e7d7b5;font-weight:400;letter-spacing:.12em;margin-top:5px}
+main{width:min(850px,92%);margin:38px auto}
+.eyebrow{color:#8a6a2e;font:700 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+h1{color:var(--navy);font-size:clamp(28px,5vw,40px);line-height:1.2;margin:8px 0 12px}
+.intro{color:var(--muted);margin-bottom:24px}
+.card{background:#fff;border:1px solid #e4dccb;border-top:4px solid var(--gold);border-radius:14px;padding:clamp(18px,4vw,30px);box-shadow:0 8px 26px #14243a0d}
+.question-prompt{display:block;font-weight:700;font-size:19px;margin-bottom:18px}
+.practice-options{display:grid;gap:11px}
+.practice-choice{display:flex;gap:12px;align-items:flex-start;text-align:left;padding:13px 15px;border:1px solid #d8dce3;border-radius:9px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}
+.practice-choice:hover{border-color:var(--gold);background:#fbf8f0}
+.practice-choice.selected{border:2px solid var(--navy);background:#f0f3f7}
+.choice-letter{font:700 13px Arial,sans-serif;color:#8a6a2e;min-width:22px}
+.actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+button.action{border:0;border-radius:8px;background:var(--navy);color:white;padding:12px 18px;font-weight:700;cursor:pointer}
+button.action:disabled{opacity:.55;cursor:default}
+.practice-reveal{display:none;margin-top:20px;padding:16px;border-left:4px solid #2f855a;background:#eff8f1;border-radius:5px}
+.note{font:13px/1.5 Arial,sans-serif;color:var(--muted);margin-top:20px}
+footer{text-align:center;color:var(--muted);font:12px Arial,sans-serif;padding:25px}
+</style>
+</head>
+<body>
+<header><div class="brand">SHIVA Institute of English<small>The Reading Room · UGC NET English Practice</small></div></header>
+<main>
+<p class="eyebrow">One-question practice · Literary Criticism</p>
+<h1>Literary Criticism Quick Challenge</h1>
+<p class="intro">A short original practice question for UGC NET English revision. This is a practice item, not a question reproduced from a previous-year paper.</p>
+<section class="card" aria-label="Question 1">
+<ol class="practice-questions">
+<li class="timed-question">
+<span class="question-prompt">The critical concept of the “intentional fallacy” is most closely associated with which pair of critics?</span>
+<div class="practice-options">
+<button type="button" class="practice-choice" data-correct="false"><span class="choice-letter">A</span>Cleanth Brooks and Robert Penn Warren</button>
+<button type="button" class="practice-choice" data-correct="true"><span class="choice-letter">B</span>William K. Wimsatt and Monroe C. Beardsley</button>
+<button type="button" class="practice-choice" data-correct="false"><span class="choice-letter">C</span>I. A. Richards and C. K. Ogden</button>
+<button type="button" class="practice-choice" data-correct="false"><span class="choice-letter">D</span>T. S. Eliot and F. R. Leavis</button>
+</div>
+<p class="practice-feedback" aria-live="polite">Choose one option, then check your answer.</p>
+<div class="practice-reveal"><strong>Correct answer: B. William K. Wimsatt and Monroe C. Beardsley.</strong><p>In their essay “The Intentional Fallacy” (1946), Wimsatt and Beardsley argue that a writer’s intention, whether available or reconstructed, is not the proper standard for judging a literary work. Their argument is a key statement of New Critical method.</p></div>
+<div class="actions"><button class="action" id="check-answer" type="button">Check answer</button></div>
+</li>
+</ol>
+<p class="note">For revision: distinguish the intentional fallacy from the affective fallacy, which concerns treating the reader’s emotional response as the standard of interpretation.</p>
+</section>
+</main>
+<footer>© SHIVA Institute of English · The Reading Room</footer>
+<script>
+(function(){
+ const card=document.querySelector('.timed-question');
+ const choices=[...card.querySelectorAll('.practice-choice')];
+ const feedback=card.querySelector('.practice-feedback');
+ const reveal=card.querySelector('.practice-reveal');
+ const check=document.getElementById('check-answer');
+ let selected=null;
+ choices.forEach(button=>button.addEventListener('click',()=>{
+  if(check.disabled)return;
+  choices.forEach(item=>item.classList.remove('selected'));
+  button.classList.add('selected');selected=button;
+ }));
+ check.addEventListener('click',()=>{
+  if(!selected){feedback.textContent='Please select an option first.';return;}
+  choices.forEach(button=>{button.disabled=true;});
+  feedback.textContent=selected.dataset.correct==='true'?'Correct. Well done.':'Not quite. Review the explanation below.';
+  reveal.style.display='block';check.disabled=true;
+ });
+})();
+</script>
+</body>
+</html>
