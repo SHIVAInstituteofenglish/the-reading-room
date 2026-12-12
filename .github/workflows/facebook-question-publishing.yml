@@ -28,7 +28,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: facebook-question-publishing-${{ github.ref }}
+  # Give each push its own run so a later push cannot replace a queued publishing run.
+  group: facebook-question-publishing-${{ github.run_id }}
   cancel-in-progress: false
 
 jobs:
