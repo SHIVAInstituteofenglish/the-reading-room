@@ -6,7 +6,7 @@ const STATE=path.join(DIR,"state.json");
 const PAGE="SHIVA INSTITUTE OF ENGLISH · THE READING ROOM";
 const GAP=30*60*1000;
 function files(){fs.mkdirSync(DIR,{recursive:true});return fs.readdirSync(DIR).filter(x=>x.endsWith(".json")&&x!=="state.json").sort().map(n=>path.join(DIR,n));}
-function state(){try{return JSON.parse(fs.readFileSync(STATE,"utf8"));}catch{return {lastQuestionPublishedAt:null};}}
+function state(){try{return JSON.parse(fs.readFileSync(STATE,"utf8"));}catch{return {lastQuestionPublishedAt:null,lastAnswerPublishedAt:null};}}
 function saveState(s){fs.writeFileSync(STATE,JSON.stringify(s,null,2));}
 function nextQuestionTime(){
  const s=state();let latest=Date.parse(s.lastQuestionPublishedAt)||0;
@@ -28,7 +28,10 @@ async function post(message){const id=process.env.FB_PAGE_ID,token=process.env.F
   const s=state();let count=0;
   const pending=files().map(f=>({f,q:JSON.parse(fs.readFileSync(f,"utf8"))}));
   const dueAnswers=pending.filter(x=>x.q.kind==="answer"&&Date.parse(x.q.dueAt)<=Date.now()).sort((a,b)=>Date.parse(a.q.dueAt)-Date.parse(b.q.dueAt));
-  for(const x of dueAnswers){await post(answerText(x.q));fs.unlinkSync(x.f);count++;}
+  const lastAnswer=Date.parse(s.lastAnswerPublishedAt)||0;
+  if(dueAnswers.length&&Date.now()-lastAnswer>=GAP){
+   const x=dueAnswers[0];await post(answerText(x.q));fs.unlinkSync(x.f);s.lastAnswerPublishedAt=new Date().toISOString();saveState(s);count++;
+  }
   const last=Date.parse(s.lastQuestionPublishedAt)||0;
   if(Date.now()-last>=GAP){
    const dueQuestions=pending.filter(x=>x.q.kind==="question"&&Date.parse(x.q.scheduledAt)<=Date.now()).sort((a,b)=>Date.parse(a.q.scheduledAt)-Date.parse(b.q.scheduledAt));
