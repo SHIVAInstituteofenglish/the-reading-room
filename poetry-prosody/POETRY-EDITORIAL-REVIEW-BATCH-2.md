@@ -92,6 +92,17 @@ Nine question records were refined across four banks. No question-key changes we
 - British Library, “William Wordsworth’s ‘Composed upon Westminster Bridge’”: manuscript, Dorothy Wordsworth’s journal and historical context. https://www.britishlibrary.cn/en/works/westminster-bridge/
 - Academy of American Poets, “Composed upon Westminster Bridge, Sept. 3, 1802”: poem text and public-domain status. https://poets.org/poem/composed-upon-westminster-bridge-sept-3-1802
 
+
+
+## Regression verification
+
+The corrected question-bank source passed the repository’s GitHub Actions Node regression test. The run checked all **30 poem cards, 30 dedicated banks and 1,500 questions** for the required structural fields, four distinct options, keyed-answer membership and explanations.
+
+- Question-bank syntax repair commit: `240e95d8cb6b8a69ef798dd5efb89277ec5670c3`
+- Successful regression run: https://github.com/SHIVAInstituteofenglish/the-reading-room/actions/runs/48957317352
+
+The test establishes structural integrity; it does not replace the source-based scholarly review documented above.
+
 ## Editorial status
 
 **Batch 2: reviewed and refined.** All 250 question records across poems 6–10 were examined. Nine targeted question records were improved for precision, interpretive qualification or textual nuance. This is a source-based editorial review, not a claim that every literary interpretation is beyond scholarly dispute. The structural regression test must be rerun after these edits.
