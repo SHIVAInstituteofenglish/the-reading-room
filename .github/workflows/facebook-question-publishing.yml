@@ -29,6 +29,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Validate parser and supported question-bank formats
+        run: node scripts/facebook-publisher.js self-test
       - name: Detect new questions across supported HTML and JS banks
         run: node scripts/facebook-publisher.js extract "${{ github.event.before }}" "${{ github.sha }}"
       - name: Check publishing credentials
