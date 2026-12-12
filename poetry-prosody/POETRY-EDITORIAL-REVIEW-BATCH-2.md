@@ -1,7 +1,7 @@
 # Poetry Challenge Editorial Review — Batch 2
 
 Review date: 12 December 2026  
-Scope: poems 6–10 in the Reading Room display order and their linked 50-question banks (250 questions).
+Scope: poems 6–10 in the Reading Room display order and all 250 questions in their linked 50-question banks.
 
 ## Poems reviewed
 
@@ -11,72 +11,87 @@ Scope: poems 6–10 in the Reading Room display order and their linked 50-questi
 9. Samuel Taylor Coleridge, “Kubla Khan”
 10. William Wordsworth, “Composed upon Westminster Bridge, September 3, 1802”
 
-## Findings and corrections
+## Method
 
-### 6. “To His Coy Mistress”
+All 250 question records were examined: prompt, keyed answer, four distractors, explanation and classification. The displayed poem text was compared with authoritative text witnesses where available. Publication and manuscript history were checked separately from interpretation. Changes were limited to places where a question could be made more precise, where a term was misleading, or where a broad interpretation risked being presented as a settled fact.
 
-- The three-part argument is correctly represented: imagined unlimited time, the pressure of mortality, and the urgent carpe diem conclusion.
-- The Ganges and Humber, the Flood, the conversion of the Jews, “vegetable love,” Time’s chariot, the grave, and the final sun paradox are all grounded in the poem.
-- The metre question’s answer, predominantly iambic tetrameter couplets, is a useful conventional description; performance and individual lines contain rhythmic variation.
-- Editorial safeguard: do not treat the speaker’s seduction argument as a transparent statement of Marvell’s own beliefs. The poem’s logic is self-interested and has long been read as sophistical and open to scrutiny.
+## Findings by poem
 
-No question-bank correction was required for this poem.
+### 6. Andrew Marvell, “To His Coy Mistress”
 
-### 7. “My Last Duchess”
+- The poem’s three-part argumentative movement is accurately represented: imagined unlimited time, the pressure of mortality, and the urgent carpe diem conclusion.
+- Its central conceits, hyperbole, temporal allusions, persuasive persona, and rhyming couplet movement are handled in generally defensible terms.
+- The Ganges/Humber pairing is not merely a generic exotic contrast. The Humber gives the geography a northern English resonance, and recent archival scholarship has examined the poem’s Humber references in relation to seventeenth-century flood history.
+- **Correction — Q3:** the answer now identifies the expansive geography joining India and England, while the explanation also notes the Humber’s local resonance in Marvell’s Yorkshire world.
+- Folger’s Catalogue of English Literary Manuscripts records an early manuscript witness and first publication in *Miscellaneous Poems* (1681). The library’s source note now links that record and recent Humber scholarship.
 
-- The bank correctly identifies Ferrara, Frà Pandolf, the curtain, the silent envoy, the Count’s marriage negotiations, Neptune and the sea-horse, and Claus of Innsbruck.
-- The dramatic-monologue and ekphrastic dimensions are correctly represented.
-- The phrase “I gave commands; / Then all smiles stopped together” strongly implies that the Duke caused the Duchess’s death, but the poem does not state the method or give a direct confession.
+### 7. Robert Browning, “My Last Duchess”
 
-Corrections committed:
-1. Replaced the vague answer “death or disappearance” with the more textually defensible inference that the Duke had her killed, while retaining the qualification that the method is unstated.
-2. Reworked a repeated question about the “commands” into a close-reading question on the euphemistic juxtaposition and the gap between command and silenced smiles.
+- The 56-line dramatic monologue’s silent envoy, controlled speech, portrait, curtain, dowry negotiation, Neptune statue and implied violence are accurately represented.
+- The Duke’s words “I gave commands; / Then all smiles stopped together” strongly imply lethal action, but the poem does not specify the method. The bank appropriately retains that distinction.
+- The visitor is an envoy representing the Count, not a named speaking character. The poem’s dramatic effect depends on the Duke’s one-sided account and the reader’s inferences.
+- **Publication clarification:** the poem first appeared as “Italy” in *Dramatic Lyrics* (1842); the familiar title “My Last Duchess” was adopted in 1849. The text-library note now links the University of Virginia’s transcription of the 1842 printing and Representative Poetry Online’s publication note.
+- No question-key changes were necessary in this bank.
 
-### 8. “The Second Coming”
+### 8. W. B. Yeats, “The Second Coming”
 
-- The bank correctly identifies the two-stanza, 22-line structure; the gyre, falcon and falconer; the social collapse; Spiritus Mundi; the beast’s hybrid body; the twenty centuries of Christian history; and the disturbing final birth image.
-- The historical context of post-war upheaval and revolutionary violence is relevant, but the poem should not be reduced to a prediction of one event or a single political leader.
-- “Spiritus Mundi” is treated as a shared reservoir of images or world spirit. Keep this as a concise account of Yeats’s symbolic vocabulary, not an exact synonym for every later theory of the collective unconscious.
-- The “rough beast” is deliberately enigmatic. Interpretations that identify it as an anti-Christian historical force should be presented as readings, not as a settled literal identity.
+- The bank correctly identifies the 22-line, two-stanza poem’s movement from public disintegration to a private apocalyptic vision.
+- The gyre, falcon/falconer, Spiritus Mundi, the sphinx-like beast, the Christian-era cycle and the inversion of the Nativity are treated as symbolic structures rather than literal reportage.
+- The poem was written in January 1919, first appeared in *The Dial* in November 1920, and was collected in *Michael Robartes and the Dancer* (1921). The library source note now distinguishes first periodical publication from book collection.
+- **Correction — Q18:** the former answer included “anti-Christian power” as though it were a settled identification. The revised answer describes an ominous new historical dispensation figured as a rough beast, and the explanation explicitly preserves the poem’s unresolved identity.
 
-No answer-key correction was justified in this batch.
+### 9. Samuel Taylor Coleridge, “Kubla Khan”
 
-### 9. “Kubla Khan”
+- The bank’s references to Xanadu, Alph, the pleasure-dome, the chasm, fountain, ancestral voices, Abyssinian maid, Mount Abora, the poet figure and the closing ritual imagery are supported by the displayed poem.
+- The poem was first published in 1816 with the subtitle “Or, a Vision in a Dream. A Fragment.” Coleridge’s preface dates its composition to 1797, but editorial scholarship notes that the precise date is uncertain. The library source note now makes this distinction explicit.
+- **Correction — Q3:** Alph is now described as a visionary, sacred river, avoiding any implication that the poem identifies a real-world river.
+- **Correction — Q14:** “momently” is now explained as “moment by moment” or “at each moment”. The separate phrase “half-intermitted burst” supplies the sense of interrupted surges; the two expressions should not be conflated.
+- **Correction — Q30:** the question now asks what Coleridge’s subtitle “A Fragment” explicitly identifies. The answer distinguishes the published fragment from the author’s account of a larger imagined composition.
+- **Correction — Q42:** the explanation now distinguishes the subtitle’s framing of the printed text from Coleridge’s own dream-and-interruption narrative in the 1816 preface.
+- **Correction — Q44:** “sunless sea” is now described as an unseen and mysterious destination, rather than being over-specified as necessarily subterranean.
 
-- The bank accurately covers Xanadu, the Alph, the pleasure-dome, the chasm, the fountain, the river, the prophecy of war, the Abyssinian maid, Mount Abora, and the poet’s final visionary state.
-- The work’s fragmentary form and movement from Kubla’s architectural creation to the speaker’s hoped-for poetic recreation are represented appropriately.
-- The original printed subtitle is “Or, a vision in a dream. A Fragment.” The existing answer omitted the opening “Or,” and therefore was not an exact answer to a question asking for the subtitle.
+### 10. William Wordsworth, “Composed upon Westminster Bridge, September 3, 1802”
 
-Correction committed:
-1. Corrected Question 1 and its first option to reproduce the subtitle as printed.
+- The displayed 14-line text matches the poem’s established text. Representative Poetry Online records the rhyme scheme as ABBAABBA CDCDCD and first publication in *Poems, in Two Volumes* (1807).
+- The poem’s Petrarchan/Italian sonnet structure, city-as-garment simile, personification, catalogue of buildings, smokeless air, river imagery and “mighty heart” are accurately represented.
+- Dorothy Wordsworth’s journal records the early-morning view as the siblings crossed Westminster Bridge on their way to Dover. The British Library provides the manuscript and publication context.
+- **Correction — Q23:** the former explanation treated the octave/sestet boundary as a rigid, conventional problem-and-solution volta. The revised question recognises the shift beginning in the sestet while noting the further intensification in the final couplet.
+- **Correction — Q26:** the metre is now described as flexible iambic pentameter with substitutions and speech-like variation, rather than implying mechanically regular iambs in every line.
+- The source note now links directly to Representative Poetry Online and the British Library, replacing a generic anthology landing page.
 
-### 10. “Composed upon Westminster Bridge, September 3, 1802”
+## Correction register
 
-- The bank correctly identifies the dated morning scene, the city-as-garment image, the catalogue of buildings, the river, the “mighty heart,” and the sonnet’s fourteen-line form.
-- The octave’s ABBAABBA rhyme and the sestet’s CDCDCD pattern are consistent with the displayed text. The broad Petrarchan octave–sestet description is appropriate.
-- Questions 6–8 were too repetitive, and Question 7 inaccurately isolated “The beauty of the morning” as if that phrase alone named the figure of speech.
+| Poem | Question(s) | Action |
+|---|---:|---|
+| “To His Coy Mistress” | 3 | Add Humber’s local resonance to the Ganges/Humber geography |
+| “The Second Coming” | 18 | Avoid presenting “anti-Christian power” as a definitive identity |
+| “Kubla Khan” | 3 | Identify Alph as a visionary river, not a real-world river |
+| “Kubla Khan” | 14 | Distinguish “momently” from “half-intermitted” |
+| “Kubla Khan” | 30 | Clarify the subtitle’s claim that the published text is a fragment |
+| “Kubla Khan” | 42 | Distinguish subtitle from Coleridge’s authorial preface |
+| “Kubla Khan” | 44 | Replace over-specific “subterranean finality” |
+| “Westminster Bridge” | 23 | Qualify the sonnet’s volta and final-couplet intensification |
+| “Westminster Bridge” | 26 | Qualify the metre as flexible iambic pentameter |
 
-Corrections committed:
-1. Rewrote Question 7 to ask about the combined personification and simile in the complete city/garment image.
-2. Rewrote Question 8 to test the effect of the image rather than repeat what the city wears.
+Nine question records were refined across four banks. No question-key changes were necessary in “My Last Duchess”. Other items were retained where the key was supportable and the wording did not overstate the evidence.
 
-## Commit record
+## Sources consulted
 
-- Question-bank corrections: two commits on 12 December 2026.
-- The corrected question-bank source was fetched again after the commits to verify that the changes were present.
-- No other question-bank answers were changed in this batch.
-
-## Source register
-
-- Poetry Foundation, “To His Coy Mistress” (poem text): https://www.poetryfoundation.org/poems/44688/to-his-coy-mistress
-- Poetry Foundation, Andrew Marvell author note (the speaker’s argument, carpe diem, and the possibility of sophistry): https://www.poetryfoundation.org/poets/andrew-marvell
-- Poetry Foundation, “My Last Duchess” (poem text): https://www.poetryfoundation.org/poems/43768/my-last-duchess
-- Poetry Foundation, “Robert Browning: ‘My Last Duchess’” (dramatic monologue, ekphrasis, and the implied violence): https://www.poetryfoundation.org/articles/144033/robert-browning-my-last-duchess
-- Poetry Foundation, “The Second Coming” (poem text): https://www.poetryfoundation.org/poems/43290/the-second-coming
-- Poetry Foundation, “Kubla Khan” (printed subtitle and poem text): https://www.poetryfoundation.org/poems/43991/kubla-khan
-- Poetry Foundation, “Composed upon Westminster Bridge, September 3, 1802” (poem text): https://www.poetryfoundation.org/poems/45514/composed-upon-westminster-bridge-september-3-1802
-- Poetry Foundation, Richard Wilbur on Marvell’s tetrameter couplets: https://www.poetryfoundation.org/poetrymagazine/articles/70014/richard-wilbur-56d249b1f3ca8
+- Nigel Smith, “ ‘To his Coy Mistress’: The Greek Anthology and the History of Poetry,” *The Oxford Handbook of Andrew Marvell* (2019). https://academic.oup.com/edited-volume/28332/chapter-abstract/215118580
+- Folger Shakespeare Library, Catalogue of English Literary Manuscripts, Andrew Marvell. https://celm.folger.edu/authors/marvellandrew.html
+- Stewart Mottram, Hannah Worthen and Briony McDonagh, “Time, Tide, and Tempestuous Flooding: Andrew Marvell’s ‘To his Coy Mistress’ in an Age of Storms,” *Review of English Studies* (2025). https://hull-repository.worktribe.com/OutputFile/5006064
+- University of Virginia, Literature in Context, “Italy” [“My Last Duchess”], transcription of the 1842 first printing. https://anthology.lib.virginia.edu/work/Browning/browning-last-duchess
+- University of Toronto, Representative Poetry Online, “My Last Duchess”: title and publication history, speaker and dramatic context. https://rpo.library.utoronto.ca/content/my-last-duchess
+- University of Virginia, Literature in Context, “The Second Coming”: early printing and editorial statement. https://anthologydev.lib.virginia.edu/work/Yeats/yeats-second-coming
+- University College Cork, Corpus of Electronic Texts, “The Second Coming”: January 1919 composition and November 1920 first publication note. https://celt.ucc.ie/published/E910001-066.html
+- University of Toronto, Representative Poetry Online, “The Second Coming”: text and 1921 collection information. https://rpo.library.utoronto.ca/content/second-coming
+- Alastair Lockhart, “ ‘The Second Coming’ by William Butler Yeats,” *Critical Dictionary of Apocalyptic and Millenarian Movements* (2023). https://www.cdamm.org/articles/yeats-second-coming
+- University of Virginia, Literature in Context, “Kubla Khan: A Vision”: transcription of the 1816 first printing. https://anthology.lib.virginia.edu/work/Coleridge/coleridge-kubla
+- University of Toronto, Representative Poetry Online, “Kubla Khan”: publication, composition-date uncertainty and textual notes. https://rpo.library.utoronto.ca/content/kubla-khan
+- University of Toronto, Representative Poetry Online, “Composed upon Westminster Bridge, September 3, 1802”: original text, rhyme scheme and 1807 publication. https://rpo.library.utoronto.ca/content/composed-upon-westminster-bridge-september-3-1802
+- British Library, “William Wordsworth’s ‘Composed upon Westminster Bridge’”: manuscript, Dorothy Wordsworth’s journal and historical context. https://www.britishlibrary.cn/en/works/westminster-bridge/
+- Academy of American Poets, “Composed upon Westminster Bridge, Sept. 3, 1802”: poem text and public-domain status. https://poets.org/poem/composed-upon-westminster-bridge-sept-3-1802
 
 ## Editorial status
 
-Batch 2 reviewed and corrections committed. The report records source-based findings and defensible interpretations; it does not claim that every interpretive question has only one possible scholarly answer.
+**Batch 2: reviewed and refined.** All 250 question records across poems 6–10 were examined. Nine targeted question records were improved for precision, interpretive qualification or textual nuance. This is a source-based editorial review, not a claim that every literary interpretation is beyond scholarly dispute. The structural regression test must be rerun after these edits.
