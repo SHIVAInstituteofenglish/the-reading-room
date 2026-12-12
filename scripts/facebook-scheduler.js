@@ -4,6 +4,7 @@ const OUT="facebook-new-questions.json";
 const DIR="facebook-queue";
 const STATE=path.join(DIR,"state.json");
 const PAGE="SHIVA INSTITUTE OF ENGLISH · THE READING ROOM";
+// Queue polling is frequent; publication timestamps enforce the full 30-minute spacing.
 const GAP=30*60*1000;
 function files(){fs.mkdirSync(DIR,{recursive:true});return fs.readdirSync(DIR).filter(x=>x.endsWith(".json")&&x!=="state.json").sort().map(n=>path.join(DIR,n));}
 function state(){try{return JSON.parse(fs.readFileSync(STATE,"utf8"));}catch{return {lastQuestionPublishedAt:null,lastAnswerPublishedAt:null};}}
