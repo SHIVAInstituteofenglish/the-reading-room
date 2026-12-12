@@ -47,7 +47,9 @@ jobs:
         with:
           node-version: 20
       - name: Validate parser and supported question-bank formats
-        run: node scripts/facebook-publisher.js self-test
+        run: |
+          node scripts/facebook-publisher.js self-test
+          node --check scripts/facebook-scheduler.js
 
   publish:
     if: (github.event_name == 'push' && github.run_attempt == 1) || github.event_name == 'workflow_dispatch'
@@ -114,7 +116,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Publish answers whose four-hour delay has elapsed
+      - name: Publish due questions and delayed answers
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
