@@ -1,0 +1,82 @@
+name: Facebook question publishing
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "**/*.js"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "**/*.js"
+      - "scripts/facebook-publisher.js"
+      - ".github/workflows/facebook-question-publishing.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: facebook-question-publishing-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request code
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate parser and supported question-bank formats
+        run: node scripts/facebook-publisher.js self-test
+
+  publish:
+    if: github.event_name == 'push' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate parser and supported question-bank formats
+        run: node scripts/facebook-publisher.js self-test
+      - name: Detect new questions across supported HTML and JS banks
+        run: node scripts/facebook-publisher.js extract "${{ github.event.before }}" "${{ github.sha }}"
+      - name: Check publishing credentials
+        id: credentials
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: |
+          if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
+            echo "::warning::Add FB_PAGE_ID and FB_PAGE_ACCESS_TOKEN in repository Settings > Secrets and variables > Actions. No Facebook post was made."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish new questions to the Facebook Page immediately
+        if: steps.credentials.outputs.ready == 'true'
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/facebook-publisher.js publish-questions
+      - name: Wait four hours
+        if: steps.credentials.outputs.ready == 'true'
+        run: sleep 14400
+      - name: Publish correct answers and explanations
+        if: steps.credentials.outputs.ready == 'true'
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/facebook-publisher.js publish-answers
