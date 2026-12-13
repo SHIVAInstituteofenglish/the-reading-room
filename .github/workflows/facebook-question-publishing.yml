@@ -88,6 +88,9 @@ jobs:
           fi
       - name: Publish each new question immediately and schedule its answer for four hours later
         if: steps.credentials.outputs.ready == 'true'
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
         run: node scripts/facebook-scheduler.js publish-new
       - name: Save delayed-answer queue
         if: steps.credentials.outputs.ready == 'true'
