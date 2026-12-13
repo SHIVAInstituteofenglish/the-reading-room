@@ -6,7 +6,9 @@
       "title": "Dance of Shree",
       "description": "She is awesome",
       "publishedAt": "2018-07-29T15:28:23Z",
-      "status": "pending"
+      "status": "published",
+      "facebookPostId": "563494620185080_122214616868802793",
+      "facebookPublishedAt": "2026-12-13T13:29:40.831Z"
     },
     {
       "videoId": "XLauttHKg8o",
@@ -6752,5 +6754,6 @@
   ],
   "channelId": "UCkQuqoH08mGrk3OLjdDzJfQ",
   "channelTitle": "Teach & Thrive",
-  "lastSyncedAt": "2026-12-13T11:58:35.108Z"
+  "lastSyncedAt": "2026-12-13T11:58:35.108Z",
+  "lastPublishedAt": "2026-12-13T13:29:40.831Z"
 }
