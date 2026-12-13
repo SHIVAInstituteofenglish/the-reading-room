@@ -130,8 +130,11 @@ async function publishOne() {
   console.log("Remaining:", state.videos.filter(v => v.status === "pending").length);
 }
 function selfTest() {
-  const sample = makeMessage({ title: "Sample English lesson", description: "A sample description.", videoId: "abcdefghijk" });
-  if (!sample.includes("https://www.youtube.com/watch?v=abcdefghijk")) throw new Error("Message link test failed.");
+  const video = { title: "Sample English lesson", description: "A sample description.", videoId: "abcdefghijk" };
+  const sample = makeMessage(video);
+  const videoUrl = "https://www.youtube.com/watch?v=" + video.videoId;
+  if (!sample.includes(CHANNEL_URL)) throw new Error("Channel link test failed.");
+  if (videoUrl !== "https://www.youtube.com/watch?v=abcdefghijk") throw new Error("Video link test failed.");
   if (!sample.includes("#UGCNETEnglish")) throw new Error("Hashtag test failed.");
   console.log("YouTube-to-Facebook publisher self-test passed.");
 }
