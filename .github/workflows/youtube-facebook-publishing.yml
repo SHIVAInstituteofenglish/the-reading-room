@@ -1,0 +1,57 @@
+name: YouTube videos to Facebook
+
+on:
+  schedule:
+    - cron: "30 3,8,13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-facebook-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out publishing queue
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate publisher
+        run: node scripts/youtube-facebook-publisher.js self-test
+      - name: Check Facebook credentials
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: |
+          if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
+            echo "::error::Missing existing Facebook Page credentials."
+            exit 1
+          fi
+      - name: Publish the next queued YouTube video
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/youtube-facebook-publisher.js publish-one
+      - name: Save publishing progress
+        run: |
+          if [ -n "$(git status --porcelain youtube-facebook-queue.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add youtube-facebook-queue.json
+            git commit -m "Record YouTube video shared to Facebook"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
