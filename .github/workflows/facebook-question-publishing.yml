@@ -86,9 +86,9 @@ jobs:
           else
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Queue questions at 30-minute intervals
+      - name: Publish each new question immediately and schedule its answer for four hours later
         if: steps.credentials.outputs.ready == 'true'
-        run: node scripts/facebook-scheduler.js enqueue
+        run: node scripts/facebook-scheduler.js publish-new
       - name: Save delayed-answer queue
         if: steps.credentials.outputs.ready == 'true'
         run: |
@@ -117,7 +117,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Publish due questions and delayed answers
+      - name: Publish only delayed answers that are due
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
