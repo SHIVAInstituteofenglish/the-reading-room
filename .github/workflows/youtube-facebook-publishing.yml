@@ -2,7 +2,7 @@ name: YouTube videos to Facebook
 
 on:
   schedule:
-    - cron: "30 3,8,13 * * *"
+    - cron: "30 13 * * *"
   workflow_dispatch:
 
 permissions:
