@@ -2,10 +2,13 @@ const fs=require("node:fs");
 const path=require("node:path");
 const OUT="facebook-new-questions.json";
 const DIR="facebook-queue";
+const DAILY_DIR="facebook-daily-queue";
+const DAILY_FILE=path.join(DAILY_DIR,"questions.json");
 const PAGE="SHIVA INSTITUTE OF ENGLISH · THE READING ROOM";
 const FOUR_HOURS=4*60*60*1000;
-
 function ensureQueue(){fs.mkdirSync(DIR,{recursive:true});}
+function readDaily(){if(!fs.existsSync(DAILY_FILE))return{version:1,items:[]};return JSON.parse(fs.readFileSync(DAILY_FILE,"utf8"));}
+function saveDaily(q){fs.mkdirSync(DAILY_DIR,{recursive:true});fs.writeFileSync(DAILY_FILE,JSON.stringify(q,null,2)+"\n");}
 function answerText(q){
  const letter=String.fromCharCode(65+q.answerIndex);
  return PAGE+"\n\nANSWER & EXPLANATION\n\n"+q.question+"\n\nCorrect answer: "+letter+". "+q.options[q.answerIndex]+(q.explanation?"\n\nExplanation: "+q.explanation:"\n\nExplanation: The source question bank does not provide an explanation for this item.")+"\n\nRead and practise: https://shivainstituteofenglish.github.io/the-reading-room/"+q.file+"\n\n#UGCNETEnglish #EnglishLiterature #SHIVAInstitute";
@@ -19,45 +22,31 @@ async function post(message){
  if(!id||!token)throw Error("Missing Facebook Page secrets.");
  const body=new URLSearchParams({message,access_token:token});
  const r=await fetch("https://graph.facebook.com/v27.0/"+encodeURIComponent(id)+"/feed",{method:"POST",headers:{"content-type":"application/x-www-form-urlencoded"},body});
- const data=await r.json();
- if(!r.ok||data.error)throw Error(JSON.stringify(data.error||data));
- console.log("Published Facebook post",data.id);
- return data.id;
+ const data=await r.json();if(!r.ok||data.error)throw Error(JSON.stringify(data.error||data));
+ console.log("Published Facebook post",data.id);return data.id;
 }
 (async()=>{
  const mode=process.argv[2];
- if(mode==="publish-new"){
-  ensureQueue();
-  const qs=JSON.parse(fs.readFileSync(OUT,"utf8"));
-  let published=0,duplicates=0;
-  for(const q of qs){
-   const answerFile=path.join(DIR,"answer-"+q.id+".json");
-   if(fs.existsSync(answerFile)){duplicates++;continue;}
-   // Publish first. Only create the four-hour answer job after Facebook confirms the post.
-   const postId=await post(questionText(q));
-   fs.writeFileSync(answerFile,JSON.stringify({...q,kind:"answer",facebookQuestionPostId:postId,dueAt:new Date(Date.now()+FOUR_HOURS).toISOString()},null,2));
-   // Remove a matching legacy scheduled question so it cannot later be posted a second time.
-   const legacyFile=path.join(DIR,"question-"+q.id+".json");
-   if(fs.existsSync(legacyFile))fs.unlinkSync(legacyFile);
-   published++;
-  }
-  console.log("Published",published,"new question(s) immediately; skipped",duplicates,"already scheduled answer(s).");
-  return;
+ if(mode==="enqueue-daily"){
+  const qs=JSON.parse(fs.readFileSync(OUT,"utf8"));const daily=readDaily();const known=new Set(daily.items.map(q=>q.id));let added=0;
+  for(const q of qs){if(known.has(q.id))continue;daily.items.push({...q,status:"pending"});known.add(q.id);added++;}
+  daily.items.sort((a,b)=>a.file.localeCompare(b.file)||a.number-b.number||a.id.localeCompare(b.id));
+  saveDaily(daily);console.log("Daily queue seeded. Added:",added,"Total:",daily.items.length,"Already published:",daily.items.filter(q=>q.status==="published").length);return;
+ }
+ if(mode==="publish-daily"){
+  const daily=readDaily();const q=daily.items.find(x=>x.status==="pending");
+  if(!q){console.log("No pending daily questions.");return;}
+  const answerFile=path.join(DIR,"answer-"+q.id+".json");
+  if(fs.existsSync(answerFile))throw Error("Answer already queued for "+q.id+"; refusing duplicate question post.");
+  const postId=await post(questionText(q));
+  q.status="published";q.publishedAt=new Date().toISOString();q.facebookQuestionPostId=postId;
+  ensureQueue();fs.writeFileSync(answerFile,JSON.stringify({...q,kind:"answer",dueAt:new Date(Date.now()+FOUR_HOURS).toISOString()},null,2)+"\n");
+  saveDaily(daily);console.log("Published exactly one daily question:",q.id,"; answer due in four hours.");return;
  }
  if(mode==="publish-due"){
-  ensureQueue();
-  const pending=fs.readdirSync(DIR).filter(n=>n.startsWith("answer-")&&n.endsWith(".json")).sort();
-  let count=0;
-  for(const name of pending){
-   const file=path.join(DIR,name);
-   const q=JSON.parse(fs.readFileSync(file,"utf8"));
-   if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;
-   await post(answerText(q));
-   fs.unlinkSync(file);
-   count++;
-  }
-  console.log("Published and removed",count,"due answer(s). Legacy question queue files were left untouched and are not published.");
-  return;
+  ensureQueue();const pending=fs.readdirSync(DIR).filter(n=>n.startsWith("answer-")&&n.endsWith(".json")).sort();let count=0;
+  for(const name of pending){const file=path.join(DIR,name);const q=JSON.parse(fs.readFileSync(file,"utf8"));if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;await post(answerText(q));fs.unlinkSync(file);count++;}
+  console.log("Published and removed",count,"due answer(s).");return;
  }
- throw Error("Use publish-new or publish-due.");
+ throw Error("Use enqueue-daily, publish-daily, or publish-due.");
 })().catch(e=>{console.error(e);process.exit(1);});
