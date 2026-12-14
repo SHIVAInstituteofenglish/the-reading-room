@@ -994,6 +994,22 @@
       "status": "pending"
     },
     {
+      "id": "a725f44187b2ff5265d0e90752342de97392f8843602ccd68f2a49c692e1aaab",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 7,
+      "question": "The proposal was _____ because its projected benefits were grossly _____ to its enormous cost.",
+      "options": [
+        "feasible / proportionate",
+        "propitious / intrinsic",
+        "untenable / disproportionate",
+        "prudent / germane"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untenable means indefensible; grossly disproportionate benefits do not justify the enormous cost.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "f65cab9d0fd3c3b51092d290422c7ed8ba76fac073f9859f1ae8f7a2bc308809",
       "file": "50-advanced-double-blank-completion-challenge.html",
       "number": 7,
@@ -1790,6 +1806,22 @@
       ],
       "answerIndex": 2,
       "explanation": "An unreliable narrator cannot be fully trusted; credible means believable. The sentence states that the account cannot be fully credible.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "845cf9f8410c4f7291d0d14343722f3742a1102ffdf5f0cd5d354b374fd7e4f6",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 35,
+      "question": "The novelist used an _____ narrator, so readers were warned not to regard the account as _____.",
+      "options": [
+        "omniscient / authoritative",
+        "objective / lucid",
+        "unreliable / authoritative",
+        "candid / explicit"
+      ],
+      "answerIndex": 2,
+      "explanation": "An unreliable narrator cannot be fully trusted; readers should not treat the account as authoritative.",
       "topic": "",
       "status": "pending"
     },
