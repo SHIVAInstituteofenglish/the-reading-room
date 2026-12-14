@@ -8102,6 +8102,86 @@
       "status": "pending"
     },
     {
+      "id": "e51cd9e91b9739eaef999b5c4347c4040ef052ef47f96d4468ff9710d3368fb0",
+      "file": "50-gre-based-phrases-idioms-challenge.html",
+      "number": 15,
+      "question": "The judge dismissed the technical objection as a _____ point because the case had already been settled and the ruling could no longer be affected.",
+      "options": [
+        "moot",
+        "mute",
+        "muted",
+        "mooted"
+      ],
+      "answerIndex": 0,
+      "explanation": "Here, “moot” means no longer practically relevant to the outcome because the case has already been settled; in other contexts, “moot” can also mean open to debate.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b55bbed1b0764a5490ebc393a1a94ec88bbbb733ea5ebbd561b3960a954db629",
+      "file": "50-gre-based-phrases-idioms-challenge.html",
+      "number": 19,
+      "question": "After the archive revealed the author’s previously unknown correspondence, the new evidence put the earlier findings in a different _____.",
+      "options": [
+        "light",
+        "shade",
+        "colour",
+        "tone"
+      ],
+      "answerIndex": 0,
+      "explanation": "To see or put something in a different light is to understand or present it differently.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cbcea1394ea61a3e928d7f0fa8fdb080404640f812fb65644e9f7cd029986050",
+      "file": "50-gre-based-phrases-idioms-challenge.html",
+      "number": 31,
+      "question": "The policy was introduced shortly after the review panel published its recommendations, _____ that announcement.",
+      "options": [
+        "in the wake of",
+        "in the face of",
+        "in the light of",
+        "in the teeth of"
+      ],
+      "answerIndex": 0,
+      "explanation": "“In the wake of” means following an event, often as a consequence of it. “In the light of” means taking something into consideration; the sentence’s explicit sequence points to “in the wake of.”",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "62023de5e620b0c1db100f7639afa773d612ed3baf12970550efa53e2e47bcbf",
+      "file": "50-gre-based-phrases-idioms-challenge.html",
+      "number": 33,
+      "question": "Because the witness’s account contradicted the physical evidence, the investigators took it with _____.",
+      "options": [
+        "a pinch of salt",
+        "kid gloves",
+        "open arms",
+        "a clean slate"
+      ],
+      "answerIndex": 0,
+      "explanation": "The established expression is “take something with a pinch of salt”: regard it with scepticism or do not accept it uncritically.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "366d269f65974179f58462bb624563a1c82a2e1386495cf8695020902199b189",
+      "file": "50-gre-based-phrases-idioms-challenge.html",
+      "number": 44,
+      "question": "The research team is still developing the findings into a full report; the results are not yet ready for publication and remain _____.",
+      "options": [
+        "in the offing",
+        "up for grabs",
+        "in the balance",
+        "in the pipeline"
+      ],
+      "answerIndex": 3,
+      "explanation": "“In the pipeline” means being developed, prepared or processed. “In the offing” means likely to happen soon. The reference to ongoing development and a report not yet ready for publication makes “in the pipeline” the precise fit.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "2044b645330563864965e5b2c84fb4fe63fbc294460d6541d29e7252dbfcdf94",
       "file": "50-latin-expressions-pronunciation-memory-masterclass.html",
       "number": 1,
