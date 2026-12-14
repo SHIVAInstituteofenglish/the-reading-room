@@ -13,13 +13,15 @@ on:
       - "**/*.html"
       - "**/*.js"
       - "scripts/facebook-publisher.js"
+      - "scripts/facebook-scheduler.js"
       - ".github/workflows/facebook-question-publishing.yml"
   schedule:
+    - cron: "30 16 * * *"
     - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       base_sha:
-        description: "Use ALL to scan the entire current Reading Room repository"
+        description: "Use ALL to scan the entire current Reading Room repository and seed the daily queue"
         required: false
         default: "ALL"
         type: string
@@ -32,7 +34,6 @@ permissions:
   contents: write
 
 concurrency:
-  # Give each push its own run so a later push cannot replace a queued publishing run.
   group: facebook-question-publishing
   cancel-in-progress: false
 
@@ -41,18 +42,15 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - name: Check out pull request code
-        uses: actions/checkout@v4
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Validate parser and supported question-bank formats
-        run: |
+      - run: |
           node scripts/facebook-publisher.js self-test
           node --check scripts/facebook-scheduler.js
 
-  publish:
+  seed-daily-queue:
     if: (github.event_name == 'push' && github.run_attempt == 1) || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -62,44 +60,56 @@ jobs:
         with:
           ref: ${{ github.event_name == 'workflow_dispatch' && inputs.head_sha || github.sha }}
           fetch-depth: 0
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Validate parser and supported question-bank formats
+      - name: Validate parser
         run: node scripts/facebook-publisher.js self-test
-      - name: Detect new questions across supported HTML and JS banks
+      - name: Extract supported questions
         env:
           BASE_SHA: ${{ github.event_name == 'push' && github.event.before || inputs.base_sha || 'ALL' }}
           HEAD_SHA: ${{ github.event_name == 'push' && github.sha || inputs.head_sha || github.sha }}
           FB_MAX_QUESTIONS: '0'
         run: node scripts/facebook-publisher.js extract "$BASE_SHA" "$HEAD_SHA"
-      - name: Check publishing credentials
-        id: credentials
-        env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+      - name: Add questions to daily backlog without publishing
+        run: node scripts/facebook-scheduler.js enqueue-daily
+      - name: Save daily backlog
         run: |
-          if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
-            echo "::warning::Add FB_PAGE_ID and FB_PAGE_ACCESS_TOKEN in repository Settings > Secrets and variables > Actions. No Facebook post was made."
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Publish each new question immediately and schedule its answer for four hours later
-        if: steps.credentials.outputs.ready == 'true'
-        env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
-        run: node scripts/facebook-scheduler.js publish-new
-      - name: Save delayed-answer queue
-        if: steps.credentials.outputs.ready == 'true'
-        run: |
-          if [ -d facebook-queue ] && [ -n "$(git status --porcelain facebook-queue)" ]; then
+          if [ -n "$(git status --porcelain facebook-daily-queue)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add facebook-queue
-            git commit -m "Queue delayed Facebook answers"
+            git add facebook-daily-queue
+            git commit -m "Add questions to Facebook daily queue"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
+
+  publish-daily-question:
+    if: github.event_name == 'schedule' && github.event.schedule == '30 16 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish one question and queue its answer four hours later
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/facebook-scheduler.js publish-daily
+      - name: Save published status and delayed answer
+        run: |
+          if [ -n "$(git status --porcelain facebook-daily-queue facebook-queue)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A facebook-daily-queue facebook-queue
+            git commit -m "Publish daily Facebook question and queue answer"
             for attempt in 1 2 3 4 5; do
               git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
               if [ "$attempt" -eq 5 ]; then exit 1; fi
@@ -108,16 +118,14 @@ jobs:
           fi
 
   publish-due-answers:
-    if: github.event_name == 'schedule'
+    if: github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out queue
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
       - name: Publish only delayed answers that are due
@@ -125,7 +133,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
         run: node scripts/facebook-scheduler.js publish-due
-      - name: Save queue updates
+      - name: Save answer queue updates
         run: |
           if [ -n "$(git status --porcelain facebook-queue)" ]; then
             git config user.name "github-actions[bot]"
