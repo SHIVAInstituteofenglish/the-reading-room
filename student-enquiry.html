@@ -146,33 +146,58 @@
   <footer><div class="page-wrap">© SHIVA Institute of English · The Reading Room</div></footer>
   <script>
     const NOTIFICATION_ENDPOINT = 'https://script.google.com/macros/s/AKfycbw4DfLxo6JFFUsHvJKrJMdgON0GTTxwA1L9Smv6_1qY6Tiv6VoRg92a2I_FMisjMLLo/exec';
+    const HUBSPOT_ENDPOINT = 'https://reading-room-access.lecture-in-english.workers.dev/hubspot-enquiry';
+
     document.getElementById('studentEnquiry').addEventListener('submit', async function(event) {
       event.preventDefault();
       if (!this.reportValidity()) return;
       const button = this.querySelector('button[type="submit"]');
       const originalText = button.textContent;
+      const status = this.querySelector('.privacy');
       button.disabled = true;
       button.textContent = 'Submitting enquiry…';
       const data = new FormData(this);
-      const payload = new URLSearchParams({
+      const details = {
         name: data.get('Name') || '', phone: data.get('Phone') || '',
         email: data.get('Email') || '', education: data.get('Education') || '',
         course: data.get('Enquiry') || '', address: data.get('Address') || '',
         other: data.get('Other information') || '', paymentMode: data.get('Payment mode') || ''
-      });
+      };
       try {
-        await fetch(NOTIFICATION_ENDPOINT, {
-          method: 'POST', mode: 'no-cors',
-          headers: {'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'},
-          body: payload.toString()
+        const crmResponse = await fetch(HUBSPOT_ENDPOINT, {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify(details)
         });
+        const crmResult = await crmResponse.json();
+        if (!crmResponse.ok || !crmResult.ok) {
+          throw new Error(crmResult.error || 'The CRM could not save your enquiry.');
+        }
+
+        // Keep the existing Google Apps Script email-notification request.
+        try {
+          const notificationPayload = new URLSearchParams({
+            name: details.name, phone: details.phone, email: details.email,
+            education: details.education, course: details.course,
+            address: details.address, other: details.other,
+            paymentMode: details.paymentMode
+          });
+          await fetch(NOTIFICATION_ENDPOINT, {
+            method: 'POST', mode: 'no-cors',
+            headers: {'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'},
+            body: notificationPayload.toString()
+          });
+        } catch (notificationError) {
+          console.warn('Email notification request could not be sent.');
+        }
+
         this.reset();
         button.textContent = 'Enquiry submitted';
-        this.querySelector('.privacy').textContent = 'Thank you. Your enquiry has been sent. We will contact you soon.';
+        status.textContent = 'Thank you. Your enquiry has been recorded in our student CRM. Our team will contact you soon.';
       } catch (error) {
         button.disabled = false;
         button.textContent = originalText;
-        this.querySelector('.privacy').textContent = 'We could not send your enquiry. Please check your connection and try again.';
+        status.textContent = error.message || 'We could not submit your enquiry. Please check your connection and try again.';
       }
     });
     document.getElementById('copyUpi').addEventListener('click', async function(event) {
