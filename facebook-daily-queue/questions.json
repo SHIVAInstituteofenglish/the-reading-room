@@ -8182,6 +8182,54 @@
       "status": "pending"
     },
     {
+      "id": "e59fe588aad8e78fef6ab557c44c26ec4beb85484a862b870b5504c24418eb79",
+      "file": "50-gre-foreign-words-expressions-challenge.html",
+      "number": 9,
+      "question": "The policy is not objectionable _____; its implementation, however, raises serious concerns.",
+      "options": [
+        "per se",
+        "in toto",
+        "a posteriori",
+        "vice versa"
+      ],
+      "answerIndex": 0,
+      "explanation": "In itself or intrinsically.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "16de5466f905fbfc8a5a892489b23b7706e96a71484ee56a297df243cd6ca8bd",
+      "file": "50-gre-foreign-words-expressions-challenge.html",
+      "number": 38,
+      "question": "The monotonous routine left the archivist with a persistent sense of _____.",
+      "options": [
+        "élan",
+        "ennui",
+        "savoir-faire",
+        "déjà vu"
+      ],
+      "answerIndex": 1,
+      "explanation": "Boredom or dissatisfaction from lack of interest.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "25e0ac25d2976b8fd07c49340a7fb5af0609bf51776082f4641793660b6d49ea",
+      "file": "50-gre-foreign-words-expressions-challenge.html",
+      "number": 49,
+      "question": "The chair invited the panel to speak _____, allowing each member to choose how much to contribute.",
+      "options": [
+        "ad libitum",
+        "ad interim",
+        "ad nauseam",
+        "in absentia"
+      ],
+      "answerIndex": 0,
+      "explanation": "At one's pleasure or as much as one wishes.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "2044b645330563864965e5b2c84fb4fe63fbc294460d6541d29e7252dbfcdf94",
       "file": "50-latin-expressions-pronunciation-memory-masterclass.html",
       "number": 1,
