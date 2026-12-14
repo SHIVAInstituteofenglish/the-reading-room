@@ -962,6 +962,22 @@
       "status": "pending"
     },
     {
+      "id": "686cb56d32bc81c08879d9cd48edc8e16f3c15e1d2ef56e8f57427321872a1f9",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 7,
+      "question": "The proposal was _____ because its projected benefits were _____ with its enormous cost.",
+      "options": [
+        "feasible / commensurate",
+        "propitious / intrinsic",
+        "untenable / incommensurate",
+        "prudent / germane"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untenable means indefensible; incommensurate means disproportionate.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "74edbcb0517d189c4c192770631b3d36ae89e7630cf7c0cd988cf7c533faf9ac",
       "file": "50-advanced-double-blank-completion-challenge.html",
       "number": 7,
@@ -1762,6 +1778,22 @@
       "status": "pending"
     },
     {
+      "id": "657afad750d974d6b68789efe8c2cfd9a41c8d06c4adc7bcf8e5420040f79750",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 35,
+      "question": "The novelist used an _____ narrator whose account could not be fully _____.",
+      "options": [
+        "omniscient / unequivocal",
+        "objective / lucid",
+        "unreliable / credible",
+        "candid / explicit"
+      ],
+      "answerIndex": 2,
+      "explanation": "An unreliable narrator cannot be fully trusted; credible means believable. The sentence states that the account cannot be fully credible.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "99f1b4491ab1987c4f559c6c7ab3a89a46f2577cafa503b79cff7df19cefe62f",
       "file": "50-advanced-double-blank-completion-challenge.html",
       "number": 35,
@@ -2174,6 +2206,22 @@
       ],
       "answerIndex": 0,
       "explanation": "Laudable means praiseworthy; sycophantic means servilely flattering.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9d696c2c2459d0c41b2d06c4ec92c096fa22876527f84ed23cbac8f48c36ee63",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 49,
+      "question": "The review distinguished _____ praise from _____ flattery, which merely seeks favour.",
+      "options": [
+        "sincere / sycophantic",
+        "effusive / candid",
+        "panegyric / judicious",
+        "laudable / magnanimous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sincere praise is genuine; sycophantic flattery is servile and intended to win favour.",
       "topic": "",
       "status": "pending"
     },
