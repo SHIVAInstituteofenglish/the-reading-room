@@ -802,6 +802,806 @@
       "status": "pending"
     },
     {
+      "id": "dcedd288e3c411bf22f6325781edfdaf239599db065f1e6d8590b8e79069fd57",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 1,
+      "question": "The minister's apology failed to _____ public anger and seemed only to _____ the controversy.",
+      "options": [
+        "assuage / exacerbate",
+        "mitigate / mollify",
+        "placate / alleviate",
+        "foment / soothe"
+      ],
+      "answerIndex": 0,
+      "explanation": "Assuage means soothe; exacerbate means make worse.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fce6be32fca69f5b899f19f39aec08c742d58de8ab48e555648980be872460db",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 2,
+      "question": "Though _____ in its criticism, the report offered a _____ argument supported by evidence.",
+      "options": [
+        "scathing / cogent",
+        "lucid / fallacious",
+        "diffident / tenuous",
+        "facetious / extraneous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scathing means severely critical; cogent means logically convincing.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a5557acff6fc4064f57fe652aca06b8cf4e78b0a7df96cb457b538d27e91021f",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 3,
+      "question": "The editor asked the author to _____ the chapter by removing _____ details.",
+      "options": [
+        "abridge / extraneous",
+        "embellish / germane",
+        "dilate / salient",
+        "disseminate / intrinsic"
+      ],
+      "answerIndex": 0,
+      "explanation": "Abridge means shorten; extraneous means irrelevant.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3d2405f4989f03b56164a92aeca5091710862ec94fcc45f34a185af8c7ebe4d2",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 4,
+      "question": "The negotiator remained _____, while her colleague adopted a _____ tone to restore peace.",
+      "options": [
+        "intransigent / conciliatory",
+        "tractable / truculent",
+        "obsequious / contentious",
+        "reticent / imperious"
+      ],
+      "answerIndex": 0,
+      "explanation": "Intransigent means unwilling to compromise; conciliatory means peace-making.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a28a9aef569b6bd3556a4e2a47364296ddf0ddf9e4b18c6b1229d73766ee0f52",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 5,
+      "question": "The manuscript was _____, containing an _____ reference to an event centuries later.",
+      "options": [
+        "apocryphal / anachronistic",
+        "canonical / empirical",
+        "salient / endemic",
+        "veracious / synchronous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Apocryphal means doubtful in authenticity; anachronistic means misplaced in time.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cbe753fdc20947d25a43b22359a0fa34c556d54b643732c3e71cf92544fd195c",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 6,
+      "question": "The speaker's _____ rhetoric concealed a _____ argument, full of claims but empty of substance.",
+      "options": [
+        "orotund / vacuous",
+        "laconic / cogent",
+        "terse / perspicacious",
+        "lucid / recondite"
+      ],
+      "answerIndex": 0,
+      "explanation": "Orotund can mean pompously elaborate; vacuous means empty.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "74edbcb0517d189c4c192770631b3d36ae89e7630cf7c0cd988cf7c533faf9ac",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 7,
+      "question": "The proposal was _____ because its projected benefits were _____ to its enormous cost.",
+      "options": [
+        "untenable / incommensurate",
+        "feasible / commensurate",
+        "propitious / intrinsic",
+        "prudent / germane"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untenable means indefensible; incommensurate means disproportionate.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0a988bd4bb63f1de8758926dc8511a5fd02112b4cc915fb2a818a6cc7ed2328c",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 8,
+      "question": "The inquiry sought to _____ the allegations with proof rather than _____ the whistle-blower.",
+      "options": [
+        "substantiate / denigrate",
+        "impugn / venerate",
+        "exculpate / obviate",
+        "lionize / dissemble"
+      ],
+      "answerIndex": 0,
+      "explanation": "Substantiate means support with evidence; denigrate means belittle.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e7086adfa0b654dcda8d1df48f22572179abc32e67fc89f05f011adeadf57046",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 9,
+      "question": "The critic praised the novel's _____ structure but objected to its _____ prose.",
+      "options": [
+        "cogent / turgid",
+        "convoluted / limpid",
+        "rudimentary / terse",
+        "salient / laconic"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cogent means coherent; turgid means inflated or pompous.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1339525efc89639f1f0ad65dd79b279f274b1b12d8529cc73b55ebd164ef9781",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 10,
+      "question": "The professor's _____ manner discouraged questions, unlike her successor's _____ nature.",
+      "options": [
+        "imperious / affable",
+        "benign / truculent",
+        "diffident / officious",
+        "taciturn / irascible"
+      ],
+      "answerIndex": 0,
+      "explanation": "Imperious means domineering; affable means friendly.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d47115a96dba299ef70731ea786c648826bdf10392805f7cce3f38e120ec3ecf",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 11,
+      "question": "The policy aimed to _____ inequality, but its exemptions threatened to _____ distrust.",
+      "options": [
+        "ameliorate / exacerbate",
+        "aggravate / assuage",
+        "circumscribe / mitigate",
+        "obviate / alleviate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ameliorate means improve; exacerbate means intensify.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "88074231ea474f80afad1c157e1d7863e9d55abe09ca6fccf092faeae4fd1695",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 12,
+      "question": "The witness was _____, using _____ language to avoid a direct answer.",
+      "options": [
+        "equivocal / evasive",
+        "unequivocal / explicit",
+        "candid / trenchant",
+        "forthright / cogent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Equivocal means ambiguous; evasive avoids commitment.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "521a3b8c686855ed27982bd4dce17652e8a7c46e33f6771d15b92340865b954a",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 13,
+      "question": "The campaign was _____, but the accounts revealed a _____ of funds.",
+      "options": [
+        "ostentatious / paucity",
+        "frugal / plethora",
+        "modest / profusion",
+        "austere / panoply"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ostentatious means showy; paucity means scarcity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "787b56f2018832ef0747a8df9824b7ca494db9d368ecaa450391d59d0ee610f6",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 14,
+      "question": "Punishment should be _____ to the offence, not shaped by _____ considerations.",
+      "options": [
+        "commensurate / partisan",
+        "disparate / objective",
+        "extraneous / impartial",
+        "prohibitive / equitable"
+      ],
+      "answerIndex": 0,
+      "explanation": "Commensurate means proportionate; partisan means biased.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b299b9b2ff64319e6b9b4e72bcd067f241faf1e8347b60535744b29e0ca407ad",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 15,
+      "question": "The scientist refused to _____ beyond the data, warning that such claims might be _____.",
+      "options": [
+        "extrapolate / fallacious",
+        "corroborate / empirical",
+        "enumerate / cogent",
+        "delineate / canonical"
+      ],
+      "answerIndex": 0,
+      "explanation": "Extrapolate means infer beyond known data; fallacious means unsound.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2667c699bdf725d9da3a21f4b29cf77b52c7c91b4778e21f4437a94acf1ad79b",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 16,
+      "question": "The ruler tried to _____ dissent, but the _____ population resisted intimidation.",
+      "options": [
+        "stifle / recalcitrant",
+        "foment / tractable",
+        "foster / obsequious",
+        "assuage / compliant"
+      ],
+      "answerIndex": 0,
+      "explanation": "Stifle means suppress; recalcitrant means resistant to authority.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5511157e402d419b8f28dc014e545390af8a877720cf65004c34b6f437357e25",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 17,
+      "question": "The museum displayed a _____ collection of artefacts, carefully _____ by provenance.",
+      "options": [
+        "heterogeneous / catalogued",
+        "homogeneous / obscured",
+        "sporadic / disseminated",
+        "mundane / expurgated"
+      ],
+      "answerIndex": 0,
+      "explanation": "Heterogeneous means diverse; catalogued means systematically listed.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7e65876571efcdd37415d0e487c8724feb5be59493fa3fb38bb544726a5e7e11",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 18,
+      "question": "Her _____ attention to detail made her an excellent proofreader, though her standards were _____.",
+      "options": [
+        "meticulous / exacting",
+        "perfunctory / lax",
+        "desultory / feasible",
+        "cursory / benign"
+      ],
+      "answerIndex": 0,
+      "explanation": "Meticulous means extremely careful; exacting means demanding precision.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e3db99753bad08c8e40b1e9d6c52558278307d04ff1877743258b8e236582033",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 19,
+      "question": "The treaty remained in _____ until both governments _____ to its terms.",
+      "options": [
+        "abeyance / acceded",
+        "stasis / recanted",
+        "turmoil / demurred",
+        "dispute / repudiated"
+      ],
+      "answerIndex": 0,
+      "explanation": "Abeyance means suspension; accede means agree.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "08b9a412d3c2ead9d097181e3fee506792b441235b806cd1d779240b2bee21f0",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 20,
+      "question": "The columnist's _____ remarks were intended to wound, not offer _____ criticism.",
+      "options": [
+        "vitriolic / dispassionate",
+        "sanguine / caustic",
+        "benign / trenchant",
+        "conciliatory / scathing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vitriolic means bitterly abusive; dispassionate means impartial.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "eb3c1e23052fb8f2e1b2ba6ad7beabc5a9c727c4209843505d722b105484c4b0",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 21,
+      "question": "An _____ auditor was appointed to ensure the review remained _____.",
+      "options": [
+        "independent / impartial",
+        "invidious / partisan",
+        "officious / tendentious",
+        "compliant / subjective"
+      ],
+      "answerIndex": 0,
+      "explanation": "Independent and impartial both support freedom from bias.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4af1148ffd0c70d700a90caa9f8e1a1b626cf5d4cd2b9b79c36b64206ded40a3",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 22,
+      "question": "The once _____ neighbourhood had become _____, with abandoned buildings and refuse.",
+      "options": [
+        "salubrious / squalid",
+        "noisome / idyllic",
+        "verdant / pristine",
+        "austere / palatial"
+      ],
+      "answerIndex": 0,
+      "explanation": "Salubrious means healthful; squalid means filthy and neglected.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9cb1e919c0b1791317a118e0d0699993f499982b156c62f4497d14686772e326",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 23,
+      "question": "The explanation was _____ enough to make even _____ concepts intelligible.",
+      "options": [
+        "lucid / recondite",
+        "opaque / rudimentary",
+        "prolix / quotidian",
+        "turgid / salient"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lucid means clear; recondite means obscure.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "88bc25e60d1d1530046dcec7722263aa3d61703691a8722230ae8dc4e81a4a6d",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 24,
+      "question": "The candidate's _____ promises sounded _____ because she had no practical plan.",
+      "options": [
+        "quixotic / implausible",
+        "prudent / feasible",
+        "pragmatic / cogent",
+        "judicious / warranted"
+      ],
+      "answerIndex": 0,
+      "explanation": "Quixotic means impractically idealistic; implausible means unbelievable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8f27c8cafa3f17d45e8815e2d21d6da5bd7b3e8e8a68018c4409b0e272a8f130",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 25,
+      "question": "The manager's _____ intervention only _____ the disagreement.",
+      "options": [
+        "officious / exacerbated",
+        "tactful / assuaged",
+        "judicious / mitigated",
+        "conciliatory / forestalled"
+      ],
+      "answerIndex": 0,
+      "explanation": "Officious means intrusively meddlesome; exacerbate means worsen.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e6eb49933a6e93523113cb4005be8e45d7b4b1369b01c010ee643754303c77e2",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 26,
+      "question": "The committee sought to _____ the project's scope so researchers would not _____.",
+      "options": [
+        "delimit / digress",
+        "blur / converge",
+        "delineate / adhere",
+        "enlarge / recapitulate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Delimit means define boundaries; digress means go off-topic.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "117d30ed783db8c76723cc015b177f7194223521c85a820c1fe99f6b243b893f",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 27,
+      "question": "The author's _____ style was criticised as _____ rather than original.",
+      "options": [
+        "hackneyed / derivative",
+        "rococo / pristine",
+        "trenchant / novel",
+        "terse / empirical"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hackneyed means stale; derivative means unoriginal.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "22d2268354b6b2b04854fb7235fb28ce0f7dd91f1cb18eae087194c51feee6dc",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 28,
+      "question": "The ambassador's _____ response avoided provocation, while the minister's _____ remarks inflamed opinion.",
+      "options": [
+        "measured / incendiary",
+        "incendiary / conciliatory",
+        "vociferous / tacit",
+        "impassive / placid"
+      ],
+      "answerIndex": 0,
+      "explanation": "Measured means controlled; incendiary means provocative.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b1fb91960d94ee051a43ffe6ed535683356551b9c40db3418b63aa6df2933f13",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 29,
+      "question": "The evidence was _____, not _____; it suggested a possibility but proved nothing.",
+      "options": [
+        "circumstantial / conclusive",
+        "conclusive / tenuous",
+        "empirical / fallacious",
+        "unequivocal / equivocal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Circumstantial evidence is indirect; conclusive evidence settles a matter.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "01f28ac1a930456b20588e8e5a9fb740e9e4f2cc764082d7adddf4a6dfef4f06",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 30,
+      "question": "The philanthropist was _____ with her wealth, unlike the _____ industrialist.",
+      "options": [
+        "munificent / parsimonious",
+        "avaricious / magnanimous",
+        "frugal / lavish",
+        "stingy / prodigal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Munificent means generous; parsimonious means unwilling to spend.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "43cc0642f86ce705cf088ce557ddbbfca71410dafd6b26a6cdf50566ff95422f",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 31,
+      "question": "The report's _____ tone obscured its main point, despite the _____ data it contained.",
+      "options": [
+        "prolix / copious",
+        "terse / scant",
+        "lucid / extraneous",
+        "laconic / fallacious"
+      ],
+      "answerIndex": 0,
+      "explanation": "Prolix means excessively wordy; copious means abundant.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5be06c64cfb99f2dac98f377b94698e8d2d837de1a2187792610eecdbb28adb4",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 32,
+      "question": "The new evidence helped _____ the accused, whereas earlier testimony seemed to _____ him.",
+      "options": [
+        "exculpate / implicate",
+        "impugn / exonerate",
+        "denigrate / absolve",
+        "indict / vindicate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Exculpate means clear from blame; implicate means suggest involvement.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a4bf9125eb24feef74f37db5a33f70dceb7740f0bcaefaf6c2f089d338f3bd17",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 33,
+      "question": "The lecturer urged students to _____ competing theories rather than _____ one as unquestionable dogma.",
+      "options": [
+        "juxtapose / canonise",
+        "conflate / scrutinise",
+        "suppress / contextualise",
+        "obviate / evaluate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Juxtapose means place side by side; canonise means treat as authoritative.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "45fc42a6edd2f070f06a4328131c410d588404407ccca34a7761495149125dfe",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 34,
+      "question": "The ceasefire was _____, making a lasting settlement _____.",
+      "options": [
+        "tenuous / precarious",
+        "immutable / inevitable",
+        "sacrosanct / propitious",
+        "robust / tractable"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tenuous means fragile; precarious means unstable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "99f1b4491ab1987c4f559c6c7ab3a89a46f2577cafa503b79cff7df19cefe62f",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 35,
+      "question": "The novelist used an _____ narrator whose account was deliberately _____.",
+      "options": [
+        "unreliable / equivocal",
+        "omniscient / unequivocal",
+        "objective / lucid",
+        "candid / explicit"
+      ],
+      "answerIndex": 0,
+      "explanation": "An unreliable narrator cannot be fully trusted; equivocal means ambiguous.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0283ad44afd80fb7de9f4a8721ff23ff1b0aa465482c7d231d5aacc27c180cd9",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 36,
+      "question": "The manager tried to _____ morale, but the pay cut served to _____ enthusiasm.",
+      "options": [
+        "bolster / sap",
+        "undermine / augment",
+        "diminish / fortify",
+        "assuage / kindle"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bolster means strengthen; sap means weaken.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7e3864b84734ab9cc158f2f3d882d9cc0934512eae48027879df0408b3fca059",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 37,
+      "question": "The speech was not _____ to the issue; its digressions were entirely _____.",
+      "options": [
+        "germane / tangential",
+        "salient / pertinent",
+        "intrinsic / relevant",
+        "apposite / cogent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Germane means relevant; tangential means only loosely related.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "28ea755834d78bac3e45f7b8c3f09b0a6bb1dcdce67675a824a2a80268520bd8",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 38,
+      "question": "The reformer was _____ in opposing corruption, yet _____ in negotiation.",
+      "options": [
+        "ardent / judicious",
+        "apathetic / truculent",
+        "diffident / intransigent",
+        "mercurial / impetuous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ardent means passionate; judicious means showing sound judgement.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "894600f64229b96e8531c4cc7061bde581e8d12928eae5b45ef8a58647749a65",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 39,
+      "question": "The inscription appeared to _____ the traditional account, and its wording was particularly _____.",
+      "options": [
+        "belie / salient",
+        "corroborate / mundane",
+        "substantiate / spurious",
+        "emulate / canonical"
+      ],
+      "answerIndex": 0,
+      "explanation": "Belie means contradict; salient means prominent.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6f162c5f176be7b6bdbeb47765c5f4e87f82d7c15645113e15db1eb3d5fa2620",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 40,
+      "question": "The chairperson asked speakers to be _____; lengthy speeches would be _____.",
+      "options": [
+        "terse / counterproductive",
+        "garrulous / expedient",
+        "prolix / propitious",
+        "verbose / germane"
+      ],
+      "answerIndex": 0,
+      "explanation": "Terse means concise; counterproductive defeats the purpose.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "dc4a01ad9ae54538eaa5cd2e64bac01c5d259546d2adef09a384db85db0e225b",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 41,
+      "question": "The community's _____ traditions were respected, but practices that were _____ were rejected.",
+      "options": [
+        "sacrosanct / unconscionable",
+        "mundane / equitable",
+        "ephemeral / benign",
+        "orthodox / salubrious"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sacrosanct means inviolable; unconscionable means morally unacceptable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3788a0f9ec8693eca28a7bf8590a76576458adb96e1fdb58a840c96c25eb4a51",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 42,
+      "question": "The detective remained _____, recognising that the suspect's story was _____.",
+      "options": [
+        "skeptical / specious",
+        "credulous / cogent",
+        "sanguine / veracious",
+        "complacent / empirical"
+      ],
+      "answerIndex": 0,
+      "explanation": "Skeptical means inclined to doubt; specious means deceptively plausible.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "93020f1dbfce17ae2632b71aa4095548b0c28cb797f459c82208744df816cff5",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 43,
+      "question": "The once _____ movement began to _____ after its leaders divided.",
+      "options": [
+        "resurgent / flag",
+        "nascent / burgeon",
+        "vibrant / proliferate",
+        "inert / culminate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Resurgent means revived; flag means lose strength.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1e735b83018f939b33acbe0d8973a387a6f845b070414d19aa3643da42b144c8",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 44,
+      "question": "The principal's _____ reprimand was firm without becoming _____.",
+      "options": [
+        "trenchant / vitriolic",
+        "tepid / incisive",
+        "caustic / conciliatory",
+        "diffident / imperious"
+      ],
+      "answerIndex": 0,
+      "explanation": "Trenchant means incisive; vitriolic means bitterly abusive.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9b018ea2891c51bbda4b92c651361ecc9a92cf02260eec2556efd3529c784879",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 45,
+      "question": "The scholar's _____ research uncovered a _____ manuscript overlooked for generations.",
+      "options": [
+        "assiduous / recondite",
+        "perfunctory / ubiquitous",
+        "desultory / canonical",
+        "sporadic / ostensible"
+      ],
+      "answerIndex": 0,
+      "explanation": "Assiduous means diligent; recondite means obscure.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cb6dec4382afd4e8905d17595cb4987963657722ed7735cc8428ec613011dc99",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 46,
+      "question": "The witness's account was _____ with physical evidence, so the jury found it _____.",
+      "options": [
+        "congruent / credible",
+        "discordant / veracious",
+        "inimical / fallacious",
+        "incongruous / specious"
+      ],
+      "answerIndex": 0,
+      "explanation": "Congruent means consistent; credible means believable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5f658f52f0b2797fa688201c2421b51372b19a5e966dd06f3f0cf47c620f668f",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 47,
+      "question": "The government introduced incentives to _____ innovation rather than _____ research.",
+      "options": [
+        "foster / circumscribe",
+        "impede / facilitate",
+        "stifle / augment",
+        "obviate / engender"
+      ],
+      "answerIndex": 0,
+      "explanation": "Foster means encourage; circumscribe means restrict.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a6386826a7a7c890037b14043ddb9f809662c58916e1c990d803a7495883bca8",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 48,
+      "question": "The speaker's _____ confidence impressed the audience, but her _____ dismissal of criticism alienated them.",
+      "options": [
+        "audacious / cavalier",
+        "diffident / circumspect",
+        "timorous / conciliatory",
+        "impassive / solicitous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Audacious means bold; cavalier means dismissively unconcerned.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "269c0af588b3e650c71e7b850c6419786c657431aeca0c7be538d95165b41889",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 49,
+      "question": "The review distinguished _____ praise from _____ flattery, which merely seeks favour.",
+      "options": [
+        "laudable / sycophantic",
+        "effusive / candid",
+        "panegyric / judicious",
+        "sincere / magnanimous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Laudable means praiseworthy; sycophantic means servilely flattering.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "dfe7a54f30616068f26446434738450fa0443428a271abdc5a67e76273375469",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 50,
+      "question": "The drought threatened to _____ the crops, while rainfall helped _____ the soil.",
+      "options": [
+        "desiccate / replenish",
+        "saturate / attenuate",
+        "inundate / desiccate",
+        "coagulate / dissipate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Desiccate means dry thoroughly; replenish means restore.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "b3074dc4c3e484ffd0023173960644239c54e13f5700c12303af0fefe415b8cb",
       "file": "50-advanced-gre-dictionary-skills-challenge.html",
       "number": 1,
