@@ -8038,6 +8038,22 @@
       "status": "pending"
     },
     {
+      "id": "fda7bbf014d77234e68ed12a4cdc887fc747bcf660353ba13c41d554f7356d0c",
+      "file": "50-advanced-synonyms-antonyms-in-context.html",
+      "number": 8,
+      "question": "The witness gave an **ambiguous** reply that admitted several interpretations.",
+      "options": [
+        "unequivocal",
+        "equivocal",
+        "irrelevant",
+        "emphatic"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ambiguous means open to more than one interpretation; equivocal is the closest synonym.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "b7e050e876976a3148e0d57a08e491ee016bf5f7e69278094f31452daf6c1aab",
       "file": "50-advanced-synonyms-antonyms-in-context.html",
       "number": 9,
@@ -8550,6 +8566,22 @@
       "status": "pending"
     },
     {
+      "id": "9cf68439c0393fa40f54f38969c510ce27bf2960f2e141f998bcd467dfcc41f0",
+      "file": "50-advanced-synonyms-antonyms-in-context.html",
+      "number": 41,
+      "question": "The negotiations reached an **impasse** after both sides refused to compromise.",
+      "options": [
+        "deadlock",
+        "resolution",
+        "stalemate",
+        "standstill"
+      ],
+      "answerIndex": 1,
+      "explanation": "An impasse is a deadlock in which progress is blocked; a resolution brings the dispute or difficulty to an end.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "d43241e09ca419d891e54a99bfb42839f4f1605ea18c5e6912efea4e77413541",
       "file": "50-advanced-synonyms-antonyms-in-context.html",
       "number": 41,
@@ -8610,6 +8642,22 @@
       ],
       "answerIndex": 1,
       "explanation": "Curtail means reduce or restrict; encourage is the opposite.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c2ace9bfeb528d7d7dccd55da8c79e8c771151ee6cce16a7fc6e765f5fddf12c",
+      "file": "50-advanced-synonyms-antonyms-in-context.html",
+      "number": 44,
+      "question": "The new regulations were designed to **curtail** excessive expenditure.",
+      "options": [
+        "restrict",
+        "increase",
+        "reduce",
+        "limit"
+      ],
+      "answerIndex": 1,
+      "explanation": "Curtail means reduce or restrict; increase is the clearest opposite in this context.",
       "topic": "",
       "status": "pending"
     },
