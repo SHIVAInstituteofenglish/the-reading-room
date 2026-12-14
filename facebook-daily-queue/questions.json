@@ -1026,6 +1026,22 @@
       "status": "pending"
     },
     {
+      "id": "6aa4f81701b341a72e841e15ff54f8c3049abfba7194c10c4a4077788be05145",
+      "file": "50-advanced-double-blank-completion-challenge.html",
+      "number": 9,
+      "question": "The critic praised the novel's _____ structure but objected to its _____ prose.",
+      "options": [
+        "coherent / turgid",
+        "convoluted / limpid",
+        "rudimentary / terse",
+        "salient / laconic"
+      ],
+      "answerIndex": 0,
+      "explanation": "Coherent means logically connected and well organised; turgid means inflated or pompous.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "e7086adfa0b654dcda8d1df48f22572179abc32e67fc89f05f011adeadf57046",
       "file": "50-advanced-double-blank-completion-challenge.html",
       "number": 9,
