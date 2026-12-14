@@ -10454,6 +10454,22 @@
       "status": "pending"
     },
     {
+      "id": "8e3b98e5bb150e21fc36f18691c838fe6f6baa4ce7e00a18feff5b642e6a91d5",
+      "file": "50-synonym-pair-challenge.html",
+      "number": 1,
+      "question": "Which pair of words is synonymous? Word set: guile, duplicity, candour, ingenuous.",
+      "options": [
+        "guile — duplicity",
+        "guile — candour",
+        "duplicity — candour",
+        "candour — ingenuous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Guile and duplicity both refer to deceptive or dishonest cunning.",
+      "topic": "Vocabulary · synonym pairs",
+      "status": "pending"
+    },
+    {
       "id": "5934a92a1c18d880d95b2ad3b24961d1ea5651f18b3530e57921143c9e16e900",
       "file": "50-synonym-pair-challenge.html",
       "number": 2,
@@ -10502,6 +10518,22 @@
       "status": "pending"
     },
     {
+      "id": "590270377de7ce2cc71d5a23fa70d59d818715fdbec49d1903c868c0bc10f371",
+      "file": "50-synonym-pair-challenge.html",
+      "number": 5,
+      "question": "Which pair of words is synonymous? Word set: harangue, tirade, panegyric, repose.",
+      "options": [
+        "harangue — tirade",
+        "harangue — panegyric",
+        "tirade — panegyric",
+        "panegyric — repose"
+      ],
+      "answerIndex": 0,
+      "explanation": "A harangue and a tirade are both lengthy, forceful verbal attacks or denunciations.",
+      "topic": "Vocabulary · synonym pairs",
+      "status": "pending"
+    },
+    {
       "id": "c5daa42c3d3672494c3dea40797a2f9beca6ca8383ea885e8d010dd9a017c3fa",
       "file": "50-synonym-pair-challenge.html",
       "number": 5,
@@ -10514,6 +10546,22 @@
       ],
       "answerIndex": 0,
       "explanation": "Both can denote forceful verbal attack.",
+      "topic": "Vocabulary · synonym pairs",
+      "status": "pending"
+    },
+    {
+      "id": "c47d29ee9aa0fce9f416df1cff0c4842e55519470ab47f67c1da6b802b43ee04",
+      "file": "50-synonym-pair-challenge.html",
+      "number": 6,
+      "question": "Which pair of words is synonymous? Word set: hardy, robust, pusillanimous, indolent.",
+      "options": [
+        "hardy — pusillanimous",
+        "hardy — robust",
+        "robust — indolent",
+        "pusillanimous — indolent"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hardy and robust both describe strength and the ability to withstand difficult conditions.",
       "topic": "Vocabulary · synonym pairs",
       "status": "pending"
     },
@@ -10726,6 +10774,22 @@
       "status": "pending"
     },
     {
+      "id": "d878701f2c693a19ccc787f457aace9618d980347178ebed783a80954dfdf27a",
+      "file": "50-synonym-pair-challenge.html",
+      "number": 18,
+      "question": "Which pair of words is synonymous? Word set: idolatry, worship, iconoclasm, indifference.",
+      "options": [
+        "idolatry — iconoclasm",
+        "idolatry — worship",
+        "worship — indifference",
+        "iconoclasm — indifference"
+      ],
+      "answerIndex": 1,
+      "explanation": "Idolatry is the worship of an idol or an object of excessive devotion; worship is the closest match among these choices.",
+      "topic": "Vocabulary · synonym pairs",
+      "status": "pending"
+    },
+    {
       "id": "afc03a476a4479508fa7daea2a680bf0c0c8d4f6a2ec55ae610d9239dcbcb7b6",
       "file": "50-synonym-pair-challenge.html",
       "number": 19,
@@ -10742,6 +10806,22 @@
       "status": "pending"
     },
     {
+      "id": "c120c52b16a6a8c61e9d5d2beb342ebc2154bc27a0aebd54c7be1873212f67c9",
+      "file": "50-synonym-pair-challenge.html",
+      "number": 19,
+      "question": "Which pair of words is synonymous? Word set: idyllic, Arcadian, lugubrious, maelstrom.",
+      "options": [
+        "Arcadian — lugubrious",
+        "idyllic — maelstrom",
+        "idyllic — Arcadian",
+        "lugubrious — maelstrom"
+      ],
+      "answerIndex": 2,
+      "explanation": "Idyllic and Arcadian both describe an idealised, peaceful and harmonious setting, often rural.",
+      "topic": "Vocabulary · synonym pairs",
+      "status": "pending"
+    },
+    {
       "id": "68005a0ed71df9b2ab4d880a0d19471a691ac3f9130216f7409c59039dec9ce9",
       "file": "50-synonym-pair-challenge.html",
       "number": 20,
@@ -10754,6 +10834,22 @@
       ],
       "answerIndex": 3,
       "explanation": "Both mean morally low or dishonourable.",
+      "topic": "Vocabulary · synonym pairs",
+      "status": "pending"
+    },
+    {
+      "id": "50e7246fe68efce375ecce519ebcd77dfabd36a48f188fd681139562d87a313b",
+      "file": "50-synonym-pair-challenge.html",
+      "number": 21,
+      "question": "Which pair of words is synonymous? Word set: imbue, infuse, efface, jettison.",
+      "options": [
+        "imbue — infuse",
+        "imbue — efface",
+        "infuse — efface",
+        "efface — jettison"
+      ],
+      "answerIndex": 0,
+      "explanation": "To imbue and to infuse both mean to fill or inspire something with a quality or feeling.",
       "topic": "Vocabulary · synonym pairs",
       "status": "pending"
     },
@@ -10994,6 +11090,22 @@
       ],
       "answerIndex": 2,
       "explanation": "Both mean a curse.",
+      "topic": "Vocabulary · synonym pairs",
+      "status": "pending"
+    },
+    {
+      "id": "ad2e1a7f6750396bcac80d4fd8c035a495fc854ece585a32908375c119f98680",
+      "file": "50-synonym-pair-challenge.html",
+      "number": 36,
+      "question": "Which pair of words is synonymous? Word set: impugn, question, vindicate, corroborate.",
+      "options": [
+        "vindicate — corroborate",
+        "impugn — vindicate",
+        "question — corroborate",
+        "impugn — question"
+      ],
+      "answerIndex": 3,
+      "explanation": "To impugn and to question both mean to call the truth, validity or credibility of something into doubt.",
       "topic": "Vocabulary · synonym pairs",
       "status": "pending"
     },
