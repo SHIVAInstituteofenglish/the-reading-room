@@ -3844,6 +3844,22 @@
       "status": "pending"
     },
     {
+      "id": "34aaab72f753d5d4d2be55ae5c950551c13f1068686cdb99df5a5ef49a067cf9",
+      "file": "50-advanced-gre-vocabulary-in-context-challenge.html",
+      "number": 37,
+      "question": "The committee rejected the explanation as _____ because it contradicted the documents submitted earlier.",
+      "options": [
+        "inconsistent",
+        "consistent",
+        "consonant",
+        "congruent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Inconsistent means not compatible with the earlier documents; the explanation directly contradicts the prior record.",
+      "topic": "Logic",
+      "status": "pending"
+    },
+    {
       "id": "51e6104ad31523961b3437c06f2c3b7b6849415d3b2b3a32bf1a39828188f905",
       "file": "50-advanced-gre-vocabulary-in-context-challenge.html",
       "number": 38,
