@@ -2,6 +2,166 @@
   "version": 1,
   "items": [
     {
+      "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 1,
+      "question": "Although the critic's argument was intellectually demanding, its central distinction remained _____: each premise led transparently to the conclusion.",
+      "options": [
+        "pellucid",
+        "abstruse",
+        "equivocal",
+        "opaque"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pellucid means transparently clear. The sentence contrasts intellectual difficulty with a central distinction that is easy to follow. Abstruse and opaque mean difficult to understand; equivocal means ambiguous.",
+      "topic": "Clarity & intelligibility",
+      "status": "pending"
+    },
+    {
+      "id": "f0645f4a0aa48d513e9085111836b631ff37b1f790f129612815c4388d12a909",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 2,
+      "question": "The committee's decision to grant the contract to a firm owned by the chair's relative appeared _____, even though no rule had technically been violated.",
+      "options": [
+        "impartial",
+        "invidious",
+        "disinterested",
+        "equitable"
+      ],
+      "answerIndex": 1,
+      "explanation": "Invidious describes something likely to cause resentment or appear unfair or discriminatory. The apparent favouritism creates that impression. Impartial, disinterested and equitable indicate fairness.",
+      "topic": "Fairness & partiality",
+      "status": "pending"
+    },
+    {
+      "id": "88869f12be69badb9795f6f5e85989669c67f0d20b318f492ca7850d221165ef",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 3,
+      "question": "Rather than economise during the downturn, the agency pursued a _____ spending policy, commissioning lavish offices while postponing essential repairs.",
+      "options": [
+        "frugal",
+        "parsimonious",
+        "profligate",
+        "austere"
+      ],
+      "answerIndex": 2,
+      "explanation": "Profligate means recklessly extravagant or wasteful. Lavish offices alongside deferred essential repairs indicate irresponsible spending. The other choices describe restraint or economy.",
+      "topic": "Excess & restraint",
+      "status": "pending"
+    },
+    {
+      "id": "2d9fe2e07e3f649653fc8a01e14c13e5a39543dafe0e98028dac813612703c15",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 4,
+      "question": "The historian rejected the memoir as _____, noting that its account of the rebellion relied on anecdotes written decades after the events and offered no corroborating records.",
+      "options": [
+        "authoritative",
+        "contemporaneous",
+        "documented",
+        "apocryphal"
+      ],
+      "answerIndex": 3,
+      "explanation": "Apocryphal means of doubtful authenticity or not reliably genuine. The late anecdotes and absence of corroboration undermine the memoir's reliability. The other options suggest stronger documentary authority.",
+      "topic": "Evidence & authenticity",
+      "status": "pending"
+    },
+    {
+      "id": "2c13f4325f66be99cae894d135114950409275295e73deb9260f9bb2de9fef25",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 5,
+      "question": "The policy was not merely unpopular; it was _____ to the stated aim of widening access, since it imposed additional fees on the very applicants it was meant to assist.",
+      "options": [
+        "conducive",
+        "inimical",
+        "germane",
+        "consonant"
+      ],
+      "answerIndex": 1,
+      "explanation": "Inimical means harmful or hostile to something. Additional fees obstruct the stated aim of widening access. Conducive, germane and consonant do not convey opposition.",
+      "topic": "Compatibility & opposition",
+      "status": "pending"
+    },
+    {
+      "id": "a0d7f0bf2162759ed1020147ea389f789e8dfeda2a48822b2c145581b0d82643",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 6,
+      "question": "The opening chapter seemed _____ because it introduced familiar themes without developing a distinctive voice, conflict or interpretive perspective.",
+      "options": [
+        "jejune",
+        "incisive",
+        "sophisticated",
+        "profound"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jejune means simplistic, naïve or lacking substance. The chapter is undeveloped and unoriginal. Incisive, sophisticated and profound imply intellectual depth.",
+      "topic": "Substance & maturity",
+      "status": "pending"
+    },
+    {
+      "id": "88ce5eb10919a2a7125da2a156a811097db66b1864e1b24a0e35cb25f1dcb09d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 7,
+      "question": "The researcher's conclusion was deliberately _____: she acknowledged that the data favoured one explanation while conceding that the sample was too small to exclude alternatives.",
+      "options": [
+        "dogmatic",
+        "categorical",
+        "provisional",
+        "intransigent"
+      ],
+      "answerIndex": 2,
+      "explanation": "Provisional means tentative or subject to change. The researcher indicates a preferred explanation but recognises evidentiary limits. Dogmatic, categorical and intransigent suggest excessive certainty or rigidity.",
+      "topic": "Certainty & qualification",
+      "status": "pending"
+    },
+    {
+      "id": "74fba5a061e4aaef761e164a55911a019fe91283976463c77ccb4169f99de502",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 8,
+      "question": "The speaker remained _____ about the negotiations, confident that a settlement was possible despite the repeated setbacks.",
+      "options": [
+        "despondent",
+        "cynical",
+        "fatalistic",
+        "sanguine"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sanguine means optimistic or positive, especially in a difficult situation. Confidence despite setbacks signals optimism. Despondent, cynical and fatalistic convey discouragement or distrust.",
+      "topic": "Disposition & outlook",
+      "status": "pending"
+    },
+    {
+      "id": "e2fa9b5965d1c8258282759b6ae575fdad595e32567e9ddc7962ec76a1f52c20",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 9,
+      "question": "The essay's account of the novel was _____, treating every character as a simple embodiment of a single social class and ignoring contradictions within the text.",
+      "options": [
+        "reductive",
+        "comprehensive",
+        "discerning",
+        "eclectic"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reductive means simplifying something excessively, often losing important complexity. The essay reduces characters to one social function. Comprehensive, discerning and eclectic suggest breadth or perceptiveness.",
+      "topic": "Interpretation & oversimplification",
+      "status": "pending"
+    },
+    {
+      "id": "9fb2761cae84406ef22439802727ee9bd3941e06daa3c0d0b2dd652e2372677d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
+      "number": 10,
+      "question": "Because the manuscript's marginal notes were added in a later hand, the editor treated them as _____ evidence of the author's original intentions.",
+      "options": [
+        "conclusive",
+        "circumstantial",
+        "definitive",
+        "incontrovertible"
+      ],
+      "answerIndex": 1,
+      "explanation": "Circumstantial evidence bears indirectly on a claim but does not establish it conclusively. Later marginal notes may offer clues, not definitive proof of original intention. The other choices imply certainty.",
+      "topic": "Inference & evidentiary strength",
+      "status": "pending"
+    },
+    {
       "id": "341cf06ccc6ff042bdf0da850bce05b19cbff9665654eb4dd17cbcd919a83fa6",
       "file": "50-advanced-appropriate-usage-challenge.html",
       "number": 1,
