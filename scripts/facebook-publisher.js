@@ -28,7 +28,14 @@ if(mode==="self-test"){
   const q=actual[0],e=f.expected;
   for(const key of Object.keys(e))if(JSON.stringify(q[key])!==JSON.stringify(e[key]))throw Error("Parser self-test failed ("+f.name+"): "+key+" mismatch; got "+JSON.stringify(q[key])+", expected "+JSON.stringify(e[key]));
  }
- console.log("Parser self-test passed: 5 formats; question text, options, answer index, and explanations verified where present.");
+ const realBankPath="50-advanced-double-blank-completion-challenge.html";
+ const realBank=extract(fs.readFileSync(realBankPath,"utf8"));
+ if(realBank.length!==50)throw Error("Parser self-test failed (real double-blank bank): expected 50 questions, got "+realBank.length);
+ for(let i=0;i<realBank.length;i++){
+  const q=realBank[i];
+  if(!q.question.trim()||q.options.length!==4||q.options.some(v=>!v.trim())||q.answerIndex<0||q.answerIndex>3||!q.explanation.trim())throw Error("Parser self-test failed (real double-blank bank): incomplete question data at item "+(i+1));
+ }
+ console.log("Parser self-test passed: 5 formats plus real 50-question double-blank bank; all questions, four options, answer indexes, and explanations verified.");
  process.exit(0);
 }
 if(mode==="extract"){const changed=(base==="ALL"?execFileSync("git",["ls-tree","-r","--name-only",head],{encoding:"utf8"}):execFileSync("git",["diff","--name-only","--diff-filter=AM",base,head],{encoding:"utf8"})).split("\n").filter(p=>/\.(html|js)$/i.test(p)&&p&&!p.startsWith(".github/")&&!p.startsWith("scripts/"));const found=[],skipped=[];for(const path of changed){const now=extract(readAt(head,path)),old=new Set(extract(readAt(base,path)).map(fp));now.forEach(q=>{const id=fp(q);if(!old.has(id))found.push({id,file:path,number:q.sourceIndex+1,question:q.question,options:q.options,answerIndex:q.answerIndex,explanation:q.explanation,topic:q.topic});});if(!now.length&&/question|quiz|practice|challenge|pyq|poetry/i.test(path))skipped.push(path);}const max=Number(process.env.FB_MAX_QUESTIONS||0);const selected=max>0?found.slice(0,max):found;fs.writeFileSync(OUT,JSON.stringify(selected,null,2));console.log("New supported questions:",found.length);if(max>0)console.log("Questions selected for this run:",selected.length,"(limit:",max,")");console.log("Changed HTML/JS files scanned:",changed.length);if(skipped.length)console.log("Unrecognised or non-answer-keyed banks skipped:",skipped.join(", "));process.exit(0);}
