@@ -4580,6 +4580,22 @@
       "status": "pending"
     },
     {
+      "id": "ffabb7add60febded5e23119822aa69a0f833a945858f0eae238c2b34855e6db",
+      "file": "50-advanced-gre-vocabulary-in-context-challenge.html",
+      "number": 40,
+      "question": "The report's conclusions were _____ in scope to the available evidence, although further research was recommended.",
+      "options": [
+        "disparate",
+        "incompatible",
+        "discordant",
+        "commensurate"
+      ],
+      "answerIndex": 3,
+      "explanation": "Commensurate means corresponding in degree or proportion; the conclusions fit the evidence.",
+      "topic": "Proportion",
+      "status": "pending"
+    },
+    {
       "id": "614ade458bd168a73875c7355b252659a949c3fd0764f6309db5997e9aac9695",
       "file": "50-advanced-gre-vocabulary-in-context-challenge.html",
       "number": 41,
