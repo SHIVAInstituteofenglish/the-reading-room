@@ -67,7 +67,7 @@ jobs:
         run: node scripts/facebook-publisher.js self-test
       - name: Extract supported questions
         env:
-          BASE_SHA: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, 'Schedule one Facebook question daily') && 'ALL' || github.event_name == 'push' && github.event.before || inputs.base_sha || 'ALL' }}
+          BASE_SHA: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, 'Schedule one Facebook question daily') || contains(github.event.head_commit.message, 'Seed full Reading Room')) && 'ALL' || github.event_name == 'push' && github.event.before || inputs.base_sha || 'ALL' }}
           HEAD_SHA: ${{ github.event_name == 'push' && github.sha || inputs.head_sha || github.sha }}
           FB_MAX_QUESTIONS: '0'
         run: node scripts/facebook-publisher.js extract "$BASE_SHA" "$HEAD_SHA"
