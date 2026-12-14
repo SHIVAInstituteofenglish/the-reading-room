@@ -162,6 +162,166 @@
       "status": "pending"
     },
     {
+      "id": "834431a54cc665554391f5d25d3eeb6001aa25fe76939f0efe0aac8497de89ad",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 1,
+      "question": "The diplomat's _____ praise of the minister, delivered with exaggerated deference at every opportunity, made colleagues suspect that he sought personal favour rather than expressing genuine admiration.",
+      "options": [
+        "austere",
+        "obsequious",
+        "reticent",
+        "forthright"
+      ],
+      "answerIndex": 1,
+      "explanation": "Obsequious means excessively submissive or flattering, especially to gain favour. The exaggerated praise and suspected self-interest fit this meaning. Austere is severe or plain; reticent is reserved; forthright is direct.",
+      "topic": "Deference & flattery",
+      "status": "pending"
+    },
+    {
+      "id": "d57486b87f4e864b5c1b39b47ce0e6942422ae63ebd8076a803d13c7eb9b99e0",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 2,
+      "question": "Despite repeated warnings and clear evidence of the risks, the _____ tenant refused to comply with the building's basic safety requirements.",
+      "options": [
+        "tractable",
+        "amenable",
+        "recalcitrant",
+        "docile"
+      ],
+      "answerIndex": 2,
+      "explanation": "Recalcitrant means stubbornly resistant to authority or control. The tenant refuses to comply despite warnings. Tractable, amenable and docile describe people who are comparatively easy to manage or persuade.",
+      "topic": "Compliance & resistance",
+      "status": "pending"
+    },
+    {
+      "id": "afca7ba751369e5b714623751c17d971c6338474ea78da090834e515814d6914",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 3,
+      "question": "Once the archive's only surviving copy had been destroyed, the loss of that particular textual witness became _____; no later transcription could fully restore its material features.",
+      "options": [
+        "ineluctable",
+        "avoidable",
+        "reversible",
+        "contingent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ineluctable means unavoidable or impossible to escape. The unique witness has been destroyed, and its material features cannot be recovered. The other options imply possibility, reversibility or dependence on conditions.",
+      "topic": "Inevitability & irreversibility",
+      "status": "pending"
+    },
+    {
+      "id": "275c700b2cd5a3ec71124267e9d3685ba83217ecd41afde24b68e28234ac925a",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 4,
+      "question": "The reviewer found the article needlessly _____: its central claim was buried beneath long digressions and repeated qualifications.",
+      "options": [
+        "terse",
+        "succinct",
+        "pithy",
+        "prolix"
+      ],
+      "answerIndex": 3,
+      "explanation": "Prolix means tediously lengthy or wordy. Digressions and repeated qualifications obscure the main claim. Terse, succinct and pithy all suggest brevity or concise expression.",
+      "topic": "Concision & verbosity",
+      "status": "pending"
+    },
+    {
+      "id": "8f40089f9968ea71a47f30fba8c1c3c4744c16c6f10a245337dc3e970ca3d345",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 5,
+      "question": "The ceasefire produced only an _____ calm; within days, the factions resumed the hostilities that had never been fully resolved.",
+      "options": [
+        "permanent",
+        "evanescent",
+        "enduring",
+        "perpetual"
+      ],
+      "answerIndex": 1,
+      "explanation": "Evanescent means fleeting or quickly fading. The calm lasts only briefly before hostilities resume. Permanent, enduring and perpetual suggest lasting duration.",
+      "topic": "Duration & transience",
+      "status": "pending"
+    },
+    {
+      "id": "c5f08492580e3ad4e52a32df57189f25329f30f8c555d201cbf16be5aedb9a71",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 6,
+      "question": "The mediator attempted to _____ the residents' anger by acknowledging the disruption and arranging compensation, rather than dismissing their complaints.",
+      "options": [
+        "exacerbate",
+        "provoke",
+        "assuage",
+        "inflame"
+      ],
+      "answerIndex": 2,
+      "explanation": "Assuage means to lessen or relieve an unpleasant feeling. Acknowledgement and compensation are intended to reduce anger. Exacerbate, provoke and inflame would intensify it.",
+      "topic": "Emotional response",
+      "status": "pending"
+    },
+    {
+      "id": "1d57e29eaad85c2e1dac7cb1911519fadb75772571cd5c096b713177ccc6d464",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 7,
+      "question": "The scientist's explanation was _____: it accounted for the anomalous readings without requiring any assumptions beyond those already supported by the experiment.",
+      "options": [
+        "parsimonious",
+        "extravagant",
+        "convoluted",
+        "speculative"
+      ],
+      "answerIndex": 0,
+      "explanation": "Parsimonious means economical, using no more than is necessary. The explanation accounts for the data without unsupported assumptions. Extravagant, convoluted and speculative imply excess, complexity or conjecture.",
+      "topic": "Economy of explanation",
+      "status": "pending"
+    },
+    {
+      "id": "595ad2c3b380d9a8d4aff86c889c7425075e5a9ee12de29e26acb6d757aadacd",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 8,
+      "question": "The judge's remarks were _____ rather than conciliatory; they identified the precise procedural failures and left little doubt about the court's dissatisfaction.",
+      "options": [
+        "placatory",
+        "evasive",
+        "complaisant",
+        "reproving"
+      ],
+      "answerIndex": 3,
+      "explanation": "Reproving means expressing disapproval or criticism. The judge identifies failures and signals dissatisfaction. Placatory seeks to calm; evasive avoids directness; complaisant is inclined to please or comply.",
+      "topic": "Criticism & rebuke",
+      "status": "pending"
+    },
+    {
+      "id": "cf9b9540d51d821ba32d1ddf8bc0236b27af5d2e34987316c07673aaddc7b78d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 9,
+      "question": "The biographer resisted the temptation to _____ the subject's motives, presenting contradictory letters and allowing readers to assess the evidence themselves.",
+      "options": [
+        "elucidate",
+        "impugn",
+        "overstate",
+        "exonerate"
+      ],
+      "answerIndex": 2,
+      "explanation": "Overstate means to represent something as more significant, certain or extreme than the evidence warrants. The biographer avoids imposing an exaggerated interpretation. Elucidate means clarify; impugn means challenge credibility; exonerate means clear from blame.",
+      "topic": "Interpretation & restraint",
+      "status": "pending"
+    },
+    {
+      "id": "29aa9899939fa552b8b01a585dd3d7f17b550fa7b2c57cd56637f67a70fdd91a",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-9.html",
+      "number": 10,
+      "question": "The committee's recommendation was _____ with its earlier principles: it applied the same evidentiary standard to the prestigious institution that it had applied to smaller applicants.",
+      "options": [
+        "at variance",
+        "inconsistent",
+        "discordant",
+        "consonant"
+      ],
+      "answerIndex": 3,
+      "explanation": "Consonant means in agreement or harmony with something. Applying the same standard aligns with the committee's principles. At variance, inconsistent and discordant all indicate disagreement.",
+      "topic": "Consistency & agreement",
+      "status": "pending"
+    },
+    {
       "id": "341cf06ccc6ff042bdf0da850bce05b19cbff9665654eb4dd17cbcd919a83fa6",
       "file": "50-advanced-appropriate-usage-challenge.html",
       "number": 1,
