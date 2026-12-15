@@ -1,12 +1,127 @@
 {
-  "status": "scheduled",
-  "series": "Advanced GRE Vocabulary in Context — Challenge 18",
-  "totalQuestions": 10,
-  "questionNumber": null,
-  "question": null,
-  "options": [],
-  "answerIndex": null,
-  "explanation": null,
-  "publishedAt": null,
-  "answerAvailableAt": null
+  "startDate": "2026-12-15",
+  "releaseTime": "21:30",
+  "timezone": "Asia/Kolkata",
+  "questions": [
+    {
+      "q": "The committee's report was criticised for being _____: it catalogued the delays but offered no explanation of their causes or consequences.",
+      "opts": [
+        "descriptive",
+        "analytical",
+        "diagnostic",
+        "interpretive"
+      ],
+      "key": 0,
+      "topic": "Modes of analysis",
+      "why": "Descriptive means presenting or listing facts without necessarily analysing them. The report records delays but does not explain them. Analytical, diagnostic and interpretive imply examination of causes, problems or meanings."
+    },
+    {
+      "q": "The witness's recollection was _____ by the contemporaneous diary, which recorded the same conversation in substantially similar terms.",
+      "opts": [
+        "contradicted",
+        "corroborated",
+        "superseded",
+        "complicated"
+      ],
+      "key": 1,
+      "topic": "Evidence & corroboration",
+      "why": "Corroborated means supported or confirmed by additional evidence. The diary independently supports the witness's account. Contradicted means opposed; superseded means replaced; complicated means made more difficult."
+    },
+    {
+      "q": "The critic's conclusion is _____: it follows from the textual evidence presented, although other interpretations remain possible.",
+      "opts": [
+        "arbitrary",
+        "specious",
+        "warranted",
+        "untenable"
+      ],
+      "key": 2,
+      "topic": "Critical reasoning",
+      "why": "Warranted means justified or supported by reasons or evidence. The conclusion follows from the evidence without claiming exclusivity. Arbitrary is unsupported, specious is misleadingly plausible, and untenable cannot be defended."
+    },
+    {
+      "q": "The lecturer warned that the apparent consensus was _____, since several participants had remained silent rather than explicitly endorsing the proposal.",
+      "opts": [
+        "unanimous",
+        "explicit",
+        "unequivocal",
+        "illusory"
+      ],
+      "key": 3,
+      "topic": "Consensus & inference",
+      "why": "Illusory means seeming real but not actually existing. Silence does not establish agreement, so the consensus may only appear to exist. Unanimous, explicit and unequivocal imply clear agreement."
+    },
+    {
+      "q": "The editor retained the unusual spelling because it was _____ to the first edition, rather than a typographical error introduced during later reprinting.",
+      "opts": [
+        "original",
+        "extraneous",
+        "incidental",
+        "subsequent"
+      ],
+      "key": 0,
+      "topic": "Textual editing",
+      "why": "Original means present in the earliest or source version. The spelling belongs to the first edition. Extraneous means irrelevant, incidental means secondary, and subsequent means later."
+    },
+    {
+      "q": "The policy's benefits were _____ by the administrative costs required to implement it across hundreds of small institutions.",
+      "opts": [
+        "amplified",
+        "offset",
+        "magnified",
+        "augmented"
+      ],
+      "key": 1,
+      "topic": "Costs & benefits",
+      "why": "Offset means counterbalanced or compensated for. The administrative costs reduce the policy's net benefits. Amplified, magnified and augmented mean increased."
+    },
+    {
+      "q": "The essay's apparent digressions are not accidental; each is _____ to the central argument through a recurring pattern of images and contrasts.",
+      "opts": [
+        "peripheral",
+        "unrelated",
+        "integral",
+        "extraneous"
+      ],
+      "key": 2,
+      "topic": "Structure & coherence",
+      "why": "Integral means essential or forming a necessary part of a whole. The digressions contribute to the argument through recurring patterns. Peripheral, unrelated and extraneous indicate marginality or lack of relevance."
+    },
+    {
+      "q": "The historian treated the memoir as a _____ source, valuable for understanding personal perception but insufficient on its own to establish the chronology of events.",
+      "opts": [
+        "conclusive",
+        "definitive",
+        "infallible",
+        "subjective"
+      ],
+      "key": 3,
+      "topic": "Historical source evaluation",
+      "why": "Subjective means shaped by personal feelings, experiences or perspective. A memoir is valuable as personal testimony but cannot alone settle chronology. Conclusive, definitive and infallible imply much greater certainty."
+    },
+    {
+      "q": "The candidate's answer was _____ rather than evasive: she identified the limits of the available data and explained precisely what further evidence was needed.",
+      "opts": [
+        "candid",
+        "ambiguous",
+        "equivocal",
+        "disingenuous"
+      ],
+      "key": 0,
+      "topic": "Academic response",
+      "why": "Candid means honest, frank and straightforward. The candidate openly acknowledges evidential limits. Ambiguous and equivocal suggest unclear meaning; disingenuous suggests insincerity."
+    },
+    {
+      "q": "The new edition is not a _____ reproduction of the manuscript; the editor has modernised punctuation and silently regularised several spelling variants.",
+      "opts": [
+        "adapted",
+        "facsimile",
+        "abridged",
+        "annotated"
+      ],
+      "key": 1,
+      "topic": "Textual editions",
+      "why": "Facsimile means an exact reproduction of an original document. Modernisation and silent regularisation mean the edition is not an exact copy. Adapted, abridged and annotated describe other editorial treatments."
+    }
+  ]
 }
