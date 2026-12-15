@@ -1,0 +1,66 @@
+name: GRE Challenge 18 Daily Publishing
+
+on:
+  schedule:
+    - cron: "0 16 * * *"
+    - cron: "*/5 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gre-challenge-18-daily-publishing
+  cancel-in-progress: false
+
+jobs:
+  publish-question:
+    if: github.event_name == 'schedule' && github.event.schedule == '0 16 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish one question to Facebook and prepare the website page
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/gre-challenge-18-daily.js publish-question
+      - name: Commit the daily website update and publishing state
+        run: |
+          if [ -n "$(git status --porcelain gre-challenge-18-daily.json gre-challenge-18-daily-state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add gre-challenge-18-daily.json gre-challenge-18-daily-state.json
+            git commit -m "Publish daily GRE Challenge 18 question"
+            git push origin HEAD:main
+          fi
+
+  publish-answer:
+    if: github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish the due answer and explanation
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/gre-challenge-18-daily.js publish-answer
+      - name: Commit answer publishing state
+        run: |
+          if [ -n "$(git status --porcelain gre-challenge-18-daily-state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add gre-challenge-18-daily-state.json
+            git commit -m "Record GRE Challenge 18 answer publication"
+            git push origin HEAD:main
+          fi
