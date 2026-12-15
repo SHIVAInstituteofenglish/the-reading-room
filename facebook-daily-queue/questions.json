@@ -1122,6 +1122,166 @@
       "status": "pending"
     },
     {
+      "id": "41e436fcb5a3e74bcc8647fb77366fab2d6611281e03ad6ec17d1fe2a2d863c4",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 1,
+      "question": "The novelist's account of the strike is _____: it records the workers' grievances but gives little attention to the employers' stated concerns or the wider economic setting.",
+      "options": [
+        "impartial",
+        "comprehensive",
+        "one-sided",
+        "disinterested"
+      ],
+      "answerIndex": 2,
+      "explanation": "One-sided means presenting only one perspective or side of an issue. The account omits important counter-perspectives and context. Impartial and disinterested suggest fairness; comprehensive suggests broad coverage.",
+      "topic": "Narrative perspective",
+      "status": "pending"
+    },
+    {
+      "id": "62d90ab43898aefa40b67b01b237d294210968b151c43e412811533b98a550cc",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 2,
+      "question": "The evidence was too _____ to justify the sweeping conclusion: it consisted of two interviews and a single, unverified newspaper report.",
+      "options": [
+        "scant",
+        "abundant",
+        "ample",
+        "extensive"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scant means barely sufficient or very limited. Two interviews and one unverified report provide little support. Abundant, ample and extensive indicate a large or sufficient quantity.",
+      "topic": "Quantity of evidence",
+      "status": "pending"
+    },
+    {
+      "id": "afff4a18399007ffc6db5f123a2f42daa5f62b7070342cdb036f1aa612d04bbd",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 3,
+      "question": "The lecturer's distinction between parody and pastiche was _____, enabling students to see why imitation need not always be satirical.",
+      "options": [
+        "obscure",
+        "convoluted",
+        "opaque",
+        "illuminating"
+      ],
+      "answerIndex": 3,
+      "explanation": "Illuminating means clarifying or helping people understand something. The distinction makes a subtle point clear. Obscure, convoluted and opaque describe explanations that are difficult to understand.",
+      "topic": "Critical explanation",
+      "status": "pending"
+    },
+    {
+      "id": "3a7dbd32fd78f7d33a1c5ca531fcfe2bbd16422aaae8a45863b5d97efde1dd21",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 4,
+      "question": "The committee's recommendation was _____ by the budget figures: the projected cost exceeded the available allocation by nearly half.",
+      "options": [
+        "endorsed",
+        "belied",
+        "confirmed",
+        "vindicated"
+      ],
+      "answerIndex": 1,
+      "explanation": "Belied means showed to be false or contradicted. The budget figures conflict with the recommendation's assumptions. Endorsed, confirmed and vindicated suggest support.",
+      "topic": "Evidence & contradiction",
+      "status": "pending"
+    },
+    {
+      "id": "418ed3c6241f9a5cebc67735ea6107b7bb567c984cbf7254a4903aead1ee5296",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 5,
+      "question": "The poet's allusions are _____ rather than explicit; readers familiar with classical mythology may recognise them, while others may overlook them entirely.",
+      "options": [
+        "oblique",
+        "overt",
+        "unmistakable",
+        "unequivocal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Oblique means indirect or not stated plainly. The allusions are recognisable only to some readers. Overt, unmistakable and unequivocal imply directness or clarity.",
+      "topic": "Allusion & reference",
+      "status": "pending"
+    },
+    {
+      "id": "7c6e50e3a70144cb22b7010425e6294dab7cf5d6c94b24231ffe0cbc23941f6f",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 6,
+      "question": "The historian's conclusion is _____, not because it is implausible, but because the surviving records are too incomplete to settle the question.",
+      "options": [
+        "definitive",
+        "conclusive",
+        "provisional",
+        "irrefutable"
+      ],
+      "answerIndex": 2,
+      "explanation": "Provisional means temporary or subject to revision when further evidence appears. Incomplete records prevent a final conclusion. Definitive, conclusive and irrefutable imply certainty.",
+      "topic": "Historical certainty",
+      "status": "pending"
+    },
+    {
+      "id": "a805fc189ffd08f431764928994e7e04dd7e13eab3eda81f7ce557d911487406",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 7,
+      "question": "The reviewer found the translation _____: it preserves the original's argument and tone, even where the syntax has necessarily been altered.",
+      "options": [
+        "unfaithful",
+        "inaccurate",
+        "distorted",
+        "faithful"
+      ],
+      "answerIndex": 3,
+      "explanation": "Faithful means accurately representing the source's meaning and character. The translation preserves argument and tone despite syntactic changes. The other options suggest a failure to represent the original accurately.",
+      "topic": "Translation & fidelity",
+      "status": "pending"
+    },
+    {
+      "id": "33bbfd876281c48d29b4dc5fd90fb678155f9a9b518c34f3b19e28db79624381",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 8,
+      "question": "The proposed explanation is _____ with the chronology: the event it identifies as a cause occurred after the supposed effect.",
+      "options": [
+        "consistent",
+        "inconsistent",
+        "consonant",
+        "compatible"
+      ],
+      "answerIndex": 1,
+      "explanation": "Inconsistent means not in agreement or logically compatible. A cause cannot occur after the effect it supposedly produced. Consistent, consonant and compatible indicate agreement.",
+      "topic": "Chronology & logic",
+      "status": "pending"
+    },
+    {
+      "id": "7217b24dc97e089ed8138caaf8283451d080ab0d56e42488cffd5a3b3f62f4ac",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 9,
+      "question": "The speaker's apology was _____ by a repeated insistence that the audience had misunderstood the remarks, shifting responsibility away from the speaker.",
+      "options": [
+        "qualified",
+        "reinforced",
+        "undercut",
+        "vindicated"
+      ],
+      "answerIndex": 2,
+      "explanation": "Undercut means weakened or made less convincing. Blaming the audience diminishes the force of the apology. Qualified limits a statement; reinforced strengthens it; vindicated justifies it.",
+      "topic": "Rhetoric & implication",
+      "status": "pending"
+    },
+    {
+      "id": "3f345296e1c77a640497f0f77e4198361b13208e4e652a3a01c97ef896ad5fe7",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-17.html",
+      "number": 10,
+      "question": "The article's tone is _____: it questions the policy firmly but avoids ridicule, personal attack, or inflammatory language.",
+      "options": [
+        "measured",
+        "vitriolic",
+        "scurrilous",
+        "inflammatory"
+      ],
+      "answerIndex": 0,
+      "explanation": "Measured means controlled, careful and restrained. The article criticises without becoming abusive or inflammatory. Vitriolic, scurrilous and inflammatory indicate hostile or abusive language.",
+      "topic": "Tone & register",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
