@@ -802,6 +802,166 @@
       "status": "pending"
     },
     {
+      "id": "e077406f5bf81479318c914d6a143c106d853ce846065c2923806afdd052f2ad",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 1,
+      "question": "The report's apparently _____ figures concealed a substantial change in the method of calculation, making comparisons with earlier years misleading.",
+      "options": [
+        "comparable",
+        "consistent",
+        "commensurable",
+        "comparable only in appearance"
+      ],
+      "answerIndex": 3,
+      "explanation": "Comparable only in appearance describes figures that seem suitable for comparison but are not methodologically equivalent. The changed calculation method invalidates straightforward comparison. The other options imply genuine comparability or consistency.",
+      "topic": "Data & comparability",
+      "status": "pending"
+    },
+    {
+      "id": "c48eda15b96657cfdf1bba6cee740d366dd58ae7d829a1d1167f7b81ab442a13",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 2,
+      "question": "The scholar's claim that the two poems share a common source remains _____; the similarities are suggestive, but no documentary evidence establishes direct transmission.",
+      "options": [
+        "plausible",
+        "demonstrable",
+        "certain",
+        "indisputable"
+      ],
+      "answerIndex": 0,
+      "explanation": "Plausible means seeming reasonable or probable without being proven. The similarities support a possibility, but there is no documentary proof. Demonstrable, certain and indisputable indicate a much stronger evidential status.",
+      "topic": "Inference & proof",
+      "status": "pending"
+    },
+    {
+      "id": "d2750a68011e7b6937b4de649f224a202aad7c811245b0c6dcf7fc83db80699b",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 3,
+      "question": "The judge's remarks were _____ to the case before the court; they concerned a separate dispute and had no bearing on the question being decided.",
+      "options": [
+        "germane",
+        "extraneous",
+        "pertinent",
+        "material"
+      ],
+      "answerIndex": 1,
+      "explanation": "Extraneous means irrelevant or unrelated to the matter at hand. The remarks concern a different dispute. Germane, pertinent and material all mean relevant.",
+      "topic": "Relevance in argument",
+      "status": "pending"
+    },
+    {
+      "id": "a6733c0138e2507eeda1b14a96c1e8b516cfec5c6eb565867c4addcddd06a0d1",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 4,
+      "question": "The biography avoids presenting its subject as either a visionary or a villain; its portrait is _____, acknowledging both admirable achievements and serious failures.",
+      "options": [
+        "partisan",
+        "hagiographic",
+        "even-handed",
+        "polemical"
+      ],
+      "answerIndex": 2,
+      "explanation": "Even-handed means fair and impartial, considering different sides. The biography recognises both strengths and failures. Partisan and polemical suggest advocacy or controversy; hagiographic gives excessively admiring treatment.",
+      "topic": "Critical balance",
+      "status": "pending"
+    },
+    {
+      "id": "e53752291d39fb4ad9bcce32ca03f2b9918d324514cc1711317c1b8e8bdd58b0",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 5,
+      "question": "The committee's decision was _____ by the discovery that the supposedly independent assessments had all been prepared by the same consultant.",
+      "options": [
+        "validated",
+        "compromised",
+        "strengthened",
+        "vindicated"
+      ],
+      "answerIndex": 1,
+      "explanation": "Compromised means weakened or made less trustworthy. The assessments were not genuinely independent. Validated, strengthened and vindicated imply confirmation or support.",
+      "topic": "Integrity of evidence",
+      "status": "pending"
+    },
+    {
+      "id": "3369dd18f8442e1a0f04e2d03a68278d11a41b7c69de30b95d3e967658370024",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 6,
+      "question": "The novelist's use of regional speech is not _____; it is carefully differentiated, with vocabulary and syntax varying according to each speaker's age and social position.",
+      "options": [
+        "arbitrary",
+        "systematic",
+        "discriminating",
+        "deliberate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Arbitrary means based on whim rather than a discernible reason or system. The speech patterns are deliberately differentiated, so they are not arbitrary. Systematic, discriminating and deliberate are compatible with purposeful variation.",
+      "topic": "Style & representation",
+      "status": "pending"
+    },
+    {
+      "id": "4317f9294abde7f760909d3c845cd52962dc7c6344883b78bed01638e16b3ff1",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 7,
+      "question": "The new evidence rendered the earlier explanation _____: it could no longer account for the sequence of events documented in the correspondence.",
+      "options": [
+        "tenable",
+        "defensible",
+        "untenable",
+        "credible"
+      ],
+      "answerIndex": 2,
+      "explanation": "Untenable means impossible to maintain or defend. The correspondence contradicts the earlier explanation. Tenable, defensible and credible imply that an explanation can still be supported.",
+      "topic": "Explanatory adequacy",
+      "status": "pending"
+    },
+    {
+      "id": "7596996b9f6aa407cea591998338d1111a63ac3faadca19cae2db44c992cad89",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 8,
+      "question": "The review's praise was _____ rather than wholehearted; it commended the translation's accuracy but questioned its literary sensitivity.",
+      "options": [
+        "qualified",
+        "unreserved",
+        "unconditional",
+        "unmitigated"
+      ],
+      "answerIndex": 0,
+      "explanation": "Qualified means limited or modified by reservations. The review praises accuracy but expresses a concern about sensitivity. Unreserved, unconditional and unmitigated indicate praise without such reservations.",
+      "topic": "Qualified evaluation",
+      "status": "pending"
+    },
+    {
+      "id": "dc14ae066897a8eb180645f878ede74f700ee4e2612ebd875e491d1aa95c82d4",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 9,
+      "question": "The archivist described the letter as _____ evidence of the author's political views, since it was written years before the controversy and addressed a different issue.",
+      "options": [
+        "direct",
+        "conclusive",
+        "unequivocal",
+        "tangential"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tangential means only indirectly related to the matter. The letter concerns another issue and predates the controversy. Direct, conclusive and unequivocal suggest strong, immediate evidence.",
+      "topic": "Historical evidence",
+      "status": "pending"
+    },
+    {
+      "id": "78bd848137c07342cc175d5af3e5085baa201cfc1bca784a07f401130c68711e",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-15.html",
+      "number": 10,
+      "question": "The policy's success was _____ on sustained cooperation between local authorities and the central government; without it, the funding mechanism could not operate.",
+      "options": [
+        "incidental",
+        "contingent",
+        "independent",
+        "immune"
+      ],
+      "answerIndex": 1,
+      "explanation": "Contingent on means dependent on a particular condition. The policy requires sustained cooperation to function. Incidental means secondary, independent means not dependent, and immune means unaffected.",
+      "topic": "Conditions & dependency",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
