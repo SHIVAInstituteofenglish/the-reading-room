@@ -1282,6 +1282,166 @@
       "status": "pending"
     },
     {
+      "id": "422e4504ac83c60ff206e5d6c0cdd67dfa3b85fa6e34178992933cb57b0ba1de",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 1,
+      "question": "The committee's report was criticised for being _____: it catalogued the delays but offered no explanation of their causes or consequences.",
+      "options": [
+        "descriptive",
+        "analytical",
+        "diagnostic",
+        "interpretive"
+      ],
+      "answerIndex": 0,
+      "explanation": "Descriptive means presenting or listing facts without necessarily analysing them. The report records delays but does not explain them. Analytical, diagnostic and interpretive imply examination of causes, problems or meanings.",
+      "topic": "Modes of analysis",
+      "status": "pending"
+    },
+    {
+      "id": "0fc4cd303e38d5c332632aeae19c31427f34987ae96f59663c127113d5a1e48d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 2,
+      "question": "The witness's recollection was _____ by the contemporaneous diary, which recorded the same conversation in substantially similar terms.",
+      "options": [
+        "contradicted",
+        "corroborated",
+        "superseded",
+        "complicated"
+      ],
+      "answerIndex": 1,
+      "explanation": "Corroborated means supported or confirmed by additional evidence. The diary independently supports the witness's account. Contradicted means opposed; superseded means replaced; complicated means made more difficult.",
+      "topic": "Evidence & corroboration",
+      "status": "pending"
+    },
+    {
+      "id": "0232e77e096f3c9144da70f46a71082c713e48d957d292a952d178e33f2c0257",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 3,
+      "question": "The critic's conclusion is _____: it follows from the textual evidence presented, although other interpretations remain possible.",
+      "options": [
+        "arbitrary",
+        "specious",
+        "warranted",
+        "untenable"
+      ],
+      "answerIndex": 2,
+      "explanation": "Warranted means justified or supported by reasons or evidence. The conclusion follows from the evidence without claiming exclusivity. Arbitrary is unsupported, specious is misleadingly plausible, and untenable cannot be defended.",
+      "topic": "Critical reasoning",
+      "status": "pending"
+    },
+    {
+      "id": "3930c58a7f644badfe09e33a2e550df33133a2dc5808c958b075be4ce701a34c",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 4,
+      "question": "The lecturer warned that the apparent consensus was _____, since several participants had remained silent rather than explicitly endorsing the proposal.",
+      "options": [
+        "unanimous",
+        "explicit",
+        "unequivocal",
+        "illusory"
+      ],
+      "answerIndex": 3,
+      "explanation": "Illusory means seeming real but not actually existing. Silence does not establish agreement, so the consensus may only appear to exist. Unanimous, explicit and unequivocal imply clear agreement.",
+      "topic": "Consensus & inference",
+      "status": "pending"
+    },
+    {
+      "id": "e3b7b36c12c5d3d39df06ef376916dc9f80f884e28018508fc5664a0ca655c67",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 5,
+      "question": "The editor retained the unusual spelling because it was _____ to the first edition, rather than a typographical error introduced during later reprinting.",
+      "options": [
+        "original",
+        "extraneous",
+        "incidental",
+        "subsequent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Original means present in the earliest or source version. The spelling belongs to the first edition. Extraneous means irrelevant, incidental means secondary, and subsequent means later.",
+      "topic": "Textual editing",
+      "status": "pending"
+    },
+    {
+      "id": "d33927f5ba603c1e4a6976459edcaba61bfa9fb6df681f3e921a112005813540",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 6,
+      "question": "The policy's benefits were _____ by the administrative costs required to implement it across hundreds of small institutions.",
+      "options": [
+        "amplified",
+        "offset",
+        "magnified",
+        "augmented"
+      ],
+      "answerIndex": 1,
+      "explanation": "Offset means counterbalanced or compensated for. The administrative costs reduce the policy's net benefits. Amplified, magnified and augmented mean increased.",
+      "topic": "Costs & benefits",
+      "status": "pending"
+    },
+    {
+      "id": "6798d75edc328fd34ca89d6d1061872030148bc671336cdbb49f79510856bc17",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 7,
+      "question": "The essay's apparent digressions are not accidental; each is _____ to the central argument through a recurring pattern of images and contrasts.",
+      "options": [
+        "peripheral",
+        "unrelated",
+        "integral",
+        "extraneous"
+      ],
+      "answerIndex": 2,
+      "explanation": "Integral means essential or forming a necessary part of a whole. The digressions contribute to the argument through recurring patterns. Peripheral, unrelated and extraneous indicate marginality or lack of relevance.",
+      "topic": "Structure & coherence",
+      "status": "pending"
+    },
+    {
+      "id": "d7271b430a40a374daa085def6ce8a956400b05c47efb92afa8b0b95363dee0f",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 8,
+      "question": "The historian treated the memoir as a _____ source, valuable for understanding personal perception but insufficient on its own to establish the chronology of events.",
+      "options": [
+        "conclusive",
+        "definitive",
+        "infallible",
+        "subjective"
+      ],
+      "answerIndex": 3,
+      "explanation": "Subjective means shaped by personal feelings, experiences or perspective. A memoir is valuable as personal testimony but cannot alone settle chronology. Conclusive, definitive and infallible imply much greater certainty.",
+      "topic": "Historical source evaluation",
+      "status": "pending"
+    },
+    {
+      "id": "23b65ac8d65eada715abe99949640ee2b1bcf5f3cf347d8b82df45446d7d9728",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 9,
+      "question": "The candidate's answer was _____ rather than evasive: she identified the limits of the available data and explained precisely what further evidence was needed.",
+      "options": [
+        "candid",
+        "ambiguous",
+        "equivocal",
+        "disingenuous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Candid means honest, frank and straightforward. The candidate openly acknowledges evidential limits. Ambiguous and equivocal suggest unclear meaning; disingenuous suggests insincerity.",
+      "topic": "Academic response",
+      "status": "pending"
+    },
+    {
+      "id": "2ed27d06d87d71f91ed7e2023626859f7304a5cf11a0a0c8e7d28a6a68b15a64",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-18.html",
+      "number": 10,
+      "question": "The new edition is not a _____ reproduction of the manuscript; the editor has modernised punctuation and silently regularised several spelling variants.",
+      "options": [
+        "adapted",
+        "facsimile",
+        "abridged",
+        "annotated"
+      ],
+      "answerIndex": 1,
+      "explanation": "Facsimile means an exact reproduction of an original document. Modernisation and silent regularisation mean the edition is not an exact copy. Adapted, abridged and annotated describe other editorial treatments.",
+      "topic": "Textual editions",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
