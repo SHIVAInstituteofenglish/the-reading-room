@@ -8,61 +8,42 @@
 <style>
 :root{--ink:#292521;--muted:#71665e;--paper:#f7f1e6;--card:#fffdf8;--wine:#6d2638;--gold:#b38a45;--line:#dfd2bd;--green:#28745c}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Georgia,serif}.wrap{width:min(850px,92%);margin:auto}
-header{background:linear-gradient(115deg,#242f3d,#435b6b);color:white;padding:32px 0;border-bottom:4px solid var(--gold)}
-.eyebrow{font:700 11px "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e0c18b}
-h1{font:500 clamp(32px,6vw,48px)/1.12 "Playfair Display",Georgia,serif;margin:10px 0}
-header p{color:#e8edf0;max-width:680px}.back{color:white;font:600 13px "DM Sans",sans-serif}
+header{background:linear-gradient(115deg,#242f3d,#435b6b);color:white;padding:32px 0;border-bottom:4px solid var(--gold)}.eyebrow{font:700 11px "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e0c18b}
+h1{font:500 clamp(32px,6vw,48px)/1.12 "Playfair Display",Georgia,serif;margin:10px 0}header p{color:#e8edf0;max-width:680px}.back{color:white;font:600 13px "DM Sans",sans-serif}
 main{padding:30px 0 50px}.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,4vw,30px);margin-bottom:18px;box-shadow:0 8px 25px #34281a0a}
-.kicker{font:700 12px "DM Sans",sans-serif;letter-spacing:.1em;color:var(--gold);text-transform:uppercase}
-h2{font:500 25px "Playfair Display",Georgia,serif;color:var(--wine);margin:7px 0 15px}
-.prompt{font-size:19px;font-weight:600;line-height:1.55;margin:18px 0}
-.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.option{border:1px solid var(--line);border-radius:8px;padding:12px;background:white;display:flex;gap:10px;align-items:flex-start}
-.letter{font:700 14px "DM Sans",sans-serif;color:var(--wine)}
-button{border:0;border-radius:7px;background:var(--wine);color:white;padding:11px 17px;font:600 14px "DM Sans",sans-serif;cursor:pointer}
-button:disabled{opacity:.5;cursor:not-allowed}.answer{display:none;margin-top:18px;padding:15px;background:#f0f6f0;border-left:4px solid var(--green);border-radius:7px}.answer.show{display:block}
-.note{color:var(--muted);font-size:14px}.status{padding:14px;border-radius:8px;background:#f4ead8;color:#57452d}
-footer{text-align:center;color:var(--muted);padding:22px;font:13px "DM Sans",sans-serif}
-.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}.links a{color:var(--wine);font:700 13px "DM Sans",sans-serif}
+.kicker{font:700 12px "DM Sans",sans-serif;letter-spacing:.1em;color:var(--gold);text-transform:uppercase}h2{font:500 25px "Playfair Display",Georgia,serif;color:var(--wine);margin:7px 0 15px}
+.prompt{font-size:19px;font-weight:600;line-height:1.55;margin:18px 0}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.option{border:1px solid var(--line);border-radius:8px;padding:12px;background:white;display:flex;gap:10px;align-items:flex-start}.letter{font:700 14px "DM Sans",sans-serif;color:var(--wine)}
+button{border:0;border-radius:7px;background:var(--wine);color:white;padding:11px 17px;font:600 14px "DM Sans",sans-serif;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}
+.answer{display:none;margin-top:18px;padding:15px;background:#f0f6f0;border-left:4px solid var(--green);border-radius:7px}.answer.show{display:block}.note{color:var(--muted);font-size:14px}.status{padding:14px;border-radius:8px;background:#f4ead8;color:#57452d}
+footer{text-align:center;color:var(--muted);padding:22px;font:13px "DM Sans",sans-serif}.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}.links a{color:var(--wine);font:700 13px "DM Sans",sans-serif}
 @media(max-width:620px){.options{grid-template-columns:1fr}.prompt{font-size:17px}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="back" href="gre-vocabulary.html">← GRE Vocabulary Hub</a><p class="eyebrow">SHIVA Institute of English · The Reading Room</p><h1>GRE Vocabulary Question of the Day</h1><p>One carefully selected advanced vocabulary-in-context question each day. Think through the sentence, choose the most precise word, and return later for the answer and explanation.</p></div></header>
-<main class="wrap">
-<section class="panel" id="daily">
-<div class="kicker" id="series">Challenge 18 · Daily Series</div>
-<h2 id="heading">Today's question</h2>
-<div id="content"><div class="status">The first question is scheduled for 9:30 PM IST. Please return then.</div></div>
-<p class="note" id="published"></p>
-<div class="links"><a href="10-advanced-gre-vocabulary-in-context-challenge-18.html">Attempt the complete 10-question Challenge 18 →</a><a href="gre-vocabulary.html">Open GRE Vocabulary Hub →</a></div>
-</section>
-</main>
-<footer>THE READING ROOM · SHIVA INSTITUTE OF ENGLISH</footer>
+<main class="wrap"><section class="panel">
+<div class="kicker" id="series">Challenge 18 · Daily Series</div><h2 id="heading">Today's question</h2><div id="content"><div class="status">Loading today's question…</div></div>
+<p class="note" id="published"></p><div class="links"><a href="10-advanced-gre-vocabulary-in-context-challenge-18.html">Attempt the complete 10-question Challenge 18 →</a><a href="gre-vocabulary.html">Open GRE Vocabulary Hub →</a></div>
+</section></main><footer>THE READING ROOM · SHIVA INSTITUTE OF ENGLISH</footer>
 <script>
-(async function(){
- const $=id=>document.getElementById(id);
- try{
-  const response=await fetch('gre-challenge-18-daily.json?v='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw new Error('Daily question is not available yet.');
-  const item=await response.json();
-  if(item.status==='scheduled'||!item.question){
-   $('content').innerHTML='<div class="status">The next question is scheduled for 9:30 PM IST. Please return then.</div>';
-   return;
-  }
-  if(item.status==='complete'){
-   $('heading').textContent='Challenge 18 complete';
-   $('content').innerHTML='<p>You have completed all ten daily questions. Visit the GRE Vocabulary Hub for more practice.</p>';
-   return;
-  }
-  $('heading').textContent='Question '+String(item.questionNumber).padStart(2,'0')+' of 10';
-  $('content').innerHTML='<p class="prompt">'+item.question+'</p><div class="options">'+item.options.map((option,i)=>'<div class="option"><span class="letter">'+String.fromCharCode(65+i)+'.</span><span>'+option+'</span></div>').join('')+'</div><p class="note">Choose your answer before revealing the explanation. The answer is released four hours after publication.</p><button id="reveal" type="button">Reveal answer & explanation</button><div class="answer" id="answer"><strong>Correct answer: '+String.fromCharCode(65+item.answerIndex)+'. '+item.options[item.answerIndex]+'</strong><p>'+item.explanation+'</p></div>';
-  $('published').textContent='Published: '+new Date(item.publishedAt).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'})+' · India time';
-  const unlock=Date.parse(item.answerAvailableAt),btn=$('reveal'),box=$('answer');
-  function update(){const remaining=unlock-Date.now();if(remaining<=0){btn.disabled=false;btn.textContent='Reveal answer & explanation';}else{btn.disabled=true;const h=Math.floor(remaining/3600000),m=Math.floor(remaining%3600000/60000);btn.textContent='Answer available in '+h+'h '+m+'m';}}
-  update();setInterval(update,30000);
-  btn.addEventListener('click',()=>box.classList.add('show'));
- }catch(error){$('content').innerHTML='<div class="status">The daily question is being prepared. Please refresh this page later.</div>';}
+(function(){
+ const $=id=>document.getElementById(id),zone='Asia/Kolkata';
+ function parts(date){const p=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date);const o={};p.forEach(x=>o[x.type]=x.value);return o;}
+ function dayNumber(a,b){return Math.floor((Date.UTC(a.getUTCFullYear(),a.getUTCMonth(),a.getUTCDate())-Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),b.getUTCDate()))/86400000);}
+ function releaseFor(start,index){const d=new Date(start+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+index);return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate(),16,0,0));}
+ function safe(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+ fetch('gre-challenge-18-daily.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(bank=>{
+  const now=new Date(),p=parts(now),today=new Date(p.year+'-'+p.month+'-'+p.day+'T00:00:00Z'),start=new Date(bank.startDate+'T00:00:00Z');
+  let index=dayNumber(today,start);if((+p.hour*60)+(+p.minute)<(21*60+30))index--;
+  if(index<0){$('content').innerHTML='<div class="status">The first question will be released today at 9:30 PM IST. Please return then.</div>';return;}
+  if(index>=bank.questions.length){$('heading').textContent='Challenge 18 complete';$('content').innerHTML='<p>All ten daily questions have been released. Visit the GRE Vocabulary Hub for further practice.</p>';return;}
+  const q=bank.questions[index],release=releaseFor(bank.startDate,index),unlock=new Date(release.getTime()+4*60*60*1000);
+  $('heading').textContent='Question '+String(index+1).padStart(2,'0')+' of '+bank.questions.length;
+  $('content').innerHTML='<p class="prompt">'+safe(q.q)+'</p><div class="options">'+q.opts.map((v,i)=>'<div class="option"><span class="letter">'+String.fromCharCode(65+i)+'.</span><span>'+safe(v)+'</span></div>').join('')+'</div><p class="note">Try the question before revealing the answer. The explanation becomes available four hours after release.</p><button id="reveal" type="button">Reveal answer & explanation</button><div class="answer" id="answer"><strong>Correct answer: '+String.fromCharCode(65+q.key)+'. '+safe(q.opts[q.key])+'</strong><p>'+safe(q.why)+'</p></div>';
+  $('published').textContent='Released: '+release.toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:zone})+' · India time';
+  const btn=$('reveal');function unlockButton(){const left=unlock-Date.now();if(left<=0){btn.disabled=false;btn.textContent='Reveal answer & explanation';}else{btn.disabled=true;const h=Math.floor(left/3600000),m=Math.floor(left%3600000/60000);btn.textContent='Answer available in '+h+'h '+m+'m';}}
+  unlockButton();setInterval(unlockButton,30000);btn.addEventListener('click',()=>{$('answer').classList.add('show');});
+ }).catch(()=>{$('content').innerHTML='<div class="status">The daily question could not be loaded. Please refresh the page shortly.</div>';});
 })();
 </script>
-</body>
-</html>
+</body></html>
