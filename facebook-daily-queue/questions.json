@@ -642,6 +642,166 @@
       "status": "pending"
     },
     {
+      "id": "9ec16291e49e193e802fb70cd793f53ba47123ee565736920fdee7f72e2658ab",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 1,
+      "question": "The minister's statement was deliberately _____: it acknowledged public concern but avoided specifying whether the proposed restrictions would actually be withdrawn.",
+      "options": [
+        "explicit",
+        "forthright",
+        "noncommittal",
+        "unambiguous"
+      ],
+      "answerIndex": 2,
+      "explanation": "Noncommittal means avoiding a definite position or commitment. The statement recognises concern but does not say what action will follow. Explicit, forthright and unambiguous all imply greater clarity or directness.",
+      "topic": "Public statements",
+      "status": "pending"
+    },
+    {
+      "id": "3711504a4e173391138d9e03b09267487d40a8a79151fc515b95f513c59943a7",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 2,
+      "question": "The manuscript's provenance remains _____; no catalogue, ownership record, or contemporary reference has yet established where it originated.",
+      "options": [
+        "uncertain",
+        "authenticated",
+        "documented",
+        "verified"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uncertain means not known or established with confidence. The manuscript's origin has not been demonstrated. Authenticated, documented and verified would indicate that its provenance had been established.",
+      "topic": "Provenance & authenticity",
+      "status": "pending"
+    },
+    {
+      "id": "74f331439c684c0f8a7205fcc75cf2b4faaf2c3707a865702661a3b061e4fd6d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 3,
+      "question": "The philosopher's argument is _____ on a distinction between legal authority and moral legitimacy; without that distinction, the central inference collapses.",
+      "options": [
+        "incidental",
+        "contingent",
+        "independent",
+        "predicated"
+      ],
+      "answerIndex": 3,
+      "explanation": "Predicated on means based on or founded upon. The argument depends on the distinction. Incidental means secondary; contingent means dependent on circumstances; independent means not dependent.",
+      "topic": "Argument structure",
+      "status": "pending"
+    },
+    {
+      "id": "eb2a2573a5491386e78ae9bab68c94380e2bcf704a64bf471b2f239f6a208791",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 4,
+      "question": "The curator refused to label the object a forgery, explaining that the available evidence was _____ and could support more than one account of its manufacture.",
+      "options": [
+        "decisive",
+        "inconclusive",
+        "conclusive",
+        "definitive"
+      ],
+      "answerIndex": 1,
+      "explanation": "Inconclusive means not leading to a firm conclusion. The evidence permits multiple explanations. Decisive, conclusive and definitive suggest that the matter has been settled.",
+      "topic": "Evidence & certainty",
+      "status": "pending"
+    },
+    {
+      "id": "9fe24dbbe6277218b9db35e9b21470aee7435c7fb32080751c5ce9601dcd5080",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 5,
+      "question": "The essay's central claim was not wholly original; rather, it was _____ from several earlier studies and presented as a single, coherent argument.",
+      "options": [
+        "synthesised",
+        "discarded",
+        "contradicted",
+        "isolated"
+      ],
+      "answerIndex": 0,
+      "explanation": "Synthesised means combined elements from different sources into a coherent whole. The essay integrates earlier studies. Discarded means rejected, contradicted means opposed, and isolated means separated.",
+      "topic": "Critical synthesis",
+      "status": "pending"
+    },
+    {
+      "id": "6d9bcc4a4c0ddda7ff65d8ea374221afcfcce82da933bba69ed23d473162ea00",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 6,
+      "question": "The company's apology sounded _____ because it expressed regret for the controversy but offered no acknowledgement of the specific harm caused.",
+      "options": [
+        "unequivocal",
+        "forthright",
+        "genuine",
+        "perfunctory"
+      ],
+      "answerIndex": 3,
+      "explanation": "Perfunctory means done with minimal effort or interest, merely as a formality. The apology lacks specific acknowledgement. Unequivocal and forthright suggest directness; genuine suggests sincerity.",
+      "topic": "Sincerity & adequacy",
+      "status": "pending"
+    },
+    {
+      "id": "6e73eb0e6c3e05448d61552c8245d25f0b0d78cddfd25b510e2bdd938862ecae",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 7,
+      "question": "The critic's reading is _____, attending closely to the novel's recurring images while resisting the temptation to reduce them to a single symbolic meaning.",
+      "options": [
+        "dogmatic",
+        "reductive",
+        "nuanced",
+        "simplistic"
+      ],
+      "answerIndex": 2,
+      "explanation": "Nuanced means recognising subtle distinctions and complexity. The critic attends to patterns without forcing one fixed meaning. Dogmatic, reductive and simplistic suggest rigid or oversimplified interpretation.",
+      "topic": "Interpretive method",
+      "status": "pending"
+    },
+    {
+      "id": "8a32fa7d8777e0838c096d6399bbd11e3f3a515b108e5864a91950d68646d2ef",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 8,
+      "question": "The proposed timetable proved _____ once the university added the mandatory assessment period and the required moderation meetings.",
+      "options": [
+        "untenable",
+        "workable",
+        "practicable",
+        "feasible"
+      ],
+      "answerIndex": 0,
+      "explanation": "Untenable means impossible to maintain or defend. The added requirements make the timetable impossible to sustain. Workable, practicable and feasible all mean capable of being carried out.",
+      "topic": "Feasibility",
+      "status": "pending"
+    },
+    {
+      "id": "5d627a38cc5282b7e72481564b81eac898ba01b84c8230c40879eec2baf3a7d2",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 9,
+      "question": "The editor's intervention was _____ rather than transformative: it corrected punctuation and inconsistent spelling but left the author's structure and argument intact.",
+      "options": [
+        "radical",
+        "cosmetic",
+        "substantive",
+        "fundamental"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cosmetic means concerned with surface appearance rather than essential structure. The editor changes presentation but not substance. Radical, substantive and fundamental imply deep or essential change.",
+      "topic": "Degree of revision",
+      "status": "pending"
+    },
+    {
+      "id": "9d015ddd1ecf7ac15b04fb447205fb467eb5a55f07844d0d6302bce5e3d352d4",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-14.html",
+      "number": 10,
+      "question": "The historian treated the memoir with _____, using it as valuable testimony while checking its recollections against letters and administrative records.",
+      "options": [
+        "credulity",
+        "suspicion",
+        "indifference",
+        "circumspection"
+      ],
+      "answerIndex": 3,
+      "explanation": "Circumspection means cautious consideration, especially when judging uncertain evidence. The historian values the memoir but verifies its claims independently. Credulity is excessive readiness to believe; suspicion is distrust; indifference is lack of concern.",
+      "topic": "Historical method",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
