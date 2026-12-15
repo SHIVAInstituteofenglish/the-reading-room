@@ -2,6 +2,166 @@
   "version": 1,
   "items": [
     {
+      "id": "833aa0e1b7dd2f25e704dc8577fbf4a012e2dc5082af2691b33bc44502473041",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 1,
+      "question": "Although the foundation had announced a generous grant, the scholar remained _____, unable to afford even the travel required to consult the archive.",
+      "options": [
+        "munificent",
+        "impecunious",
+        "opulent",
+        "solvent"
+      ],
+      "answerIndex": 1,
+      "explanation": "Impecunious means having little or no money. The scholar cannot afford necessary travel. Munificent means very generous; opulent means wealthy or luxurious; solvent means financially able to meet obligations.",
+      "topic": "Wealth & means",
+      "status": "pending"
+    },
+    {
+      "id": "09544d6404a78aaac7a022aa0ab264757e077fc0cac3bba5f2ac0436d00dc21d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 2,
+      "question": "The curator's _____ attention to the catalogue's punctuation, dates and shelf marks prevented several small errors from becoming permanent parts of the record.",
+      "options": [
+        "punctilious",
+        "cursory",
+        "heedless",
+        "haphazard"
+      ],
+      "answerIndex": 0,
+      "explanation": "Punctilious means showing great attention to detail or correct behaviour. The curator carefully checks minute details. Cursory is hurried; heedless is careless; haphazard is lacking order.",
+      "topic": "Care & exactness",
+      "status": "pending"
+    },
+    {
+      "id": "325c9376f2c7627a8cf925cd1aa8761c861c2760d8ce4fef098ef9f672dc1fb6",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 3,
+      "question": "The novelist's _____ confidence in the supernatural explanation was striking: she treated an extraordinary claim as though it required no evidence at all.",
+      "options": [
+        "diffident",
+        "tentative",
+        "credulous",
+        "incredulous"
+      ],
+      "answerIndex": 2,
+      "explanation": "Credulous means too ready to believe something, especially without sufficient evidence. The novelist accepts the extraordinary explanation without question. Diffident means lacking confidence; tentative is uncertain; incredulous means unwilling to believe.",
+      "topic": "Belief & scepticism",
+      "status": "pending"
+    },
+    {
+      "id": "3d8696d8833ddf7f43d7f0eb3f63d4af6046e64fb9b96cb632b39965252f0d30",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 4,
+      "question": "The committee's _____ response to the sudden resignation—neither alarmed nor celebratory—suggested that its members had anticipated the possibility.",
+      "options": [
+        "equanimous",
+        "volatile",
+        "petulant",
+        "frenzied"
+      ],
+      "answerIndex": 0,
+      "explanation": "Equanimous means calm and even-tempered, especially under stress. The committee remains composed. Volatile is unstable; petulant is irritably impatient; frenzied is wildly excited.",
+      "topic": "Composure & reaction",
+      "status": "pending"
+    },
+    {
+      "id": "0071b7ff2a4df7bac9c013a68b57b7e503b1f95c7794f3e80d30b8508a241ab6",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 5,
+      "question": "The editor rejected the _____ claim that the manuscript had been written by Shakespeare, noting that the attribution rested on a single anonymous remark centuries later.",
+      "options": [
+        "authenticated",
+        "corroborated",
+        "substantiated",
+        "unsubstantiated"
+      ],
+      "answerIndex": 3,
+      "explanation": "Unsubstantiated means not supported by evidence. The attribution rests on one weak, anonymous remark. The other options indicate that a claim has been supported or verified.",
+      "topic": "Evidence & proof",
+      "status": "pending"
+    },
+    {
+      "id": "d8c7385da096a151646f374e342de037bca72df867a991e586774ac3f4398531",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 6,
+      "question": "The policy was intended as a _____ measure, designed to prevent a temporary shortage from becoming a long-term crisis.",
+      "options": [
+        "deleterious",
+        "salutary",
+        "pernicious",
+        "detrimental"
+      ],
+      "answerIndex": 1,
+      "explanation": "Salutary means producing a beneficial or corrective effect. The measure is intended to prevent a crisis. Deleterious, pernicious and detrimental all mean harmful.",
+      "topic": "Effects & consequences",
+      "status": "pending"
+    },
+    {
+      "id": "e72c477f2627f1ac11dbfc8a7998b5b6bb22128e6272fbe5c78a2407fae9106c",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 7,
+      "question": "The lecturer's _____ manner—marked by a lack of concern for deadlines, formalities or professional conventions—annoyed colleagues who valued punctuality.",
+      "options": [
+        "punctilious",
+        "insouciant",
+        "solicitous",
+        "scrupulous"
+      ],
+      "answerIndex": 1,
+      "explanation": "Insouciant means carefree or unconcerned. The lecturer appears indifferent to conventions and deadlines. Punctilious and scrupulous suggest meticulous care; solicitous means showing concern.",
+      "topic": "Attitude & manner",
+      "status": "pending"
+    },
+    {
+      "id": "ff0f5bda7605fb95d5fd693f97ed5d770fd08ecd29d48f67bb7206a8827346b1",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 8,
+      "question": "The proposed merger appeared _____ at first, but closer examination revealed that the two institutions had incompatible funding structures and governance rules.",
+      "options": [
+        "propitious",
+        "feasible",
+        "quixotic",
+        "practicable"
+      ],
+      "answerIndex": 2,
+      "explanation": "Quixotic means idealistic to the point of being unrealistic or impractical. The merger initially seems attractive but proves incompatible in practice. Propitious means favourable; feasible and practicable mean workable.",
+      "topic": "Judgement & feasibility",
+      "status": "pending"
+    },
+    {
+      "id": "0155954368547f1817f67aa4473edc1830806d451cd3a8d92e194a260b4d196d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 9,
+      "question": "Because the witness had a long-standing habit of exaggeration, the lawyer treated his latest account with _____ rather than accepting it at face value.",
+      "options": [
+        "credulity",
+        "confidence",
+        "alacrity",
+        "suspicion"
+      ],
+      "answerIndex": 3,
+      "explanation": "Suspicion is the appropriate response to a witness known for exaggeration. Credulity and confidence imply belief; alacrity means eager readiness.",
+      "topic": "Trust & credibility",
+      "status": "pending"
+    },
+    {
+      "id": "becc46043a47d617e6e07ab21dd0f1b478350dad56f0dbf8316135d4eb887723",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-10.html",
+      "number": 10,
+      "question": "The critic argued that the poem's apparently _____ domestic imagery concealed a sustained meditation on political displacement and exile.",
+      "options": [
+        "quotidian",
+        "arcane",
+        "esoteric",
+        "recondite"
+      ],
+      "answerIndex": 0,
+      "explanation": "Quotidian means ordinary or belonging to everyday life. Domestic imagery appears commonplace but carries deeper political significance. Arcane, esoteric and recondite all suggest something obscure or understood by few.",
+      "topic": "Ordinary & familiar",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
