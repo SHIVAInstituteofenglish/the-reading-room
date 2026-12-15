@@ -962,6 +962,166 @@
       "status": "pending"
     },
     {
+      "id": "e6182501b88485758361aede632bf2265a9535417dc54d3b0c133551954a46a0",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 1,
+      "question": "The editorial's argument is _____: it begins with a plausible observation but reaches a conclusion that the evidence does not warrant.",
+      "options": [
+        "cogent",
+        "specious",
+        "sound",
+        "rigorous"
+      ],
+      "answerIndex": 1,
+      "explanation": "Specious means apparently reasonable but actually misleading or unsound. The argument looks plausible but its conclusion is unsupported. Cogent, sound and rigorous suggest well-founded reasoning.",
+      "topic": "Argument & validity",
+      "status": "pending"
+    },
+    {
+      "id": "e15baed7295951e9f94cd0f907ec19e95e9bc9b635343ad568117df15d88f6a5",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 2,
+      "question": "The director's instructions were deliberately _____, leaving the actors room to develop gestures and pacing without departing from the scene's essential emotional direction.",
+      "options": [
+        "prescriptive",
+        "restrictive",
+        "open-ended",
+        "categorical"
+      ],
+      "answerIndex": 2,
+      "explanation": "Open-ended means allowing several possible approaches rather than fixing every detail. The actors have room for interpretation. Prescriptive, restrictive and categorical suggest tighter limits.",
+      "topic": "Direction & interpretation",
+      "status": "pending"
+    },
+    {
+      "id": "f5621746a92c298f9e86ca9466c9e8995e56a23c7ff750b7f77a8e0fcad9589c",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 3,
+      "question": "The two scholars appear to disagree about the poem's politics, but their readings are not _____: both recognise the tension between individual freedom and social obligation.",
+      "options": [
+        "incompatible",
+        "identical",
+        "parallel",
+        "convergent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Incompatible means unable to coexist or be reconciled. The shared recognition means their readings can coexist despite differences. Identical, parallel and convergent describe similarity or agreement, not irreconcilability.",
+      "topic": "Critical disagreement",
+      "status": "pending"
+    },
+    {
+      "id": "9bae9e60a32a00a7255e3f4832876c13c2a20016aaf7a9f455d5dda4b006192f",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 4,
+      "question": "The author's claim that the diary was written in 1890 is _____ by the watermark, which identifies the paper as having been manufactured several years later.",
+      "options": [
+        "corroborated",
+        "qualified",
+        "reinforced",
+        "discredited"
+      ],
+      "answerIndex": 3,
+      "explanation": "Discredited means shown to be unreliable or false. The watermark contradicts the claimed date. Corroborated and reinforced suggest support; qualified means limited or modified rather than refuted.",
+      "topic": "Documentary evidence",
+      "status": "pending"
+    },
+    {
+      "id": "a7757e792733c0b25eb2d478174ea0ffb73ca4d35f96ef569997e26264eac29c",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 5,
+      "question": "The review is _____ in its assessment: it distinguishes the novel's uneven pacing from its sustained achievement in characterisation and dialogue.",
+      "options": [
+        "discerning",
+        "indiscriminate",
+        "uncritical",
+        "perfunctory"
+      ],
+      "answerIndex": 0,
+      "explanation": "Discerning means showing good judgement and the ability to recognise distinctions. The review evaluates separate aspects carefully. Indiscriminate ignores distinctions; uncritical withholds scrutiny; perfunctory is superficial.",
+      "topic": "Critical judgement",
+      "status": "pending"
+    },
+    {
+      "id": "768e9c47cf987f94fa05c8895381d64164be078d0f10c5b2f9a3325fcd7ec45c",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 6,
+      "question": "The proposal was rejected not because its objective was undesirable, but because the mechanism for achieving it was _____ and could not be implemented under existing regulations.",
+      "options": [
+        "workable",
+        "operational",
+        "impracticable",
+        "effective"
+      ],
+      "answerIndex": 2,
+      "explanation": "Impracticable means not feasible in practice. Existing regulations prevent implementation. Workable, operational and effective imply that the mechanism can function.",
+      "topic": "Implementation",
+      "status": "pending"
+    },
+    {
+      "id": "7ca2ea2c71e64f69044c55e5774430df24bfc86cddfae8e2ca1141a6673988c6",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 7,
+      "question": "The speaker's account was _____ with the minutes of the meeting; both sources recorded the same sequence of objections and amendments.",
+      "options": [
+        "at variance",
+        "inconsistent",
+        "discordant",
+        "consonant"
+      ],
+      "answerIndex": 3,
+      "explanation": "Consonant with means in agreement or harmony with. Both sources record the same events. At variance, inconsistent and discordant indicate disagreement.",
+      "topic": "Consistency of accounts",
+      "status": "pending"
+    },
+    {
+      "id": "0791bb34f880583837ef18dde72c297623ab1f0a4f54bf84d33d395a9b86b831",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 8,
+      "question": "The critic cautioned against treating the recurring image as a fixed symbol, arguing that its significance is _____ and changes with the speaker and situation.",
+      "options": [
+        "invariable",
+        "context-dependent",
+        "absolute",
+        "universal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Context-dependent means determined by the surrounding circumstances. The image's meaning changes according to speaker and situation. Invariable, absolute and universal imply stable or unrestricted meaning.",
+      "topic": "Interpretive context",
+      "status": "pending"
+    },
+    {
+      "id": "89dbe177cc8fba82f0bbf5e7eb35d8474851327e0cf1e6c35c4f79a5c30af4b9",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 9,
+      "question": "The institution's public statement was _____: it acknowledged that an error had occurred but carefully avoided identifying who had made it or how it would be remedied.",
+      "options": [
+        "forthright",
+        "candid",
+        "evasive",
+        "explicit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Evasive means avoiding a direct answer or clear commitment. The statement admits an error but avoids responsibility and remedy. Forthright, candid and explicit imply directness.",
+      "topic": "Institutional communication",
+      "status": "pending"
+    },
+    {
+      "id": "f6e6f0d484358c250b4a1a37a09828907b64c06ed63d5b8c5b491c2bf103b5f9",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-16.html",
+      "number": 10,
+      "question": "Although the new edition includes additional notes, its editorial method is _____ to that of the first edition; the underlying text and principles of annotation remain unchanged.",
+      "options": [
+        "analogous",
+        "antithetical",
+        "unrelated",
+        "identical in every respect"
+      ],
+      "answerIndex": 0,
+      "explanation": "Analogous means comparable or similar in relevant respects. The method resembles the earlier edition, although additions have been made. Antithetical and unrelated indicate opposition or lack of connection; identical in every respect overstates the evidence.",
+      "topic": "Editorial method",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
