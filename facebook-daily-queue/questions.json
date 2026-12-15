@@ -322,6 +322,166 @@
       "status": "pending"
     },
     {
+      "id": "54f872ea58b4e00bc390645d71fbc4315c8de174c9943b6d36bc3bca42ffb721",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 1,
+      "question": "The biologist warned that the apparent recovery of the wetland was _____; the increase in bird sightings had not yet been matched by improvements in water quality or plant diversity.",
+      "options": [
+        "robust",
+        "incipient",
+        "illusory",
+        "sustainable"
+      ],
+      "answerIndex": 2,
+      "explanation": "Illusory means based on a false impression or seeming real without being so. Bird sightings alone create an appearance of recovery, while other indicators remain poor. Robust and sustainable imply genuine strength or durability; incipient means just beginning.",
+      "topic": "Appearance & reality",
+      "status": "pending"
+    },
+    {
+      "id": "b9eea158c2ace40b818fd7d2904f28c2d2c867df34ac3f99061626d64e331e2d",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 2,
+      "question": "The chairperson's _____ insistence on following the agenda left no room for spontaneous discussion, even when participants raised urgent concerns.",
+      "options": [
+        "inflexible",
+        "accommodating",
+        "malleable",
+        "yielding"
+      ],
+      "answerIndex": 0,
+      "explanation": "Inflexible means unwilling to change or compromise. The chairperson refuses to depart from the agenda. Accommodating, malleable and yielding suggest adaptability or willingness to give way.",
+      "topic": "Rigidity & flexibility",
+      "status": "pending"
+    },
+    {
+      "id": "836028b7c8400b7227f4b884e45291574ae42c83f4659f4496e6a7385d7c397e",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 3,
+      "question": "The reviewer considered the novel's final revelation _____, since several earlier scenes had quietly prepared readers for precisely that outcome.",
+      "options": [
+        "arbitrary",
+        "unmotivated",
+        "capricious",
+        "inevitable"
+      ],
+      "answerIndex": 3,
+      "explanation": "Inevitable means certain to happen or seemingly unavoidable. Earlier scenes foreshadow the revelation, making it feel prepared rather than arbitrary. The other options suggest randomness or lack of motivation.",
+      "topic": "Narrative logic",
+      "status": "pending"
+    },
+    {
+      "id": "df97cb4efc11099bd4e7a58888d50c0514346a7e033b465322f8a05ba625e284",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 4,
+      "question": "Although the witness spoke with great confidence, her account remained _____ because it conflicted with the independent records of the same meeting.",
+      "options": [
+        "reliable",
+        "questionable",
+        "authoritative",
+        "verifiable"
+      ],
+      "answerIndex": 1,
+      "explanation": "Questionable means open to doubt or suspicion. The account conflicts with independent records despite the witness's confidence. Reliable, authoritative and verifiable suggest credibility or confirmability.",
+      "topic": "Reliability & doubt",
+      "status": "pending"
+    },
+    {
+      "id": "d506f60f99cef8a311ebba0bccdd6025477078871d52c9d0d41e07ef116665c3",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 5,
+      "question": "The editor removed the paragraph because its lengthy discussion of the author's childhood was _____ to the chapter's argument about the economics of publishing.",
+      "options": [
+        "germane",
+        "pertinent",
+        "irrelevant",
+        "material"
+      ],
+      "answerIndex": 2,
+      "explanation": "Irrelevant means not connected with the matter being discussed. The childhood discussion does not advance the chapter's argument. Germane, pertinent and material all indicate relevance.",
+      "topic": "Relevance & focus",
+      "status": "pending"
+    },
+    {
+      "id": "e7891364b4299838d1d3cdf2f5c1c3ffcf7ae84ba2370ce8d9253ad21714c937",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 6,
+      "question": "The ambassador's _____ phrasing allowed both delegations to accept the statement without appearing to abandon their competing interpretations of the agreement.",
+      "options": [
+        "ambivalent",
+        "unequivocal",
+        "dogmatic",
+        "categorical"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ambivalent can describe language that conveys conflicting or uncertain meanings, though in this context the intended sense is deliberately open to more than one interpretation. Unequivocal, dogmatic and categorical imply firmness or lack of ambiguity.",
+      "topic": "Diplomacy & ambiguity",
+      "status": "pending"
+    },
+    {
+      "id": "234032d65f400e049c9258cbf9953668e78aafe79405bef47ff8a8896666a54b",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 7,
+      "question": "The research team regarded the preliminary results as _____, explicitly warning that a larger and more representative sample was needed before any general conclusion could be drawn.",
+      "options": [
+        "conclusive",
+        "tentative",
+        "definitive",
+        "settled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tentative means provisional or not yet certain. The researchers caution that more evidence is required. Conclusive, definitive and settled suggest that a final determination has been reached.",
+      "topic": "Provisional findings",
+      "status": "pending"
+    },
+    {
+      "id": "0d02aec4348407be63cbc83039114ddaeeb3594117505f340aa8c395312b0b9b",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 8,
+      "question": "The playwright's use of an apparently comic scene was _____: beneath the humour, it exposed the unequal power relations governing the household.",
+      "options": [
+        "superficial",
+        "decorative",
+        "incidental",
+        "subversive"
+      ],
+      "answerIndex": 3,
+      "explanation": "Subversive means challenging or undermining established ideas or power structures. The comic scene exposes unequal relations beneath its surface. Superficial, decorative and incidental do not convey this disruptive critical effect.",
+      "topic": "Literary effect",
+      "status": "pending"
+    },
+    {
+      "id": "efb50df0e481942c571750d80d5433e573799341d08fab220e583ccb5aa37af6",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 9,
+      "question": "The new archival evidence was _____ with the date proposed by the earlier scholar, strengthening the chronology without proving every detail of the reconstruction.",
+      "options": [
+        "compatible",
+        "incompatible",
+        "antithetical",
+        "irreconcilable"
+      ],
+      "answerIndex": 0,
+      "explanation": "Compatible means able to exist or be accepted together. The evidence supports the proposed date without establishing the entire reconstruction. Incompatible, antithetical and irreconcilable indicate conflict.",
+      "topic": "Evidence & consistency",
+      "status": "pending"
+    },
+    {
+      "id": "51eee7b1e1743da8728dd62eb07edaa044329e6424327f9feaf3693fd9f4bde5",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-12.html",
+      "number": 10,
+      "question": "The consultant's recommendations were deliberately _____: rather than prescribing a single solution, they identified several workable approaches and the conditions under which each might succeed.",
+      "options": [
+        "prescriptive",
+        "dogmatic",
+        "noncommittal",
+        "rigid"
+      ],
+      "answerIndex": 2,
+      "explanation": "Noncommittal means not expressing a definite preference or commitment. The consultant presents alternatives rather than one mandated solution. Prescriptive, dogmatic and rigid imply firm directions or inflexible positions.",
+      "topic": "Advice & commitment",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
