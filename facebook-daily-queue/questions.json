@@ -162,6 +162,166 @@
       "status": "pending"
     },
     {
+      "id": "14a1676f48c131e7e3de9cd169781ae353ba64160f3a5d70af83a79deb07e7bf",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 1,
+      "question": "The historian cautioned that the apparent consensus among the chroniclers was _____, since several accounts had copied the same original source rather than independently confirming the event.",
+      "options": [
+        "spurious",
+        "independent",
+        "corroborative",
+        "conclusive"
+      ],
+      "answerIndex": 0,
+      "explanation": "Spurious means not genuine or based on false reasoning. The apparent agreement is misleading because the accounts share one source. Independent, corroborative and conclusive suggest stronger evidentiary support.",
+      "topic": "Evidence & independence",
+      "status": "pending"
+    },
+    {
+      "id": "502086c7969140f2f57b68fd665ca9fb4954755873ef8a9ad78c52f1b849ad6b",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 2,
+      "question": "Even after the initial negotiations collapsed, the ambassador remained _____ in pursuing a settlement, returning repeatedly with revised proposals.",
+      "options": [
+        "capricious",
+        "tenacious",
+        "indifferent",
+        "vacillating"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tenacious means persistent and determined. The ambassador continues pursuing a settlement despite setbacks. Capricious means unpredictable; indifferent means unconcerned; vacillating means wavering.",
+      "topic": "Persistence & resolve",
+      "status": "pending"
+    },
+    {
+      "id": "02b66af6e8803a9e798bdfc7c684dbeb826ab6b50cb808d0cbd1fe50f57a342e",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 3,
+      "question": "The report's _____ tone was deliberate: its authors wanted to describe the disputed findings without appearing to endorse either faction's interpretation.",
+      "options": [
+        "partisan",
+        "polemical",
+        "dispassionate",
+        "inflammatory"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dispassionate means impartial and not influenced by strong emotion. The report aims to avoid taking sides. Partisan, polemical and inflammatory suggest advocacy or heated controversy.",
+      "topic": "Tone & neutrality",
+      "status": "pending"
+    },
+    {
+      "id": "f3bc55dc7787609ef8ac02ef7e3540c7e893d4b1e40d27cb5e5618b2edcb7645",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 4,
+      "question": "The new evidence did not _____ the earlier theory; it merely required researchers to narrow the conditions under which the theory could be applied.",
+      "options": [
+        "vindicate",
+        "corroborate",
+        "refute",
+        "qualify"
+      ],
+      "answerIndex": 3,
+      "explanation": "Qualify means to modify or limit a statement. The evidence narrows the theory's scope rather than disproving it. Vindicate means justify; corroborate means support; refute means disprove.",
+      "topic": "Argument & qualification",
+      "status": "pending"
+    },
+    {
+      "id": "cd0aaa0bcb8392b0f3ee875edcdd6e3babc9195804278bdf7c8c9e4e396c53d6",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 5,
+      "question": "The architect's design was praised for its _____ use of space: every corridor, window and stairwell served a clear purpose, with little wasted area.",
+      "options": [
+        "judicious",
+        "profligate",
+        "haphazard",
+        "extravagant"
+      ],
+      "answerIndex": 0,
+      "explanation": "Judicious means showing good judgement. The design uses space thoughtfully and efficiently. Profligate and extravagant imply wasteful excess; haphazard means lacking order.",
+      "topic": "Judgement & economy",
+      "status": "pending"
+    },
+    {
+      "id": "53aba5bed0247b3a6e7e14f29e816d6edc31fd62e2d9afde4fb1f80000003730",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 6,
+      "question": "The professor's _____ remarks were intended to provoke thought rather than provide a complete account; they opened questions that the seminar would pursue later.",
+      "options": [
+        "exhaustive",
+        "cursory",
+        "suggestive",
+        "definitive"
+      ],
+      "answerIndex": 2,
+      "explanation": "Suggestive means prompting ideas or indicating something without fully stating it. The remarks open lines of inquiry. Exhaustive is comprehensive; cursory is superficial; definitive is conclusive.",
+      "topic": "Argument & implication",
+      "status": "pending"
+    },
+    {
+      "id": "d0b9352cbf1d6255b2784f0c9b31ab34ceefc657b199599b338bf1ace74dff41",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 7,
+      "question": "Because the witness's testimony was _____ with the timestamps in the security log, the investigators treated the discrepancy as a matter requiring further inquiry.",
+      "options": [
+        "compatible",
+        "at odds",
+        "consonant",
+        "congruent"
+      ],
+      "answerIndex": 1,
+      "explanation": "At odds means in conflict or disagreement. The testimony conflicts with the recorded timestamps. Compatible, consonant and congruent all indicate agreement or consistency.",
+      "topic": "Consistency & contradiction",
+      "status": "pending"
+    },
+    {
+      "id": "09b8001b4fa1f75bf9f3216c94659e62e01469dfd3021ce7c80433bfa0a4822b",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 8,
+      "question": "The poet's late work is marked by _____: familiar landscapes recur, but each appearance carries a subtly altered emotional significance.",
+      "options": [
+        "monotony",
+        "redundancy",
+        "repetition",
+        "variation"
+      ],
+      "answerIndex": 3,
+      "explanation": "Variation means a change or difference within a recurring pattern. The landscapes return with altered significance. Monotony suggests tedious sameness; redundancy is unnecessary repetition; repetition alone does not capture the change.",
+      "topic": "Style & recurrence",
+      "status": "pending"
+    },
+    {
+      "id": "c64e236d8922a41928703016de4c6635010b51864a6073949ced7284cbfa217c",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 9,
+      "question": "The minister's _____ apology, delivered only after the recording became public, did little to persuade critics that he genuinely regretted the remarks.",
+      "options": [
+        "belated",
+        "spontaneous",
+        "unprompted",
+        "timely"
+      ],
+      "answerIndex": 0,
+      "explanation": "Belated means occurring later than it should have. The apology came only after public exposure. Spontaneous and unprompted imply not compelled by circumstances; timely means appropriately timed.",
+      "topic": "Timing & response",
+      "status": "pending"
+    },
+    {
+      "id": "fc4160620e146aab1246fb8505753c1e671c5c57cb726ac48620db08fc0b9fb3",
+      "file": "10-advanced-gre-vocabulary-in-context-challenge-11.html",
+      "number": 10,
+      "question": "The committee found the proposal _____: although its objectives were admirable, the plan lacked a credible budget, timetable and mechanism for evaluation.",
+      "options": [
+        "viable",
+        "workable",
+        "impracticable",
+        "practicable"
+      ],
+      "answerIndex": 2,
+      "explanation": "Impracticable means not feasible in practice. The proposal lacks essential implementation details. Viable, workable and practicable all suggest that something can be carried out.",
+      "topic": "Feasibility & implementation",
+      "status": "pending"
+    },
+    {
       "id": "94c1d9d58da32c3d51347c8e424b27d7fc6cbbe41109b88ec6c3631db625b74f",
       "file": "10-advanced-gre-vocabulary-in-context-challenge-8.html",
       "number": 1,
