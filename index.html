@@ -901,6 +901,18 @@ footer{background:#29252a}
 .pathways-note a:hover{text-decoration:underline}
 @media(max-width:900px){.pathways-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.home-pathways{padding:48px 0}.pathways-grid{grid-template-columns:1fr}.pathway-card{min-height:205px}.pathways-note{align-items:flex-start;flex-direction:column}}
+/* NOBEL LITERARY SPOTLIGHT */
+.nobel-spotlight{padding:48px 0;background:#f1e7d8;border-bottom:1px solid var(--line)}
+.nobel-spotlight-inner{display:grid;grid-template-columns:minmax(210px,.72fr) minmax(0,1.5fr);gap:34px;align-items:center}
+.nobel-portrait img{display:block;width:100%;height:300px;object-fit:cover;object-position:center 30%;border:5px solid #fff;border-radius:10px;box-shadow:0 8px 25px rgba(45,30,25,.12)}
+.nobel-portrait span,.nobel-source{display:block;margin-top:8px;font:11px/1.5 "DM Sans",Arial,sans-serif;color:var(--muted)}
+.nobel-copy h2{font:500 clamp(29px,4vw,43px)/1.15 "Playfair Display",Georgia,serif;color:var(--wine);margin:9px 0 12px}
+.nobel-copy>p{max-width:720px;color:#5f554d;margin:0 0 12px}
+.nobel-copy blockquote{margin:15px 0 2px;padding-left:17px;border-left:3px solid var(--gold);font:italic 22px/1.4 "Playfair Display",Georgia,serif;color:#5a2c3b}
+.nobel-credit{font:12px Georgia,serif!important;color:var(--muted)!important}
+.nobel-link{display:inline-block;margin-top:10px;padding:11px 16px;background:var(--wine);border:1px solid var(--wine);border-radius:5px;color:#fff;text-decoration:none;font:600 13px "DM Sans",Arial,sans-serif}
+.nobel-link:hover{background:#4d1928}
+@media(max-width:650px){.nobel-spotlight{padding:36px 0}.nobel-spotlight-inner{grid-template-columns:1fr;gap:22px}.nobel-portrait img{height:270px;max-width:360px;margin:auto}.nobel-portrait span{text-align:center}}
 </style>
   <link rel="stylesheet" href="assets/editorial.css?v=4">
 <style id="reading-room-highlighted-navigation">
@@ -1521,6 +1533,25 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
   </div>
 </section>
 
+
+<!-- LITERARY SPOTLIGHT: 2026 NOBEL LAUREATE -->
+<section class="nobel-spotlight" aria-labelledby="nobel-spotlight-title">
+  <div class="wrap nobel-spotlight-inner">
+    <div class="nobel-portrait">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Anne_Carson,_poet,_at_the_2024_National_Book_Awards_finalist_reading_0_(cropped).jpg" alt="Anne Carson reading at a microphone at the 2024 National Book Awards">
+      <span>Photograph: Jay Dixit · 2024 · CC BY-SA 4.0</span>
+    </div>
+    <div class="nobel-copy">
+      <div class="eyebrow">Literary spotlight · Nobel Prize in Literature 2026</div>
+      <h2 id="nobel-spotlight-title">Congratulations, Anne Carson</h2>
+      <p>The Canadian poet, essayist, classicist and translator is recognised for an inventive body of work that brings the classical tradition into conversation with contemporary literary forms.</p>
+      <blockquote>“Desire moves. Eros is a verb.”</blockquote>
+      <p class="nobel-credit">— Anne Carson, <em>Eros the Bittersweet</em> (1986)</p>
+      <a class="nobel-link" href="anne-carson.html">Explore Anne Carson: life, works and themes <span aria-hidden="true">→</span></a>
+      <p class="nobel-source">Swedish Academy announcement · 8 October 2026 · <a href="https://www.svenskaakademien.se/nobelpriset/2026" target="_blank" rel="noopener noreferrer">Official award citation</a></p>
+    </div>
+  </div>
+</section>
 
 <!-- HOMEPAGE PATHWAYS: READERS, EXAM CANDIDATES AND TEACHERS -->
 <section class="home-pathways" aria-labelledby="pathways-title">
