@@ -1493,6 +1493,62 @@ footer{background:#122238;color:#f8f3e8}
 }
 </style>
 
+<style id="shiva-editorial-home">
+:root {
+  --sh-page:#f7f3e9; --sh-leaf:#fffdf7; --sh-ink:#1b2d43; --sh-soft:#526071;
+  --sh-muted:#687586; --sh-gilt:#96743b; --sh-rule:#d8c8a8; --sh-frame:#e3d8c4;
+  --sh-ox:#173b53; --sh-ox-hi:#0d2b40; --sh-ox-tint:#edf2f2; --sh-radius:8px;
+}
+.fh {padding:48px 0 44px;background:linear-gradient(115deg,#f3ecdd 0%,#fbf8f0 62%,#eee5d4);border-bottom:1px solid var(--sh-rule)}
+.fh-wrap {max-width:1280px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);grid-template-rows:auto auto;column-gap:64px}
+.fh-intro{grid-column:1;grid-row:1;align-self:end}.fh-credit{grid-column:1;grid-row:2;align-self:start}.fh-toc{grid-column:2;grid-row:1/span 2;align-self:center}
+.fh-kicker{margin:0 0 18px;font:700 11px/1.6 'DM Sans',Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--sh-gilt)}
+.fh-kicker:after{content:"";display:block;width:110px;margin-top:14px;border-top:3px double var(--sh-rule)}
+.fh-title{margin:0 0 18px;font:700 clamp(2.3rem,1.15rem + 3.2vw,3.65rem)/1.06 'Playfair Display',Georgia,serif;letter-spacing:-.02em;color:var(--sh-ink);text-wrap:balance}
+.fh-title em{font-style:italic;font-weight:600;color:var(--sh-gilt)}
+.fh-lede{max-width:39em;margin:0 0 24px;font-size:1.1rem;line-height:1.7;color:var(--sh-soft)}
+.fh-lede strong{color:var(--sh-ink)}
+.fh-search{display:flex;max-width:640px;height:56px;background:var(--sh-leaf);border:1px solid #cbbd9f;border-radius:var(--sh-radius);overflow:hidden}
+.fh-search:focus-within{border-color:var(--sh-ox);box-shadow:0 0 0 3px #173b531c}
+.fh-search input{flex:1;min-width:0;border:0;background:transparent;padding:0 18px;font:400 16px 'DM Sans',Arial,sans-serif;color:var(--sh-ink);outline:none}
+.fh-search input::placeholder{color:#7c8490}
+.fh-search button{border:0;border-left:1px solid var(--sh-frame);padding:0 20px;background:var(--sh-ox);color:white;font:700 14px 'DM Sans',Arial,sans-serif;cursor:pointer}
+.fh-search button:hover{background:var(--sh-ox-hi)}
+.fh-try{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}
+.fh-lab{font:700 10px/1 'DM Sans',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sh-gilt)}
+.fh-try .fh-lab{margin-right:3px}
+.fh-try a{display:inline-flex;align-items:center;min-height:32px;padding:0 11px;border:1px solid var(--sh-frame);border-radius:5px;background:var(--sh-leaf);font:500 13px 'DM Sans',Arial,sans-serif;color:var(--sh-ink);text-decoration:none}
+.fh-try a:hover{border-color:var(--sh-ox);color:var(--sh-ox)}
+.fh-credit{margin:28px 0 0;padding-top:19px;border-top:1px solid var(--sh-frame);display:flex;flex-direction:column;gap:13px}
+.fh-sig{margin:0;font:italic 17px/1.4 'Playfair Display',Georgia,serif;color:var(--sh-soft)}
+.fh-sig a{font-style:normal;font-weight:700;color:var(--sh-ink);text-decoration:none;border-bottom:1px solid var(--sh-rule)}
+.fh-start{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:0}.fh-start .fh-lab{margin-right:3px}
+.fh-ghost{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 13px;background:var(--sh-leaf);border:1px solid #b9c7c6;border-radius:5px;font:700 13px 'DM Sans',Arial,sans-serif;color:var(--sh-ox);text-decoration:none}
+.fh-ghost:hover{background:#edf2f2;border-color:var(--sh-ox)}.fh-ghost small{font-size:12px;font-weight:400;color:var(--sh-muted)}
+.fh-toc{background:var(--sh-leaf);border:1px solid var(--sh-frame);border-top:3px solid var(--sh-ox);border-radius:var(--sh-radius);padding:22px 26px 18px;box-shadow:0 18px 40px -28px #1b2d4370}
+.fh-toc-h{margin:0;text-align:center;font:700 11px/1 'DM Sans',Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--sh-gilt)}
+.fh-toc-h:after{content:"";display:block;width:65px;margin:10px auto 12px;border-top:1px solid var(--sh-rule)}
+.fh-grp{margin:9px 0 3px;font:italic 16px/1.3 'Playfair Display',Georgia,serif;color:var(--sh-gilt)}
+.fh-toc ul{list-style:none;margin:0;padding:0}
+.fh-toc a{display:flex;align-items:baseline;gap:8px;margin:0 -7px;padding:5px 7px;border-radius:3px;color:var(--sh-ink);text-decoration:none}
+.fh-toc a:hover{background:#f1f3ef}.fh-toc a:hover .fh-t{color:var(--sh-ox)}
+.fh-toc a:focus-visible,.fh-try a:focus-visible,.fh-ghost:focus-visible{outline:2px solid var(--sh-ox);outline-offset:2px}
+.fh-t{font:600 16px/1.3 'Playfair Display',Georgia,serif}.fh-l{flex:1;min-width:10px;border-bottom:1px dotted #b7aa91;transform:translateY(-4px)}
+.fh-n{font:500 11px 'DM Sans',Arial,sans-serif;color:var(--sh-muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.home-discovery{background:var(--sh-page);padding:38px 0 48px}
+.home-discovery .section-head{text-align:center;max-width:760px;margin:0 auto 20px}
+.home-discovery .section-head h2,.home-discovery .discovery-subhead h3{font-family:'Playfair Display',Georgia,serif;color:var(--sh-ink)}
+.home-discovery .featured-shelves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.home-discovery .featured-shelf{display:flex;flex-direction:column;gap:8px;min-height:145px;padding:19px 20px;background:var(--sh-leaf);border:1px solid var(--sh-frame);border-top:3px solid var(--sh-ox);border-radius:7px;color:var(--sh-ink);text-decoration:none;transition:box-shadow .2s,border-color .2s}
+.home-discovery .featured-shelf:hover{border-color:var(--sh-rule);box-shadow:0 12px 26px -22px #1b2d4380}
+.home-discovery .featured-shelf .shelf-number{font:700 10px 'DM Sans',Arial,sans-serif;letter-spacing:.14em;color:var(--sh-gilt)}
+.home-discovery .featured-shelf strong{font:700 20px 'Playfair Display',Georgia,serif}
+.home-discovery .featured-shelf>span:last-child{font-size:13px;line-height:1.55;color:var(--sh-soft)}
+.discovery-search-status{max-width:900px;margin:0 auto 10px}.discovery-results{max-width:900px;margin:0 auto}
+@media(max-width:1023px){.fh-wrap{grid-template-columns:minmax(0,1fr);row-gap:30px}.fh-intro,.fh-credit,.fh-toc{grid-column:1;grid-row:auto}.fh-credit{margin-top:0;max-width:700px}.fh-toc{max-width:760px;width:100%}.home-discovery .featured-shelves{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:639px){.fh{padding:30px 0 34px}.fh-wrap{padding:0 16px;row-gap:24px}.fh-title{font-size:clamp(2.1rem,9vw,2.8rem)}.fh-lede{font-size:16px;line-height:1.6}.fh-search{height:52px}.fh-search input{padding:0 12px;font-size:15px}.fh-search button{padding:0 14px}.fh-toc{padding:18px 15px 14px}.fh-toc a{padding:8px 5px}.fh-t{font-size:15px}.fh-n{font-size:10px}.fh-start{align-items:flex-start}.home-discovery .featured-shelves{grid-template-columns:minmax(0,1fr)}.home-discovery{padding:30px 0 42px}}
+@media(prefers-reduced-motion:reduce){.home-discovery .featured-shelf{transition:none}}
+</style>
 </head>
 
 <body>
@@ -1553,42 +1609,49 @@ footer{background:#122238;color:#f8f3e8}
 <main id="main-content" tabindex="-1">
 
 <!-- HERO -->
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-layout">
-
-      <div class="hero-text">
-        <div class="eyebrow">A focused study space for English Literature</div>
-
-        <h1>Read closely.<br>Think critically.</h1>
-
-        <p class="lead">
-          A structured reading room for UGC NET English aspirants,
-          bringing literary periods, authors, works, criticism,
-          theory, video lectures and online examination practice
-          into one place.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn" href="#shelves">Explore Study Shelves</a>
-          <a class="btn secondary" href="#tests">Attempt Online Tests</a>
-          <a class="btn secondary" href="#videos">Watch Video Lectures</a>
-          <a class="btn secondary" href="#student-feedback">Student Feedback</a>
-        </div>
-      </div>
-
-<div class="hero-image">
-  <img src="profile-photo.webp" alt="Portrait of the founder of The Reading Room">
-
-  <a class="faculty-profile"
-     href="https://www.rmddc.ac.in/home/faculty_details/9"
-     target="_blank"
-     rel="noopener noreferrer">
-    View My Faculty Profile
-  </a>
-</div>
-
+<section class="fh" aria-labelledby="fh-title">
+  <div class="fh-wrap">
+    <div class="fh-intro">
+      <p class="fh-kicker"><span>SHIVA Institute of English</span> · The Reading Room</p>
+      <h1 class="fh-title" id="fh-title">A library for the curious mind. <em>A study room for the serious scholar.</em></h1>
+      <p class="fh-lede">Explore English literature, literary history, criticism, poetry, linguistics and examination resources in one carefully organised academic space. Prepare for <strong>UGC NET/JRF English</strong>, strengthen your reading and practise with structured assessments.</p>
+      <form class="fh-search" role="search" onsubmit="return false">
+        <input id="home-resource-search" type="search" autocomplete="off" aria-label="Search Reading Room resources" placeholder="Search authors, critics, periods, topics or tests…">
+        <button id="home-search-clear" type="button" aria-label="Clear search">Clear</button>
+      </form>
+      <p class="fh-try"><span class="fh-lab">Explore</span><a href="literary-history/index.html">Literary History</a><a href="literary-criticism/index.html">Literary Critics</a><a href="#tests">UGC NET Tests</a><a href="word-of-hour.html">GRE Vocabulary</a></p>
     </div>
+    <div class="fh-credit">
+      <p class="fh-sig">An academic initiative by <a href="https://www.rmddc.ac.in/home/faculty_details/9" target="_blank" rel="noopener noreferrer">Sibabrata Nayak · Faculty Profile</a></p>
+      <p class="fh-start"><span class="fh-lab">Begin your reading</span><a class="fh-ghost" href="#shelves">Explore the study shelves <small>→</small></a><a class="fh-ghost" href="#tests">Attempt an online test <small>→</small></a></p>
+    </div>
+    <aside class="fh-toc" aria-label="Reading Room contents">
+      <h2 class="fh-toc-h">Contents of the Reading Room</h2>
+      <p class="fh-grp">The literary library</p>
+      <ul>
+        <li><a href="#shelves"><span class="fh-t">Study Shelves · Literature &amp; Paper I</span><span class="fh-l"></span><span class="fh-n">01–26</span></a></li>
+        <li><a href="master-chronology.html"><span class="fh-t">Master Chronology</span><span class="fh-l"></span><span class="fh-n">02</span></a></li>
+        <li><a href="literary-history/index.html"><span class="fh-t">Literary History · 450–Present</span><span class="fh-l"></span><span class="fh-n">03</span></a></li>
+        <li><a href="literary-criticism/index.html"><span class="fh-t">Literary Critics &amp; Theory</span><span class="fh-l"></span><span class="fh-n">04</span></a></li>
+      </ul>
+      <p class="fh-grp">Examination &amp; practice</p>
+      <ul>
+        <li><a href="#tests"><span class="fh-t">UGC NET Tests</span><span class="fh-l"></span><span class="fh-n">05</span></a></li>
+        <li><a href="#ugc-resource-bank"><span class="fh-t">Resource Bank</span><span class="fh-l"></span><span class="fh-n">06</span></a></li>
+        <li><a href="#papers"><span class="fh-t">Solved Papers</span><span class="fh-l"></span><span class="fh-n">07</span></a></li>
+        <li><a href="#competitive-exams"><span class="fh-t">Other Examinations</span><span class="fh-l"></span><span class="fh-n">08</span></a></li>
+        <li><a href="#cat"><span class="fh-t">CAT &amp; VARC Resources</span><span class="fh-l"></span><span class="fh-n">09</span></a></li>
+      </ul>
+      <p class="fh-grp">Learning &amp; institute</p>
+      <ul>
+        <li><a href="#videos"><span class="fh-t">Video Classroom</span><span class="fh-l"></span><span class="fh-n">10</span></a></li>
+        <li><a href="#audio-library"><span class="fh-t">Audio Library</span><span class="fh-l"></span><span class="fh-n">11</span></a></li>
+        <li><a href="#spreadsheet"><span class="fh-t">Study Spreadsheet</span><span class="fh-l"></span><span class="fh-n">12</span></a></li>
+        <li><a href="#method"><span class="fh-t">Study Guide</span><span class="fh-l"></span><span class="fh-n">13</span></a></li>
+        <li><a href="student-enquiry.html"><span class="fh-t">Student Enquiry</span><span class="fh-l"></span><span class="fh-n">14</span></a></li>
+        <li><a href="#connect"><span class="fh-t">Contact &amp; Institute</span><span class="fh-l"></span><span class="fh-n">15</span></a></li>
+      </ul>
+    </aside>
   </div>
 </section>
 
@@ -1602,9 +1665,8 @@ footer{background:#122238;color:#f8f3e8}
       <p>Search across the study shelves, practice centres and learning resources. Choose a subject to begin, or revisit the latest additions.</p>
     </div>
 
-    <div class="discovery-search" role="search">
-      <input id="home-resource-search" type="search" autocomplete="off" aria-label="Search Reading Room resources" placeholder="Search literature, critics, poetry, linguistics, UGC NET, GRE vocabulary…">
-      <button id="home-search-clear" type="button">Clear search</button>
+    <div class="discovery-search-status" aria-live="polite">
+      <p class="discovery-hint" id="home-search-hint">Search by author, literary period, subject, exam, resource type or keyword.</p>
     </div>
     <p class="discovery-hint" id="home-search-hint">Search by author, literary period, subject, exam, resource type or keyword.</p>
     <div class="discovery-results" id="home-search-results" aria-live="polite" aria-relevant="additions text">
