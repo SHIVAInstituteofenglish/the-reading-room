@@ -1404,6 +1404,50 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
 @media(prefers-reduced-motion:reduce){.discovery-result,.featured-shelf{transition:none}}
 </style>
 
+
+<style id="shiva-premium-academic-refinement">
+:root{
+ --ink:#18263a;--muted:#667184;--paper:#f6f2e9;--card:#fffdf8;
+ --wine:#172b45;--gold:#b99a5b;--line:#e3dac8;
+ --resource-wine:#172b45;--resource-wine-deep:#102239;
+}
+body{background:var(--paper);color:var(--ink)}
+header{background:rgba(255,253,248,.97);border-bottom:1px solid #d9c9a8}
+.brand-area{width:100%;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center}
+.brand-logo{width:62px;height:62px}
+.brand{color:#172b45;text-align:center}
+.brand small{color:#75694f;letter-spacing:.17em}
+header .top{justify-content:center}
+header .top nav.colour-nav{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+header .top nav.colour-nav>a{
+ background:#f8f4eb!important;color:#1b304b!important;
+ border:1px solid #c9b27e!important;border-radius:8px!important;
+ box-shadow:0 2px 7px rgba(23,43,69,.06)!important;
+}
+header .top nav.colour-nav>a:hover,header .top nav.colour-nav>a:focus-visible{
+ background:#172b45!important;color:#fffaf0!important;border-color:#b99a5b!important;
+}
+.hero{
+ background:radial-gradient(ellipse at 88% 15%,rgba(185,154,91,.19),transparent 34%),
+ linear-gradient(125deg,#eee8da 0%,#fffdf8 58%,#e9e2d3 100%);
+ border-bottom:1px solid #d9c9a8
+}
+h1,.section-head h2,.card h3,.test-card h3,.paper h3,.practice h3,.audio-card h3{
+ color:#172b45
+}
+.eyebrow,.section-head .eyebrow,.num,.test-number{color:#9a7b3e}
+.btn{background:#172b45;border-color:#172b45}
+.btn:hover{background:#0d1c30}
+.btn.secondary{color:#172b45;border-color:#b99a5b}
+.card,.test-card,.paper,.audio-card,.practice article{border-color:#e3dac8;background:#fffdf8}
+.note,.test-note{background:#f1eadc;border-left-color:#b99a5b}
+footer{background:#122238;color:#f8f3e8}
+@media(max-width:760px){
+ .brand-area{width:100%}
+ header .top nav.colour-nav{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+</style>
+
 </head>
 
 <body>
