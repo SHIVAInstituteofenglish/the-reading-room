@@ -884,6 +884,23 @@ footer{background:#29252a}
 }
 @media(prefers-reduced-motion:reduce){.vocab-highlight{animation:none}}
 
+/* HOMEPAGE PATHWAYS — editorial entry points */
+.home-pathways{padding:66px 0 70px;background:#fff;border-bottom:1px solid var(--line)}
+.pathways-heading{max-width:760px;margin:0 auto 30px;text-align:center}
+.pathways-heading h2{font:500 clamp(29px,4vw,42px)/1.2 "Playfair Display",Georgia,serif;color:var(--wine);margin:10px 0}
+.pathways-heading p{max-width:650px;margin:0 auto;color:var(--muted)}
+.pathways-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.pathway-card{display:flex;flex-direction:column;min-height:245px;padding:23px 21px;background:#fbfaf7;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:9px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s,border-color .2s}
+.pathway-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-top-color:var(--wine)}
+.pathway-kicker{font:700 10px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.12em;color:var(--gold)}
+.pathway-card h3{font:500 22px/1.25 "Playfair Display",Georgia,serif;color:var(--wine);margin:17px 0 10px}
+.pathway-card p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 18px}
+.pathway-link{margin-top:auto;font:600 12px "DM Sans",Arial,sans-serif;color:var(--wine)}
+.pathways-note{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px;padding:15px 18px;background:#f4efe6;border-radius:8px;color:#5c5149;font-size:13px}
+.pathways-note a{font-weight:700;text-decoration:none}
+.pathways-note a:hover{text-decoration:underline}
+@media(max-width:900px){.pathways-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.home-pathways{padding:48px 0}.pathways-grid{grid-template-columns:1fr}.pathway-card{min-height:205px}.pathways-note{align-items:flex-start;flex-direction:column}}
 </style>
   <link rel="stylesheet" href="assets/editorial.css?v=4">
 <style id="reading-room-highlighted-navigation">
@@ -1470,15 +1487,15 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
     <div class="hero-layout">
 
       <div class="hero-text">
-        <div class="eyebrow">A focused study space for English Literature</div>
+        <div class="eyebrow">For readers, students and teachers of English</div>
 
-        <h1>Read closely.<br>Think critically.</h1>
+        <h1>English literature,<br>from the first reading<br>to the exam hall.</h1>
 
         <p class="lead">
-          A structured reading room for UGC NET English aspirants,
-          bringing literary periods, authors, works, criticism,
-          theory, video lectures and online examination practice
-          into one place.
+          Discover literary history, authors, texts and critical ideas;
+          strengthen your language and research skills; and prepare with
+          structured lessons, solved papers and timed assessments.
+          One academic space for reading, teaching and examination practice.
         </p>
 
         <div class="hero-actions">
@@ -1504,6 +1521,48 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
   </div>
 </section>
 
+
+<!-- HOMEPAGE PATHWAYS: READERS, EXAM CANDIDATES AND TEACHERS -->
+<section class="home-pathways" aria-labelledby="pathways-title">
+  <div class="wrap">
+    <div class="pathways-heading">
+      <div class="eyebrow">Choose your path</div>
+      <h2 id="pathways-title">A place to read, learn, prepare and teach.</h2>
+      <p>Begin with a literary subject, follow a structured study route, or move directly to an examination resource.</p>
+    </div>
+    <div class="pathways-grid">
+      <a class="pathway-card" href="study-materials.html">
+        <span class="pathway-kicker">01 · READ &amp; EXPLORE</span>
+        <h3>Literature &amp; Language Library</h3>
+        <p>Explore literary periods, criticism, poetry, drama, fiction, linguistics and language study.</p>
+        <span class="pathway-link">Enter the library <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="pathway-card" href="#tests">
+        <span class="pathway-kicker">02 · PREPARE &amp; PRACTISE</span>
+        <h3>Examinations &amp; Previous Papers</h3>
+        <p>Build confidence through UGC NET Paper I and English Paper II practice, timed tests, solved papers and competitive-exam resources.</p>
+        <span class="pathway-link">Explore exam preparation <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="pathway-card" href="#videos">
+        <span class="pathway-kicker">03 · WATCH &amp; REVISE</span>
+        <h3>Lessons &amp; Learning Resources</h3>
+        <p>Use the video classroom, audio library, study spreadsheet and guided study method to support independent learning.</p>
+        <span class="pathway-link">Explore learning resources <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="pathway-card" href="student-enquiry.html">
+        <span class="pathway-kicker">04 · TEACH &amp; CONNECT</span>
+        <h3>For Teachers &amp; Learners</h3>
+        <p>Find a starting point for classroom support, academic guidance, tutoring enquiries and learning-resource development.</p>
+        <span class="pathway-link">Connect with the institute <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <div class="pathways-note">
+      <strong>Not sure where to begin?</strong>
+      <span>Visit the Study Materials guide for a subject-wise route through the Reading Room.</span>
+      <a href="study-materials.html">Open Study Materials →</a>
+    </div>
+  </div>
+</section>
 
 <!-- HOMEPAGE DISCOVERY: SEARCH, FEATURED SHELVES AND RECENTLY UPDATED RESOURCES -->
 <section class="home-discovery" aria-labelledby="discovery-title">
