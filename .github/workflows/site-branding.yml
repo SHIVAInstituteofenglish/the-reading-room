@@ -31,6 +31,11 @@ jobs:
               if '.git' in path.parts:
                   continue
               content = path.read_text(encoding='utf-8')
+              if 'src="/site-branding-loader.js"' in content:
+                  content = re.sub(r'<script src="/site-branding-loader.js" defer></script>', snippet.strip(), content, flags=re.I)
+                  path.write_text(content, encoding='utf-8')
+                  count += 1
+                  continue
               if 'site-branding-loader.js' in content:
                   continue
               if re.search(r'</head\s*>', content, flags=re.I):
