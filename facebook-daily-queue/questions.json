@@ -115270,6 +115270,166 @@
       "status": "pending"
     },
     {
+      "id": "e07b1fc06227aad2325b4eea463dd3cc26005b815644c8a4b2473afec9be4405",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 41,
+      "question": "The assertion 'We had a very restful holiday' implies:",
+      "options": [
+        "We did not exert ourselves",
+        "We did nothing",
+        "We were very lazy",
+        "We had a very dull time"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Restful' conventionally suggests that the holiday provided rest and involved little exertion. It does not entail complete inactivity, laziness or boredom; option A is the closest implication.",
+      "topic": "Language and pragmatics",
+      "status": "pending"
+    },
+    {
+      "id": "c049b633b81668df5929ab1b0bceb3616e2e900d790d9a788d125eb437c197b7",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 42,
+      "question": "'The progress of an artist is a continual self-sacrifice, a continual extinction of personality.' This assertion implies:",
+      "options": [
+        "Merely by continual extinction of personality an artist is sure to make progress",
+        "An artist is likely to make progress through continual self-sacrifice and extinction of personality",
+        "Continual self-sacrifice and extinction of personality will undermine the progress of the artist",
+        "An artist must have a personality to create art"
+      ],
+      "answerIndex": 1,
+      "explanation": "T. S. Eliot's doctrine of impersonality argues that poetic creation involves the transformation, rather than the direct expression, of the poet's private personality. Option B best captures the claim that artistic development requires self-surrender to the work and tradition.",
+      "topic": "Literary criticism: impersonality",
+      "status": "pending"
+    },
+    {
+      "id": "d7a5f167a2c3531b071e2f2579bf9b7c5491d2fd9bd9e02602957aa97d27fd65",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 43,
+      "question": "'The best poetry will be found to have a power of forming, sustaining and delighting us.' This assertion implies:",
+      "options": [
+        "Poetry has multiple functions to perform",
+        "Poetry is more useful than other arts",
+        "All other arts including poetry have their limitations",
+        "Poetry has no role to play"
+      ],
+      "answerIndex": 0,
+      "explanation": "The statement attributes several functions to poetry: it shapes sensibility, sustains the reader and gives delight. It therefore presents poetry as having multiple complementary functions; it does not rank poetry above all other arts.",
+      "topic": "Literary criticism: function of poetry",
+      "status": "pending"
+    },
+    {
+      "id": "b7413df2187524f92fe46dcf988f9096fd05f260308e175f09a73f090c1d6491",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 44,
+      "question": "'Human beings, and especially human beings as an integral part of a social organisation, are regarded as the primary subject matter of literature.' This assertion implies:",
+      "options": [
+        "Human beings alone can be the subject matter of literature",
+        "All living beings—animal and human—contribute towards the creation of literature",
+        "Humans as social beings are the nucleus of literary activity",
+        "Literature transcends the human and the non-human"
+      ],
+      "answerIndex": 2,
+      "explanation": "The emphasis falls on human beings situated within social organisation. Option C expresses this social understanding of literature most accurately; it avoids the absolute restriction implied by A.",
+      "topic": "Cultural studies and literature",
+      "status": "pending"
+    },
+    {
+      "id": "0783be7ee7334b6d97221904a70a5ec63533b20f4dc44d8f450d69aaa6427e29",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 45,
+      "question": "'We must learn to see more, to hear more, to feel more.' This assertion implies:",
+      "options": [
+        "Human beings have only three faculties at their command to comprehend all knowledge",
+        "A sharpening of the three faculties mentioned would help human beings become better",
+        "Only with the combination of all senses may we become better",
+        "Seeing, hearing and feeling are not enough to become better human beings"
+      ],
+      "answerIndex": 1,
+      "explanation": "The statement calls for heightened perception and responsiveness. It encourages the refinement of sight, hearing and feeling, rather than claiming that these are the only human faculties or that they must be combined in a particular way.",
+      "topic": "Aesthetic perception",
+      "status": "pending"
+    },
+    {
+      "id": "59bbd77bef6b5d0488dfd11daf509f04c104a80acaa416fbeffd02bf66d4b6fc",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 46,
+      "question": "According to the passage, 'poetic licence' in its broadest sense means:",
+      "options": [
+        "Liberty with diction alone",
+        "Liberty with diction and the ordinary norms of discourse",
+        "Liberty with historical truth alone",
+        "Liberty with representations of fictional characters alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "The passage first describes the narrower use of poetic licence in diction, then broadens the term to include departures from ordinary discourse and from literal or historical truth, as well as literary conventions and fictional representation. B is the broadest option offered.",
+      "topic": "Poetry: passage-based comprehension",
+      "status": "pending"
+    },
+    {
+      "id": "41250d556ea4159897d11c9b8163bd98052ea07cbb97d28938af1fc2739ac72f",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 47,
+      "question": "In the passage, 'linguistic freedom' includes freedom in:",
+      "options": [
+        "Diction, newly coined words and syntax",
+        "The use of colloquial language alone",
+        "Figurative construction alone",
+        "Literal truth"
+      ],
+      "answerIndex": 0,
+      "explanation": "The passage explicitly lists syntax, word order, archaic or newly coined words and conventions of diction as areas in which poets may exercise linguistic freedom. A is the closest summary.",
+      "topic": "Poetry: passage-based comprehension",
+      "status": "pending"
+    },
+    {
+      "id": "99a715706e39a5ad14961657718feccc5bbee7f68a6db614e91c33f2ff70ce03",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 48,
+      "question": "How is the linguistic freedom taken by a poet justified?",
+      "options": [
+        "By the scholarship embedded in the poem",
+        "By the form alone",
+        "By the success of the effect",
+        "By the grandeur of the theme"
+      ],
+      "answerIndex": 2,
+      "explanation": "The passage states that the justification for linguistic freedom lies in the success of the effect. The departure from convention must achieve an artistic purpose; C is correct.",
+      "topic": "Poetry: passage-based comprehension",
+      "status": "pending"
+    },
+    {
+      "id": "6af65f93d831228655c3eaff10a27754a7ffa3ac0a5f38c6efcd54fcee12da8a",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 49,
+      "question": "As used in the passage, 'diction' most nearly refers to:",
+      "options": [
+        "The severity of prose",
+        "Devices of metre and rhyme",
+        "Poetic licence itself",
+        "Choice and use of words, including syntax and word order"
+      ],
+      "answerIndex": 3,
+      "explanation": "Diction concerns a writer's choice and use of words. The passage discusses syntax and word order alongside diction, making D the best available answer; metre and rhyme are separate poetic devices.",
+      "topic": "Poetry: passage-based comprehension",
+      "status": "pending"
+    },
+    {
+      "id": "10515074a02e3bd071d126be776b1f2c2343994c95c76dd6d910fd5610b57487",
+      "file": "ugc-net-english-june-2005-paper-ii.html",
+      "number": 50,
+      "question": "According to the passage, poetic licence may apply to:",
+      "options": [
+        "Poets alone",
+        "Poets and other literary authors",
+        "Dramatists only",
+        "Epic writers only"
+      ],
+      "answerIndex": 1,
+      "explanation": "The passage explicitly broadens the term beyond poets to 'other literary authors'. B is therefore correct.",
+      "topic": "Poetry: passage-based comprehension",
+      "status": "pending"
+    },
+    {
       "id": "02c8a45e31aba36c5f4832aa33c291e73c9c450c2138adc8b53d98355ac1f6b1",
       "file": "ugc-net-english-june-2007-paper-ii.html",
       "number": 1,
