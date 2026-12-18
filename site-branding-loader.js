@@ -1,0 +1,1 @@
+(function(){var s=document.createElement("script");var base=location.hostname.endsWith("github.io")?"/the-reading-room/":"/";s.src=base+"site-branding.js";s.defer=true;document.head.appendChild(s);})();
