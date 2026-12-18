@@ -111974,6 +111974,54 @@
       "status": "pending"
     },
     {
+      "id": "8d3afeb8aaa6a7b62a9f110039f1c03f747e91fb39faec8570420cbf9c4fa10e",
+      "file": "ugc-net-english-december-2009-paper-ii.html",
+      "number": 8,
+      "question": "Match the imaginary location with its creator: (1) Emily Brontë (2) Thomas Hardy (3) Lowood Parsonage (4) Charles Dickens (5) Wessex (6) Egdon Heath (7) Coketown (8) Charlotte Brontë.",
+      "options": [
+        "1–7, 2–5, 4–6, 3–8",
+        "1–6, 2–5, 3–8, 4–7",
+        "1–5, 2–6, 3–8, 4–7",
+        "2–5, 1–7, 3–4, 6–8"
+      ],
+      "answerIndex": 1,
+      "explanation": "The circulated key is B, but the printed matching data contain a substantive error: Egdon Heath is part of Thomas Hardy’s Wessex, not an Emily Brontë setting. Lowood belongs to Charlotte Brontë’s *Jane Eyre*, and Coketown to Dickens’s *Hard Times*. Because the list assigns Egdon Heath to Emily Brontë, the question cannot be matched consistently as printed. B is retained as the commonly circulated key and flagged; review the explanation rather than treating it as a clean item.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8c33f0596885de95d5b6def067d2e7c57bbffe407c97156b68c3de66272fa3f9",
+      "file": "ugc-net-english-december-2009-paper-ii.html",
+      "number": 37,
+      "question": "Assertion: Johnson’s *Lives of the Poets* contains critical and biographical studies of poets he admired but no life of William Wordsworth. Reason: Johnson singled out poets whom he not only admired but also adored; this explains his omission of Wordsworth.",
+      "options": [
+        "The assertion is wrong but the reason is correct",
+        "The assertion is true but the reason is false",
+        "Both the assertion and reason are true",
+        "Neither the assertion nor the reason is true"
+      ],
+      "answerIndex": 1,
+      "explanation": "The assertion is true: Johnson’s *Lives of the Most Eminent English Poets* (1779–81) contains no life of Wordsworth, whose major poetic career belongs to a later period. The reason is false: Johnson’s selection is not explained by an alleged distinction between poets he admired and poets he adored; the chronological fact is decisive. B is the defensible answer.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1507f59e471cabd94dfb41533f8d95b357bc4ac84e36d61b0d7917d2598b6b15",
+      "file": "ugc-net-english-december-2009-paper-ii.html",
+      "number": 39,
+      "question": "“How can what an Englishman believes be heresy? It is a contradiction in terms.” Which statements best express the implication? 1. An Englishman does not know what heresy is. 2. An Englishman has no beliefs. 3. Therefore, there is no question of his heresy. 4. There cannot be any question of his acting on his beliefs.",
+      "options": [
+        "1 and 4 are correct",
+        "2 and 1 are correct",
+        "1 and 3 are correct",
+        "2 and 4 are correct"
+      ],
+      "answerIndex": 3,
+      "explanation": "The circulated answer is D (statements 2 and 4). The line is a satirical paradox, implying that an Englishman is presumed not to hold doctrinal beliefs strongly enough for them to be branded heretical, and therefore cannot be said to act upon such beliefs. The wording is context-dependent; this interpretation follows the commonly circulated key.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "bf2997a1f2edae55fdd1d114b990d56176ff7b882eb9a857c51c489661e05914",
       "file": "ugc-net-english-december-2010-paper-ii.html",
       "number": 1,
