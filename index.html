@@ -914,23 +914,15 @@ footer{background:#29252a}
 .nobel-link:hover{background:#4d1928}
 @media(max-width:650px){.nobel-spotlight{padding:36px 0}.nobel-spotlight-inner{grid-template-columns:1fr;gap:22px}.nobel-portrait img{height:270px;max-width:360px;margin:auto}.nobel-portrait span{text-align:center}}
 
-/* ENGLISHFOLIO MONTHLY — external free magazine feature */
-.ef-monthly{padding:54px 0;background:#07383b;color:#f7f1e6;border-top:1px solid #b28a50;border-bottom:1px solid #b28a50}
-.ef-monthly-inner{display:grid;grid-template-columns:minmax(190px,230px) minmax(0,1fr);gap:clamp(28px,5vw,54px);align-items:center;max-width:1040px}
-.ef-monthly-cover{display:block;width:100%;max-width:230px;justify-self:center;border:1px solid rgba(255,255,255,.3);box-shadow:0 12px 30px rgba(0,0,0,.28);transition:transform .25s ease}
-.ef-monthly-cover:hover{transform:translateY(-4px)}
-.ef-monthly-kicker{font:700 11px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e2c17e}
-.ef-monthly-copy h2{font:600 clamp(29px,4vw,40px)/1.16 "Playfair Display",Georgia,serif;color:#fff;margin:10px 0 12px}
-.ef-monthly-copy p{max-width:700px;color:#e1e8e5;margin:0 0 14px}
-.ef-monthly-issue{font:700 11px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#e2c17e;margin-top:18px}
-.ef-monthly-copy h3{font:600 23px/1.25 "Playfair Display",Georgia,serif;color:#fff;margin:5px 0 8px}
-.ef-monthly-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.ef-monthly-actions a{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid #f7f1e6;border-radius:4px;background:#fff;color:#07383b;text-decoration:none;font:700 13px "DM Sans",Arial,sans-serif}
-.ef-monthly-actions a.secondary{background:transparent;color:#fff}
-.ef-monthly-actions a:hover{background:#e2c17e;border-color:#e2c17e;color:#07383b}
-.ef-monthly-credit{font:12px/1.5 "DM Sans",Arial,sans-serif!important;color:#b9ceca!important;margin-top:15px!important}
-@media(max-width:650px){.ef-monthly{padding:38px 0}.ef-monthly-inner{grid-template-columns:1fr;gap:24px;text-align:center}.ef-monthly-cover{max-width:190px}.ef-monthly-actions{justify-content:center}.ef-monthly-copy p{margin-left:auto;margin-right:auto}}
-@media(prefers-reduced-motion:reduce){.ef-monthly-cover{transition:none}}
+/* THE READING ROOM REVIEW — institute-owned publication */
+.rr-review{padding:52px 0;background:#07383b;color:#f7f1e6;border-top:1px solid #b28a50;border-bottom:1px solid #b28a50}
+.rr-review-inner{display:grid;grid-template-columns:minmax(170px,220px) minmax(0,1fr);gap:clamp(26px,5vw,50px);align-items:center;max-width:1040px}
+.rr-review-cover{display:block;width:100%;max-width:220px;justify-self:center;border:1px solid #c9a66a;box-shadow:0 12px 30px #0005}
+.rr-review-copy .eyebrow{color:#e2c17e}.rr-review-copy h2{font:600 clamp(28px,4vw,40px)/1.15 "Playfair Display",Georgia,serif;color:#fff;margin:10px 0}
+.rr-review-copy p{max-width:700px;color:#e1e8e5}.rr-review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.rr-review-actions a{display:inline-block;padding:11px 17px;border:1px solid #f7f1e6;border-radius:4px;background:#fff;color:#07383b;text-decoration:none;font:700 13px Arial,sans-serif}
+.rr-review-actions a.secondary{background:transparent;color:#fff}.rr-review-actions a:hover{background:#e2c17e;color:#07383b;border-color:#e2c17e}
+@media(max-width:650px){.rr-review{padding:36px 0}.rr-review-inner{grid-template-columns:1fr;text-align:center}.rr-review-cover{max-width:175px}.rr-review-actions{justify-content:center}}
 
 </style>
   <link rel="stylesheet" href="assets/editorial.css?v=4">
@@ -1497,7 +1489,7 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
           <a href="#spreadsheet">Study Spreadsheet</a>
           <a href="#method">Study Guide</a>
           <a href="study-materials.html">Study Materials</a>
-          <a href="#englishfolio-monthly">EnglishFolio Monthly</a>
+          <a href="reading-room-review/index.html">The Reading Room Review</a>
         </div>
       </details>
       <details class="nav-menu">
@@ -1554,25 +1546,21 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
   </div>
 </section>
 
-<!-- ENGLISHFOLIO MONTHLY — publisher-hosted free magazine -->
-<section class="ef-monthly" id="englishfolio-monthly" aria-labelledby="ef-monthly-title">
-  <div class="wrap ef-monthly-inner">
-    <a href="https://englishfolio.com/magazine/december-2026/" target="_blank" rel="noopener noreferrer" aria-label="Open EnglishFolio Monthly Issue 2 online">
-      <img class="ef-monthly-cover" src="https://englishfolio.com/magazine/files/englishfolio-monthly-2026-12-cover.jpg" alt="Cover of EnglishFolio Monthly, Issue 2, Gifts and Stories, December 2026" loading="lazy">
+<!-- THE READING ROOM REVIEW — original institute publication -->
+<section class="rr-review" id="the-reading-room-review" aria-labelledby="rr-review-title">
+  <div class="wrap rr-review-inner">
+    <a href="reading-room-review/index.html" aria-label="Read The Reading Room Review, inaugural issue">
+      <img class="rr-review-cover" src="assets/reading-room-review-cover.svg" alt="Original cover of The Reading Room Review, Issue 01, December 2026" loading="lazy">
     </a>
-    <div class="ef-monthly-copy">
-      <div class="ef-monthly-kicker">Free monthly magazine · External publication</div>
-      <h2 id="ef-monthly-title">EnglishFolio Monthly</h2>
-      <p>A magazine of English literature and language for students, teachers and anyone who loves books. Explore poems, essays, close readings, art, classroom ideas and literary puzzles.</p>
-      <div class="ef-monthly-issue">Latest issue · Issue 2 · December 2026</div>
-      <h3>Gifts and Stories</h3>
-      <p>Its Christmas issue brings together Christina Rossetti, Thomas Hardy, Selma Lagerlöf, Charles Dickens and O. Henry, including the complete story “The Gift of the Magi”.</p>
-      <div class="ef-monthly-actions">
-        <a href="https://englishfolio.com/magazine/files/englishfolio-monthly-2026-12-christmas.pdf" target="_blank" rel="noopener noreferrer">Read Issue 2 · PDF (47 pages)</a>
-        <a class="secondary" href="https://englishfolio.com/magazine/" target="_blank" rel="noopener noreferrer">All issues</a>
-        <a class="secondary" href="https://englishfolio.com/magazine/december-2026/" target="_blank" rel="noopener noreferrer">Read online</a>
+    <div class="rr-review-copy">
+      <div class="eyebrow">Our own literary journal · Inaugural edition</div>
+      <h2 id="rr-review-title">The Reading Room Review</h2>
+      <p>A journal of literature, language and ideas, created and published by SHIVA Institute of English. Original essays, close readings, language lessons, classroom practice and UGC NET perspectives—written for our own learning community.</p>
+      <p><strong>Issue 01 · December 2026</strong><br>Reading as an Act of Discovery</p>
+      <div class="rr-review-actions">
+        <a href="reading-room-review/index.html">Read the inaugural issue</a>
+        <a class="secondary" href="reading-room-review/index.html#contents">Explore the contents</a>
       </div>
-      <p class="ef-monthly-credit">Cover and magazine © EnglishFolio. The Reading Room links to the publisher’s free editions; the original files remain hosted by EnglishFolio.</p>
     </div>
   </div>
 </section>
