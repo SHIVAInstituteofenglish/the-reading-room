@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive flowcharts for Jane Eyre: chapter journey, character appearances, story chronology, places and recurring themes.">
+<title>Jane Eyre in Flowcharts | SHIVA Reading Room</title>
+<style>
+:root{--navy:#17283f;--gold:#b48b48;--ivory:#f7f2e8;--paper:#fffdf8;--ink:#29251f;--muted:#756d62;--line:#e3d8c7;--wine:#713447;--green:#467b58}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 Georgia,serif}.top{background:var(--navy);color:#fff;border-bottom:5px solid var(--gold);padding:18px 0}.wrap{width:min(1120px,93%);margin:auto}.top a{color:#f2dfb8}.crumb{font:12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ead7b1}.hero{padding:25px 0 18px}.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a77e3c}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;margin:6px 0}.hero p{color:#e8e1d5;max-width:760px}.main{padding:20px 0 55px}.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px;margin:17px 0;box-shadow:0 4px 16px #31230b08}.card h2{color:var(--navy);margin:3px 0 8px;font-size:25px}.muted{color:var(--muted);font-size:14px}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.btn,button,select{font:700 13px Arial,sans-serif;border-radius:7px;padding:10px 13px;border:1px solid var(--gold);background:var(--gold);color:#17202d;cursor:pointer}.btn{display:inline-block;text-decoration:none}.btn.ghost,button.ghost{background:transparent;color:var(--navy);border-color:var(--line)}.track{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;margin:16px 0}.node{min-width:0;text-align:center;padding:8px 2px;border:1px solid var(--line);border-radius:6px;background:#f2eadc;font:12px Arial,sans-serif;cursor:pointer}.node.active{background:var(--navy);color:#fff;border-color:var(--navy)}.node.read{box-shadow:inset 0 -4px var(--green)}.volumes{display:flex;justify-content:space-between;color:var(--muted);font:11px Arial,sans-serif}.chart{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:stretch;margin-top:16px}.place{padding:13px;border:1px solid var(--line);border-radius:9px;background:#f4eddf;text-align:center}.place b{display:block;color:var(--navy)}.place small{color:var(--muted)}.arrow{text-align:center;color:var(--gold);font-size:22px}.matrix-wrap{overflow-x:auto}.matrix{border-collapse:separate;border-spacing:3px;width:100%;min-width:780px;font:12px Arial,sans-serif}.matrix th{background:#eee5d6;color:var(--navy);padding:6px;position:sticky;top:0}.matrix td{background:#f7f2e8;text-align:center;padding:5px;min-width:20px}.matrix td.hit{background:#477b59;color:white;border-radius:4px}.matrix td.named{background:#e7d8b8;color:#654b20}.matrix .person{text-align:left;white-space:nowrap;font-weight:bold;position:sticky;left:0;background:#eee5d6}.legend{display:flex;gap:16px;flex-wrap:wrap;font:12px Arial,sans-serif;color:var(--muted)}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:#477b59}.dot.named{background:#d8bf8d}.timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.event{border-left:3px solid var(--gold);padding:9px 12px;background:#f5efe4;border-radius:0 7px 7px 0}.event b{display:block;color:var(--navy)}.threads{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.thread{border:1px solid var(--line);border-radius:9px;padding:13px;background:#f5efe4}.thread h3{font-size:16px;color:var(--navy);margin:0 0 6px}.thread p{font-size:13px;margin:0 0 8px}.thread .mini{display:grid;grid-template-columns:repeat(13,1fr);gap:3px}.mini i{height:9px;border-radius:2px;background:#e2d8c8}.mini i.on{background:var(--wine)}.chapterbox{background:#f4eddf;padding:15px;border-radius:9px;margin-top:12px}.chapterbox h3{margin:0;color:var(--navy)}.chain{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.chain span{padding:5px 8px;border-radius:5px;background:#e9dfcf;font:12px Arial,sans-serif}.chain span.current{background:var(--navy);color:white}.footer{background:var(--navy);color:#eee;text-align:center;padding:24px;font-size:13px}@media(max-width:750px){.track{grid-template-columns:repeat(7,1fr)}.chart{grid-template-columns:repeat(2,1fr)}.threads{grid-template-columns:1fr}.timeline{grid-template-columns:1fr}.card{padding:16px}}
+</style></head><body>
+<header class="top"><div class="wrap"><div class="crumb"><a href="index.html">Prose Library</a> / <a href="jane-eyre.html">Jane Eyre</a> / Flowcharts</div><div class="hero"><div class="eyebrow">SHIVA Institute of English · Flow of Literature</div><h1>Jane Eyre in flowcharts</h1><p>Charlotte Brontë · 1847 · 38 chapters in three volumes. Explore the novel through its places, characters, chronology and recurring ideas. Select a chapter to focus the charts and reveal its reading note.</p><div class="controls"><a class="btn" href="jane-eyre.html">← Return to the book</a><button class="ghost" id="reset" type="button">Reset chapter view</button></div></div></div></header>
+<main class="wrap main">
+<section class="card"><div class="eyebrow">Your reading journey</div><h2>Chapter map</h2><p class="muted">Choose a chapter. Green marks are your locally saved reading progress from the Jane Eyre book page; this chart does not hide later plot information.</p><div class="volumes"><span>Volume I · 1–15</span><span>Volume II · 16–26</span><span>Volume III · 27–38</span></div><div class="track" id="chapterTrack"></div><div class="chapterbox" id="chapterNote"><h3>Chapter 1 · Gateshead</h3><p>Jane's exclusion from the Reed household erupts into open conflict with John Reed and the red-room punishment.</p></div></section>
+<section class="card"><div class="eyebrow">Places in the novel</div><h2>Jane's journey through space</h2><p class="muted">The settings form both a geographical route and a sequence of changing emotional and social conditions.</p><div class="chart"><div class="place"><b>Gateshead</b><small>Childhood · exclusion</small></div><div class="place"><b>Lowood</b><small>Education · friendship</small></div><div class="place"><b>Thornfield</b><small>Work · love · secrecy</small></div><div class="place"><b>Moor House</b><small>Refuge · kinship · duty</small></div><div class="place"><b>Ferndean</b><small>Return · chosen union</small></div></div><p class="muted">The route is not a simple upward progression: Jane repeatedly has to leave a place when belonging would cost her freedom or conscience.</p></section>
+<section class="card"><div class="eyebrow">The whole book at a glance</div><h2>Three volumes, thirty-eight chapters</h2><p class="muted">Select any numbered point above to move through the narrative. The labels below identify the principal movements of the story.</p><div class="chain" id="milestones"></div></section>
+<section class="card"><div class="eyebrow">People and relationships</div><h2>Character appearance map</h2><p class="muted">This study map highlights central figures across broad narrative sections; it is an interpretive guide, not a paragraph-level concordance. A filled cell means the character is important in that section.</p><div class="legend"><span><i class="dot"></i>Central presence</span><span><i class="dot named"></i>Important reference / connection</span></div><div class="matrix-wrap"><table class="matrix" id="peopleMap"></table></div></section>
+<section class="card"><div class="eyebrow">When things happened</div><h2>Story chronology and the order of telling</h2><p class="muted">The novel is narrated retrospectively. The following sequence gathers the principal earlier events that shape Jane's present, then contrasts them with the chapter order.</p><div class="timeline">
+<div class="event"><b>Before Jane's birth</b>Her parents' marriage joins different social circumstances; family history later explains her inheritance and kinship.</div>
+<div class="event"><b>Jane's infancy</b>Her parents die; Mr Reed brings the orphaned child to Gateshead.</div>
+<div class="event"><b>Jane's childhood</b>Mr Reed dies; Jane remains dependent on Mrs Reed's household and is sent to Lowood.</div>
+<div class="event"><b>Before Thornfield</b>Rochester's marriage to Bertha and his travels create the secret at the centre of the Gothic plot.</div>
+<div class="event"><b>Jane's adulthood</b>She becomes a teacher, then governess at Thornfield, where her attachment to Rochester grows.</div>
+<div class="event"><b>The interrupted wedding</b>The revelation of Rochester's existing marriage forces Jane to leave Thornfield.</div>
+<div class="event"><b>At Moor House</b>Jane discovers her family connection and inheritance; St John asks her to join his missionary life.</div>
+<div class="event"><b>The return</b>Jane goes back to Rochester after Thornfield's destruction; the story concludes at Ferndean.</div>
+</div><p class="muted">These are broad narrative landmarks rather than a claim that every relative date in the novel can be fixed to an exact calendar year.</p></section>
+<section class="card"><div class="eyebrow">Threads through the book</div><h2>Six recurring themes</h2><p class="muted">A theme can be present in several chapters even when the chapter does not name it directly. These chapter ranges are reading prompts, not automated textual counts.</p><div class="threads" id="threads"></div></section>
+<section class="card"><div class="eyebrow">Chapter-by-chapter chain</div><h2>Follow the narrative</h2><p class="muted">Each chapter is reduced to a short event-and-meaning note. For full summaries, explanations and reading text, return to the main book page.</p><div id="chapterList"></div></section>
+</main><footer class="footer">THE READING ROOM · SHIVA INSTITUTE OF ENGLISH<br>Jane Eyre · Flow of Literature</footer>
+<script>
+const notes=[
+["Gateshead","Jane is excluded from the Reed household, fights back against John and is sent to the red-room."],
+["The red-room","The locked room intensifies Jane's fear and sense of injustice; she faints."],
+["A possible escape","Mr Lloyd's visit raises the possibility of school and a different future."],
+["Confronting Mrs Reed","Jane denounces the injustice she has endured; Brocklehurst arranges her schooling."],
+["The road to Lowood","Jane arrives at the austere institution and begins a new phase of life."],
+["Helen Burns","Jane's friendship with Helen introduces a contrasting philosophy of patience and forgiveness."],
+["Public humiliation","Brocklehurst shames Jane and exposes the school's punitive discipline."],
+["Miss Temple's inquiry","Jane's name is cleared through fair hearing and truthful testimony."],
+["Loss at Lowood","Helen dies during the epidemic; Jane experiences grief and spiritual questioning."],
+["A new beginning","After years at Lowood, Jane seeks employment beyond the school."],
+["Thornfield Hall","Jane joins the household as governess and meets Mrs Fairfax."],
+["A desire for a wider life","Jane reflects on women's restricted opportunities and hears a mysterious laugh."],
+["Rochester arrives","Jane and Rochester begin an unusual conversation and relationship."],
+["Conversation and disclosure","Rochester tests Jane's judgement and shares parts of his past."],
+["The fire","Jane rescues Rochester from a fire whose cause remains uncertain."],
+["An uneasy explanation","The strange laughter and Grace Poole deepen the mystery of Thornfield."],
+["The house party","Rochester's fashionable guests arrive, including Blanche Ingram."],
+["Jealousy and observation","Jane watches the social performance at Thornfield and struggles with jealousy."],
+["The disguised visitor","A fortune-teller probes Jane's feelings; disguise complicates truth."],
+["The wounded visitor","Mr Mason is injured in the house, revealing the danger of its secret."],
+["Return to Gateshead","Jane visits the dying Mrs Reed and confronts the past."],
+["Back to Thornfield","Jane returns, aware of her emotional attachment to Rochester."],
+["The proposal","Rochester proposes; Jane accepts, while the damaged chestnut tree foreshadows rupture."],
+["Love and independence","Jane resists being remade as a dependent ornament."],
+["The warning dream","A disturbing dream and an apparition unsettle the eve of the wedding."],
+["The interrupted marriage","The wedding stops when Rochester's existing marriage is revealed."],
+["Conscience and flight","Jane refuses to become Rochester's hidden partner and leaves."],
+["On the moors","Exhausted and destitute, Jane is taken in by the Rivers family."],
+["A new household","Jane recovers at Moor House and begins to know her benefactors."],
+["Sisters and St John","Diana and Mary offer companionship; St John remains controlled and reserved."],
+["Village teaching","Jane takes up work at a small school."],
+["Art and vocation","Jane's abilities attract St John's attention; questions of purpose intensify."],
+["Inheritance and kinship","Jane learns she has an uncle's fortune and shares it with her cousins."],
+["The missionary proposal","St John asks Jane to marry him and accompany him to India; she refuses."],
+["The call","Jane hears Rochester's voice and decides to return."],
+["The ruined house","Thornfield has burned; Rochester now lives at Ferndean."],
+["Ferndean reunion","Jane and Rochester meet again and reconcile."],
+["A chosen future","Jane recounts married life and the later course of the Rivers family."]
+];
+const milestones=[["1–4","Gateshead"],["5–10","Lowood"],["11–20","Thornfield: arrival and mystery"],["21–26","Return and proposal"],["27–28","Flight"],["29–35","Moor House and inheritance"],["36–38","Ferndean and resolution"]];
+const people=[
+["Jane",[[1,38,"all"]]],["Mrs Reed",[[1,4,"all"]]],["John Reed",[[1,4,"all"]]],["Bessie",[[1,5,"some"]]],["Mr Brocklehurst",[[4,8,"some"]]],["Miss Temple",[[5,10,"all"]]],["Helen Burns",[[6,9,"all"]]],["Mrs Fairfax",[[11,20,"some"]]],["Adèle",[[11,20,"some"]]],["Mr Rochester",[[13,27,"all"],[36,38,"all"]]],["Grace Poole",[[15,26,"some"]]],["Blanche Ingram",[[17,19,"all"]]],["Mr Mason",[[20,26,"some"]]],["Bertha Mason",[[25,27,"some"],[36,36,"some"]]],["St John Rivers",[[29,35,"all"]]],["Diana and Mary",[[29,35,"some"]]],["Rosamond Oliver",[[31,33,"some"]]]
+];
+const themeData=[
+["Home and kin","Family, belonging, inheritance and the search for a place where Jane can live with dignity.",[1,4,21,28,29,33,37,38]],
+["Freedom and confinement","Locked rooms, institutional discipline, social restriction, escape and chosen independence.",[1,2,5,7,12,27,28,34,35]],
+["Faith and duty","Religious teaching, conscience, forgiveness, spiritual vocation and the limits of imposed duty.",[6,8,9,27,30,34,35,38]],
+["Feeling and judgement","The effort to balance passion with reason, self-respect and moral principle.",[6,14,18,23,24,27,34,35,37]],
+["Dreams, signs and voices","Uncanny laughter, dreams, omens, fire and the mysterious call across distance.",[2,12,15,16,20,25,26,35,36]],
+["Money and rank","Dependence, class, paid work, social display, inheritance and material independence.",[1,4,7,10,11,17,18,24,31,33]]
+];
+const track=document.getElementById('chapterTrack'),note=document.getElementById('chapterNote'),list=document.getElementById('chapterList');
+function selectChapter(n){document.querySelectorAll('.node').forEach(x=>x.classList.toggle('active',+x.dataset.n===n));note.innerHTML='<h3>Chapter '+n+' · '+notes[n-1][0]+'</h3><p>'+notes[n-1][1]+'</p>';document.querySelectorAll('.chapter-row').forEach(x=>x.hidden=+x.dataset.n!==n)}
+for(let n=1;n<=38;n++){let b=document.createElement('button');b.className='node';b.textContent=n;b.dataset.n=n;b.addEventListener('click',()=>selectChapter(n));track.appendChild(b)}
+milestones.forEach(([range,label])=>{let s=document.createElement('span');s.textContent=range+' · '+label;document.getElementById('milestones').appendChild(s)});
+people.forEach(([name,ranges])=>{let tr=document.createElement('tr'),th=document.createElement('td');th.className='person';th.textContent=name;tr.appendChild(th);for(let n=1;n<=38;n++){let td=document.createElement('td'),kind='';for(const [a,b,type] of ranges)if(n>=a&&n<=b){kind=type;break}if(kind)td.className=kind==='all'?'hit':'named';td.title=name+' · Chapter '+n+(kind?' · '+(kind==='all'?'central presence':'important connection'):'');td.textContent=kind?(kind==='all'?'●':'·'):'';tr.appendChild(td)}document.getElementById('peopleMap').appendChild(tr)});
+themeData.forEach(([name,desc,chapters])=>{let d=document.createElement('div');d.className='thread';let h=document.createElement('h3');h.textContent=name;let p=document.createElement('p');p.textContent=desc;let mini=document.createElement('div');mini.className='mini';for(let n=1;n<=38;n++){let i=document.createElement('i');if(chapters.includes(n))i.className='on';i.title='Chapter '+n;mini.appendChild(i)}d.append(h,p,mini);document.getElementById('threads').appendChild(d)});
+notes.forEach(([title,desc],i)=>{let d=document.createElement('article');d.className='chapter-row';d.dataset.n=i+1;d.innerHTML='<h3>Chapter '+(i+1)+' · '+title+'</h3><p>'+desc+'</p>';list.appendChild(d)});
+document.getElementById('reset').addEventListener('click',()=>selectChapter(1));selectChapter(1);
+try{const saved=JSON.parse(localStorage.getItem('siei-jane-eyre-progress-v1')||'{}');document.querySelectorAll('.node').forEach(b=>{if(saved[+b.dataset.n])b.classList.add('read')})}catch(e){}
+</script></body></html>
