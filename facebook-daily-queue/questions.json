@@ -103982,6 +103982,166 @@
       "status": "pending"
     },
     {
+      "id": "8e94d1d36e5784734c1cc84526c02cba6a5471a0d21652d7b5d79f0debd493f8",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 1,
+      "question": "The children played **outside**.",
+      "options": [
+        "Adverb",
+        "Adjective",
+        "Noun",
+        "Preposition"
+      ],
+      "answerIndex": 0,
+      "explanation": "“Outside” tells where they played; it modifies the verb “played.”",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b3ed98ba074fc339d7a7f7c80e2461ddbc4267876b9cb4a49413979f72ba30df",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 2,
+      "question": "The **bright** moon lit the path.",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Verb",
+        "Pronoun"
+      ],
+      "answerIndex": 0,
+      "explanation": "“Bright” describes the noun “moon.”",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "77642bfcca6a05bfddd157759113be5b08605a2fe86bbd9fa031a43c72f3cd74",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 3,
+      "question": "Maya **quickly** finished her work.",
+      "options": [
+        "Adverb",
+        "Adjective",
+        "Conjunction",
+        "Noun"
+      ],
+      "answerIndex": 0,
+      "explanation": "“Quickly” modifies the verb “finished.”",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4746bf9edf5267f425bb3e49b7f47d11b54c9ce38a3e11ed5e78a4aa201f1621",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 4,
+      "question": "We waited **because** it was raining.",
+      "options": [
+        "Preposition",
+        "Conjunction",
+        "Interjection",
+        "Pronoun"
+      ],
+      "answerIndex": 1,
+      "explanation": "“Because” introduces a subordinate clause and links it to the main clause.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "77dffee5b1d7dc6e1d02ab45e8e6570f9ac1ad0383b5acedf7560e2db7b795c8",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 5,
+      "question": "**They** arrived before noon.",
+      "options": [
+        "Noun",
+        "Determiner",
+        "Pronoun",
+        "Adverb"
+      ],
+      "answerIndex": 2,
+      "explanation": "“They” is a personal pronoun standing for people.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d11ee79335f7ae9fb418549731c5273214bf8280d5169c3a3083dc3943f46f11",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 6,
+      "question": "The keys are **under** the cushion.",
+      "options": [
+        "Conjunction",
+        "Preposition",
+        "Adjective",
+        "Verb"
+      ],
+      "answerIndex": 1,
+      "explanation": "“Under” expresses the spatial relationship between the keys and cushion.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2fb8299050ab1f46879b762f6a075ad2e0b3c879079fa1010883dc32e5168025",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 7,
+      "question": "She **writes** every evening.",
+      "options": [
+        "Noun",
+        "Adjective",
+        "Verb",
+        "Determiner"
+      ],
+      "answerIndex": 2,
+      "explanation": "“Writes” expresses an action.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e34980f19168c83b9369924c6fb9fd4322b150f8383362aefdd94848bede7cc2",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 8,
+      "question": "I bought **an** umbrella.",
+      "options": [
+        "Pronoun",
+        "Preposition",
+        "Determiner",
+        "Adverb"
+      ],
+      "answerIndex": 2,
+      "explanation": "“An” is an article/determiner introducing the noun “umbrella.”",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5b478801b124598303bb7e7a59a3ef70931ec11e441b2a60c8e3959f4902c957",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 9,
+      "question": "The **committee** reached a decision.",
+      "options": [
+        "Verb",
+        "Noun",
+        "Adverb",
+        "Conjunction"
+      ],
+      "answerIndex": 1,
+      "explanation": "“Committee” names a group and functions as a noun.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ed1cd4bca87a364ae9db101e6d8f075394d7879e521c452aeb73d0231558dfa6",
+      "file": "teachers/parts-of-speech-game-play/index.html",
+      "number": 10,
+      "question": "He is tired, **but** he continued.",
+      "options": [
+        "Interjection",
+        "Preposition",
+        "Conjunction",
+        "Adjective"
+      ],
+      "answerIndex": 2,
+      "explanation": "“But” joins two clauses and signals contrast.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "a918edc4e044f2ec5375936067055f5a9dd416a653616dc5226935c343123eb3",
       "file": "teaching-aptitude.html",
       "number": 1,
