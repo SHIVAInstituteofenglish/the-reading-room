@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A carefully sourced collection of quotations on literature, poetry, reading, writing, education and life at SHIVA Institute of English.">
+<title>Quotations &amp; Literary Wisdom | The Reading Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#252832;--muted:#69717b;--paper:#f7f6f2;--card:#fff;--wine:#57283b;--gold:#b28a50;--line:#e7e1d9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "DM Sans",Arial,sans-serif}
+a{color:var(--wine)}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}.top{display:flex;align-items:center;gap:14px;padding:15px 0}.logo{width:54px;height:54px;object-fit:contain}.brand{font:600 19px "Playfair Display",Georgia,serif;color:var(--wine)}.brand small{display:block;font:10px "DM Sans",Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.back{margin-left:auto;text-decoration:none;font-size:13px;font-weight:600}
+.hero{padding:68px 0 52px;background:linear-gradient(120deg,#f0e7d8,#fbfaf7 68%,#eee4d7);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font:500 clamp(36px,6vw,60px)/1.08 "Playfair Display",Georgia,serif;color:var(--wine);margin:12px 0}
+.lead{max-width:760px;color:var(--muted);font-size:18px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 16px;font-size:13px}.stat strong{color:var(--wine);font-size:18px;margin-right:5px}
+main{padding:36px 0 70px}.toolbar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-bottom:24px}.toolbar input,.toolbar select{width:100%;min-height:46px;padding:10px 13px;border:1px solid #d9d1c7;border-radius:7px;background:#fff;color:var(--ink);font:14px "DM Sans",Arial,sans-serif}
+.section-intro{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:25px 0 15px}.section-intro h2{font:500 26px "Playfair Display",Georgia,serif;color:var(--wine);margin:0}.section-intro p{font-size:12px;color:var(--muted);margin:0}
+.quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.quote-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;min-height:230px;box-shadow:0 5px 18px rgba(40,30,30,.035)}
+.quote-mark{font:42px Georgia,serif;line-height:.8;color:var(--gold)}.quote-text{font:500 19px/1.5 "Playfair Display",Georgia,serif;color:#342d31;margin:13px 0 18px}.quote-author{font-weight:700;color:var(--wine);margin-top:auto}.quote-work{font-size:13px;color:var(--muted)}.quote-source{font-size:12px;margin-top:9px}.quote-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.quote-actions button{border:1px solid #dfd3c4;border-radius:5px;padding:7px 10px;background:#fbf8f2;color:var(--wine);font:600 12px "DM Sans",Arial,sans-serif;cursor:pointer}.quote-actions button:hover{background:#f1e7d9}
+.empty{padding:35px;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:9px;color:var(--muted);grid-column:1/-1}
+.editorial{margin-top:32px;padding:22px 24px;background:#efe8dc;border-left:3px solid var(--gold);border-radius:4px;color:#514b45;font-size:14px}
+footer{background:#302a2a;color:#f7f1e6;text-align:center;padding:25px 12px;font-size:13px}
+@media(max-width:700px){.toolbar{grid-template-columns:1fr}.quote-grid{grid-template-columns:1fr}.hero{padding:48px 0}.top{flex-wrap:wrap}.back{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<header><div class="top wrap"><img class="logo" src="SHIVA.png" alt="SHIVA Institute of English logo"><div class="brand">The Reading Room<small>SHIVA Institute of English</small></div><a class="back" href="index.html">← Back to The Reading Room</a></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">Literary Library · A curated reference collection</div><h1>Quotations &amp;<br>Literary Wisdom</h1><p class="lead">Words worth remembering. Ideas worth revisiting. Explore memorable quotations on reading, writing, poetry, literature, education, language, art and life—with author, work and source details.</p><div class="stats"><div class="stat"><strong>50</strong> quotations in this collection</div><div class="stat"><strong>A–Z</strong> searchable authors</div><div class="stat"><strong>Source-led</strong> editorial approach</div></div></div></section>
+<main class="wrap">
+<div class="section-intro"><h2>Explore the collection</h2><p id="result-count" aria-live="polite">Showing 50 quotations</p></div>
+<div class="toolbar"><input id="search" type="search" placeholder="Search quotation, author, work or keyword…" aria-label="Search quotations"><select id="category" aria-label="Filter by subject"><option value="">All subjects</option><option>Reading &amp; Education</option><option>Poetry &amp; Imagination</option><option>Writing &amp; Style</option><option>Literature &amp; Society</option><option>Art &amp; Aesthetics</option><option>Language &amp; Words</option><option>Life &amp; Philosophy</option></select><select id="author" aria-label="Filter by author"><option value="">All authors</option></select></div>
+<div id="quotes" class="quote-grid"></div>
+<div class="editorial"><strong>How this collection is built.</strong> A quotation earns its place only when its wording can be connected to a source that records where it came from: the writer’s own text, a letter or essay, a speech record, or a cited scholarly/reference entry. Source links are provided as verification leads; where possible, consult the original work or a reliable edition. Popular attributions and circulating versions should be checked before academic citation.</div>
+</main>
+<footer><div><strong>THE READING ROOM · SHIVA INSTITUTE OF ENGLISH</strong></div><div>Read thoughtfully. Write precisely. Keep asking questions.</div><div><a href="index.html" style="color:#f0d8a8">Home</a> · <a href="literature-library.html" style="color:#f0d8a8">Literary Library</a></div></footer>
+<script>
+const quotations = [
+{q:"Education is the most powerful weapon we can use to change the world.",a:"Nelson Mandela",w:"Speech at the launch of Mindset Network, 2003",s:"https://en.wikiquote.org/wiki/Nelson_Mandela",c:"Reading & Education"},
+{q:"A woman must have money and a room of her own if she is to write fiction.",a:"Virginia Woolf",w:"A Room of One's Own, 1929",s:"https://en.wikiquote.org/wiki/Virginia_Woolf",c:"Writing & Style"},
+{q:"Reading maketh a full man; conference a ready man; and writing an exact man.",a:"Francis Bacon",w:"Of Studies, 1625",s:"https://en.wikiquote.org/wiki/Francis_Bacon",c:"Reading & Education"},
+{q:"Read not to contradict and confute, nor to believe and take for granted, nor to find talk and discourse, but to weigh and consider.",a:"Francis Bacon",w:"Of Studies, 1625",s:"https://en.wikiquote.org/wiki/Francis_Bacon",c:"Reading & Education"},
+{q:"Poets are the unacknowledged legislators of the world.",a:"Percy Bysshe Shelley",w:"A Defence of Poetry, 1821",s:"https://en.wikiquote.org/wiki/Percy_Bysshe_Shelley",c:"Poetry & Imagination"},
+{q:"Poetry is the spontaneous overflow of powerful feelings: it takes its origin from emotion recollected in tranquility.",a:"William Wordsworth",w:"Preface to Lyrical Ballads, 1800",s:"https://en.wikiquote.org/wiki/William_Wordsworth",c:"Poetry & Imagination"},
+{q:"A good book is the precious life-blood of a master spirit, embalmed and treasured up on purpose to a life beyond life.",a:"John Milton",w:"Areopagitica, 1644",s:"https://www.gutenberg.org/ebooks/608",c:"Reading & Education"},
+{q:"A poet soaring in the high reason of his fancies, with his garland and singing robes about him.",a:"John Milton",w:"The Reason of Church Government, 1641",s:"https://en.wikiquote.org/wiki/John_Milton",c:"Poetry & Imagination"},
+{q:"He who would not be frustrate of his hope to write well hereafter in laudable things ought himself to be a true poem.",a:"John Milton",w:"An Apology for Smectymnuus, 1642",s:"https://en.wikiquote.org/wiki/John_Milton",c:"Writing & Style"},
+{q:"A book must be the axe for the frozen sea inside us.",a:"Franz Kafka",w:"Letter to Oskar Pollak, 1904",s:"https://en.wikiquote.org/wiki/Franz_Kafka",c:"Reading & Education"},
+{q:"If I feel physically as if the top of my head were taken off, I know that is poetry.",a:"Emily Dickinson",w:"Letter to T. W. Higginson, 1870",s:"https://en.wikiquote.org/wiki/Emily_Dickinson",c:"Poetry & Imagination"},
+{q:"If you find a book you really want to read but it hasn't been written yet, then you must write it.",a:"Toni Morrison",w:"Talk to the Ohio Arts Council, 1981",s:"https://en.wikiquote.org/wiki/Toni_Morrison",c:"Writing & Style"},
+{q:"Poetry is at bottom a criticism of life.",a:"Matthew Arnold",w:"Essays in Criticism, Second Series, 1888",s:"https://en.wikiquote.org/wiki/Matthew_Arnold",c:"Poetry & Imagination"},
+{q:"The best poetry will be found to have a power of forming, sustaining, and delighting us, as nothing else can.",a:"Matthew Arnold",w:"The Study of Poetry, 1880",s:"https://en.wikiquote.org/wiki/Matthew_Arnold",c:"Poetry & Imagination"},
+{q:"Poetry is simply the most beautiful, impressive and widely effective mode of saying things, and hence its importance.",a:"Matthew Arnold",w:"Essays in Criticism, 1865",s:"https://en.wikiquote.org/wiki/Matthew_Arnold",c:"Poetry & Imagination"},
+{q:"The only end of writing is to enable the readers better to enjoy life, or better to endure it.",a:"Samuel Johnson",w:"Review of Soame Jenyns' A Free Enquiry",s:"https://en.wikiquote.org/wiki/Samuel_Johnson",c:"Writing & Style"},
+{q:"No place affords a more striking conviction of the vanity of human hopes than a public library.",a:"Samuel Johnson",w:"The Rambler, No. 106, 1751",s:"https://en.wikiquote.org/wiki/Samuel_Johnson",c:"Reading & Education"},
+{q:"In order that all men may be taught to speak truth, it is necessary that all likewise should learn to hear it.",a:"Samuel Johnson",w:"The Rambler, No. 96, 1751",s:"https://en.wikiquote.org/wiki/Samuel_Johnson",c:"Language & Words"},
+{q:"Books that you may carry to the fire, and hold readily in your hand, are the most useful after all.",a:"Samuel Johnson",w:"Recorded in Hawkins's Life of Johnson, 1787",s:"https://en.wikiquote.org/wiki/Samuel_Johnson",c:"Reading & Education"},
+{q:"Prose = words in their best order; poetry = the best words in the best order.",a:"Samuel Taylor Coleridge",w:"Table Talk, 1827",s:"https://www.gutenberg.org/ebooks/8489",c:"Writing & Style"},
+{q:"The poet is not only the man made to solve the riddle of the universe, but he is also the man who feels where it is not solved.",a:"Samuel Taylor Coleridge",w:"Lectures on Shakespeare and Milton, 1811",s:"https://en.wikiquote.org/wiki/Samuel_Taylor_Coleridge",c:"Poetry & Imagination"},
+{q:"Poetry should be great and unobtrusive, a thing which enters into one's soul, and does not startle it or amaze it with itself, but with its subject.",a:"John Keats",w:"Letter to John Hamilton Reynolds, 1818",s:"https://en.wikiquote.org/wiki/John_Keats",c:"Poetry & Imagination"},
+{q:"The poet ... nothing affirmeth, and therefore never lieth.",a:"Philip Sidney",w:"The Defence of Poesy, 1595",s:"https://en.wikiquote.org/wiki/Philip_Sidney",c:"Poetry & Imagination"},
+{q:"Proper words in proper places, make the true definition of a style.",a:"Jonathan Swift",w:"Letter to a Young Clergyman, 1720",s:"https://en.wikiquote.org/wiki/Jonathan_Swift",c:"Writing & Style"},
+{q:"Literature is the effort of man to indemnify himself for the wrongs of his condition.",a:"Ralph Waldo Emerson",w:"The Dial, 1841",s:"https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson",c:"Literature & Society"},
+{q:"Poetry teaches the enormous force of a few words, and, in proportion to the inspiration, checks loquacity.",a:"Ralph Waldo Emerson",w:"Parnassus, Preface, 1874",s:"https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson",c:"Poetry & Imagination"},
+{q:"How vain it is to sit down to write when you have not stood up to live.",a:"Henry David Thoreau",w:"Journal, 1851",s:"https://en.wikiquote.org/wiki/Henry_David_Thoreau",c:"Writing & Style"},
+{q:"Let us not underrate the value of a fact; it will one day flower in a truth.",a:"Henry David Thoreau",w:"Natural History of Massachusetts, 1842",s:"https://en.wikiquote.org/wiki/Henry_David_Thoreau",c:"Life & Philosophy"},
+{q:"We work in the dark, we do what we can, we give what we have. Our doubt is our passion and our passion is our task. The rest is the madness of art.",a:"Henry James",w:"The Middle Years, 1893",s:"https://en.wikiquote.org/wiki/Henry_James",c:"Art & Aesthetics"},
+{q:"It takes a great deal of history to produce a little literature.",a:"Henry James",w:"Hawthorne, 1879",s:"https://en.wikiquote.org/wiki/Henry_James",c:"Literature & Society"},
+{q:"A poem is true if it hangs together. Information points to something else. A poem points to nothing but itself.",a:"E. M. Forster",w:"Anonymity: An Enquiry, 1951",s:"https://en.wikiquote.org/wiki/E._M._Forster",c:"Poetry & Imagination"},
+{q:"Genuine poetry can communicate before it is understood.",a:"T. S. Eliot",w:"Dante, 1929",s:"https://en.wikiquote.org/wiki/T._S._Eliot",c:"Poetry & Imagination"},
+{q:"Writing free verse is like playing tennis with the net down.",a:"Robert Frost",w:"Address at Milton Academy, 1935",s:"https://en.wikiquote.org/wiki/Robert_Frost",c:"Writing & Style"},
+{q:"Reading ... is an activity subsequent to writing: more resigned, more civil, more intellectual.",a:"Jorge Luis Borges",w:"A Universal History of Infamy, Preface, 1935",s:"https://en.wikiquote.org/wiki/Jorge_Luis_Borges",c:"Reading & Education"},
+{q:"Poetry is the encounter of the reader with the book, the discovery of the book.",a:"Jorge Luis Borges",w:"Lecture on the Divine Comedy, 1977",s:"https://en.wikiquote.org/wiki/Jorge_Luis_Borges",c:"Poetry & Imagination"},
+{q:"Like all those possessing a library, Aurelian was aware that he was guilty of not knowing his in its entirety.",a:"Jorge Luis Borges",w:"The Theologians, 1964",s:"https://en.wikiquote.org/wiki/Jorge_Luis_Borges",c:"Reading & Education"},
+{q:"If you shut your door to all errors truth will be shut out.",a:"Rabindranath Tagore",w:"Stray Birds, 1916",s:"https://en.wikiquote.org/wiki/Rabindranath_Tagore",c:"Life & Philosophy"},
+{q:"A mind all logic is like a knife all blade. It makes the hand bleed that uses it.",a:"Rabindranath Tagore",w:"Stray Birds, 1916",s:"https://en.wikiquote.org/wiki/Rabindranath_Tagore",c:"Life & Philosophy"},
+{q:"Words are, of course, the most powerful drug used by mankind.",a:"Rudyard Kipling",w:"Speech, reported in The Times, 1923",s:"https://en.wikiquote.org/wiki/Rudyard_Kipling",c:"Language & Words"},
+{q:"Poetry = heightened talking. Novel = heightened story. Painting = heightened seeing.",a:"Philip Larkin",w:"Letter, 1941",s:"https://en.wikiquote.org/wiki/Philip_Larkin",c:"Art & Aesthetics"},
+{q:"Every word is like an unnecessary stain on silence and nothingness.",a:"Samuel Beckett",w:"Interview in Vogue, 1969",s:"https://en.wikiquote.org/wiki/Samuel_Beckett",c:"Language & Words"},
+{q:"It is difficult for a woman to define her feelings in language which is chiefly made by men to express theirs.",a:"Thomas Hardy",w:"Far from the Madding Crowd, 1874",s:"https://en.wikiquote.org/wiki/Thomas_Hardy",c:"Literature & Society"},
+{q:"If art does not enlarge men's sympathies, it does nothing morally.",a:"George Eliot",w:"Letter to Charles Bray, 1859",s:"https://en.wikiquote.org/wiki/George_Eliot",c:"Art & Aesthetics"},
+{q:"The opinion that art should have nothing to do with politics is itself a political attitude.",a:"George Orwell",w:"Why I Write, 1946",s:"https://en.wikiquote.org/wiki/George_Orwell",c:"Literature & Society"},
+{q:"Proverbs are the palm-oil with which words are eaten.",a:"Chinua Achebe",w:"Things Fall Apart, 1958",s:"https://en.wikiquote.org/wiki/Chinua_Achebe",c:"Language & Words"},
+{q:"We are all in the gutter, but some of us are looking at the stars.",a:"Oscar Wilde",w:"Lady Windermere's Fan, 1892",s:"https://en.wikiquote.org/wiki/Oscar_Wilde",c:"Life & Philosophy"},
+{q:"Brevity is the soul of wit.",a:"William Shakespeare",w:"Hamlet, Act II, Scene ii",s:"https://en.wikiquote.org/wiki/Hamlet",c:"Writing & Style"},
+{q:"It is a truth universally acknowledged that a single man in possession of a good fortune must be in want of a wife.",a:"Jane Austen",w:"Pride and Prejudice, 1813",s:"https://en.wikiquote.org/wiki/Jane_Austen",c:"Literature & Society"},
+{q:"Without courage we cannot practice any other virtue with consistency. We can't be kind, true, merciful, generous, or honest.",a:"Maya Angelou",w:"Quoted in USA Today, 1988",s:"https://en.wikiquote.org/wiki/Maya_Angelou",c:"Life & Philosophy"},
+{q:"It is a poor thing for the writer to take on that which he doesn't understand.",a:"Anton Chekhov",w:"Letter to A. S. Suvorin, 1888",s:"https://en.wikiquote.org/wiki/Anton_Chekhov",c:"Writing & Style"}
+];
+const search=document.getElementById('search'), category=document.getElementById('category'), author=document.getElementById('author'), grid=document.getElementById('quotes'), count=document.getElementById('result-count');
+[...new Set(quotations.map(x=>x.a))].sort().forEach(name=>{const o=document.createElement('option');o.value=name;o.textContent=name;author.append(o)});
+function render(){const term=search.value.trim().toLowerCase(),cat=category.value,who=author.value;const list=quotations.filter(x=>(!cat||x.c===cat)&&(!who||x.a===who)&&(!term||[x.q,x.a,x.w,x.c].join(' ').toLowerCase().includes(term)));count.textContent='Showing '+list.length+' of '+quotations.length+' quotations';grid.replaceChildren();if(!list.length){const e=document.createElement('div');e.className='empty';e.textContent='No quotations match your search. Try another word or clear a filter.';grid.append(e);return}list.forEach(x=>{const card=document.createElement('article');card.className='quote-card';const mark=document.createElement('div');mark.className='quote-mark';mark.textContent='“';const q=document.createElement('p');q.className='quote-text';q.textContent=x.q;const a=document.createElement('div');a.className='quote-author';a.textContent='— '+x.a;const w=document.createElement('div');w.className='quote-work';w.textContent=x.w;const cat=document.createElement('div');cat.className='quote-work';cat.textContent=x.c;const src=document.createElement('a');src.className='quote-source';src.href=x.s;src.target='_blank';src.rel='noopener noreferrer';src.textContent='View source ↗';const actions=document.createElement('div');actions.className='quote-actions';const copy=document.createElement('button');copy.type='button';copy.textContent='Copy quotation';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('“'+x.q+'” — '+x.a+' ('+x.w+')');copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy quotation',1500)}catch{copy.textContent='Copy unavailable'}});actions.append(copy);card.append(mark,q,a,w,cat,src,actions);grid.append(card)})}
+[search,category,author].forEach(el=>el.addEventListener(el===search?'input':'change',render));render();
+</script>
+</body>
+</html>
