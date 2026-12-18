@@ -20,6 +20,21 @@ section{padding:46px 0}.section-head{margin-bottom:22px}.section-head .eyebrow{c
 .searchbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}.searchbar input,.searchbar select{border:1px solid #d8d2c8;background:#fff;border-radius:6px;padding:11px 13px;font:14px "DM Sans",sans-serif;min-width:200px}.searchbar input{flex:1}.empty{display:none;color:var(--muted);padding:20px;text-align:center}
 footer{background:#17263a;color:#dce2e9;text-align:center;padding:27px 15px;font-size:13px}footer strong{color:#f0d49f}footer a{color:#f0d49f}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){.grid,.catalogue{grid-template-columns:1fr}.hero{padding:48px 0}.card{min-height:0}.head{align-items:flex-start}.brand img{width:48px;height:48px}}
+
+.resource-tools{width:min(1160px,92%);margin:22px auto 0;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:9px;display:grid;grid-template-columns:1fr;gap:7px}
+.resource-tools label{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#98713b;font-weight:700}
+.resource-tools input{width:100%;border:1px solid #d8d2c8;border-radius:6px;padding:13px 14px;font:15px "DM Sans",sans-serif;color:var(--ink)}
+.resource-tools span{font-size:12px;color:var(--muted)}
+.resource-details{display:grid;gap:12px;margin-top:20px}
+.resource-detail{background:#fff;border:1px solid var(--line);border-radius:9px;padding:16px 18px}
+.resource-detail summary{cursor:pointer;font:500 19px "Playfair Display",Georgia,serif;color:var(--navy)}
+.resource-detail h4{color:var(--navy);margin:18px 0 5px;font-size:14px}
+.resource-detail p,.resource-detail li{font-size:13px;color:var(--muted)}
+.resource-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 25px}
+.resource-list ul{margin:0 0 10px;padding-left:19px}
+.resource-detail .btn{margin-top:10px}
+@media(max-width:580px){.resource-list{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -34,20 +49,26 @@ footer{background:#17263a;color:#dce2e9;text-align:center;padding:27px 15px;font
 <p>Classroom games, printable worksheets, practice sheets, classroom posters and ready-to-teach packs for teachers of English. Explore resources for grammar, vocabulary, pronunciation, literature and academic reading.</p>
 <div class="stats"><div class="stat"><b>9</b><span>Classroom games</span></div><div class="stat"><b>95</b><span>Worksheets*</span></div><div class="stat"><b>161</b><span>Posters*</span></div><div class="stat"><b>3</b><span>Teaching packs</span></div></div>
 </div></div>
+
+<div class="resource-tools" aria-label="Search teaching resources">
+  <label for="resourceSearch">Search the catalogue</label>
+  <input id="resourceSearch" type="search" placeholder="Try: sonnet, prepositions, spelling, pronunciation…" autocomplete="off">
+  <span id="resourceCount" aria-live="polite">Showing all resources</span>
+</div>
 <div class="wrap quick" aria-label="Page sections"><a href="#games">Classroom games</a><a href="#worksheets">Worksheets</a><a href="#practice">Practice & review</a><a href="#posters">Classroom posters</a><a href="#packs">Teaching packs</a></div>
 
 <section id="games"><div class="wrap">
 <div class="section-head"><div class="eyebrow">Play · Practise · Learn</div><h2>Classroom games</h2><p>Browser-based games designed for an interactive board, projector, laptop, tablet or phone. The source describes three levels, two team scores and an explanation after every answer. No sign-in is required on the source site.</p></div>
 <div class="grid" id="gameGrid">
-<article class="card" data-search="which word class grammar parts of speech"><span class="tag">Grammar · Parts of speech</span><h3>Which Word Class?</h3><p>Identify the grammatical work performed by a highlighted word in a sentence. 66 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="count it or not countable uncountable nouns"><span class="tag">Grammar · Nouns</span><h3>Count It or Not?</h3><p>Decide whether the highlighted noun is countable or uncountable. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="saw or seen irregular verbs"><span class="tag">Grammar · Irregular verbs</span><h3>Saw or Seen?</h3><p>Recognise the correct form of an irregular verb. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="which preposition dependent prepositions"><span class="tag">Grammar · Prepositions</span><h3>Which Preposition?</h3><p>Choose the preposition that completes the gap. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="to do or doing verb patterns"><span class="tag">Grammar · Verb patterns</span><h3>To Do or Doing?</h3><p>Choose the form required by the preceding verb. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="same or opposite synonyms antonyms vocabulary"><span class="tag">Vocabulary · Meaning</span><h3>Same or Opposite?</h3><p>Decide whether two words are synonyms or antonyms. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="up off out phrasal verbs"><span class="tag">Vocabulary · Phrasal verbs</span><h3>Up, Off or Out?</h3><p>Select the particle that completes the phrasal verb. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="right or wrong spelling"><span class="tag">Vocabulary · Spelling</span><h3>Right or Wrong?</h3><p>Check whether a word is spelt correctly. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
-<article class="card" data-search="their or there commonly confused words"><span class="tag">Vocabulary · Commonly confused</span><h3>Their or There?</h3><p>Choose the word that fits the context of a sentence. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="which word class grammar parts of speech"><span class="tag">Grammar · Parts of speech</span><h3>Which Word Class?</h3><p>Identify the grammatical work performed by a highlighted word in a sentence. 66 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/parts-of-speech-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="count it or not countable uncountable nouns"><span class="tag">Grammar · Nouns</span><h3>Count It or Not?</h3><p>Decide whether the highlighted noun is countable or uncountable. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/countable-uncountable-nouns-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="saw or seen irregular verbs"><span class="tag">Grammar · Irregular verbs</span><h3>Saw or Seen?</h3><p>Recognise the correct form of an irregular verb. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/irregular-verbs-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="which preposition dependent prepositions"><span class="tag">Grammar · Prepositions</span><h3>Which Preposition?</h3><p>Choose the preposition that completes the gap. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/dependent-prepositions-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="to do or doing verb patterns"><span class="tag">Grammar · Verb patterns</span><h3>To Do or Doing?</h3><p>Choose the form required by the preceding verb. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/verb-patterns-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="same or opposite synonyms antonyms vocabulary"><span class="tag">Vocabulary · Meaning</span><h3>Same or Opposite?</h3><p>Decide whether two words are synonyms or antonyms. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/synonyms-antonyms-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="up off out phrasal verbs"><span class="tag">Vocabulary · Phrasal verbs</span><h3>Up, Off or Out?</h3><p>Select the particle that completes the phrasal verb. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/phrasal-verbs-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="right or wrong spelling"><span class="tag">Vocabulary · Spelling</span><h3>Right or Wrong?</h3><p>Check whether a word is spelt correctly. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/spelling-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
+<article class="card" data-search="their or there commonly confused words"><span class="tag">Vocabulary · Commonly confused</span><h3>Their or There?</h3><p>Choose the word that fits the context of a sentence. 46 screens across three levels.</p><div class="actions"><a class="btn" href="https://englishfolio.com/teachers/commonly-confused-words-game-play" target="_blank" rel="noopener">Play / view game ↗</a></div></article>
 </div></div></section>
 
 <section id="worksheets" class="band"><div class="wrap">
@@ -71,6 +92,40 @@ footer{background:#17263a;color:#dce2e9;text-align:center;padding:27px 15px;font
 <article><h3>Vocabulary & spelling puzzles</h3><p>Word roots, one-word substitutes, spelling patterns, irregular verbs, phrasal verbs and words often confused.</p><div class="pills"><span>Word searches</span><span>Crosswords</span><span>Bingo</span></div></article>
 <article><h3>Literary terms review</h3><p>A literature-class review test and crossword covering figures of speech, metre, stanza forms, poetry, drama, tragedy, plot, character and narration.</p><div class="pills"><span>Literary terms</span><span>Answer keys</span></div></article>
 </div>
+
+<div class="resource-details">
+<details class="resource-detail"><summary>All 58 grammar chapter practice sheets</summary>
+<p>Each chapter sheet is available in A4 and US Letter formats on the source catalogue, with an answer key for teachers.</p>
+<div class="resource-list">
+<h4>Foundations (3)</h4><ul><li>The Grammar Ladder: How English Is Built</li><li>What Is a Sentence?</li><li>Parts of Speech: The Word Classes of English</li></ul>
+<h4>Words and Their Parts (4)</h4><ul><li>Roots, Prefixes and Suffixes</li><li>Inflection: The Endings English Keeps</li><li>Word Formation: Making New Words</li><li>Spelling Rules for Endings</li></ul>
+<h4>Words and Meaning (3)</h4><ul><li>Synonyms and Antonyms</li><li>Homonyms, Homophones and Homographs</li><li>Commonly Confused Words</li></ul>
+<h4>The Verb Engine (5)</h4><ul><li>Main Verbs and Auxiliary Verbs</li><li>Transitive, Intransitive and Linking Verbs</li><li>The Seven Clause Patterns</li><li>Verb Patterns</li><li>Phrasal and Prepositional Verbs</li></ul>
+<h4>Phrases (8)</h4><ul><li>The Phrase: Head and Modifiers</li><li>Countable and Uncountable Nouns</li><li>Articles and Determiners</li><li>Quantifiers</li><li>Pronouns</li><li>Adjectives and the Adjective Phrase</li><li>Adverbs and the Adverb Phrase</li><li>Prepositions and the Prepositional Phrase</li></ul>
+<h4>Shaping the Verb (10)</h4><ul><li>Tense and Aspect: The System</li><li>The Present Simple and Present Progressive</li><li>The Past Simple and Past Progressive</li><li>The Perfect</li><li>The Perfect Progressive</li><li>Talking About the Future</li><li>Modal Verbs</li><li>Active and Passive Voice</li><li>Mood: Indicative, Imperative, Subjunctive</li><li>Subject-Verb Agreement</li></ul>
+<h4>Adding Detail (2)</h4><ul><li>Adverbials</li><li>Dependent Prepositions</li></ul>
+<h4>Joining Clauses (7)</h4><ul><li>Coordination</li><li>Subordination</li><li>Noun Clauses</li><li>Relative Clauses</li><li>Adverbial Clauses</li><li>Conditionals</li><li>Non-finite Clauses</li></ul>
+<h4>Transforming and Arranging (5)</h4><ul><li>Questions and Negatives</li><li>Question Tags and Short Answers</li><li>Reported Speech</li><li>Inversion</li><li>Information Structure</li></ul>
+<h4>Grammar in Use (7)</h4><ul><li>Cohesion: Holding a Text Together</li><li>Punctuation</li><li>Spoken Grammar</li><li>Register and Politeness</li><li>British and American Grammar</li><li>Rules, Myths and Usage</li><li>Error Spotting: A Method</li></ul>
+<h4>Lists (4)</h4><ul><li>Irregular Verbs</li><li>Verb Patterns List</li><li>Dependent Prepositions List</li><li>Commonly Misspelt Words</li></ul>
+</div><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Open A4 / US Letter worksheets ↗</a>
+</details>
+<details class="resource-detail"><summary>Review tests, gap-fills and literary terms practice</summary>
+<h4>10 grammar review tests</h4><p>Foundations; Words and Their Parts; Words and Meaning; The Verb Engine; Phrases; Shaping the Verb; Adding Detail; Joining Clauses; Transforming and Arranging; Grammar in Use.</p>
+<h4>2 pronunciation review tests</h4><p>How Sounds Are Made; Consonants and Vowels.</p>
+<h4>15 gap-fill sheets</h4><p>Words Often Confused 1–9; Phrasal Verbs with UP, OUT, ON, OFF, IN and DOWN.</p>
+<h4>Literary terms practice</h4><p>Literary Terms review test and Literary Terms crossword, with teacher answer keys.</p>
+<a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Open printable tests and exercises ↗</a>
+</details>
+<details class="resource-detail"><summary>Word searches, bingo, crosswords and listening sheets</summary>
+<h4>21 word searches</h4><p>Fears and Urges; Fields of Study; Who Holds Power; People by Their Work; People by Their Character; Places; Words and Writing; Nature; Groups; Qualities; Things; Actions; Ideas and Feelings; Double Letters; One Letter, Not Two; Letters That Go Missing; Endings That Sound Alike; ie or ei?; No Extra Letter; The Right Vowel; Letters in the Right Order.</p>
+<h4>Irregular verbs bingo</h4><p>One caller's sheet and 30 different cards using past simple forms.</p>
+<h4>13 vocabulary crosswords</h4><p>Fears and Urges; Fields of Study; Who Holds Power; People by Their Work; People by Their Character; Places; Words and Writing; Nature; Groups; Qualities; Things; Actions; Ideas and Feelings.</p>
+<h4>6 listening sheets</h4><p>Vowels; Diphthongs; Consonants 1–4.</p>
+<h4>8 spelling practice sheets</h4><p>Double Letters; One Letter, Not Two; Letters That Go Missing; Endings That Sound Alike; ie or ei?; No Extra Letter; The Right Vowel; Letters in the Right Order.</p>
+<a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">Open puzzles and printables ↗</a>
+</details>
+</div>
 <div class="notice">The detailed chapter-by-chapter worksheet titles, paper sizes and printable files are maintained on the original EnglishFolio resource page. Follow the links above to access the source files.</div>
 </div></section>
 
@@ -84,15 +139,27 @@ footer{background:#17263a;color:#dce2e9;text-align:center;padding:27px 15px;font
 <article class="card"><span class="tag">Vocabulary in context</span><h3>Phrasal verbs & grammar by meaning</h3><p>Phrasal verbs with UP, OUT, OFF, ON, DOWN and IN; future, condition, possibility, obligation, requests and wishes.</p><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">View posters ↗</a></article>
 <article class="card"><span class="tag">Phonetics & phonology</span><h3>Pronunciation & minimal pairs</h3><p>IPA consonants, vowels and diphthongs, places and manners of articulation, stress, tones, weak forms, schwa and minimal pairs.</p><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">View posters ↗</a></article>
 </div>
+
+<div class="resource-details">
+<details class="resource-detail"><summary>Literary terms poster set — 14 topics</summary>
+<p>Figures of Speech: Likeness and Association; Figures of Speech: Contrast and Surprise; Figures of Speech: Sound, Order and Wordplay; Metre: Four Common Feet; Line Lengths in Verse; Stanza Forms; Three Kinds of Sonnet; Kinds of Poem; The Shape of a Tragedy; Drama: Words for the Stage; Five Greek Words about Tragedy; Telling a Story; Characters in a Story; Who Tells the Story?</p>
+<a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">View literary posters ↗</a>
+</details>
+<details class="resource-detail"><summary>Poster collection categories</summary>
+<p>Foundations; Words and Their Parts; Words and Meaning; The Verb Engine; Phrases; Shaping the Verb; Adding Detail; Joining Clauses; Transforming and Arranging; Grammar in Use; Lists; Literary Terms; Word Roots; One-word Substitutes; Spelling; Irregular Verbs; Phrasal Verbs; Words Often Confused; Grammar by Meaning; Pronunciation.</p>
+<p>The source summary reports 161 posters overall and describes A4 / US Letter printing, fill-in sheets and matching cards where available. Use the original catalogue for the latest files and format details.</p>
+<a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">View complete poster catalogue ↗</a>
+</details>
+</div>
 <div class="notice">The supplied source describes 147 grammar, word-list and sound posters in a combined file, plus separate literature posters. The page summary reports 161 posters overall. Check the original page for the current complete catalogue and its A4 / US Letter files.</div>
 </div></section>
 
 <section id="packs"><div class="wrap">
 <div class="section-head"><div class="eyebrow">Ready to teach</div><h2>Teaching packs</h2><p>Each pack is organised around one text and is described as including lesson plans, board work, classroom activities, question banks, answer guidance and student handouts.</p></div>
 <div class="grid">
-<article class="card pack"><span class="meta">ACADEMIC READING & WRITING · MODULE V</span><h3>Is Google Making Us Stupid?</h3><p>Nicholas Carr’s essay: argument map, glossary, flowcharts, rhetorical analysis, a three-period lesson plan, discussion guidance, question bank and photocopiable handouts. Source lists PDF (34 pages) and editable Word.</p><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">View teaching pack ↗</a></article>
-<article class="card pack"><span class="meta">LITERATURE · EDGAR ALLAN POE</span><h3>The Raven</h3><p>Three-lesson plan, six worksheets, line-by-line word help, discussion questions, writing tasks, marking guide and short test. Source lists PDF (23 pages) and editable Word.</p><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">View teaching pack ↗</a></article>
-<article class="card pack"><span class="meta">LITERATURE · WILLIAM SHAKESPEARE</span><h3>Sonnet 18</h3><p>Three-lesson plan, six worksheets, line-by-line word help, discussion questions, writing tasks, marking guide and short test. Source lists PDF (22 pages) and editable Word.</p><a class="btn" href="https://englishfolio.com/teachers/" target="_blank" rel="noopener">View teaching pack ↗</a></article>
+<article class="card pack"><span class="meta">ACADEMIC READING & WRITING · MODULE V</span><h3>Is Google Making Us Stupid?</h3><p>Nicholas Carr’s essay: argument map, glossary, flowcharts, rhetorical analysis, a three-period lesson plan, discussion guidance, question bank and photocopiable handouts. Source lists PDF (34 pages) and editable Word.</p><a class="btn" href="https://englishfolio.com/teachers/nicholas-carr-is-google-making-us-stupid" target="_blank" rel="noopener">View teaching pack ↗</a></article>
+<article class="card pack"><span class="meta">LITERATURE · EDGAR ALLAN POE</span><h3>The Raven</h3><p>Three-lesson plan, six worksheets, line-by-line word help, discussion questions, writing tasks, marking guide and short test. Source lists PDF (23 pages) and editable Word.</p><a class="btn" href="https://englishfolio.com/teachers/edgar-allan-poe-the-raven" target="_blank" rel="noopener">View teaching pack ↗</a></article>
+<article class="card pack"><span class="meta">LITERATURE · WILLIAM SHAKESPEARE</span><h3>Sonnet 18</h3><p>Three-lesson plan, six worksheets, line-by-line word help, discussion questions, writing tasks, marking guide and short test. Source lists PDF (22 pages) and editable Word.</p><a class="btn" href="https://englishfolio.com/teachers/william-shakespeare-sonnet-18" target="_blank" rel="noopener">View teaching pack ↗</a></article>
 </div></div></section>
 
 <section class="band"><div class="wrap">
@@ -101,4 +168,20 @@ footer{background:#17263a;color:#dce2e9;text-align:center;padding:27px 15px;font
 </div></section>
 </main>
 <footer><div class="wrap"><strong>THE READING ROOM · SHIVA INSTITUTE OF ENGLISH</strong><br>Teacher Resources · English Language · Literature · Pedagogy<br><a href="index.html">Return to the Reading Room</a></div></footer>
+
+<script>
+(function(){
+ const input=document.getElementById('resourceSearch');
+ const count=document.getElementById('resourceCount');
+ if(!input||!count)return;
+ const items=[...document.querySelectorAll('.card,.catalogue article,.resource-detail')];
+ function filter(){
+  const q=input.value.trim().toLowerCase();let visible=0;
+  items.forEach(el=>{const hit=!q||el.textContent.toLowerCase().includes(q)||(el.getAttribute('data-search')||'').toLowerCase().includes(q);el.hidden=!hit;if(hit)visible++;});
+  count.textContent=q?visible+' matching resource section(s)':'Showing all resources';
+ }
+ input.addEventListener('input',filter);
+})();
+</script>
+
 </body></html>
