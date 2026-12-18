@@ -1,0 +1,754 @@
+{
+  "paper1": [
+    {
+      "id": 1,
+      "name": "Teaching Aptitude",
+      "topics": "Learners, teaching methods, pedagogy and assessment",
+      "notes": [
+        [
+          "Teaching Aptitude Centre",
+          "Learners, teaching methods, pedagogy and assessment",
+          "ugc-net-paper-one/teaching-aptitude.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Teaching Aptitude practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/teaching-aptitude.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Research Aptitude",
+      "topics": "Research design, sampling, methods and ethics",
+      "notes": [
+        [
+          "Research Aptitude Centre",
+          "Research design, sampling, methods and ethics",
+          "ugc-net-paper-one/research-aptitude.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Research Aptitude practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/research-aptitude.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Comprehension",
+      "topics": "Reading passages, inference and interpretation",
+      "notes": [
+        [
+          "Comprehension Centre",
+          "Reading passages, inference and interpretation",
+          "ugc-net-paper-one/comprehension.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Comprehension practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/comprehension.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Communication",
+      "topics": "Models, barriers, classroom and mass communication",
+      "notes": [
+        [
+          "Communication Centre",
+          "Models, barriers, classroom and mass communication",
+          "ugc-net-paper-one/communication.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Communication practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/communication.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Mathematical Reasoning",
+      "topics": "Numbers, series, ratios and quantitative aptitude",
+      "notes": [
+        [
+          "Mathematical Reasoning Centre",
+          "Numbers, series, ratios and quantitative aptitude",
+          "ugc-net-paper-one/mathematical-reasoning.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Mathematical Reasoning practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/mathematical-reasoning.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Logical Reasoning",
+      "topics": "Arguments, inference, syllogisms and fallacies",
+      "notes": [
+        [
+          "Logical Reasoning Centre",
+          "Arguments, inference, syllogisms and fallacies",
+          "ugc-net-paper-one/logical-reasoning.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Logical Reasoning practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/logical-reasoning.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Data Interpretation",
+      "topics": "Tables, graphs, charts and quantitative data",
+      "notes": [
+        [
+          "Data Interpretation Centre",
+          "Tables, graphs, charts and quantitative data",
+          "ugc-net-paper-one/data-interpretation.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Data Interpretation practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/data-interpretation.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "name": "ICT",
+      "topics": "Digital tools, networks and educational technology",
+      "notes": [
+        [
+          "ICT Centre",
+          "Digital tools, networks and educational technology",
+          "ugc-net-paper-one/ict.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "ICT practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/ict.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "name": "People & Environment",
+      "topics": "Ecology, sustainability and environmental issues",
+      "notes": [
+        [
+          "People & Environment Centre",
+          "Ecology, sustainability and environmental issues",
+          "ugc-net-paper-one/people-environment.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "People & Environment practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/people-environment.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Higher Education",
+      "topics": "Institutions, governance, policy and commissions",
+      "notes": [
+        [
+          "Higher Education Centre",
+          "Institutions, governance, policy and commissions",
+          "ugc-net-paper-one/higher-education.html"
+        ],
+        [
+          "Paper I Quick Reference",
+          "Definitions, comparisons and revision notes",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Higher Education practice",
+          "Open the unit study and examination",
+          "ugc-net-paper-one/higher-education.html"
+        ],
+        [
+          "Past questions",
+          "Combined UGC NET solved papers",
+          "ugc-net-june-2025-combined-pyq.html"
+        ],
+        [
+          "Quick revision",
+          "Paper I revision centre",
+          "ugc-net-paper-one/revision-quick-reference.html"
+        ]
+      ]
+    }
+  ],
+  "paper2": [
+    {
+      "id": 1,
+      "name": "Drama",
+      "topics": "Playwrights, dramatic forms, theatre traditions",
+      "notes": [
+        [
+          "Drama Study Centre",
+          "Playwrights, dramatic forms, theatre traditions",
+          "drama-theatre/index.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "chronology-400-british-literature.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "drama-theatre/index.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Poetry",
+      "topics": "Poets, forms, prosody, metre and close reading",
+      "notes": [
+        [
+          "Poetry Study Centre",
+          "Poets, forms, prosody, metre and close reading",
+          "poetry-prosody/index.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "topic-22-major-poets-works-movements.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "poetry-prosody/index.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Fiction & Short Story",
+      "topics": "Novel, short story, narrative and literary genres",
+      "notes": [
+        [
+          "Fiction & Short Story Study Centre",
+          "Novel, short story, narrative and literary genres",
+          "fiction-novel/index.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "world-literature-postcolonial.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "fiction-novel/index.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Non-Fictional Prose",
+      "topics": "Essays, autobiography, biography and prose forms",
+      "notes": [
+        [
+          "Non-Fictional Prose Study Centre",
+          "Essays, autobiography, biography and prose forms",
+          "literature-library.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "indian-world-literature/index.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "literature-library.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Language: Basic Concepts",
+      "topics": "Linguistics, phonetics, grammar and ELT",
+      "notes": [
+        [
+          "Language: Basic Concepts Study Centre",
+          "Linguistics, phonetics, grammar and ELT",
+          "linguistics-language/index.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "chronology-400-linguistics.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "linguistics-language/index.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "name": "English in India",
+      "topics": "History, evolution, Indian English and aesthetics",
+      "notes": [
+        [
+          "English in India Study Centre",
+          "History, evolution, Indian English and aesthetics",
+          "indian-writing-in-english-advanced-revision.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "indian-world-literature/index.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "indian-writing-in-english-advanced-revision.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Cultural Studies",
+      "topics": "Culture, identity, ideology, media and postcolonialism",
+      "notes": [
+        [
+          "Cultural Studies Study Centre",
+          "Culture, identity, ideology, media and postcolonialism",
+          "world-literature-postcolonial.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "advanced-literary-theory-ugc-net-challenge-hub.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "world-literature-postcolonial.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Literary Criticism",
+      "topics": "Classical, Indian, British and modern criticism",
+      "notes": [
+        [
+          "Literary Criticism Study Centre",
+          "Classical, Indian, British and modern criticism",
+          "literary-criticism/index.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "literary-criticism-critical-theory-advanced.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "literary-criticism/index.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Literary Theory",
+      "topics": "Structuralism, feminism, Marxism and post-war theory",
+      "notes": [
+        [
+          "Literary Theory Study Centre",
+          "Structuralism, feminism, Marxism and post-war theory",
+          "advanced-literary-theory-ugc-net-challenge-hub.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "literary-criticism-critical-theory-advanced.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "advanced-literary-theory-ugc-net-challenge-hub.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Research Methods",
+      "topics": "Research materials, bibliography, archives and scholarship",
+      "notes": [
+        [
+          "Research Methods Study Centre",
+          "Research materials, bibliography, archives and scholarship",
+          "advanced-research-methodology-ethics-academic-writing-scholarly-publishing.html"
+        ],
+        [
+          "Related reading & context",
+          "Explore connected literary history, concepts and reference material",
+          "literature-library.html"
+        ]
+      ],
+      "practice": [
+        [
+          "Unit practice",
+          "Open the unit's connected study resources",
+          "advanced-research-methodology-ethics-academic-writing-scholarly-publishing.html"
+        ],
+        [
+          "Past questions",
+          "English Paper II topic-wise PYQ analysis",
+          "ugc-net-paper-2-pyq-analysis.html"
+        ],
+        [
+          "Quick revision",
+          "Chronology, matching and exam revision",
+          "chronology-matching-master-400.html"
+        ]
+      ]
+    }
+  ],
+  "global": {
+    "papers": [
+      [
+        "Past Papers & Mock Tests",
+        "Combined papers, PYQs and full-length mocks",
+        "ugc-net-paper-2-pyq-analysis.html"
+      ],
+      [
+        "Paper I Grand Mock",
+        "Full-length Paper I examination",
+        "ugc-net-paper-one/grand-mock-examination.html"
+      ],
+      [
+        "English Paper II Mock",
+        "Full-length English Paper II mock",
+        "full-length-mock-english-paper-ii.html"
+      ],
+      [
+        "Grand Mock Test",
+        "Literature, linguistics and Paper I",
+        "ugc-net-grand-mock-test/index.html"
+      ]
+    ],
+    "chapters": [
+      [
+        "Paper I: ten-unit centre",
+        "All ten Paper I units and resources",
+        "ugc-net-paper-one/index.html"
+      ],
+      [
+        "Paper II: course modules",
+        "Fourteen existing learning modules",
+        "ugc-net-paper-2-course/index.html"
+      ],
+      [
+        "Literature Library",
+        "Authors, movements, works and criticism",
+        "literature-library.html"
+      ],
+      [
+        "Master Chronology",
+        "Literary history and author–work chronology",
+        "master-chronology.html"
+      ]
+    ],
+    "revision": [
+      [
+        "Paper I Quick Revision",
+        "Quick-reference notes and comparison charts",
+        "ugc-net-paper-one/revision-quick-reference.html"
+      ],
+      [
+        "British Literature",
+        "Advanced revision notes",
+        "british-literature-advanced-revision.html"
+      ],
+      [
+        "American Literature",
+        "Advanced revision notes",
+        "american-literature-advanced-revision.html"
+      ],
+      [
+        "World & Postcolonial Literature",
+        "Advanced revision notes",
+        "world-literature-advanced-revision.html"
+      ]
+    ]
+  }
+}
