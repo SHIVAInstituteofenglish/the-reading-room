@@ -103,7 +103,7 @@ function drawPoems(){
 Promise.all([loadTopics(),fetch("poetry-text-library.html").then(function(r){if(!r.ok)throw new Error("Unable to load the Poetry Text Library.");return r.text();})]).then(function(results){
  topicRoot.innerHTML=results[0].join("");
  allPoems=parseLibrary(results[1]);drawPoems();
- var total=allPoems.reduce(function(n,p){var b=window.CURATED_POETRY_BANKS&&window.CURATED_POETRY_BANKS[slug(p.title)];return n+(Array.isArray(b)?b.length:0);},0);
+ var total=allPoems.reduce(function(n,p){var b=window.CURATED_POETRY_BANKS&&window.CURATED_POETRY_BANKS[slug(p.title)];if(!b&&slug(p.title)==="palanquin-bearers")b=window.CURATED_POETRY_BANKS["the-palanquin-bearers"];return n+(Array.isArray(b)?b.length:0);},0);
  var note=document.createElement("p");note.className="small";note.textContent=allPoems.length+" poems loaded · "+total+" poem-specific questions loaded. Topic banks are listed above.";poemRoot.parentNode.insertBefore(note,poemRoot);
 }).catch(function(e){poemRoot.innerHTML="<p class='status'>"+esc(e.message)+"</p>";});
 document.getElementById("search").addEventListener("input",drawPoems);
