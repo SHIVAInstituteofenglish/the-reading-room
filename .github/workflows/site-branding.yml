@@ -1,0 +1,52 @@
+name: Apply SHIVA Reading Room branding to every page
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site-branding.js'
+      - '.github/workflows/site-branding.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply-branding:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add the shared branding loader to every HTML page
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          snippet = '\n<script src="/site-branding-loader.js" defer></script>\n'
+          count = 0
+          for path in Path('.').rglob('*.html'):
+              if '.git' in path.parts:
+                  continue
+              content = path.read_text(encoding='utf-8')
+              if 'site-branding-loader.js' in content:
+                  continue
+              if re.search(r'</head\s*>', content, flags=re.I):
+                  content = re.sub(r'</head\s*>', lambda m: snippet + m.group(0), content, count=1, flags=re.I)
+                  path.write_text(content, encoding='utf-8')
+                  count += 1
+          print(f'Added branding loader to {count} HTML pages.')
+          PY
+      - name: Commit the site-wide branding update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add '*.html'
+          if git diff --cached --quiet; then
+            echo "All HTML pages already include the branding loader."
+          else
+            git commit -m "Apply SHIVA Institute branding across all webpages"
+            git push
+          fi
