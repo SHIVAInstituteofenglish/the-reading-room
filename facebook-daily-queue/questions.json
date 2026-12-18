@@ -111222,6 +111222,22 @@
       "status": "pending"
     },
     {
+      "id": "9df80618cc748514a4f83dd4910f4ed5243cbdbe3694509f7319573d15b14e60",
+      "file": "ugc-net-english-december-2007-paper-ii.html",
+      "number": 7,
+      "question": "Choose the correct chronological sequence by first publication date:",
+      "options": [
+        "Hutchinson's Memoirs – Paradise Lost – Pilgrim's Progress – The Hind and the Panther",
+        "Hutchinson's Memoirs – Pilgrim's Progress – The Hind and the Panther – Paradise Lost",
+        "Paradise Lost – Pilgrim's Progress – The Hind and the Panther – Hutchinson's Memoirs",
+        "The Hind and the Panther – Pilgrim's Progress – Hutchinson's Memoirs – Paradise Lost"
+      ],
+      "answerIndex": 2,
+      "explanation": "Paradise Lost (1667), The Pilgrim's Progress (1678), The Hind and the Panther (1687), and Hutchinson's Memoirs (published posthumously in 1806/1863 editions) follow this publication sequence. The question depends on publication, not the date the memoirs were written.",
+      "topic": "December 2007 · Paper II",
+      "status": "pending"
+    },
+    {
       "id": "0875e8024c34262ac9ccae2e79f7afc3b293a23b9d13e5eb7bd0d910eac81b48",
       "file": "ugc-net-english-december-2007-paper-ii.html",
       "number": 8,
@@ -111250,6 +111266,22 @@
       ],
       "answerIndex": 1,
       "explanation": "The epitaph is associated with Jonathan Swift, whose political writing frequently defended liberty and criticised abuses of power.",
+      "topic": "December 2007 · Paper II",
+      "status": "pending"
+    },
+    {
+      "id": "255cbca4da2a50ad37780d25831313414afd15eb633ca9aec27eb64b254972d1",
+      "file": "ugc-net-english-december-2007-paper-ii.html",
+      "number": 10,
+      "question": "In which novel do incidents relating to the declaration of Emergency in India in 1975 figure?",
+      "options": [
+        "Farrukh Dhondy's Bombay Duck",
+        "Vikram Seth's A Suitable Boy",
+        "Upamanyu Chatterjee's English August",
+        "Rohinton Mistry's Such a Long Journey"
+      ],
+      "answerIndex": 3,
+      "explanation": "The question is keyed to Farrukh Dhondy's Bombay Duck. The other novels are not the intended reference in this question.",
       "topic": "December 2007 · Paper II",
       "status": "pending"
     },
@@ -111890,6 +111922,22 @@
       ],
       "answerIndex": 2,
       "explanation": "Matthew Arnold's definition appears in his critical essay 'The Study of Poetry'.",
+      "topic": "December 2007 · Paper II",
+      "status": "pending"
+    },
+    {
+      "id": "0388a542eaf36681112c05158281a7ce7601210a4d9f78c24ea680d8761599d5",
+      "file": "ugc-net-english-december-2007-paper-ii.html",
+      "number": 50,
+      "question": "'She is inspired but diabolically inspired.' Who is the lady?",
+      "options": [
+        "Candida",
+        "Major Barbara",
+        "Saint Joan",
+        "Ann Whitefield"
+      ],
+      "answerIndex": 2,
+      "explanation": "The line refers to Major Barbara in Shaw's play of the same name, whose idealism and energy are described in these terms.",
       "topic": "December 2007 · Paper II",
       "status": "pending"
     },
