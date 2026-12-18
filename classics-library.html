@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Read five public-domain classics in SHIVA Institute of English's locally hosted digital library.">
+<title>SHIVA Classics Digital Library | The Reading Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#24252b;--muted:#68707a;--paper:#f7f6f2;--card:#fff;--wine:#57283b;--gold:#b28a50;--line:#e7e1d9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "DM Sans",Arial,sans-serif}
+.wrap{width:min(1320px,94%);margin:auto}header{background:#fff;border-bottom:1px solid var(--line);padding:14px 0}
+.brand{font:600 17px "Playfair Display",Georgia,serif;color:var(--wine);text-decoration:none}.brand small{display:block;font:10px "DM Sans",Arial,sans-serif;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+.hero{padding:34px 0 25px;background:linear-gradient(120deg,#f1e8d9,#fbfaf7 65%,#eee4d8);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#987442}
+h1{font:600 clamp(30px,4vw,46px)/1.1 "Playfair Display",Georgia,serif;color:var(--wine);margin:7px 0}
+.hero p{margin:8px 0 0;color:#625d5b;max-width:800px}
+main{padding:22px 0 55px}.toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:12px;background:#fff;border:1px solid var(--line);border-radius:9px;margin-bottom:15px}
+select,input,button{font:inherit;border:1px solid #d8d1c8;border-radius:6px;padding:9px 11px;background:#fff;color:var(--ink)}
+button{cursor:pointer;font-weight:700;color:var(--wine)}button:hover{background:#f6eef1}
+.toolbar label{font-size:12px;color:var(--muted);font-weight:700}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:16px;align-items:start}
+aside,.reader-panel{background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+aside{padding:15px;position:sticky;top:12px}
+aside h2{font:600 18px "Playfair Display",Georgia,serif;color:var(--wine);margin:0 0 10px}
+.book-list{display:grid;gap:7px}.book-button{display:block;width:100%;text-align:left;background:#faf8f4;border:1px solid #eee6dc;color:#453c3d;padding:10px 11px}
+.book-button.active{background:#f3e9e4;border-color:var(--gold);color:var(--wine)}
+.book-button small{display:block;color:var(--muted);font-weight:400;font-size:11px}
+aside .source-note{font-size:11px;color:var(--muted);border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.reader-head{padding:15px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.reader-head h2{font:600 21px "Playfair Display",Georgia,serif;color:var(--wine);margin:0}
+.reader-head p{font-size:12px;color:var(--muted);margin:2px 0 0}
+.reader-actions{display:flex;gap:7px;flex-wrap:wrap}.reader-actions a{font-size:12px;color:var(--wine);text-decoration:none;border:1px solid var(--line);border-radius:5px;padding:7px 10px}
+iframe{width:100%;height:76vh;min-height:620px;border:0;background:#fff}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+footer{text-align:center;padding:22px;background:#302725;color:#f7f1e6;font-size:12px}
+@media(max-width:780px){.layout{grid-template-columns:1fr}aside{position:static}.book-list{grid-template-columns:repeat(2,minmax(0,1fr))}iframe{height:70vh;min-height:540px}}
+@media(max-width:480px){.book-list{grid-template-columns:1fr}.toolbar>*{max-width:100%}iframe{min-height:480px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html">THE READING ROOM<small>SHIVA Institute of English</small></a></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">An institute-hosted collection · Five complete texts</div><h1>SHIVA Classics Digital Library</h1><p>Read enduring novels in a quiet, focused reading space. The texts below are stored in this website repository and served from The Reading Room, rather than embedded from an external reading website.</p></div></section>
+<main class="wrap">
+<div class="toolbar">
+<label for="bookSelect">Choose a book</label><select id="bookSelect">
+<option value="hound">The Hound of the Baskervilles</option><option value="frankenstein">Frankenstein — 1818 edition</option><option value="jane">Jane Eyre</option><option value="heart">Heart of Darkness</option><option value="dalloway">Mrs. Dalloway</option>
+</select>
+<label for="fontSize">Text size</label><select id="fontSize"><option value="16">Standard</option><option value="18">Large</option><option value="20">Extra large</option><option value="22">Comfort</option></select>
+<button id="widthBtn" type="button">Toggle reading width</button><button id="themeBtn" type="button">Night reading</button>
+</div>
+<div class="layout">
+<aside><h2>Classics shelf</h2><div class="book-list" id="bookList">
+<button class="book-button active" data-book="hound">01 · The Hound of the Baskervilles<small>Arthur Conan Doyle · 1902</small></button>
+<button class="book-button" data-book="frankenstein">02 · Frankenstein<small>Mary Shelley · 1818 first edition</small></button>
+<button class="book-button" data-book="jane">03 · Jane Eyre<small>Charlotte Brontë · 1847</small></button>
+<button class="book-button" data-book="heart">04 · Heart of Darkness<small>Joseph Conrad · 1902</small></button>
+<button class="book-button" data-book="dalloway">05 · Mrs. Dalloway<small>Virginia Woolf · 1925</small></button>
+</div><div class="source-note">Texts transcribed from public-domain editions supplied by Project Gutenberg. The 1818 Frankenstein text is specifically used, not the revised 1831 edition. Source and edition acknowledgements are provided in each text file's opening matter.</div></aside>
+<section class="reader-panel" aria-label="Book reader"><div class="reader-head"><div><h2 id="readerTitle">The Hound of the Baskervilles</h2><p id="readerMeta">Arthur Conan Doyle · 1902 text</p></div><div class="reader-actions"><a id="openText" href="classics/texts/hound-of-the-baskervilles.html" target="_blank" rel="noopener">Open text separately ↗</a></div></div><iframe id="bookFrame" title="Selected classic book text" src="classics/texts/hound-of-the-baskervilles.html"></iframe></section>
+</div>
+</main>
+<footer><strong>SHIVA CLASSICS DIGITAL LIBRARY</strong><br>THE READING ROOM · SHIVA Institute of English</footer>
+<script>
+const books={
+hound:{title:"The Hound of the Baskervilles",meta:"Arthur Conan Doyle · 1902 text",src:"classics/texts/hound-of-the-baskervilles.html"},
+frankenstein:{title:"Frankenstein; or, The Modern Prometheus",meta:"Mary Shelley · 1818 first edition",src:"classics/texts/frankenstein-1818.html"},
+jane:{title:"Jane Eyre",meta:"Charlotte Brontë · 1847",src:"classics/texts/jane-eyre.html"},
+heart:{title:"Heart of Darkness",meta:"Joseph Conrad · 1902",src:"classics/texts/heart-of-darkness.html"},
+dalloway:{title:"Mrs. Dalloway",meta:"Virginia Woolf · 1925",src:"classics/texts/mrs-dalloway.html"}
+};
+const frame=document.getElementById("bookFrame"),select=document.getElementById("bookSelect");
+function choose(key){const b=books[key]||books.hound;select.value=key;frame.src=b.src;document.getElementById("readerTitle").textContent=b.title;document.getElementById("readerMeta").textContent=b.meta;document.getElementById("openText").href=b.src;document.querySelectorAll(".book-button").forEach(x=>x.classList.toggle("active",x.dataset.book===key));}
+select.addEventListener("change",()=>choose(select.value));
+document.querySelectorAll(".book-button").forEach(x=>x.addEventListener("click",()=>choose(x.dataset.book)));
+document.getElementById("fontSize").addEventListener("change",e=>{try{const d=frame.contentDocument;d.body.style.fontSize=e.target.value+"px";d.body.style.lineHeight="1.8"}catch(_){alert("Reload the selected text, then adjust its size.")}});
+document.getElementById("widthBtn").addEventListener("click",()=>{try{const d=frame.contentDocument;d.body.style.maxWidth=d.body.style.maxWidth==="760px"?"none":"760px";d.body.style.margin="24px auto";d.body.style.padding="0 22px"}catch(_){}});
+document.getElementById("themeBtn").addEventListener("click",()=>{try{const d=frame.contentDocument;const dark=d.body.dataset.night!=="1";d.body.dataset.night=dark?"1":"0";d.body.style.background=dark?"#20242b":"#fff";d.body.style.color=dark?"#e8e4dc":"#222";d.querySelectorAll("a").forEach(a=>a.style.color=dark?"#d9b879":"#6b293f")}catch(_){}});
+frame.addEventListener("load",()=>{try{const d=frame.contentDocument;d.body.style.fontFamily="Georgia,serif";d.body.style.fontSize=document.getElementById("fontSize").value+"px";d.body.style.lineHeight="1.8";d.body.style.padding="20px clamp(16px,5vw,65px)";d.body.style.color="#252525";d.querySelectorAll("img").forEach(img=>{img.style.maxWidth="100%";img.style.height="auto"})}catch(_){}});
+const requested=new URLSearchParams(location.search).get("book");if(requested&&books[requested])choose(requested);
+</script>
+</body></html>
