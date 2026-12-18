@@ -62,7 +62,7 @@ function questionMarkup(q,i){
  return "<details class='q'><summary>Q"+(i+1)+". "+esc(q.prompt)+"</summary><div class='qbody'><ol type='A'>"+opts+"</ol><div class='answer'><strong>Correct answer:</strong> "+esc(q.correct)+"<br><span class='small'>Explanation</span><br>"+esc(q.explain)+"</div></div></details>";
 }
 function topicBankFromHTML(source){
- var m=source.match(/(?:const|let|var)\s+(?:bank|questions)\s*=\s*(\[[\s\S]*?\])\s*;?\s*let\s+answers/);
+ var m=source.match(/(?:const|let|var)\s+(?:bank|questions)\s*=\s*(\[[\s\S]*?\])\s*(?:;|let\s+answers|const\s+quiz)/);
  if(!m)throw new Error("Could not locate the published question array.");
  return JSON.parse(m[1]);
 }
