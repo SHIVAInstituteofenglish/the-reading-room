@@ -49,7 +49,7 @@
 <div class="side-group"><strong>Critical &amp; Cultural Theory</strong><a href="ugc-net-paper-2-course/modules/module-05-literary-criticism.html">5&nbsp; Literary Criticism</a><a href="ugc-net-paper-2-course/modules/module-06-literary-theory.html">6&nbsp; Literary Theory</a><a href="ugc-net-paper-2-course/modules/module-07-cultural-studies.html">7&nbsp; Cultural Studies</a></div>
 <div class="side-group"><strong>Indian Studies</strong><a href="ugc-net-paper-2-course/modules/module-08-english-in-india.html">8&nbsp; English in India</a><a href="ugc-net-paper-2-course/modules/module-09-linguistics-elt.html">9&nbsp; Linguistics &amp; ELT</a><a href="ugc-net-paper-2-course/modules/module-10-indian-writing-in-english.html">10&nbsp; Indian Writing in English</a></div>
 <div class="side-group"><strong>Movements, Terms &amp; Research</strong><a href="ugc-net-paper-2-course/modules/module-11-literary-movements.html">11&nbsp; Literary Movements</a><a href="ugc-net-paper-2-course/modules/module-12-genre-literary-terms.html">12&nbsp; Genre &amp; Literary Terms</a><a href="ugc-net-paper-2-course/modules/module-13-research-methodology.html">13&nbsp; Research Methodology</a></div>
-<div class="side-group"><strong>World Literature &amp; Exam Prep</strong><a href="ugc-net-paper-2-course/modules/module-14-world-literature.html">14&nbsp; World Literature</a><a href="ugc-net-paper-2-course/modules/module-15-canonical-texts.html">15&nbsp; Canonical Texts</a><a href="#topics">16&nbsp; Literary Prizes</a><a href="#topics">17&nbsp; Pseudonyms &amp; Adaptations</a><a href="ugc-net-paper-2-course/modules/module-18-exam-strategy.html">18&nbsp; Exam Strategy</a></div>
+<div class="side-group"><strong>World Literature &amp; Exam Prep</strong><a href="ugc-net-paper-2-course/modules/module-14-world-literature.html">14&nbsp; World Literature</a><a href="ugc-net-paper-2-course/modules/module-15-canonical-texts.html">15&nbsp; Canonical Texts</a><a href="pyq-data-explorer.html?q=Literary%20prizes">16&nbsp; Literary Prizes</a><a href="pyq-data-explorer.html?q=Pseudonyms%20Adaptations">17&nbsp; Pseudonyms &amp; Adaptations</a><a href="ugc-net-paper-2-course/modules/module-18-exam-strategy.html">18&nbsp; Exam Strategy</a></div>
 <div class="side-group"><strong>PYQ ANALYSIS</strong><a href="#units">Syllabus unit counts</a><a href="#paper-grid">Paper-wise counts</a><a href="#writers">Writers</a><a href="#critics">Critics</a><a href="#topics">Topics</a><a href="#method">How we count</a></div>
 </aside>
 <main class="study-main">
@@ -84,12 +84,12 @@
    table.querySelectorAll('tr').forEach(tr=>{
      const first=tr.cells[0];if(!first||first.querySelector('a'))return;
      const text=first.textContent.trim();if(!text)return;
-     const a=link(text,type);first.textContent='';first.append(a);
+     const target=text.includes(':')?text.split(':').slice(1).join(':').trim():text;const a=link(target,type);first.textContent='';first.append(a);
      // The numerical figures in that same row open the same source search, preserving the data context.
      for(let i=1;i<tr.cells.length;i++){
        const cell=tr.cells[i];if(cell.querySelector('a'))continue;
        const value=cell.textContent.trim();if(!value)continue;
-       const n=link(value+' '+text,type);n.textContent=value;n.title='Find source questions for '+text+'; displayed count: '+value;
+       const n=link(target,type);n.textContent=value;n.title='Find source questions for '+text+'; displayed count: '+value;
        cell.textContent='';cell.append(n);
      }
    });
