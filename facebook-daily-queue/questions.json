@@ -123462,6 +123462,198 @@
       "status": "pending"
     },
     {
+      "id": "7fe67fbfc6ac7216b76402d08facb2bc6a2951dd7e44f249094ecf215d7e7d89",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 1,
+      "question": "Which statement best distinguishes a traditional ballad from a literary epic?",
+      "options": [
+        "A ballad is usually a narrative song with stanzaic and musical features; a literary epic is an extended, elevated verse narrative.",
+        "A ballad must be blank verse; an epic must be sung.",
+        "A ballad always has a divine hero.",
+        "A ballad is non-narrative."
+      ],
+      "answerIndex": 0,
+      "explanation": "Ballads are associated with song, stanza, refrain and oral variation; epics with length, scope, seriousness and elevated treatment.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "57e9e1991924de3c37e5f267b7446532f0c61ced4015c86db85312bf8c6046f3",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 2,
+      "question": "Incremental repetition means:",
+      "options": [
+        "A catalogue of warriors.",
+        "A repeated line or stanza that adds detail and advances the narrative.",
+        "An epic simile.",
+        "A switch from prose to verse."
+      ],
+      "answerIndex": 1,
+      "explanation": "Incremental repetition repeats a pattern while adding information.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "dc800ced1ea10dd6720a285f36d1972edfcbbae82824a86dcf2f986809f6b463",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 3,
+      "question": "C. M. Bowra’s Heroic Poetry discusses:",
+      "options": [
+        "The dramatic unities.",
+        "The novel of sensibility.",
+        "Heroic poetry and oral heroic traditions.",
+        "The English sonnet."
+      ],
+      "answerIndex": 2,
+      "explanation": "Bowra examines heroic poetry as narrative, objective, performative and shaped by honour and action.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "70cbdad51949e93eece1d31d778f6078882c7f65a666b1f104fba8dac824f23f",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 4,
+      "question": "Which convention is particularly associated with literary epic?",
+      "options": [
+        "A dance tune.",
+        "A refrain in every stanza.",
+        "Incremental repetition alone.",
+        "Invocation of the Muse."
+      ],
+      "answerIndex": 3,
+      "explanation": "Invocation is a conventional feature of literary epic.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "30ef7c810133b71139a79797671d010e9550ca7713646842e45cb4df204f82e0",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 5,
+      "question": "The central subject of Homer’s Iliad is:",
+      "options": [
+        "The wrath of Achilles and its consequences.",
+        "Odysseus’s return.",
+        "The founding of Rome.",
+        "Kriemhild’s vengeance."
+      ],
+      "answerIndex": 0,
+      "explanation": "The Iliad centres on Achilles’ anger after the quarrel with Agamemnon.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fb601f64fb9c1cc6300b0520d0adcd4f5b3f5a8fd8713183273d9d70952f3471",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 6,
+      "question": "The Odyssey primarily narrates:",
+      "options": [
+        "The death of Hector.",
+        "Odysseus’s return to Ithaca and restoration of his household.",
+        "Roland’s betrayal.",
+        "Æthelstan’s victory."
+      ],
+      "answerIndex": 1,
+      "explanation": "The Odyssey follows Odysseus’s homeward journey and confrontation with the suitors.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7e05fed279958b0aaf8a3d9a7c6d26714e47375f09424133a52fb26a00814e7b",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 7,
+      "question": "The Poetic Edda is preserved in:",
+      "options": [
+        "Digby 23.",
+        "The Exeter Book.",
+        "Codex Regius.",
+        "The Vercelli Book."
+      ],
+      "answerIndex": 2,
+      "explanation": "The Codex Regius preserves the Poetic Edda.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6cec57ca9c2b6849758e73a1cd5870274f9a0a0bed08bad348b91b93f4fde407",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 8,
+      "question": "La Chanson de Roland is associated with:",
+      "options": [
+        "The Nowell Codex.",
+        "The Anglo-Saxon Chronicle.",
+        "The Junius Manuscript.",
+        "Oxford, Digby 23."
+      ],
+      "answerIndex": 3,
+      "explanation": "Digby 23 is the key Oxford manuscript witness.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e1f397bad561bebeda2f4a4b87776984db12bafd2fce792f1212d8ec42f480d6",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 9,
+      "question": "The interpretive crux in The Battle of Maldon is:",
+      "options": [
+        "ofermōde.",
+        "wyrd.",
+        "comitatus.",
+        "kenning."
+      ],
+      "answerIndex": 0,
+      "explanation": "Ofermōde in line 89 is variously translated as pride, overconfidence or arrogance.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8c5fe222b091620fbb79811514dad675aa68cf75edd3c7087b1014fbc38a60b8",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 10,
+      "question": "The Battle of Brunanburh is associated with:",
+      "options": [
+        "991.",
+        "937.",
+        "1066.",
+        "878."
+      ],
+      "answerIndex": 1,
+      "explanation": "The poem appears in the Anglo-Saxon Chronicle under 937.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "dec01de7d4b3a9dd9c86fc8324a169da13d170e00e63065c7217d5d57334d781",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 11,
+      "question": "Which contrast is accurate?",
+      "options": [
+        "Both lament defeated English kings.",
+        "Maldon is victory panegyric; Brunanburh a lament.",
+        "Brunanburh celebrates victory; Maldon explores loyalty in defeat.",
+        "Neither is historical."
+      ],
+      "answerIndex": 2,
+      "explanation": "Brunanburh celebrates Æthelstan’s victory; Maldon represents the 991 defeat and heroic loyalty.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "75541871d734ae6b79f443ecc39bda1e996d5e813d6d8d093887729fc2b47eab",
+      "file": "university-english-notes/epg-pathshala/module-04-epic.html",
+      "number": 12,
+      "question": "Which statement about oral and literary epics is most defensible?",
+      "options": [
+        "Oral epics are always anonymous and lack unity.",
+        "Literary epics cannot use traditional stories.",
+        "Oral epics never use formulaic language.",
+        "The distinction concerns composition and transmission, though features may overlap."
+      ],
+      "answerIndex": 3,
+      "explanation": "The categories are useful but not absolute; oral-traditional works may survive in crafted written forms.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "7e71354659adf8a1fe4d9383690dfe022f1d6ed87bded9015d5c2a3bc5e65831",
       "file": "western-literary-criticism-50-question-ugc-net-challenge.html",
       "number": 1,
