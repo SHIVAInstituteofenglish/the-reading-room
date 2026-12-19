@@ -7119,13 +7119,14 @@
       ],
       "answer": 2,
       "explanation": "Roland Barthes's essay (1967 in French; 1967/1977 publication history) challenges the author as the final authority on a text's meaning.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "Barthes’s ‘The Death of the Author’ is a foundational post-war theoretical essay.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#6",
@@ -7141,13 +7142,14 @@
       ],
       "answer": 2,
       "explanation": "Shame is a fictionalised political allegory of Pakistan, drawing on the country's political history and figures.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "Rushdie’s Shame is a novel; the question concerns its fictional setting.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#7",
@@ -7169,7 +7171,7 @@
       "accepted_answers": [
         2
       ],
-      "review_note": "Chronology depends on the criterion: this page uses first publication date, not composition date."
+      "review_note": "Chronology mixes genres and is not cleanly attributable to one primary NTA unit; retain pending."
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#8",
@@ -7207,13 +7209,14 @@
       ],
       "answer": 1,
       "explanation": "The epitaph is associated with Jonathan Swift, whose political writing frequently defended liberty and criticised abuses of power.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         1
       ],
-      "review_note": ""
+      "review_note": "Swift’s political and satirical prose and its authorial reception.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#10",
@@ -7229,14 +7232,15 @@
       ],
       "answer": 3,
       "explanation": "Secondary answer-key reproductions conflict: some list A (Bombay Duck), while others list D (Such Long Journey). No official NTA resolution has been verified. Both are accepted in this practice version.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         0,
         3
       ],
-      "review_note": "Conflicting secondary keys: A and D both appear online; no official final key has been verified."
+      "review_note": "Indian English novelists and the representation of the Emergency; the answer-key dispute does not alter the fiction-unit fit.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#11",
@@ -7253,13 +7257,14 @@
       "answer": 1,
       "explanation": "Both B and C are valid matches: Barabas is the central character of Marlowe's The Jew of Malta, and Horatio is a character in Kyd's The Spanish Tragedy. Both are accepted.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": [
         1,
         2
       ],
-      "review_note": "Two valid matches are present: B (Barabas) and C (Horatio)."
+      "review_note": "Both valid pairings identify Renaissance dramatic works; the item has more than one correct option.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#12",
@@ -7297,13 +7302,14 @@
       ],
       "answer": 2,
       "explanation": "Gerard Manley Hopkins used 'inscape' for the distinctive, individual design or essential pattern that makes a thing itself.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "Hopkins’s concept of inscape is closely tied to his poetic vision.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#14",
@@ -7319,13 +7325,14 @@
       ],
       "answer": 2,
       "explanation": "The American Dream satirises the American myth of success, prosperity and the ideal family.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "Edward Albee’s play and its use of the American success myth.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#15",
@@ -7341,13 +7348,14 @@
       ],
       "answer": 2,
       "explanation": "The statement is attributed to Sri Aurobindo, whose account of poetic inspiration connects poetry with higher planes of consciousness.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "Sri Aurobindo’s account of poetic inspiration in the Indian English literary-intellectual context.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#16",
@@ -7385,13 +7393,14 @@
       ],
       "answer": 2,
       "explanation": "Foe rewrites Daniel Defoe's Robinson Crusoe, shifting narrative authority to Susan Barton and foregrounding silence, authorship and colonial representation.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "Coetzee’s Foe is a postmodern novel rewriting Robinson Crusoe.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#18",
@@ -7407,13 +7416,14 @@
       ],
       "answer": 1,
       "explanation": "Samuel Johnson's eight-volume edition of Shakespeare was published in 1765.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         1
       ],
-      "review_note": ""
+      "review_note": "Johnson’s Shakespeare edition belongs to the history of literary editing and criticism.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#19",
@@ -7429,13 +7439,14 @@
       ],
       "answer": 3,
       "explanation": "Pavel Ivanovich Chichikov is the central figure who travels through provincial Russia buying the names of deceased serfs.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         3
       ],
-      "review_note": ""
+      "review_note": "Gogol’s Dead Souls is a novel.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#20",
@@ -7451,13 +7462,14 @@
       ],
       "answer": 0,
       "explanation": "Robert Greene attacked Shakespeare in his posthumously published pamphlet Groats-Worth of Wit (1592), calling him an 'upstart crow'.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         0
       ],
-      "review_note": ""
+      "review_note": "Greene’s ‘upstart crow’ remark is part of the critical reception of Shakespeare.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#21",
@@ -7473,13 +7485,14 @@
       ],
       "answer": 1,
       "explanation": "The working title was The Hours. Some circulated versions call Mrs Dalloway a 'play'; that is a transcription error. Mrs Dalloway is a novel.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         1
       ],
-      "review_note": "The circulated stem incorrectly calls Mrs Dalloway a play. Corrected here to refer to Woolf's novel."
+      "review_note": "Woolf’s Mrs Dalloway is a modernist novel.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#22",
@@ -7495,13 +7508,14 @@
       ],
       "answer": 1,
       "explanation": "Jean Rhys's Wide Sargasso Sea reimagines the history of Bertha Mason, the Creole wife in Charlotte Brontë's Jane Eyre.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         1
       ],
-      "review_note": ""
+      "review_note": "Rhys’s Wide Sargasso Sea is a postcolonial novel rewriting Jane Eyre.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#23",
@@ -7517,14 +7531,15 @@
       ],
       "answer": 1,
       "explanation": "The exam-style answer is B (Dr Samuel Johnson), who grouped writers as 'metaphysical poets' in his Life of Cowley. Dryden earlier applied 'metaphysics' to Donne's verse in 1693. Because 'first used' is imprecise, both B and D are accepted.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         1,
         3
       ],
-      "review_note": "Dryden applied 'metaphysics' to Donne in 1693; Johnson later used 'metaphysical poets' as a group label."
+      "review_note": "The question concerns the historical naming and critical grouping of metaphysical poetry; the attribution wording remains imprecise.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#24",
@@ -7540,13 +7555,14 @@
       ],
       "answer": 3,
       "explanation": "The phrase is the famous epigraph to E. M. Forster's Howards End (1910).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         3
       ],
-      "review_note": ""
+      "review_note": "Forster’s Howards End is a novel.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#25",
@@ -7650,13 +7666,14 @@
       ],
       "answer": 1,
       "explanation": "Richard III gives prominent dramatic force to Queen Margaret, Queen Elizabeth and the Duchess of York as they challenge and expose male political violence.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         1
       ],
-      "review_note": ""
+      "review_note": "The question asks about Shakespearean drama, specifically Richard III.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#30",
@@ -7782,13 +7799,14 @@
       ],
       "answer": 1,
       "explanation": "Alan Sillitoe wrote the 1959 short-story collection The Loneliness of the Long-Distance Runner; the title story follows a young borstal inmate.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         1
       ],
-      "review_note": ""
+      "review_note": "Sillitoe’s title work is a short story; the collection belongs to fiction.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#36",
@@ -7804,13 +7822,14 @@
       ],
       "answer": 0,
       "explanation": "Carter's story 'Black Venus' reworks the life and poetic world of Charles Baudelaire, especially the figure of Jeanne Duval.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": [
         0
       ],
-      "review_note": ""
+      "review_note": "Angela Carter’s ‘Black Venus’ is a short story.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#37",
@@ -7892,13 +7911,14 @@
       ],
       "answer": 3,
       "explanation": "De Quincey's Recollections of the Lakes and the Lake Poets is the correctly matched pair. The other works belong to Walter Scott, W. B. Yeats and Alfred Tennyson respectively.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         3
       ],
-      "review_note": ""
+      "review_note": "De Quincey’s Recollections of the Lakes and the Lake Poets is non-fictional prose.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#41",
@@ -7958,13 +7978,14 @@
       ],
       "answer": 2,
       "explanation": "Live Like Pigs is a 1958 play by John Arden, presenting conflict between a working-class family and respectable suburban society.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "John Arden’s Live Like Pigs is a play.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#44",
@@ -8069,13 +8090,14 @@
       ],
       "answer": 3,
       "explanation": "The line describes the Friar, whose sociability and familiarity with taverns contribute to Chaucer's satirical portrait of him.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         3
       ],
-      "review_note": ""
+      "review_note": "Chaucer’s Canterbury Tales is poetry; the question identifies a pilgrim through a poetic line.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#49",
@@ -8091,13 +8113,14 @@
       ],
       "answer": 2,
       "explanation": "Matthew Arnold's definition appears in his critical essay 'The Study of Poetry'.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         2
       ],
-      "review_note": ""
+      "review_note": "Arnold’s definition appears in his critical essay ‘The Study of Poetry’.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#50",
@@ -8113,13 +8136,14 @@
       ],
       "answer": 2,
       "explanation": "The words are spoken by Cauchon about Joan in George Bernard Shaw's Saint Joan. Therefore the correct answer is C. Some reproduced keys give B (Major Barbara), but the quotation appears in the trial scene of Saint Joan.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": [
         2
       ],
-      "review_note": "Secondary keys conflict on B/C; the quoted words occur in Shaw's Saint Joan, so C is used."
+      "review_note": "The quotation identifies a character in Shaw’s Saint Joan.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#1",
