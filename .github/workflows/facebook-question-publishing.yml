@@ -44,7 +44,7 @@ concurrency:
 
 jobs:
   validate:
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -53,7 +53,11 @@ jobs:
           node-version: 20
       - run: |
           node scripts/facebook-publisher.js self-test
+          node --check scripts/facebook-multi-page.js
           node --check scripts/facebook-scheduler.js
+          node --check scripts/facebook-gre-scheduler.js
+          node --check scripts/youtube-facebook-publisher.js
+          node scripts/youtube-facebook-publisher.js self-test
 
   seed-daily-queue:
     if: (github.event_name == 'push' && github.run_attempt == 1) || github.event_name == 'workflow_dispatch'
