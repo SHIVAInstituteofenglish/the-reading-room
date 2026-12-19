@@ -1006,9 +1006,11 @@
       ],
       "answer": 3,
       "explanation": "In the standard solved-paper key, the answer is D, the Good Samaritan. Some retellings emphasise Christological symbolism, so the wording has attracted variant explanations.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Piers Plowman is an allegorical verse narrative."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#2",
@@ -1024,9 +1026,11 @@
       ],
       "answer": 3,
       "explanation": "The Host proposes two tales on the outward journey and two on the return journey: four stories per pilgrim. Chaucer’s surviving collection is incomplete.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Canterbury Tales is Chaucer’s poetic narrative."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#3",
@@ -1114,9 +1118,11 @@
       ],
       "answer": 0,
       "explanation": "*Il Penseroso* is written in octosyllabic lines arranged in rhyming couplets. The other listed poems use different verse forms.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The named Milton works are poems."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#8",
@@ -1150,9 +1156,11 @@
       ],
       "answer": 2,
       "explanation": "Dryden’s 1677 heroic drama reworks Shakespeare’s *Antony and Cleopatra*, concentrating on the lovers’ final hours.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "All for Love is a stage tragedy."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#10",
@@ -1186,9 +1194,11 @@
       ],
       "answer": 0,
       "explanation": "Mary Wollstonecraft published *A Vindication of the Rights of Woman* in 1792, a foundational work of feminist political thought.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "A Vindication of the Rights of Woman is argumentative prose."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#12",
@@ -1204,9 +1214,11 @@
       ],
       "answer": 3,
       "explanation": "*A Tale of a Tub* satirically allegorises religious divisions, especially through the three brothers representing major Christian traditions.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "A Tale of a Tub is prose satire."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#13",
@@ -1222,9 +1234,11 @@
       ],
       "answer": 1,
       "explanation": "**Editorial flag — multiple defensible readings.** A and D are both works from Blake’s visionary/prophetic phase: *The Song of Los* (1795) and *Visions of the Daughters of Albion* (1793). B, *Songs of Experience*, is also a visionary illuminated collection in a broad sense, but it is not usually grouped among the “prophetic books” in the narrower bibliographical classification. The stem does not define “visionary”; therefore this item should not be treated as a clean single-answer question. Oxford’s biographical entry distinguishes the prophetic works from *Songs of Experience*, while also describing the latter as an illuminated book.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The question concerns a visionary work by Blake."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#14",
@@ -1276,9 +1290,11 @@
       ],
       "answer": 2,
       "explanation": "The two-part version dates from 1799; the expanded 13-book version was completed in 1805–06 and published posthumously in 1850.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Prelude is Wordsworth’s poem."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#17",
@@ -1294,9 +1310,11 @@
       ],
       "answer": 0,
       "explanation": "The line occurs in Shelley’s lyrical drama *Prometheus Unbound*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The quoted line is from Shelley’s poetry."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#18",
@@ -1312,9 +1330,11 @@
       ],
       "answer": 3,
       "explanation": "The opening line of Keats’s *Endymion* (1818) is “A thing of beauty is a joy for ever.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Endymion is Keats’s poem."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#19",
@@ -1330,9 +1350,11 @@
       ],
       "answer": 3,
       "explanation": "*Northanger Abbey* parodies Gothic conventions and the reading habits they encouraged, especially through Catherine Morland.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Northanger Abbey is a novel."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#20",
@@ -1384,9 +1406,11 @@
       ],
       "answer": 2,
       "explanation": "Thomas Hardy’s pastoral novel appeared in 1872 and is among the early Wessex novels.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Under the Greenwood Tree is a novel."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#23",
