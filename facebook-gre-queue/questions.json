@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "gre-vocabulary-challenge-001",
+      "number": 1,
+      "status": "pending",
+      "question": "Despite the professor's lengthy explanation, his argument remained so ______ that even experienced researchers struggled to understand its central point.",
+      "options": [
+        "Lucid",
+        "Obscure",
+        "Concise",
+        "Unambiguous",
+        "Persuasive"
+      ],
+      "answerIndex": 1,
+      "explanation": "Obscure means unclear, difficult to understand, or not easily explained. The clue is that even experienced researchers struggled to understand the argument. Lucid and unambiguous mean clear; concise means brief; persuasive means convincing. Synonyms of obscure include vague, abstruse, and enigmatic. Antonyms include clear, lucid, and intelligible.",
+      "topic": "GRE vocabulary · context and meaning"
+    }
+  ]
+}
