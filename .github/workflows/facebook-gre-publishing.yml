@@ -1,0 +1,82 @@
+name: Facebook GRE vocabulary publishing
+
+on:
+  schedule:
+    - cron: "45 8 * * *"
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      publish_now:
+        description: "Publish one pending GRE question now"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: facebook-gre-publishing
+  cancel-in-progress: false
+
+jobs:
+  publish-gre-question:
+    if: (github.event_name == 'schedule' && github.event.schedule == '45 8 * * *') || (github.event_name == 'workflow_dispatch' && inputs.publish_now == true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish one GRE question and queue its answer four hours later
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/facebook-gre-scheduler.js publish
+      - name: Save GRE publication status and delayed answer
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain facebook-gre-queue)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A facebook-gre-queue
+            git commit -m "Publish GRE vocabulary question and queue answer" || true
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
+
+  publish-due-gre-answers:
+    if: github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish only GRE answers that are due
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/facebook-gre-scheduler.js publish-due
+      - name: Save GRE answer queue updates
+        run: |
+          if [ -n "$(git status --porcelain facebook-gre-queue)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A facebook-gre-queue
+            git commit -m "Remove published GRE answer queue items"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
