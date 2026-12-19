@@ -9,6 +9,9 @@ const FOUR_HOURS=4*60*60*1000;
 function ensureQueue(){fs.mkdirSync(DIR,{recursive:true});}
 function readDaily(){if(!fs.existsSync(DAILY_FILE))return{version:1,items:[]};return JSON.parse(fs.readFileSync(DAILY_FILE,"utf8"));}
 function saveDaily(q){fs.mkdirSync(DAILY_DIR,{recursive:true});fs.writeFileSync(DAILY_FILE,JSON.stringify(q,null,2)+"\n");}
+// Only explicitly labelled UGC NET resources enter the English-exam publishing queue.
+// This includes Paper I and English Paper II practice, but excludes GRE, CAT and general quizzes.
+function isUgcNetEnglish(q){return /ugc[-_]net/i.test(String(q.file||""));}
 function answerText(q){
  const letter=String.fromCharCode(65+q.answerIndex);
  return PAGE+"\n\nANSWER & EXPLANATION\n\n"+q.question+"\n\nCorrect answer: "+letter+". "+q.options[q.answerIndex]+(q.explanation?"\n\nExplanation: "+q.explanation:"\n\nExplanation: The source question bank does not provide an explanation for this item.")+"\n\nRead and practise: https://shivainstituteofenglish.github.io/the-reading-room/"+q.file+"\n\n#UGCNETEnglish #EnglishLiterature #SHIVAInstitute";
@@ -28,10 +31,12 @@ async function post(message){
 (async()=>{
  const mode=process.argv[2];
  if(mode==="enqueue-daily"){
-  const qs=JSON.parse(fs.readFileSync(OUT,"utf8"));const daily=readDaily();const known=new Set(daily.items.map(q=>q.id));let added=0;
-  for(const q of qs){if(known.has(q.id))continue;daily.items.push({...q,status:"pending"});known.add(q.id);added++;}
+  const qs=JSON.parse(fs.readFileSync(OUT,"utf8"));const daily=readDaily();const known=new Set(daily.items.map(q=>q.id));let added=0,excluded=0;
+  // Retire any non-UGC-NET questions already waiting in the mixed backlog.
+  for(const item of daily.items){if(item.status==="pending"&&!isUgcNetEnglish(item)){item.status="excluded";item.exclusionReason="Outside UGC NET English publishing scope";excluded++;}}
+  for(const q of qs){if(!isUgcNetEnglish(q)||known.has(q.id))continue;daily.items.push({...q,status:"pending"});known.add(q.id);added++;}
   daily.items.sort((a,b)=>a.file.localeCompare(b.file)||a.number-b.number||a.id.localeCompare(b.id));
-  saveDaily(daily);console.log("Daily queue seeded. Added:",added,"Total:",daily.items.length,"Already published:",daily.items.filter(q=>q.status==="published").length);return;
+  saveDaily(daily);console.log("UGC NET English queue updated. Added:",added,"Excluded:",excluded,"Pending:",daily.items.filter(q=>q.status==="pending").length,"Published:",daily.items.filter(q=>q.status==="published").length);return;
  }
  if(mode==="publish-daily"){
   const daily=readDaily();const q=daily.items.find(x=>x.status==="pending");
