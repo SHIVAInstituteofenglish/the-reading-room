@@ -134973,6 +134973,950 @@
       "status": "pending"
     },
     {
+      "id": "93390ebefc3189d59fd3b1abf732bafb7ff02313fdd759b53606afa702d1b857",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 1,
+      "question": "Who is traditionally credited with introducing the second actor in Greek tragedy?",
+      "options": [
+        "Aeschylus",
+        "Sophocles",
+        "Euripides",
+        "Aristophanes"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aristotle's account associates Aeschylus with increasing the number of actors from one to two, reducing the chorus's role and foregrounding dialogue.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "a4237b04b4511223e18b1a9b77fbd3dcc55527f052c4c2a3201c09ccaeb974aa",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 2,
+      "question": "Which playwright is associated with the introduction of the third actor?",
+      "options": [
+        "Aeschylus",
+        "Sophocles",
+        "Euripides",
+        "Thespis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sophocles is traditionally credited with introducing the third actor, expanding dramatic interaction.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "6246f997cb32020253adcfbd5df12e39c7308d9ae25c31f231c12c77cf86227c",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 3,
+      "question": "The term hamartia in Aristotelian tragedy most nearly refers to:",
+      "options": [
+        "A deliberate villainous crime",
+        "An error or mistake in judgement",
+        "A supernatural punishment",
+        "A comic reversal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hamartia is commonly explained as an error or mistake; it should not be reduced automatically to a fixed moral flaw.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "413a124e634ee58ee99b3e0a770eabad660fa533ef733f0278b94bc3e39865e4",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 5,
+      "question": "Which is NOT one of Aristotle's six elements of tragedy?",
+      "options": [
+        "Plot",
+        "Character",
+        "Spectacle",
+        "Improvisation"
+      ],
+      "answerIndex": 3,
+      "explanation": "The six elements are plot, character, thought, diction, song and spectacle.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "e9d1d0b40408aee73494e311141eaaecbbfe95eeb2c60772fc72120c5d5bba2c",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 6,
+      "question": "The unity of action in Aristotle primarily requires:",
+      "options": [
+        "One continuous and coherent action",
+        "A single location",
+        "A single day",
+        "A single speaking character"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aristotle strongly emphasises a complete action with beginning, middle and end; he does not formulate the later rigid three unities.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "b4883001dfcefff9860475a1bde2c41c19f24d23f43dfe96007d0a67705ae1a3",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 7,
+      "question": "Which Greek dramatist wrote Medea?",
+      "options": [
+        "Aeschylus",
+        "Sophocles",
+        "Euripides",
+        "Aristophanes"
+      ],
+      "answerIndex": 2,
+      "explanation": "Medea is a tragedy by Euripides, known for psychologically complex and challenging dramatic figures.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "73d42bc799fb89bb924a4bb91ddb2d18596a0433959b22a6fda03380da3221d8",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 8,
+      "question": "Lysistrata, a comedy about women withholding sex to end war, was written by:",
+      "options": [
+        "Menander",
+        "Aristophanes",
+        "Plautus",
+        "Terence"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lysistrata is an example of Aristophanes' Old Comedy.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "90caafdbd008905906953ca49c8845af26889dd084e84bf8e54807db1907ac46",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 9,
+      "question": "Seneca's influence is especially visible in Renaissance English:",
+      "options": [
+        "Pastoral comedy",
+        "Revenge tragedy",
+        "Domestic realism",
+        "Comedy of humours"
+      ],
+      "answerIndex": 1,
+      "explanation": "Senecan tragedy contributed rhetoric, revenge, ghosts, violence and the rhetoric of horror to Renaissance tragedy.",
+      "topic": "Classical",
+      "status": "pending"
+    },
+    {
+      "id": "83b89a624546375ebcb6d78959fbd97a65ff0fbab97b361410b132c5b9124c7b",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 10,
+      "question": "The Natyashastra is traditionally attributed to:",
+      "options": [
+        "Kalidasa",
+        "Bharata Muni",
+        "Bhasa",
+        "Bhavabhuti"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bharata Muni is the traditional author associated with the foundational Sanskrit treatise on dramaturgy and performance.",
+      "topic": "Sanskrit & Medieval",
+      "status": "pending"
+    },
+    {
+      "id": "30e7504f5e8759b45f6adda9a654a8bea6271dbaeaa1dbad87b369c6bf2f78f6",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 11,
+      "question": "In Sanskrit aesthetics, rasa refers most directly to:",
+      "options": [
+        "The actor's costume",
+        "The aesthetic flavour or relish evoked in the spectator",
+        "A stage curtain",
+        "A metrical pattern"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rasa is the aesthetic experience or flavour realised by the sensitive spectator through performance.",
+      "topic": "Sanskrit & Medieval",
+      "status": "pending"
+    },
+    {
+      "id": "3fe9271a228a7cf1d0b2dcb55493a59b0eb20dfd7e03dbba28b661ac90435fb1",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 12,
+      "question": "Which Sanskrit play is by Kalidasa?",
+      "options": [
+        "Mrichchhakatika",
+        "Abhijnanasakuntalam",
+        "Uttararamacharita",
+        "Mudrarakshasa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Abhijnanasakuntalam (The Recognition of Shakuntala) is Kalidasa's celebrated drama.",
+      "topic": "Sanskrit & Medieval",
+      "status": "pending"
+    },
+    {
+      "id": "aeaaee57af16c16137bea77d54f21bf7b960f18aaea41f691fff0d900c56dfd5",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 13,
+      "question": "The medieval morality play Everyman chiefly uses:",
+      "options": [
+        "Historical kings as realistic characters",
+        "Allegorical personifications",
+        "Greek mythological gods",
+        "A chorus of Roman soldiers"
+      ],
+      "answerIndex": 1,
+      "explanation": "Everyman personifies abstractions such as Fellowship, Goods, Knowledge and Good Deeds.",
+      "topic": "Sanskrit & Medieval",
+      "status": "pending"
+    },
+    {
+      "id": "22182cb0fd71184f7f06f1d9c5a30c6bde6316d1a24d540d65b52e185174b346",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 14,
+      "question": "A mystery play in medieval Europe generally dramatised:",
+      "options": [
+        "Biblical stories",
+        "Courtship in Restoration society",
+        "The lives of modern workers",
+        "Classical Roman satire"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mystery plays drew on biblical narratives and were often performed in civic cycles.",
+      "topic": "Sanskrit & Medieval",
+      "status": "pending"
+    },
+    {
+      "id": "7da0259c2f6d0b02235a5219ac0f4ac11c4c3ec4822e8e8afc735375fe55fb68",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 15,
+      "question": "The Spanish Tragedy is generally attributed to:",
+      "options": [
+        "Thomas Kyd",
+        "Christopher Marlowe",
+        "John Webster",
+        "Ben Jonson"
+      ],
+      "answerIndex": 0,
+      "explanation": "Thomas Kyd's The Spanish Tragedy is a foundational English revenge tragedy.",
+      "topic": "Renaissance",
+      "status": "pending"
+    },
+    {
+      "id": "0d1861b7e0a308939a1bba0877a6234b51a8cdf0ac709ceb532617fdb86d43cf",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 16,
+      "question": "Doctor Faustus was written by:",
+      "options": [
+        "Thomas Kyd",
+        "Christopher Marlowe",
+        "Thomas Dekker",
+        "John Lyly"
+      ],
+      "answerIndex": 1,
+      "explanation": "Marlowe's tragedy dramatises the scholar Faustus's pact with Lucifer and the limits of human aspiration.",
+      "topic": "Renaissance",
+      "status": "pending"
+    },
+    {
+      "id": "fb902ec31a3b491bbd300bfdc36095aef05c57bc0bab8fc207f2f84db4091f91",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 17,
+      "question": "Tamburlaine is notable for its use of:",
+      "options": [
+        "The mighty line and blank verse",
+        "Only prose dialogue",
+        "A strict chorus of women",
+        "A three-act domestic plot"
+      ],
+      "answerIndex": 0,
+      "explanation": "Marlowe's forceful blank verse, often called the mighty line, helped transform English tragic writing.",
+      "topic": "Renaissance",
+      "status": "pending"
+    },
+    {
+      "id": "9d53c55a46fc98b2da6242fed60a2ba9f43c3ff943ea4dccc06f57f9cef1f44a",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 18,
+      "question": "Match each playwright with the associated play: 1 Thomas Kyd; 2 John Webster; 3 William Congreve; 4 Henrik Ibsen.",
+      "options": [
+        "1 The Spanish Tragedy; 2 The Duchess of Malfi; 3 The Way of the World; 4 A Doll's House",
+        "1 The Duchess of Malfi; 2 The Spanish Tragedy; 3 A Doll's House; 4 The Way of the World",
+        "1 The Spanish Tragedy; 2 The Way of the World; 3 The Duchess of Malfi; 4 A Doll's House",
+        "1 A Doll's House; 2 The Duchess of Malfi; 3 The Way of the World; 4 The Spanish Tragedy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kyd wrote The Spanish Tragedy; Webster wrote The Duchess of Malfi; Congreve wrote The Way of the World; Ibsen wrote A Doll's House.",
+      "topic": "Matching",
+      "status": "pending"
+    },
+    {
+      "id": "8c335b0cd06d3378dd9114b31ae0e7038bfd5da02a3b51f22dfed72ada86250a",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 19,
+      "question": "The Comedy of Errors is most directly associated with:",
+      "options": [
+        "Identical twins and mistaken identity",
+        "A pact with the devil",
+        "A revenge ghost",
+        "A trial of a monarch"
+      ],
+      "answerIndex": 0,
+      "explanation": "The play uses Plautine comic devices, especially separated twins and mistaken identities.",
+      "topic": "Renaissance",
+      "status": "pending"
+    },
+    {
+      "id": "865d695be13b8f001a94801d3ed93524808f435a9319c0846c6f56d6799fc6cc",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 20,
+      "question": "Which sequence places these four plays in chronological order of their first performance or standard date?",
+      "options": [
+        "The Country Wife → The Way of the World → She Stoops to Conquer → The School for Scandal",
+        "The Way of the World → The Country Wife → The School for Scandal → She Stoops to Conquer",
+        "She Stoops to Conquer → The Country Wife → The Way of the World → The School for Scandal",
+        "The Country Wife → She Stoops to Conquer → The Way of the World → The School for Scandal"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Country Wife (1675) precedes The Way of the World (1700), She Stoops to Conquer (1773), and The School for Scandal (1777).",
+      "topic": "Chronology & matching",
+      "status": "pending"
+    },
+    {
+      "id": "7f78f956070640c38e9986987ec4d5183a9627ea5da65a7233fd58618f0fa0ec",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 21,
+      "question": "The term 'comedy of humours' is strongly associated with:",
+      "options": [
+        "Ben Jonson",
+        "John Webster",
+        "Thomas Kyd",
+        "John Ford"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jonson developed comedy in which characters are dominated by particular humours or ruling traits.",
+      "topic": "Renaissance",
+      "status": "pending"
+    },
+    {
+      "id": "c41379e58005b3737cee0edd269bba4e882a3f2a0650bdeb1e65394a4ac4e0ea",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 22,
+      "question": "Volpone is a satirical comedy by:",
+      "options": [
+        "John Marston",
+        "Ben Jonson",
+        "Thomas Middleton",
+        "George Chapman"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jonson's Volpone satirises greed, legacy hunting and social corruption.",
+      "topic": "Renaissance",
+      "status": "pending"
+    },
+    {
+      "id": "7b92d4db64852c61aa8bd90cfbc29fc57afab56b994abb07e99e73ebbf477292",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 23,
+      "question": "The Duchess of Malfi was written by:",
+      "options": [
+        "John Webster",
+        "John Ford",
+        "Thomas Kyd",
+        "John Lyly"
+      ],
+      "answerIndex": 0,
+      "explanation": "Webster's tragedy is known for its dark atmosphere, corruption, and the Duchess's defiance.",
+      "topic": "Jacobean",
+      "status": "pending"
+    },
+    {
+      "id": "8c7b1676d5da83115f20ddc9f64ca5d140e7dac2443306540cce4622cbfd64ad",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 24,
+      "question": "Which sequence correctly orders these Indian English / Indian-language modern plays by their standard dates?",
+      "options": [
+        "Tughlaq → Silence! The Court Is in Session → Hayavadana → Death and the King's Horseman",
+        "Silence! The Court Is in Session → Tughlaq → Death and the King's Horseman → Hayavadana",
+        "Hayavadana → Tughlaq → Silence! The Court Is in Session → Death and the King's Horseman",
+        "Tughlaq → Hayavadana → Death and the King's Horseman → Silence! The Court Is in Session"
+      ],
+      "answerIndex": 0,
+      "explanation": "Girish Karnad's Tughlaq (1964), Vijay Tendulkar's Silence! The Court Is in Session (1967), Karnad's Hayavadana (1971), and Wole Soyinka's Death and the King's Horseman (1975).",
+      "topic": "Chronology & matching",
+      "status": "pending"
+    },
+    {
+      "id": "d6ead101005ab377a6c6f0c33b6f6ecf442a150e7cebff114b83205389f0362c",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 25,
+      "question": "A characteristic convention of revenge tragedy is:",
+      "options": [
+        "A ghost or demand for vengeance",
+        "A pastoral marriage masque only",
+        "A happy ending required by law",
+        "A complete absence of violence"
+      ],
+      "answerIndex": 0,
+      "explanation": "Revenge tragedy commonly features a revenge imperative, delay, madness, intrigue, ghosts and violence.",
+      "topic": "Jacobean",
+      "status": "pending"
+    },
+    {
+      "id": "12614173dedd796398e5fddbce9a4aebba3eb96173d9f704171ac89fc68736b6",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 26,
+      "question": "The White Devil is a tragedy by:",
+      "options": [
+        "John Webster",
+        "Ben Jonson",
+        "Thomas Dekker",
+        "John Marston"
+      ],
+      "answerIndex": 0,
+      "explanation": "Webster's The White Devil explores corruption, power and violence in an Italian court.",
+      "topic": "Jacobean",
+      "status": "pending"
+    },
+    {
+      "id": "d17e329ad0ae5a8bd265fd24c5f68b0a1e8ed63b90d326bc8fff938fafe151b4",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 27,
+      "question": "The reopening of public theatres in England took place in:",
+      "options": [
+        "1642",
+        "1660",
+        "1688",
+        "1707"
+      ],
+      "answerIndex": 1,
+      "explanation": "The theatres closed by parliamentary ordinance in 1642 reopened after the Restoration of Charles II in 1660.",
+      "topic": "Restoration & 18th century",
+      "status": "pending"
+    },
+    {
+      "id": "3f88689c07e21cbed5e42c78b4b2acfa007cbe93b1ac08617d06ce1d3ae2e87d",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 28,
+      "question": "Which sequence correctly orders these modern plays by their standard dates?",
+      "options": [
+        "A Doll's House → The Cherry Orchard → Waiting for Godot → Look Back in Anger",
+        "The Cherry Orchard → A Doll's House → Look Back in Anger → Waiting for Godot",
+        "A Doll's House → Waiting for Godot → The Cherry Orchard → Look Back in Anger",
+        "Waiting for Godot → A Doll's House → The Cherry Orchard → Look Back in Anger"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ibsen's A Doll's House (1879), Chekhov's The Cherry Orchard (1904), Beckett's Waiting for Godot (1953), and Osborne's Look Back in Anger (1956).",
+      "topic": "Chronology & matching",
+      "status": "pending"
+    },
+    {
+      "id": "1984a86dd622c383f0e8dbda7f876ad3efeffc7af30d09bdc4486e4f7d4bf2d7",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 29,
+      "question": "The Way of the World was written by:",
+      "options": [
+        "William Wycherley",
+        "William Congreve",
+        "George Etherege",
+        "John Dryden"
+      ],
+      "answerIndex": 1,
+      "explanation": "Congreve's 1700 comedy is a major example of Restoration comedy of manners.",
+      "topic": "Restoration & 18th century",
+      "status": "pending"
+    },
+    {
+      "id": "44d3a296cecf0f04a7938f585b86ee7e7b65d2cc0a44b6a6982b4a95353b756e",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 30,
+      "question": "The Country Wife is a comedy by:",
+      "options": [
+        "William Wycherley",
+        "William Congreve",
+        "Oliver Goldsmith",
+        "Richard Sheridan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wycherley's The Country Wife (1675) is a major Restoration comedy.",
+      "topic": "Restoration & 18th century",
+      "status": "pending"
+    },
+    {
+      "id": "79c9841c7d4f8cb0f3fd255231a1ff35d732b170b0c33b776d853d0543010b71",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 31,
+      "question": "Who wrote She Stoops to Conquer?",
+      "options": [
+        "Richard Brinsley Sheridan",
+        "Oliver Goldsmith",
+        "John Gay",
+        "Richard Steele"
+      ],
+      "answerIndex": 1,
+      "explanation": "Goldsmith's 1773 play is a comic reaction against sentimental comedy.",
+      "topic": "Restoration & 18th century",
+      "status": "pending"
+    },
+    {
+      "id": "9a44419a109651c590d7c86d2c82f743c57dd2cc047f77c0067d16bb562bde76",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 32,
+      "question": "The School for Scandal is by:",
+      "options": [
+        "Oliver Goldsmith",
+        "Richard Brinsley Sheridan",
+        "William Congreve",
+        "George Farquhar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sheridan's 1777 comedy satirises gossip, hypocrisy and fashionable scandal.",
+      "topic": "Restoration & 18th century",
+      "status": "pending"
+    },
+    {
+      "id": "f4e260abc4230bc6dabfabc0ef9ca11e59b391e2a64a3a6790155170d36888e8",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 33,
+      "question": "A Doll's House was written by:",
+      "options": [
+        "August Strindberg",
+        "Henrik Ibsen",
+        "Anton Chekhov",
+        "George Bernard Shaw"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ibsen's A Doll's House (1879) examines marriage, gender roles and individual autonomy.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "66046608df93e601b5e6e91a3197320ae1557271ac7f31329dcd43e4d5f2d6c1",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 34,
+      "question": "The term 'problem play' is particularly associated with the modern drama of:",
+      "options": [
+        "George Bernard Shaw",
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "John Dryden"
+      ],
+      "answerIndex": 0,
+      "explanation": "Shaw used drama to debate social, political and ethical problems; the label is also used more broadly.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "a30f9172c20db626ef52df2be007574287af75a1d0e13eeb4468ebf3ebd5f853",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 35,
+      "question": "The Cherry Orchard was written by:",
+      "options": [
+        "Henrik Ibsen",
+        "Anton Chekhov",
+        "August Strindberg",
+        "Maxim Gorky"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chekhov's The Cherry Orchard (1904) combines comedy and pathos around social transition.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "fadc06e49d99bd11b4ccee8a81bd7f3155ffcf9a61ddf8482aaad59b93f2ee2d",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 36,
+      "question": "Assertion (A): Aristotle gives plot a central position in tragedy. Reason (R): Plot is the arrangement of incidents that forms the action of the play.",
+      "options": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answerIndex": 0,
+      "explanation": "Both statements are true. Aristotle calls plot the soul of tragedy because tragedy imitates action, and plot organises the incidents into a coherent whole.",
+      "topic": "Assertion–reason",
+      "status": "pending"
+    },
+    {
+      "id": "58326616dcbc5283b2beb571e98c50cc9502c5909d35cd273e795d58a5631957",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 37,
+      "question": "Bertolt Brecht's epic theatre aims primarily to:",
+      "options": [
+        "Encourage critical distance rather than simple emotional absorption",
+        "Make the audience forget it is watching a play",
+        "Restore the classical chorus in every play",
+        "Eliminate political ideas from theatre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Epic theatre uses devices such as episodic structure and alienation effects to encourage critical spectatorship.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "8535e1201a0b343797263bb925350b60e882d702bd0e83c610d0932d42084897",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 38,
+      "question": "The Verfremdungseffekt is commonly translated as:",
+      "options": [
+        "Catharsis",
+        "Alienation or distancing effect",
+        "Comic relief",
+        "Dramatic irony"
+      ],
+      "answerIndex": 1,
+      "explanation": "Brecht's alienation effect makes familiar events appear strange so audiences examine them critically.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "6150513c49234b83574b2008eb7b3bbcab441e83c3b3292bf7d1f48dfacd059b",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 39,
+      "question": "Waiting for Godot is by:",
+      "options": [
+        "Eugène Ionesco",
+        "Samuel Beckett",
+        "Jean Genet",
+        "Harold Pinter"
+      ],
+      "answerIndex": 1,
+      "explanation": "Beckett's Waiting for Godot is a central work associated with the Theatre of the Absurd.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "6a1b1bda500a6bd86858083bf39608d9729b028950824a1058e7df032bd090df",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 40,
+      "question": "The Birthday Party is a play by:",
+      "options": [
+        "Harold Pinter",
+        "John Osborne",
+        "Arnold Wesker",
+        "Tom Stoppard"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pinter's early play is associated with menace, ambiguity, pauses and the instability of ordinary conversation.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "8d39690812523a2527cd7c5111fde4891945f187ad200628e1b43756845dc707",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 41,
+      "question": "Look Back in Anger is associated with:",
+      "options": [
+        "John Osborne and the Angry Young Men",
+        "Brechtian epic theatre",
+        "Greek Old Comedy",
+        "Restoration comedy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Osborne's 1956 play became a landmark of post-war British drama and is linked with the Angry Young Men.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "eed6348a8f07aa69528c51f3f109b9c511900d9e92c4b3a416a5fe20bb8d0171",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 42,
+      "question": "The Theatre of the Absurd is most closely associated with dramatists such as:",
+      "options": [
+        "Beckett and Ionesco",
+        "Ibsen and Shaw",
+        "Kyd and Marlowe",
+        "Congreve and Wycherley"
+      ],
+      "answerIndex": 0,
+      "explanation": "Beckett, Ionesco, Genet and others are central to the grouping; the label was popularised by Martin Esslin.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "c862e1b57d0d15e29ee8b89f3123580275afad98500110bbd7d5d61a506e7152",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 43,
+      "question": "Antonin Artaud's theatrical vision is called:",
+      "options": [
+        "Theatre of Cruelty",
+        "Epic Theatre",
+        "Poor Theatre",
+        "Comedy of Humours"
+      ],
+      "answerIndex": 0,
+      "explanation": "Artaud's Theatre of Cruelty sought an intense sensory and transformative theatrical experience.",
+      "topic": "Modern drama",
+      "status": "pending"
+    },
+    {
+      "id": "7fe8b8eaf4f4b6f4c44eed8d40e961b4e359f45bb837e4a1720d75f40c63d595",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 44,
+      "question": "Assertion (A): Brecht's epic theatre seeks to encourage critical spectatorship. Reason (R): The alienation effect can interrupt passive emotional identification and make familiar events appear strange.",
+      "options": [
+        "Both A and R are true, and R correctly explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "answerIndex": 0,
+      "explanation": "Both statements are true. Brecht uses distancing devices to invite the audience to examine social conditions rather than simply surrender to illusion.",
+      "topic": "Assertion–reason",
+      "status": "pending"
+    },
+    {
+      "id": "a0dbba131e0324e3de1ff4900418cad85da8bda7a812369d93f402c2bf504d99",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 45,
+      "question": "The play Hayavadana was written by:",
+      "options": [
+        "Vijay Tendulkar",
+        "Girish Karnad",
+        "Badal Sircar",
+        "Mahesh Dattani"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karnad's Hayavadana (1971) draws on the Kathasaritsagara tale and explores identity and completeness.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "d793f9f608c67f19226e9e384511796297285fb91b28a19546787d1863c8e338",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 46,
+      "question": "Tughlaq is a historical play by:",
+      "options": [
+        "Girish Karnad",
+        "Dharamvir Bharati",
+        "Mohan Rakesh",
+        "Habib Tanvir"
+      ],
+      "answerIndex": 0,
+      "explanation": "Karnad's Tughlaq (1964) uses the fourteenth-century ruler to explore idealism, political power and disillusionment.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "cc44c4fbdfbbb1b62abc8549fd80fe2d9c119b7b360297bd88a8da807e7fcbd3",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 47,
+      "question": "Silence! The Court Is in Session was written by:",
+      "options": [
+        "Vijay Tendulkar",
+        "Girish Karnad",
+        "Mahesh Dattani",
+        "Vijay Seshadri"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tendulkar's play (1967; first performed 1967) exposes gendered power through a mock trial.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "a9862ac89754207e8e56ec1e3c5c1024b9f9e0fc1332f3656831de36f4af38d9",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 48,
+      "question": "Evam Indrajit is associated with:",
+      "options": [
+        "Badal Sircar",
+        "Utpal Dutt",
+        "Girish Karnad",
+        "Vijay Tendulkar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Badal Sircar's Evam Indrajit (1963) is a landmark of modern Indian theatre and existential questioning.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "15c1cb5f036bd7bd3aec25562f69f9102a8ecd5974793dbfb17c23515b31d71e",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 49,
+      "question": "Final Solutions is a play by:",
+      "options": [
+        "Mahesh Dattani",
+        "Girish Karnad",
+        "Mahasweta Devi",
+        "Manjula Padmanabhan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dattani's Final Solutions (1993) examines communal tensions, memory and identity.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "8d30f183e06605833fb64a947c6b071c67ad2019edb2a27ecdcae2763a3de8a1",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 50,
+      "question": "Death and the King's Horseman was written by:",
+      "options": [
+        "Wole Soyinka",
+        "Chinua Achebe",
+        "Ngũgĩ wa Thiong'o",
+        "Ama Ata Aidoo"
+      ],
+      "answerIndex": 0,
+      "explanation": "Soyinka's play (1975) draws on a historical Yoruba event and explores ritual, duty and colonial intervention.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "230ab8acde53df0fe305ea5485629fe8dbdfdcf727f814f30c35a478d3e0b8d7",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 51,
+      "question": "The Island is a play by:",
+      "options": [
+        "Athol Fugard, John Kani and Winston Ntshona",
+        "Wole Soyinka and Femi Osofisan",
+        "Ngũgĩ and Micere Mugo",
+        "Caryl Churchill and Sarah Kane"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Island was devised and performed by Fugard, Kani and Ntshona, drawing on apartheid-era prison experience.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "3a46bd600e3df606e9aefdc01f04de2eb7524782c1b02750ac7c8c736ee04732",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 52,
+      "question": "A Raisin in the Sun was written by:",
+      "options": [
+        "Lorraine Hansberry",
+        "Alice Childress",
+        "Ntozake Shange",
+        "Toni Morrison"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hansberry's 1959 play explores a Black family's aspirations and housing discrimination in the United States.",
+      "topic": "Indian & World drama",
+      "status": "pending"
+    },
+    {
+      "id": "f59475b81ba1bf70c2aef743f45d17b2babacbb4c122405fc231437b9ab90652",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 53,
+      "question": "Match the dramatic term with its definition: 1 Soliloquy; 2 Aside; 3 Peripeteia; 4 Anagnorisis.",
+      "options": [
+        "1 private thought aloud; 2 remark unheard by other characters; 3 reversal; 4 recognition",
+        "1 conversation; 2 reversal; 3 recognition; 4 private thought",
+        "1 stage direction; 2 monologue; 3 recognition; 4 reversal",
+        "1 recognition; 2 aside to chorus; 3 speech; 4 tragic flaw"
+      ],
+      "answerIndex": 0,
+      "explanation": "A soliloquy voices private thought; an aside is conventionally unheard by other characters; peripeteia is reversal; anagnorisis is recognition.",
+      "topic": "Matching",
+      "status": "pending"
+    },
+    {
+      "id": "a4f37efb2fe917f4838dab2871f65a7a6dada96c3fc04abd9f1a76e604e3a6b4",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 54,
+      "question": "An aside is a speech that is:",
+      "options": [
+        "Addressed to the audience or another character but unheard by others on stage",
+        "Always delivered by the chorus",
+        "Spoken only offstage",
+        "A long narrative before the play begins"
+      ],
+      "answerIndex": 0,
+      "explanation": "An aside is conventionally unheard by other characters, though the audience hears it.",
+      "topic": "Dramatic concepts",
+      "status": "pending"
+    },
+    {
+      "id": "4f7c4f3ba277b701de64c13fb1fa8397ca0e400a3f38c3d98f147061f60dd641",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 55,
+      "question": "Dramatic irony occurs when:",
+      "options": [
+        "The audience knows something a character does not",
+        "A character speaks in rhyme",
+        "A play ends with a marriage",
+        "The stage contains no scenery"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dramatic irony depends on a gap between audience knowledge and a character's understanding.",
+      "topic": "Dramatic concepts",
+      "status": "pending"
+    },
+    {
+      "id": "d19f9f5aad75ea88d8a9d8b3718a158a5b2549b3a9e0e680b876cb7dc475c092",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 56,
+      "question": "A deus ex machina is:",
+      "options": [
+        "An unexpected external intervention that resolves a plot",
+        "A speech delivered alone",
+        "A comic subplot",
+        "A repeated image or symbol"
+      ],
+      "answerIndex": 0,
+      "explanation": "The phrase literally means 'god from the machine'; it describes an intervention that resolves an otherwise difficult plot.",
+      "topic": "Dramatic concepts",
+      "status": "pending"
+    },
+    {
+      "id": "c7f55fb94b5c4e824b8c1f013b0b78ff01545660f2df5049b02bba4ad692df9f",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 57,
+      "question": "In drama, a 'foil' is a character who:",
+      "options": [
+        "Contrasts with another character to highlight qualities",
+        "Narrates every scene",
+        "Always becomes the villain",
+        "Appears only in the final act"
+      ],
+      "answerIndex": 0,
+      "explanation": "A foil's contrasting traits make another character's qualities more visible.",
+      "topic": "Dramatic concepts",
+      "status": "pending"
+    },
+    {
+      "id": "1a775c767d401071830ab8ed757327121a12f3f689a9504562d8de53d7acd0d7",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 58,
+      "question": "The term 'peripeteia' means:",
+      "options": [
+        "Reversal of fortune or situation",
+        "Recognition of identity",
+        "A tragic chorus",
+        "A comic disguise"
+      ],
+      "answerIndex": 0,
+      "explanation": "Peripeteia is a reversal, often from prosperity to adversity, in the structure of tragedy.",
+      "topic": "Dramatic concepts",
+      "status": "pending"
+    },
+    {
+      "id": "d6fb998d34ac6dd24d7575158368c2c9d40e23459f85ac49d1e54186a10775d4",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 59,
+      "question": "Anagnorisis refers to:",
+      "options": [
+        "Recognition or discovery, often of identity or truth",
+        "The opening exposition",
+        "A comic dance",
+        "A change of scenery"
+      ],
+      "answerIndex": 0,
+      "explanation": "Anagnorisis is a moment of recognition or discovery; Aristotle links it with plot reversal.",
+      "topic": "Dramatic concepts",
+      "status": "pending"
+    },
+    {
+      "id": "c0c9e31d82fd4f2f836adcc2966f085682b4260242d8971e192d0f9956120778",
+      "file": "ugc-net-paper-2-course/modules/module-01-drama-60-question-test.html",
+      "number": 60,
+      "question": "A play-within-a-play is prominently used in:",
+      "options": [
+        "Hamlet",
+        "The Way of the World",
+        "A Doll's House",
+        "The Cherry Orchard"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hamlet stages The Mousetrap to test Claudius's reaction and dramatise the power of performance.",
+      "topic": "Dramatic concepts",
+      "status": "pending"
+    },
+    {
       "id": "ab97ba86d85e937a8feeed6335b44e6421dd622fb1518afb34d39325ae83a5ed",
       "file": "ugc-net-paper-one/grand-mock-examination.html",
       "number": 1,
