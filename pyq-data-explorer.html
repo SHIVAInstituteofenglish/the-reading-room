@@ -3,13 +3,70 @@
 </style></head><body><header><div class="wrap"><b>SHIVA INSTITUTE OF ENGLISH · THE READING ROOM</b><p><a href="ugc-net-paper-2-pyq-analysis.html">← Return to Topic-Wise PYQ Analysis</a></p></div></header><main class="wrap"><section class="hero"><div class="muted">UGC NET/JRF · PAPER 2 · SEARCHABLE SOURCE INDEX</div><h1>PYQ Data Explorer</h1><p>Search the Reading Room's available previous-paper pages for a writer, critic, literary term, work, movement or topic. Each result opens the source paper where the matching text occurs.</p></section><section class="panel"><form class="search" id="searchForm"><input id="term" name="q" placeholder="e.g. William Shakespeare, Feminism, Metre…" required><button type="submit">Find in question papers</button></form><p class="muted">Search is performed across the listed Reading Room paper and archive pages. A match is a text occurrence, not an independently verified topic classification.</p></section><div id="status" class="status">Preparing the paper index…</div><section id="results" aria-live="polite"></section></main><footer>SHIVA Institute of English · Historical PYQ source navigation · Read · Reflect · Research · Reimagine</footer>
 <script>
 const SOURCES=["pyq-2018.html","pyq-2019.html","pyq-2020.html","pyq-2021.html","pyq-2022.html","pyq-2023.html","pyq-2024.html","pyq-2025.html","pyq-december-2019.html","pyq-june-2019.html","pyq-december-2020-june-2021-practice.html","pyq-june-2020-practice.html","ugc-net-2024-combined-pyq.html","ugc-net-june-2023-english-pyq.html","ugc-net-june-2025-combined-pyq.html","ugc-net-june-2026-combined-pyq.html","ugc-net-english-december-1994-paper-ii.html","ugc-net-english-december-2004-paper-ii.html","ugc-net-english-december-2005-paper-ii.html","ugc-net-english-december-2006-paper-ii.html","ugc-net-english-december-2007-paper-ii.html","ugc-net-english-december-2008-paper-ii.html","ugc-net-english-december-2009-paper-ii.html","ugc-net-english-december-2010-paper-ii.html","ugc-net-english-december-2011-paper-ii.html","ugc-net-english-december-2012-paper-ii.html","ugc-net-english-december-2012-paper-iii.html","ugc-net-english-december-2013-paper-ii.html","ugc-net-english-december-2013-paper-iii.html","ugc-net-english-december-2014-paper-ii.html","ugc-net-english-december-2014-paper-iii.html","ugc-net-english-june-2005-paper-ii.html","ugc-net-english-june-2006-paper-ii.html","ugc-net-english-june-2007-paper-ii.html","ugc-net-english-june-2008-paper-ii.html","ugc-net-english-june-2010-paper-ii.html","ugc-net-english-june-2011-paper-ii.html","ugc-net-english-june-2012-paper-ii.html","ugc-net-english-june-2013-paper-ii.html","ugc-net-english-june-2013-paper-iii.html","ugc-net-english-june-2013-re-exam-paper-ii.html","ugc-net-english-june-2014-paper-ii.html","ugc-net-english-june-2014-paper-iii.html"];
-const cache=[];
-const status=document.getElementById('status'),out=document.getElementById('results'),input=document.getElementById('term');
-function label(path){return path.replace('.html','').replace(/^ugc-net-english-/,'').replace(/^ugc-net-/,'').replaceAll('-',' ').replace(/\b\w/g,x=>x.toUpperCase())}
-async function load(){let done=0;await Promise.all(SOURCES.map(async path=>{try{let r=await fetch(path);if(r.ok){let raw=await r.text(),doc=new DOMParser().parseFromString(raw,'text/html');doc.querySelectorAll('script,style,nav,header,footer').forEach(n=>n.remove());cache.push({path,title:doc.title||label(path),text:(doc.body?.innerText||doc.body?.textContent||'').replace(/\s+/g,' ').trim(),html:doc});}}catch(e){}finally{done++;status.textContent='Indexing source pages: '+done+' / '+SOURCES.length;}}));status.textContent='Ready. Indexed '+cache.length+' available source pages.';const q=new URLSearchParams(location.search).get('q');if(q){input.value=q;search(q)}}
-function search(q){out.innerHTML='';let term=q.trim().toLowerCase();if(!term)return;let hits=[];for(const src of cache){let pos=0,count=0;while((pos=src.text.toLowerCase().indexOf(term,pos))!==-1&&count<12){let start=Math.max(0,pos-240),end=Math.min(src.text.length,pos+term.length+360);hits.push({src,pos,snippet:(start?'…':'')+src.text.slice(start,end)+(end<src.text.length?'…':'')});pos+=term.length;count++;}}
-hits.sort((a,b)=>a.src.path.localeCompare(b.src.path)||a.pos-b.pos);status.textContent=hits.length+' matching text occurrence(s) found in '+new Set(hits.map(h=>h.src.path)).size+' source page(s).';if(!hits.length){out.innerHTML='<div class="panel">No text match found in the currently indexed pages. Try a shorter name or a related term. The index covers available pages listed on this site, not necessarily every one of the 63 counted papers.</div>';return}
-hits.slice(0,100).forEach((h,i)=>{let el=document.createElement('article');el.className='result';let a=document.createElement('a');a.href=h.src.path;a.target='_blank';a.rel='noopener';a.textContent='Open source paper / archive →';let title=document.createElement('h3');title.textContent=h.src.title;let meta=document.createElement('div');meta.className='pill';meta.textContent=h.src.path;let sn=document.createElement('div');sn.className='snippet';sn.textContent=h.snippet;el.append(title,meta,document.createElement('br'),a,sn);out.append(el);});}
+const cache=[],status=document.getElementById('status'),out=document.getElementById('results'),input=document.getElementById('term');
+function label(path){return path.replace('.html','').replace(/^ugc-net-english-/,'').replace(/^ugc-net-/,'').replaceAll('-',' ').replace(/\\b\\w/g,x=>x.toUpperCase())}
+function addQuestionRecords(raw,path,title){
+ const m=raw.match(/(?:const|let|var)\\s+bank\\s*=\\s*(\\[[\\s\\S]*?\\])\\s*;/);
+ if(!m)return [];
+ try{
+  const bank=JSON.parse(m[1]);
+  return bank.map(q=>({kind:'question',path,title,n:q.n,topic:q.t||'',stem:q.q||'',options:Array.isArray(q.o)?q.o:[],text:[q.q,...(q.o||[]),q.t||''].join(' ')}));
+ }catch(e){return []}
+}
+async function load(){
+ let done=0;
+ await Promise.all(SOURCES.map(async path=>{
+  try{
+   const r=await fetch(path);
+   if(r.ok){
+    const raw=await r.text(),doc=new DOMParser().parseFromString(raw,'text/html');
+    const title=doc.title||label(path),questions=addQuestionRecords(raw,path,title);
+    doc.querySelectorAll('script,style,nav,header,footer').forEach(n=>n.remove());
+    const textContent=(doc.body?.innerText||doc.body?.textContent||'').replace(/\\s+/g,' ').trim();
+    cache.push({kind:'page',path,title,text:textContent});
+    cache.push(...questions);
+   }
+  }catch(e){}finally{done++;status.textContent='Indexing source pages: '+done+' / '+SOURCES.length;}
+ }));
+ const q=new URLSearchParams(location.search).get('q');
+ const questionCount=cache.filter(x=>x.kind==='question').length;
+ status.textContent='Ready. '+SOURCES.length+' pages checked; '+cache.filter(x=>x.kind==='page').length+' pages available; '+questionCount+' structured questions detected.';
+ if(q){input.value=q;search(q)}
+}
+function search(q){
+ out.innerHTML='';
+ const term=q.trim().toLowerCase();
+ if(!term)return;
+ const questionHits=cache.filter(x=>x.kind==='question'&&x.text.toLowerCase().includes(term));
+ const pageHits=cache.filter(x=>x.kind==='page'&&x.text.toLowerCase().includes(term));
+ const seen=new Set();
+ const uniqueQuestions=questionHits.filter(x=>{const k=x.path+'#'+x.n;if(seen.has(k))return false;seen.add(k);return true});
+ status.textContent=uniqueQuestions.length+' structured question(s) and '+pageHits.length+' source page(s) contain “'+q+'”.';
+ if(!uniqueQuestions.length&&!pageHits.length){out.innerHTML='<div class="panel">No match found in the currently indexed pages. Try a shorter name or a related term. Some archive pages contain answer keys or practice material rather than complete question stems.</div>';return}
+ if(uniqueQuestions.length){
+  const heading=document.createElement('h2');heading.textContent='Question-level matches';out.append(heading);
+  uniqueQuestions.slice(0,150).forEach(item=>{
+   const el=document.createElement('article');el.className='result';
+   const h=document.createElement('h3');h.textContent='Question '+item.n+(item.topic?' · '+item.topic:'');
+   const meta=document.createElement('div');meta.className='pill';meta.textContent=item.title+' · '+item.path;
+   const stem=document.createElement('p');stem.textContent=item.stem;
+   const options=document.createElement('ol');item.options.forEach(option=>{const li=document.createElement('li');li.textContent=option;options.append(li)});
+   const a=document.createElement('a');a.href=item.path;a.textContent='Open source paper / practice page →';
+   el.append(h,meta,stem);if(item.options.length)el.append(options);el.append(a);out.append(el);
+  });
+ }
+ if(pageHits.length){
+  const heading=document.createElement('h2');heading.textContent='Other source-page matches';out.append(heading);
+  pageHits.slice(0,60).forEach(item=>{
+   const el=document.createElement('article');el.className='result';
+   const h=document.createElement('h3');h.textContent=item.title;
+   const meta=document.createElement('div');meta.className='pill';meta.textContent=item.path;
+   const a=document.createElement('a');a.href=item.path;a.textContent='Open source paper / archive →';
+   const p=document.createElement('p');p.className='muted';p.textContent='The term occurs in this source page. Open it to inspect the surrounding material.';
+   el.append(h,meta,p,a);out.append(el);
+  });
+ }
+}
 document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim();history.replaceState(null,'','?q='+encodeURIComponent(q));search(q)});
 load();
 </script></body></html>
