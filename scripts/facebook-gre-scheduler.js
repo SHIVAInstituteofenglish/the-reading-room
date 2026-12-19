@@ -5,17 +5,10 @@ const QUESTIONS=path.join(ROOT,"questions.json");
 const ANSWERS=path.join(ROOT,"answers");
 const PAGE="SHIVA INSTITUTE OF ENGLISH · THE READING ROOM";
 const FOUR_HOURS=4*60*60*1000;
+const {postToPages}=require("./facebook-multi-page");
 function readQueue(){return JSON.parse(fs.readFileSync(QUESTIONS,"utf8"));}
 function saveQueue(q){fs.writeFileSync(QUESTIONS,JSON.stringify(q,null,2)+"\n");}
 function istDate(value){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(value));}
-async function post(message){
- const id=process.env.FB_PAGE_ID,token=process.env.FB_PAGE_ACCESS_TOKEN;
- if(!id||!token)throw Error("Missing Facebook Page secrets.");
- const body=new URLSearchParams({message,access_token:token});
- const r=await fetch("https://graph.facebook.com/v27.0/"+encodeURIComponent(id)+"/feed",{method:"POST",headers:{"content-type":"application/x-www-form-urlencoded"},body});
- const data=await r.json();if(!r.ok||data.error)throw Error(JSON.stringify(data.error||data));
- console.log("Published GRE Facebook post:",data.id);return data.id;
-}
 function questionText(q){return PAGE+"\n\nGRE VOCABULARY CHALLENGE · QUESTION "+q.number+"\n\n"+q.question+"\n\n"+q.options.map((v,i)=>String.fromCharCode(65+i)+". "+v).join("\n")+"\n\nComment your answer below. The correct answer with an explanation will follow in four hours.\n\nPractise more: https://shivainstituteofenglish.github.io/the-reading-room/\n\n#GREVocabulary #GREPreparation #VocabularyChallenge #SHIVAInstitute";}
 function answerText(q){return PAGE+"\n\nGRE VOCABULARY CHALLENGE · ANSWER & EXPLANATION\n\n"+q.question+"\n\nCorrect answer: "+String.fromCharCode(65+q.answerIndex)+". "+q.options[q.answerIndex]+"\n\n"+q.explanation+"\n\n#GREVocabulary #GREPreparation #SHIVAInstitute";}
 (async()=>{
@@ -25,18 +18,23 @@ function answerText(q){return PAGE+"\n\nGRE VOCABULARY CHALLENGE · ANSWER & EXP
   if(queue.items.some(q=>q.status==="published"&&q.publishedAt&&istDate(q.publishedAt)===today)){console.log("A GRE question is already recorded as published today (IST); refusing a duplicate.");return;}
   const q=queue.items.find(q=>q.status==="pending");
   if(!q){console.log("No pending GRE questions in the separate GRE queue.");return;}
-  const postId=await post(questionText(q));
-  q.status="published";q.publishedAt=new Date().toISOString();q.facebookQuestionPostId=postId;
+  const answerFile=path.join(ANSWERS,q.id+".json");
+  const answer=fs.existsSync(answerFile)?JSON.parse(fs.readFileSync(answerFile,"utf8")):{...q,dueAt:new Date(Date.now()+FOUR_HOURS).toISOString(),facebookAnswerPosts:{}};
+  q.facebookQuestionPosts=q.facebookQuestionPosts||{};
+  answer.facebookQuestionPosts=q.facebookQuestionPosts;
   fs.mkdirSync(ANSWERS,{recursive:true});
-  fs.writeFileSync(path.join(ANSWERS,q.id+".json"),JSON.stringify({...q,dueAt:new Date(Date.now()+FOUR_HOURS).toISOString()},null,2)+"\n");
-  saveQueue(queue);console.log("GRE question published; answer queued for four hours later.");return;
+  await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveQueue(queue);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");});
+  q.status="published";q.publishedAt=q.publishedAt||new Date().toISOString();
+  answer.publishedAt=q.publishedAt;
+  fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");
+  saveQueue(queue);console.log("GRE question published to all five Pages; answer queued for four hours later.");return;
  }
  if(mode==="publish-due"){
   fs.mkdirSync(ANSWERS,{recursive:true});let count=0;
   for(const name of fs.readdirSync(ANSWERS).filter(n=>n.endsWith(".json")).sort()){
    const file=path.join(ANSWERS,name),q=JSON.parse(fs.readFileSync(file,"utf8"));
    if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;
-   await post(answerText(q));fs.unlinkSync(file);count++;
+   q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\\n");});fs.unlinkSync(file);count++;
   }
   console.log("Published and removed",count,"due GRE answer(s).");return;
  }
