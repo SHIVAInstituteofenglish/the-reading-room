@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nathaniel Hawthorne · 50-question challenge | The Reading Room</title><style>
+:root{--navy:#172b43;--gold:#b28a50;--paper:#f7f6f2;--wine:#57283b}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:#25252c;font:16px/1.65 Arial,sans-serif}.wrap{max-width:900px;width:92%;margin:auto}.hero{background:linear-gradient(120deg,#172b43,#553044);color:white;padding:35px 0}.hero a{color:#f0d39d}.card{background:white;border:1px solid #e5ddd2;border-radius:10px;padding:18px;margin:15px 0}.q{padding:16px 0;border-bottom:1px solid #eee}.q label{display:block;padding:5px}.btn{border:0;background:#e3c58f;color:#172b43;padding:11px 15px;border-radius:6px;font-weight:bold;cursor:pointer;margin:5px}.feedback{font-weight:bold}.correct{color:#167344}.wrong{color:#a22}.sticky{position:sticky;top:0;background:#fff;padding:10px;border-bottom:1px solid #ddd;z-index:2}
+</style><script>(function(){var s=document.createElement("script");s.src=(location.hostname.endsWith("github.io")?"/the-reading-room/":"/")+"site-branding-loader.js";s.defer=true;document.head.appendChild(s);})();</script></head><body><section class="hero"><div class="wrap"><p>SHIVA INSTITUTE OF ENGLISH · THE READING ROOM</p><h1>Nathaniel Hawthorne: 50-question challenge</h1><p>UGC NET / JRF-style revision · 30 minutes · 50 marks</p><a href="../nathaniel-hawthorne.html">← Return to author study</a></div></section><div class="sticky"><div class="wrap"><b id="timer">30:00</b>　<span id="progress">0 / 50 answered</span>　<button class="btn" onclick="submitQuiz()">Submit test</button><button class="btn" onclick="resetQuiz()">Reset</button></div></div><main class="wrap"><div class="card"><p>Choose one answer per question. Submit to see your score and explanations. This is an original practice set, not a reproduction of an official examination paper.</p><div id="questions"></div><div class="card"><h2 id="result">Your result will appear here.</h2><p id="summary"></p></div></div></main><script>
+const raw=[
+["Hawthorne was born in which year?",["1804","1808","1810","1814"],0,"He was born on 4 July 1804 in Salem."],
+["Hawthorne studied at which college?",["Harvard","Bowdoin","Yale","Dartmouth"],1,"He attended Bowdoin College from 1821 to 1825."],
+["Which collection appeared in 1837?",["Mosses from an Old Manse","Twice-Told Tales","The Snow-Image","Our Old Home"],1,"Twice-Told Tales appeared in 1837."],
+["The Scarlet Letter was published in",["1846","1848","1850","1852"],2,"The romance appeared in 1850."],
+["The House of the Seven Gables appeared in",["1849","1850","1851","1854"],2,"It was published in 1851."],
+["The Blithedale Romance is linked to",["Brook Farm","Walden Pond","Harvard","Salem trials"],0,"Hawthorne's Brook Farm experience informed the novel."],
+["The Marble Faun was published in",["1852","1855","1858","1860"],3,"It appeared in 1860; its English title was Transformation."],
+["Who narrates The Blithedale Romance?",["Holgrave","Miles Coverdale","Dimmesdale","Giovanni"],1,"Miles Coverdale is the narrator."],
+["Hester Prynne's daughter is",["Faith","Beatrice","Pearl","Zenobia"],2,"Pearl is Hester's daughter."],
+["Hester's concealed lover is",["Chillingworth","Dimmesdale","Coverdale","Holgrave"],1,"Arthur Dimmesdale is Hester's lover."],
+["Who seeks revenge on Dimmesdale?",["Chillingworth","Holgrave","Coverdale","Donatello"],0,"Roger Chillingworth is driven by revenge."],
+["The Scarlet Letter opens with",["The Custom-House","The Old Manse","The Garden","The Scaffold"],0,"The Custom-House is the introductory sketch."],
+["Young Goodman Brown first appeared in",["1832","1835","1837","1843"],1,"It was first published in 1835."],
+["Faith in Young Goodman Brown is",["Only an abstraction","Brown's wife and a symbolic name","A minister","A guide"],1,"Faith is both Brown's wife and an emblem of belief."],
+["The central object in The Minister's Black Veil is",["A letter","A flower","A veil","A mirror"],2,"Reverend Hooper wears a black veil."],
+["The Birth-mark centres on",["Georgiana and Aylmer","Beatrice and Giovanni","Hester and Pearl","Zenobia and Priscilla"],0,"Aylmer tries to remove Georgiana's birthmark."],
+["Rappaccini's Daughter is set in",["Salem","Padua","London","Liverpool"],1,"The story is set in Padua."],
+["Who narrates Wakefield?",["A first-person witness","A speculative narrator","Wakefield's wife","An editor"],1,"The narrator speculates about Wakefield's disappearance."],
+["Ethan Brand searches for",["The Fountain of Youth","The Unpardonable Sin","A manuscript","Treasure"],1,"The Unpardonable Sin is the focus of his quest."],
+["Dr. Heidegger's Experiment uses",["A veil","A letter","Water said to restore youth","A poisonous flower"],2,"The guests test water believed to restore youth."],
+["The young protagonist of My Kinsman, Major Molineux is",["Robin","Giovanni","Miles","Ethan"],0,"Robin seeks help from his influential kinsman."],
+["Who reviewed Twice-Told Tales and discussed unity of effect?",["Henry James","Edgar Allan Poe","Matthiessen","Emerson"],1,"Poe's 1842 review articulated the single-effect principle."],
+["Who dedicated Moby-Dick to Hawthorne?",["Poe","Longfellow","Melville","Thoreau"],2,"Herman Melville dedicated Moby-Dick to Hawthorne."],
+["Henry James published Hawthorne in",["1851","1864","1879","1941"],2,"James's critical study appeared in 1879."],
+["The American Renaissance appeared in",["1921","1931","1941","1951"],2,"Matthiessen's influential study was published in 1941."],
+["Hawthorne's preface distinguishing romance and novel is in",["The House of the Seven Gables","Twice-Told Tales","Our Old Home","Fanshawe"],0,"The 1851 preface explains his theory of romance."],
+["Neutral territory means",["A border","A space between actuality and imagination","A political deal","A courtroom"],1,"It is a zone between the actual and imaginative worlds."],
+["Hawthorne's symbols are often",["Fixed codes","Decorative only","Suggestive and ambiguous","Unrelated to plot"],2,"Their meanings can remain open and context-dependent."],
+["John Hathorne was associated with",["Salem witch trials","Brook Farm","Boston Tea Party","Civil War"],0,"John Hathorne was a magistrate in the 1692 trials."],
+["Brook Farm was",["A fictional city","A communal experiment","A college","A press"],1,"It was a nineteenth-century communal experiment."],
+["Hawthorne served as U.S. consul at",["Paris","Rome","Liverpool","Dublin"],2,"He served in Liverpool from 1853 to 1857."],
+["Hawthorne married Sophia Peabody in",["1837","1842","1846","1850"],1,"They married in July 1842."],
+["The English title of The Marble Faun was",["Transformation","The Scarlet Sign","The Italian Garden","The Faun's Secret"],0,"The English edition used the title Transformation."],
+["Which story questions scientific perfectionism?",["Wakefield","Ethan Brand","The Birth-mark","Black Veil"],2,"Aylmer's experiment exposes destructive perfectionism."],
+["Which story explores domestic self-exclusion?",["Wakefield","Rappaccini's Daughter","Heidegger","Molineux"],0,"Wakefield withdraws from his domestic life."],
+["Who narrates The Blithedale Romance?",["Chillingworth","Coverdale","Dimmesdale","Holgrave"],1,"Coverdale's partial perspective shapes the narrative."],
+["The black veil is worn by",["Hooper","Aylmer","Ethan Brand","Giovanni"],0,"Reverend Hooper wears the veil."],
+["Which work retells classical myths for children?",["Tanglewood Tales","The Scarlet Letter","Blithedale","Our Old Home"],0,"Tanglewood Tales retells classical myths."],
+["Which work appeared in 1863?",["Our Old Home","Fanshawe","Twice-Told Tales","The Snow-Image"],0,"Our Old Home appeared in 1863."],
+["Hawthorne is commonly associated with",["Neoclassicism","Dark Romanticism","Imagism","Modernism"],1,"He is frequently studied as a Dark Romantic writer."],
+["A recurring concern in Hawthorne is",["Industrial efficiency","Guilt and moral ambiguity","Courtly love only","Technology as progress"],1,"Guilt, secrecy and moral ambiguity recur in his fiction."],
+["Which story leaves the forest events uncertain?",["Young Goodman Brown","The Birth-mark","Wakefield","Ethan Brand"],0,"The tale preserves uncertainty about dream and reality."],
+["Which tale features Beatrice?",["Black Veil","Rappaccini's Daughter","Birth-mark","Wakefield"],1,"Beatrice is central to Rappaccini's Daughter."],
+["Which publication sequence is correct?",["Scarlet Letter, Seven Gables, Blithedale","Seven Gables, Scarlet Letter, Blithedale","Blithedale, Scarlet Letter, Seven Gables","Scarlet Letter, Blithedale, Seven Gables"],0,"The sequence is 1850, 1851 and 1852."],
+["Poe's unity-of-effect theory concerns",["Short story","Epic","Sonnet","Elegy"],0,"Poe discusses the single effect of short fiction."],
+["Puritan New England in Hawthorne is often",["Documentary record only","A setting for moral inquiry","Comic pastoral","Science fiction"],1,"It becomes a lens for moral and psychological questions."],
+["Which pair explores science and control of nature?",["Birth-mark and Rappaccini's Daughter","Wakefield and Ethan Brand","Scarlet Letter and Wakefield","Black Veil and Molineux"],0,"Both tales question scientific ambition and its ethics."],
+["The veil suggests",["Fashion","Universal human secrecy","A political party","A discovery"],1,"It can signify the hiddenness shared by human beings."],
+["A limitation of Coverdale is that he is",["Omniscient","Partial and self-involved","Absent","A historian"],1,"His limited point of view shapes what readers can know."],
+["Hawthorne's romance theory",["Rejects psychology","Allows imaginative latitude grounded in human truth","Means love story","Equals documentary history"],1,"Romance permits imaginative freedom but remains answerable to human truth."]
+];
+const data=raw;let seconds=1800,clock=null,submitted=false;
+function render(){document.getElementById('questions').innerHTML=data.map((q,i)=>'<div class="q"><b>'+(i+1)+'. '+q[0]+'</b>'+q[1].map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'" onchange="progress()"> '+String.fromCharCode(65+j)+'. '+o+'</label>').join('')+'<p class="feedback" id="f'+i+'"></p></div>').join('');progress()}
+function progress(){document.getElementById('progress').textContent=document.querySelectorAll('input:checked').length+' / 50 answered'}
+function tick(){seconds--;document.getElementById('timer').textContent=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');if(seconds<=0)submitQuiz()}
+function submitQuiz(){if(submitted)return;submitted=true;clearInterval(clock);let score=0,attempted=0;data.forEach((q,i)=>{let p=document.querySelector('input[name=q'+i+']:checked'),f=document.getElementById('f'+i);if(p){attempted++;if(+p.value===q[2])score++;f.className='feedback '+(+p.value===q[2]?'correct':'wrong');f.textContent=(+p.value===q[2]?'Correct. ':'Incorrect. ')+q[3]}else{f.className='feedback wrong';f.textContent='Not attempted. '+q[3]}});document.getElementById('result').textContent='Score: '+score+' / 50';document.getElementById('summary').textContent='Attempted: '+attempted+' · Correct: '+score+' · Incorrect: '+(attempted-score)+' · Unattempted: '+(50-attempted);document.querySelectorAll('input').forEach(x=>x.disabled=true)}
+function resetQuiz(){clearInterval(clock);seconds=1800;submitted=false;document.getElementById('timer').textContent='30:00';document.getElementById('result').textContent='Your result will appear here.';document.getElementById('summary').textContent='';render();clock=setInterval(tick,1000)}
+render();clock=setInterval(tick,1000);
+</script></body></html>
