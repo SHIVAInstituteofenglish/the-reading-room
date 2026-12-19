@@ -123894,6 +123894,246 @@
       "status": "pending"
     },
     {
+      "id": "98c27eb1b64d00f1cdfa4b732f018ae01a391915fe719a7eb6065325c4469086",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 1,
+      "question": "Everyman is best classified as a:",
+      "options": [
+        "Mystery play",
+        "Morality play",
+        "Chronicle play",
+        "Interlude"
+      ],
+      "answerIndex": 1,
+      "explanation": "It stages spiritual and ethical conflict through personified abstractions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ce8ce04a9c742960117f8a46ae415266ce239479229e7a054437db82695b688f",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 2,
+      "question": "The protagonist's name signifies:",
+      "options": [
+        "A historical king",
+        "A specific saint",
+        "Humanity in general",
+        "A medieval guild"
+      ],
+      "answerIndex": 2,
+      "explanation": "Everyman is a representative figure rather than a narrowly individualised hero.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e49c98b2f3131d2ddaa7c70f6adab77a752172f9f9e6d6d95197590ad23d7d42",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 3,
+      "question": "Who summons Everyman to account for his life?",
+      "options": [
+        "Fellowship",
+        "Death",
+        "Goods",
+        "Knowledge"
+      ],
+      "answerIndex": 1,
+      "explanation": "Death acts as God's messenger and makes the summons unavoidable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bf69f54c7c5cbd0c4c867ab97355e1bd1fe26ce3a7fdab56e91b92bc8833ed94",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 4,
+      "question": "Which figure refuses to accompany Everyman because of his attachment to worldly wealth?",
+      "options": [
+        "Goods",
+        "Kindred",
+        "Strength",
+        "Five Wits"
+      ],
+      "answerIndex": 0,
+      "explanation": "Goods belongs to the earthly world and cannot accompany the soul beyond death.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "84d35417e3eae4d5f1a00ba40373b62de686977e4996c9e6104f0bc5afe9b585",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 5,
+      "question": "Who is initially too weak to accompany Everyman?",
+      "options": [
+        "Knowledge",
+        "Good Deeds",
+        "Beauty",
+        "Discretion"
+      ],
+      "answerIndex": 1,
+      "explanation": "Good Deeds has been weakened by Everyman's neglect of virtuous action.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "23edce595decba393fa0f2f1cc3292bfd74b71eea5d8abd50a08b18e0ff0fdf1",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 6,
+      "question": "Who guides Everyman towards Confession?",
+      "options": [
+        "Fellowship",
+        "Kindred",
+        "Knowledge",
+        "Goods"
+      ],
+      "answerIndex": 2,
+      "explanation": "Knowledge leads Everyman to Confession and the process of penance.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "50f692290b73a920e8570fba465d01543dfd64c37e979864fbe19bc263d0d4a5",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 7,
+      "question": "Which figure alone accompanies Everyman into the grave?",
+      "options": [
+        "Strength",
+        "Knowledge",
+        "Good Deeds",
+        "Beauty"
+      ],
+      "answerIndex": 2,
+      "explanation": "Good Deeds alone remains at the final stage of the journey.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8e745f64a5c34f5e9041ce18bcae2bb3ee3fbf838552149f6a81ddfaf0a7ab30",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 8,
+      "question": "The opening address is delivered by:",
+      "options": [
+        "The Doctor",
+        "The Messenger",
+        "Death",
+        "Confession"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Messenger frames the play and reminds the audience of life's brevity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6589cd1a1ba2a96bb6154612a66f0cf3c7694a6f3195301576bf6777eb016542",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 9,
+      "question": "The final moral is delivered by:",
+      "options": [
+        "The Doctor",
+        "God",
+        "Fellowship",
+        "Goods"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Doctor closes the play by making its moral lesson explicit.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9b8626b485ab6e3e3d606cf6b3fc9934f4ead6a1d0ec2e23a8282b6d47ce96c1",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 10,
+      "question": "The play is closely related to which Dutch work?",
+      "options": [
+        "Elckerlijk",
+        "The Ship of Fools",
+        "The Roman de la Rose",
+        "Everyman in the Mall"
+      ],
+      "answerIndex": 0,
+      "explanation": "Everyman and Elckerlijk are closely related; the precise direction of influence is debated.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d8abe40767304cfa0c9010ca23e7a80f84a8f7a34c36fe92b580e85b49faef63",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 11,
+      "question": "Which group departs as Everyman approaches the grave?",
+      "options": [
+        "Fellowship and Goods only",
+        "Beauty, Strength, Discretion and Five Wits",
+        "Death and God",
+        "Kindred and Cousin only"
+      ],
+      "answerIndex": 1,
+      "explanation": "These human qualities and capacities prove temporary.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b139535b3487a413e03f8d914efa25930ed6e4bdfd36f2ce4c5d901d9f6e4c76",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 12,
+      "question": "The main dramatic method of the play is:",
+      "options": [
+        "Naturalistic realism",
+        "Allegorical personification",
+        "Epic narration",
+        "Farce alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Abstract ideas such as Fellowship and Good Deeds become characters.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "52ccccd04035ba295141e3239f23ef9301ed601f47fd585f932a595cde29c3d3",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 13,
+      "question": "The play's religious framework emphasises:",
+      "options": [
+        "Reincarnation",
+        "Confession, penance and salvation",
+        "Military honour",
+        "Courtly love"
+      ],
+      "answerIndex": 1,
+      "explanation": "The protagonist's journey is shaped by late-medieval Christian teaching.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3705fb208957c85439ec8bc086c745394167eb1b0d9e3605f0f458507f70476c",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 14,
+      "question": "Which statement about the play's authorship is safest?",
+      "options": [
+        "It was written by Chaucer",
+        "It was written by John Skelton",
+        "It is anonymous",
+        "It was written by Shakespeare"
+      ],
+      "answerIndex": 2,
+      "explanation": "The play is anonymous; no author is securely identified.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "58ebb22abb7f19b1baf5d2c14881364a57cbca18912f40fe4e6877957c344911",
+      "file": "university-english-notes/epg-pathshala/module-09-everyman.html",
+      "number": 15,
+      "question": "The central question posed by the plot is:",
+      "options": [
+        "Who will inherit the throne?",
+        "Who can accompany the soul beyond death?",
+        "Who will win a battle?",
+        "Who will marry the protagonist?"
+      ],
+      "answerIndex": 1,
+      "explanation": "The repeated companion episodes test the value and limits of worldly attachments.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "7e71354659adf8a1fe4d9383690dfe022f1d6ed87bded9015d5c2a3bc5e65831",
       "file": "western-literary-criticism-50-question-ugc-net-challenge.html",
       "number": 1,
