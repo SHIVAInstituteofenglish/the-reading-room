@@ -39,7 +39,12 @@ async function post(message){
   saveDaily(daily);console.log("UGC NET English queue updated. Added:",added,"Excluded:",excluded,"Pending:",daily.items.filter(q=>q.status==="pending").length,"Published:",daily.items.filter(q=>q.status==="published").length);return;
  }
  if(mode==="publish-daily"){
-  const daily=readDaily();const q=daily.items.find(x=>x.status==="pending");
+  const daily=readDaily();
+  const istDate=(value)=>new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(value));
+  const today=istDate(new Date());
+  const alreadyPublished=daily.items.find(x=>x.status==="published"&&x.publishedAt&&istDate(x.publishedAt)===today);
+  if(alreadyPublished){console.log("A daily question is already recorded as published today (IST):",alreadyPublished.id,"; refusing a second question.");return;}
+  const q=daily.items.find(x=>x.status==="pending");
   if(!q){console.log("No pending daily questions.");return;}
   const answerFile=path.join(DIR,"answer-"+q.id+".json");
   if(fs.existsSync(answerFile))throw Error("Answer already queued for "+q.id+"; refusing duplicate question post.");
