@@ -137773,6 +137773,806 @@
       "status": "pending"
     },
     {
+      "id": "322e88ffc9d087739e7052b7bd811b1f2cc07718726cd0379fee82a8708ba148",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 1,
+      "question": "What is the overall respective percentages of marks scored by student A and student B, in all the subjects together?",
+      "options": [
+        "55% and 62.8%",
+        "56% and 63.8%",
+        "57% and 61.8%",
+        "59% and 64.8%"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "027a7bda3e435f4684225f5d95bb9631eb9730e15d5c4035bad1e362eadc260c",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 2,
+      "question": "What is the average marks scored by all the students in subjects S5 and S6, respectively?",
+      "options": [
+        "142 and 130",
+        "144 and 128",
+        "146 and 130",
+        "148 and 126"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "043b11ae955c02421c44021776d23d7bbc03e7861be8293fbb0421737f82203a",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 3,
+      "question": "What is the ratio of the total marks scored by student B in all subjects to the total marks scored by student E?",
+      "options": [
+        "26:27",
+        "108:103",
+        "16:17",
+        "46:47"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7791942af240960d16b31941744b51ec57afa3adb63ee48f578bc99492c3a90f",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 4,
+      "question": "If first division requires at least 65% in aggregate, how many students get first division?",
+      "options": [
+        "5",
+        "3",
+        "2",
+        "1"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5ca591c8dbbddbbbf6138fafcebc192d03049047176230264006ea7af9c81f8c",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 5,
+      "question": "B and C together in S1 score approximately what percentage more than A, D and E together in S1?",
+      "options": [
+        "8.77%",
+        "9.66%",
+        "10.53%",
+        "11.67%"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a68dd99cfbe82a7c7501290967509d8e5a5a62d6745ab7f558e6d75a2050055e",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 6,
+      "question": "Which are the five core social and emotional competencies listed by CASEL?",
+      "options": [
+        "C, D and E only",
+        "A, B, C, D and E",
+        "A and D only",
+        "B, C and E only"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4c9562d25bb56542e7389f21288587e445ac170e5c89e17df919caca2c46e4ae",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 7,
+      "question": "An overestimated prediction about an event's probability based on how frequently it has occurred in the past is known as:",
+      "options": [
+        "Hindsight bias",
+        "Availability heuristic",
+        "Representativeness heuristic",
+        "Divergent thinking"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4afc37caa9cef848aa259fb08413c9d8d6bb98ba6ea1a1f83eb6c42ae2d7ef7e",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 8,
+      "question": "SWAYAMPRABHA channel 05, themed Information, Communication and Management Studies, is named:",
+      "options": [
+        "SANSKRITI",
+        "SAARASWAT",
+        "PRABANDHAN",
+        "PRABODH"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8f626b403137746f5c714991a1a3af575787d9beb73e16e1d467e38b3bfc4581",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 9,
+      "question": "Which are prominent features of self-directed learning? A Passive learning; B Extension of learning; C Taking ownership; D Teacher-centred learning; E Self-monitoring.",
+      "options": [
+        "A, D and E only",
+        "B and D only",
+        "B, C and E only",
+        "A and E only"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a2b6997451dadd981777edb0f85c99590ea0e8f04db9cf6ca4164f7104a0bd7e",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 10,
+      "question": "During a live online maths tutorial, which tool best supports visually demonstrating equations and problem-solving?",
+      "options": [
+        "Adobe Illustrator",
+        "Camtasia",
+        "Jamboard",
+        "Kahoot"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "61a2bd3a05451202e1c00c81313a5a90a3316913097409f3efbf4066ce2e3e18",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 11,
+      "question": "Identify the correct statements: A Panel study is longitudinal; B Cohort study is longitudinal; C Panel study is cross-sectional; D Cohort study is cross-sectional.",
+      "options": [
+        "A and B only",
+        "A and D only",
+        "B and C only",
+        "C and D only"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0185b785ce2d16cdece15b3419e398ca84592a49e54e9f7ebd16edafae6c2246",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 12,
+      "question": "A group that experiences the manipulated independent variable is generally called the:",
+      "options": [
+        "Placebo group",
+        "Control group",
+        "Independent group",
+        "Experimental group"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "56b3def55a14b381905ebe2bc37cd835c69bdb71c36e7e748b4416688a58c87b",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 13,
+      "question": "Identify the discrete variables: A Number of students per class; B Number of heads in ten coin tosses; C Marks in an objective test with negative marking; D Students' height.",
+      "options": [
+        "A, B and C only",
+        "A and B only",
+        "A, B and D only",
+        "C and D only"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a6963299fa83a1e5f0f980a1d47513aef96c80c78039f2c26ba8365c34114eea",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 14,
+      "question": "Arrange in increasing order: A 6th decile; B 3rd quartile; C Median; D 70th percentile.",
+      "options": [
+        "A, B, C, D",
+        "C, A, D, B",
+        "C, B, A, D",
+        "B, C, A, D"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1f691033491d449c51f9bdce0b56cecedcf664aaf98b4ac7463c2b9e44da6937",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 15,
+      "question": "Student's t-test is useful for testing: A difference between two sample means; B independence of attributes; C significance of correlation coefficient; D analysis of variance.",
+      "options": [
+        "A and B only",
+        "B and C only",
+        "C and D only",
+        "A and C only"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c1c71decb88fb790e0af244ed906600b58cb1b3c74de292041886053cba86e71",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 16,
+      "question": "In mediated communication, audience attention is considered a:",
+      "options": [
+        "Human liability",
+        "Scarce resource",
+        "Visibility product",
+        "Regulated liability"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bac99ae5d1cc4712a8792881183143f8f983a3882ea0600c4a36c8bf41ef9857",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 17,
+      "question": "Which has been labelled the 'second self'?",
+      "options": [
+        "The telephone",
+        "The radio",
+        "The television",
+        "The computer"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "55e4526036481add5e9ee4e517cc544fdc0400b4ad2b79d8b664ec77599df0eb",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 18,
+      "question": "The 'interactive society' is characterized by: A Non-electronic communication; B Networked integration; C Multimedia; D Digitisation; E Uncultured media environment.",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "C, D and E only",
+        "A, B and E only"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6ad4a60c9491df30c1d680cd9252dd7ac2f672bcfc8233a9fd5dc0fd96b2e216",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 19,
+      "question": "Which can be categorized under electronically based communication? A Typographic; B Audio-visual; C Computer-mediated; D Personal conversation; E Cylinder press.",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "C, D and E only",
+        "A, D and E only"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d2511089360173c7578b0503e7b3d61dfaad1550c17df44cca403caec2e43f21",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 20,
+      "question": "Match the terms and descriptions: A Natural sign; B Artificial sign; C Signal; D Symbol. I Less certainty of response in artificial signs; II Things represented in nature; III Constructed in the social world; IV Artificial signs producing predictable responses.",
+      "options": [
+        "A-II, B-III, C-IV, D-I",
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-I, C-II, D-III",
+        "A-I, B-II, C-III, D-IV"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "12c2db36b113e3b4cfbfaffe04738a5ba3094a50cb7b3d57576ad48bcf0139b1",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 21,
+      "question": "A person gains ₹1 for a hit and loses ₹1 for a miss. After 100 attempts the net gain is ₹40. How many times did the person miss?",
+      "options": [
+        "30",
+        "40",
+        "60",
+        "70"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "14c1fa1c5348277a828cceb6596373b5d032e5be29ed8f8443c6bc852ba66c38",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 22,
+      "question": "Successive discounts of 10%, 25% and 35% equal a single discount of:",
+      "options": [
+        "Approximately 56.1%",
+        "Approximately 43.9%",
+        "70%",
+        "Approximately 50.2%"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0bb2ca3faeb6442dacd924775549f5da2c5e89accc68807581846e4ce9bbc3fe",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 23,
+      "question": "A car travels at its usual constant speed. Increasing speed by 20 km/h saves one hour; decreasing it by 20 km/h adds two hours. What is the usual travel time?",
+      "options": [
+        "2 hours",
+        "4 hours",
+        "8 hours",
+        "10 hours"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c1aeeef398ffdd696d9c4a26c722a4b1600bd775dce09ef16d83f3f608a22eea",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 24,
+      "question": "Three present ages are in the ratio 4:5:7. Seven years ago their total was 59. What is the youngest person's present age?",
+      "options": [
+        "15 years",
+        "20 years",
+        "25 years",
+        "35 years"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5896b076968ea89cd0abc4cdcb012d999f1d4e57cc2fd4739759a92868a4e858",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 25,
+      "question": "If DRIVE is coded as GOLSH, how is COINS coded by the same rule?",
+      "options": [
+        "FKKOU",
+        "EKLPV",
+        "FLLKV",
+        "ELKPU"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7c139d149c61b82a800ba787536fe44d18ff75af9a66b3422c9adaae69fabb6b",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 26,
+      "question": "'Everything is intelligently organised; therefore the world must have been created by an intelligent God.' Which fallacy is committed?",
+      "options": [
+        "Hasty generalisation",
+        "Begging the question",
+        "Equivocation",
+        "Slippery slope"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "04a5a3a57c2d41b3ae09af85af4c1457b05d5ccb940a1f60bc026522ec1a2c76",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 27,
+      "question": "If the proposition 'No fishes are mammals' is false, which proposition is immediately inferred to be true?",
+      "options": [
+        "Some fishes are mammals",
+        "All fishes are mammals",
+        "Some fishes are not mammals",
+        "All mammals are fishes"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "56a447cc27cf4895c0248ba246dec1d0e5ae370887d84377fb6e942ef3a60b4f",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 28,
+      "question": "Which statements are logically equivalent? A All non-bovines are cats; B No cats are bovines; C All cats are non-bovines; D No bovines are cats.",
+      "options": [
+        "B, C and D only",
+        "A and C only",
+        "B and D only",
+        "A, B and C only"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4d1d9171c9f73d2f5b5696eb812d1ace74af48216ea1d21f056d45331d7a08b4",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 29,
+      "question": "Which statements are true? A Validity is an attribute of deductive argument; B Validity applies to a single proposition; C All premises of a valid argument must be true; D A valid deductive argument cannot have all true premises and a false conclusion.",
+      "options": [
+        "B and C only",
+        "A, C and D only",
+        "A and D only",
+        "C and D only"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f93d93265341b42d3b11a0679b268a874502d8aec1e4245f6ddd21311961ba5d",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 30,
+      "question": "Which argument is fallacious because its middle term occurs in both positive and negative instances, contrary to the stated rule?",
+      "options": [
+        "Fire is cold because it is a substance",
+        "The hill has fire because it is knowable",
+        "Sound is eternal because it is produced",
+        "Wherever there is fire there is smoke"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "35e97bc1a200105b90e89ad50ead0db56b21695e2f847c1df0693308d5cd95f5",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 31,
+      "question": "The evolution of the WWW that aims to provide machine-readable and machine-comprehensible information is called:",
+      "options": [
+        "Dynamic Web",
+        "Web Browser",
+        "Semantic Web",
+        "Static Web"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9cda424fc36f403825a91cbc1cc514994a40042acd8d213b36ea8662bdb73209",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 32,
+      "question": "What is Bluetooth technology?",
+      "options": [
+        "Technology allowing content to travel with the user",
+        "Any operation without a hard-wired connection",
+        "Short-range wireless Personal Area Network technology connecting devices",
+        "Communication among devices owned by one user over a short distance"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d29a82d72c63e02aac9b30df07c0ff56c21b6e38b1a514c16130cc14ba85c372",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 33,
+      "question": "Match Excel references: A $D$5; B D$5; C D5; D $D5. I Row fixed, column changes; II Column fixed, row changes; III Both fixed; IV Both change.",
+      "options": [
+        "A-III, B-I, C-IV, D-II",
+        "A-II, B-I, C-IV, D-III",
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-I, C-III, D-II"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5679b31adfcaa444c5f07b79e3e9ef83d56d84d3f8d3094a8eb3892dd286245a",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 34,
+      "question": "Which statements about the WWW are true? A Web 2.0 is participative social web; B Web 1.0 is read-only web; C YouTube, wikis and blogs are Web 2.0 applications; D Web 3.0 is read-write-execute web.",
+      "options": [
+        "A, B and C only",
+        "A and C only",
+        "B and D only",
+        "A, B, C and D"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f240356f072d7f58bace706e0b125e969e729800109c921aa2951413280370d6",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 35,
+      "question": "Arrange in ascending decimal value: A (333.2)₄; B (111111.11)₂; C (77.2)₈; D (3F.6)₁₆.",
+      "options": [
+        "B, D, A, C",
+        "C, D, A, B",
+        "A, D, B, C",
+        "C, D, B, A"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d47e7d115fb54bdcb181c0b88d9c0accc78baca72f4a61c169fab5c44fa2db6f",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 36,
+      "question": "When did India become a party to the Convention on Biological Diversity (CBD)?",
+      "options": [
+        "1992",
+        "1993",
+        "1994",
+        "1995"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "82a593a4536b978b4ef6f17c2d41819e3c1cc1e52fb42a2c8afb078a6eb27d05",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 37,
+      "question": "Which is a type of wave generated during an earthquake?",
+      "options": [
+        "N-wave",
+        "O-wave",
+        "P-wave",
+        "Q-wave"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ae9cec70781ca04a3a9ebe2ac6af09004a54a7fd33488dde4884e280520ff57e",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 38,
+      "question": "Geothermal power plants resemble fossil-fuel and nuclear plants except that they do not require: A vapour-dominated hydrothermal resources; B boiler; C fission reactor; D turbine generator.",
+      "options": [
+        "A, B and C only",
+        "B and C only",
+        "A and D only",
+        "B, C and D only"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "24cf08393ae08b189beab873c02b3129a7b70f6c8382271f77ae7a5d327acfe1",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 39,
+      "question": "Arrange greenhouse gases in increasing Global Warming Potential: A CFC-11; B CH₄; C CO₂; D N₂O.",
+      "options": [
+        "A, B, D, C",
+        "C, B, D, A",
+        "C, D, B, A",
+        "A, D, B, C"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "924b59c5ebcf03d78a1c43f3bacbd4854fd9431d161f358f02cb70db690452cc",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 40,
+      "question": "In which water-treatment stage is biological treatment used to remove organic material?",
+      "options": [
+        "Primary treatment",
+        "Secondary treatment",
+        "Tertiary treatment",
+        "Advanced treatment"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a3eb3dd85587a45f3390a4be0f7b43fe0bd93fa7f28aa1f86673499ef435e837",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 41,
+      "question": "Lord Curzon described the Simla conference of 1901 as a:",
+      "options": [
+        "High-level Education Commission",
+        "High Power Education Commission",
+        "Secret Education Commission",
+        "Confidential Education Commission"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9490d3c229df78b37220269be5be1719f992bc0433166131022af09caac7e950",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 42,
+      "question": "Which ancient university was situated on the banks of the Krishna in Vidarbha?",
+      "options": [
+        "Sridhanya Katak",
+        "Takshashila",
+        "Nalanda",
+        "Sakya"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c7e89bea48ab8324db343c733012107b3cb4519e2dcbab2295708f5d31fcb006",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 43,
+      "question": "Which universities were considered Institutions of National Importance at the commencement of the Constitution? A BHU; B AMU; C Delhi University; D Hyderabad University; E Calicut University.",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "C, D and E only",
+        "A, D and E only"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b62c1004671d23cdc917dd26a705df42ee7ce3754bf69541c7dc941134f8fc37",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 44,
+      "question": "Environmental education must include: A personal hygiene; B biological diversity; C waste management; D pollution; E wildlife conservation.",
+      "options": [
+        "A, B and C only",
+        "B, C, D and E only",
+        "A, B, D and E only",
+        "A, C, D and E only"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "321e6ec5b87d1dd3c80f78a75bc746b55ac36fe50b434c14e1278525edb55158",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 45,
+      "question": "Match commission/committee and chairman: A First Indian Education Commission; B Indian University Commission; C Calcutta University Commission; D Council of Education. I T. Raleigh; II M. E. Sadler; III J. E. D. Bethune; IV W. W. Hunter.",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-III, C-IV, D-I",
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-I, C-II, D-III"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "efe65c1f833f1d4be4808caa96606c935a3dae696fbd2088c0e41b9a58072d42",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 46,
+      "question": "Which society was involved in teaching in high schools and colleges of North India?",
+      "options": [
+        "American Missionary Society",
+        "European Missionary Society",
+        "Anglican Missionary Societies",
+        "Central Indian Missionary Society"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5f1e2946a2a0a81f7e0d979ad3c57929d0ac1342040bb8b48aeb39d18d9a50c0",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 47,
+      "question": "'Educational missionaries' initially saw Western learning as:",
+      "options": [
+        "A way to spread business",
+        "A way to improve community health",
+        "A way to gain political control",
+        "A way to spread Christianity"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5b80a5732e09f915f5a700207c7a408e99ea4cd4249e46101bfc6c4c667f3c05",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 48,
+      "question": "When did Christian missionaries begin their activities in the Indian subcontinent, according to the passage?",
+      "options": [
+        "1600s",
+        "1700s",
+        "1800s",
+        "1900s"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1849b66a43c0e16a9f2a83e5e0acf7979e9242f4655e44b0aa2b33911dfebbde",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 49,
+      "question": "Which was NOT an active Anglican missionary society named in the passage?",
+      "options": [
+        "Church Missionary Society (CMS)",
+        "London Missionary Society (LMS)",
+        "Society for the Propagation of the Gospel (SPG)",
+        "American Missionary Society (AMS)"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "821e20dcb9af9a4da7dfc28cb0c3fe85fa5e062213bac726d0cfd807464905bf",
+      "file": "ugc-net-paper-one/7-january-2026-shift-2.html",
+      "number": 50,
+      "question": "Which group predominantly worked with lower-caste communities in India?",
+      "options": [
+        "Church Missionary Society (CMS)",
+        "American Missionary Society (AMS)",
+        "London Missionary Society (LMS)",
+        "Society for the Propagation of the Gospel (SPG)"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "ab97ba86d85e937a8feeed6335b44e6421dd622fb1518afb34d39325ae83a5ed",
       "file": "ugc-net-paper-one/grand-mock-examination.html",
       "number": 1,
