@@ -4,9 +4,9 @@
 <script>
 const SOURCES=["pyq-2018.html","pyq-2019.html","pyq-2020.html","pyq-2021.html","pyq-2022.html","pyq-2023.html","pyq-2024.html","pyq-2025.html","pyq-december-2019.html","pyq-june-2019.html","pyq-december-2020-june-2021-practice.html","pyq-june-2020-practice.html","ugc-net-2024-combined-pyq.html","ugc-net-june-2023-english-pyq.html","ugc-net-june-2025-combined-pyq.html","ugc-net-june-2026-combined-pyq.html","ugc-net-english-december-1994-paper-ii.html","ugc-net-english-december-2004-paper-ii.html","ugc-net-english-december-2005-paper-ii.html","ugc-net-english-december-2006-paper-ii.html","ugc-net-english-december-2007-paper-ii.html","ugc-net-english-december-2008-paper-ii.html","ugc-net-english-december-2009-paper-ii.html","ugc-net-english-december-2010-paper-ii.html","ugc-net-english-december-2011-paper-ii.html","ugc-net-english-december-2012-paper-ii.html","ugc-net-english-december-2012-paper-iii.html","ugc-net-english-december-2013-paper-ii.html","ugc-net-english-december-2013-paper-iii.html","ugc-net-english-december-2014-paper-ii.html","ugc-net-english-december-2014-paper-iii.html","ugc-net-english-june-2005-paper-ii.html","ugc-net-english-june-2006-paper-ii.html","ugc-net-english-june-2007-paper-ii.html","ugc-net-english-june-2008-paper-ii.html","ugc-net-english-june-2010-paper-ii.html","ugc-net-english-june-2011-paper-ii.html","ugc-net-english-june-2012-paper-ii.html","ugc-net-english-june-2013-paper-ii.html","ugc-net-english-june-2013-paper-iii.html","ugc-net-english-june-2013-re-exam-paper-ii.html","ugc-net-english-june-2014-paper-ii.html","ugc-net-english-june-2014-paper-iii.html"];
 const cache=[],status=document.getElementById('status'),out=document.getElementById('results'),input=document.getElementById('term');
-function label(path){return path.replace('.html','').replace(/^ugc-net-english-/,'').replace(/^ugc-net-/,'').replaceAll('-',' ').replace(/\\b\\w/g,x=>x.toUpperCase())}
+function label(path){return path.replace('.html','').replace(/^ugc-net-english-/,'').replace(/^ugc-net-/,'').replaceAll('-',' ').replace(/\b\w/g,x=>x.toUpperCase())}
 function addQuestionRecords(raw,path,title){
- const m=raw.match(/(?:const|let|var)\\s+bank\\s*=\\s*(\\[[\\s\\S]*?\\])\\s*;/);
+ const m=raw.match(/(?:const|let|var)\s+bank\s*=\s*(\[[\s\S]*?\])\s*;/);
  if(!m)return [];
  try{
   const bank=JSON.parse(m[1]);
@@ -22,7 +22,7 @@ async function load(){
     const raw=await r.text(),doc=new DOMParser().parseFromString(raw,'text/html');
     const title=doc.title||label(path),questions=addQuestionRecords(raw,path,title);
     doc.querySelectorAll('script,style,nav,header,footer').forEach(n=>n.remove());
-    const textContent=(doc.body?.innerText||doc.body?.textContent||'').replace(/\\s+/g,' ').trim();
+    const textContent=(doc.body?.innerText||doc.body?.textContent||'').replace(/\s+/g,' ').trim();
     cache.push({kind:'page',path,title,text:textContent});
     cache.push(...questions);
    }
