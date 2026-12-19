@@ -123654,6 +123654,246 @@
       "status": "pending"
     },
     {
+      "id": "8cab651808b40b8988ddfcb6a5e51bfbd1053ae67b3c2f80a0a0dc7c30b51e94",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 1,
+      "question": "How many lines does the surviving Old English poem Beowulf contain?",
+      "options": [
+        "2,199",
+        "3,182",
+        "4,000",
+        "1,500"
+      ],
+      "answerIndex": 1,
+      "explanation": "The poem as preserved contains 3,182 lines.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "116e2e10a7966681286b9915d5c76ea9c60db1f5e6efeeb4d804f50f6cc6b80c",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 2,
+      "question": "Beowulf survives in which manuscript?",
+      "options": [
+        "Exeter Book",
+        "Vercelli Book",
+        "Cotton Vitellius A XV",
+        "Junius Manuscript"
+      ],
+      "answerIndex": 2,
+      "explanation": "The poem is preserved in the composite codex Cotton Vitellius A XV; its second part is commonly called the Nowell Codex.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ee8724cb1d361a9bdd6899f56ea0465ddc502bd1925727bab0677bffd28329ba",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 3,
+      "question": "Which statement about the date of Beowulf is most accurate?",
+      "options": [
+        "The poem and manuscript were written in 1066.",
+        "The poet is known to be Cynewulf.",
+        "The poem was composed after the Norman Conquest.",
+        "The manuscript is early eleventh century, but the poem’s composition is earlier and debated."
+      ],
+      "answerIndex": 3,
+      "explanation": "The date of the surviving manuscript must be distinguished from the uncertain date and process of composition.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "75561719354c61f613c51e74ed63103a76bb014c6eb1cf688f0407ef213ebb32",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 4,
+      "question": "The first major movement of Beowulf narrates:",
+      "options": [
+        "Beowulf’s arrival in Denmark and defeat of Grendel and his mother.",
+        "The dragon’s attack on Geatland.",
+        "The fall of Troy.",
+        "The death of Hygelac only."
+      ],
+      "answerIndex": 0,
+      "explanation": "The first movement centres on Beowulf’s service to Hrothgar and his victories over the two monsters.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8c15d3fe69f629ef9d3c16512f783131ce5efd3b07486a8974510fce55929df0",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 5,
+      "question": "The poem’s opening account of Scyld Scefing is echoed by:",
+      "options": [
+        "The Finnsburh battle.",
+        "Beowulf’s funeral at the end.",
+        "The dragon’s treasure only.",
+        "Hrothgar’s marriage."
+      ],
+      "answerIndex": 1,
+      "explanation": "The poem’s opening and closing funerals frame the narrative and foreground kingship and mortality.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "992d5ccc178e205c75f9b064605e5739a5c2186a853461dc2bddd356d419d4bc",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 6,
+      "question": "The scop’s story of Finn and Hildeburh chiefly illustrates:",
+      "options": [
+        "The origin of the English language.",
+        "The conversion of Augustine.",
+        "The persistence and destructive consequences of blood-feud despite marriage alliances.",
+        "The founding of Heorot."
+      ],
+      "answerIndex": 2,
+      "explanation": "The Finnsburh episode shows how feud can overwhelm attempts at peace through marriage.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "be0d591958d336151563a6367b41574941d754603ed6a7ab9c9776a5e2b245df",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 7,
+      "question": "The story of Sigemund is significant because it:",
+      "options": [
+        "Introduces the Christian Trinity.",
+        "Explains the origin of the mead-hall.",
+        "Identifies Beowulf’s father.",
+        "Provides a legendary dragon-slayer parallel and foreshadows treasure-related danger."
+      ],
+      "answerIndex": 3,
+      "explanation": "Sigemund’s dragon-slaying story magnifies Beowulf’s heroic stature and anticipates the dragon episode.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "40d4fc4aeee3f0be90cd438a568ef2e627146b7e0a3b823763f3bdbdbb5e04fc",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 8,
+      "question": "Heorot functions primarily as:",
+      "options": [
+        "A symbol and centre of Danish communal life and kingship.",
+        "The dragon’s cave.",
+        "A Christian monastery.",
+        "The Geatish burial mound."
+      ],
+      "answerIndex": 0,
+      "explanation": "The mead-hall represents fellowship, royal authority, feasting and the social order threatened by Grendel.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8944bb010d1db7cec06ac68fca742086341c19f43c94a2dc3a50bf60e6f50c2c",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 9,
+      "question": "Hrothgar’s sermon warns Beowulf particularly against:",
+      "options": [
+        "Sea travel.",
+        "Pride and confidence in temporary strength.",
+        "All forms of fame.",
+        "Using weapons."
+      ],
+      "answerIndex": 1,
+      "explanation": "Hrothgar reminds Beowulf that strength and earthly power are temporary.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d65ffaf962f8f979e30738b7903a610d3519902a718366fbd37b28805b9f39b0",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 10,
+      "question": "In the poem, wyrd is best understood as:",
+      "options": [
+        "A type of sword.",
+        "A poetic metre.",
+        "The course of events or what is destined to come about.",
+        "A mead-hall."
+      ],
+      "answerIndex": 2,
+      "explanation": "Wyrd is often translated as fate, but the concept is more nuanced than simple fortune.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8d88ef7b8d83c9603a24b36ee3f9b1e0407acf2988496813d5a6303e77949866",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 11,
+      "question": "Which critic’s essay helped place the monsters at the centre of Beowulf criticism?",
+      "options": [
+        "M. H. Abrams, The Mirror and the Lamp.",
+        "C. M. Bowra, Heroic Poetry.",
+        "E. M. W. Tillyard, The Elizabethan World Picture.",
+        "J. R. R. Tolkien, “The Monsters and the Critics”."
+      ],
+      "answerIndex": 3,
+      "explanation": "Tolkien’s influential essay challenged readings that treated the monsters as detachable or artistically inferior episodes.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f0e193d754cb94f779e11fbaaef9483bcf31ede1b38ba4dcb62c0d532215c454",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 12,
+      "question": "Grendel is associated in the poem with:",
+      "options": [
+        "Cain.",
+        "Judas Iscariot.",
+        "Goliath.",
+        "King Arthur."
+      ],
+      "answerIndex": 0,
+      "explanation": "The Cain association casts Grendel as an enemy of kinship and communal fellowship.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c26422d8f40491450a4eeae689f5d30cf3a65270ab89ff8299008876b1b6b5b4",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 13,
+      "question": "Which statement about the poem’s Christian elements is most balanced?",
+      "options": [
+        "The poem is wholly Christian and has no heroic pagan values.",
+        "It contains biblical allusions and Christian framing while preserving a Germanic heroic world; interpretation remains debated.",
+        "It contains no biblical references.",
+        "The poet’s identity and religious beliefs are known with certainty."
+      ],
+      "answerIndex": 1,
+      "explanation": "The poem’s Christian language and pre-Christian heroic setting coexist; scholars debate their relationship.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b1d11e14b2a9fcc34f5f2942eea833310e3d21b43e060da9eef4545fc4bbed29",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 14,
+      "question": "The Old English poetic line is characteristically organised through:",
+      "options": [
+        "End-rhyme and syllable count only.",
+        "Blank verse.",
+        "Stress and alliteration, typically with a caesura dividing two half-lines.",
+        "A fixed sonnet rhyme scheme."
+      ],
+      "answerIndex": 2,
+      "explanation": "Old English verse is accentual and alliterative, with a caesura between the half-lines.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e2aec8dbf2c6f6186a7eb53009c97851d4f6e44e97741b27acf43523f7fbe01e",
+      "file": "university-english-notes/epg-pathshala/module-05-beowulf.html",
+      "number": 15,
+      "question": "Wiglaf is important because he:",
+      "options": [
+        "Is the Danish king who builds Heorot.",
+        "Steals the dragon’s cup.",
+        "Kills Grendel’s mother.",
+        "Remains loyal and assists Beowulf in the final dragon fight."
+      ],
+      "answerIndex": 3,
+      "explanation": "Wiglaf is the loyal retainer who supports Beowulf when the other retainers flee.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "7e71354659adf8a1fe4d9383690dfe022f1d6ed87bded9015d5c2a3bc5e65831",
       "file": "western-literary-criticism-50-question-ugc-net-challenge.html",
       "number": 1,
