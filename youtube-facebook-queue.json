@@ -24,7 +24,9 @@
       "title": "Shre",
       "description": "",
       "publishedAt": "2018-08-06T07:48:44Z",
-      "status": "pending"
+      "status": "published",
+      "facebookPostId": "563494620185080_122216334608802793",
+      "facebookPublishedAt": "2026-12-19T07:42:08.100Z"
     },
     {
       "videoId": "KJbiw3Nusgw",
@@ -6757,5 +6759,5 @@
   "channelId": "UCkQuqoH08mGrk3OLjdDzJfQ",
   "channelTitle": "Teach & Thrive",
   "lastSyncedAt": "2026-12-19T05:23:55.558Z",
-  "lastPublishedAt": "2026-12-14T04:32:54.965Z"
+  "lastPublishedAt": "2026-12-19T07:42:08.100Z"
 }
