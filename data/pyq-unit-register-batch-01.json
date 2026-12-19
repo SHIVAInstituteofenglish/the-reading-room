@@ -2969,11 +2969,12 @@
       ],
       "answer": 0,
       "explanation": "The source marks this item as defective. The problem is the corruption of options C and D ('heroic libre' and 'verse libre'), which appear to be typographical errors for 'heroic couplets' and 'free verse'. The stem and option A still permit a defensible answer: The Knight's Tale is composed in rhyme royal, a seven-line stanza rhyming ababbcc. Q1 is therefore retained for scoring, with this defect disclosed; it is not the withdrawn question.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chaucer's tale in rhyme royal; stanza/form identification.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#2",
@@ -2989,11 +2990,12 @@
       ],
       "answer": 0,
       "explanation": "Tamburlaine the Great, performed around 1587, was Marlowe's first major dramatic success and is generally regarded as his first original play.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Marlowe's first major original play; dramatic authorship and chronology.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#3",
@@ -3009,11 +3011,12 @@
       ],
       "answer": 3,
       "explanation": "Marvell's An Horatian Ode upon Cromwell's Return from Ireland (1650) praises Cromwell's power while presenting Charles I's execution with striking dignity and pathos.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Marvell's Horatian Ode is a political poem.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#4",
@@ -3029,11 +3032,12 @@
       ],
       "answer": 1,
       "explanation": "John Bunyan published The Life and Death of Mr Badman in 1680. It is a moral and religious allegory presented through dialogue.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Bunyan's moral-religious prose allegory.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#5",
@@ -3050,10 +3054,11 @@
       "answer": 0,
       "explanation": "Johnson's Dictionary was published in 1755, after years of lexicographical labour. It remained an influential reference work.",
       "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Johnson's English dictionary and lexicography.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#6",
@@ -3069,11 +3074,12 @@
       ],
       "answer": 2,
       "explanation": "Dryden's Mac Flecknoe, a mock-heroic satire on Thomas Shadwell, provided an important model for Pope's The Dunciad.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Pope's mock-heroic satirical poem; the question concerns a poetic source.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#7",
@@ -3089,11 +3095,12 @@
       ],
       "answer": 3,
       "explanation": "The aged leech gatherer is the central figure in Wordsworth's Resolution and Independence, also known as The Leech-Gatherer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Wordsworth's poem and its central figure.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#8",
@@ -3110,10 +3117,11 @@
       "answer": 2,
       "explanation": "Table-Talk; or, Original Essays (1821–22) is by William Hazlitt, whose conversational style and critical insight made him a major essayist.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Hazlitt's collection of essays.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#9",
@@ -3129,11 +3137,12 @@
       ],
       "answer": 1,
       "explanation": "Sartor Resartus is deeply influenced by German literature and idealist philosophy, particularly the thought and writings of Goethe and German Romanticism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Sartor Resartus is treated here as a literary prose-fiction work; German intellectual influence is contextual.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#10",
@@ -3149,11 +3158,12 @@
       ],
       "answer": 3,
       "explanation": "In My Last Duchess, the Duke points to a bronze sculpture of Neptune taming a sea-horse, an image that reflects his possessive and controlling character.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Browning's dramatic monologue and its poetic imagery.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#11",
@@ -3169,11 +3179,12 @@
       ],
       "answer": 0,
       "explanation": "The dedication honours Ezra Pound, who substantially edited and shaped the poem. Eliot called him il miglior fabbro, borrowing Dante's phrase.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Eliot's modernist poem and its dedication.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#12",
@@ -3189,11 +3200,12 @@
       ],
       "answer": 1,
       "explanation": "Synge's one-act tragedy is set on the Aran Islands off the west coast of Ireland, among a fishing community exposed to the dangers of the sea.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Synge's one-act play and dramatic setting.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#13",
@@ -3209,11 +3221,12 @@
       ],
       "answer": 3,
       "explanation": "Heaney's bog poems, notably in North (1975), use preserved bodies from northern European bogs to explore violence, history, ritual and the Troubles.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Heaney's bog poems.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#14",
@@ -3229,11 +3242,12 @@
       ],
       "answer": 1,
       "explanation": "Bond's Bingo (1973) dramatises the final years of William Shakespeare, focusing on property, social responsibility and political compromise.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Edward Bond's play.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#15",
@@ -3249,11 +3263,12 @@
       ],
       "answer": 0,
       "explanation": "The play critically examines the American Dream, exposing the destructive effects of equating personal worth with commercial success and material achievement.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Miller's play and its central social theme.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#16",
@@ -3269,11 +3284,12 @@
       ],
       "answer": 0,
       "explanation": "The unnamed, severely burned patient is revealed to be Count László de Almásy, a Hungarian desert explorer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Ondaatje's novel and its protagonist.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#17",
@@ -3290,10 +3306,11 @@
       "answer": 2,
       "explanation": "Mimetic criticism considers literature in relation to reality: the work is understood as an imitation or representation of life or the world.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Mimetic criticism as a critical approach.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#18",
@@ -3310,10 +3327,11 @@
       "answer": 2,
       "explanation": "Derrida develops the concept of arche-writing to challenge the traditional hierarchy that privileges speech over writing. It names a more fundamental structure of difference and trace.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Derrida's concept of arche-writing belongs to post-World War II theory.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#19",
@@ -3329,11 +3347,12 @@
       ],
       "answer": 1,
       "explanation": "An oxymoron combines apparently contradictory terms in a compact expression, such as 'deafening silence'. Antithesis contrasts ideas, often across balanced clauses.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of a figure of speech.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#20",
@@ -3350,10 +3369,11 @@
       "answer": 1,
       "explanation": "Ottava rima is an eight-line stanza, usually in iambic pentameter, rhyming abababcc. Rhyme royal has seven lines; the Spenserian stanza has nine.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Ottava rima is a poetic stanza form.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#21",
@@ -3369,11 +3389,12 @@
       ],
       "answer": 0,
       "explanation": "Approximate composition dates: Love's Labour's Lost (c. 1594–95), Twelfth Night (c. 1601), Othello (c. 1603–04), and The Tempest (c. 1610–11). Dating is approximate, but A is the accepted sequence.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology of Shakespeare's plays.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#22",
@@ -3389,11 +3410,12 @@
       ],
       "answer": 3,
       "explanation": "More's Utopia appeared in 1516; Ralph Roister Doister is generally dated to the 1550s; Spenser's Shepheardes Calender to 1579; and Sidney's Astrophel and Stella to 1591.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology combines early humanist, dramatic, poetic and sonnet texts; treated as literary-cultural history.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#23",
@@ -3409,11 +3431,12 @@
       ],
       "answer": 0,
       "explanation": "The sonnet entered European literature in the thirteenth century; the periodical essay flourished in the early eighteenth century; the Gothic novel emerged in the later eighteenth century; Theatre of the Absurd developed in the mid-twentieth century.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology of the emergence of literary forms across periods.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#24",
@@ -3430,10 +3453,11 @@
       "answer": 1,
       "explanation": "T. S. Eliot (1888), Stephen Spender (1909), Philip Larkin (1922) and Ted Hughes (1930) form the correct birth sequence.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology of modern poets by birth.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#25",
@@ -3450,10 +3474,11 @@
       "answer": 2,
       "explanation": "The sublime is a major eighteenth-century critical concept; Keats formulated negative capability in 1817; Eliot discussed dissociation of sensibility in 1921; Bakhtin's concept of heteroglossia belongs to twentieth-century criticism, especially the 1930s.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology of major critical concepts and formulations.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#26",
@@ -3469,11 +3494,12 @@
       ],
       "answer": 2,
       "explanation": "Milton's Lycidas appeared in 1637; Shelley's Adonais in 1821; Arnold's Thyrsis in 1865; and Auden's In Memory of W. B. Yeats in 1939.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology of pastoral elegies.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#27",
@@ -3509,11 +3535,12 @@
       ],
       "answer": 0,
       "explanation": "The five sections are The Burial of the Dead, A Game of Chess, The Fire Sermon, Death by Water, and What the Thunder Said. Option A correctly orders the first four listed sections.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Structure and sequence of sections in The Waste Land.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#29",
@@ -3529,11 +3556,12 @@
       ],
       "answer": 3,
       "explanation": "Kanthapura (1938), Nectar in a Sieve (1954), Midnight's Children (1981), and The Calcutta Chromosome (1995) form the correct sequence.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Publication chronology of Indian English novels.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#30",
@@ -3549,11 +3577,12 @@
       ],
       "answer": 1,
       "explanation": "Percy Lubbock's The Craft of Fiction appeared in 1921; E. M. Forster's Aspects of the Novel in 1927; Dorothy Van Ghent's The English Novel: Form and Function in 1953; and Frank Kermode's The Sense of an Ending in 1967.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology of major critical studies of the novel.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#31",
@@ -3570,10 +3599,11 @@
       "answer": 0,
       "explanation": "Matthew Arnold wrote Sohrab and Rustum. Tennyson wrote The Princess; Ezra Pound wrote Hugh Selwyn Mauberley; and Wordsworth wrote The Excursion.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Arnold's narrative poem.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#32",
@@ -3590,10 +3620,11 @@
       "answer": 2,
       "explanation": "Samuel Richardson's Pamela (1740) is a landmark epistolary novel, narrated through letters and journal entries. The other genre labels are inaccurate.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of the epistolary novel.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#33",
@@ -3609,11 +3640,12 @@
       ],
       "answer": 1,
       "explanation": "Faulkner created the fictional Yoknapatawpha County, modelled on Lafayette County, Mississippi. Dickens is associated with London; Joyce with Dublin; Lawrence with Eastwood and the Nottinghamshire region.",
-      "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Faulkner's fictional geography within his novels.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#34",
@@ -3629,11 +3661,12 @@
       ],
       "answer": 0,
       "explanation": "Émile Zola is the leading theorist and practitioner of literary Naturalism. T. E. Hulme is associated with Imagism; Woolf with modernism; magic realism is strongly associated with writers such as García Márquez.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Naturalism and other literary movements.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#35",
@@ -3649,11 +3682,12 @@
       ],
       "answer": 3,
       "explanation": "Margaret Atwood wrote The Blind Assassin (2000). The Stone Angel is by Margaret Laurence; The Burning Water is by George Bowering; What the Crow Said is by Robert Kroetsch.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Canadian novels and authors.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#36",
@@ -3669,11 +3703,12 @@
       ],
       "answer": 0,
       "explanation": "Girish Karnad wrote primarily in Kannada and English. Ramanujan's major Indian-language translation work includes Kannada and Tamil; Kamala Das wrote in Malayalam and English; Parthasarathy is associated with Tamil and English.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Indian writers and their language affiliations.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#37",
@@ -3690,10 +3725,11 @@
       "answer": 2,
       "explanation": "William Congreve wrote The Old Bachelor (1693). Doctor Faustus is by Marlowe, The White Devil by John Webster, and The Maid's Tragedy by Beaumont and Fletcher.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of a Restoration comedy by its playwright.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#38",
@@ -3709,11 +3745,12 @@
       ],
       "answer": 2,
       "explanation": "Judith Wright was an Australian poet. Gordimer was South African, Achebe Nigerian, and Peter Carey Australian.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Writers and national literary cultures.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#39",
@@ -3730,10 +3767,11 @@
       "answer": 2,
       "explanation": "Samuel Pepys is renowned for his diary. The item is potentially ambiguous because Margaret Drabble is associated with campus fiction and Charles Lamb wrote essays, though the periodical essay is more specifically associated with Addison and Steele. The clearest match is C.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "status": "needs-source-review",
+      "confidence": "low",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Potentially multiple defensible matches: Margaret Drabble is associated with campus fiction, Samuel Pepys with diary writing, and Charles Lamb with essays. The single-answer key cannot be accepted without checking the original paper/source context.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#40",
@@ -3750,10 +3788,11 @@
       "answer": 3,
       "explanation": "Eliza Doolittle is the central character in George Bernard Shaw's Pygmalion. Mrs Malaprop appears in Sheridan's The Rivals; Nora in Ibsen's A Doll's House; Lydia Languish in Sheridan's The Rivals.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of a dramatic character and play.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#41",
@@ -3769,11 +3808,12 @@
       ],
       "answer": 1,
       "explanation": "The adjective 'dreaded' and the alarming statistic are designed to create apprehension about the disease. The intended persuasive appeal is fear.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Rhetorical appeal and persuasive language.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#42",
@@ -3789,11 +3829,12 @@
       ],
       "answer": 0,
       "explanation": "The statement presents measurable, verifiable physical information. It is framed as a factual assertion, not a value judgement or inference.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Distinguishing fact from judgement, opinion and inference.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#43",
@@ -3809,11 +3850,12 @@
       ],
       "answer": 3,
       "explanation": "'Thrifty' is a more favourable term for being careful with money. Y softens the negative judgement in 'mean and stingy' without claiming that the person never spends.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Meaning, connotation and euphemistic lexical choice.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#44",
@@ -3829,11 +3871,12 @@
       ],
       "answer": 2,
       "explanation": "The simile compares the speaker's solitary wandering to a cloud floating alone. Option C best captures the comparison of loneliness, although the line's grammatical emphasis is on the speaker's state.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Interpretation of a simile.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#45",
@@ -3849,11 +3892,12 @@
       ],
       "answer": 2,
       "explanation": "The insistent repetition of 'death', the rhythmic pattern and the accumulation of spatial terms reinforce the pervasive, oppressive mood. Sound and rhythm reflect meaning and mood.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Sound, rhythm, stress and the communication of poetic meaning.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#46",
@@ -3869,11 +3913,12 @@
       ],
       "answer": 0,
       "explanation": "The passage identifies society, national circumstances, institutions and worldly powers as the major contexts shaping intellectual life. Option A is the closest summary of the four broad sources.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Edward Said's account of intellectuals and their social and institutional contexts.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#47",
@@ -3889,11 +3934,12 @@
       ],
       "answer": 0,
       "explanation": "The passage asks whether intellectuals serve or resist the actualities of society and nationality. 'Servants' means being shaped, captured or appropriated by those forces.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Said's discussion of intellectuals as servants or critics of social power.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#48",
@@ -3909,11 +3955,12 @@
       ],
       "answer": 1,
       "explanation": "The passage explicitly names the academy, church and professional guild, and then adds worldly powers. Option B reproduces these elements.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Said's account of institutions and powers that may co-opt intellectuals.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#49",
@@ -3929,11 +3976,12 @@
       ],
       "answer": 2,
       "explanation": "The phrase refers to maintaining a measure of intellectual autonomy against institutional and worldly power. 'Relative' does not mean complete detachment from every social influence.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Said's concept of relative independence from institutional and worldly power.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-december-2005-paper-ii.html#50",
@@ -3949,11 +3997,12 @@
       ],
       "answer": 3,
       "explanation": "The final sentences state the duty as a search for relative independence. The intellectual is characterised as exile and marginal, amateur, and author of a language that speaks truth to power.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Said's account of the intellectual's role and public identity.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#1",
