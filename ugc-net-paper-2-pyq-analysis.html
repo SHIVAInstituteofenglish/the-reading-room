@@ -75,7 +75,7 @@
 <script>
 (function(){
  const explorer='pyq-data-explorer.html?q=';
- const encode=s=>encodeURIComponent((s||'').replace(/\\s+/g,' ').trim());
+ const encode=s=>encodeURIComponent((s||'').replace(/\s+/g,' ').trim());
  const link=(text,type)=>{const a=document.createElement('a');a.className='data-link';a.href=explorer+encode(text)+'&type='+type;a.textContent=text;a.title='Search this item in available previous-year question-paper sources';return a;};
  // Link each syllabus unit/module, writer, critic and topic label to exact-text search across available PYQ source pages.
  const sections=[['units','unit'],['module-counts','module'],['writers','writer'],['critics','critic'],['topics','topic']];
