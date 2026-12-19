@@ -84,6 +84,7 @@ jobs:
           FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
         run: node scripts/facebook-gre-scheduler.js publish-due
       - name: Save GRE answer queue updates
+        if: always()
         run: |
           if [ -n "$(git status --porcelain facebook-gre-queue)" ]; then
             git config user.name "github-actions[bot]"
