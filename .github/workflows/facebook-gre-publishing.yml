@@ -33,8 +33,16 @@ jobs:
           node-version: 20
       - name: Publish one GRE question and queue its answer four hours later
         env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_THESIBABRATA: ${{ secrets.FB_PAGE_ID_THESIBABRATA }}
+          FB_TOKEN_THESIBABRATA: ${{ secrets.FB_TOKEN_THESIBABRATA }}
+          FB_PAGE_ID_TEAM_TIME: ${{ secrets.FB_PAGE_ID_TEAM_TIME }}
+          FB_TOKEN_TEAM_TIME: ${{ secrets.FB_TOKEN_TEAM_TIME }}
+          FB_PAGE_ID_TIME_ALUMNI: ${{ secrets.FB_PAGE_ID_TIME_ALUMNI }}
+          FB_TOKEN_TIME_ALUMNI: ${{ secrets.FB_TOKEN_TIME_ALUMNI }}
+          FB_PAGE_ID_MY_INSPIRATION: ${{ secrets.FB_PAGE_ID_MY_INSPIRATION }}
+          FB_TOKEN_MY_INSPIRATION: ${{ secrets.FB_TOKEN_MY_INSPIRATION }}
+          FB_PAGE_ID_SIBABRATA_NAYAK: ${{ secrets.FB_PAGE_ID_SIBABRATA_NAYAK }}
+          FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
         run: node scripts/facebook-gre-scheduler.js publish
       - name: Save GRE publication status and delayed answer
         if: always()
@@ -64,8 +72,16 @@ jobs:
           node-version: 20
       - name: Publish only GRE answers that are due
         env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_THESIBABRATA: ${{ secrets.FB_PAGE_ID_THESIBABRATA }}
+          FB_TOKEN_THESIBABRATA: ${{ secrets.FB_TOKEN_THESIBABRATA }}
+          FB_PAGE_ID_TEAM_TIME: ${{ secrets.FB_PAGE_ID_TEAM_TIME }}
+          FB_TOKEN_TEAM_TIME: ${{ secrets.FB_TOKEN_TEAM_TIME }}
+          FB_PAGE_ID_TIME_ALUMNI: ${{ secrets.FB_PAGE_ID_TIME_ALUMNI }}
+          FB_TOKEN_TIME_ALUMNI: ${{ secrets.FB_TOKEN_TIME_ALUMNI }}
+          FB_PAGE_ID_MY_INSPIRATION: ${{ secrets.FB_PAGE_ID_MY_INSPIRATION }}
+          FB_TOKEN_MY_INSPIRATION: ${{ secrets.FB_TOKEN_MY_INSPIRATION }}
+          FB_PAGE_ID_SIBABRATA_NAYAK: ${{ secrets.FB_PAGE_ID_SIBABRATA_NAYAK }}
+          FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
         run: node scripts/facebook-gre-scheduler.js publish-due
       - name: Save GRE answer queue updates
         run: |
