@@ -1462,9 +1462,11 @@
       ],
       "answer": 2,
       "explanation": "Matthew Arnold discusses poetry’s critical and moral function in “The Study of Poetry” (1880).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Arnold’s critical statement on poetry’s function."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#26",
@@ -1480,9 +1482,11 @@
       ],
       "answer": 1,
       "explanation": "Doris Lessing’s 1952 novel begins the *Children of Violence* sequence, centred on Martha Quest.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Martha Quest is a novel."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#27",
@@ -1534,9 +1538,11 @@
       ],
       "answer": 0,
       "explanation": "Willy Loman’s collapse exposes the human cost of the American Dream and the pressure to equate personal worth with commercial success.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Death of a Salesman is a modern tragedy."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#30",
@@ -1552,9 +1558,11 @@
       ],
       "answer": 1,
       "explanation": "Leopold Bloom is the central protagonist of James Joyce’s *Ulysses* (1922), set in Dublin on 16 June 1904.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Ulysses is a modernist novel."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#31",
@@ -1732,9 +1740,11 @@
       ],
       "answer": 1,
       "explanation": "Nadine Gordimer’s fiction confronts apartheid and racial injustice in South Africa; she was awarded the 1991 Nobel Prize in Literature.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Gordimer’s fiction addresses apartheid and South African society."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#41",
@@ -1786,9 +1796,11 @@
       ],
       "answer": 2,
       "explanation": "In Aristotelian discussions of tragedy, catharsis is commonly understood as the purgation or clarification of pity and fear.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Aristotle’s concept of catharsis in tragic theory."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#44",
@@ -1822,9 +1834,11 @@
       ],
       "answer": 3,
       "explanation": "Eliot formulates the objective correlative in “Hamlet and His Problems” (1919), arguing that emotion in art is conveyed through a set of objects, a situation or a chain of events.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Eliot’s critical concept and essay."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#46",
@@ -1912,9 +1926,11 @@
       ],
       "answer": 3,
       "explanation": "Litotes expresses an affirmative idea by negating its opposite. “No mean city” means a city of considerable distinction.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of a rhetorical figure."
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#1",
@@ -1930,11 +1946,12 @@
       ],
       "answer": 0,
       "explanation": "The tale draws on the Reynard-the-Fox animal-fable tradition, especially the French Roman de Renart. Chaucer adapts the fox-and-cock episode into a beast fable with mock-heroic and moral dimensions.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chaucer’s narrative poem and its literary source.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#2",
@@ -1950,11 +1967,12 @@
       ],
       "answer": 2,
       "explanation": "The First Folio was published in 1623, seven years after Shakespeare's death. Compiled by fellow actors John Heminges and Henry Condell, it preserved 36 plays.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The First Folio is a key source in Shakespearean drama.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#3",
@@ -2050,11 +2068,12 @@
       ],
       "answer": 0,
       "explanation": "The phrase occurs in Coleridge's Kubla Khan, in the description of the pleasure-dome and the imagined sounds of the sacred river.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of a line in Coleridge’s poem.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#8",
@@ -2090,11 +2109,12 @@
       ],
       "answer": 1,
       "explanation": "The Latin title means 'The Tailor Retailored' or 'The Tailor Re-tailored'. Carlyle uses clothing as an extended metaphor for social conventions, institutions and spiritual ideas.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Carlyle’s prose work and its title.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#10",
@@ -2110,11 +2130,12 @@
       ],
       "answer": 2,
       "explanation": "Betsy Trotwood is a character in Charles Dickens's David Copperfield. Sue Bridehead, Bathsheba Everdene and Thomasin Yeobright belong to Hardy's fiction.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of a character across Hardy’s novels.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#11",
@@ -2150,11 +2171,12 @@
       ],
       "answer": 0,
       "explanation": "Lily Briscoe is a painter. Her struggle to complete her painting forms an important artistic and structural strand of the novel.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Lily Briscoe is a character in Woolf’s novel.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#13",
@@ -2170,11 +2192,12 @@
       ],
       "answer": 1,
       "explanation": "The statement is attributed to Ted Hughes. His poetry frequently explores elemental energy, animal life and vitality; its violence is often part of a larger vision of natural force.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Attribution of a statement about poetic practice.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#14",
@@ -2190,11 +2213,12 @@
       ],
       "answer": 1,
       "explanation": "The phrase 'comedy of menace' is closely associated with Pinter's drama: ordinary exchanges and comic situations are charged with threat, uncertainty and psychological power.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Pinter’s play and its dramatic genre.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#15",
@@ -2210,11 +2234,12 @@
       ],
       "answer": 0,
       "explanation": "Song of Solomon (1977) centres on Milkman Dead, a male protagonist whose life and search for family history shape the narrative. It is commonly identified as Morrison's first novel with a male central narrator/protagonist.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Morrison’s novel and narrative perspective.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#16",
@@ -2230,11 +2255,12 @@
       ],
       "answer": 2,
       "explanation": "Amitav Ghosh's The Hungry Tide (2004) is set in the Sundarbans and explores ecology, displacement, language and human relationships.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of the author of a contemporary novel.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#17",
@@ -2290,11 +2316,12 @@
       ],
       "answer": 0,
       "explanation": "Antithesis places contrasting ideas in balanced or parallel structures: 'united' is set against 'divided', and 'stand' against 'fall'.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Identification of antithesis as a rhetorical figure.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#20",
@@ -2330,11 +2357,12 @@
       ],
       "answer": 3,
       "explanation": "Sense and Sensibility appeared in 1811, Pride and Prejudice in 1813, Mansfield Park in 1814, and Northanger Abbey posthumously in 1817. The correct sequence is D.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Publication chronology of Austen’s novels.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#22",
@@ -2430,11 +2458,12 @@
       ],
       "answer": 2,
       "explanation": "Religio Medici appeared in 1642; Milton's Areopagitica in 1644; Browne's Hydriotaphia, or Urn Burial in 1658; and Dryden's An Essay of Dramatic Poesy in 1668. Option C is correct.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Publication chronology of prose and critical works.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#27",
@@ -2450,11 +2479,12 @@
       ],
       "answer": 3,
       "explanation": "Toru Dutt (1856), Sarojini Naidu (1879), Kamala Das (1934) and Meena Alexander (1951) form the correct birth sequence: option D.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Birth chronology of Indian women poets.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#28",
@@ -2490,11 +2520,12 @@
       ],
       "answer": 1,
       "explanation": "Cleanth Brooks's The Well-Wrought Urn appeared in 1947; Wellek and Warren's Theory of Literature in 1949; W. K. Wimsatt's The Verbal Icon in 1954; and Terry Eagleton's Literary Theory: An Introduction in 1983. Option B is correct.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Publication chronology of major critical works.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#30",
@@ -2510,11 +2541,12 @@
       ],
       "answer": 1,
       "explanation": "W. B. Yeats received the Nobel Prize in 1923; T. S. Eliot in 1948; Nadine Gordimer in 1991; and Seamus Heaney in 1995. Option B is correct.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology of Nobel laureates as literary-cultural history.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#31",
@@ -2590,11 +2622,12 @@
       ],
       "answer": 3,
       "explanation": "Gabriel García Márquez is a major figure associated with magic realism. Tzara is chiefly associated with Dada; Spender with the Auden generation; and Yeats is not a Naturalist.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Matching literary movements and representative writers.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#35",
@@ -2650,11 +2683,12 @@
       ],
       "answer": 1,
       "explanation": "John Osborne wrote The Entertainer (1957). The Birthday Party is by Harold Pinter; Luther is by John Osborne, not Shaw; and Stoppard wrote Rosencrantz and Guildenstern Are Dead, among other plays.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Matching modern playwrights and their plays.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#38",
@@ -2670,11 +2704,12 @@
       ],
       "answer": 3,
       "explanation": "Editorial review: option D (William Morris — Pre-Raphaelites) is the only defensible match among the supplied choices, since Morris was closely associated with the later Pre-Raphaelite circle and its second phase. However, the stem is imprecise: it mixes a literary form, a poetic mode, a genre and an artistic movement, and the label 'Periodical Essays — Bacon' may invite confusion between Bacon's essays and the later periodical-essay tradition. D is retained as the best available answer, but the question is flagged for wording.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Matching literary categories with representative writers.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#39",
@@ -2690,11 +2725,12 @@
       ],
       "answer": 1,
       "explanation": "Gieve Patel was born into a Gujarati-speaking Parsi family and is associated with Gujarati as well as English literary culture. The other language pairings are not the accepted matches.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Matching Indian English poets with language backgrounds.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#40",
@@ -2770,11 +2806,12 @@
       ],
       "answer": 0,
       "explanation": "The statement attributes several functions to poetry: it shapes sensibility, sustains the reader and gives delight. It therefore presents poetry as having multiple complementary functions; it does not rank poetry above all other arts.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Critical statement about the functions of poetry.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#44",
@@ -2850,11 +2887,12 @@
       ],
       "answer": 0,
       "explanation": "The passage explicitly lists syntax, word order, archaic or newly coined words and conventions of diction as areas in which poets may exercise linguistic freedom. A is the closest summary.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Passage question on poetic diction, neologism and syntax.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#48",
@@ -2870,11 +2908,12 @@
       ],
       "answer": 2,
       "explanation": "The passage states that the justification for linguistic freedom lies in the success of the effect. The departure from convention must achieve an artistic purpose; C is correct.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Passage question on linguistic freedom and stylistic effect.",
+      "classification_method": "manual-question-review"
     },
     {
       "source_id": "ugc-net-english-june-2005-paper-ii.html#49",
