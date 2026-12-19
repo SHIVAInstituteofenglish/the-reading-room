@@ -20,6 +20,11 @@ on:
     - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
+      publish_now:
+        description: "Publish one question now (use only to recover a missed daily post)"
+        required: false
+        default: false
+        type: boolean
       base_sha:
         description: "Use ALL to scan the entire current Reading Room repository and seed the daily queue"
         required: false
@@ -110,6 +115,38 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A facebook-daily-queue facebook-queue
             git commit -m "Publish daily Facebook question and queue answer"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
+
+  publish-manual-question:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_now == true
+    needs: seed-daily-queue
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Publish one question and queue its answer four hours later
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: node scripts/facebook-scheduler.js publish-daily
+      - name: Save published status and delayed answer
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain facebook-daily-queue facebook-queue)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A facebook-daily-queue facebook-queue
+            git commit -m "Manually publish Facebook question and queue answer" || true
             for attempt in 1 2 3 4 5; do
               git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
               if [ "$attempt" -eq 5 ]; then exit 1; fi
