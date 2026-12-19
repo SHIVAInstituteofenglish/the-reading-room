@@ -23,10 +23,10 @@ function answerText(q){return PAGE+"\n\nGRE VOCABULARY CHALLENGE · ANSWER & EXP
   q.facebookQuestionPosts=q.facebookQuestionPosts||{};
   answer.facebookQuestionPosts=q.facebookQuestionPosts;
   fs.mkdirSync(ANSWERS,{recursive:true});
-  await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveQueue(queue);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");});
+  await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveQueue(queue);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");});
   q.status="published";q.publishedAt=q.publishedAt||new Date().toISOString();
   answer.publishedAt=q.publishedAt;
-  fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");
+  fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");
   saveQueue(queue);console.log("GRE question published to all five Pages; answer queued for four hours later.");return;
  }
  if(mode==="publish-due"){
@@ -34,7 +34,7 @@ function answerText(q){return PAGE+"\n\nGRE VOCABULARY CHALLENGE · ANSWER & EXP
   for(const name of fs.readdirSync(ANSWERS).filter(n=>n.endsWith(".json")).sort()){
    const file=path.join(ANSWERS,name),q=JSON.parse(fs.readFileSync(file,"utf8"));
    if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;
-   q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\\n");});fs.unlinkSync(file);count++;
+   q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\n");});fs.unlinkSync(file);count++;
   }
   console.log("Published and removed",count,"due GRE answer(s).");return;
  }
