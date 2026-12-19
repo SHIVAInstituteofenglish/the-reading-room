@@ -137085,6 +137085,22 @@
       "status": "pending"
     },
     {
+      "id": "ca08827cbbc8d3590307b6ebf411623f0622899885b07a657def2439e44d9204",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 13,
+      "question": "Populations: A 6,15,27,33,39; B 1,2,3,4,5,6,7; C 10,16,10,16,10,10,16,16; D 10,15,10,15. Arrange population variances descending.",
+      "options": [
+        "D, B, A, C",
+        "A, C, D, B",
+        "B, D, C, A",
+        "C, A, B, D"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "6649efdec3a3ac83fcc4b08dec7e760e6f3e1c47c3fbd297af09997c725cb195",
       "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
       "number": 14,
@@ -137101,6 +137117,38 @@
       "status": "pending"
     },
     {
+      "id": "db301ed0f7c2556c96f973a7ca4f8d09d9b7636b6cb254f2c645562c832b76df",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 14,
+      "question": "JRF plagiarism consequences: A article retraction; B institutional action; C academic standing/reputation questioned; D rewarded.",
+      "options": [
+        "C and D only",
+        "B and D only",
+        "B, C and D only",
+        "A, B and C only"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5be2f4a4d89aa78ea889303d33ddf3eed33279390063f56b2520f559d98a9883",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 15,
+      "question": "Match scales: A Ordinal; B Ratio; C Nominal; D Interval. I Hair colour; II Satisfaction level; III Celsius temperature; IV Salary.",
+      "options": [
+        "A-II, B-I, C-IV, D-III",
+        "A-I, B-III, C-II, D-IV",
+        "A-IV, B-II, C-III, D-I",
+        "A-II, B-IV, C-I, D-III"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "be386483e0c4d8526aae533ea6e9efb337a9932d4db4d4214d161b9ad1376aa7",
       "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
       "number": 15,
@@ -137110,6 +137158,22 @@
         "A-I, B-III, C-II, D-IV",
         "A-IV, B-II, C-III, D-I",
         "A-II, B-IV, C-I, D-III"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e4318b1d5634774ba1a2e9f9954c2e87e11199fd904a8045baa402dcb01801fc",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 16,
+      "question": "Mass media subtly cultivate dominant symbols and images in audiences: which theory and developer?",
+      "options": [
+        "Agenda-setting — McCombs and Shaw",
+        "Cultivation — George Gerbner",
+        "Uses and gratifications — Katz",
+        "Soviet Communist — Schramm"
       ],
       "answerIndex": 1,
       "explanation": "",
@@ -137149,6 +137213,22 @@
       "status": "pending"
     },
     {
+      "id": "70930393344bb94e3ad8ae6f81464ee011bb4fbf075c76e438ecbb315a07549c",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 17,
+      "question": "Assertion: Mass communication delivers information and ideas to a large, diverse audience. Reason: It uses media developed for that purpose.",
+      "options": [
+        "Both true; R explains A",
+        "Both true; R does not explain A",
+        "A true; R false",
+        "A false; R true"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "08854cf628b48b573f18fe520e7769a2df36aa4b6cc98585c08a4b60c41bf767",
       "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
       "number": 18,
@@ -137160,6 +137240,22 @@
         "A, C, D, B"
       ],
       "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "47a01d7810a973b1178c54b5da7d87f45ac788eb5d7819fc973bf9b9c51fed31",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 18,
+      "question": "Chronological enactment: A Working Journalists (Fixation of Rates of Wages) Act; B First Press Regulation Act; C Contempt of Courts Act; D Indecent Representation of Women Act.",
+      "options": [
+        "A, B, C, D",
+        "B, A, C, D",
+        "D, C, B, A",
+        "A, C, D, B"
+      ],
+      "answerIndex": 1,
       "explanation": "",
       "topic": "",
       "status": "pending"
