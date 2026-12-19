@@ -26,6 +26,7 @@ function answerText(q){return PAGE+"\n\nGRE VOCABULARY CHALLENGE · ANSWER & EXP
   await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveQueue(queue);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");});
   q.status="published";q.publishedAt=q.publishedAt||new Date().toISOString();
   answer.publishedAt=q.publishedAt;
+  answer.dueAt=new Date(Date.now()+FOUR_HOURS).toISOString();
   fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");
   saveQueue(queue);console.log("GRE question published to all five Pages; answer queued for four hours later.");return;
  }
