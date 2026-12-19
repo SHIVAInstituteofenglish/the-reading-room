@@ -1,0 +1,1996 @@
+{
+  "schema_version": 1,
+  "scope": "Final 2 of 22 historical Paper II source banks",
+  "count": 100,
+  "classification_method": "Conservative provisional mapping from explicit source topic and question wording. Ambiguous or overlapping labels remain unassigned. Structural and answer-key validation is not official verification.",
+  "records": [
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#1",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 1,
+      "topic_label": "Stylistics",
+      "stem": "“The just man justices.” What kind of foregrounding is illustrated?",
+      "options": [
+        "Syntactic",
+        "Semantic",
+        "Collocation",
+        "None of the above"
+      ],
+      "answer": 2,
+      "explanation": "The unusual grammatical and lexical collocation of “just” and “justices” foregrounds a pattern of collocation.",
+      "primary_unit": 4,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#2",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 2,
+      "topic_label": "Literary history",
+      "stem": "The OCR preserves a question about a fictionalised survey of English literature from Elizabethan times to 1928, but the question and answer choices are corrupted and appear to belong to a different paper. This item is excluded.",
+      "options": [
+        "Withdrawn — source text incomplete"
+      ],
+      "answer": -1,
+      "explanation": "The supplied OCR does not preserve a reliable, complete question and option set.",
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#3",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 3,
+      "topic_label": "Source gap",
+      "stem": "Question 3 is absent from the supplied source extract. This item is excluded rather than reconstructed.",
+      "options": [
+        "Withdrawn — question missing from supplied extract"
+      ],
+      "answer": -1,
+      "explanation": "No stem or options for Question 3 were supplied.",
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#4",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 4,
+      "topic_label": "Source gap",
+      "stem": "Question 4 is absent from the supplied source extract. This item is excluded rather than reconstructed.",
+      "options": [
+        "Withdrawn — question missing from supplied extract"
+      ],
+      "answer": -1,
+      "explanation": "No stem or options for Question 4 were supplied.",
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#5",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 5,
+      "topic_label": "Prosody",
+      "stem": "A Spenserian stanza has how many iambic pentameter lines?",
+      "options": [
+        "Four",
+        "Six",
+        "Eight",
+        "Ten"
+      ],
+      "answer": 2,
+      "explanation": "The Spenserian stanza consists of eight iambic pentameter lines followed by a ninth line in alexandrine.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#6",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 6,
+      "topic_label": "Literary criticism",
+      "stem": "Match the critics with the associated theory or critical work: (i) Cleanth Brooks (ii) William Empson (iii) Mark Schorer (iv) Maud Bodkin. 1 Ambiguity; 2 Paradox; 3 Archetypal patterns in poetry; 4 Techniques as discovery.",
+      "options": [
+        "2–1–4–3",
+        "3–2–1–4",
+        "1–2–3–4",
+        "2–3–4–1"
+      ],
+      "answer": 0,
+      "explanation": "Brooks is associated with paradox; Empson with ambiguity; Schorer with techniques as discovery; Bodkin with archetypal patterns.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#7",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 7,
+      "topic_label": "Henry James",
+      "stem": "Henry James compares the artist’s presence in a work to God in creation: invisible and almighty, everywhere felt but nowhere seen. Which artistic principle is he describing?",
+      "options": [
+        "Impersonality",
+        "Absence",
+        "Presence",
+        "Creativity"
+      ],
+      "answer": 0,
+      "explanation": "James describes the author’s impersonality: the artist’s controlling presence should be felt without appearing directly.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#8",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 8,
+      "topic_label": "Source corruption",
+      "stem": "The supplied OCR has merged two matching questions—one on metrical feet and another on theorists—with displaced list entries and codes. This item is excluded.",
+      "options": [
+        "Withdrawn — matching columns corrupted"
+      ],
+      "answer": -1,
+      "explanation": "The source layout does not allow the original question(s) and their options to be reconstructed with confidence.",
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#9",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 9,
+      "topic_label": "Matthew Arnold",
+      "stem": "A critic objected to Matthew Arnold’s statement that a poet’s greatness lies in the powerful and beautiful application of ideas to life, saying it was an unhappy way of putting it. Who was the critic?",
+      "options": [
+        "T. S. Eliot",
+        "F. R. Leavis",
+        "David Lodge",
+        "Allen Tate"
+      ],
+      "answer": 0,
+      "explanation": "T. S. Eliot criticised Arnold’s formulation of the relation between ideas and poetry.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#10",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 10,
+      "topic_label": "Deconstruction",
+      "stem": "Who are identified as Derrida’s American disciples?",
+      "options": [
+        "Geoffrey Hartman, Paul de Man and J. Hillis Miller",
+        "Gertrude Stein, Barbara Johnson and Michael Ryan",
+        "Barbara Johnson, Michael Ryan and Mary Ellman",
+        "Jean Baudrillard, Gilles Deleuze and Félix Guattari"
+      ],
+      "answer": 0,
+      "explanation": "Hartman, de Man and J. Hillis Miller were central figures in the Yale reception of deconstruction.",
+      "primary_unit": 8,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#11",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 11,
+      "topic_label": "Elizabethan theatre",
+      "stem": "Which group consists of London playhouses of the late sixteenth century?",
+      "options": [
+        "Curtain, Rose, Swan, Globe, Hope",
+        "Curtain, Rose, Swan, Globe, Sejanus",
+        "Hope, Curtain, Rose, Swan, Globe",
+        "Swan, Curtain, Rose, Globe, Thames"
+      ],
+      "answer": -1,
+      "explanation": "The Hope, Curtain, Rose and Swan were playhouses; the Globe belongs to the same broad early modern theatrical world, making option C the intended sequence in this paper.",
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#12",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 12,
+      "topic_label": "Othello",
+      "stem": "To whom does Othello address the words, “Keep up your bright swords, for the dew will rust them”?",
+      "options": [
+        "Roderigo and the officers",
+        "Brabantio, Roderigo and the officers",
+        "The Duke and Senators",
+        "Montano and Cassio"
+      ],
+      "answer": 1,
+      "explanation": "Othello addresses Brabantio and the armed group accompanying him, urging them to put up their swords.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#13",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 13,
+      "topic_label": "Marlowe",
+      "stem": "Where does the murder of the king take place in Act V of Marlowe’s Edward II?",
+      "options": [
+        "Westminster, a room in the palace",
+        "A room in Berkeley Castle",
+        "A room in Killingworth Castle",
+        "Within the Abbey of Neath"
+      ],
+      "answer": 1,
+      "explanation": "Edward is murdered at Berkeley Castle.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#14",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 14,
+      "topic_label": "Elizabethan chronology",
+      "stem": "Which set gives the correct dates for The Shepheardes Calender, Tottel’s Miscellany, Astrophel and Stella and The Spanish Tragedie?",
+      "options": [
+        "1579; 1557; 1591; about 1585",
+        "1559; 1579; 1585; about 1591",
+        "1585; 1591; 1579; about 1557",
+        "1579; 1591; about 1585; about 1557"
+      ],
+      "answer": 0,
+      "explanation": "Tottel’s Miscellany appeared in 1557; The Shepheardes Calender in 1579; The Spanish Tragedie around 1585; Astrophel and Stella was written around 1580s and published in 1591.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#15",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 15,
+      "topic_label": "Seventeenth-century prose",
+      "stem": "Match the authors with their works: (i) Lucy Hutchinson (ii) John Bunyan (iii) John Evelyn (iv) Margaret Cavendish. 1 The Life and Death of Mr Badman; 2 Sylva; 3 Natures Pictures; 4 Memoirs of the Life of Colonel Hutchinson.",
+      "options": [
+        "2–3–1–4",
+        "4–3–2–1",
+        "4–1–2–3",
+        "4–2–1–3"
+      ],
+      "answer": 2,
+      "explanation": "Lucy Hutchinson wrote Memoirs of the Life of Colonel Hutchinson; Bunyan wrote The Life and Death of Mr Badman; Evelyn wrote Sylva; Cavendish wrote Natures Pictures.",
+      "primary_unit": 3,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#16",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 16,
+      "topic_label": "Ben Jonson",
+      "stem": "In the quoted lines from Jonson, which positions are expressed? I. Opposition to artificial romantic tragicomedy; II. Initiation of realism; III. Moral analysis of human shortcomings; IV. Encouragement of farce with melodrama.",
+      "options": [
+        "I, II and III",
+        "I, II and IV",
+        "I, III and IV",
+        "II, III and IV"
+      ],
+      "answer": 0,
+      "explanation": "Jonson advocates representing contemporary manners and human folly, opposing artificiality and emphasising moral observation; farce with melodrama is not his point.",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#17",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 17,
+      "topic_label": "John Donne",
+      "stem": "Complete the line: “And if no peece of chronicle we prove, We’ll build in ______ pretty roomes.”",
+      "options": [
+        "Lyrics",
+        "Epics",
+        "Sonnets",
+        "Stanzas"
+      ],
+      "answer": 2,
+      "explanation": "The line is from Donne’s “The Canonization”: the lovers will build “sonnets” as their memorial.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#18",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 18,
+      "topic_label": "Paradise Lost",
+      "stem": "In Book I of Paradise Lost, what “glory” does Satan say God’s wrath or might will never extort from him?",
+      "options": [
+        "The courage never to submit or yield",
+        "To reign in Hell",
+        "To defeat God",
+        "To spread evil"
+      ],
+      "answer": 0,
+      "explanation": "Satan’s defiant claim is that he will never submit or yield.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#19",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 19,
+      "topic_label": "The eighteenth-century novel",
+      "stem": "Which novel, published in 1760, was described as a “novel without predecessors” and as a peculiar blend of pathos and humour?",
+      "options": [
+        "Gulliver’s Travels",
+        "The Castle of Otranto",
+        "Tristram Shandy",
+        "A Tender Husband"
+      ],
+      "answer": 2,
+      "explanation": "Laurence Sterne’s Tristram Shandy began publication in 1759; the 1760 date in the question refers to its early volumes.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#20",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 20,
+      "topic_label": "Samuel Richardson",
+      "stem": "A printer’s apprenticeship and the task of composing letters for people who could not write helped shape which novelist’s epistolary art?",
+      "options": [
+        "Daniel Defoe",
+        "Samuel Richardson",
+        "Henry Fielding",
+        "Tobias Smollett"
+      ],
+      "answer": 1,
+      "explanation": "Samuel Richardson was apprenticed to a printer and developed his skill in letter-writing through composing letters for others.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#21",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 21,
+      "topic_label": "Thomas Gray",
+      "stem": "Who wrote the lines “Where ignorance is bliss, ’Tis folly to be wise”?",
+      "options": [
+        "Alexander Pope",
+        "Thomas Gray",
+        "William Collins",
+        "Robert Southey"
+      ],
+      "answer": 1,
+      "explanation": "The lines conclude Thomas Gray’s “Ode on a Distant Prospect of Eton College”.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#22",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 22,
+      "topic_label": "Literary forms",
+      "stem": "Which of the following is not actually a prose essay?",
+      "options": [
+        "Essay of Dramatic Poesy",
+        "An Essay on Man",
+        "An Essay Concerning Human Understanding",
+        "An Essay Towards a New Theory of Vision"
+      ],
+      "answer": 1,
+      "explanation": "Pope’s An Essay on Man is a philosophical poem in heroic couplets, not a prose essay.",
+      "primary_unit": 3,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#23",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 23,
+      "topic_label": "Restoration comedy",
+      "stem": "Whom does Mirabell deceive into believing that he loves her in The Way of the World?",
+      "options": [
+        "Millamant",
+        "Lady Wishfort",
+        "Mrs. Marwood",
+        "Mrs. Fainall"
+      ],
+      "answer": 1,
+      "explanation": "Mirabell pretends to court Lady Wishfort in order to manage her opposition and secure his marriage to Millamant.",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#24",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 24,
+      "topic_label": "Charles Lamb",
+      "stem": "Who speaks about the need to “ride where we formerly walked” and to “live better and be softer” in the quoted exchange?",
+      "options": [
+        "Lamb to Bridget",
+        "Wordsworth to Dorothy",
+        "Dorothy to Bridget",
+        "Lamb to Dorothy"
+      ],
+      "answer": 0,
+      "explanation": "The passage is from Charles Lamb’s writing to his sister Mary (often called Bridget in his essays); the intended answer in this option set is Lamb to Bridget.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#25",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 25,
+      "topic_label": "Wordsworth",
+      "stem": "The Prelude, begun in 1799 and completed in its first version in 1805, was first published in which year?",
+      "options": [
+        "1815",
+        "1820",
+        "1830",
+        "1850"
+      ],
+      "answer": 3,
+      "explanation": "The Prelude was published posthumously in 1850.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#26",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 26,
+      "topic_label": "John Keats",
+      "stem": "The lines “A rosy sanctuary will I dress / With the wreathed trellis of a working brain” are from which poem?",
+      "options": [
+        "Adonais",
+        "Ode to Psyche",
+        "The Eve of St. Agnes",
+        "Endymion"
+      ],
+      "answer": 1,
+      "explanation": "These lines occur in Keats’s “Ode to Psyche”.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#27",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 27,
+      "topic_label": "William Blake",
+      "stem": "The possessive and selfish nature of love in the quotation is illustrated in which Blake poem?",
+      "options": [
+        "The Clod and the Pebble",
+        "The Sick Rose",
+        "A Poison Tree",
+        "Ah! Sun-flower"
+      ],
+      "answer": 0,
+      "explanation": "“The Clod and the Pebble” contrasts selfless and possessive forms of love.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#28",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 28,
+      "topic_label": "Mary Wollstonecraft",
+      "stem": "Who wrote Mary and the unfinished The Wrongs of Woman?",
+      "options": [
+        "Mary Wollstonecraft",
+        "William Godwin",
+        "Mary Hays",
+        "Elizabeth Inchbald"
+      ],
+      "answer": 0,
+      "explanation": "Mary Wollstonecraft wrote both Mary: A Fiction and the unfinished The Wrongs of Woman.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#29",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 29,
+      "topic_label": "Henry James",
+      "stem": "Which is not a feature of Henry James’s theory of the novel?",
+      "options": [
+        "It should be sentimental",
+        "It should be objective",
+        "It should be realistic",
+        "It should be viewed as an artistic form"
+      ],
+      "answer": 0,
+      "explanation": "James opposed sentimental convention and insisted on the novel’s seriousness, realism and artistic integrity.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#30",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 30,
+      "topic_label": "Modernist fiction",
+      "stem": "Match the novels with their characters: (i) Ulysses (ii) A Passage to India (iii) To the Lighthouse (iv) Women in Love. 1 Mrs Moore; 2 Molly Bloom; 3 Gerald Crich; 4 Lily Briscoe.",
+      "options": [
+        "3–1–2–4",
+        "2–1–4–3",
+        "4–2–1–3",
+        "1–3–2–4"
+      ],
+      "answer": 1,
+      "explanation": "Molly Bloom belongs to Ulysses; Mrs Moore to A Passage to India; Lily Briscoe to To the Lighthouse; Gerald Crich to Women in Love.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#31",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 31,
+      "topic_label": "Modernist chronology",
+      "stem": "Which novel was not published in 1922?",
+      "options": [
+        "Ulysses",
+        "Jacob’s Room",
+        "Aaron’s Rod",
+        "A Passage to India"
+      ],
+      "answer": 3,
+      "explanation": "Ulysses, Jacob’s Room and Aaron’s Rod appeared in 1922; A Passage to India was published in 1924.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#32",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 32,
+      "topic_label": "W. B. Yeats",
+      "stem": "Who wrote the lines describing the swan’s assault on the “staggering girl”?",
+      "options": [
+        "W. B. Yeats",
+        "T. S. Eliot",
+        "W. H. Auden",
+        "D. H. Lawrence"
+      ],
+      "answer": 0,
+      "explanation": "The lines are from Yeats’s “Leda and the Swan”.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#33",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 33,
+      "topic_label": "W. B. Yeats",
+      "stem": "The lines “Consume my heart away; sick with desire / And fastened to a dying animal” are from which poem?",
+      "options": [
+        "Felix Randal",
+        "Sailing to Byzantium",
+        "Coole and the Ballylee, 1931",
+        "The Second Coming"
+      ],
+      "answer": 1,
+      "explanation": "The lines are from “Sailing to Byzantium”.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#34",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 34,
+      "topic_label": "Surrealism",
+      "stem": "Who among the following is not generally identified as a surrealist poet?",
+      "options": [
+        "Hugh Sykes Davies",
+        "David Gascoyne",
+        "Kenneth Allott",
+        "C. Day Lewis"
+      ],
+      "answer": 3,
+      "explanation": "C. Day Lewis is primarily associated with the Auden generation and the 1930s poets, rather than British surrealism.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#35",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 35,
+      "topic_label": "Graham Greene",
+      "stem": "In which Graham Greene novel does a protagonist return with an admonition after being sent a diamond as a bribe for smuggling a packet of diamonds?",
+      "options": [
+        "The End of the Affair",
+        "The Heart of the Matter",
+        "The Ministry of Fear",
+        "Our Man in Havana"
+      ],
+      "answer": 3,
+      "explanation": "The episode belongs to Our Man in Havana, Greene’s comic espionage novel.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#36",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 36,
+      "topic_label": "Samuel Beckett",
+      "stem": "What are the three novels commonly known as Beckett’s trilogy, published together in English in 1959?",
+      "options": [
+        "More Pricks than Kicks, Murphy, Molloy",
+        "Molloy, Malone Dies, The Unnamable",
+        "Molloy, Murphy, Malone Dies",
+        "The Unnamable, More Pricks than Kicks, Murphy"
+      ],
+      "answer": 1,
+      "explanation": "The trilogy consists of Molloy, Malone Dies and The Unnamable.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#37",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 37,
+      "topic_label": "American drama",
+      "stem": "Which playwright was awarded the Pulitzer Prize in 1920?",
+      "options": [
+        "Eugene O’Neill",
+        "Sean O’Casey",
+        "W. Somerset Maugham",
+        "J. B. Priestley"
+      ],
+      "answer": 0,
+      "explanation": "Eugene O’Neill received the 1920 Pulitzer Prize for Drama for Beyond the Horizon.",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#38",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 38,
+      "topic_label": "D. H. Lawrence",
+      "stem": "Which concept did D. H. Lawrence popularise in his novels?",
+      "options": [
+        "Realism",
+        "Naturalism",
+        "Primitivism",
+        "Expressionism"
+      ],
+      "answer": 2,
+      "explanation": "Lawrence’s fiction often privileges instinct, bodily life and a return to elemental or primitive modes of experience.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#39",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 39,
+      "topic_label": "American modernism",
+      "stem": "Who among the following is not an American modernist poet?",
+      "options": [
+        "William Carlos Williams",
+        "Ezra Pound",
+        "William Ellery Channing the Younger",
+        "Marianne Moore"
+      ],
+      "answer": 2,
+      "explanation": "Channing the Younger was a nineteenth-century Transcendentalist poet, not a modernist.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#40",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 40,
+      "topic_label": "Black Arts Movement",
+      "stem": "Which writer and playwright led the Black Arts Movement in the 1960s and advocated a Black aesthetic?",
+      "options": [
+        "Henry Louis Gates Jr.",
+        "Amiri Baraka",
+        "Ishmael Reed",
+        "bell hooks"
+      ],
+      "answer": 1,
+      "explanation": "Amiri Baraka (LeRoi Jones) was a leading figure in the Black Arts Movement.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#41",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 41,
+      "topic_label": "Postcolonial literature",
+      "stem": "Match the authors with the books: (i) V. S. Naipaul (ii) Jean Rhys (iii) Marina Warner (iv) J. M. Coetzee. 1 Foe; 2 Indigo; 3 Wide Sargasso Sea; 4 The Mimic Men.",
+      "options": [
+        "4–2–3–1",
+        "4–3–1–2",
+        "4–3–2–1",
+        "1–3–4–2"
+      ],
+      "answer": 2,
+      "explanation": "Naipaul wrote The Mimic Men; Rhys wrote Wide Sargasso Sea; Warner wrote Indigo; Coetzee wrote Foe.",
+      "primary_unit": 6,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#42",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 42,
+      "topic_label": "Yasmine Gooneratne",
+      "stem": "Yasmine Gooneratne’s The Pleasures of Conquest, described as a postcolonial novel of the 1990s, is set in which fictional tropical island nation?",
+      "options": [
+        "Sri Lanka",
+        "Fiji",
+        "The Caribbean",
+        "Amnesia"
+      ],
+      "answer": 3,
+      "explanation": "The novel is set in the imaginary island nation of Amnesia.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#43",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 43,
+      "topic_label": "Asian-Canadian writing",
+      "stem": "Which of the following is not an Asian-Canadian writer?",
+      "options": [
+        "Shauna Singh Baldwin",
+        "Himani Bannerji",
+        "Joy Kogawa",
+        "Meena Alexander"
+      ],
+      "answer": 3,
+      "explanation": "Meena Alexander was an Indian-American poet and scholar, not an Asian-Canadian writer.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#44",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 44,
+      "topic_label": "Elizabeth Barrett Browning",
+      "stem": "Which statement about Aurora Leigh is true?",
+      "options": [
+        "It is a poem in nine books",
+        "It is a collection of sonnets from the Portuguese",
+        "It is a nursery-rhyme book",
+        "It is “The Seeds and Fruits of English Poetry”"
+      ],
+      "answer": 0,
+      "explanation": "Aurora Leigh is Elizabeth Barrett Browning’s verse-novel in nine books.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#45",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 45,
+      "topic_label": "Alfred Tennyson",
+      "stem": "The lines “The old order changeth, yielding place to new, / And God fulfils himself in many ways” appear in which poem?",
+      "options": [
+        "Locksley Hall",
+        "The Two Voices",
+        "Morte d’Arthur",
+        "Ulysses"
+      ],
+      "answer": 2,
+      "explanation": "The lines occur in Tennyson’s “Morte d’Arthur”, later incorporated into Idylls of the King.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#46",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 46,
+      "topic_label": "George Eliot",
+      "stem": "Which George Eliot novel is her historical novel set in Renaissance Italy?",
+      "options": [
+        "Adam Bede",
+        "Felix Holt",
+        "Silas Marner",
+        "Romola"
+      ],
+      "answer": 3,
+      "explanation": "Romola is Eliot’s historical novel set in fifteenth-century Florence.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#47",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 47,
+      "topic_label": "Thomas Hardy",
+      "stem": "In which novel does a hero driven by passion and revenge add a new dimension to the concept of suffering?",
+      "options": [
+        "Wuthering Heights",
+        "Jude the Obscure",
+        "The Mill on the Floss",
+        "Hard Times"
+      ],
+      "answer": 0,
+      "explanation": "The description points to Heathcliff’s passionate revenge and suffering in Emily Brontë’s Wuthering Heights.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#48",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 48,
+      "topic_label": "Thomas Hardy",
+      "stem": "Which is the odd one out among these women characters from Thomas Hardy’s novels?",
+      "options": [
+        "Bathsheba Everdene",
+        "Eustacia Vye",
+        "Elizabeth-Jane",
+        "Lucetta"
+      ],
+      "answer": 0,
+      "explanation": "Bathsheba Everdene is from Far from the Madding Crowd; Eustacia Vye, Elizabeth-Jane and Lucetta are from The Return of the Native.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#49",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 49,
+      "topic_label": "Chaucer",
+      "stem": "In the General Prologue, the Parson is represented as a man who: 1 loved money; 2 criticised corrupt clergy; 3 practised what he preached; 4 was a poor but honest clerk. Choose the correct combination.",
+      "options": [
+        "1, 2 and 3",
+        "1, 2 and 4",
+        "2, 3 and 4",
+        "1, 3 and 4"
+      ],
+      "answer": 2,
+      "explanation": "The Parson is poor but virtuous, criticises corrupt clergy and lives by his own teaching; he does not love money.",
+      "primary_unit": 7,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-june-2014-paper-ii.html#50",
+      "file": "ugc-net-english-june-2014-paper-ii.html",
+      "question_number": 50,
+      "topic_label": "Renaissance drama",
+      "stem": "Match the plays with their characters: (i) The White Devil (ii) The Maid’s Tragedy (iii) Every Man in His Humour (iv) The Spanish Tragedy. 1 Hieronimo; 2 Old Knowell; 3 Vittoria Corombona; 4 Aspatia.",
+      "options": [
+        "4–3–1–2",
+        "2–1–3–4",
+        "3–4–2–1",
+        "4–3–2–1"
+      ],
+      "answer": 2,
+      "explanation": "Vittoria Corombona appears in The White Devil; Aspatia in The Maid’s Tragedy; Old Knowell in Every Man in His Humour; Hieronimo in The Spanish Tragedy.",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#1",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 1,
+      "topic_label": "Literary history",
+      "stem": "Two of the following are “Angry Young Men” of the 1950s British literary scene: I John Osborne; II C. P. Snow; III Anthony Powell; IV Kingsley Amis. Choose the correct combination.",
+      "options": [
+        "I and II",
+        "II and IV",
+        "I and IV",
+        "I and III"
+      ],
+      "answer": 2,
+      "explanation": "John Osborne and Kingsley Amis are conventionally associated with the Angry Young Men movement.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#2",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 2,
+      "topic_label": "Eighteenth-century fiction",
+      "stem": "Laurence Sterne’s Tristram Shandy contains how many volumes?",
+      "options": [
+        "Six",
+        "Nine",
+        "Ten",
+        "Four"
+      ],
+      "answer": 1,
+      "explanation": "The Life and Opinions of Tristram Shandy, Gentleman was published in nine volumes.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#3",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 3,
+      "topic_label": "Milton",
+      "stem": "Which statement is NOT true of Areopagitica?",
+      "options": [
+        "It was published in 1644.",
+        "It argues for the liberty of unlicensed printing.",
+        "It pleads for British privileges regarding free trade.",
+        "It is addressed to the Parliament of England."
+      ],
+      "answer": 2,
+      "explanation": "Areopagitica is Milton’s 1644 argument against pre-publication licensing, not a plea about free trade.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#4",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 4,
+      "topic_label": "Victorian fiction",
+      "stem": "Thomas Hardy’s last major novel was:",
+      "options": [
+        "Tess of the d’Urbervilles",
+        "Jude the Obscure",
+        "The Return of the Native",
+        "The Trumpet-Major"
+      ],
+      "answer": 1,
+      "explanation": "Jude the Obscure (1895) was Hardy’s final novel.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#5",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 5,
+      "topic_label": "Restoration satire",
+      "stem": "The Hind and the Panther Transvers’d to the Story of the Country Mouse and the City Mouse is a satire on:",
+      "options": [
+        "Alexander Pope",
+        "Jonathan Swift",
+        "John Dryden",
+        "Samuel Butler"
+      ],
+      "answer": 2,
+      "explanation": "The parody targets Dryden’s The Hind and the Panther.",
+      "primary_unit": 3,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#6",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 6,
+      "topic_label": "Literary criticism",
+      "stem": "Match the concepts with the theorists: I Apollonian–Dionysian; II Fancy–Imagination; III Hellenism–Hebraism; IV Inscape–Instress.",
+      "options": [
+        "I–2, II–4, III–1, IV–3",
+        "I–2, II–4, III–3, IV–1",
+        "I–1, II–4, III–2, IV–3",
+        "I–4, II–2, III–1, IV–3"
+      ],
+      "answer": 0,
+      "explanation": "Nietzsche: Apollonian/Dionysian; Coleridge: Fancy/Imagination; Matthew Arnold: Hellenism/Hebraism; Gerard Manley Hopkins: Inscape/Instress.",
+      "primary_unit": 7,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#7",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 7,
+      "topic_label": "Shakespeare",
+      "stem": "In King Lear, who speaks in the voice of Poor Tom?",
+      "options": [
+        "Kent",
+        "Edgar",
+        "Edmund",
+        "Gloucester"
+      ],
+      "answer": 1,
+      "explanation": "Edgar disguises himself as the Bedlam beggar Poor Tom.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#8",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 8,
+      "topic_label": "Romantic poetry",
+      "stem": "In Wordsworth’s “The Boy of Winander,” the boy is affected by:",
+      "options": [
+        "Blindness",
+        "Deafness",
+        "Muteness",
+        "Lameness"
+      ],
+      "answer": 2,
+      "explanation": "The poem describes the boy’s silent imitation of the owls; the question’s wording is often presented in this form, but the source’s intended answer is muteness.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#9",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 9,
+      "topic_label": "Modernist poetry",
+      "stem": "Which is NOT mentioned as part of the London locale in The Waste Land?",
+      "options": [
+        "St. Magnus Martyr",
+        "King Arthur Street",
+        "St. Mary Woolnoth",
+        "Lower Thames Street"
+      ],
+      "answer": 1,
+      "explanation": "The poem names St. Magnus Martyr, St. Mary Woolnoth and Lower Thames Street; King Arthur Street is not mentioned.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#10",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 10,
+      "topic_label": "Modernist fiction",
+      "stem": "Which novel was NOT written by Jean Rhys?",
+      "options": [
+        "After Leaving Mr. Mackenzie",
+        "Good Morning, Midnight",
+        "The Quiet American",
+        "Wide Sargasso Sea"
+      ],
+      "answer": 2,
+      "explanation": "The Quiet American is by Graham Greene.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#11",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 11,
+      "topic_label": "Literary history",
+      "stem": "The first official royal Poet Laureate in English literary history was:",
+      "options": [
+        "Ben Jonson",
+        "William Davenant",
+        "John Dryden",
+        "Thomas Shadwell"
+      ],
+      "answer": 2,
+      "explanation": "John Dryden was appointed Poet Laureate in 1668.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#12",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 12,
+      "topic_label": "Augustan poetry",
+      "stem": "Whom does Alexander Pope refer to in the lines “Born to no pride; inheriting no strife…”?",
+      "options": [
+        "Pope’s father",
+        "Pope himself",
+        "Dr. Arbuthnot",
+        "The Duke of Marlborough"
+      ],
+      "answer": 0,
+      "explanation": "The lines form Pope’s tribute to his father.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#13",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 13,
+      "topic_label": "Intellectual history",
+      "stem": "The theory of Natural Selection is attributed to:",
+      "options": [
+        "Arthur Schopenhauer",
+        "Charles Darwin",
+        "A. N. Whitehead",
+        "Aldous Huxley"
+      ],
+      "answer": 1,
+      "explanation": "Charles Darwin developed the theory of natural selection and presented it in On the Origin of Species (1859).",
+      "primary_unit": 8,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#14",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 14,
+      "topic_label": "Modern fiction",
+      "stem": "Which character in William Golding’s Lord of the Flies maintains, “Life is scientific”?",
+      "options": [
+        "Simon",
+        "Piggy",
+        "Ralph",
+        "Jack"
+      ],
+      "answer": 1,
+      "explanation": "Piggy represents rationality, scientific thinking and practical knowledge.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#15",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 15,
+      "topic_label": "Literary theory",
+      "stem": "Match List I with List II: I Claude Lévi-Strauss; II Jacques Derrida; III Northrop Frye; IV Michel Foucault. 1 Of Grammatology; 2 The Archaeology of Knowledge; 3 Structural Anthropology; 4 Anatomy of Criticism.",
+      "options": [
+        "I–1, II–3, III–4, IV–2",
+        "I–3, II–1, III–2, IV–4",
+        "I–3, II–1, III–4, IV–2",
+        "I–2, II–1, III–3, IV–4"
+      ],
+      "answer": 2,
+      "explanation": "Lévi-Strauss wrote Structural Anthropology; Derrida, Of Grammatology; Frye, Anatomy of Criticism; Foucault, The Archaeology of Knowledge.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#16",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 16,
+      "topic_label": "Chaucer",
+      "stem": "How did Chaucer’s Pardoner make his living?",
+      "options": [
+        "Selling stolen cattle",
+        "Selling indulgences to those who committed sins",
+        "Pardoning people who stole property",
+        "Assisting the Friar in church services"
+      ],
+      "answer": 1,
+      "explanation": "The Pardoner sells papal indulgences and counterfeit relics, exploiting religious belief for profit.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#17",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 17,
+      "topic_label": "Romantic literary history",
+      "stem": "Who was Coleridge’s companion in the fanciful scheme to establish a utopian community of free love on the banks of the Susquehanna?",
+      "options": [
+        "Lord Byron",
+        "Robert Southey",
+        "William Hazlitt",
+        "William Wordsworth"
+      ],
+      "answer": 1,
+      "explanation": "Coleridge and Robert Southey planned the Pantisocracy experiment.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#18",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 18,
+      "topic_label": "H. G. Wells",
+      "stem": "Which H. G. Wells novel concerns the condition of England as an empire?",
+      "options": [
+        "The Island of Dr. Moreau",
+        "The War of the Worlds",
+        "Tono-Bungay",
+        "The Invisible Man"
+      ],
+      "answer": 2,
+      "explanation": "Tono-Bungay offers a broad social and national portrait of Edwardian England and its imperial condition.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#19",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 19,
+      "topic_label": "Indian writing",
+      "stem": "Joothan by Om Prakash Valmiki is:",
+      "options": [
+        "A collection of poems",
+        "A play",
+        "An autobiography",
+        "A novel"
+      ],
+      "answer": 2,
+      "explanation": "Joothan is Valmiki’s autobiographical account of caste oppression and Dalit experience.",
+      "primary_unit": 5,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#20",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 20,
+      "topic_label": "Drama",
+      "stem": "What is common to Twelfth Night, She Stoops to Conquer, The Importance of Being Earnest, Pygmalion and Blithe Spirit?",
+      "options": [
+        "All are problem plays built on scheming and intrigue",
+        "All are tragedies of sin and redemption",
+        "All are ideologically framed around class and gender",
+        "All are romantic comedies featuring love and laughter"
+      ],
+      "answer": 3,
+      "explanation": "The paper groups these plays as comic works, broadly characterised by romantic comedy, wit and laughter.",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#21",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 21,
+      "topic_label": "Poetry",
+      "stem": "Which poet wrote a poem comparing a lover’s heart to a hand grenade?",
+      "options": [
+        "John Donne",
+        "Abraham Cowley",
+        "Wilfred Owen",
+        "Robert Graves"
+      ],
+      "answer": 1,
+      "explanation": "Abraham Cowley (B) wrote the poem containing the comparison. In “A Lover’s Heart, a Hand Grenado,” the speaker says the lover’s heart will tear and blow up like a grenade.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#22",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 22,
+      "topic_label": "Modern science",
+      "stem": "The Uncertainty Principle is attributed to:",
+      "options": [
+        "William James",
+        "John Dewey",
+        "Werner Heisenberg",
+        "Charles Darwin"
+      ],
+      "answer": 2,
+      "explanation": "Werner Heisenberg formulated the uncertainty principle in quantum mechanics.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#23",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 23,
+      "topic_label": "Children’s literature",
+      "stem": "“Jabberwocky” is a creation in:",
+      "options": [
+        "Edward Lear’s poetry",
+        "Lewis Carroll’s work",
+        "Charles Dickens’s Martin Chuzzlewit",
+        "Thomas Hardy’s The Woodlanders"
+      ],
+      "answer": 1,
+      "explanation": "“Jabberwocky” appears in Lewis Carroll’s Through the Looking-Glass (1871).",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#24",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 24,
+      "topic_label": "Theatre of the Absurd",
+      "stem": "Who are Didi and Gogo?",
+      "options": [
+        "Two characters in Endgame",
+        "Nicknames for Lucky and Pozzo",
+        "Nicknames for Vladimir and Estragon",
+        "Two characters in Breath"
+      ],
+      "answer": 2,
+      "explanation": "Didi and Gogo are familiar names for Vladimir and Estragon in Beckett’s Waiting for Godot.",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#25",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 25,
+      "topic_label": "New historicism",
+      "stem": "Which theorist discusses “the circulation of social energy”?",
+      "options": [
+        "Raymond Williams",
+        "Stephen Greenblatt",
+        "Antonio Gramsci",
+        "Hayden White"
+      ],
+      "answer": 1,
+      "explanation": "The circulation of social energy is a key concept in Stephen Greenblatt’s New Historicism.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#26",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 26,
+      "topic_label": "Chaucer",
+      "stem": "How many legends of good women did Chaucer complete in The Legend of Good Women?",
+      "options": [
+        "Six",
+        "Seven",
+        "Eight",
+        "Nine"
+      ],
+      "answer": 3,
+      "explanation": "The poem’s Prologue refers to a projected series, and the surviving work contains nine completed legends.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#27",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 27,
+      "topic_label": "English essays",
+      "stem": "The Round Table is a collection of essays jointly written by:",
+      "options": [
+        "Charles Lamb and William Hazlitt",
+        "Charles Lamb and Leigh Hunt",
+        "William Hazlitt and Leigh Hunt",
+        "William Hazlitt and Thomas De Quincey"
+      ],
+      "answer": 2,
+      "explanation": "The Round Table (1817) was written collaboratively by William Hazlitt and Leigh Hunt.",
+      "primary_unit": 3,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#28",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 28,
+      "topic_label": "Modern poetry",
+      "stem": "Dylan Thomas is associated with the group:",
+      "options": [
+        "The New Apocalypse",
+        "The Black Arts",
+        "The Movement",
+        "Deep Image Poetry"
+      ],
+      "answer": 0,
+      "explanation": "Dylan Thomas is commonly associated with the New Apocalypse poets.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#29",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 29,
+      "topic_label": "Canadian literature",
+      "stem": "Which of the following writers writes from Canada?",
+      "options": [
+        "V. S. Naipaul",
+        "Margaret Atwood",
+        "James Joyce",
+        "Derek Walcott"
+      ],
+      "answer": 1,
+      "explanation": "Margaret Atwood is a major Canadian novelist and poet.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#30",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 30,
+      "topic_label": "Poetry",
+      "stem": "In Gray’s “Elegy Written in a Country Churchyard,” what is the subject of the verb “awaits” in “The boast of heraldry, the pomp of power, / And all that beauty, all that wealth e’er gave, / Awaits alike the inevitable hour”?",
+      "options": [
+        "Hour",
+        "The things mentioned in the first two lines",
+        "The phrase “all that beauty, all that wealth e’er gave” alone",
+        "Grave"
+      ],
+      "answer": 0,
+      "explanation": "The supplied answer key and multiple published solution sets give (A) “Hour.” However, the grammar of Gray’s sentence makes the things named in the first two lines the subject of “awaits,” and “the inevitable hour” its object. The quiz follows the supplied key for answer matching, but this question’s keyed answer is grammatically disputable.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#31",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 31,
+      "topic_label": "Restoration drama",
+      "stem": "“Heaven has no rage, like love to hatred turned, / Nor Hell a fury, like a woman scorned.” Identify the text.",
+      "options": [
+        "The Double-Dealer",
+        "The Way of the World",
+        "The Mourning Bride",
+        "Love for Love"
+      ],
+      "answer": 2,
+      "explanation": "The famous couplet is from William Congreve’s The Mourning Bride (1697).",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#32",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 32,
+      "topic_label": "Eighteenth-century fiction",
+      "stem": "A Young Lady’s Entrance into the World is the subtitle of:",
+      "options": [
+        "Belinda",
+        "Cecilia",
+        "Evelina",
+        "Camilla"
+      ],
+      "answer": 2,
+      "explanation": "Frances Burney’s Evelina (1778) bears the subtitle The History of a Young Lady’s Entrance into the World.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#33",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 33,
+      "topic_label": "Victorian poetry",
+      "stem": "“The old order changeth, yielding place to new” is from:",
+      "options": [
+        "“Morte d’Arthur”",
+        "Idylls of the King",
+        "Paracelsus",
+        "“Asolando”"
+      ],
+      "answer": 1,
+      "explanation": "The supplied answer key gives (B) “Idylls of the King.” Arthur speaks the line in the “Passing of Arthur” narrative incorporated into Idylls of the King. The earlier poem is titled “Morte d’Arthur,” so the options overlap; B follows the supplied key.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#34",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 34,
+      "topic_label": "Fiction",
+      "stem": "Which of the following cannot be classified as fantasy fiction?",
+      "options": [
+        "The Inheritors (William Golding)",
+        "The Magus (John Fowles)",
+        "The Lord of the Rings (J. R. R. Tolkien)",
+        "The History Man (Malcolm Bradbury)"
+      ],
+      "answer": 3,
+      "explanation": "The History Man is a satirical campus novel and social comedy, not fantasy fiction.",
+      "primary_unit": 2,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#35",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 35,
+      "topic_label": "Philosophy",
+      "stem": "The Philosophy of Symbolic Forms is associated with:",
+      "options": [
+        "Wilhelm von Humboldt",
+        "Ernst Cassirer",
+        "Immanuel Kant",
+        "Giambattista Vico"
+      ],
+      "answer": 1,
+      "explanation": "Ernst Cassirer developed the philosophy of symbolic forms.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#36",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 36,
+      "topic_label": "Renaissance poetry",
+      "stem": "Which statement is NOT true of Edmund Spenser?",
+      "options": [
+        "He is regarded as an English Homer, narrating heroic confrontations.",
+        "He fashioned the Spenserian stanza.",
+        "He opposed England’s break with the Roman Catholic Church.",
+        "He is a Christian poet."
+      ],
+      "answer": 2,
+      "explanation": "Spenser supported the Protestant religious settlement; he did not oppose England’s break with Rome.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#37",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 37,
+      "topic_label": "Blake",
+      "stem": "William Blake developed the ideas of “Prolifics” and “Devourers” in:",
+      "options": [
+        "Jerusalem",
+        "Milton",
+        "The Marriage of Heaven and Hell",
+        "Songs of Innocence and of Experience"
+      ],
+      "answer": 2,
+      "explanation": "The Marriage of Heaven and Hell presents the Prolific and Devouring classes.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#38",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 38,
+      "topic_label": "Modern movements",
+      "stem": "Surrealism is associated with:",
+      "options": [
+        "Ernst Cassirer",
+        "Tristan Tzara",
+        "Henrik Ibsen",
+        "André Breton"
+      ],
+      "answer": 3,
+      "explanation": "André Breton was the leading theorist and principal founder of Surrealism.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#39",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 39,
+      "topic_label": "American poetry",
+      "stem": "“And miles to go before I sleep” is a line from a poem by:",
+      "options": [
+        "Emily Dickinson",
+        "Walt Whitman",
+        "Ralph Waldo Emerson",
+        "Robert Frost"
+      ],
+      "answer": 3,
+      "explanation": "The line closes Robert Frost’s “Stopping by Woods on a Snowy Evening.”",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#40",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 40,
+      "topic_label": "Ekphrastic poetry",
+      "stem": "What common link connects Plath’s “The Disquieting Muses,” Sexton’s “The Starry Night,” Rich’s “Mourning Picture” and Auden’s “Musée des Beaux Arts”?",
+      "options": [
+        "They inspired paintings.",
+        "They are all confessional poems.",
+        "They are all inspired by paintings.",
+        "They are all inspired by Van Gogh’s paintings."
+      ],
+      "answer": 2,
+      "explanation": "These poems respond to visual artworks; Auden’s poem, for example, engages with Bruegel’s paintings.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#41",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 41,
+      "topic_label": "Prose",
+      "stem": "“All rising to great place is by a _____ stair.” (Francis Bacon)",
+      "options": [
+        "Murky",
+        "Winding",
+        "Crooked",
+        "Sinister"
+      ],
+      "answer": 1,
+      "explanation": "Bacon’s essay “Of Great Place” describes advancement as occurring by a winding stair.",
+      "primary_unit": 3,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#42",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 42,
+      "topic_label": "Restoration drama",
+      "stem": "In Jeremy Collier’s 1698 pamphlet attacking the immorality and profaneness of the English stage, who was the principal target?",
+      "options": [
+        "William Congreve",
+        "John Dryden",
+        "John Vanbrugh",
+        "William Wycherley"
+      ],
+      "answer": 2,
+      "explanation": "The supplied answer key gives (C) John Vanbrugh. Collier’s 1698 attack criticised several Restoration dramatists, including Vanbrugh, whose plays were among the principal targets.",
+      "primary_unit": 0,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#43",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 43,
+      "topic_label": "Dickens",
+      "stem": "Charles Dickens’s visit to the United States produced:",
+      "options": [
+        "Hard Times",
+        "Nicholas Nickleby",
+        "Martin Chuzzlewit",
+        "Oliver Twist"
+      ],
+      "answer": 2,
+      "explanation": "Dickens’s American experiences informed the satire on the United States in Martin Chuzzlewit.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#44",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 44,
+      "topic_label": "Contemporary poetry",
+      "stem": "Who among the following is a working-class poet?",
+      "options": [
+        "John Betjeman",
+        "Tony Harrison",
+        "Thom Gunn",
+        "Robert Graves"
+      ],
+      "answer": 1,
+      "explanation": "Tony Harrison’s poetry frequently addresses working-class identity, class division and his Leeds background.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#45",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 45,
+      "topic_label": "Philosophy",
+      "stem": "New Science is a work associated with:",
+      "options": [
+        "Ernst Cassirer",
+        "Wilhelm von Humboldt",
+        "Giambattista Vico",
+        "Immanuel Kant"
+      ],
+      "answer": 2,
+      "explanation": "Giambattista Vico’s Scienza Nuova (New Science) was first published in 1725.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#46",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 46,
+      "topic_label": "Renaissance poetry",
+      "stem": "Identify Petrarch’s sonnet sequence from the following:",
+      "options": [
+        "Rime Sparse",
+        "Astrophel and Stella",
+        "Amoretti",
+        "Delia"
+      ],
+      "answer": 0,
+      "explanation": "Rerum vulgarium fragmenta, commonly called the Rime Sparse or Canzoniere, is Petrarch’s sequence.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#47",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 47,
+      "topic_label": "Romantic poetry",
+      "stem": "The island setting of Latmos figures in Keats’s:",
+      "options": [
+        "Endymion",
+        "The Eve of St. Agnes",
+        "Lamia",
+        "Hyperion"
+      ],
+      "answer": 0,
+      "explanation": "Endymion opens in the region of Latmos, associated with the moon-goddess and the shepherd Endymion.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#48",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 48,
+      "topic_label": "Drama and aesthetics",
+      "stem": "The concept of the “Artist Hero” as a theatrical creation is associated with:",
+      "options": [
+        "W. B. Yeats",
+        "Charles Baudelaire",
+        "Oscar Wilde",
+        "André Gide"
+      ],
+      "answer": -1,
+      "explanation": "The supplied item is insufficiently contextualised: “Artist Hero” is not a uniquely identifiable theatrical concept from these choices. Excluded from scoring pending source verification.",
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#49",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 49,
+      "topic_label": "African literature",
+      "stem": "Which of the following African writers won the Nobel Prize for Literature?",
+      "options": [
+        "Chinua Achebe",
+        "Nadine Gordimer",
+        "Ngũgĩ wa Thiong’o",
+        "Bessie Head"
+      ],
+      "answer": 1,
+      "explanation": "Nadine Gordimer received the Nobel Prize in Literature in 1991.",
+      "primary_unit": null,
+      "status": "needs-manual-classification",
+      "confidence": "unassigned",
+      "accepted_answers": null,
+      "review_note": ""
+    },
+    {
+      "source_id": "ugc-net-english-december-2014-paper-ii.html#50",
+      "file": "ugc-net-english-december-2014-paper-ii.html",
+      "question_number": 50,
+      "topic_label": "Prosody",
+      "stem": "The lines “My lute, be as thou wert when thou didst grow / With thy green mother in some shady groove” by William Drummond exemplify:",
+      "options": [
+        "End-stopped rhyme",
+        "Alliteration",
+        "Run-on line",
+        "Tercet"
+      ],
+      "answer": 2,
+      "explanation": "The syntax runs from the first line into the second without a full stop at the line ending: enjambment, or a run-on line.",
+      "primary_unit": 1,
+      "status": "provisional-topic-match",
+      "confidence": "medium",
+      "accepted_answers": null,
+      "review_note": ""
+    }
+  ]
+}
