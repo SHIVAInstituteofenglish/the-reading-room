@@ -30,17 +30,40 @@ jobs:
         run: node scripts/youtube-facebook-publisher.js self-test
       - name: Check Facebook credentials
         env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_THESIBABRATA: ${{ secrets.FB_PAGE_ID_THESIBABRATA }}
+          FB_TOKEN_THESIBABRATA: ${{ secrets.FB_TOKEN_THESIBABRATA }}
+          FB_PAGE_ID_TEAM_TIME: ${{ secrets.FB_PAGE_ID_TEAM_TIME }}
+          FB_TOKEN_TEAM_TIME: ${{ secrets.FB_TOKEN_TEAM_TIME }}
+          FB_PAGE_ID_TIME_ALUMNI: ${{ secrets.FB_PAGE_ID_TIME_ALUMNI }}
+          FB_TOKEN_TIME_ALUMNI: ${{ secrets.FB_TOKEN_TIME_ALUMNI }}
+          FB_PAGE_ID_MY_INSPIRATION: ${{ secrets.FB_PAGE_ID_MY_INSPIRATION }}
+          FB_TOKEN_MY_INSPIRATION: ${{ secrets.FB_TOKEN_MY_INSPIRATION }}
+          FB_PAGE_ID_SIBABRATA_NAYAK: ${{ secrets.FB_PAGE_ID_SIBABRATA_NAYAK }}
+          FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
         run: |
-          if [ -z "$FB_PAGE_ID" ] || [ -z "$FB_PAGE_ACCESS_TOKEN" ]; then
-            echo "::error::Missing existing Facebook Page credentials."
-            exit 1
-          fi
+          for name in \
+            FB_PAGE_ID_THESIBRATA FB_TOKEN_THESIBRATA \
+            FB_PAGE_ID_TEAM_TIME FB_TOKEN_TEAM_TIME \
+            FB_PAGE_ID_TIME_ALUMNI FB_TOKEN_TIME_ALUMNI \
+            FB_PAGE_ID_MY_INSPIRATION FB_TOKEN_MY_INSPIRATION \
+            FB_PAGE_ID_SIBABRATA_NAYAK FB_TOKEN_SIBABRATA_NAYAK; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Missing required secret: $name"
+              exit 1
+            fi
+          done
       - name: Publish the next queued YouTube video
         env:
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_THESIBABRATA: ${{ secrets.FB_PAGE_ID_THESIBABRATA }}
+          FB_TOKEN_THESIBABRATA: ${{ secrets.FB_TOKEN_THESIBABRATA }}
+          FB_PAGE_ID_TEAM_TIME: ${{ secrets.FB_PAGE_ID_TEAM_TIME }}
+          FB_TOKEN_TEAM_TIME: ${{ secrets.FB_TOKEN_TEAM_TIME }}
+          FB_PAGE_ID_TIME_ALUMNI: ${{ secrets.FB_PAGE_ID_TIME_ALUMNI }}
+          FB_TOKEN_TIME_ALUMNI: ${{ secrets.FB_TOKEN_TIME_ALUMNI }}
+          FB_PAGE_ID_MY_INSPIRATION: ${{ secrets.FB_PAGE_ID_MY_INSPIRATION }}
+          FB_TOKEN_MY_INSPIRATION: ${{ secrets.FB_TOKEN_MY_INSPIRATION }}
+          FB_PAGE_ID_SIBABRATA_NAYAK: ${{ secrets.FB_PAGE_ID_SIBABRATA_NAYAK }}
+          FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
         run: node scripts/youtube-facebook-publisher.js publish-one
       - name: Save publishing progress
         run: |
