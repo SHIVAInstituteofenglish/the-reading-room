@@ -33,6 +33,8 @@ function answerText(q){return PAGE+"\n\nGRE VOCABULARY CHALLENGE · ANSWER & EXP
   fs.mkdirSync(ANSWERS,{recursive:true});let count=0;
   for(const name of fs.readdirSync(ANSWERS).filter(n=>n.endsWith(".json")).sort()){
    const file=path.join(ANSWERS,name),q=JSON.parse(fs.readFileSync(file,"utf8"));
+   const question=queue.items.find(item=>item.id===q.id);
+   if(!question||question.status!=="published")continue;
    if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;
    q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\n");});fs.unlinkSync(file);count++;
   }
