@@ -52,7 +52,8 @@ function questionText(q){
  }
  if(mode==="publish-due"){
   ensureQueue();const pending=fs.readdirSync(DIR).filter(n=>n.startsWith("answer-")&&n.endsWith(".json")).sort();let count=0;
-  for(const name of pending){const file=path.join(DIR,name);const q=JSON.parse(fs.readFileSync(file,"utf8"));if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\n");});fs.unlinkSync(file);count++;}
+  const daily=readDaily();
+  for(const name of pending){const file=path.join(DIR,name);const q=JSON.parse(fs.readFileSync(file,"utf8"));const question=daily.items.find(item=>item.id===q.id);if(!question||question.status!=="published")continue;if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\n");});fs.unlinkSync(file);count++;}
   console.log("Published and removed",count,"due answer(s).");return;
  }
  throw Error("Use enqueue-daily, publish-daily, or publish-due.");
