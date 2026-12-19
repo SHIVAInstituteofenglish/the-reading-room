@@ -9,6 +9,7 @@ const CHANNEL_NAME = "SHIVA Institute of English";
 const CHANNEL_URL = "https://www.youtube.com/@TheSibabrata";
 const GRAPH_VERSION = "v27.0";
 const PAGE_BRAND = "SHIVA INSTITUTE OF ENGLISH";
+const { postToPages } = require("./facebook-multi-page");
 
 function loadState() {
   if (!fs.existsSync(STATE_FILE)) return { channelHandle: CHANNEL_HANDLE, videos: [] };
@@ -98,35 +99,28 @@ function makeMessage(video) {
     "#SHIVAInstituteOfEnglish #EnglishLiterature #UGCNETEnglish";
 }
 async function publishOne() {
-  const pageId = process.env.FB_PAGE_ID;
-  const token = process.env.FB_PAGE_ACCESS_TOKEN;
-  if (!pageId || !token) throw new Error("Missing FB_PAGE_ID or FB_PAGE_ACCESS_TOKEN repository secret.");
+
   const state = loadState();
   const video = state.videos.find(v => v.status === "pending");
   if (!video) {
     console.log("No pending YouTube videos in the queue.");
     return;
   }
-  const body = new URLSearchParams({
-    message: makeMessage(video),
-    link: "https://www.youtube.com/watch?v=" + video.videoId,
-    access_token: token
+  video.facebookPosts = video.facebookPosts || {};
+  const postIds = await postToPages(makeMessage(video), {
+    link: "https://www.youtube.com/watch?v=" + video.videoId
+  }, video.facebookPosts, async posts => {
+    video.facebookPosts = posts;
+    saveState(state);
   });
-  const response = await fetch("https://graph.facebook.com/" + GRAPH_VERSION + "/" + encodeURIComponent(pageId) + "/feed", {
-    method: "POST",
-    headers: { "content-type": "application/x-www-form-urlencoded" },
-    body
-  });
-  const data = await response.json();
-  if (!response.ok || data.error || !data.id) throw new Error("Facebook Graph API: " + JSON.stringify(data.error || data));
   video.status = "published";
-  video.facebookPostId = data.id;
-  video.facebookPublishedAt = new Date().toISOString();
+  video.facebookPosts = postIds;
+  video.facebookPublishedAt = video.facebookPublishedAt || new Date().toISOString();
   state.lastPublishedAt = video.facebookPublishedAt;
   saveState(state);
-  console.log("Published:", video.title);
+  console.log("Published to all five Facebook Pages:", video.title);
   console.log("YouTube:", "https://www.youtube.com/watch?v=" + video.videoId);
-  console.log("Facebook post ID:", data.id);
+  console.log("Facebook post IDs:", JSON.stringify(postIds));
   console.log("Remaining:", state.videos.filter(v => v.status === "pending").length);
 }
 function selfTest() {
