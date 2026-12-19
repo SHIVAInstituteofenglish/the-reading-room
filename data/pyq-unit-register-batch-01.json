@@ -30,9 +30,11 @@
       ],
       "answer": 0,
       "explanation": "The Renaissance began in Italy before spreading across Europe. Its early centres included Florence, Venice and Rome.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Renaissance as a historical-cultural movement."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#2",
@@ -48,9 +50,11 @@
       ],
       "answer": 3,
       "explanation": "The line occurs in Thomas Gray’s “Elegy Written in a Country Churchyard” (1751).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of a line from Gray’s poem."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#3",
@@ -66,9 +70,11 @@
       ],
       "answer": 0,
       "explanation": "In the Poetics, character (ethos) reveals the moral choices or dispositions of agents. The option is the closest available formulation; character is not simply the dramatis personae.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Aristotle’s concept of character in the Poetics."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#4",
@@ -84,9 +90,11 @@
       ],
       "answer": 1,
       "explanation": "The Latin phrase means “Love conquers all.” Chaucer places it on the Prioress’s brooch.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Chaucerian text and its phrase."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#5",
@@ -138,9 +146,11 @@
       ],
       "answer": 1,
       "explanation": "Crites objects that tragic and comic matter should not be mixed because the shift between them disrupts tonal decorum. This is Crites’s argument within Dryden’s dialogue, not an unqualified statement of Dryden’s own final position; Neander subsequently defends the mixed form.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Critical debate in Dryden’s Essay of Dramatic Poesy."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#8",
@@ -156,9 +166,11 @@
       ],
       "answer": 2,
       "explanation": "The Prelude bears the subtitle “Growth of a Poet’s Mind” and traces Wordsworth’s intellectual and imaginative development.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Wordsworth’s long autobiographical poem."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#9",
@@ -192,9 +204,11 @@
       ],
       "answer": 0,
       "explanation": "Walter Pater’s The Renaissance: Studies in Art and Poetry (1873) is a major work of aesthetic criticism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Pater’s work of aesthetic criticism."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#11",
@@ -210,9 +224,11 @@
       ],
       "answer": 1,
       "explanation": "Johnson praises Shakespeare’s representation of general human nature and observes that his plays do not consistently distribute poetic justice by rewarding virtue and punishing vice.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Johnson’s critical assessment of Shakespeare."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#12",
@@ -228,9 +244,11 @@
       ],
       "answer": 1,
       "explanation": "Oliver Goldsmith’s She Stoops to Conquer (1773) carries the subtitle “The Mistakes of a Night.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Goldsmith’s stage comedy."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#13",
@@ -246,9 +264,11 @@
       ],
       "answer": 3,
       "explanation": "Romanticism is especially associated with the renewal and prominence of lyric poetry, imagination, nature and individual feeling.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Romantic lyric poetry."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#14",
@@ -264,9 +284,11 @@
       ],
       "answer": 0,
       "explanation": "The original Pre-Raphaelite Brotherhood was founded in 1848 by artists including Hunt, Millais and Rossetti. Oscar Wilde was not a member.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Pre-Raphaelite Brotherhood as an artistic-cultural movement."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#15",
@@ -282,9 +304,11 @@
       ],
       "answer": 3,
       "explanation": "For T. S. Eliot, an objective correlative is a set of objects, a situation or a chain of events that evokes a particular emotion.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Eliot’s critical concept of the objective correlative."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#16",
@@ -354,9 +378,11 @@
       ],
       "answer": 3,
       "explanation": "Keats coined “Negative Capability” in a letter of 1817 to describe the capacity to remain with uncertainty and ambiguity without forcing premature rational explanations.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Keats’s formulation of poetic receptivity and poetics."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#20",
@@ -372,9 +398,11 @@
       ],
       "answer": 0,
       "explanation": "In On Liberty, Mill argues that individuality and varied experiments in living foster the development of original minds and genius; the other benefits are related but this is the closest option.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Mill’s political and social thought."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#21",
@@ -390,9 +418,11 @@
       ],
       "answer": 0,
       "explanation": "The line comes from Pope’s An Essay on Criticism (1711), where he warns against superficial knowledge.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of a line from Pope’s poetry."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#22",
@@ -408,9 +438,11 @@
       ],
       "answer": 2,
       "explanation": "John Henry Newman’s Apologia Pro Vita Sua (1864) explains and defends the development of his religious convictions and his conversion to Catholicism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Newman’s autobiographical religious prose."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#23",
@@ -426,9 +458,11 @@
       ],
       "answer": 1,
       "explanation": "Daniel Defoe published A Journal of the Plague Year in 1722, presenting a fictionalised account of the 1665 plague in London.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Defoe’s historical novel / fictional narrative."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#24",
@@ -444,9 +478,11 @@
       ],
       "answer": 3,
       "explanation": "Chartism was a nineteenth-century working-class movement demanding political reform, notably through the People’s Charter of 1838.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Chartist Movement as a social and political movement."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#25",
@@ -462,9 +498,11 @@
       ],
       "answer": 3,
       "explanation": "Thomas De Quincey published Confessions of an English Opium-Eater in 1821.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "De Quincey’s autobiographical prose."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#26",
@@ -480,9 +518,11 @@
       ],
       "answer": 2,
       "explanation": "“Only connect” is the epigraph to E. M. Forster’s Howards End (1910), expressing the novel’s concern with human connection.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Forster’s fiction and recurring literary dictum."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#27",
@@ -498,9 +538,11 @@
       ],
       "answer": 3,
       "explanation": "F. R. Leavis values the moral seriousness and vital, felt apprehension of life found in the novelists he selects; “truth to life” is the closest option here.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Leavis’s critical canon and the Great Tradition."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#28",
@@ -516,9 +558,11 @@
       ],
       "answer": 0,
       "explanation": "Free trade refers to international exchange with reduced or absent tariffs, quotas and other government-imposed barriers; it does not mean an absence of all regulation.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Free trade as an economic and social concept."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#29",
@@ -534,9 +578,11 @@
       ],
       "answer": 2,
       "explanation": "Arnold argues for a productive balance between Hellenism, associated with seeing things as they are, and Hebraism, associated with conduct and obedience.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Arnold’s critical-cultural argument in Culture and Anarchy."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#30",
@@ -552,9 +598,11 @@
       ],
       "answer": 2,
       "explanation": "John Keats’s narrative poem Lamia was published in 1820.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Keats’s narrative poem Lamia."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#31",
@@ -588,9 +636,11 @@
       ],
       "answer": 0,
       "explanation": "The Great Exhibition opened in London’s Crystal Palace in 1851.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Great Exhibition as Victorian cultural history."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#33",
@@ -606,9 +656,11 @@
       ],
       "answer": 3,
       "explanation": "The poem reimagines the Greek myth in which Zeus, in the form of a swan, approaches Leda.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Yeats’s poem drawing on Greek myth."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#34",
@@ -624,9 +676,11 @@
       ],
       "answer": 0,
       "explanation": "The title alludes to Pope’s An Essay on Criticism: “For fools rush in where angels fear to tread.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Pope’s poetic line as the source of a novel title."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#35",
@@ -642,9 +696,11 @@
       ],
       "answer": 2,
       "explanation": "The lines open the second stanza of W. B. Yeats’s “The Second Coming” (1920).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of a line from Yeats’s poem."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#36",
@@ -660,9 +716,11 @@
       ],
       "answer": 2,
       "explanation": "The Movement refers to a group of British poets prominent in the 1950s, often associated with clarity, restraint and anti-romantic tendencies.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Movement as a post-war literary-cultural phenomenon."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#37",
@@ -678,9 +736,11 @@
       ],
       "answer": 0,
       "explanation": "Samuel Johnson uses the phrase in his discussion of the Metaphysical poets in “Life of Cowley.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Johnson’s critical remark about Donne."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#38",
@@ -714,9 +774,11 @@
       ],
       "answer": 3,
       "explanation": "John Dryden’s Alexander’s Feast; or, The Power of Music (1697) is a celebrated ode written for St Cecilia’s Day.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Dryden’s ode."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#40",
@@ -732,9 +794,11 @@
       ],
       "answer": 3,
       "explanation": "The item appears to contain a transcription error: Woolf’s familiar formulation in “Modern Fiction” is affirmative (“life is a luminous halo…”). The intended answer is Virginia Woolf; the image describes the continuous flow of life and consciousness that fiction should capture.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Woolf’s statement on the nature of fiction and literary form."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#41",
@@ -750,9 +814,11 @@
       ],
       "answer": 0,
       "explanation": "Balnibarbi is visited in Part III, the voyage to Laputa, Balnibarbi, Glubbdubdrib, Luggnagg and Japan.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Swift’s prose fiction."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#42",
@@ -768,9 +834,11 @@
       ],
       "answer": 3,
       "explanation": "The phrase appears in Jonathan Swift’s The Battle of the Books (1704); Matthew Arnold later made it central to Culture and Anarchy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Arnold’s critical-cultural phrase."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#43",
@@ -786,9 +854,11 @@
       ],
       "answer": 1,
       "explanation": "Sartor Resartus (1833–34) is a philosophical work presented through a fictional narrative about the German philosopher Diogenes Teufelsdröckh.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Carlyle’s philosophical and satirical prose."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#44",
@@ -822,9 +892,11 @@
       ],
       "answer": 1,
       "explanation": "In Tess of the d’Urbervilles, Thomas Hardy uses the phrase “President of the Immortals” in the novel’s tragic closing passage.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Hardy’s novel."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#46",
@@ -858,9 +930,11 @@
       ],
       "answer": 2,
       "explanation": "Maurya is the central mother figure in J. M. Synge’s one-act tragedy Riders to the Sea (1904).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Synge’s one-act play."
     },
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#48",
@@ -912,9 +986,11 @@
       ],
       "answer": 3,
       "explanation": "The line is spoken by Ferdinand in John Webster’s The Duchess of Malfi, after the Duchess’s death.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Webster’s tragedy."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#1",
