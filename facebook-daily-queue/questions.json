@@ -136877,6 +136877,806 @@
       "status": "pending"
     },
     {
+      "id": "84c612d37750dcc5ebb736b55e0bbaf6560318ce0fb88abc7fa2a81dcca43040",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 1,
+      "question": "How many students score at least 70% in at least four subjects?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d4ffb753fc09766f8146fd7d18afe3875972546baf35d330b319fab52f64cd3e",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 2,
+      "question": "Aggregate marks of C and F respectively?",
+      "options": [
+        "390, 428",
+        "449, 390",
+        "428, 387.5",
+        "420, 385"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b3440858fc85f306773c6e0059adbbe3ffb434f8476eae038e4afc0d1e8bf60d",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 3,
+      "question": "Overall percentage of A and G?",
+      "options": [
+        "65.5 and 58.5",
+        "69.16 and 55.91",
+        "68.5 and 54.5",
+        "69.76 and 55.79"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6eacc6337e2ca25394a637736612df43e848f139ffb3a22b6adc87fe4ba6bacb",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 4,
+      "question": "Average marks in Sociology and IT for students A–G?",
+      "options": [
+        "84, 28",
+        "82, 30",
+        "80, 28",
+        "83, 30"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cf5145ea900b581a9face973b16005184fd820dabc61f01cafabe7f22dca0aab",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 5,
+      "question": "Overall percentages in English, Philosophy and IT?",
+      "options": [
+        "71.5, 66.5, 69.5",
+        "70.2, 66.2, 68.2",
+        "72.2, 65.5, 70",
+        "72.85, 67.85, 70"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "212d7dd0c01ae73f4707a9f79c56661d9361761b2bc31c83130b3c41d030bb9f",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 6,
+      "question": "A smart classroom is a:",
+      "options": [
+        "Teacher-centric classroom",
+        "ICT-supported classroom",
+        "Flipped and blended classroom",
+        "Learner-centric classroom"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6acfd30b910c9a179bd83cc18e193501c611756e71c996cbaecb163bc4d0d86b",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 7,
+      "question": "Assertion: UGC made Research and Publication Ethics compulsory for PhD coursework because scholars may become teachers. Reason: teachers need research-ethics knowledge to teach ethical knowledge production.",
+      "options": [
+        "Both true; R explains A",
+        "Both true; R does not explain A",
+        "A true; R false",
+        "A false; R true"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5173334a4a1e19ed65dc3f950674d3fd359334feefcc7aa3b1556551b6b44758",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 8,
+      "question": "Teaching maxims: A Simple to complex; B Rural to urban; C Concrete to abstract; D Analysis to synthesis; E Low IQ to high IQ.",
+      "options": [
+        "B and E only",
+        "A, B and C only",
+        "D and E only",
+        "A, C and D only"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "31492ae9a88a8632ee87919ee7b50c7ad71a110d7a0052ca547e6a64531db788",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 9,
+      "question": "Correct statements about HEI teachers: A strict disciplinarian; B motivate independent learning; C must not use technology; D must not interact outside class; E avid reader and participant in disciplinary discourse.",
+      "options": [
+        "A and C only",
+        "B and E only",
+        "C and D only",
+        "A, B, C, D and E"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e5377baf5b15e841575e86a9bbc46c52b74c01eca1d8d204280dcad71d716e57",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 10,
+      "question": "Match purpose and act: A form firm beliefs; B shape behaviour; C improve learning skills; D command with knowledge. I Instruction; II Indoctrination; III Training; IV Conditioning.",
+      "options": [
+        "A-II, B-I, C-IV, D-III",
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-III, C-IV, D-I",
+        "A-IV, B-III, C-II, D-I"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d39f390e836ed87411cad89d7da2e8f664bdb582963c29c718105667ce5bd618",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 11,
+      "question": "Citation counts 9, 7, 3, 11, 4, 8, 2, 12, 6, 1. What is the h-index?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3288dfc38633a8d5b22f16af5817af3bb3e082ce03c214a494ee766e4902d302",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 12,
+      "question": "Which research design studies contrasting cases using more or less identical methods?",
+      "options": [
+        "Comparative design",
+        "Experimental design",
+        "Longitudinal design",
+        "Latitudinal design"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b3fcba1860efd7af5f834a8ee120dcb115040a322b016081b3c16fb99c9aa0ea",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 13,
+      "question": "Populations: A 6,15,27,33,39; B 1,2,3,4,5,6,7; C 10,16,10,16,10,10,16,16; D 10,15,10,15. Arrange population variances descending.",
+      "options": [
+        "D, B, A, C",
+        "A, C, D, B",
+        "B, D, C, A",
+        "C, A, B, D"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6649efdec3a3ac83fcc4b08dec7e760e6f3e1c47c3fbd297af09997c725cb195",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 14,
+      "question": "JRF plagiarism consequences: A article retraction; B institutional action; C academic standing/reputation questioned; D rewarded.",
+      "options": [
+        "C and D only",
+        "B and D only",
+        "B, C and D only",
+        "A, B and C only"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "be386483e0c4d8526aae533ea6e9efb337a9932d4db4d4214d161b9ad1376aa7",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 15,
+      "question": "Match scales: A Ordinal; B Ratio; C Nominal; D Interval. I Hair colour; II Satisfaction level; III Celsius temperature; IV Salary.",
+      "options": [
+        "A-II, B-I, C-IV, D-III",
+        "A-I, B-III, C-II, D-IV",
+        "A-IV, B-II, C-III, D-I",
+        "A-II, B-IV, C-I, D-III"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fd3fb87cb6a24a7aa4103ba4414e848a98d700d85b2bbbc38b3e5560c8a4a6a3",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 16,
+      "question": "Mass media subtly cultivate dominant symbols and images in audiences: which theory and developer?",
+      "options": [
+        "Agenda-setting — McCombs and Shaw",
+        "Cultivation — George Gerbner",
+        "Uses and gratifications — Katz",
+        "Soviet Communist — Schramm"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "69dfb0380a75350293a5d5455d794914730fba4e08ba967e47beab4adacea33a",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 17,
+      "question": "Assertion: Mass communication delivers information and ideas to a large, diverse audience. Reason: It uses media developed for that purpose.",
+      "options": [
+        "Both true; R explains A",
+        "Both true; R does not explain A",
+        "A true; R false",
+        "A false; R true"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "08854cf628b48b573f18fe520e7769a2df36aa4b6cc98585c08a4b60c41bf767",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 18,
+      "question": "Chronological enactment: A Working Journalists (Fixation of Rates of Wages) Act; B First Press Regulation Act; C Contempt of Courts Act; D Indecent Representation of Women Act.",
+      "options": [
+        "A, B, C, D",
+        "B, A, C, D",
+        "D, C, B, A",
+        "A, C, D, B"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a0bbc3468faabc31e02ed460a45e28f01860168afa56d03747ac0b38e70aab02",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 19,
+      "question": "True characteristics of mass communication: A mass medium; B impersonal; C gatekeepers; D ultrafast feedback; E very cheap/no cost.",
+      "options": [
+        "A, D and E only",
+        "D and E only",
+        "A, B and C only",
+        "C, D and E only"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b9f06aefdd611698a769d5c7c74d412b0e0e3740fd4c51d68987da0f0dc48abf",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 20,
+      "question": "Lasswell elements: A Who; B Says what; C In which channel; D To whom. I Message; II Communicator; III Audience; IV Media.",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-I, C-IV, D-III",
+        "A-III, B-II, C-I, D-IV"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "372e4d49addfe5b23ce7cdfcf1696f8e0020d617b9d6582f6127c968af0d972a",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 21,
+      "question": "Missing term: −1, 2, 7, ?, 23, 34.",
+      "options": [
+        "16",
+        "15",
+        "14",
+        "18"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "77d75b28f04c5b6bec18866ca627cdeb7b10dc5a164fe8a042df19269764f40f",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 22,
+      "question": "Codes: Very bright boys = 654; Most boys are allrounder = 1432; Bright boys are smart = 5437. Code smart and bright.",
+      "options": [
+        "6, 7",
+        "7, 5",
+        "7, 4",
+        "5, 4"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7a26e95ea6070f47acf97389cd80f044461ff23dea9446ec15697623d0927e71",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 23,
+      "question": "40% of x is added to y and y becomes 125% of its previous value. Find x/y.",
+      "options": [
+        "8/5",
+        "x = y",
+        "5/8",
+        "3/4"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9a891896df4670d95de163c461a332ef60f34086f2e5af878df421b1563c7154",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 24,
+      "question": "Average age of 34 students and a teacher is 16; excluding teacher lowers average by 0.5. Teacher's age?",
+      "options": [
+        "30",
+        "33",
+        "35",
+        "37"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5eaecbdbad965270856aa18cf13d8b98877b3c680d12ae950468e539823b6815",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 25,
+      "question": "Increasing percentage: A 425/500; B 384/540; C 570/700; D 480/660.",
+      "options": [
+        "B, D, C, A",
+        "A, B, C, D",
+        "D, C, B, A",
+        "B, D, A, C"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "71f01775320068549bd3c765caf04b2ac216cc59a21980f6408162acb10a4116",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 26,
+      "question": "Men who eat more bananas are more likely to be in committed relationships; therefore eat more bananas. Which fallacy?",
+      "options": [
+        "False cause",
+        "Slippery slope",
+        "Red herring",
+        "Appeal to ignorance"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "235d970a75ca7e238a571fa3d5aaa076f5893fffdf40fb4745888e9268434b69",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 27,
+      "question": "Assertion: 'Sky-lotus is fragrant because it is a lotus, like a lake-lotus' is fallacious in classical Indian logic. Reason: the middle term is non-exclusive.",
+      "options": [
+        "Both true; R explains A",
+        "Both true; R does not explain A",
+        "A true; R false",
+        "A false; R true"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6e98e8d3631891716c2db2e01d3f3dcf1ccb4202ecf101ef8ae956900fecf1f7",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 28,
+      "question": "Increasing extension: A Lotus; B Plant; C Organism; D Flower.",
+      "options": [
+        "C, B, A, D",
+        "C, B, D, A",
+        "A, D, B, C",
+        "D, A, B, C"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "54f4170634e08b09829e1213a25a7d75221176baff6ad26e8b7590bd26f3fdba",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 29,
+      "question": "Which are logically equivalent? A No cars are non-vehicles; B Some cars are vehicles; C All vehicles are cars; D All cars are vehicles.",
+      "options": [
+        "B and C only",
+        "B and D only",
+        "A and D only",
+        "A, C and D only"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c5cda5dd9e8ecbf760ce9de16aef4ef0309cea643fbdc1771bc63af4912a6229",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 30,
+      "question": "Which propositions cannot both be true but may both be false? A All cars are vehicles; B Some cars are vehicles; C No cars are vehicles; D Some cars are not vehicles.",
+      "options": [
+        "A and D only",
+        "A and C only",
+        "C and D only",
+        "B and C only"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3685e2e4c2280eb11bc0af8aaadfdabdcc9e5de6748a6bd52809ee07a427ac26",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 31,
+      "question": "Technology introduced in third-generation computers?",
+      "options": [
+        "Transistors",
+        "Vacuum tubes",
+        "Integrated circuits",
+        "MICR"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "35b03ead83470ce8e9438347f46b6807a022751b429978b022fe05a6073c8921",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 32,
+      "question": "Assertion: VoIP means Voice over Internet Protocol. Reason: It enables voice calls over broadband internet rather than a conventional phone line.",
+      "options": [
+        "Both true; R explains A",
+        "Both true; R does not explain A",
+        "A true; R false",
+        "A false; R true"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c03468c171b0428e23b807ef10d971d0ec4f05802eb42d181cb74aeed82f6f55",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 33,
+      "question": "CPU instruction cycle: A Store; B Decode; C Fetch; D Execute. Select sequence.",
+      "options": [
+        "D, C, A, B",
+        "C, B, D, A",
+        "B, C, D, A",
+        "A, D, B, C"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "41c9f090777ec5b038aa9a7313a24c4705d53ffd86dd9b207a4c0576dc800835",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 34,
+      "question": "Which equal (AD)₁₆? A (255)₈; B (10101101)₂; C (173)₁₀; D (1141)₅.",
+      "options": [
+        "A, C and D only",
+        "B and D only",
+        "A and B only",
+        "A, B and C only"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5d3ea00117235c7d3ffbee091736bdc48b20a8581297ecd577c3237fcd663f6f",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 35,
+      "question": "Initiatives: A SAKSHAT; B IRINS; C UMANG; D FOSSEE. I government services; II reduce proprietary software dependence; III one-stop education portal; IV research information management.",
+      "options": [
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-I, C-IV, D-III",
+        "A-I, B-II, C-III, D-IV"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2db9e17d71ab0c23890a737a7bd82251eea7f4281d54634726ba5998efb64fcd",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 36,
+      "question": "Gas released in the 1984 Bhopal disaster?",
+      "options": [
+        "Methyl isocyanate",
+        "Triethyl chlorine",
+        "Dimethyl sulphide",
+        "Hydrogen disulphide"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "55832843e6ad48ba78cc2b6c27dd49e86eb274610520e6bb9216602eaeebff3b",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 37,
+      "question": "CO₂ reacts with seawater to produce:",
+      "options": [
+        "Carboxylic acid",
+        "Carbonic acid",
+        "Citric acid",
+        "Nitric acid"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "23bebfe4c9a59d3821fc6c5d069737217c3d7be822a22a3654f0edad166801d9",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 38,
+      "question": "Kyoto Protocol flexibility mechanisms: A Joint Implementation; B INDC; C Common Minimum Programme; D International Emissions Trading; E Clean Development Mechanism.",
+      "options": [
+        "A, B and E only",
+        "A, C and E only",
+        "A, C and D only",
+        "A, D and E only"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e02132b74026a2e36d96a5dbaf78962fd81d95228119affa55dce5a23f52f967",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 39,
+      "question": "Chronological environment Acts: A Wildlife Protection; B Air Act; C NGT Act; D Environment Protection; E Forest Conservation.",
+      "options": [
+        "E, A, D, B, C",
+        "A, E, B, D, C",
+        "A, B, E, C, D",
+        "B, E, A, C, D"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "97c00a913e1742bdea72bba478a264aa716c485ebdb536c04f19bccd42fe7c8a",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 40,
+      "question": "Biosphere reserves: A Nanda Devi; B Pachmarhi; C Simlipal; D Nokrek. I Odisha; II Meghalaya; III Madhya Pradesh; IV Uttarakhand.",
+      "options": [
+        "A-I, B-II, C-IV, D-III",
+        "A-III, B-IV, C-II, D-I",
+        "A-II, B-III, C-I, D-IV",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4c43bdc8f9883398fc0badc2492fa72f5f029d1895eb4f17632edbaccea4b7c6",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 41,
+      "question": "Which university was NOT among the first three opened in India in 1857?",
+      "options": [
+        "University of Delhi",
+        "University of Bombay",
+        "University of Calcutta",
+        "University of Madras"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4a31afee332c1adb3c8a0d7b1be90e905023c8bf7f17be1196670514d70ed1a1",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 42,
+      "question": "Assertion: India is among the world's fastest-growing economies. Reason: India has spent 6% of GDP on education every year since 2014.",
+      "options": [
+        "Both true; R explains A",
+        "Both true; R does not explain A",
+        "A true; R false",
+        "A false; R true"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "808b1576011b321a6c99ba188f4cfa8d9261d5b002d609e777772ac33c3b1dea",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 43,
+      "question": "Chronology: A NCERT; B NAAC; C NIRF; D AICTE; E UGC.",
+      "options": [
+        "B, C, D, E, A",
+        "B, A, E, C, D",
+        "D, E, A, B, C",
+        "E, A, D, B, C"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "15e87b692d64d19c505d4d9ad9ad396399a67d601f16f568aa62869e0af77abd",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 44,
+      "question": "Correct statements: A Chanakya composed Arthashastra at Vallabhi; B Panini was an alumnus of Takshashila; C Shilbhadra was highest authority at Odantpuri; D Agraharas were Brahmana settlements; E Jain educational institutions are Basadis.",
+      "options": [
+        "B, C, D and E only",
+        "A, C, D and E only",
+        "A and C only",
+        "B, D and E only"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4c90835e8bed63219813de1594234722efa19520c14ec6d1917ac501caa6e55a",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 45,
+      "question": "Match pronouncements: A one lakh rupees yearly for education; B English as medium for India's growth; C grant-in-aid; D India's destiny shaped in classrooms. I Wood's Despatch; II Kothari Commission; III Charter Act 1813; IV Macaulay Minutes.",
+      "options": [
+        "A-III, B-II, C-I, D-IV",
+        "A-IV, B-I, C-II, D-III",
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-II, C-III, D-I"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "46846be15f2ef06ebe65a322919fe7ab699e0643c963254c36c0578f7fa65b86",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 46,
+      "question": "The advocates of socialism believe equality can be ensured through:",
+      "options": [
+        "Mixed economy",
+        "Government ownership",
+        "Equal distribution of profit to all",
+        "Public-private partnership"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f6c17d85bd61265f1875bec54db953a9c8b669d4e154448066418754596fc891",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 47,
+      "question": "Capitalist countries perform better comparatively because capitalism is based on:",
+      "options": [
+        "Private property and voluntary exchange",
+        "Public property and voluntary exchange",
+        "Private property and involuntary exchange",
+        "Public property and involuntary exchange"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "541fdb48824c451722c0d68247764869e158ce6d383e707bbb4849be24359335",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 48,
+      "question": "The key to success in any political system lies with its:",
+      "options": [
+        "Good and moral qualities",
+        "Hard work and perseverance only",
+        "People always concerned about rights",
+        "Critical analysis of government schemes"
+      ],
+      "answerIndex": 0,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4b1afd928e5e18290856e75b4f070f6b49a56646035577afafe7bd15070d1a97",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 49,
+      "question": "The fundamental value in interpersonal human relationships is:",
+      "options": [
+        "Collective freedom",
+        "Overdependence on others",
+        "Respect for each person's dignity",
+        "Collaboration with external agencies"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4fed4b790fcaea9670e6355aabbeb9803cc58c753e04b4044341964914e4412f",
+      "file": "ugc-net-paper-one/7-january-2026-shift-1.html",
+      "number": 50,
+      "question": "No socialist country has realised socialism's aims because:",
+      "options": [
+        "It serves narrow vested interests",
+        "Capitalist countries offer more prosperity",
+        "It is corrupted by incompetent rulers",
+        "Its good and moral qualities are not sustained"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "ab97ba86d85e937a8feeed6335b44e6421dd622fb1518afb34d39325ae83a5ed",
       "file": "ugc-net-paper-one/grand-mock-examination.html",
       "number": 1,
