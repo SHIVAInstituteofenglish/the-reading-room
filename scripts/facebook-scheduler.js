@@ -6,6 +6,7 @@ const DAILY_DIR="facebook-daily-queue";
 const DAILY_FILE=path.join(DAILY_DIR,"questions.json");
 const PAGE="SHIVA INSTITUTE OF ENGLISH · THE READING ROOM";
 const FOUR_HOURS=4*60*60*1000;
+const {postToPages}=require("./facebook-multi-page");
 function ensureQueue(){fs.mkdirSync(DIR,{recursive:true});}
 function readDaily(){if(!fs.existsSync(DAILY_FILE))return{version:1,items:[]};return JSON.parse(fs.readFileSync(DAILY_FILE,"utf8"));}
 function saveDaily(q){fs.mkdirSync(DAILY_DIR,{recursive:true});fs.writeFileSync(DAILY_FILE,JSON.stringify(q,null,2)+"\n");}
@@ -19,14 +20,6 @@ function answerText(q){
 function questionText(q){
  const options=q.options.map((v,i)=>String.fromCharCode(65+i)+". "+v).join("\n");
  return PAGE+"\n\nUGC NET ENGLISH CHALLENGE\n\n"+q.question+"\n\n"+options+"\n\nComment your answer below. The correct answer with an explanation will follow in four hours.\n\nPractise more: https://shivainstituteofenglish.github.io/the-reading-room/"+q.file+"\n\n#UGCNETEnglish #EnglishLiterature #SHIVAInstitute";
-}
-async function post(message){
- const id=process.env.FB_PAGE_ID,token=process.env.FB_PAGE_ACCESS_TOKEN;
- if(!id||!token)throw Error("Missing Facebook Page secrets.");
- const body=new URLSearchParams({message,access_token:token});
- const r=await fetch("https://graph.facebook.com/v27.0/"+encodeURIComponent(id)+"/feed",{method:"POST",headers:{"content-type":"application/x-www-form-urlencoded"},body});
- const data=await r.json();if(!r.ok||data.error)throw Error(JSON.stringify(data.error||data));
- console.log("Published Facebook post",data.id);return data.id;
 }
 (async()=>{
  const mode=process.argv[2];
@@ -48,14 +41,19 @@ async function post(message){
   if(!q){console.log("No pending daily questions.");return;}
   const answerFile=path.join(DIR,"answer-"+q.id+".json");
   if(fs.existsSync(answerFile))throw Error("Answer already queued for "+q.id+"; refusing duplicate question post.");
-  const postId=await post(questionText(q));
-  q.status="published";q.publishedAt=new Date().toISOString();q.facebookQuestionPostId=postId;
-  ensureQueue();fs.writeFileSync(answerFile,JSON.stringify({...q,kind:"answer",dueAt:new Date(Date.now()+FOUR_HOURS).toISOString()},null,2)+"\n");
-  saveDaily(daily);console.log("Published exactly one daily question:",q.id,"; answer due in four hours.");return;
+  const answer=fs.existsSync(answerFile)?JSON.parse(fs.readFileSync(answerFile,"utf8")):{...q,kind:"answer",dueAt:new Date(Date.now()+FOUR_HOURS).toISOString(),facebookAnswerPosts:{}};
+  q.facebookQuestionPosts=q.facebookQuestionPosts||{};
+  answer.facebookQuestionPosts=q.facebookQuestionPosts;
+  ensureQueue();
+  await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveDaily(daily);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");});
+  q.status="published";q.publishedAt=q.publishedAt||new Date().toISOString();
+  answer.publishedAt=q.publishedAt;
+  fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");
+  saveDaily(daily);console.log("Published daily question to all five Pages:",q.id,"; answer due in four hours.");return;
  }
  if(mode==="publish-due"){
   ensureQueue();const pending=fs.readdirSync(DIR).filter(n=>n.startsWith("answer-")&&n.endsWith(".json")).sort();let count=0;
-  for(const name of pending){const file=path.join(DIR,name);const q=JSON.parse(fs.readFileSync(file,"utf8"));if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;await post(answerText(q));fs.unlinkSync(file);count++;}
+  for(const name of pending){const file=path.join(DIR,name);const q=JSON.parse(fs.readFileSync(file,"utf8"));if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\\n");});fs.unlinkSync(file);count++;}
   console.log("Published and removed",count,"due answer(s).");return;
  }
  throw Error("Use enqueue-daily, publish-daily, or publish-due.");
