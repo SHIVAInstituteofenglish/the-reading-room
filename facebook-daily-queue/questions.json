@@ -135917,6 +135917,966 @@
       "status": "pending"
     },
     {
+      "id": "900150e94a8c9bf2afdcd4d282f9a8b54e1258c528bb1cf7823c99c53aa50ce2",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 1,
+      "question": "Which 1719 work by Daniel Defoe is a foundational early English novel?",
+      "options": [
+        "Robinson Crusoe",
+        "Moll Flanders",
+        "Tom Jones",
+        "Pamela"
+      ],
+      "answerIndex": 0,
+      "explanation": "Robinson Crusoe appeared in 1719 and uses a first-person survival narrative.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "062a735a9dd2fee74222baff41464dc25cb5592b2f6bcaad662fee57475b4623",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 2,
+      "question": "Who wrote the epistolary novel Pamela (1740)?",
+      "options": [
+        "Henry Fielding",
+        "Samuel Richardson",
+        "Tobias Smollett",
+        "Laurence Sterne"
+      ],
+      "answerIndex": 1,
+      "explanation": "Richardson's Pamela is a landmark of the eighteenth-century epistolary novel.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "041608bb31068436d0f4e6fa07bfdb1a1b1bd01247ccef5690514c8d8fa07a6b",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 3,
+      "question": "Tom Jones (1749) is by whom?",
+      "options": [
+        "Daniel Defoe",
+        "Samuel Richardson",
+        "Henry Fielding",
+        "Oliver Goldsmith"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fielding's Tom Jones is often described as a comic epic in prose.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "c2a56d5f59aea3c3e10a382e6af63797234b3481f9186c05107255b118cf056f",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 4,
+      "question": "Which writer is associated with the digressive Tristram Shandy?",
+      "options": [
+        "Jonathan Swift",
+        "Tobias Smollett",
+        "John Bunyan",
+        "Laurence Sterne"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sterne's multi-volume novel (1759–67) disrupts linear narrative through digression.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "31298cb2d8062c0b30512088da763e37feb1d199c9dcedc86a81f3b5ab9ee5c5",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 5,
+      "question": "Gulliver's Travels (1726) is primarily a work of:",
+      "options": [
+        "Political and social satire",
+        "Domestic realism",
+        "Sentimental fiction",
+        "Gothic horror"
+      ],
+      "answerIndex": 0,
+      "explanation": "Swift uses imaginary voyages to satirise politics, science and human conduct.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "d7bc46f5068cdc3f28fd6163872cf829f5f06886a8f60ca63cfe4017462ef633",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 6,
+      "question": "Which author wrote Oroonoko (1688)?",
+      "options": [
+        "Frances Burney",
+        "Aphra Behn",
+        "Ann Radcliffe",
+        "Mary Shelley"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aphra Behn's prose narrative engages slavery, colonialism and royalist politics.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "feecbe726cf675ee59b52fca42176634e14a160d933f343693ffa8dd91988c2e",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 7,
+      "question": "The Pilgrim's Progress is an allegorical work by:",
+      "options": [
+        "John Dryden",
+        "Thomas Nashe",
+        "John Bunyan",
+        "Philip Sidney"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bunyan's religious allegory was published in 1678.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "44753a88908eff40c451fbec4ab01f959d0e11362ccec086cada8721df75aa61",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 8,
+      "question": "Which is the most accurate description of a picaresque novel?",
+      "options": [
+        "A sequence of letters between lovers",
+        "A protagonist's childhood education only",
+        "A narrative told entirely through dreams",
+        "A rogue's episodic adventures"
+      ],
+      "answerIndex": 3,
+      "explanation": "Picaresque fiction follows a resourceful, often marginal rogue through episodic encounters.",
+      "topic": "Origins",
+      "status": "pending"
+    },
+    {
+      "id": "2a039f3553a920ff069a0a5dd28c04b2aafeb0e5d875c13e4b1359ed6a80fe01",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 9,
+      "question": "Which novel is by Frances Burney?",
+      "options": [
+        "Evelina",
+        "Clarissa",
+        "Roderick Random",
+        "The Vicar of Wakefield"
+      ],
+      "answerIndex": 0,
+      "explanation": "Burney's Evelina appeared in 1778 and explores social manners and female experience.",
+      "topic": "Eighteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "f45bae5a516418f2bf8181e46daf4872b9a00f9238d26af6c839364f96598bb6",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 10,
+      "question": "Which pairing is correct?",
+      "options": [
+        "Smollett — Clarissa",
+        "Richardson — Pamela",
+        "Fielding — Moll Flanders",
+        "Defoe — Tom Jones"
+      ],
+      "answerIndex": 1,
+      "explanation": "Samuel Richardson published Pamela in 1740.",
+      "topic": "Eighteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "1e4cf8519f266259cc0eae702d5d68ee53ad56c8a9bf51e35c05d46fd8dbdd6a",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 11,
+      "question": "The phrase 'comic epic in prose' is associated with Fielding's preface to:",
+      "options": [
+        "Pamela",
+        "The Old English Baron",
+        "Joseph Andrews",
+        "Evelina"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fielding describes Joseph Andrews in terms of a comic epic poem in prose.",
+      "topic": "Eighteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "bf42a15961287d29302fe9c8331b0dd1705143a5ef88e465e9f2eeed6554b2d4",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 12,
+      "question": "Which author wrote The Mysteries of Udolpho (1794)?",
+      "options": [
+        "Mary Shelley",
+        "Charlotte Smith",
+        "Frances Burney",
+        "Ann Radcliffe"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ann Radcliffe is a major Gothic novelist; Udolpho appeared in 1794.",
+      "topic": "Eighteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "f360f53260d2d0a4291ce1fc272ffac3e0cf1fece744e860b8de67fbef34b359",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 13,
+      "question": "Which statement about Jane Austen is correct?",
+      "options": [
+        "Her novels often use free indirect discourse and irony",
+        "She pioneered the epistolary novel in Pamela",
+        "She wrote The Mill on the Floss",
+        "She founded the historical novel"
+      ],
+      "answerIndex": 0,
+      "explanation": "Austen's narrative style blends third-person narration with characters' idioms and judgements.",
+      "topic": "Eighteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "860b21d7771833703b12200ccc50b29a7634851db9d50fea6fb11c2df2ee2195",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 14,
+      "question": "The term 'Gothic novel' is most closely associated with narratives of:",
+      "options": [
+        "Industrial efficiency and progress",
+        "Terror, secrecy and the uncanny",
+        "Scientific laboratory reports",
+        "Courtroom procedure"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gothic fiction often features terror, confinement, secrets, ruins and uncanny events.",
+      "topic": "Eighteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "32155ee85b34e77e0d589a1d54386c6164e2ddd5918539d1571276de148fe833",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 15,
+      "question": "Who wrote Waverley (1814), a landmark historical novel?",
+      "options": [
+        "Thomas Hardy",
+        "Charles Dickens",
+        "Walter Scott",
+        "William Thackeray"
+      ],
+      "answerIndex": 2,
+      "explanation": "Scott's Waverley helped establish the historical novel.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "27a655c00f240aae53081818cc3405602422a1672bdaca79e5e49826c49b8b14",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 16,
+      "question": "Frankenstein was first published in:",
+      "options": [
+        "1794",
+        "1837",
+        "1847",
+        "1818"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mary Shelley's Frankenstein appeared in 1818; a revised edition followed in 1831.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "7c5194164832967f01bb475565438610c1fa16fb2fc35f8a54769d7bd4271603",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 17,
+      "question": "Which Brontë novel uses Lockwood and Nelly Dean as important narrators?",
+      "options": [
+        "Wuthering Heights",
+        "Jane Eyre",
+        "Villette",
+        "The Tenant of Wildfell Hall"
+      ],
+      "answerIndex": 0,
+      "explanation": "Emily Brontë's Wuthering Heights uses a layered frame narrative.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "6885614b8990cf7c94923b31a46e3d4a2ec2d02ebaa6a913d4970af54c0230d9",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 18,
+      "question": "Middlemarch is written by:",
+      "options": [
+        "Elizabeth Gaskell",
+        "George Eliot",
+        "George Meredith",
+        "Mary Elizabeth Braddon"
+      ],
+      "answerIndex": 1,
+      "explanation": "George Eliot's Middlemarch was published in instalments in 1871–72.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "a0d17f69cae387cd8618da4ef4366a11dda54f4893244140946a0e04bb9958ca",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 19,
+      "question": "Vanity Fair carries the subtitle:",
+      "options": [
+        "A Tale of Two Cities",
+        "A Study in Scarlet",
+        "A Novel without a Hero",
+        "The Modern Prometheus"
+      ],
+      "answerIndex": 2,
+      "explanation": "Thackeray's Vanity Fair is subtitled A Novel without a Hero.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "a98636a74f3ba9782eb96ca0c48b754da2e776a858c2ab1fcfb093e5b48b1ef7",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 20,
+      "question": "Which author created the fictional region of Wessex in novels such as Tess of the d'Urbervilles?",
+      "options": [
+        "Anthony Trollope",
+        "George Eliot",
+        "Wilkie Collins",
+        "Thomas Hardy"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hardy's Wessex setting draws on south-west England and rural social change.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "8f2552d0a1f6cd10df962068844366273f682cdfadfea11e52dbd693193ff308",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 21,
+      "question": "The phrase 'industrial novel' is most relevant to fiction concerned with:",
+      "options": [
+        "Factory towns, labour and class conflict",
+        "Medieval chivalric quests",
+        "Space exploration",
+        "Ancient Greek mythology"
+      ],
+      "answerIndex": 0,
+      "explanation": "Industrial novels examine the social consequences of industrialisation and urban labour.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "d2881742cd420e9096ad6e3233cf313b2ecc594600ed103726f0e06ed71c4ae7",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 22,
+      "question": "Which novel was written by Charles Dickens?",
+      "options": [
+        "The Mill on the Floss",
+        "Bleak House",
+        "North and South",
+        "The Return of the Native"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bleak House (1852–53) is Dickens's critique of law, bureaucracy and social neglect.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "8e9212f44af1e1b3cc15dc27b455641227f67d04af5d9dc16689941ec20ee8a5",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 23,
+      "question": "The phrase 'the condition of England question' is associated with Victorian debate about:",
+      "options": [
+        "The English Civil War",
+        "The Norman Conquest",
+        "The social effects of industrialisation",
+        "The Renaissance stage"
+      ],
+      "answerIndex": 2,
+      "explanation": "It refers to anxiety about poverty, class division and industrial society.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "07c482b489a66146085eee7a2d677be9fbb1621f143e829ac665f994aec022c5",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 24,
+      "question": "Who wrote The Portrait of a Lady (1881)?",
+      "options": [
+        "Herman Melville",
+        "Mark Twain",
+        "Nathaniel Hawthorne",
+        "Henry James"
+      ],
+      "answerIndex": 3,
+      "explanation": "Henry James's novel explores consciousness, choice and the international theme.",
+      "topic": "Nineteenth-century",
+      "status": "pending"
+    },
+    {
+      "id": "3a5a74666669b4d9794c646449a762e1a7a2224537a00a666a2cf98962153bd7",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 25,
+      "question": "Dubliners (1914) is a collection by:",
+      "options": [
+        "James Joyce",
+        "Virginia Woolf",
+        "Joseph Conrad",
+        "Katherine Mansfield"
+      ],
+      "answerIndex": 0,
+      "explanation": "Joyce's Dubliners contains stories of paralysis and epiphany.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "2a47ef7bef84a6fa24ddb3dc6eb5324d3558d961bb3f2086f415d03176293167",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 26,
+      "question": "Which novel is by Virginia Woolf?",
+      "options": [
+        "The Good Soldier",
+        "To the Lighthouse",
+        "Sons and Lovers",
+        "The Rainbow"
+      ],
+      "answerIndex": 1,
+      "explanation": "Woolf's To the Lighthouse (1927) experiments with consciousness and time.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "660fb5a55b7a4a811fca2c88148ae9515690122b934271c0e76c968da593b5fa",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 27,
+      "question": "The Good Soldier (1915) is narrated by:",
+      "options": [
+        "An omniscient Greek chorus",
+        "A series of letters by Clarissa",
+        "The unreliable John Dowell",
+        "An unnamed child"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ford Madox Ford's narrator John Dowell presents a deeply unreliable account.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "a042c05908101f8ad5000d98e63b0706579298cafe4c5ed3d3950b25dcc891b9",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 28,
+      "question": "Which technique represents the flow of perceptions and thoughts?",
+      "options": [
+        "Objective correlative",
+        "Pathetic fallacy",
+        "Dramatic irony",
+        "Stream of consciousness"
+      ],
+      "answerIndex": 3,
+      "explanation": "Stream of consciousness attempts to represent the movement of consciousness.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "37ed157841e4017c393415db5d83f4b699ce9820fdf5a5bd84191cad0b3938c9",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 29,
+      "question": "Who wrote Sons and Lovers (1913)?",
+      "options": [
+        "D. H. Lawrence",
+        "E. M. Forster",
+        "Aldous Huxley",
+        "George Orwell"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lawrence's novel explores family relations, desire and industrial life.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "b93cfe53f7ba7bb99ee8a98f933ffcddefaf2fcd1effc29a39431e2afd098f3d",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 30,
+      "question": "An epiphany in Joyce's fiction is best understood as:",
+      "options": [
+        "A lengthy historical digression",
+        "A sudden moment of insight or recognition",
+        "A list of dramatis personae",
+        "A supernatural prophecy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Epiphany is a moment of revelation or heightened recognition.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "54a72a0276ce37b316097a84ff50d64b275e07b979d341a425d842791f08a458",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 31,
+      "question": "Which author wrote Heart of Darkness?",
+      "options": [
+        "James Joyce",
+        "E. M. Forster",
+        "Joseph Conrad",
+        "Rudyard Kipling"
+      ],
+      "answerIndex": 2,
+      "explanation": "Conrad's novella appeared in serial form in 1899 and as a book in 1902.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "810297cef93ae9d8d08d4c1bb2be6907a89664fc75107bb3d19dcecf157ccb08",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 32,
+      "question": "Which novel is associated with the character Leopold Bloom?",
+      "options": [
+        "Mrs Dalloway",
+        "The Waves",
+        "A Passage to India",
+        "Ulysses"
+      ],
+      "answerIndex": 3,
+      "explanation": "Leopold Bloom is a central character in Joyce's Ulysses (1922).",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "5cf814d4ddc9faa485d64bcb6d9012152a5877ba826e094c4c8a1bd22be9107c",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 33,
+      "question": "Katherine Mansfield is especially important for the development of:",
+      "options": [
+        "The modern short story",
+        "The historical romance",
+        "The verse epic",
+        "The detective novel"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mansfield's stories use subtle focalisation, impressionism and moments of recognition.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "9316aef7995107136e2f1c88b4e5695f8bb5a0e542fd746e8efcb04e519a32c2",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 34,
+      "question": "Free indirect discourse is a technique that:",
+      "options": [
+        "Uses only direct quotations from letters",
+        "Blends third-person narration with a character's idiom or thought",
+        "Removes all character consciousness",
+        "Requires a first-person narrator"
+      ],
+      "answerIndex": 1,
+      "explanation": "It allows a narrator's third-person grammar to carry a character's perspective.",
+      "topic": "Modernism",
+      "status": "pending"
+    },
+    {
+      "id": "6cecae699d07328ad03fc7938c411cc8715ad15ec4e73b11b8dcc6f5efb66bd8",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 35,
+      "question": "Who wrote The Scarlet Letter (1850)?",
+      "options": [
+        "Herman Melville",
+        "Mark Twain",
+        "Nathaniel Hawthorne",
+        "Henry James"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hawthorne's novel explores Puritan society, sin and symbolism.",
+      "topic": "American fiction",
+      "status": "pending"
+    },
+    {
+      "id": "e5913e9c8090ca7872672778afb88df9b80426659bbfd406487c2f3420a2e759",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 36,
+      "question": "Moby-Dick was written by:",
+      "options": [
+        "Walt Whitman",
+        "Edgar Allan Poe",
+        "William Faulkner",
+        "Herman Melville"
+      ],
+      "answerIndex": 3,
+      "explanation": "Melville's 1851 novel combines sea narrative, symbolism and philosophical inquiry.",
+      "topic": "American fiction",
+      "status": "pending"
+    },
+    {
+      "id": "86220d8f7ad1107bc09bca73e6c4232197ca399c2b80dec17d161a66cd8bdd6b",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 37,
+      "question": "Adventures of Huckleberry Finn is by:",
+      "options": [
+        "Mark Twain",
+        "F. Scott Fitzgerald",
+        "Ernest Hemingway",
+        "Toni Morrison"
+      ],
+      "answerIndex": 0,
+      "explanation": "Twain's novel uses vernacular narration and examines race and slavery.",
+      "topic": "American fiction",
+      "status": "pending"
+    },
+    {
+      "id": "08d840c5ced0a8e38fb7fb3b0076688876a9e8d67546958f4ba82263187f708e",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 38,
+      "question": "The Great Gatsby (1925) is associated with:",
+      "options": [
+        "John Steinbeck",
+        "F. Scott Fitzgerald",
+        "William Faulkner",
+        "Saul Bellow"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fitzgerald's novel examines aspiration, class and the Jazz Age.",
+      "topic": "American fiction",
+      "status": "pending"
+    },
+    {
+      "id": "efeb8c8cdb294b60543c4bcb4ceafb82cd9cc447ebd7373002c5a4286080239d",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 39,
+      "question": "Who wrote The Sound and the Fury (1929)?",
+      "options": [
+        "John Dos Passos",
+        "Herman Melville",
+        "William Faulkner",
+        "Nathaniel Hawthorne"
+      ],
+      "answerIndex": 2,
+      "explanation": "Faulkner's novel uses multiple perspectives and fractured chronology.",
+      "topic": "American fiction",
+      "status": "pending"
+    },
+    {
+      "id": "7974a3db6914ec37a5f851ef9b98fb0e29d703b86d4b907edf8d21698b2e215a",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 40,
+      "question": "Beloved (1987) is a novel by:",
+      "options": [
+        "Alice Walker",
+        "Maya Angelou",
+        "Zora Neale Hurston",
+        "Toni Morrison"
+      ],
+      "answerIndex": 3,
+      "explanation": "Morrison's novel explores slavery's traumatic afterlife, memory and community.",
+      "topic": "American fiction",
+      "status": "pending"
+    },
+    {
+      "id": "d5b8bdb50c73cbf7536866f781cb2b420ecdae7ae2152a8cc1e6c9becd6a49c2",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 41,
+      "question": "The phrase 'American Renaissance' is commonly associated with writers including:",
+      "options": [
+        "Hawthorne and Melville",
+        "Dickens and Thackeray",
+        "Joyce and Woolf",
+        "Defoe and Richardson"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hawthorne and Melville are central figures in the American Renaissance.",
+      "topic": "American fiction",
+      "status": "pending"
+    },
+    {
+      "id": "48e1f3a1e332b4e78721e58e41659e0c51cff3de647c6cffcb8f3802595e0365",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 42,
+      "question": "Things Fall Apart (1958) was written by:",
+      "options": [
+        "Ngũgĩ wa Thiong'o",
+        "Chinua Achebe",
+        "Wole Soyinka",
+        "Ben Okri"
+      ],
+      "answerIndex": 1,
+      "explanation": "Achebe's novel presents Igbo society and the disruptions of colonialism.",
+      "topic": "World fiction",
+      "status": "pending"
+    },
+    {
+      "id": "f693c04ec4ad32b6829ac20e8fed2e10a10650072f231f1cdb449ce4ddc8e6c5",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 43,
+      "question": "One Hundred Years of Solitude is by:",
+      "options": [
+        "Jorge Luis Borges",
+        "Mario Vargas Llosa",
+        "Gabriel García Márquez",
+        "Pablo Neruda"
+      ],
+      "answerIndex": 2,
+      "explanation": "García Márquez's 1967 novel is a landmark of magical realism.",
+      "topic": "World fiction",
+      "status": "pending"
+    },
+    {
+      "id": "9ad233c9fb716956fd97366809500cc72ccd14131c644407c06da459fe4ca191",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 44,
+      "question": "Which writer is associated with Crime and Punishment?",
+      "options": [
+        "Leo Tolstoy",
+        "Anton Chekhov",
+        "Ivan Turgenev",
+        "Fyodor Dostoevsky"
+      ],
+      "answerIndex": 3,
+      "explanation": "Dostoevsky's novel was published in 1866.",
+      "topic": "World fiction",
+      "status": "pending"
+    },
+    {
+      "id": "02e098a8e1c7d11480319f60f8f187b68f9b1967cbcaa7b84c5bfeb6736d5f97",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 45,
+      "question": "The Metamorphosis (1915) is by:",
+      "options": [
+        "Franz Kafka",
+        "Albert Camus",
+        "Jean-Paul Sartre",
+        "Hermann Hesse"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kafka's novella centres on Gregor Samsa's inexplicable transformation.",
+      "topic": "World fiction",
+      "status": "pending"
+    },
+    {
+      "id": "2d253ef266c9ca0b901f3b9a66d8362202d79c5cc4e1c6de3c0a2face5a33e7f",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 46,
+      "question": "Who wrote Kanthapura (1938)?",
+      "options": [
+        "R. K. Narayan",
+        "Raja Rao",
+        "Mulk Raj Anand",
+        "Bhabani Bhattacharya"
+      ],
+      "answerIndex": 1,
+      "explanation": "Raja Rao's novel represents Gandhian nationalism through oral storytelling.",
+      "topic": "Indian fiction",
+      "status": "pending"
+    },
+    {
+      "id": "f569df51b6e251200f3f78f834e636dde5c5ef08a6121bd5b4410484f954fb6b",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 47,
+      "question": "Untouchable (1935) is a novel by:",
+      "options": [
+        "Raja Rao",
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Khushwant Singh"
+      ],
+      "answerIndex": 2,
+      "explanation": "Anand's novel depicts caste oppression through the experience of Bakha.",
+      "topic": "Indian fiction",
+      "status": "pending"
+    },
+    {
+      "id": "26bdcfe7fcebf395e87f6c50a659fd51d9dad9cfd525ef6f8c81ee844530ed48",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 48,
+      "question": "Malgudi is the fictional town associated with:",
+      "options": [
+        "Salman Rushdie",
+        "Amitav Ghosh",
+        "Vikram Seth",
+        "R. K. Narayan"
+      ],
+      "answerIndex": 3,
+      "explanation": "Narayan's fictional South Indian town is the setting for many stories and novels.",
+      "topic": "Indian fiction",
+      "status": "pending"
+    },
+    {
+      "id": "e7b71546e3330f77a08cc920535b1f7fd2a32b582c29513dfac2f8cec7c97e19",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 49,
+      "question": "The God of Small Things (1997) was written by:",
+      "options": [
+        "Arundhati Roy",
+        "Anita Desai",
+        "Kiran Desai",
+        "Gita Hariharan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Roy's novel uses nonlinear narration and explores caste, family and forbidden love.",
+      "topic": "Indian fiction",
+      "status": "pending"
+    },
+    {
+      "id": "742e9222f8ce5ab88ab8c31ccd1f47df3237be7d4a10af23b0a5b8e5fab26414",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 50,
+      "question": "Nectar in a Sieve (1954) is by:",
+      "options": [
+        "Anita Desai",
+        "Kamala Markandaya",
+        "Bharati Mukherjee",
+        "Shashi Deshpande"
+      ],
+      "answerIndex": 1,
+      "explanation": "Markandaya's novel portrays rural hardship and social change.",
+      "topic": "Indian fiction",
+      "status": "pending"
+    },
+    {
+      "id": "1671c5f30112b5f9b2adb68c484e87234de65a463947cec25069f7d2c144142b",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 51,
+      "question": "A Suitable Boy (1993) is written by:",
+      "options": [
+        "Amitav Ghosh",
+        "Rohinton Mistry",
+        "Vikram Seth",
+        "Upamanyu Chatterjee"
+      ],
+      "answerIndex": 2,
+      "explanation": "Seth's expansive novel explores family, marriage and politics in post-independence India.",
+      "topic": "Indian fiction",
+      "status": "pending"
+    },
+    {
+      "id": "c1ae218e7155ab2914e81356d054fca405f1232baa114b34e1b8addd68960da4",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 52,
+      "question": "A narrator whose reliability the reader has reason to doubt is called:",
+      "options": [
+        "Omniscient",
+        "Intrusive only",
+        "Objective",
+        "Unreliable"
+      ],
+      "answerIndex": 3,
+      "explanation": "An unreliable narrator's account is questionable in accuracy, honesty or interpretation.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "20a953345a8076c87f4119569ea4fc6ec8648f41976256e78df3f9dfb0fe5ebb",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 53,
+      "question": "A story within another story is an example of:",
+      "options": [
+        "Frame narrative",
+        "Free verse",
+        "Objective correlative",
+        "Interior monologue"
+      ],
+      "answerIndex": 0,
+      "explanation": "A frame narrative encloses one or more inner narratives.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "065b35591583c3725dddb55a34b82ccfc2f784c08fc51b720d85ca5193926322",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 54,
+      "question": "The chronological sequence of events reconstructed by a reader is often called:",
+      "options": [
+        "Sjuzhet",
+        "Fabula",
+        "Focalisation",
+        "Metafiction"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fabula refers to the story events in chronological and causal order.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "23bfae934fe2be5cf65bce82a135876a54220f70e76c6676625019dbcfe416e0",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 55,
+      "question": "The artistic arrangement of events in a narrative is called:",
+      "options": [
+        "Fabula",
+        "Diegesis",
+        "Sjuzhet",
+        "Mimesis"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sjuzhet (also spelled syuzhet) is the plot's presentation or arrangement.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "9ac064d59cf732463b606fba2b3896ba62f80cda96a45a8210e23fa2f30fd4ac",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 56,
+      "question": "A flashback is technically known as:",
+      "options": [
+        "Prolepsis",
+        "Metalepsis",
+        "Ellipsis",
+        "Analepsis"
+      ],
+      "answerIndex": 3,
+      "explanation": "Analepsis is a movement back to an earlier event.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "4d5bd4bd5387733958d9da397a325221c0c3e09b2198d9569352f607c601343d",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 57,
+      "question": "A flash-forward or anticipation of a later event is:",
+      "options": [
+        "Prolepsis",
+        "Analepsis",
+        "Analogy",
+        "Parody"
+      ],
+      "answerIndex": 0,
+      "explanation": "Prolepsis anticipates a future event in the narrative.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "cdcf4311313b997eba88fadd6f199a9363826f6b0a0db36a4feaff4b04bb387d",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 58,
+      "question": "Metafiction is fiction that:",
+      "options": [
+        "Avoids all references to language",
+        "Draws attention to its own constructed nature",
+        "Uses only historical documents",
+        "Has no narrator"
+      ],
+      "answerIndex": 1,
+      "explanation": "Metafiction foregrounds its status as a made narrative.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "5778d237c87c56eeec5932c04b596adc1f0a46c110297d25e1cd8e9b80dcc62f",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 59,
+      "question": "A Bildungsroman principally traces:",
+      "options": [
+        "A detective's solution to a crime",
+        "A sequence of supernatural events",
+        "The development or formation of a protagonist",
+        "A journey through the underworld"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bildungsroman means a novel of formation or development.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
+      "id": "3c7ca9b6a1021007ac25d0da9b13330e2246b553d4a45fa7141974d48f688eea",
+      "file": "ugc-net-paper-2-course/modules/module-03-fiction-60-question-test.html",
+      "number": 60,
+      "question": "Magical realism typically:",
+      "options": [
+        "Rejects all realistic settings",
+        "Uses only supernatural horror",
+        "Avoids cultural history",
+        "Presents magical events as part of an otherwise realistic world"
+      ],
+      "answerIndex": 3,
+      "explanation": "Magical realism integrates extraordinary elements into an everyday, recognisable world.",
+      "topic": "Narrative terms",
+      "status": "pending"
+    },
+    {
       "id": "ab97ba86d85e937a8feeed6335b44e6421dd622fb1518afb34d39325ae83a5ed",
       "file": "ugc-net-paper-one/grand-mock-examination.html",
       "number": 1,
