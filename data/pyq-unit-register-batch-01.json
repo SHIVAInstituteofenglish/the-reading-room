@@ -4018,9 +4018,11 @@
       ],
       "answer": 1,
       "explanation": "B is the intended correct answer: Saul Bellow wrote *Herzog* (1964). Coetzee wrote *Disgrace*, while Rushdie wrote *Shame*. Jelinek’s novel is usually published in English as *The Piano Teacher*, not *The Pianist*.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Chaucer's verse romance and rhyme-royal stanza form."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#2",
@@ -4037,8 +4039,10 @@
       "answer": 0,
       "explanation": "Ralph Ellison’s *Invisible Man* is narrated by an unnamed African-American protagonist. His anonymity is central to the novel’s exploration of social invisibility and identity.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Ellison's novel and its unnamed narrator."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#3",
@@ -4054,9 +4058,11 @@
       ],
       "answer": 0,
       "explanation": "*Endgame* (1957) is Beckett’s absurdist play. The other plays are by Ben Jonson, Bertolt Brecht and Henrik Ibsen.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Beckett's modern absurdist play."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#4",
@@ -4073,8 +4079,10 @@
       "answer": 3,
       "explanation": "Willy Loman is the ageing salesman at the centre of Arthur Miller’s *Death of a Salesman* (1949).",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Willy Loman as a dramatic character in Miller's play."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#5",
@@ -4091,8 +4099,10 @@
       "answer": 2,
       "explanation": "Sean O’Casey’s 1926 play is set during the 1916 Easter Rising in Dublin.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "O'Casey's Irish historical drama."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#6",
@@ -4109,8 +4119,10 @@
       "answer": 0,
       "explanation": "The poem is generally published simply as *Absalom and Achitophel* (1681); the supplied alternatives do not give a reliable formal subtitle.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Dryden's Absalom and Achitophel is a verse satire; the no-subtitle option is the intended response."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#7",
@@ -4127,8 +4139,10 @@
       "answer": 3,
       "explanation": "Addison and Steele are central periodical essayists, especially through *The Tatler* and *The Spectator*. Swift contributed to periodical writing; Lancelot Andrewes was a theologian and preacher.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Periodical essayists and the history of English prose periodicals."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#8",
@@ -4145,8 +4159,10 @@
       "answer": 3,
       "explanation": "Evelyn and Pepys are celebrated diarists whose records provide vivid accounts of seventeenth-century English life.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Evelyn's and Pepys's diaries as life-writing prose."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#9",
@@ -4162,9 +4178,11 @@
       ],
       "answer": 2,
       "explanation": "Butler’s mock-heroic satire draws on the burlesque structure and comic treatment of chivalric idealism in Cervantes’s *Don Quixote*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Hudibras is a mock-heroic satirical poem."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#10",
@@ -4180,9 +4198,11 @@
       ],
       "answer": 1,
       "explanation": "John Milton is frequently placed at the culmination of Renaissance Christian humanism, combining classical learning with Protestant theological and political concerns.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Milton's place in Renaissance humanist and religious intellectual history."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#11",
@@ -4198,9 +4218,11 @@
       ],
       "answer": 2,
       "explanation": "The novel’s oral storytelling frame and Gandhi-inspired village narrative draw on the conventions and idiom of the *Ramayana* and the traditional Indian puranic narrator.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Raja Rao's Indian English novel Kanthapura."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#12",
@@ -4216,9 +4238,11 @@
       ],
       "answer": 3,
       "explanation": "Arundhati Roy’s *The Algebra of Infinite Justice* (2002) is a collection of essays. *The City of Djinns* is by William Dalrymple, *The English Patient* by Michael Ondaatje, and *The Trotter-Nama* by I. Allan Sealy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Roy's collection of political and cultural essays."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#13",
@@ -4234,9 +4258,11 @@
       ],
       "answer": 2,
       "explanation": "The statement is associated with Wole Soyinka, who used it in a debate about African literature and the limits of prescriptive cultural nationalism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Soyinka's intervention in debates about African literary culture."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#14",
@@ -4252,9 +4278,11 @@
       ],
       "answer": 0,
       "explanation": "The Jindyworobak movement was an Australian literary movement that sought to engage with Indigenous Australian culture, language and landscape.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Jindyworobak movement in Australian literary culture."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#15",
@@ -4271,8 +4299,10 @@
       "answer": 3,
       "explanation": "The Montreal group, including A. J. M. Smith and F. R. Scott, helped promote modernist poetry in Canada.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Montreal Group's contribution to Canadian modernist poetry."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#16",
@@ -4288,9 +4318,11 @@
       ],
       "answer": 2,
       "explanation": "The “Abyssinian maid” appears in “Kubla Khan”, where she plays a dulcimer and sings of Mount Abora.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of an image in Coleridge's poem Kubla Khan."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#17",
@@ -4307,8 +4339,10 @@
       "answer": 2,
       "explanation": "Coleridge attributes this active dissolving and recreative power to the secondary imagination, which transforms and reshapes experience.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Coleridge's distinction between primary and secondary imagination in Biographia Literaria."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#18",
@@ -4324,9 +4358,11 @@
       ],
       "answer": 0,
       "explanation": "The question is from William Blake’s “The Tyger” in *Songs of Experience*, which juxtaposes the tiger’s fearful power with the innocence of the Lamb.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of a line in Blake's poem The Tyger."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#19",
@@ -4343,8 +4379,10 @@
       "answer": 3,
       "explanation": "Charles Lamb’s *Essays of Elia* are familiar, personal essays blending reminiscence, humour, sentiment and observation.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Lamb's familiar personal essays."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#20",
@@ -4361,8 +4399,10 @@
       "answer": 2,
       "explanation": "Sir Walter Scott is a major pioneer of the historical novel, with works such as *Waverley* and *Ivanhoe*.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Walter Scott's historical romances and the development of the novel."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#21",
@@ -4379,8 +4419,10 @@
       "answer": 0,
       "explanation": "Stanley Fish is associated with reader-response criticism and interpretive communities. Derrida is associated with deconstruction; Frye with archetypal criticism; Richards with Practical Criticism.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Stanley Fish and reader-response criticism, a post-war theoretical approach."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#22",
@@ -4396,9 +4438,11 @@
       ],
       "answer": 1,
       "explanation": "Bharata is traditionally credited with the *Nāṭyaśāstra*. Ānandavardhana wrote *Dhvanyāloka*; Kuntaka developed vakrokti; Bhāmaha wrote *Kāvyālaṅkāra*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Bharata and the Sanskrit critical treatise Nāṭyaśāstra."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#23",
@@ -4415,8 +4459,10 @@
       "answer": 1,
       "explanation": "New Criticism became influential earlier in the twentieth century; structuralism developed later, followed by deconstruction and the major institutionalisation of reader-response approaches. The last two overlap historically.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Historical sequence of schools of literary criticism."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#24",
@@ -4432,9 +4478,11 @@
       ],
       "answer": 2,
       "explanation": "Peripeteia is the reversal or turning point in the course of the action in Aristotelian tragedy. Anagnorisis means recognition.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Aristotelian terminology in classical literary criticism."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#25",
@@ -4450,9 +4498,11 @@
       ],
       "answer": 3,
       "explanation": "Elaine Showalter uses gynocriticism for the study of women as writers, including women’s literary traditions, themes and forms.",
-      "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Showalter's gynocriticism as feminist literary theory."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#26",
@@ -4469,8 +4519,10 @@
       "answer": 0,
       "explanation": "*Vanity Fair* (1847–48) precedes *Henry Esmond* (1852), *Middlemarch* (1871–72) and *The Return of the Native* (1878).",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Publication chronology of Victorian novels."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#27",
@@ -4486,9 +4538,11 @@
       ],
       "answer": 1,
       "explanation": "Victoria became queen in 1837 and reigned until her death in 1901.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Victorian period and British cultural-literary history."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#28",
@@ -4504,9 +4558,11 @@
       ],
       "answer": 2,
       "explanation": "The supplied key points to form and design. The item is thinly sourced: Pre-Raphaelite poetry is more broadly associated with pictorial detail, sensuous imagery, medievalism and formal craftsmanship; the wording does not define a uniquely established critical formula.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "low",
+      "classification_method": "manual-question-review",
+      "review_note": "The source's single phrase 'form and design' is too broad and thinly supported as a defining account of Pre-Raphaelite poetry. Retain for source review rather than treating the keyed answer as established."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#29",
@@ -4522,9 +4578,11 @@
       ],
       "answer": 3,
       "explanation": "Bertha Mason in Charlotte Brontë’s *Jane Eyre* (1847) became the central figure in Sandra Gilbert and Susan Gubar’s feminist study *The Madwoman in the Attic* (1979).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Gilbert and Gubar's feminist critical concept and its literary source."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#30",
@@ -4541,8 +4599,10 @@
       "answer": 1,
       "explanation": "The intended answer is Carlyle, whose social criticism anticipated debates about industrial modernity. The exact epithet is not securely traceable to a single primary source, so this item is flagged for thin sourcing.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "low",
+      "classification_method": "manual-question-review",
+      "review_note": "The epithet 'prophet of modern society' is not securely sourced to a primary authority. The intended answer may be Carlyle, but the attribution needs source verification."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#31",
@@ -4558,9 +4618,11 @@
       ],
       "answer": 2,
       "explanation": "The Haberdasher and Tapiser (tapestry-maker) belong to the guildsmen group, and the Summoner is another pilgrim. A blacksmith is not listed among Chaucer’s pilgrims.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Chaucer's pilgrim catalogue as medieval literary and social history."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#32",
@@ -4577,8 +4639,10 @@
       "answer": 1,
       "explanation": "Bosola is the malcontent and agent of the Duchess’s brothers in John Webster’s *The Duchess of Malfi*; he ultimately participates in the murderous plot.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Bosola's role in Webster's Jacobean tragedy."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#33",
@@ -4594,9 +4658,11 @@
       ],
       "answer": 0,
       "explanation": "The life of Christ is central to many mystery cycles, but the New Testament is a broader category that also includes those narratives. Since A is contained within B, the single-answer stem is defective; A is retained as the narrower intended answer and the item is flagged.",
-      "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "low",
+      "classification_method": "manual-question-review",
+      "review_note": "The New Testament includes the life of Christ, so options A and B overlap. The single-answer item is defective; source review required."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#34",
@@ -4617,7 +4683,9 @@
       "explanation": "More than one option fits. Spenser draws on the Italian romance tradition, especially Ariosto’s *Orlando Furioso*, and also adapts Arthurian material associated with Malory’s *Le Morte d’Arthur*. Both C and D are therefore accepted; the item is flagged and either response earns full credit.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "low",
+      "classification_method": "manual-question-review",
+      "review_note": "Both Malory's Le Morte d'Arthur and Ariosto's Orlando Furioso are plausible influences on The Faerie Queene. The source itself accepts two answers; do not force a single primary answer."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#35",
@@ -4633,9 +4701,11 @@
       ],
       "answer": 2,
       "explanation": "The conventional approximate sequence is *Hamlet* (c. 1600–01), *Othello* (c. 1603–04), *King Lear* (c. 1605–06) and *Macbeth* (c. 1606). Dating is approximate and some scholarly chronologies overlap.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Chronology of Shakespeare's tragedies."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#36",
@@ -4651,9 +4721,11 @@
       ],
       "answer": 1,
       "explanation": "Pope’s neoclassical precepts draw especially on Horace’s *Ars Poetica*, alongside classical critical traditions more broadly.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Pope's neoclassical critical debt to Horace."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#37",
@@ -4669,9 +4741,11 @@
       ],
       "answer": 2,
       "explanation": "The satire attacks religious dogmatism, sectarian disputes and superstition through its allegory of the three brothers.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Swift's prose satire and its treatment of religious dogma."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#38",
@@ -4687,9 +4761,11 @@
       ],
       "answer": 2,
       "explanation": "Johnson founded and wrote much of *The Rambler*, published twice weekly from 1750 to 1752.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Johnson's periodical essay series The Rambler."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#39",
@@ -4705,9 +4781,11 @@
       ],
       "answer": 1,
       "explanation": "Edmund Burke criticised the French Revolution in *Reflections on the Revolution in France* (1790), warning against abstract political schemes and unrestrained revolutionary change.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Burke's political thought and response to the French Revolution."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#40",
@@ -4724,8 +4802,10 @@
       "answer": 3,
       "explanation": "“Call me Ishmael” is the famous opening sentence of Herman Melville’s *Moby-Dick* (1851).",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Melville's American novel Moby-Dick."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#41",
@@ -4742,8 +4822,10 @@
       "answer": 0,
       "explanation": "Ginsberg acknowledged Walt Whitman as a major precursor, especially in expansive free verse, catalogues and a prophetic voice addressing America.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Ginsberg's poetic inheritance from Whitman."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#42",
@@ -4760,8 +4842,10 @@
       "answer": 2,
       "explanation": "Michael Ondaatje was born in Sri Lanka and migrated to Canada; his writing is frequently discussed in relation to diaspora and transnational identity.",
       "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Ondaatje's Sri Lankan-Canadian diasporic identity and writing."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#43",
@@ -4777,9 +4861,11 @@
       ],
       "answer": 3,
       "explanation": "The source options do not include the correct author. The film is based primarily on Isak Dinesen’s memoir *Out of Africa* (1937), the pen name of Danish author Karen Blixen. Option D has been supplied as an editorial correction; the item remains flagged so candidates can see the original defect.",
-      "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "low",
+      "classification_method": "manual-question-review",
+      "review_note": "The supplied original options do not contain the memoir's author. The dataset explanation inserts an editorial correction (Isak Dinesen/Karen Blixen); verify against the original paper before scoring."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#44",
@@ -4795,9 +4881,11 @@
       ],
       "answer": 3,
       "explanation": "The foundational 1989 study *The Empire Writes Back: Theory and Practice in Post-Colonial Literatures* was written by Bill Ashcroft, Gareth Griffiths and Helen Tiffin.",
-      "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Empire Writes Back is a foundational postcolonial theoretical work."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#45",
@@ -4813,9 +4901,11 @@
       ],
       "answer": 2,
       "explanation": "Antonin Artaud proposed the Theatre of Cruelty, seeking an intense theatrical experience that would challenge audiences beyond conventional dialogue and realism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Artaud's theory of theatre and dramatic practice."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#46",
@@ -4831,9 +4921,11 @@
       ],
       "answer": 3,
       "explanation": "A cento is a poem composed by assembling lines or passages taken from other poems, often by one or more poets. The source transcription’s “particle” is a corrupted form; the intended term is “cento”. The answer is D, and the item is flagged for the defective printed/transcribed stem.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "low",
+      "classification_method": "manual-question-review",
+      "review_note": "The stem is corrupted ('particle' instead of 'cento'). Preserve the item for source review and verify the original wording."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#47",
@@ -4850,8 +4942,10 @@
       "answer": 1,
       "explanation": "The statement appears self-contradictory: artful care is used to appear unaffected. This is a paradox.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Paradox as a poetic device illustrated by a verse quotation."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#48",
@@ -4868,8 +4962,10 @@
       "answer": 2,
       "explanation": "A trochee has the pattern stressed–unstressed ( / × ). An iamb reverses the pattern ( × / ).",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of a trochaic metrical foot."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#49",
@@ -4886,8 +4982,10 @@
       "answer": 3,
       "explanation": "The Spenserian sonnet uses interlocking quatrains: abab bcbc cdcd ee. The linked rhyme carries through the three quatrains before the closing couplet.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "The Spenserian sonnet's interlocking rhyme scheme."
     },
     {
       "source_id": "ugc-net-english-june-2006-paper-ii.html#50",
@@ -4903,9 +5001,11 @@
       ],
       "answer": 0,
       "explanation": "Metonymy substitutes something closely associated with an institution for the institution itself: “the Crown” stands for the monarchy or sovereign authority.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Metonymy as a rhetorical and semantic figure."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#1",
