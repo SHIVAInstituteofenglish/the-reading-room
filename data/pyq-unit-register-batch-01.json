@@ -5021,9 +5021,11 @@
       ],
       "answer": 1,
       "explanation": "The title of William Faulkner’s novel comes from Macbeth’s “Tomorrow” soliloquy: life is described as a tale told by an idiot, full of sound and fury, signifying nothing.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Faulkner novel; fiction."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#2",
@@ -5039,9 +5041,11 @@
       ],
       "answer": 0,
       "explanation": "Pecola Breedlove is the young Black girl at the centre of Toni Morrison’s The Bluest Eye (1970).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Character identification in Morrison’s novel."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#3",
@@ -5057,9 +5061,11 @@
       ],
       "answer": 3,
       "explanation": "Virginia Woolf was a central member of the Bloomsbury Group, a circle of writers, artists and intellectuals active in early twentieth-century Britain.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Bloomsbury Group as a literary-cultural circle."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#4",
@@ -5075,9 +5081,11 @@
       ],
       "answer": 1,
       "explanation": "Lucky is one of the principal characters in Samuel Beckett’s Waiting for Godot, alongside Estragon, Vladimir and Pozzo.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Character identification in Beckett’s play."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#5",
@@ -5093,9 +5101,11 @@
       ],
       "answer": 2,
       "explanation": "Eliot writes this of John Donne in “The Metaphysical Poets” (1921), describing the immediacy with which Donne experienced thought.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Eliot’s critical essay on Donne."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#6",
@@ -5111,9 +5121,11 @@
       ],
       "answer": 0,
       "explanation": "Part IV is “A Voyage to the Country of the Houyhnhnms,” the final voyage in Swift’s Gulliver’s Travels.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Swift’s prose fiction."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#7",
@@ -5129,9 +5141,11 @@
       ],
       "answer": 3,
       "explanation": "The Tatler was founded by Richard Steele in 1709; Joseph Addison became a major contributor and collaborator.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "The Tatler as an eighteenth-century periodical prose work."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#8",
@@ -5148,8 +5162,10 @@
       "answer": 1,
       "explanation": "Locke investigates the origin, nature, limits and certainty of human knowledge and understanding.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Locke’s philosophical prose treatise."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#9",
@@ -5166,8 +5182,10 @@
       "answer": 2,
       "explanation": "The term refers to the comedy of the period following the Restoration of the English monarchy in 1660.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Restoration comedy and drama history."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#10",
@@ -5183,9 +5201,11 @@
       ],
       "answer": 0,
       "explanation": "The line opens Pope’s Epistle to Dr. Arbuthnot (1735), a satirical poem addressed to his physician and friend.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of Pope’s satirical poem."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#11",
@@ -5201,9 +5221,11 @@
       ],
       "answer": 3,
       "explanation": "The statement is associated with Raja Rao’s preface to Kanthapura, where he reflects on the challenge of expressing an Indian sensibility in English.",
-      "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Raja Rao’s reflection on Indian English expression."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#12",
@@ -5219,9 +5241,11 @@
       ],
       "answer": 1,
       "explanation": "Love in the Time of Cholera is by Gabriel García Márquez. The Autumn of the Patriarch is also by García Márquez; The Tin Drum is by Günter Grass; Beloved is by Toni Morrison.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Author–novel identification."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#13",
@@ -5237,9 +5261,11 @@
       ],
       "answer": 2,
       "explanation": "Buchi Emecheta did not receive the Nobel Prize in Literature. Morrison (1993), Gordimer (1991) and Lessing (2007) were Nobel laureates.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Women writers and international literary-cultural recognition."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#14",
@@ -5255,9 +5281,11 @@
       ],
       "answer": 0,
       "explanation": "Margaret Laurence was a Canadian novelist. David Malouf, Mudrooroo (Colin Johnson) and Peter Carey are associated with Australian literature.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "National literary traditions and Australian/Canadian authorship."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#15",
@@ -5273,9 +5301,11 @@
       ],
       "answer": 3,
       "explanation": "The Tulsi family’s imposing residence is Hanuman House, a central setting in V. S. Naipaul’s novel.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Naipaul’s novel and its setting."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#16",
@@ -5291,9 +5321,11 @@
       ],
       "answer": 1,
       "explanation": "Samuel Taylor Coleridge gives this definition of the secondary imagination in Chapter XIII of Biographia Literaria (1817).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Coleridge’s theoretical/critical prose in Biographia Literaria."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#17",
@@ -5309,9 +5341,11 @@
       ],
       "answer": 2,
       "explanation": "“Tyger Tyger, burning bright, / In the forests of the night” leads into Blake’s famous question about “fearful symmetry” in “The Tyger.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of Blake’s poem."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#18",
@@ -5327,9 +5361,11 @@
       ],
       "answer": 0,
       "explanation": "John Keats coined Negative Capability in an 1817 letter, describing the ability to dwell in uncertainty without demanding a definitive rational resolution.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Keats’s critical concept of Negative Capability."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#19",
@@ -5346,8 +5382,10 @@
       "answer": 3,
       "explanation": "Edward Gibbon (1737–1794), author of The History of the Decline and Fall of the Roman Empire, belongs chiefly to the eighteenth-century Enlightenment.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Romantic-period prose writers."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#20",
@@ -5363,9 +5401,11 @@
       ],
       "answer": 2,
       "explanation": "The elopement plot is associated with Gretna Green, the Scottish border village famous for runaway marriages. In the novel, the pair are eventually found in London.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Plot detail from Austen’s novel."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#21",
@@ -5381,9 +5421,11 @@
       ],
       "answer": 1,
       "explanation": "Jacques Derrida is centrally associated with deconstruction. Frye is associated with archetypal criticism, Richards with practical criticism, and Eagleton with Marxist criticism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Deconstruction as a post-war theoretical movement."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#22",
@@ -5404,7 +5446,9 @@
       "explanation": "This question is defective as a single-answer MCQ: both Vāmana–Kavyalankara and Mammaṭa–Kavyaprakasha are valid pairings. The test accepts either B or C. Abhinavagupta is associated with Locana, his commentary on Dhvanyaloka; Bharata is associated with the Natyashastra.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "review",
+      "classification_method": "manual-question-review",
+      "review_note": "Multiple valid thinker–text pairings; retain source-review flag."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#23",
@@ -5421,8 +5465,10 @@
       "answer": 0,
       "explanation": "The expected broad sequence places Structuralism first and New Historicism last. The relative emergence of Deconstruction and Reader-Response overlaps, so the chronology is a simplified examination convention rather than an absolute boundary.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Sequence of critical schools; retained in literary criticism pending finer theory distinction."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#24",
@@ -5438,9 +5484,11 @@
       ],
       "answer": 3,
       "explanation": "Hamartia is the error or mistake associated with the tragic protagonist in Aristotle’s Poetics; it is not the same as peripeteia (reversal) or catharsis (purgation).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Aristotelian critical terminology."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#25",
@@ -5457,8 +5505,10 @@
       "answer": 1,
       "explanation": "Elaine Showalter introduced gynocriticism in “Towards a Feminist Poetics” (1979), referring to the study of women as writers and the history of women’s literary production.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Showalter’s feminist critical concept."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#26",
@@ -5474,9 +5524,11 @@
       ],
       "answer": 2,
       "explanation": "By birth chronology, William Makepeace Thackeray (1811) precedes the Brontë siblings (born 1816–1820), George Eliot (1819) and Dante Gabriel Rossetti (1828). The overlap between the Brontës and Eliot means the ordering is approximate.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Chronology of nineteenth-century literary-cultural figures; broad literary history."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#27",
@@ -5493,8 +5545,10 @@
       "answer": 0,
       "explanation": "The famous opening is from Charles Dickens’s A Tale of Two Cities (1859), set during the French Revolution.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Dickens novel identification."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#28",
@@ -5511,8 +5565,10 @@
       "answer": 1,
       "explanation": "The polemical label “Fleshly School” was used by Robert Buchanan in an 1871 attack on the poetry associated particularly with Dante Gabriel Rossetti and the Pre-Raphaelite circle.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Poetic movement and the ‘Fleshly School’ controversy."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#29",
@@ -5528,9 +5584,11 @@
       ],
       "answer": 3,
       "explanation": "The opening of Matthew Arnold’s “Dover Beach” (1867) is “The sea is calm tonight.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of Arnold’s poem."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#30",
@@ -5547,8 +5605,10 @@
       "answer": 0,
       "explanation": "Gothic is a term used in both literature and architecture. Gothic fiction developed in the eighteenth century, drawing on the atmosphere and features associated with medieval Gothic buildings.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Gothic fiction as a literary genre."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#31",
@@ -5564,9 +5624,11 @@
       ],
       "answer": 2,
       "explanation": "Chaucer describes the Wife of Bath as gap-toothed, a detail traditionally associated with her bold and worldly character.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Chaucer’s poetic work and character."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#32",
@@ -5587,7 +5649,9 @@
       "explanation": "This item has more than one defensible answer. Volpone is a satirical city comedy, not a revenge tragedy; Gorboduc is an early English political tragedy, not conventionally classified as a revenge tragedy. The quiz accepts either B or D.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "review",
+      "classification_method": "manual-question-review",
+      "review_note": "More than one defensible answer; retain source-review flag."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#33",
@@ -5603,9 +5667,11 @@
       ],
       "answer": 3,
       "explanation": "Medieval miracle plays dramatise the lives and deeds of saints and accounts of miracles; mystery plays, by contrast, draw on biblical narratives.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Medieval miracle-play tradition."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#34",
@@ -5621,9 +5687,11 @@
       ],
       "answer": 2,
       "explanation": "The Red Cross Knight is the Knight of Holiness and represents the virtue of Holiness, closely associated with the Christian faith and truth. Of the supplied options, Truth is the closest answer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Spenser’s epic poem and allegorical character."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#35",
@@ -5639,9 +5707,11 @@
       ],
       "answer": 0,
       "explanation": "The lines occur in Macbeth, Act 1, Scene 3, as Macbeth reflects on the witches’ prophecy and the possibility of becoming king.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of a passage in Shakespearean drama."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#36",
@@ -5657,9 +5727,11 @@
       ],
       "answer": 1,
       "explanation": "Ars Poetica, also known as Epistula ad Pisones, is a verse epistle on poetry by the Roman poet Horace.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Horace’s poetics and classical literary criticism."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#37",
@@ -5675,9 +5747,11 @@
       ],
       "answer": 3,
       "explanation": "Cowley is the name of a poet, Abraham Cowley, whose life Johnson wrote. The other options refer to Johnson’s critical and biographical writings; the question’s wording is imprecise because “Cowley” alone is not a work title.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Johnson’s prose-critical and biographical writings."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#38",
@@ -5694,8 +5768,10 @@
       "answer": 1,
       "explanation": "E. M. Forster praised Robinson Crusoe as Defoe’s finest novel, valuing its narrative power and convincing presentation of experience.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Defoe’s novel."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#39",
@@ -5711,9 +5787,11 @@
       ],
       "answer": 2,
       "explanation": "Burke’s Reflections on the Revolution in France (1790) criticises the Revolution and defends inherited institutions and gradual political change.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Burke’s political-philosophical prose treatise."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#40",
@@ -5729,9 +5807,11 @@
       ],
       "answer": 1,
       "explanation": "The line is associated with Ernest Hemingway’s The Old Man and the Sea (1952), in which Santiago’s struggle distinguishes physical destruction from spiritual defeat.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Hemingway novel identification."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#41",
@@ -5748,8 +5828,10 @@
       "answer": 0,
       "explanation": "Robert Frost is strongly identified with New England through his life, settings and poetry, although he was born in San Francisco.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Identification of Frost as a poet."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#42",
@@ -5765,9 +5847,11 @@
       ],
       "answer": 3,
       "explanation": "The Zoo Story is a one-act play by Edward Albee, not Tennessee Williams. The other three are major Williams plays.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Modern American drama."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#43",
@@ -5788,7 +5872,9 @@
       "explanation": "Survival: A Thematic Guide to Canadian Literature (1972) examines recurring themes in Canadian writing, especially the central metaphor of survival.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "review",
+      "classification_method": "manual-question-review",
+      "review_note": "Both descriptions may fit Survival; retain source-review flag."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#44",
@@ -5804,9 +5890,11 @@
       ],
       "answer": 2,
       "explanation": "The Negritude movement is associated with Francophone writers including Aimé Césaire and Léopold Sédar Senghor; Césaire is generally credited with coining the term.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Negritude as an African/Francophone cultural-literary movement."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#45",
@@ -5823,8 +5911,10 @@
       "answer": 0,
       "explanation": "Brecht’s epic theatre developed in dialogue with Erwin Piscator’s political and documentary theatre, particularly its use of projection, montage and direct political address.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Brechtian theatre and dramatic practice."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#46",
@@ -5840,9 +5930,11 @@
       ],
       "answer": 1,
       "explanation": "The dramatic relationship is structured by irony: the audience recognises Iago’s deception while Othello increasingly trusts him. The question is broad, but irony is the best fit among the options.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "classification_method": "manual-question-review",
+      "review_note": "Dramatic irony in Shakespeare’s Othello."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#47",
@@ -5858,9 +5950,11 @@
       ],
       "answer": 2,
       "explanation": "An iamb has the pattern unstressed–stressed (˘ /), as in the natural rhythm of “aLONE.” A trochee reverses the pattern.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Prosodic metre."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#48",
@@ -5877,8 +5971,10 @@
       "answer": 0,
       "explanation": "The Shakespearean sonnet consists of three quatrains and a concluding couplet: abab cdcd efef gg.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Sonnet form and rhyme scheme."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#49",
@@ -5894,9 +5990,11 @@
       ],
       "answer": 3,
       "explanation": "“The Bench” names the judiciary by association with the seat occupied by judges. This is metonymy, substituting a related institution or object for the people who represent it.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Metonymy as a figure of language."
     },
     {
       "source_id": "ugc-net-english-december-2006-paper-ii.html#50",
@@ -5912,9 +6010,11 @@
       ],
       "answer": 1,
       "explanation": "Gerard Manley Hopkins’s sprung rhythm permits a foot to begin with a stressed syllable and contain a varying number of unstressed syllables. The description in the question points to his distinctive sprung rhythm.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "classification_method": "manual-question-review",
+      "review_note": "Hopkins’s poetic metre and prosody."
     },
     {
       "source_id": "ugc-net-english-june-2007-paper-ii.html#1",
