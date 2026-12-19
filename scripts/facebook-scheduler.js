@@ -40,20 +40,19 @@ function questionText(q){
   const q=daily.items.find(x=>x.status==="pending");
   if(!q){console.log("No pending daily questions.");return;}
   const answerFile=path.join(DIR,"answer-"+q.id+".json");
-  if(fs.existsSync(answerFile))throw Error("Answer already queued for "+q.id+"; refusing duplicate question post.");
   const answer=fs.existsSync(answerFile)?JSON.parse(fs.readFileSync(answerFile,"utf8")):{...q,kind:"answer",dueAt:new Date(Date.now()+FOUR_HOURS).toISOString(),facebookAnswerPosts:{}};
   q.facebookQuestionPosts=q.facebookQuestionPosts||{};
   answer.facebookQuestionPosts=q.facebookQuestionPosts;
   ensureQueue();
-  await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveDaily(daily);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");});
+  await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveDaily(daily);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");});
   q.status="published";q.publishedAt=q.publishedAt||new Date().toISOString();
   answer.publishedAt=q.publishedAt;
-  fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\\n");
+  fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");
   saveDaily(daily);console.log("Published daily question to all five Pages:",q.id,"; answer due in four hours.");return;
  }
  if(mode==="publish-due"){
   ensureQueue();const pending=fs.readdirSync(DIR).filter(n=>n.startsWith("answer-")&&n.endsWith(".json")).sort();let count=0;
-  for(const name of pending){const file=path.join(DIR,name);const q=JSON.parse(fs.readFileSync(file,"utf8"));if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\\n");});fs.unlinkSync(file);count++;}
+  for(const name of pending){const file=path.join(DIR,name);const q=JSON.parse(fs.readFileSync(file,"utf8"));if(!Number.isFinite(Date.parse(q.dueAt))||Date.parse(q.dueAt)>Date.now())continue;q.facebookAnswerPosts=q.facebookAnswerPosts||{};await postToPages(answerText(q),{},q.facebookAnswerPosts,async posts=>{q.facebookAnswerPosts=posts;fs.writeFileSync(file,JSON.stringify(q,null,2)+"\n");});fs.unlinkSync(file);count++;}
   console.log("Published and removed",count,"due answer(s).");return;
  }
  throw Error("Use enqueue-daily, publish-daily, or publish-due.");
