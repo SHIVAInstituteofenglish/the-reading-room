@@ -66,6 +66,7 @@ jobs:
           FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
         run: node scripts/youtube-facebook-publisher.js publish-one
       - name: Save publishing progress
+        if: always()
         run: |
           if [ -n "$(git status --porcelain youtube-facebook-queue.json)" ]; then
             git config user.name "github-actions[bot]"
