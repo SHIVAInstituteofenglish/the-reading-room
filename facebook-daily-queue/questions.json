@@ -12304,7 +12304,15 @@
       "answerIndex": 0,
       "explanation": "",
       "topic": "",
-      "status": "pending"
+      "status": "published",
+      "facebookQuestionPosts": {
+        "THESIBABRATA": "563494620185080_122216375816802793",
+        "TEAM_TIME": "255943204862250_1634931245340526",
+        "TIME_ALUMNI": "2246286315421423_1497650929145128",
+        "MY_INSPIRATION": "391899561195313_1509611384613402",
+        "SIBABRATA_NAYAK": "868185720004127_1582130110600770"
+      },
+      "publishedAt": "2026-12-19T17:37:00.555Z"
     },
     {
       "id": "1ac6c279c381663ba2b3ede84a39db130d809fe4eb3799edbb3023ce2ee8cd53",
