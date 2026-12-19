@@ -47,6 +47,7 @@ function questionText(q){
   await postToPages(questionText(q),{},q.facebookQuestionPosts,async posts=>{q.facebookQuestionPosts=posts;answer.facebookQuestionPosts=posts;saveDaily(daily);fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");});
   q.status="published";q.publishedAt=q.publishedAt||new Date().toISOString();
   answer.publishedAt=q.publishedAt;
+  answer.dueAt=new Date(Date.now()+FOUR_HOURS).toISOString();
   fs.writeFileSync(answerFile,JSON.stringify(answer,null,2)+"\n");
   saveDaily(daily);console.log("Published daily question to all five Pages:",q.id,"; answer due in four hours.");return;
  }
