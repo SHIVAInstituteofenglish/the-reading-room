@@ -196,6 +196,7 @@ jobs:
           FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
         run: node scripts/facebook-scheduler.js publish-due
       - name: Save answer queue updates
+        if: always()
         run: |
           if [ -n "$(git status --porcelain facebook-queue)" ]; then
             git config user.name "github-actions[bot]"
