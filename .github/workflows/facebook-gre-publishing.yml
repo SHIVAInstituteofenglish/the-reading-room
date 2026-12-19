@@ -2,7 +2,7 @@ name: Facebook GRE vocabulary publishing
 
 on:
   schedule:
-    - cron: "30 14 * * *"
+    - cron: "30 0 * * *"
     - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   publish-gre-question:
-    if: (github.event_name == 'schedule' && github.event.schedule == '30 14 * * *') || (github.event_name == 'workflow_dispatch' && inputs.publish_now == true)
+    if: (github.event_name == 'schedule' && github.event.schedule == '30 0 * * *') || (github.event_name == 'workflow_dispatch' && inputs.publish_now == true)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
