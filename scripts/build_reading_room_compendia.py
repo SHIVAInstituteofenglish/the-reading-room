@@ -30,13 +30,25 @@ PERIODS=[
 ("World Literature",["world literature","african","caribbean","canadian","australian","translation"])]
 def clean(s): return re.sub(r"\s+"," ",html.unescape(s or "")).strip()
 def classify(path,title,text):
- h=(str(path)+" "+title+" "+text[:2500]).lower()
+ h=(str(path)+" "+title).lower()
+ def has(term):
+  return re.search(r"(?<![a-z])"+re.escape(term)+r"(?![a-z])",h) is not None
  for label,keys in PERIODS:
-  if any(k in h for k in keys): return label
- if any(k in h for k in ["criticism","theory","critic","structuralism","feminist","marxist","narratology","orientalism","linguistic","phonetic","syntax","semantics"]): return "Criticism, Theory & Linguistics"
- if any(k in h for k in ["research","ugc-net","ugc net","cat-varc","gre","exam","mock","question","quiz","test"]): return "Research, Examination & Study Resources"
- if any(k in h for k in ["drama","theatre","play","novel","fiction","poem","poetry","prose","essay"]): return "Genre & Text Study — period to be confirmed"
+  if any(has(k) for k in keys): return label
+ if any(has(k) for k in ["criticism","theory","critic","structuralism","feminist","marxist","narratology","orientalism","linguistic","phonetic","syntax","semantics"]): return "Criticism, Theory & Linguistics"
+ if any(has(k) for k in ["research","ugc-net","ugc net","cat-varc","gre","exam","mock","question","quiz","test"]): return "Research, Examination & Study Resources"
+ if any(has(k) for k in ["drama","theatre","play","novel","fiction","poem","poetry","prose","essay"]): return "Genre & Text Study — period to be confirmed"
  return "General Reading Room Resources — classify on review"
+def publication_year(title,text):
+ # Prefer an explicit year in the page title; otherwise use a year adjacent to publication wording.
+ m=re.search(r"\\b(1[0-9]{3}|20[0-2][0-9])\\b",title)
+ if m: return int(m.group(1))
+ patterns=[r"(?:first published|first publication|published in|publication year|publication date|appeared in|issued in)\\D{0,45}(1[0-9]{3}|20[0-2][0-9])",
+           r"(1[0-9]{3}|20[0-2][0-9])\\s+(?:first publication|first published|publication)"]
+ for pat in patterns:
+  m=re.search(pat,text,re.I)
+  if m: return int(m.group(1))
+ return None
 def extract(path):
  soup=BeautifulSoup(path.read_text(encoding="utf-8",errors="replace"),"html.parser")
  for x in soup(["script","style","noscript","svg"]): x.decompose()
@@ -44,13 +56,13 @@ def extract(path):
  heads=list(dict.fromkeys(clean(x.get_text(" ",strip=True)) for x in soup.find_all(["h1","h2","h3","h4"]) if clean(x.get_text(" ",strip=True))))
  paras=[clean(x.get_text(" ",strip=True)) for x in soup.find_all(["p","li"])]
  body=clean(soup.get_text(" ",strip=True))
- return {"path":path.as_posix(),"title":title,"headings":heads[:35],"summary":" ".join(paras[:5])[:1000],"text":body,"soup":soup}
+ return {"path":path.as_posix(),"title":title,"headings":heads[:35],"summary":" ".join(paras[:5])[:1000],"text":body,"year":publication_year(title,body),"soup":soup}
 def discover():
  out=[]
  for p in ROOT.rglob("*.html"):
   if any(part in SKIP for part in p.parts): continue
   x=extract(p); x["period"]=classify(p,x["title"],x["text"]); out.append(x)
- return sorted(out,key=lambda x:(x["period"],x["title"].casefold(),x["path"]))
+ return sorted(out,key=lambda x:(x["period"],x["year"] or 9999,x["title"].casefold(),x["path"]))
 def shade(c,fill):
  pr=c._tc.get_or_add_tcPr(); sh=OxmlElement("w:shd"); sh.set(qn("w:fill"),fill); pr.append(sh)
 def link(p,label,url):
@@ -105,7 +117,7 @@ def master(pages,sha):
   for x in items:
    p=d.add_paragraph(); p.paragraph_format.space_after=Pt(0); p.add_run(x["title"]+"  ").bold=True; link(p,"Open HTML page",SITE+x["path"])
    p=d.add_paragraph(); p.paragraph_format.left_indent=Inches(.18); p.paragraph_format.space_after=Pt(4)
-   p.add_run("Path: "+x["path"]+" | Headings: "+("; ".join(x["headings"][:5]) or "No headings extracted"))
+   p.add_run("Year: "+(str(x["year"]) if x["year"] else "not reliably stated")+" | Path: "+x["path"]+" | Headings: "+("; ".join(x["headings"][:5]) or "No headings extracted"))
    if x["summary"]:
     p=d.add_paragraph(x["summary"][:320]); p.paragraph_format.left_indent=Inches(.18); p.paragraph_format.space_after=Pt(4)
  d.add_heading("Visual aids and assessment standard",1)
@@ -168,7 +180,7 @@ def main():
  pages=discover(); sha=os.getenv("GITHUB_SHA","")
  a=master(pages,sha); b,n=mcqbook(pages,sha)
  manifest={"generated_utc":datetime.now(timezone.utc).isoformat(),"commit":sha,"html_pages_scanned":len(pages),"question_blocks_extracted":n,
- "pages":[{"path":x["path"],"title":x["title"],"period":x["period"],"headings":x["headings"]} for x in pages]}
+ "pages":[{"path":x["path"],"title":x["title"],"period":x["period"],"publication_year":x["year"],"headings":x["headings"]} for x in pages]}
  (OUT/"reading-room-index-manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8")
  print(f"Indexed {len(pages)} HTML pages; extracted {n} question-like blocks."); print(a); print(b)
 if __name__=="__main__": main()
