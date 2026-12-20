@@ -21,7 +21,6 @@ jobs:
     timeout-minutes: 10
     env:
       LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
-      LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
       LINKEDIN_API_VERSION: "202612"
     steps:
       - uses: actions/checkout@v4
@@ -35,14 +34,14 @@ jobs:
           node --check scripts/linkedin-gre-publisher.js
           node scripts/linkedin-gre-publisher.js self-test
       - name: Publish today's GRE question to the personal profile
-        if: env.LINKEDIN_ACCESS_TOKEN != '' && env.LINKEDIN_PERSON_URN != '' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '40 0 * * *'))
+        if: env.LINKEDIN_ACCESS_TOKEN != '' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '40 0 * * *'))
         run: node scripts/linkedin-gre-publisher.js publish
       - name: Publish GRE answers that are due (four hours after question)
-        if: env.LINKEDIN_ACCESS_TOKEN != '' && env.LINKEDIN_PERSON_URN != '' && github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *'
+        if: env.LINKEDIN_ACCESS_TOKEN != '' && github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *'
         run: node scripts/linkedin-gre-publisher.js publish-due
       - name: Explain missing LinkedIn credentials
-        if: env.LINKEDIN_ACCESS_TOKEN == '' || env.LINKEDIN_PERSON_URN == ''
-        run: echo "LinkedIn publishing is not enabled yet. Add LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN in repository Actions secrets."
+        if: env.LINKEDIN_ACCESS_TOKEN == ''
+        run: echo "LinkedIn publishing is not enabled yet. Add LINKEDIN_ACCESS_TOKEN in repository Actions secrets."
       - name: Save LinkedIn publication records
         if: always()
         run: |
