@@ -60,18 +60,19 @@ def extract(path):
  body=clean(soup.get_text(" ",strip=True))
  return {"path":path.as_posix(),"title":title,"headings":heads[:35],"summary":" ".join(paras[:5])[:1000],"text":body,"year":publication_year(title,body),"scripts":scripts,"soup":soup}
 def is_ugc_net_page(x):
- # Exclude dedicated GRE/CAT resources before applying the English-syllabus filter.
+ # Dedicated GRE/CAT material is excluded even if it contains generic exam language.
  identity=(x["path"]+" "+x["title"]+" "+" ".join(x["headings"])).lower()
  if re.search(r"(?<![a-z0-9])(gre|cat)(?![a-z0-9])",identity):
   return False
  period=x.get("period","")
- # UGC NET English Paper II domains and the relevant Paper I areas.
  syllabus_periods=("Old English / Anglo-Saxon","Middle English","Renaissance / Early Modern",
   "Restoration","Augustan / Neoclassical","Sensibility / Pre-Romantic","Romantic",
   "Victorian","Modernism / Early Twentieth Century","Post-war / Contemporary",
-  "American Literature","Indian Writing","World Literature",
-  "Criticism, Theory & Linguistics","Genre & Text Study")
- explicit=bool(re.search(r"ugc\\s*net|national eligibility test|paper\\s*[12]\\b",identity,re.I))
+  "American Literature","Indian Writing","World Literature","Criticism, Theory & Linguistics",
+  "UGC NET English Syllabus — Drama, Poetry, Fiction, Prose & Language",
+  "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+  "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose")
+ explicit=bool(re.search(r"ugc\\s*net|national eligibility test",identity,re.I))
  return explicit or any(period.startswith(label) for label in syllabus_periods)
 def discover():
  out=[]
@@ -116,10 +117,15 @@ def box(d,title,body):
  p=c.paragraphs[0]; r=p.add_run(title); r.bold=True; r.font.color.rgb=RGBColor.from_string(NAVY)
  c.add_paragraph(body); d.add_paragraph()
 def master(pages,sha):
- d=Document(); setup(d,"MASTER CHRONOLOGICAL STUDY GUIDE"); cover(d,"MASTER CHRONOLOGICAL\nSTUDY GUIDE","Era • Period • Year • Topic • Website Navigation",len(pages),sha)
- d.add_heading("How to navigate the Reading Room",0)
- box(d,"WEBSITE MIND MAP","HOME → SHELVES / DIRECTORY → PERIOD OR SUBJECT → AUTHOR / CRITIC / TEXT → FULL HTML CHAPTER → TIMELINE / MIND MAP → QUESTIONS → MOCK TEST → ERROR REVIEW")
- box(d,"STUDY CYCLE","PREVIEW → READ ACTIVELY → BUILD A TIMELINE OR CONCEPT MAP → RETRIEVE WITHOUT LOOKING → ANSWER 1 / 2 / 5 / 9 MARK QUESTIONS → REVIEW DISTRACTORS → SPACED REVISION")
+ d=Document(); setup(d,"UGC NET ENGLISH PAPER II — MASTER STUDY GUIDE"); cover(d,"UGC NET ENGLISH\\nMASTER STUDY GUIDE","Paper II • Syllabus Units • Literary History • Authors • Works • Critical Concepts",len(pages),sha)
+ d.add_heading("Preface and scope",0)
+ d.add_paragraph("This book is organised as a subject-specific UGC NET English Paper II study guide. It includes literary history, genres, authors, works, language, English in India, cultural studies, criticism, literary theory and research-method topics relevant to the English syllabus. It is not a general resource directory.")
+ d.add_heading("How this book is organised",1)
+ box(d,"BOOK STRUCTURE","SYLLABUS UNIT → TOPIC / PERIOD → AUTHOR, WORK OR CONCEPT → KEY FACTS AND DEFINITIONS → RELEVANT CHAPTER LINK → EXAM-ORIENTED REVISION")
+ box(d,"EXAM FOCUS","Prioritise author–work associations, chronology, genres, literary movements, critical terms, theorists, linguistic concepts, Indian English contexts and research terminology.")
+ d.add_heading("Chronological framework",1)
+ for label,_ in PERIODS[:10]: d.add_paragraph(label,style="List Bullet")
+ d.add_paragraph("American, Indian and World literature are parallel traditions and are studied in their own historical contexts.")
  for s in ["Begin at the home page and choose a shelf or directory.","Use the direct HTML link in this guide as the stable locator for each lesson.","Inspect headings, examples, images, diagrams, tables, captions, source notes and quiz feedback.","Follow cross-links to related writers, works, movements and concepts.","Finish with the chapter quiz or relevant examination set; keep an error log and revisit weak areas."]:
   d.add_paragraph(s,style="List Number")
  d.add_heading("Chronological framework",1)
@@ -137,10 +143,10 @@ def master(pages,sha):
    p.add_run("Year: "+(str(x["year"]) if x["year"] else "not reliably stated")+" | Path: "+x["path"]+" | Headings: "+("; ".join(x["headings"][:5]) or "No headings extracted"))
    if x["summary"]:
     p=d.add_paragraph(x["summary"][:320]); p.paragraph_format.left_indent=Inches(.18); p.paragraph_format.space_after=Pt(4)
- d.add_heading("Visual aids and assessment standard",1)
- for a,b in [("Timeline bars","Keep author life, composition, first publication and award dates in separate lanes."),("Mind maps","Critic → school → central claim → vocabulary → key work → influence / critique."),("Comparison grids","Clarify concepts commonly confused."),("Flowcharts and maps","Explain plot, argument, dramatic action, research and literary geography."),("9 marks — about 800 words","Analytical response with thesis, context, evidence, interpretation and conclusion."),("5 marks — about 300 words","Focused explanation, comparison or critical argument."),("2 marks — about 50 words","Definition, distinction or concise explanation."),("1 mark — one word","Unambiguous author, title, term, movement, place or year.")]:
+ d.add_heading("UGC NET English Paper II revision framework",1)
+ for a,b in [("Literary chronology","Study periods, movements, writers and works in sequence; keep composition and publication dates distinct."),("Drama, poetry, fiction and prose","Revise genre conventions, forms, major texts, authors and literary contexts."),("Language and linguistics","Revise phonetics, phonology, morphology, syntax, semantics, pragmatics and core language concepts."),("English in India and cultural studies","Study the development and contexts of English in India, cultural formations and relevant debates."),("Criticism and literary theory","Connect critics and theorists with schools, concepts, terminology and major works."),("Research methods","Revise research design, methods, academic conventions, documentation and terminology relevant to English studies.")]:
   box(d,a,b)
- d.add_paragraph("Date rules: separate composition, serialisation, first book publication, revised edition, translation and award year. Mark conflicting or uncertain dates for human review.")
+ d.add_paragraph("Chronological and publication details are retained only where they support UGC NET English subject preparation. Unverified facts are not supplied as certainties.")
  out=OUT/"SHIVA_Reading_Room_Master_Chronological_Study_Guide.docx"; d.save(out); return out
 def questions(page):
  # Prefer structured JavaScript question banks (the Reading Room commonly stores DATA=[{q,o,a,e,topic}, ...]).
@@ -177,15 +183,15 @@ def questions(page):
    if len(found)>=80: break
  return found
 def mcqbook(pages,sha):
- d=Document(); setup(d,"CHAPTER-WISE MCQ & REVISION COMPENDIUM"); cover(d,"CHAPTER-WISE MCQ &\nREVISION COMPENDIUM","Extracted Questions • Recall • Mnemonics • Games",len(pages),sha)
- d.add_heading("How to use this UGC NET English question book",0)
- box(d,"ATTEMPT → JUSTIFY → EXPLAIN → REVIEW","Answer before consulting the key. Explain why the correct answer is right and why every distractor is wrong. Return to the linked chapter to verify evidence.")
- d.add_paragraph("This volume is restricted to UGC NET English syllabus-aligned topics; dedicated GRE and CAT material is excluded. Questions are extracted from recognised quiz structures in the repository. This build does not invent answer keys, distractor explanations, author life dates or award dates where the HTML does not expose verified data.")
+ d=Document(); setup(d,"UGC NET ENGLISH PAPER II — QUESTION BANK"); cover(d,"UGC NET ENGLISH\\nCHAPTER-WISE QUESTION BANK","Paper II • Syllabus-Linked MCQs • Answer Key • Explanations",len(pages),sha)
+ d.add_heading("Preface and instructions",0)
+ d.add_paragraph("This question bank contains only questions connected with UGC NET English Paper II subject areas. Questions are grouped by syllabus topic and linked to their source chapters. Answer keys and explanations are reproduced only when exposed by the source; missing information is clearly marked for editorial verification.")
+ box(d,"QUESTION FORMAT","QUESTION → OPTIONS → CORRECT ANSWER (WHERE VERIFIED) → EXPLANATION (WHERE AVAILABLE) → SOURCE CHAPTER")
  total=0
  for x in pages:
-  qs=questions(x)
+  qs=[q for q in questions(x) if len(q.get("options",[])) >= 2]
   if not qs: continue
-  d.add_heading(x["title"],1); p=d.add_paragraph(); link(p,"Open source chapter",SITE+x["path"]); p.add_run(" | "+x["period"])
+  d.add_heading(x["period"],1); d.add_heading(x["title"],2); p=d.add_paragraph(); link(p,"Open source chapter",SITE+x["path"])
   for i,q in enumerate(qs,1):
    total+=1; p=d.add_paragraph(); p.add_run(f"Q{i}. ").bold=True; p.add_run(q["text"])
    for j,o in enumerate(q["options"]): d.add_paragraph(f"{'ABCDEFGH'[j]}. {o}",style="List Bullet 2")
@@ -202,35 +208,8 @@ def mcqbook(pages,sha):
      p=d.add_paragraph(); p.add_run(f"Why option {'ABCDEFGH'[j]} is incorrect: ").bold=True
      p.add_run("It does not satisfy the stem; verify its proper author / work / period / concept association against the linked chapter before adding a specific rationale.")
 
- d.add_heading("One-line questions with answers",1)
- for x in pages:
-  qs=questions(x)
-  if qs:
-   d.add_heading(x["title"],2)
-   for q in qs:
-    p=d.add_paragraph(); p.add_run("Q: ").bold=True; p.add_run(q["text"])
-    if q.get("answer") is not None and 0 <= q["answer"] < len(q["options"]):
-     p=d.add_paragraph(); p.add_run("A: ").bold=True; p.add_run(q["options"][q["answer"]])
-    else:
-     p=d.add_paragraph(); p.add_run("A: ").bold=True; p.add_run("See verified answer key on source page.")
-    if q.get("explanation"):
-     p=d.add_paragraph(); p.add_run("Why: ").bold=True; p.add_run(q["explanation"])
-    p=d.add_paragraph(); link(p,"Verify in HTML chapter",SITE+x["path"])
-
- d.add_heading("Mnemonic and memory methods",1)
- for a,b in [("British period chain","Old → Middle → Renaissance → Restoration → Augustan → Sensibility → Romantic → Victorian → Modern → Contemporary."),("Aristotelian terms","H–P–A–C: Hamartia (error), Peripeteia (reversal), Anagnorisis (recognition), Catharsis (tragic effect)."),("Linguistic levels","P–P–M–S–S–P: Phonetics, Phonology, Morphology, Syntax, Semantics, Pragmatics."),("Postcolonial recall","Said = Orientalism; Bhabha = hybridity / mimicry; Spivak = subaltern critique; Fanon = colonial psychology."),("Two-way flashcards","Practise author → work and work → author; add publication year separately."),("Date lanes","Keep birth/death, composition, first publication, translation and award year separate.")]:
-  p=d.add_paragraph(); p.add_run(a+": ").bold=True; p.add_run(b)
- d.add_heading("UGC NET English revision games",1)
- for a,b in [("Author–Work Match","Pair writer and title cards; justify period and genre."),("Chronology Relay","Arrange authors, works, movements and events in order."),("Birth–Death Timeline","Place writers on a century line; add publication and award cards."),("Publication-Year Auction","Estimate first-publication years and justify with author and title."),("Award Winners' Ladder","Match prize, author, winning work and award year using official records."),("One Clue, One Author","Identify a writer from movement, form, place or style."),("Four-Corner Theory","Match hegemony, différance, heteroglossia and performativity to theorists."),("Error Detective","Correct mixed-up author–work–year statements."),("Literary Bingo","Use writers, titles, concepts, awards and periods as squares."),("Memory Palace","Assign periods to rooms and writers / works to objects."),("Publication vs Award Sort","Sort composition, serialisation, publication, translation and award dates."),("Critic Speed Dating","Explain a critical term in 30 seconds; peers identify thinker and school.")]:
-  p=d.add_paragraph(); p.add_run(a+" — ").bold=True; p.add_run(b)
- d.add_heading("Verified author, work, date and award register",1)
- t=d.add_table(rows=1,cols=7); t.style="Light Shading Accent 1"
- for i,h in enumerate(["Writer","Tradition","Birth","Death","Work","Publication","Award / year"]):
-  c=t.rows[0].cells[i]; c.text=h; shade(c,NAVY)
-  for r in c.paragraphs[0].runs: r.bold=True; r.font.color.rgb=RGBColor(255,255,255); r.font.size=Pt(7)
- for _ in range(12):
-  cells=t.add_row().cells
-  for c in cells: c.text="[verified fact + source]"
+ d.add_heading("Answer-key and editorial verification notes",1)
+ d.add_paragraph("A correct answer is shown only when the source page exposes a recognised answer field. Explanations are included only when present in the source. Questions without a verified key remain explicitly marked for editorial checking; no answer or rationale is fabricated.")
  d.add_heading("Build audit",1); d.add_paragraph(f"HTML pages scanned: {len(pages)}. Question-like blocks extracted: {total}. Unrecognised quiz markup and missing explanations remain flagged for parser / editorial review. No fabricated answer key or award date is inserted.")
  out=OUT/"SHIVA_Reading_Room_Chapterwise_MCQ_Revision_Compendium.docx"; d.save(out); return out,total
 def main():
