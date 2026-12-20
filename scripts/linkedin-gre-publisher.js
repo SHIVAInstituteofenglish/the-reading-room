@@ -4,7 +4,7 @@ const path = require("node:path");
 const QUEUE_FILE = path.join("facebook-gre-queue", "questions.json");
 const ANSWERS_DIR = path.join("facebook-gre-queue", "answers");
 const SITE_URL = "https://shivainstituteofenglish.github.io/the-reading-room/";
-const LINKEDIN_VERSION = process.env.LINKEDIN_API_VERSION || "202612";
+const LINKEDIN_VERSION = process.env.LINKEDIN_API_VERSION || "202611";
 
 function istDate(value) {
   return new Intl.DateTimeFormat("en-CA", {
