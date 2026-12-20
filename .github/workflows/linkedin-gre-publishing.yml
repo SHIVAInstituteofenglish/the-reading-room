@@ -15,9 +15,12 @@ concurrency:
 
 jobs:
   publish:
-    if: ${{ secrets.LINKEDIN_ACCESS_TOKEN != '' && secrets.LINKEDIN_PERSON_URN != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+      LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+      LINKEDIN_API_VERSION: "202612"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,11 +33,11 @@ jobs:
           node --check scripts/linkedin-gre-publisher.js
           node scripts/linkedin-gre-publisher.js self-test
       - name: Publish today's GRE question to the personal profile
-        env:
-          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
-          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
-          LINKEDIN_API_VERSION: "202612"
+        if: env.LINKEDIN_ACCESS_TOKEN != '' && env.LINKEDIN_PERSON_URN != ''
         run: node scripts/linkedin-gre-publisher.js publish
+      - name: Explain missing LinkedIn credentials
+        if: env.LINKEDIN_ACCESS_TOKEN == '' || env.LINKEDIN_PERSON_URN == ''
+        run: echo "LinkedIn publishing is not enabled yet. Add LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN in repository Actions secrets."
       - name: Save LinkedIn publication record
         if: always()
         run: |
