@@ -72,7 +72,7 @@ def is_ugc_net_page(x):
   "UGC NET English Syllabus — Drama, Poetry, Fiction, Prose & Language",
   "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
   "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose")
- explicit=bool(re.search(r"ugc\\s*net|national eligibility test",identity,re.I))
+ explicit=bool(re.search(r"ugc\\s*net.{0,40}english|english.{0,40}ugc\\s*net|national eligibility test.{0,40}english",identity,re.I))
  return explicit or any(period.startswith(label) for label in syllabus_periods)
 def discover():
  out=[]
