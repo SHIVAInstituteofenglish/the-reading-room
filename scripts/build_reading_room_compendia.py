@@ -216,9 +216,7 @@ def mcqbook(pages,sha):
     if q.get("explanation"):
      p=d.add_paragraph(); p.add_run("Why: ").bold=True; p.add_run(q["explanation"])
     p=d.add_paragraph(); link(p,"Verify in HTML chapter",SITE+x["path"])
-  elif x["headings"]:
-   p=d.add_paragraph(); p.add_run(x["title"]+": ").bold=True; p.add_run("Recall the central idea, key author / work, period and one date from: "+"; ".join(x["headings"][:4])+".")
-   p=d.add_paragraph(); link(p,"Verify in HTML chapter",SITE+x["path"])
+
  d.add_heading("Mnemonic and memory methods",1)
  for a,b in [("British period chain","Old → Middle → Renaissance → Restoration → Augustan → Sensibility → Romantic → Victorian → Modern → Contemporary."),("Aristotelian terms","H–P–A–C: Hamartia (error), Peripeteia (reversal), Anagnorisis (recognition), Catharsis (tragic effect)."),("Linguistic levels","P–P–M–S–S–P: Phonetics, Phonology, Morphology, Syntax, Semantics, Pragmatics."),("Postcolonial recall","Said = Orientalism; Bhabha = hybridity / mimicry; Spivak = subaltern critique; Fanon = colonial psychology."),("Two-way flashcards","Practise author → work and work → author; add publication year separately."),("Date lanes","Keep birth/death, composition, first publication, translation and award year separate.")]:
   p=d.add_paragraph(); p.add_run(a+": ").bold=True; p.add_run(b)
