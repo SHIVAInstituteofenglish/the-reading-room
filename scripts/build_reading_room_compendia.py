@@ -130,7 +130,7 @@ def questions(page):
  # Prefer structured JavaScript question banks (the Reading Room commonly stores DATA=[{q,o,a,e,topic}, ...]).
  found=[]; seen=set()
  for js in page.get("scripts",[]):
-  pattern=r"(?:const|let|var)\\s+(?:DATA|QUESTIONS|questions|quizData|questionBank|mcqs)\\s*=\\s*(\\[[\\s\\S]*?\\])\\s*;"
+  pattern=r"(?:const|let|var)\s+(?:DATA|QUESTIONS|questions|quizData|questionBank|mcqs)\s*=\s*(\[[\s\S]*?\])\s*;"
   for match in re.finditer(pattern,js,re.I):
    try: records=json.loads(match.group(1))
    except Exception: continue
