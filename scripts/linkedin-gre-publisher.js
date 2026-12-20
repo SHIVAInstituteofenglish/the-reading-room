@@ -82,10 +82,9 @@ async function main() {
   }
   if (mode === "publish") {
     const queue = JSON.parse(fs.readFileSync(QUEUE_FILE, "utf8"));
-    const today = istDate(new Date());
-    const q = queue.items.filter(item => item.status === "published" && item.publishedAt && istDate(item.publishedAt) === today && !item.linkedinQuestionPost)
+    const q = queue.items.filter(item => item.status === "published" && item.publishedAt && !item.linkedinQuestionPost)
       .sort((a, b) => new Date(a.publishedAt) - new Date(b.publishedAt))[0];
-    if (!q) { console.log("No newly published GRE question is awaiting LinkedIn publication for " + today + " (IST)."); return; }
+    if (!q) { console.log("No published GRE question is awaiting LinkedIn publication."); return; }
     const postId = await publish(buildQuestion(q));
     q.linkedinQuestionPost = postId;
     q.linkedinPublishedAt = new Date().toISOString();
