@@ -30,7 +30,7 @@ PERIODS=[
 ("World Literature",["world literature","african","caribbean","canadian","australian","translation"])]
 def clean(s): return re.sub(r"\s+"," ",html.unescape(s or "")).strip()
 def classify(path,title,text):
- h=(path+" "+title+" "+text[:2500]).lower()
+ h=(str(path)+" "+title+" "+text[:2500]).lower()
  for label,keys in PERIODS:
   if any(k in h for k in keys): return label
  if any(k in h for k in ["criticism","theory","critic","structuralism","feminist","marxist","narratology","orientalism","linguistic","phonetic","syntax","semantics"]): return "Criticism, Theory & Linguistics"
