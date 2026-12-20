@@ -40,11 +40,11 @@ def classify(path,title,text):
  if any(has(k) for k in ["drama","theatre","play","novel","fiction","poem","poetry","prose","essay"]): return "Genre & Text Study — period to be confirmed"
  return "General Reading Room Resources — classify on review"
 def publication_year(title,text):
- # Prefer an explicit year in the page title; otherwise use a year adjacent to publication wording.
- m=re.search(r"\\b(1[0-9]{3}|20[0-2][0-9])\\b",title)
+ # Prefer a year in the page title; otherwise use an explicitly publication-labelled date.
+ m=re.search(r"\b(1[0-9]{3}|20[0-2][0-9])\b",title)
  if m: return int(m.group(1))
- patterns=[r"(?:first published|first publication|published in|publication year|publication date|appeared in|issued in)\\D{0,45}(1[0-9]{3}|20[0-2][0-9])",
-           r"(1[0-9]{3}|20[0-2][0-9])\\s+(?:first publication|first published|publication)"]
+ patterns=[r"(?:first published|first publication|published in|publication year|publication date|appeared in|issued in)\D{0,45}(1[0-9]{3}|20[0-2][0-9])",
+           r"(1[0-9]{3}|20[0-2][0-9])\s+(?:first publication|first published|publication)"]
  for pat in patterns:
   m=re.search(pat,text,re.I)
   if m: return int(m.group(1))
