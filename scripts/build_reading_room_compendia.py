@@ -9,6 +9,8 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from datetime import datetime, timezone
+from PIL import Image, ImageDraw, ImageFont
+import hashlib, textwrap
 import json, re, os, html
 ROOT=Path("."); OUT=ROOT/"downloads"; OUT.mkdir(exist_ok=True)
 SITE="https://shivainstituteofenglish.github.io/the-reading-room/"
@@ -99,13 +101,56 @@ def pagefield(p):
   r._r.append(e)
 def setup(d,footer):
  s=d.sections[0]; s.top_margin=Inches(.62); s.bottom_margin=Inches(.62); s.left_margin=Inches(.68); s.right_margin=Inches(.68)
- d.styles["Normal"].font.name="Aptos"; d.styles["Normal"].font.size=Pt(8.5)
+ d.styles["Normal"].font.name="Cambria"; d.styles["Normal"].font.size=Pt(9)
+ d.styles["Normal"].paragraph_format.space_after=Pt(5)
  for st,sz,col in [("Title",25,NAVY),("Heading 1",18,NAVY),("Heading 2",12,GOLD)]:
   d.styles[st].font.name="Georgia"; d.styles[st].font.size=Pt(sz); d.styles[st].font.color.rgb=RGBColor.from_string(col)
  h=s.header.paragraphs[0]; h.alignment=2; rr=h.add_run("SHIVA INSTITUTE OF ENGLISH  |  THE READING ROOM"); rr.font.size=Pt(7); rr.font.color.rgb=RGBColor.from_string(GOLD)
  f=s.footer.paragraphs[0]; f.alignment=1; f.add_run(footer+"  •  Page "); pagefield(f)
-def cover(d,title,subtitle,n,sha):
- p=d.add_paragraph(); p.alignment=1; p.paragraph_format.space_before=Pt(58); r=p.add_run("SHIVA INSTITUTE OF ENGLISH"); r.bold=True; r.font.size=Pt(14); r.font.color.rgb=RGBColor.from_string(GOLD)
+def visual_png(key,title,subtitle,kind="map"):
+ out=OUT/".generated_visuals"; out.mkdir(exist_ok=True)
+ digest=hashlib.sha256((key+title+subtitle+kind).encode("utf-8")).hexdigest()
+ palette=[(20,40,63),(181,139,75),(109,38,56),(45,92,112),(89,105,76)]
+ bg=(248,246,239); ink=palette[int(digest[:2],16)%len(palette)]; accent=palette[int(digest[2:4],16)%len(palette)]
+ im=Image.new("RGB",(1200,560),bg); dr=ImageDraw.Draw(im)
+ fp="/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"; bp="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+ try: ft=ImageFont.truetype(bp,34); fb=ImageFont.truetype(fp,23); fs=ImageFont.truetype(fp,18)
+ except: ft=fb=fs=ImageFont.load_default()
+ dr.rounded_rectangle((18,18,1182,542),radius=30,outline=ink,width=5)
+ dr.text((55,45),kind.upper()+" | SHIVA MEMORY ATLAS",font=fs,fill=accent)
+ for i,line in enumerate(textwrap.wrap(title,48)[:2]): dr.text((55,88+i*43),line,font=ft,fill=ink)
+ terms=[]
+ for w in re.findall(r"[A-Za-z][A-Za-z'-]{3,}",subtitle):
+  if w.lower() not in {"which","what","when","where","identify","select","question","chapter","according","following"} and w.lower() not in [z.lower() for z in terms]: terms.append(w)
+ terms=terms[:5] or ["Core idea","Evidence","Context"]
+ cx,cy=600,365
+ dr.ellipse((cx-105,cy-64,cx+105,cy+64),fill=ink)
+ core=title[:24]; bb=dr.textbbox((0,0),core,font=fb); dr.text((cx-(bb[2]-bb[0])/2,cy-14),core,font=fb,fill="white")
+ import math
+ for i,t in enumerate(terms):
+  angle=(-math.pi/2)+(2*math.pi*i/max(1,len(terms))); x=int(cx+390*math.cos(angle)); y=int(cy+135*math.sin(angle))
+  dr.line((cx,cy,x,y),fill=accent,width=5); dr.ellipse((x-115,y-38,x+115,y+38),fill=(255,255,255),outline=accent,width=4)
+  label=t[:23]; bb=dr.textbbox((0,0),label,font=fb); dr.text((x-(bb[2]-bb[0])/2,y-15),label,font=fb,fill=ink)
+ path=out/(digest+".png"); im.save(path); return path
+def add_visual(d,key,title,subtitle,kind="mind map"):
+ p=d.add_paragraph(); p.alignment=1; p.paragraph_format.space_before=Pt(3); p.paragraph_format.space_after=Pt(5)
+ p.add_run().add_picture(str(visual_png(key,title,subtitle,kind)),width=Inches(6.2))
+def back_cover(d,title):
+ d.add_page_break()
+ p=d.add_paragraph(); p.alignment=1; p.paragraph_format.space_before=Pt(20)
+ p.add_run().add_picture(str(visual_png("back-"+title,title,"Read • Connect • Retrieve • Revisit","back-cover")),width=Inches(6.2))
+ p=d.add_paragraph(); p.alignment=1; r=p.add_run("PUBLISHED BY"); r.bold=True; r.font.color.rgb=RGBColor.from_string(GOLD)
+ p=d.add_paragraph(); p.alignment=1; r=p.add_run("SHIVA INSTITUTE OF ENGLISH"); r.bold=True; r.font.name="Georgia"; r.font.size=Pt(19); r.font.color.rgb=RGBColor.from_string(NAVY)
+ p=d.add_paragraph(); p.alignment=1; p.add_run("THE READING ROOM").bold=True
+ p=d.add_paragraph(); p.alignment=1; p.add_run("INTRODUCTION").bold=True
+ p=d.add_paragraph(); p.alignment=1; p.paragraph_format.left_indent=Inches(.55); p.paragraph_format.right_indent=Inches(.55)
+ p.add_run("A source-led companion for serious English studies. This volume organises Reading Room lessons and examination practice for structured revision. Use its visual maps to connect ideas, retrieval prompts to strengthen recall, and linked source chapters to verify context. Dates, answer keys and explanations are reproduced only where the source provides them; items requiring editorial confirmation remain clearly identified.")
+ p=d.add_paragraph(); p.alignment=1; p.add_run("Learn with evidence. Remember through connections.").italic=True
+
+def cover(d,title,subtitle,n,sha,bookkey):
+ p=d.add_paragraph(); p.alignment=1; p.paragraph_format.space_before=Pt(8)
+ p.add_run().add_picture(str(visual_png("front-"+bookkey,title,subtitle,"front-cover")),width=Inches(5.9))
+ p=d.add_paragraph(); p.alignment=1; p.paragraph_format.space_before=Pt(8); r=p.add_run("SHIVA INSTITUTE OF ENGLISH"); r.bold=True; r.font.size=Pt(14); r.font.color.rgb=RGBColor.from_string(GOLD)
  p=d.add_paragraph(); p.alignment=1; r=p.add_run("THE READING ROOM"); r.bold=True; r.font.size=Pt(12); r.font.color.rgb=RGBColor.from_string(NAVY)
  p=d.add_paragraph(); p.alignment=1; p.paragraph_format.space_before=Pt(30); r=p.add_run(title); r.bold=True; r.font.name="Georgia"; r.font.size=Pt(25); r.font.color.rgb=RGBColor.from_string(NAVY)
  p=d.add_paragraph(); p.alignment=1; r=p.add_run(subtitle); r.font.size=Pt(12); r.font.color.rgb=RGBColor.from_string(GOLD)
@@ -117,7 +162,7 @@ def box(d,title,body):
  p=c.paragraphs[0]; r=p.add_run(title); r.bold=True; r.font.color.rgb=RGBColor.from_string(NAVY)
  c.add_paragraph(body); d.add_paragraph()
 def master(pages,sha):
- d=Document(); setup(d,"UGC NET ENGLISH PAPER II — MASTER STUDY GUIDE"); cover(d,"UGC NET ENGLISH\nMASTER STUDY GUIDE","Paper II • Syllabus Units • Literary History • Authors • Works • Critical Concepts",len(pages),sha)
+ d=Document(); setup(d,"UGC NET ENGLISH PAPER II — MASTER STUDY GUIDE"); cover(d,"UGC NET ENGLISH\nMASTER STUDY GUIDE","Paper II • Syllabus Units • Literary History • Authors • Works • Critical Concepts",len(pages),sha,"master")
  d.add_heading("Preface and scope",0)
  d.add_paragraph("This book is organised as a subject-specific UGC NET English Paper II study guide. It includes literary history, genres, authors, works, language, English in India, cultural studies, criticism, literary theory and research-method topics relevant to the English syllabus. It is not a general resource directory.")
  d.add_heading("How this book is organised",1)
@@ -138,6 +183,7 @@ def master(pages,sha):
  for group,items in groups.items():
   d.add_heading(group,2)
   for x in items:
+   add_visual(d,x["path"],x["title"]," ".join(x["headings"][:5])+" "+x["summary"],"chapter mind map")
    p=d.add_paragraph(); p.paragraph_format.space_after=Pt(0); p.add_run(x["title"]+"  ").bold=True; link(p,"Open HTML page",SITE+x["path"])
    p=d.add_paragraph(); p.paragraph_format.left_indent=Inches(.18); p.paragraph_format.space_after=Pt(4)
    p.add_run("Year: "+(str(x["year"]) if x["year"] else "not reliably stated")+" | Path: "+x["path"]+" | Headings: "+("; ".join(x["headings"][:5]) or "No headings extracted"))
@@ -147,7 +193,7 @@ def master(pages,sha):
  for a,b in [("Literary chronology","Study periods, movements, writers and works in sequence; keep composition and publication dates distinct."),("Drama, poetry, fiction and prose","Revise genre conventions, forms, major texts, authors and literary contexts."),("Language and linguistics","Revise phonetics, phonology, morphology, syntax, semantics, pragmatics and core language concepts."),("English in India and cultural studies","Study the development and contexts of English in India, cultural formations and relevant debates."),("Criticism and literary theory","Connect critics and theorists with schools, concepts, terminology and major works."),("Research methods","Revise research design, methods, academic conventions, documentation and terminology relevant to English studies.")]:
   box(d,a,b)
  d.add_paragraph("Chronological and publication details are retained only where they support UGC NET English subject preparation. Unverified facts are not supplied as certainties.")
- out=OUT/"SHIVA_Reading_Room_Master_Chronological_Study_Guide.docx"; d.save(out); return out
+ back_cover(d,"Master Chronological Study Guide"); out=OUT/"SHIVA_Reading_Room_Master_Chronological_Study_Guide.docx"; d.save(out); return out
 def questions(page):
  # Prefer structured JavaScript question banks (the Reading Room commonly stores DATA=[{q,o,a,e,topic}, ...]).
  found=[]; seen=set()
@@ -183,7 +229,7 @@ def questions(page):
    if len(found)>=80: break
  return found
 def mcqbook(pages,sha):
- d=Document(); setup(d,"UGC NET ENGLISH PAPER II — QUESTION BANK"); cover(d,"UGC NET ENGLISH\nCHAPTER-WISE QUESTION BANK","Paper II • Syllabus-Linked MCQs • Answer Key • Explanations",len(pages),sha)
+ d=Document(); setup(d,"UGC NET ENGLISH PAPER II — QUESTION BANK"); cover(d,"UGC NET ENGLISH\nCHAPTER-WISE QUESTION BANK","Paper II • Syllabus-Linked MCQs • Answer Key • Explanations",len(pages),sha,"mcq")
  d.add_heading("Preface and instructions",0)
  d.add_paragraph("This question bank contains only questions connected with UGC NET English Paper II subject areas. Questions are grouped by syllabus topic and linked to their source chapters. Answer keys and explanations are reproduced only when exposed by the source; missing information is clearly marked for editorial verification.")
  box(d,"QUESTION FORMAT","QUESTION → OPTIONS → CORRECT ANSWER (WHERE VERIFIED) → EXPLANATION (WHERE AVAILABLE) → SOURCE CHAPTER")
@@ -193,7 +239,8 @@ def mcqbook(pages,sha):
   if not qs: continue
   d.add_heading(x["period"],1); d.add_heading(x["title"],2); p=d.add_paragraph(); link(p,"Open source chapter",SITE+x["path"])
   for i,q in enumerate(qs,1):
-   total+=1; p=d.add_paragraph(); p.add_run(f"Q{i}. ").bold=True; p.add_run(q["text"])
+   total+=1; add_visual(d,x["path"]+str(i),q["text"][:70]," ".join(q.get("options",[])[:5]),"question mind map")
+   p=d.add_paragraph(); p.add_run(f"Q{i}. ").bold=True; p.add_run(q["text"])
    for j,o in enumerate(q["options"]): d.add_paragraph(f"{'ABCDEFGH'[j]}. {o}",style="List Bullet 2")
    if q.get("answer") is not None and 0 <= q["answer"] < len(q["options"]):
     p=d.add_paragraph(); p.add_run("Correct answer: ").bold=True; p.add_run(f"{'ABCDEFGH'[q['answer']]}. {q['options'][q['answer']]}")
@@ -203,15 +250,17 @@ def mcqbook(pages,sha):
     p=d.add_paragraph(); p.add_run("Explanation: ").bold=True; p.add_run(q["explanation"])
    else:
     p=d.add_paragraph(); p.add_run("Explanation: ").bold=True; p.add_run("No machine-readable explanation was found; consult the source chapter and add an editor-verified explanation.")
+   p=d.add_paragraph(); p.add_run("MEMORY ROUTE: ").bold=True; p.add_run("Read the stem cue → compare option labels → retrieve the supporting source passage. Create a short cue from the chapter rather than memorising an unsupported fact.")
+   p=d.add_paragraph(); p.add_run("DISTRACTOR CHECK: ").bold=True; p.add_run("Write one source-based reason each alternative does not fit; do not memorise an unverified rejection.")
    for j,opt in enumerate(q["options"]):
-    if q.get("answer") is not None and j != q["answer"]:
+    if q.get("answer") is not None and 0 <= q["answer"] < len(q["options"]) and j != q["answer"]:
      p=d.add_paragraph(); p.add_run(f"Why option {'ABCDEFGH'[j]} is incorrect: ").bold=True
      p.add_run("It does not satisfy the stem; verify its proper author / work / period / concept association against the linked chapter before adding a specific rationale.")
 
  d.add_heading("Answer-key and editorial verification notes",1)
  d.add_paragraph("A correct answer is shown only when the source page exposes a recognised answer field. Explanations are included only when present in the source. Questions without a verified key remain explicitly marked for editorial checking; no answer or rationale is fabricated.")
  d.add_heading("Build audit",1); d.add_paragraph(f"HTML pages scanned: {len(pages)}. Question-like blocks extracted: {total}. Unrecognised quiz markup and missing explanations remain flagged for parser / editorial review. No fabricated answer key or award date is inserted.")
- out=OUT/"SHIVA_Reading_Room_Chapterwise_MCQ_Revision_Compendium.docx"; d.save(out); return out,total
+ back_cover(d,"Chapterwise MCQ Revision Compendium"); out=OUT/"SHIVA_Reading_Room_Chapterwise_MCQ_Revision_Compendium.docx"; d.save(out); return out,total
 def main():
  pages=discover(); sha=os.getenv("GITHUB_SHA","")
  a=master(pages,sha); b,n=mcqbook(pages,sha)
