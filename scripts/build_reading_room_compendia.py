@@ -36,9 +36,9 @@ def classify(path,title,text):
  for label,keys in PERIODS:
   if any(has(k) for k in keys): return label
  if any(has(k) for k in ["criticism","theory","critic","structuralism","feminist","marxist","narratology","orientalism","linguistic","phonetic","syntax","semantics"]): return "Criticism, Theory & Linguistics"
- if any(has(k) for k in ["research","ugc-net","ugc net","cat-varc","gre","exam","mock","question","quiz","test"]): return "Research, Examination & Study Resources"
- if any(has(k) for k in ["drama","theatre","play","novel","fiction","poem","poetry","prose","essay"]): return "Genre & Text Study — period to be confirmed"
- return "General Reading Room Resources — classify on review"
+ if any(has(k) for k in ["drama","theatre","play","novel","fiction","short story","poem","poetry","prose","essay"]): return "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose"
+ if any(has(k) for k in ["research methods","research methodology","english in india","cultural studies"]): return "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research"
+ return "Outside identified UGC NET English syllabus — exclude"
 def publication_year(title,text):
  # A two-year title range is normally an author's life span, not a work's publication date.
  if re.search(r"\b(1[0-9]{3}|20[0-2][0-9])\s*[–—-]\s*(1[0-9]{3}|20[0-2][0-9])\b",title):
