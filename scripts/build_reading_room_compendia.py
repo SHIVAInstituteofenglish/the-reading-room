@@ -72,7 +72,7 @@ def is_ugc_net_page(x):
   "UGC NET English Syllabus — Drama, Poetry, Fiction, Prose & Language",
   "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
   "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose")
- explicit=bool(re.search(r"ugc\\s*net.{0,40}english|english.{0,40}ugc\\s*net|national eligibility test.{0,40}english",identity,re.I))
+ explicit=bool(re.search(r"ugc\s*net.{0,40}english|english.{0,40}ugc\s*net|national eligibility test.{0,40}english",identity,re.I))
  return explicit or any(period.startswith(label) for label in syllabus_periods)
 def discover():
  out=[]
@@ -117,7 +117,7 @@ def box(d,title,body):
  p=c.paragraphs[0]; r=p.add_run(title); r.bold=True; r.font.color.rgb=RGBColor.from_string(NAVY)
  c.add_paragraph(body); d.add_paragraph()
 def master(pages,sha):
- d=Document(); setup(d,"UGC NET ENGLISH PAPER II — MASTER STUDY GUIDE"); cover(d,"UGC NET ENGLISH\\nMASTER STUDY GUIDE","Paper II • Syllabus Units • Literary History • Authors • Works • Critical Concepts",len(pages),sha)
+ d=Document(); setup(d,"UGC NET ENGLISH PAPER II — MASTER STUDY GUIDE"); cover(d,"UGC NET ENGLISH\nMASTER STUDY GUIDE","Paper II • Syllabus Units • Literary History • Authors • Works • Critical Concepts",len(pages),sha)
  d.add_heading("Preface and scope",0)
  d.add_paragraph("This book is organised as a subject-specific UGC NET English Paper II study guide. It includes literary history, genres, authors, works, language, English in India, cultural studies, criticism, literary theory and research-method topics relevant to the English syllabus. It is not a general resource directory.")
  d.add_heading("How this book is organised",1)
@@ -183,7 +183,7 @@ def questions(page):
    if len(found)>=80: break
  return found
 def mcqbook(pages,sha):
- d=Document(); setup(d,"UGC NET ENGLISH PAPER II — QUESTION BANK"); cover(d,"UGC NET ENGLISH\\nCHAPTER-WISE QUESTION BANK","Paper II • Syllabus-Linked MCQs • Answer Key • Explanations",len(pages),sha)
+ d=Document(); setup(d,"UGC NET ENGLISH PAPER II — QUESTION BANK"); cover(d,"UGC NET ENGLISH\nCHAPTER-WISE QUESTION BANK","Paper II • Syllabus-Linked MCQs • Answer Key • Explanations",len(pages),sha)
  d.add_heading("Preface and instructions",0)
  d.add_paragraph("This question bank contains only questions connected with UGC NET English Paper II subject areas. Questions are grouped by syllabus topic and linked to their source chapters. Answer keys and explanations are reproduced only when exposed by the source; missing information is clearly marked for editorial verification.")
  box(d,"QUESTION FORMAT","QUESTION → OPTIONS → CORRECT ANSWER (WHERE VERIFIED) → EXPLANATION (WHERE AVAILABLE) → SOURCE CHAPTER")
