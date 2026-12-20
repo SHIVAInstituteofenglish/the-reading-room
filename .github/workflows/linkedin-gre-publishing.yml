@@ -1,0 +1,51 @@
+name: LinkedIn GRE question publishing
+
+on:
+  schedule:
+    # Run ten minutes after the existing Facebook GRE question scheduler (00:30 UTC).
+    - cron: "40 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linkedin-gre-question-publishing
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ secrets.LINKEDIN_ACCESS_TOKEN != '' && secrets.LINKEDIN_PERSON_URN != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate LinkedIn publisher
+        run: |
+          node --check scripts/linkedin-gre-publisher.js
+          node scripts/linkedin-gre-publisher.js self-test
+      - name: Publish today's GRE question to the personal profile
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+          LINKEDIN_API_VERSION: "202612"
+        run: node scripts/linkedin-gre-publisher.js publish
+      - name: Save LinkedIn publication record
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain facebook-gre-queue/questions.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add facebook-gre-queue/questions.json
+            git commit -m "Record LinkedIn GRE question publication"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep 2
+            done
+          fi
