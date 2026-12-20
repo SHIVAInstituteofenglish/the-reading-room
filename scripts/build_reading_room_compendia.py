@@ -1,3 +1,4 @@
+# Automatically maintained by the Reading Room Word Compendia workflow.
 #!/usr/bin/env python3
 from pathlib import Path
 from bs4 import BeautifulSoup
