@@ -37,11 +37,23 @@ function buildAnswer(q) {
   ].join("\n");
 }
 
+async function getAuthorUrn(token) {
+  const response = await fetch("https://api.linkedin.com/v2/userinfo", {
+    headers: { Authorization: "Bearer " + token, Accept: "application/json" }
+  });
+  const body = await response.text();
+  if (!response.ok) throw new Error("LinkedIn identity lookup returned HTTP " + response.status + ": " + body.slice(0, 800));
+  let profile;
+  try { profile = JSON.parse(body); } catch { throw new Error("LinkedIn identity lookup returned invalid JSON."); }
+  const memberId = profile && profile.sub ? String(profile.sub) : "";
+  if (!/^[A-Za-z0-9_-]+$/.test(memberId)) throw new Error("LinkedIn did not return a valid member identifier in the userinfo 'sub' field. Check that the token includes openid and profile.");
+  return "urn:li:person:" + memberId;
+}
+
 async function publish(commentary) {
   const token = process.env.LINKEDIN_ACCESS_TOKEN;
-  const author = process.env.LINKEDIN_PERSON_URN;
-  if (!token || !author) throw new Error("Missing LINKEDIN_ACCESS_TOKEN or LINKEDIN_PERSON_URN GitHub Actions secret.");
-  if (!/^urn:li:person:[A-Za-z0-9_-]+$/.test(author)) throw new Error("LINKEDIN_PERSON_URN must have the form urn:li:person:<id>.");
+  if (!token) throw new Error("Missing LINKEDIN_ACCESS_TOKEN GitHub Actions secret.");
+  const author = await getAuthorUrn(token);
   const response = await fetch("https://api.linkedin.com/rest/posts", {
     method: "POST",
     headers: {
