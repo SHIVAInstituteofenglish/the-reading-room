@@ -40,15 +40,16 @@ def classify(path,title,text):
  if any(has(k) for k in ["drama","theatre","play","novel","fiction","poem","poetry","prose","essay"]): return "Genre & Text Study — period to be confirmed"
  return "General Reading Room Resources — classify on review"
 def publication_year(title,text):
- # Prefer a year in the page title; otherwise use an explicitly publication-labelled date.
- m=re.search(r"\b(1[0-9]{3}|20[0-2][0-9])\b",title)
- if m: return int(m.group(1))
+ # A two-year title range is normally an author's life span, not a work's publication date.
+ if re.search(r"\b(1[0-9]{3}|20[0-2][0-9])\s*[–—-]\s*(1[0-9]{3}|20[0-2][0-9])\b",title):
+  return None
  patterns=[r"(?:first published|first publication|published in|publication year|publication date|appeared in|issued in)\D{0,45}(1[0-9]{3}|20[0-2][0-9])",
            r"(1[0-9]{3}|20[0-2][0-9])\s+(?:first publication|first published|publication)"]
  for pat in patterns:
   m=re.search(pat,text,re.I)
   if m: return int(m.group(1))
- return None
+ m=re.search(r"\b(1[0-9]{3}|20[0-2][0-9])\b",title)
+ return int(m.group(1)) if m else None
 def extract(path):
  soup=BeautifulSoup(path.read_text(encoding="utf-8",errors="replace"),"html.parser")
  scripts=[x.get_text() for x in soup.find_all("script") if x.get_text()]
