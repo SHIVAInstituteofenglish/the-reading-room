@@ -60,3 +60,32 @@ jobs:
             git commit -m "Build updated Reading Room Word compendia"
             git push origin HEAD:main
           fi
+
+  deploy-pages:
+    needs: build-and-publish
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out latest main with regenerated Word files
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build Reading Room website
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: .
+          destination: ./_site
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+      - name: Deploy updated Reading Room
+        id: deployment
+        uses: actions/deploy-pages@v4
