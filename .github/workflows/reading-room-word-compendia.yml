@@ -37,7 +37,7 @@ jobs:
           python -m pip install python-docx beautifulsoup4
       - name: Scan HTML and build both Word compendia
         env:
-          GITHUB_SHA: \${{ github.sha }}
+          GITHUB_SHA: ${{ github.sha }}
         run: python scripts/build_reading_room_compendia.py
       - name: Upload downloadable build artifacts
         uses: actions/upload-artifact@v4
