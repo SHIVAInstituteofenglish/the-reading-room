@@ -51,12 +51,13 @@ def publication_year(title,text):
  return None
 def extract(path):
  soup=BeautifulSoup(path.read_text(encoding="utf-8",errors="replace"),"html.parser")
+ scripts=[x.get_text() for x in soup.find_all("script") if x.get_text()]
  for x in soup(["script","style","noscript","svg"]): x.decompose()
  title=clean(soup.title.get_text(" ",strip=True)) if soup.title else path.stem.replace("-"," ").title()
  heads=list(dict.fromkeys(clean(x.get_text(" ",strip=True)) for x in soup.find_all(["h1","h2","h3","h4"]) if clean(x.get_text(" ",strip=True))))
  paras=[clean(x.get_text(" ",strip=True)) for x in soup.find_all(["p","li"])]
  body=clean(soup.get_text(" ",strip=True))
- return {"path":path.as_posix(),"title":title,"headings":heads[:35],"summary":" ".join(paras[:5])[:1000],"text":body,"year":publication_year(title,body),"soup":soup}
+ return {"path":path.as_posix(),"title":title,"headings":heads[:35],"summary":" ".join(paras[:5])[:1000],"text":body,"year":publication_year(title,body),"scripts":scripts,"soup":soup}
 def discover():
  out=[]
  for p in ROOT.rglob("*.html"):
@@ -126,18 +127,37 @@ def master(pages,sha):
  d.add_paragraph("Date rules: separate composition, serialisation, first book publication, revised edition, translation and award year. Mark conflicting or uncertain dates for human review.")
  out=OUT/"SHIVA_Reading_Room_Master_Chronological_Study_Guide.docx"; d.save(out); return out
 def questions(page):
- soup=page["soup"]; found=[]; seen=set()
+ # Prefer structured JavaScript question banks (the Reading Room commonly stores DATA=[{q,o,a,e,topic}, ...]).
+ found=[]; seen=set()
+ for js in page.get("scripts",[]):
+  pattern=r"(?:const|let|var)\\s+(?:DATA|QUESTIONS|questions|quizData|questionBank|mcqs)\\s*=\\s*(\\[[\\s\\S]*?\\])\\s*;"
+  for match in re.finditer(pattern,js,re.I):
+   try: records=json.loads(match.group(1))
+   except Exception: continue
+   if not isinstance(records,list): continue
+   for row in records:
+    if not isinstance(row,dict): continue
+    stem=clean(row.get("q") or row.get("question") or row.get("prompt") or "")
+    opts=row.get("o") or row.get("options") or row.get("choices") or []
+    if not stem or not isinstance(opts,list): continue
+    answer=row.get("a",row.get("answer",row.get("correct")))
+    if isinstance(answer,str) and len(answer.strip())==1 and answer.strip().upper() in "ABCDEFGH": answer=ord(answer.strip().upper())-65
+    try: answer=int(answer) if answer is not None else None
+    except Exception: answer=None
+    found.append({"text":stem[:1200],"options":[clean(z) for z in opts][:8],"answer":answer,"explanation":clean(row.get("e") or row.get("explanation") or row.get("rationale") or ""),"topic":clean(row.get("topic") or "")})
+   if found: return found
+ soup=page["soup"]
  for sel in ["[data-question]","[data-quiz-question]",".question",".quiz-question",".mcq-question",".question-card",".quiz-item"]:
   for node in soup.select(sel):
    txt=clean(node.get_text(" ",strip=True))
    if len(txt)<18 or txt in seen: continue
    seen.add(txt); opts=[clean(z.get_text(" ",strip=True)) for z in node.select("button,label,[class*=option],input")]
-   found.append({"text":txt[:1200],"options":[z for z in opts if z and len(z)<300][:8]})
+   found.append({"text":txt[:1200],"options":[z for z in opts if z and len(z)<300][:8],"answer":None,"explanation":"","topic":""})
  if not found:
   pat=re.compile(r"(?:Question\s*)?\b(\d{1,3})[.)]\s+(.{20,450}?)(?=(?:\s+[A-D][.)]\s)|(?:\s+\d{1,3}[.)]\s)|$)",re.I)
   for m in pat.finditer(page["text"]):
    if re.search(r"\b(which|who|what|when|where|why|how|identify|choose|select|match)\b",m.group(2),re.I):
-    found.append({"text":m.group(2).strip(),"options":[]})
+    found.append({"text":m.group(2).strip(),"options":[],"answer":None,"explanation":"","topic":""})
    if len(found)>=80: break
  return found
 def mcqbook(pages,sha):
@@ -153,11 +173,34 @@ def mcqbook(pages,sha):
   for i,q in enumerate(qs,1):
    total+=1; p=d.add_paragraph(); p.add_run(f"Q{i}. ").bold=True; p.add_run(q["text"])
    for j,o in enumerate(q["options"]): d.add_paragraph(f"{'ABCDEFGH'[j]}. {o}",style="List Bullet 2")
-   p=d.add_paragraph(); p.add_run("Answer and explanation: ").bold=True; p.add_run("Consult the source chapter's displayed key and explanation; no answer has been inferred by this indexer.")
-   p=d.add_paragraph(); p.add_run("Incorrect-option review: ").bold=True; p.add_run("Explain each option against the stem and state its correct author / work / period / concept association. Human verification is required if the source does not provide this.")
- d.add_heading("One-line recall prompts",1)
+   if q.get("answer") is not None and 0 <= q["answer"] < len(q["options"]):
+    p=d.add_paragraph(); p.add_run("Correct answer: ").bold=True; p.add_run(f"{'ABCDEFGH'[q['answer']]}. {q['options'][q['answer']]}")
+   else:
+    p=d.add_paragraph(); p.add_run("Correct answer: ").bold=True; p.add_run("Not exposed in a recognised answer-key field; verify on the source page.")
+   if q.get("explanation"):
+    p=d.add_paragraph(); p.add_run("Explanation: ").bold=True; p.add_run(q["explanation"])
+   else:
+    p=d.add_paragraph(); p.add_run("Explanation: ").bold=True; p.add_run("No machine-readable explanation was found; consult the source chapter and add an editor-verified explanation.")
+   for j,opt in enumerate(q["options"]):
+    if q.get("answer") is not None and j != q["answer"]:
+     p=d.add_paragraph(); p.add_run(f"Why option {'ABCDEFGH'[j]} is incorrect: ").bold=True
+     p.add_run("It does not satisfy the stem; verify its proper author / work / period / concept association against the linked chapter before adding a specific rationale.")
+
+ d.add_heading("One-line questions with answers",1)
  for x in pages:
-  if x["headings"]:
+  qs=questions(x)
+  if qs:
+   d.add_heading(x["title"],2)
+   for q in qs:
+    p=d.add_paragraph(); p.add_run("Q: ").bold=True; p.add_run(q["text"])
+    if q.get("answer") is not None and 0 <= q["answer"] < len(q["options"]):
+     p=d.add_paragraph(); p.add_run("A: ").bold=True; p.add_run(q["options"][q["answer"]])
+    else:
+     p=d.add_paragraph(); p.add_run("A: ").bold=True; p.add_run("See verified answer key on source page.")
+    if q.get("explanation"):
+     p=d.add_paragraph(); p.add_run("Why: ").bold=True; p.add_run(q["explanation"])
+    p=d.add_paragraph(); link(p,"Verify in HTML chapter",SITE+x["path"])
+  elif x["headings"]:
    p=d.add_paragraph(); p.add_run(x["title"]+": ").bold=True; p.add_run("Recall the central idea, key author / work, period and one date from: "+"; ".join(x["headings"][:4])+".")
    p=d.add_paragraph(); link(p,"Verify in HTML chapter",SITE+x["path"])
  d.add_heading("Mnemonic and memory methods",1)
