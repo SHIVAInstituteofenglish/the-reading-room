@@ -250,7 +250,11 @@ def mcqbook(pages,sha):
     p=d.add_paragraph(); p.add_run("Explanation: ").bold=True; p.add_run(q["explanation"])
    else:
     p=d.add_paragraph(); p.add_run("Explanation: ").bold=True; p.add_run("No machine-readable explanation was found; consult the source chapter and add an editor-verified explanation.")
-   p=d.add_paragraph(); p.add_run("MEMORY ROUTE: ").bold=True; p.add_run("Read the stem cue → compare option labels → retrieve the supporting source passage. Create a short cue from the chapter rather than memorising an unsupported fact.")
+   cue_words=[w for w in re.findall(r"[A-Za-z][A-Za-z'-]{3,}",q["text"]) if w.lower() not in {"which","what","when","where","following","identify","select","correct","incorrect","according","question"}][:3]
+   anchor=" · ".join(cue_words) if cue_words else "stem · options · source"
+   initials="–".join(w[0].upper() for w in cue_words) if cue_words else "S–O–S"
+   p=d.add_paragraph(); p.add_run("UNIQUE RECALL ANCHOR: ").bold=True; p.add_run(anchor+" | Initial cue: "+initials+". Form a short phrase from these initials, then expand it back into the three source terms.")
+   p=d.add_paragraph(); p.add_run("MEMORY ROUTE: ").bold=True; p.add_run("Recall the anchor → compare the options → prove the choice from the linked source passage. The anchor is a study aid, not evidence for the answer.")
    p=d.add_paragraph(); p.add_run("DISTRACTOR CHECK: ").bold=True; p.add_run("Write one source-based reason each alternative does not fit; do not memorise an unverified rejection.")
    for j,opt in enumerate(q["options"]):
     if q.get("answer") is not None and 0 <= q["answer"] < len(q["options"]) and j != q["answer"]:
