@@ -2,8 +2,10 @@ name: LinkedIn GRE question publishing
 
 on:
   schedule:
-    # Run ten minutes after the existing Facebook GRE question scheduler (00:30 UTC).
+    # Publish the question ten minutes after the Facebook GRE scheduler (00:30 UTC).
     - cron: "40 0 * * *"
+    # Check for four-hour-delayed answers every five minutes.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -33,19 +35,22 @@ jobs:
           node --check scripts/linkedin-gre-publisher.js
           node scripts/linkedin-gre-publisher.js self-test
       - name: Publish today's GRE question to the personal profile
-        if: env.LINKEDIN_ACCESS_TOKEN != '' && env.LINKEDIN_PERSON_URN != ''
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '40 0 * * *')
         run: node scripts/linkedin-gre-publisher.js publish
+      - name: Publish GRE answers that are due (four hours after question)
+        if: github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *'
+        run: node scripts/linkedin-gre-publisher.js publish-due
       - name: Explain missing LinkedIn credentials
         if: env.LINKEDIN_ACCESS_TOKEN == '' || env.LINKEDIN_PERSON_URN == ''
         run: echo "LinkedIn publishing is not enabled yet. Add LINKEDIN_ACCESS_TOKEN and LINKEDIN_PERSON_URN in repository Actions secrets."
-      - name: Save LinkedIn publication record
+      - name: Save LinkedIn publication records
         if: always()
         run: |
-          if [ -n "$(git status --porcelain facebook-gre-queue/questions.json)" ]; then
+          if [ -n "$(git status --porcelain facebook-gre-queue)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add facebook-gre-queue/questions.json
-            git commit -m "Record LinkedIn GRE question publication"
+            git add -A facebook-gre-queue
+            git commit -m "Record LinkedIn GRE question and answer publications" || true
             for attempt in 1 2 3 4 5; do
               git fetch origin main && git rebase origin/main && git push origin HEAD:main && break
               if [ "$attempt" -eq 5 ]; then exit 1; fi
