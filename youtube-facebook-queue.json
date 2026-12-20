@@ -33,7 +33,15 @@
       "title": "Shre1",
       "description": "",
       "publishedAt": "2018-08-06T08:22:37Z",
-      "status": "pending"
+      "status": "published",
+      "facebookPosts": {
+        "THESIBABRATA": "563494620185080_122216469602802793",
+        "TEAM_TIME": "255943204862250_1635460198620964",
+        "TIME_ALUMNI": "2246286315421423_1498156719094549",
+        "MY_INSPIRATION": "391899561195313_1510125144562026",
+        "SIBABRATA_NAYAK": "868185720004127_1582632970550484"
+      },
+      "facebookPublishedAt": "2026-12-20T06:58:23.764Z"
     },
     {
       "videoId": "NApHWZTb80k",
@@ -6759,5 +6767,5 @@
   "channelId": "UCkQuqoH08mGrk3OLjdDzJfQ",
   "channelTitle": "Teach & Thrive",
   "lastSyncedAt": "2026-12-20T05:13:43.609Z",
-  "lastPublishedAt": "2026-12-19T07:42:08.100Z"
+  "lastPublishedAt": "2026-12-20T06:58:23.764Z"
 }
