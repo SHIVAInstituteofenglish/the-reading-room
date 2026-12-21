@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-20T18:33:47.524132+00:00",
-  "commit": "aa26a06a527df402d75c4cb0142f75afd6e633a1",
-  "html_pages_scanned": 794,
+  "generated_utc": "2026-12-21T07:33:56.214654+00:00",
+  "commit": "a7304a5039495dd7bf1765932b9e418b6e2f0166",
+  "html_pages_scanned": 830,
   "question_blocks_extracted": 992,
   "pages": [
     {
@@ -282,6 +282,20 @@
       ]
     },
     {
+      "path": "blog/most-taught-novels-american-universities.html",
+      "title": "The Most Taught Novels in American Universities | The SHIVA Blog",
+      "period": "American Literature",
+      "publication_year": 1950,
+      "headings": [
+        "The Most Taught Novels in American Universities",
+        "The ten leading novels",
+        "Frankenstein at the top",
+        "Authorship and representation",
+        "What is missing?",
+        "Sources and further reading"
+      ]
+    },
+    {
       "path": "american-literature-advanced-revision.html",
       "title": "American Literature Advanced Revision | The Reading Room",
       "period": "American Literature",
@@ -516,6 +530,63 @@
         "The birthmark",
         "UGC NET / JRF examination focus",
         "Connect this study"
+      ]
+    },
+    {
+      "path": "blog/most-taught-authors-american-universities.html",
+      "title": "The Most Taught Authors in American Universities | The SHIVA Blog",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "The Most Taught Authors in American Universities",
+        "Leading literary writers",
+        "Why the all-author ranking can mislead",
+        "What the pattern tells us",
+        "Sources and further reading"
+      ]
+    },
+    {
+      "path": "blog/most-taught-books-british-american-universities.html",
+      "title": "The Most Taught Books in British and American Universities | The SHIVA Blog",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "The Most Taught Books in British and American Universities",
+        "Two different patterns",
+        "Why raw counts should not be compared",
+        "What the comparison suggests",
+        "What about India?",
+        "How students should use the data",
+        "Sources and further reading"
+      ]
+    },
+    {
+      "path": "blog/most-taught-poems-american-universities.html",
+      "title": "The Most Taught Poems in American Universities | The SHIVA Blog",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "The Most Taught Poems in American Universities",
+        "The leading titles",
+        "Long poems and collections",
+        "Age, language and canon",
+        "How to read a poetry syllabus",
+        "Sources and further reading"
+      ]
+    },
+    {
+      "path": "blog/most-taught-short-stories-american-universities.html",
+      "title": "The Most Taught Short Stories in American Universities | The SHIVA Blog",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "The Most Taught Short Stories in American Universities",
+        "The leading stories",
+        "Why these stories work in class",
+        "Stories and collections are not the same unit",
+        "What the numbers leave out",
+        "Close-reading prompts",
+        "Sources and further reading"
       ]
     },
     {
@@ -3257,6 +3328,23 @@
       ]
     },
     {
+      "path": "blog/literary-devices-and-theory-handbook.html",
+      "title": "The Literary Devices and Theory Handbook | The SHIVA Blog",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "The Literary Devices and Theory Handbook",
+        "From glossary to working handbook",
+        "Four useful divisions",
+        "What each entry should contain",
+        "Two examples",
+        "Objective correlative",
+        "Hegemony",
+        "A revision method",
+        "Sources and further reading"
+      ]
+    },
+    {
       "path": "literary-criticism/sublime.html",
       "title": "The Sublime — Literary Criticism & Theory | The Reading Room",
       "period": "Criticism, Theory & Linguistics",
@@ -4560,6 +4648,40 @@
       ]
     },
     {
+      "path": "university-english-notes/epg-pathshala/module-11-king-arthur-middle-english-prose.html",
+      "title": "Module 11 · King Arthur and Middle English Prose | SHIVA Institute of English",
+      "period": "Middle English (1066–c. 1500)",
+      "publication_year": 1498,
+      "headings": [
+        "King Arthur and Middle English Prose",
+        "Unit 1 · King Arthur",
+        "1. Historical question and Celtic origins",
+        "2. Pre-Galfridian and Galfridian traditions",
+        "3. Geoffrey of Monmouth and the making of the Arthurian legend",
+        "4. Chrétien de Troyes and Arthurian romance",
+        "5. The later revival of Arthur",
+        "Unit 2 · Middle English Prose",
+        "6. Prose after the Norman Conquest",
+        "7. The Katherine Group",
+        "7.1 Hali Meidenhad",
+        "7.2 Sawles Warde",
+        "8. Ancrene Riwle",
+        "9. Other important Middle English prose works",
+        "9.1 The Scale of Perfection — Walter Hilton",
+        "9.2 Ayenbite of Inwyt — Michael of Northgate",
+        "9.3 Wycliffite Bible",
+        "9.4 The Travels of Sir John Mandeville",
+        "10. Sir Thomas Malory and Le Morte Darthur",
+        "10.1 The eight narrative divisions",
+        "11. Comparative revision table",
+        "12. Timeline",
+        "13. Difficult terms",
+        "14. UGC-NET revision points",
+        "15. Self-assessment: 15 questions",
+        "Official source and further reading"
+      ]
+    },
+    {
       "path": "literary-history/works/gower-1.html",
       "title": "Confessio Amantis | The Reading Room",
       "period": "Middle English (1066–c. 1500)",
@@ -4720,6 +4842,77 @@
         "Margery Kempe",
         "Thomas Malory",
         "Key revision headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-12-middle-english-alliterative-poetry.html",
+      "title": "Module 12 · Middle English Alliterative Poetry | SHIVA Institute of English",
+      "period": "Middle English (1066–c. 1500)",
+      "publication_year": null,
+      "headings": [
+        "Middle English Alliterative Poetry",
+        "01 · Learning objectives and chapter map",
+        "02 · The Alliterative Revival",
+        "How the metre works",
+        "03 · Causes of the revival: language and national identity",
+        "04 · Early instances of Middle English alliterative verse",
+        "05 · The Cotton Nero A.x manuscript",
+        "06 · Pearl",
+        "Plot and movement",
+        "Form and interpretation",
+        "07 · Purity / Cleanness",
+        "Biblical episodes",
+        "08 · Patience",
+        "09 · Sir Gawain and the Green Knight",
+        "The plot in five movements",
+        "Symbols and interpretive possibilities",
+        "10 · The Alliterative Morte Arthure",
+        "Arthur as warrior and political ruler",
+        "11 · Alliterative poetry as social protest",
+        "12 · Wynnere and Wastoure",
+        "13 · Parlement of the Thre Ages",
+        "14 · William Langland's Piers Plowman",
+        "The three texts",
+        "The opening vision: the field full of folk",
+        "Lady Meed and the problem of reward",
+        "Piers and the search for Truth",
+        "Do-well, Do-bet and Do-best",
+        "Authorship and critical debate",
+        "15 · Other alliterative poems of protest and debate",
+        "Richard the Redeless",
+        "Death and Life",
+        "16 · Revision tables and high-value distinctions",
+        "Chronology and context",
+        "Quick comparison: the four Cotton Nero poems",
+        "17 · UGC-NET practice quiz"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-13-geoffrey-chaucer.html",
+      "title": "Module 13 · Geoffrey Chaucer | SHIVA Institute of English",
+      "period": "Middle English (1066–c. 1500)",
+      "publication_year": null,
+      "headings": [
+        "Geoffrey Chaucer",
+        "1. Chaucer: the major Middle English poet",
+        "2. Life and public career: a working timeline",
+        "3. The three periods of Chaucer’s literary career",
+        "4. The French Period",
+        "4.1 The Romaunt of the Rose",
+        "4.2 The Book of the Duchess",
+        "5. The Italian Period",
+        "5.1 Anelida and Arcite",
+        "5.2 The Parliament of Foules",
+        "5.3 The House of Fame",
+        "5.4 Troilus and Criseyde",
+        "5.5 The Legend of Good Women",
+        "6. The English Period: The Canterbury Tales",
+        "7. Chaucer’s literary methods and significance",
+        "8. Chronological and literary revision table",
+        "9. Key terms",
+        "10. UGC-NET revision points",
+        "11. Self-assessment: 15 questions",
+        "Official source and further reading"
       ]
     },
     {
@@ -6924,6 +7117,23 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/act-i.html",
+      "title": "Act I | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Act I",
+        "Act I: the state is unsettled",
+        "Scene 1 · The watch",
+        "Scene 2 · The court",
+        "Scene 3 · Laertes and Ophelia",
+        "Scene 4 · The platform",
+        "Scene 5 · The Ghost's account",
+        "What Act I establishes",
+        "Close-reading focus"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-12-a-midsummer-nights-dream/act-i.html",
       "title": "Act I — Athens: law, love and the wedding | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -6978,6 +7188,20 @@
         "Scene II: Prospero tells Miranda their history",
         "Ariel and Caliban",
         "Ferdinand and Miranda meet"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/act-ii.html",
+      "title": "Act II | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Act II",
+        "Act II: the court becomes a network of watchers",
+        "Scene 1 · Polonius and Reynaldo",
+        "Scene 2 · The king's investigation",
+        "Key dramatic ideas",
+        "Soliloquy: “O, what a rogue and peasant slave am I!”"
       ]
     },
     {
@@ -7041,6 +7265,22 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/act-iii.html",
+      "title": "Act III | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Act III",
+        "Act III: thought becomes action, but not yet the intended action",
+        "Scene 1 · “To be, or not to be”",
+        "Scene 2 · The Mousetrap",
+        "Scene 3 · The prayer scene",
+        "Scene 4 · The closet scene",
+        "Why Act III is pivotal",
+        "Close-reading focus: the prayer scene"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-14-antony-and-cleopatra/act-iii.html",
       "title": "Act III — Actium and the collapse of reconciliation | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7095,6 +7335,23 @@
         "Scene I: Ferdinand and Miranda",
         "Scene II: Caliban's plot",
         "Scene III: the banquet and Ariel as Harpy"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/act-iv.html",
+      "title": "Act IV | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Act IV",
+        "Act IV: the consequences spread through the state",
+        "Scenes 1–3 · Containment and exile",
+        "Scene 4 · Fortinbras's army",
+        "Scene 5 · Ophelia and Laertes",
+        "Scene 6 · Hamlet's letter",
+        "Scene 7 · The final trap",
+        "Act IV: interpretive threads",
+        "Ophelia's songs and flowers"
       ]
     },
     {
@@ -7153,6 +7410,21 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/act-v.html",
+      "title": "Act V | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Act V",
+        "Act V: mortality, recognition and political succession",
+        "Scene 1 · The churchyard",
+        "Scene 2 · The duel and its aftermath",
+        "Yorick's skull and the memento mori",
+        "The final pattern of deaths",
+        "Why the gravedigger scene matters"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-14-antony-and-cleopatra/act-v.html",
       "title": "Act V — Cleopatra's final act and the fall of Egypt | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7204,6 +7476,20 @@
         "Pyramus and Thisbe as entertainment",
         "The ending",
         "Why Act V matters"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/acting-companies.html",
+      "title": "Acting companies | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Acting companies",
+        "A company under patronage",
+        "The Lord Chamberlain's Men and the King's Men",
+        "The Admiral's Men",
+        "Sharers, hired men and housekeepers",
+        "Boy companies and female roles"
       ]
     },
     {
@@ -7271,6 +7557,21 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/audience-and-spectatorship.html",
+      "title": "Audience and spectatorship | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Audience and spectatorship",
+        "A socially mixed audience",
+        "Groundlings, galleries and stage-side spectators",
+        "Prices and access",
+        "Audience behaviour",
+        "Audience and dramatic form",
+        "Use evidence critically"
       ]
     },
     {
@@ -7350,6 +7651,33 @@
         "Puck (Robin Goodfellow)",
         "Bottom",
         "Who loves whom? Follow the changes"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/characters-and-themes.html",
+      "title": "Characters and themes | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Characters and themes",
+        "Character sketches",
+        "Hamlet",
+        "Claudius",
+        "Gertrude",
+        "Ophelia",
+        "Polonius",
+        "Laertes",
+        "Horatio",
+        "Fortinbras",
+        "Rosencrantz and Guildenstern",
+        "Major themes",
+        "Appearance and reality",
+        "Action, thought and conscience",
+        "Corruption and political legitimacy",
+        "Death and the afterlife",
+        "Gender, obedience and voice",
+        "Theatre and truth",
+        "Critical approaches"
       ]
     },
     {
@@ -7477,6 +7805,18 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/index.html",
+      "title": "Elizabethan Theatres and Audience | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Elizabethan Theatres and Audience",
+        "The stage behind Shakespeare's plays",
+        "Learning outcomes",
+        "Core argument"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-13-the-tempest/exam-practice.html",
       "title": "Exam practice and revision | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7524,6 +7864,55 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/exam-practice.html",
+      "title": "Exam practice | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Exam practice",
+        "Long-answer preparation",
+        "Question 1: What are Shakespeare's last plays? Discuss their salient features.",
+        "Question 2: Why did Shakespeare turn to the last plays?",
+        "Question 3: Explain the pattern in Shakespeare's last plays.",
+        "Question 4: Discuss the style and significance of the last plays.",
+        "Question 5: Assess the success of Shakespeare's late plays.",
+        "Chronology and critical revision",
+        "Key terms",
+        "Interactive self-check quiz"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/exam-practice.html",
+      "title": "Exam practice | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Exam practice",
+        "Essay framework: public, private and Court theatres",
+        "Essay framework: performance of Shakespeare's plays",
+        "Essay framework: classify Shakespeare's sources",
+        "Chronology to remember",
+        "Key terms",
+        "Self-check quiz"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/exam-practice.html",
+      "title": "Exam practice | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Exam practice",
+        "Essay plans",
+        "1. Discuss Hamlet as a revenge tragedy.",
+        "2. Examine the significance of the Ghost.",
+        "3. “Hamlet is a play about acting and performance.” Discuss.",
+        "Chronology and key terms",
+        "Quotation analysis: use with care",
+        "Self-check quiz"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-12-a-midsummer-nights-dream/exam-practice.html",
       "title": "Exam practice, answer plans and self-check | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7555,6 +7944,19 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/index.html",
+      "title": "Hamlet | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Hamlet",
+        "A tragedy of conscience, action and uncertainty",
+        "Learning outcomes",
+        "Study pages",
+        "One-minute revision"
+      ]
+    },
+    {
       "path": "literary-history/works/shakespeare-2.html",
       "title": "Hamlet | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7576,6 +7978,19 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/introduction-and-chronology.html",
+      "title": "Introduction and chronology | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Introduction and chronology",
+        "What are Shakespeare's “last plays”?",
+        "Chronology: what can be documented?",
+        "Four romances in a useful study sequence",
+        "How the romances differ from the tragedies"
       ]
     },
     {
@@ -7686,6 +8101,19 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/index.html",
+      "title": "Last Plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Last Plays",
+        "From catastrophe to renewal",
+        "Learning outcomes",
+        "Individual topic pages",
+        "Important distinction: “last plays” does not mean “one fixed list”"
+      ]
+    },
+    {
       "path": "literary-history/works/shakespeare-4.html",
       "title": "Macbeth | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7729,10 +8157,10 @@
         "Comedy",
         "History Plays",
         "Problem Plays",
-        "Last Plays",
-        "Elizabethan Theatres and Audience",
+        "Last Plays ↗",
+        "Elizabethan Theatres and Audience ↗",
         "Hamlet and A Midsummer Night's Dream",
-        "Hamlet",
+        "Hamlet ↗",
         "A Midsummer Night's Dream ↗",
         "The Tempest, Antony and Cleopatra, Twelfth Night",
         "The Tempest ↗",
@@ -7765,6 +8193,39 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/pattern-and-themes.html",
+      "title": "Pattern and themes | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Pattern and themes",
+        "The recurring pattern: prosperity, destruction and re-creation",
+        "Major themes",
+        "1. Loss, separation and recovery",
+        "2. Time, patience and maturation",
+        "3. Forgiveness and reconciliation",
+        "4. Jealousy, suspicion and the abuse of authority",
+        "5. Nature, nurture and pastoral retreat",
+        "6. Providence, wonder and the supernatural",
+        "7. The younger generation and renewal"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/performance-practices.html",
+      "title": "Performance practices | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Performance practices",
+        "The open stage and continuous action",
+        "Tiring house, doors and upper stage",
+        "Actors and casting",
+        "Costume and properties",
+        "Music, sound and special effects",
+        "Language as scenery"
+      ]
+    },
+    {
       "path": "literary-history/authors/sidney.html",
       "title": "Philip Sidney | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7779,6 +8240,36 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/plot-and-structure.html",
+      "title": "Plot and dramatic structure | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Plot and dramatic structure",
+        "1. The plot in three movements",
+        "Movement I: command and investigation (Acts I–II)",
+        "Movement II: proof, crisis and displacement (Acts III–IV)",
+        "Movement III: recognition and catastrophe (Act V)",
+        "2. Why does Hamlet delay?",
+        "3. Parallel avengers",
+        "4. Theatre as a method of knowing",
+        "5. Dramatic structure and recurring patterns"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/playhouses-and-venues.html",
+      "title": "Public, private and Court theatres | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Public, private and Court theatres",
+        "Public playhouses",
+        "Reconstructing the public stage",
+        "Private theatres",
+        "Court performances"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-12-a-midsummer-nights-dream/pyramus-and-thisbe.html",
       "title": "Pyramus and Thisbe: the play within the play | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7790,6 +8281,22 @@
         "The mechanicals' theory of theatre",
         "Comic faults in the interlude",
         "“The concord of this discord”"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/reasons-for-the-last-plays.html",
+      "title": "Reasons for the last plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Reasons for the last plays",
+        "Why did Shakespeare turn towards romance?",
+        "1. Artistic maturity and a changed vision",
+        "2. Weariness or artistic disengagement?",
+        "3. The influence of Beaumont and Fletcher",
+        "4. New theatrical conditions",
+        "5. Jacobean court culture and romance tradition",
+        "Critical positions at a glance"
       ]
     },
     {
@@ -7935,6 +8442,23 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/significance-and-world.html",
+      "title": "Significance and the world of Shakespeare's plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Significance and the world of Shakespeare's plays",
+        "Why are the last plays significant?",
+        "1. The movement beyond revenge",
+        "2. Family and dynastic restoration",
+        "3. Theatrical wonder and self-awareness",
+        "4. The Jacobean court and Renaissance magic",
+        "The world of the late plays",
+        "Romance and the sea",
+        "Romance and the court"
+      ]
+    },
+    {
       "path": "poetry-prosody/tests/sir-philip-sidney.html",
       "title": "Sir Philip Sidney — Timed Poet-wise Assessment | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7984,6 +8508,40 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/sources-of-the-plays.html",
+      "title": "Sources of Shakespeare's plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Sources of Shakespeare's plays",
+        "What is a source?",
+        "Dramatic sources",
+        "Non-dramatic sources: chronicles and history",
+        "Biography and classical history",
+        "Poems, romances and tales",
+        "Transformation rather than imitation"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/style-and-success.html",
+      "title": "Style and success | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Style and success",
+        "The late style",
+        "1. Flexible verse and syntax",
+        "2. Compression and density",
+        "3. Music and lyricism",
+        "4. Spectacle and masque",
+        "5. Self-conscious theatrical language",
+        "9.2 · Success: how to evaluate the late plays",
+        "Success in Shakespeare's own theatrical world",
+        "Success in print and classification",
+        "Critical success and continuing debate"
+      ]
+    },
+    {
       "path": "literary-history/works/marlowe-1.html",
       "title": "Tamburlaine the Great | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8020,6 +8578,35 @@
       ]
     },
     {
+      "path": "blog/most-taught-shakespeare-plays-american-universities.html",
+      "title": "The Most Taught Shakespeare Plays in American Universities | The SHIVA Blog",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "The Most Taught Shakespeare Plays in American Universities",
+        "The leading plays",
+        "Why might The Tempest lead?",
+        "Comedy, tragedy and history",
+        "Performance is not teaching",
+        "The First Folio",
+        "Sources and further reading"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/context-and-sources.html",
+      "title": "The play: context and sources | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "The play: context and sources",
+        "1. A revenge tragedy with philosophical reach",
+        "2. Date and early textual witnesses",
+        "3. Story sources and dramatic inheritance",
+        "4. Denmark and the early modern state",
+        "5. Key terms"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-15-twelfth-night/plot-and-structure.html",
       "title": "The plot and dramatic structure | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8045,6 +8632,20 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-11-hamlet/supernatural-element.html",
+      "title": "The supernatural element | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "The supernatural element",
+        "1. The Ghost as a dramatic catalyst",
+        "2. Purgatory, Protestant uncertainty and theatrical ambiguity",
+        "3. Why Hamlet tests the Ghost",
+        "4. The second appearance in the closet",
+        "5. Functions of the supernatural"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-13-the-tempest/index.html",
       "title": "The Tempest | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8067,6 +8668,19 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/historical-background.html",
+      "title": "Theatre: historical background | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Theatre: historical background",
+        "From itinerant players to commercial theatre",
+        "Patronage and regulation",
+        "The first permanent playhouses",
+        "Why theatre became a public institution"
       ]
     },
     {
