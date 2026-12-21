@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-21T07:55:11.007065+00:00",
-  "commit": "f27c1cdf19e3062f0c4adeee6c5f3e7a45b094cc",
-  "html_pages_scanned": 839,
+  "generated_utc": "2026-12-21T09:03:18.106876+00:00",
+  "commit": "6380d38f290e96f4693fa776d878d36412bde695",
+  "html_pages_scanned": 861,
   "question_blocks_extracted": 992,
   "pages": [
     {
@@ -339,6 +339,13 @@
       ]
     },
     {
+      "path": "english-pronunciation-for-all/british-american-models.html",
+      "title": "British and American: the two models | English Pronunciation for All",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": []
+    },
+    {
       "path": "poetry-prosody/tests/poetry-comparative-british-american-indian-world-poetry-intertextual-cross-cultural.html",
       "title": "Comparative Poetry: British, American, Indian and World Traditions | The Reading Room",
       "period": "American Literature",
@@ -458,6 +465,13 @@
         "Nathaniel Hawthorne: 50-question challenge",
         "Your result will appear here."
       ]
+    },
+    {
+      "path": "english-pronunciation-for-all/north-american.html",
+      "title": "North American accents | English Pronunciation for All",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": []
     },
     {
       "path": "epg-pathshala-paper-05-american-literature.html",
@@ -3900,6 +3914,13 @@
       ]
     },
     {
+      "path": "english-pronunciation-for-all/australian-nz-sa-west-indies.html",
+      "title": "Australian, New Zealand, South African and West Indian accents | English Pronunciation for All",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": []
+    },
+    {
       "path": "prose-reading-room/bama-karukku.html",
       "title": "Bama | Indian and South Asian Prose",
       "period": "Indian Writing",
@@ -4064,6 +4085,13 @@
         "Answer review & explanations",
         "Submit this assessment?"
       ]
+    },
+    {
+      "path": "english-pronunciation-for-all/indian-english.html",
+      "title": "Indian English | English Pronunciation for All",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": []
     },
     {
       "path": "indian-literary-criticism-50-question-ugc-net-challenge.html",
@@ -6809,6 +6837,28 @@
       ]
     },
     {
+      "path": "26-five-minute-revision-postcolonial-ecocriticism-environment-empire-colonial-landscapes.html",
+      "title": "Module 26 | Postcolonial Ecocriticism — The Reading Room",
+      "period": "Post-war / Contemporary (1945–present)",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "Postcolonial Ecocriticism: Environment, Empire and Colonial Landscapes",
+        "1. READ — Understand the central ideas",
+        "What is ecocriticism?",
+        "What makes ecocriticism postcolonial?",
+        "Empire, land and extraction",
+        "Nature, culture and representation",
+        "Environmental justice and the more-than-human world",
+        "Important thinkers and texts",
+        "Quick distinctions",
+        "2. SPEAK — Recall without looking",
+        "3. LINK — Connect thinkers and concepts",
+        "4. COVER — Five points to retain",
+        "5. TEST — Five UGC NET-style questions"
+      ]
+    },
+    {
       "path": "literary-history/works/ishiguro-2.html",
       "title": "Never Let Me Go | The Reading Room",
       "period": "Post-war / Contemporary (1945–present)",
@@ -7078,6 +7128,62 @@
       ]
     },
     {
+      "path": "university-english-notes/epg-pathshala/module-17-edmund-spenser.html",
+      "title": "Module 17 · Edmund Spenser | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1596,
+      "headings": [
+        "Edmund Spenser",
+        "1. Edmund Spenser: life and literary identity",
+        "2. Major works and chronology",
+        "3. The Shepheardes Calender (1579)",
+        "3.1 Principal shepherd figures and the pastoral mask",
+        "3.2 Pastoral tradition",
+        "4. The Faerie Queene : design, publication and purpose",
+        "4.1 The planned twelve virtues",
+        "5. Epic conventions and romance elements",
+        "6. The Spenserian stanza",
+        "7. Sources and influences",
+        "8. Medievalism and the Renaissance",
+        "9. Allegory: four interpretive dimensions",
+        "9.1 Moral allegory",
+        "9.2 Religious allegory",
+        "9.3 Historical and political allegory",
+        "9.4 Allegory of Justice",
+        "10. Principal characters and symbolic associations",
+        "11. Pictorial descriptions: Spenser as a word-painter",
+        "11.1 Error and the grotesque",
+        "11.2 Prince Arthur and heroic splendour",
+        "11.3 Landscape, colour and architecture",
+        "12. Other important works: quick revision",
+        "13. High-yield UGC-NET revision points",
+        "14. Self-assessment: 15 MCQs",
+        "15. Sources and further reading"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-07-history-plays/use-of-facts.html",
+      "title": "Shakespeare's use of historical facts | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1608,
+      "headings": [
+        "Shakespeare's use of historical facts",
+        "1. Sources and historical materials",
+        "2. Selection and omission",
+        "3. Compression and chronology",
+        "4. Invention and characterisation",
+        "5. Historical accuracy and political interpretation",
+        "6. A practical method for analysing a factual change",
+        "Examples of historical transformation",
+        "Hotspur and Prince Hal",
+        "Falstaff and the Oldcastle problem",
+        "The deposition scene in Richard II",
+        "Hal's youthful reputation",
+        "The Tudor settlement in Richard III",
+        "How to write about these examples"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/critical-debates-and-comparison.html",
       "title": "Critical debates and comparison | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7091,6 +7197,31 @@
         "Question: Is Measure for Measure the clearest problem play?",
         "Question: Are the problem plays an expression of Shakespeare's emotions?",
         "Dates and documentary evidence"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-16-elizabethan-age-paintings-pictures.html",
+      "title": "Module 16 · Elizabethan Age in Paintings and Pictures | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1611,
+      "headings": [
+        "Elizabethan Age in Paintings and Pictures",
+        "1. The age and its cultural frame",
+        "2. Historical background: confidence, conflict and national identity",
+        "3. Political images, monarchy and allegory",
+        "4. Conflict, succession and the historical imagination",
+        "5. Renaissance and the visual arts",
+        "6. Reformation, religion and the printed word",
+        "7. Science, magic and the supernatural",
+        "8. Court life, festivals and performance",
+        "9. Music and the theatrical soundscape",
+        "10. Classical imagery in Shakespeare and Spenser",
+        "11. Major literary works as cultural evidence",
+        "12. Chronology and key dates",
+        "13. Key terms for revision",
+        "14. UGC NET quick-revision propositions",
+        "15. Interactive MCQ practice",
+        "Official source and further reading"
       ]
     },
     {
@@ -7110,6 +7241,45 @@
         "08 · Key terms and glossary",
         "09 · UGC NET practice: MCQs with explanations",
         "10 · Further reading and reliable texts"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-16-elizabethan-age-in-paintings-and-pictures.html",
+      "title": "Module 16 · Elizabethan Age in Paintings and Pictures | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1628,
+      "headings": [
+        "Elizabethan Age in Paintings and Pictures",
+        "1. Introduction: literature and the spirit of an age",
+        "2. Historical background",
+        "2.1 The Spanish Armada and national identity",
+        "2.2 Exploration and the widening world",
+        "2.3 War, rebellion and political anxiety",
+        "3. Political background",
+        "3.1 The Elizabethan religious settlement",
+        "3.2 Monarchy, obedience and rebellion",
+        "4. Cultural and social background",
+        "4.1 Court, patronage and literary production",
+        "4.2 Festivals, holidays and popular performance",
+        "4.3 Music and theatrical culture",
+        "5. Paintings, pictures and visual culture",
+        "5.1 Portraiture and royal image-making",
+        "5.2 Courtly display and emblematic imagery",
+        "5.3 How to analyse an Elizabethan image",
+        "6. Science, learning and the supernatural",
+        "7. Renaissance and Reformation",
+        "7.1 Renaissance: revival of classical learning",
+        "7.2 Reformation: religious and spiritual change",
+        "7.3 Renaissance and Reformation compared",
+        "8. Influence on Elizabethan literature",
+        "8.1 Shakespeare",
+        "8.2 Edmund Spenser",
+        "8.3 Other literary examples in the chapter",
+        "9. Key chronology",
+        "10. High-yield UGC-NET revision",
+        "11. Key terms",
+        "12. Self-assessment: 15 questions",
+        "Official source and editorial note"
       ]
     },
     {
@@ -7146,6 +7316,29 @@
         "Quick revision",
         "UGC NET practice: concept check",
         "Further reading and source pathways"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-07-history-plays/critique-themes-and-unifying-factors.html",
+      "title": "A critique: themes and unifying factors | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "A critique: themes and unifying factors",
+        "1. Kingship and the body politic",
+        "2. Legitimacy, succession and deposition",
+        "3. Rebellion and civil conflict",
+        "4. Providence, fortune and human agency",
+        "5. Honour, performance and political language",
+        "6. Unifying factors across the history plays",
+        "7. A critique beyond a single ideological reading",
+        "Critical approaches to the history plays",
+        "The Tudor myth and E. M. W. Tillyard",
+        "Lily B. Campbell: history as political mirror",
+        "Schlegel and connected dramatic sequence",
+        "Coleridge and the “mixed drama”",
+        "Ambivalence and competing judgements",
+        "Major themes revisited"
       ]
     },
     {
@@ -7555,6 +7748,25 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-07-history-plays/aims-of-history.html",
+      "title": "Aims of history | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Aims of history",
+        "1. Remembering and preserving the past",
+        "2. Instruction and political counsel",
+        "3. Moral judgement and human motives",
+        "4. Political legitimacy and order",
+        "5. National identity",
+        "6. Entertainment and theatrical reflection",
+        "Revision proposition",
+        "The Elizabethan philosophy of history",
+        "History as a mirror for rulers",
+        "Order, degree and the political body"
+      ]
+    },
+    {
       "path": "literary-history/works/spenser-3.html",
       "title": "Amoretti and Epithalamion | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7762,6 +7974,68 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/comedy-of-humours.html",
+      "title": "Comedy of Humours | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Comedy of Humours",
+        "1. The four-humour theory",
+        "2. Ben Jonson and the comedy of humours",
+        "3. Jonson and Shakespeare: a useful distinction",
+        "4. Humours as a way of reading character",
+        "5. Comic characters and temperamental excess",
+        "6. A frequently misattributed quotation",
+        "7. Exam-ready answer structure"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/index.html",
+      "title": "Comedy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Comedy",
+        "Shakespearean comedy: laughter, love, disorder and renewal",
+        "Learning outcomes",
+        "Individual topic pages",
+        "Core idea"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/characters-heroines-clowns.html",
+      "title": "Comic Characters, Heroines, Clowns and Fools | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Comic Characters, Heroines, Clowns and Fools",
+        "1. The heroine and comic agency",
+        "2. Disguise and gender performance",
+        "3. Beatrice and Benedick: wit as courtship",
+        "4. The professional fool",
+        "5. The rustic clown and comic incompetence",
+        "6. George Gordon's useful distinction",
+        "7. The comic function of Falstaff",
+        "8. Comic relief in tragedy"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/comic-structure-and-love.html",
+      "title": "Comic Structure and the Comedy of Love | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Comic Structure and the Comedy of Love",
+        "1. A flexible comic movement",
+        "2. Intrigue and narrative structures",
+        "3. Multiple plots and dramatic contrast",
+        "4. The comedy of love",
+        "5. The pastoral or green world",
+        "6. Recognition and reunion",
+        "7. Limits of the happy ending"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/common-themes.html",
       "title": "Common themes | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7941,6 +8215,23 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-07-history-plays/exam-practice.html",
+      "title": "Exam practice | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Exam practice",
+        "Long-answer questions and essay plans",
+        "1. Define the history play and discuss the features of Shakespeare's English histories.",
+        "2. Discuss the aims of history as reflected in Shakespeare's history plays.",
+        "3. Examine Shakespeare's use of historical facts.",
+        "4. What are the major themes and unifying factors in the history plays?",
+        "5. Are Shakespeare's history plays merely Tudor propaganda?",
+        "Quick revision",
+        "Interactive self-check quiz"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/exam-practice.html",
       "title": "Exam practice | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8063,6 +8354,35 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-07-history-plays/historical-plays-and-aims.html",
+      "title": "Historical plays: an exposition | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Historical plays: an exposition",
+        "1. What is a history play?",
+        "2. Shakespeare's English history plays",
+        "3. The chronicle tradition",
+        "4. History and dramatic form",
+        "5. Questions for critical reading",
+        "The ten English histories in the First Folio (1623)",
+        "The two tetralogies"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-07-history-plays/index.html",
+      "title": "History Plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "History Plays",
+        "How Shakespeare turns chronicles into drama",
+        "Learning outcomes",
+        "Individual topic pages",
+        "Essential distinction"
+      ]
+    },
+    {
       "path": "literary-history/works/donne-2.html",
       "title": "Holy Sonnets | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8072,6 +8392,29 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/music-and-exam-practice.html",
+      "title": "Importance of Music and Exam Practice | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Importance of Music and Exam Practice",
+        "1. Music as part of dramatic action",
+        "2. Music and the emotional world of comedy",
+        "3. Song, dance and festive closure",
+        "4. Music and restoration in the late plays",
+        "5. Music, memory and dramatic meaning",
+        "6. Short-answer revision",
+        "7. Essay questions and answer plans",
+        "Q1. Discuss the chief features of Shakespearean comedy.",
+        "Q2. Explain the different types of comedy.",
+        "Q3. What is the comedy of humours?",
+        "Q4. Analyse the structure of Shakespearean romantic comedy.",
+        "Q5. Discuss the role of women, clowns and fools.",
+        "Q6. Examine the importance of music in Shakespeare's comedies.",
+        "8. Interactive self-check quiz"
       ]
     },
     {
@@ -8085,6 +8428,22 @@
         "Chronology: what can be documented?",
         "Four romances in a useful study sequence",
         "How the romances differ from the tragedies"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/introduction-to-shakespearean-comedy.html",
+      "title": "Introduction to Shakespearean Comedy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Introduction to Shakespearean Comedy",
+        "1. Comedy as a dramatic mode",
+        "2. The First Folio and genre labels",
+        "3. Marriage and social renewal",
+        "4. Misconception, mistaken identity and disguise",
+        "5. Settings: court, city, forest and imagined worlds",
+        "6. Wit, wordplay and performance",
+        "7. Comedy's darker boundary"
       ]
     },
     {
@@ -8248,8 +8607,8 @@
         "Sonnets",
         "Types of Shakespeare Plays",
         "Tragic Plays",
-        "Comedy",
-        "History Plays",
+        "Comedy ↗",
+        "History Plays ↗",
         "Problem Plays ↗",
         "Last Plays ↗",
         "Elizabethan Theatres and Audience ↗",
@@ -8389,6 +8748,25 @@
         "Reconstructing the public stage",
         "Private theatres",
         "Court performances"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-07-history-plays/purpose-of-history-plays.html",
+      "title": "Purpose of Shakespeare's history plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Purpose of Shakespeare's history plays",
+        "1. To make political history dramatic",
+        "2. To examine the responsibilities of rulers",
+        "3. To explore the costs of disorder",
+        "4. To shape and question national memory",
+        "5. To entertain through character and theatrical variety",
+        "6. To create a connected dramatic sequence",
+        "Conclusion",
+        "Unit 7 bibliography and further study",
+        "Primary and historical sources",
+        "Critical studies"
       ]
     },
     {
@@ -8860,6 +9238,23 @@
         "Individual topic pages",
         "Two plots, one comic world",
         "Course connections"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/types-of-comedy.html",
+      "title": "Types of Comedy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Types of Comedy",
+        "1. Romantic comedy",
+        "The green world",
+        "2. Satiric comedy",
+        "3. Comedy of manners",
+        "4. Farce",
+        "5. High and low comedy",
+        "6. Intrigue comedy and narrative comedy",
+        "7. Tragicomedy, problem plays and romances"
       ]
     },
     {
