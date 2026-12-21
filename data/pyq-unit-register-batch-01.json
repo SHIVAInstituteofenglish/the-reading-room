@@ -14,7 +14,7 @@
     "IX · Literary Theory after World War II",
     "X · Research Methods and Materials"
   ],
-  "classification_method": "mixed: provisional topic matching plus manual question review",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. December 2008 Paper II has been manually reviewed question by question; two source-ambiguous/invalid items remain in source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-1994-paper-ii.html#1",
@@ -9109,9 +9109,10 @@
       ],
       "answer": 2,
       "explanation": "Victoria reigned from 1837 to 1901; these dates conventionally define the Victorian period.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Victorian literary periodisation; placed under Cultural Studies as historical-cultural context."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#2",
@@ -9127,9 +9128,10 @@
       ],
       "answer": 0,
       "explanation": "Samuel Johnson’s periodical appeared twice weekly, on Tuesdays and Saturdays.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Johnson’s periodical publication; placed with non-fictional prose and periodical writing."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#3",
@@ -9163,9 +9165,10 @@
       ],
       "answer": 3,
       "explanation": "T. E. Hulme was a precursor and theorist of Imagism, later associated especially with Ezra Pound and H.D.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Imagism and its principal precursors; placed with poetry and poetic movements."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#5",
@@ -9181,9 +9184,10 @@
       ],
       "answer": 0,
       "explanation": "Achebe took the title from Yeats’s “The Second Coming”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Intertextual source for Achebe’s novel title; Yeats poem."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#6",
@@ -9200,8 +9204,9 @@
       "answer": 3,
       "explanation": "Formal criticism examines a work’s structure, language, patterns and formal organisation.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Formal criticism as a critical approach."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#7",
@@ -9218,8 +9223,9 @@
       "answer": 2,
       "explanation": "A metrical foot is a recurring unit of stressed and unstressed syllables.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Prosodic unit: metrical foot."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#8",
@@ -9236,8 +9242,9 @@
       "answer": 1,
       "explanation": "Bacon’s essays are noted for compact, pointed and memorable aphorisms.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Bacon’s aphoristic essay prose."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#9",
@@ -9253,9 +9260,10 @@
       ],
       "answer": 3,
       "explanation": "Thomas De Quincey published the work in 1821.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "De Quincey’s autobiographical prose."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#10",
@@ -9272,8 +9280,9 @@
       "answer": 0,
       "explanation": "Heaney’s poetry engages with Irish landscape, history, identity and cultural memory.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Heaney’s poetry and Irish cultural memory."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#11",
@@ -9307,9 +9316,10 @@
       ],
       "answer": 2,
       "explanation": "Restoration literature is especially noted for drama, including comedy of manners.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Restoration drama."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#13",
@@ -9326,8 +9336,9 @@
       "answer": 3,
       "explanation": "Scott (1771), Byron (1788), Shelley (1792), Keats (1795).",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Poets’ birth chronology; poetry and literary history."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#14",
@@ -9344,8 +9355,9 @@
       "answer": 1,
       "explanation": "Forster’s first novel was published in 1905.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Forster novel."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#15",
@@ -9361,9 +9373,10 @@
       ],
       "answer": 0,
       "explanation": "Albee exposes tensions and failures of communication in American middle-class and family life.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Modern American drama."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#16",
@@ -9379,9 +9392,10 @@
       ],
       "answer": 2,
       "explanation": "Heptameter contains seven metrical feet.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Heptameter as prosodic form."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#17",
@@ -9398,8 +9412,9 @@
       "answer": 3,
       "explanation": "Formalism foregrounds artistic organisation, technique and style.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Formalistic criticism."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#18",
@@ -9415,9 +9430,10 @@
       ],
       "answer": 0,
       "explanation": "Alan Sillitoe’s 1959 collection contains the title story.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Sillitoe short fiction."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#19",
@@ -9433,9 +9449,10 @@
       ],
       "answer": 2,
       "explanation": "The elegy commemorates his father, Thomas Arnold.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Arnold’s elegy for his father."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#20",
@@ -9452,8 +9469,9 @@
       "answer": 1,
       "explanation": "Aphra Behn was a pioneering Restoration writer; the question’s eighteenth-century framing is inaccurate because she belongs to the seventeenth century.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Early woman novelist; Behn’s literary-historical place."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#21",
@@ -9469,9 +9487,10 @@
       ],
       "answer": 0,
       "explanation": "The line occurs in the concluding chorus of Marlowe’s Doctor Faustus.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Marlowe’s Doctor Faustus; drama quotation."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#22",
@@ -9487,9 +9506,10 @@
       ],
       "answer": 3,
       "explanation": "The poem explores humanity’s place in the universal order and the limits of human knowledge.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Pope’s philosophical poem."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#23",
@@ -9505,9 +9525,10 @@
       ],
       "answer": 1,
       "explanation": "Victorian culture is often associated with moral earnestness, duty and respectability.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Victorian cultural attitudes."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#24",
@@ -9523,9 +9544,10 @@
       ],
       "answer": 2,
       "explanation": "Larry Slade appears in Eugene O’Neill’s The Iceman Cometh.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "O’Neill’s drama."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#25",
@@ -9541,9 +9563,10 @@
       ],
       "answer": 0,
       "explanation": "An iamb has an unstressed syllable followed by a stressed syllable.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Iambic metre."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#26",
@@ -9559,9 +9582,10 @@
       ],
       "answer": 2,
       "explanation": "The lines are from Dryden’s Mac Flecknoe, his mock-heroic satire on Thomas Shadwell.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Dryden’s mock-heroic poem."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#27",
@@ -9577,9 +9601,10 @@
       ],
       "answer": 3,
       "explanation": "F. L. Lucas catalogued the many competing definitions of Romanticism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "F. L. Lucas and definitions of Romanticism; treated as literary-critical discourse."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#28",
@@ -9595,9 +9620,10 @@
       ],
       "answer": 2,
       "explanation": "William James used the phrase in The Principles of Psychology (1890).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Stream of consciousness as a modern literary concept, with William James as source."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#29",
@@ -9613,9 +9639,10 @@
       ],
       "answer": 3,
       "explanation": "The play combines comic domestic scenes with tragic consequences.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "O’Casey’s tragicomedy."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#30",
@@ -9632,8 +9659,9 @@
       "answer": 0,
       "explanation": "Reader-response criticism stresses the reader’s role in producing meaning.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Reader-response theory."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#31",
@@ -9649,9 +9677,10 @@
       ],
       "answer": 1,
       "explanation": "Browning wrote The Ring and the Book; the other pairings are mismatched.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Browning’s long poem."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#32",
@@ -9667,9 +9696,10 @@
       ],
       "answer": 2,
       "explanation": "Myth criticism studies recurring archetypal patterns, symbols and narrative structures.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Myth criticism and archetypal patterns."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#33",
@@ -9685,9 +9715,10 @@
       ],
       "answer": 1,
       "explanation": "Eliot used the phrase in “The Metaphysical Poets” (1921).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Eliot’s critical phrase ‘dissociation of sensibility’."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#34",
@@ -9703,9 +9734,10 @@
       ],
       "answer": 3,
       "explanation": "An idyll conventionally presents an idealised rural scene.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Pastoral/poetic form: idyll."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#35",
@@ -9721,9 +9753,10 @@
       ],
       "answer": 0,
       "explanation": "The label is associated with the post-First World War generation and the literature of the 1920s.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "The Lost Generation as a cultural-literary cohort."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#36",
@@ -9739,9 +9772,10 @@
       ],
       "answer": 1,
       "explanation": "Its ideals and upheavals deeply influenced British Romantic writers.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "French Revolution’s influence on Romanticism; movement and cultural context."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#37",
@@ -9757,9 +9791,10 @@
       ],
       "answer": 1,
       "explanation": "The line is from Wordsworth’s “Ode: Intimations of Immortality.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Wordsworth poem."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#38",
@@ -9775,9 +9810,10 @@
       ],
       "answer": 3,
       "explanation": "Swift satirises religious divisions through the allegory of three brothers.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Swift’s prose satire."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#39",
@@ -9793,9 +9829,10 @@
       ],
       "answer": 0,
       "explanation": "Fainall’s scheme is defeated and the play concludes with the prospect of Mirabell and Millamant’s marriage and a celebratory ending.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Congreve’s Restoration comedy."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#40",
@@ -9811,9 +9848,10 @@
       ],
       "answer": 1,
       "explanation": "Miranda speaks on seeing Ferdinand in The Tempest.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Shakespeare’s The Tempest."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#41",
@@ -9830,8 +9868,9 @@
       "answer": 2,
       "explanation": "Early secular performance drew on village festivals, folk traditions, minstrelsy and popular entertainments.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Folk performance traditions and early secular drama."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#42",
@@ -9847,9 +9886,10 @@
       ],
       "answer": 0,
       "explanation": "Bunyan began the work during imprisonment for unlicensed preaching.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Bunyan’s prose allegory."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#43",
@@ -9865,9 +9905,10 @@
       ],
       "answer": 3,
       "explanation": "Juvenalian satire is biting, indignant and morally serious.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Juvenalian satire as a critical category."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#44",
@@ -9883,9 +9924,10 @@
       ],
       "answer": 1,
       "explanation": "Austen’s moral and psychological treatment of courtship is often discussed in relation to Richardson.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Austen novel and Richardsonian influence."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#45",
@@ -9901,9 +9943,10 @@
       ],
       "answer": 2,
       "explanation": "Charles Darwin transformed Victorian thought through On the Origin of Species (1859).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Darwin and Victorian intellectual-cultural history."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#46",
@@ -9919,9 +9962,10 @@
       ],
       "answer": 0,
       "explanation": "Absurdism is a major modern current shaped by alienation and the apparent meaninglessness of existence.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Absurdism as a modern literary-philosophical current."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#47",
@@ -9937,9 +9981,10 @@
       ],
       "answer": 1,
       "explanation": "Franz Roh introduced Magischer Realismus in 1925 in relation to post-Expressionist painting.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Magic realism as a twentieth-century literary term and mode."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#48",
@@ -9955,9 +10000,10 @@
       ],
       "answer": 3,
       "explanation": "Raja Rao’s preface to Kanthapura reflects on expressing Indian experience and rhythms in English.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Raja Rao and Indian English literary expression."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#49",
@@ -9973,9 +10019,10 @@
       ],
       "answer": 1,
       "explanation": "The novel is narrated in the first person by H. Hatterr, though its episodic structure also invites picaresque comparisons.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Desani’s novel and narrative mode."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#50",
@@ -9992,8 +10039,9 @@
       "answer": 0,
       "explanation": "The Shakespearean sonnet has three quatrains and a closing couplet: abab cdcd efef gg.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Shakespearean sonnet rhyme scheme."
     }
   ]
 }
