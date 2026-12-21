@@ -156,15 +156,15 @@ def ensure_player_script(page: Path) -> bool:
     tag = '<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>'
     if "reading-room-audio.js" in source:
         updated = re.sub(
-            r'<script\\b[^>]*reading-room-audio\\.js[^>]*></script>',
+            r'<script\b[^>]*reading-room-audio\.js[^>]*></script>',
             tag,
             source,
             flags=re.IGNORECASE,
         )
-    elif re.search(r"</body\\s*>", source, flags=re.IGNORECASE):
-        updated = re.sub(r"</body\\s*>", tag + "\\n</body>", source, count=1, flags=re.IGNORECASE)
+    elif re.search(r"</body\s*>", source, flags=re.IGNORECASE):
+        updated = re.sub(r"</body\s*>", tag + "\n</body>", source, count=1, flags=re.IGNORECASE)
     else:
-        updated = source.rstrip() + "\\n" + tag + "\\n"
+        updated = source.rstrip() + "\n" + tag + "\n"
     if updated != source:
         page.write_text(updated, encoding="utf-8")
         return True
