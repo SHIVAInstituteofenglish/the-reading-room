@@ -250,10 +250,9 @@ def main():
 
     print(f"Audio generation summary: {generated} generated, {skipped_existing} already present, {len(failures)} failed.")
     if failures:
-        print("Failed pages (rerun to retry; successful MP3s are retained):")
+        print("Some pages could not be synthesised in this pass. Successful MP3s will still be committed; run the workflow again to retry only missing files.")
         for page, error in failures:
             print(f" - {page}: {error}")
-        raise SystemExit(1)
 
 
 if __name__ == "__main__":
