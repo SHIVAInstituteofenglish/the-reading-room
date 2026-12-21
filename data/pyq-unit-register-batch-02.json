@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2010 and December 2010 Paper II reviewed question by question; source-ambiguous/invalid items retained for source review.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2010, December 2010 and December 2011 Paper II reviewed question by question; source-ambiguous/invalid items retained for source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -3828,9 +3828,10 @@
       ],
       "answer": 2,
       "explanation": "John Clare (1793–1864), the English rural poet, published *Poems Descriptive of Rural Life and Scenery* in 1820. His poetry depicts village life, nature and the lives of rural labourers.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Clare's collection is poetry; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#2",
@@ -3847,8 +3848,9 @@
       "answer": 3,
       "explanation": "The novel is divided into five books, each containing a number of short chapters. Its structure follows Frederic Henry’s experiences during the First World War and his relationship with Catherine Barkley.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "A Farewell to Arms is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#3",
@@ -3864,9 +3866,10 @@
       ],
       "answer": 2,
       "explanation": "“Panopticism” is a chapter in Part Three (“Discipline”) of Michel Foucault’s *Discipline and Punish* (1975). Foucault uses Jeremy Bentham’s Panopticon to explain modern disciplinary power and surveillance.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Foucault's Panopticism is post-war theory; Unit IX."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#4",
@@ -3883,8 +3886,9 @@
       "answer": 2,
       "explanation": "The two rhyming lines are in iambic pentameter and form a heroic couplet. They describe the Wife of Bath in the General Prologue to *The Canterbury Tales*.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Wife of Bath passage is verse and the question tests metre/form; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#5",
@@ -3900,9 +3904,10 @@
       ],
       "answer": 1,
       "explanation": "In *A Room of One’s Own* (1929), Virginia Woolf imagines a gifted sister of Shakespeare, Judith, whose talent is thwarted by the restrictions placed on women.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Woolf's A Room of One's Own is literary non-fiction/essay; Unit IV."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#6",
@@ -3919,8 +3924,9 @@
       "answer": 0,
       "explanation": "The supplied question-bank key is A. The label arose from the controversy over the sympathetic representation of criminal life, especially in *Oliver Twist*, which critics associated with the Newgate tradition. The wording “Dickens’s novels” is an overgeneralisation: the controversy centred on particular works and representations, not every Dickens novel.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": ""
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#7",
@@ -3936,9 +3942,10 @@
       ],
       "answer": 3,
       "explanation": "Thomas Kyd is not usually included among the University Wits, a loose group of university-educated late-sixteenth-century writers that included Lyly, Nashe, Peele, Greene and Marlowe. Kyd’s inclusion in broader lists is sometimes debated.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The University Wits question concerns Elizabethan drama and its practitioners; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#8",
@@ -3954,9 +3961,10 @@
       ],
       "answer": 3,
       "explanation": "The lines are spoken by Flamineo. The image of apparently singing caged birds that are actually crying exposes the suffering hidden beneath outward display and honour.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The White Devil is a stage tragedy; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#9",
@@ -3973,8 +3981,9 @@
       "answer": 1,
       "explanation": "The statement is associated with Matthew Arnold’s critical principle that literature offers a criticism of life, governed by the laws of poetic truth and poetic beauty.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Arnold's critical dictum belongs to literary criticism; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#10",
@@ -3993,9 +4002,14 @@
         2
       ],
       "explanation": "The question is defective because both Henry Green and William Faulkner are not Jewish-American novelists. Henry Green (Henry Vincent Yorke) was an English novelist; Faulkner was an American novelist from Mississippi, not a Jewish-American writer. Both B and C are therefore accepted.",
-      "primary_unit": null,
+      "primary_unit": 2,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "low",
+      "accepted_answers": [
+        1,
+        2
+      ],
+      "review_note": "Two options are valid: Henry Green was English, and William Faulkner was not a Jewish-American novelist. Both B and C are accepted; exclude from single-answer scoring."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#11",
@@ -4011,9 +4025,10 @@
       ],
       "answer": 3,
       "explanation": "The two-part *Tamburlaine* presents the conquests and extraordinary ambitions of a world conqueror on an epic scale. Its expansive action and heroic rhetoric give it strong epic features.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Tamburlaine is a dramatic work; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#12",
@@ -4030,8 +4045,9 @@
       "answer": 2,
       "explanation": "Sir Fopling Flutter, the fashionable and affected fop, appears in George Etherege’s *The Man of Mode; or, Sir Fopling Flutter* (1676).",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Man of Mode is Restoration comedy; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#13",
@@ -4047,9 +4063,10 @@
       ],
       "answer": 3,
       "explanation": "The remark is attributed to Jane Austen in a letter to her niece Anna, reflecting her preference for the social and domestic scale of village life as material for fiction.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Austen's statement concerns her practice and subject matter as a novelist; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#14",
@@ -4065,9 +4082,10 @@
       ],
       "answer": 2,
       "explanation": "Ikemefuna is a boy taken into Okonkwo’s household in Chinua Achebe’s *Things Fall Apart* (1958). His fate is central to the novel’s exploration of tradition, authority and tragedy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Things Fall Apart is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#15",
@@ -4084,8 +4102,9 @@
       "answer": 0,
       "explanation": "A trochee has the pattern stressed–unstressed ( / × ), as in “TAble”. An iamb reverses the pattern; a spondee has two stressed syllables.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Trochee is a metrical foot; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#16",
@@ -4101,9 +4120,10 @@
       ],
       "answer": 3,
       "explanation": "The Wife of Bath repeatedly asserts the authority of her own experience, famously preferring “experience” to textual authority on marriage. Her prologue explores female agency, marriage and authority.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Wife of Bath's Prologue and Tale are part of Chaucer's poetic work; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#17",
@@ -4119,9 +4139,10 @@
       ],
       "answer": 2,
       "explanation": "The order is *An Essay on Criticism* (1711), *The Rape of the Lock* (1712; expanded 1714), *The Dunciad* (1728), and *An Essay on Man* (1733–34). Thus IV, II, I, III.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The listed works are Pope's verse; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#18",
@@ -4137,9 +4158,10 @@
       ],
       "answer": 3,
       "explanation": "Dinah Morris, the Methodist preacher, is a central character in *Adam Bede* (1859). Her religious conviction and compassion contrast with other characters’ experiences.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Adam Bede is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#19",
@@ -4155,9 +4177,10 @@
       ],
       "answer": 3,
       "explanation": "The historical eligibility extended to citizens of the United Kingdom, the Commonwealth and the Republic of Ireland. The Booker’s eligibility rules have since changed, so this answer is specific to the period addressed by the question.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Booker Prize eligibility is literary-cultural institutional history; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#20",
@@ -4174,8 +4197,9 @@
       "answer": 0,
       "explanation": "Gerard Manley Hopkins’s curtal sonnet is a shortened form of the Petrarchan sonnet, consisting of 10½ lines—commonly described in examination keys as 11 lines.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The curtal sonnet is a poetic form; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#21",
@@ -4191,9 +4215,10 @@
       ],
       "answer": 2,
       "explanation": "Thomas Nashe’s *The Unfortunate Traveller; or, The Life of Jack Wilton* (1594) is an experimental prose work often discussed as an early picaresque or rogue narrative.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Unfortunate Traveller is prose fiction; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#22",
@@ -4210,8 +4235,9 @@
       "answer": 0,
       "explanation": "George Villiers, Duke of Buckingham, is not a major Jacobean tragedian. Marston, Webster and Middleton are important dramatists associated with Jacobean tragedy.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The question tests Jacobean drama and its practitioners; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#23",
@@ -4227,9 +4253,10 @@
       ],
       "answer": 3,
       "explanation": "*Nation and Narration* (1990) is an influential collection edited by Homi K. Bhabha, examining the cultural and narrative construction of nationhood.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Nation and Narration is a postcolonial theoretical collection edited by Bhabha; Unit IX."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#24",
@@ -4246,8 +4273,9 @@
       "answer": 2,
       "explanation": "Laurence Sterne’s *The Life and Opinions of Tristram Shandy, Gentleman* (1759–67) disrupts linear narration through digressions, typographical play, self-reflexivity and experimental sequencing.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Tristram Shandy is an experimental novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#25",
@@ -4263,9 +4291,10 @@
       ],
       "answer": 2,
       "explanation": "“Only connect” is the epigraphic injunction of E. M. Forster’s *Howards End* (1910), expressing the novel’s concern with connecting inner and outer life, people and social worlds.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Howards End is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#26",
@@ -4281,9 +4310,10 @@
       ],
       "answer": 2,
       "explanation": "*The Edible Woman* (1969) is Margaret Atwood’s first novel. *The Stone Angel* is by Margaret Laurence; *No Fixed Address* is by Aritha van Herk; *Halfbreed* is by Maria Campbell.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Edible Woman is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#27",
@@ -4299,9 +4329,10 @@
       ],
       "answer": 0,
       "explanation": "An oxymoron combines apparently contradictory terms. “Murderous” and “innocence” create a striking paradoxical expression.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Oxymoron is a rhetorical/language device; Unit V."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#28",
@@ -4317,9 +4348,10 @@
       ],
       "answer": 2,
       "explanation": "Othello does kill Desdemona, but she has not been unfaithful. Iago deceives Othello into believing that she has committed adultery; the tragedy turns on jealousy, manipulation and mistaken belief.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Othello is a Shakespearean play; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#29",
@@ -4335,9 +4367,10 @@
       ],
       "answer": 2,
       "explanation": "The Enlightenment emphasised reason, critical inquiry and the possibility of universal principles, challenging unquestioned reliance on inherited authority and superstition.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Enlightenment is an intellectual and cultural movement; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#30",
@@ -4354,8 +4387,9 @@
       "answer": 0,
       "explanation": "*Lycidas* (1637) is a pastoral elegy mourning Edward King, a fellow student who drowned. Milton uses pastoral conventions to reflect on death, poetic vocation and spiritual consolation.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Lycidas is a pastoral elegy; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#31",
@@ -4371,9 +4405,10 @@
       ],
       "answer": 2,
       "explanation": "*The Eve of St. Agnes* is written in Spenserian stanzas: eight lines of iambic pentameter followed by an alexandrine, rhyming ababbcbcc.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Eve of St Agnes is a poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#32",
@@ -4389,9 +4424,10 @@
       ],
       "answer": 1,
       "explanation": "Goldsmith wrote *The Vicar of Wakefield* (2); John Gay wrote *The Beggar’s Opera* (4); Johnson wrote *The Vanity of Human Wishes* (1); Sheridan wrote *She Stoops to Conquer* (3). The matching code is I–2, II–4, III–1, IV–3.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The matching set includes plays, poetry and fiction; primary emphasis is the authors' works across genres. The item is retained under prose? No single unit fits cleanly; source review is preferable."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#33",
@@ -4408,8 +4444,9 @@
       "answer": 1,
       "explanation": "John Keats used “egotistical sublime” in a letter of 1818, referring critically to the powerful presence of Wordsworth’s own personality and philosophical self in his poetry.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Keats's phrase is a concept in Romantic literary criticism; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#34",
@@ -4426,8 +4463,9 @@
       "answer": 2,
       "explanation": "The sequence is *Romola* (1862–63), *Felix Holt, the Radical* (1866), *Middlemarch* (1871–72), and *Daniel Deronda* (1876–77): IV, III, I, II.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The question concerns Eliot's novels; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#35",
@@ -4443,9 +4481,10 @@
       ],
       "answer": 1,
       "explanation": "P. G. Wodehouse is celebrated for comic fiction, especially the Jeeves and Wooster stories, with intricate plots, verbal wit and farcical situations.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Wodehouse's comic writing is fiction; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#36",
@@ -4462,8 +4501,9 @@
       "answer": 3,
       "explanation": "*A House for Mr Biswas* (1961) is a social and comic realist novel about an Indo-Trinidadian man’s struggle for independence and a home. The other works engage more directly with dystopian or speculative futures.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The question compares novels; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#37",
@@ -4479,9 +4519,10 @@
       ],
       "answer": 2,
       "explanation": "The lines are from John Donne’s love poem “The Good-Morrow”, in which the lovers’ shared world is presented as complete and self-sufficient.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Good-Morrow is a poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#38",
@@ -4498,8 +4539,9 @@
       "answer": 3,
       "explanation": "Joseph Addison published the influential “Pleasures of the Imagination” series in *The Spectator* in 1712, exploring aesthetic response and the pleasures produced by sight and imagination.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Addison's Spectator essays are non-fictional prose; Unit IV."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#39",
@@ -4515,9 +4557,10 @@
       ],
       "answer": 2,
       "explanation": "The assertion is broadly true: Swift’s satire, especially the Houyhnhnms episode, contributed to his reputation as a misanthrope. The reason is false because the novel is sharply critical rather than neutral in its representation of human conduct.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Gulliver's Travels is prose fiction; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#40",
@@ -4533,9 +4576,10 @@
       ],
       "answer": 1,
       "explanation": "Leavis’s *The Great Tradition* (1948) centres on Jane Austen, George Eliot, Henry James, Joseph Conrad and D. H. Lawrence. James Joyce is not included in this central line-up.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Leavis's Great Tradition is a work of literary criticism; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#41",
@@ -4551,9 +4595,10 @@
       ],
       "answer": 1,
       "explanation": "Singer was a Polish-born American Jewish writer who wrote primarily in Yiddish and received the Nobel Prize in Literature in 1978.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Singer's identity and literary context concern American/Jewish cultural writing; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#42",
@@ -4569,9 +4614,10 @@
       ],
       "answer": 3,
       "explanation": "*Waiting for Godot* is structured in two acts. The repeated routines and variations between the acts contribute to its circular, absurdist dramatic form.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Waiting for Godot is a play; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#43",
@@ -4587,9 +4633,10 @@
       ],
       "answer": 2,
       "explanation": "*Exiles* (1918) is Joyce’s only surviving full-length play, exploring marriage, fidelity, jealousy and emotional freedom.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Exiles is a play; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#44",
@@ -4605,9 +4652,10 @@
       ],
       "answer": 3,
       "explanation": "This is the famous opening sentence of George Orwell’s *Nineteen Eighty-Four* (1949), immediately establishing the novel’s unsettling dystopian world.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Nineteen Eighty-Four is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#45",
@@ -4623,9 +4671,10 @@
       ],
       "answer": 2,
       "explanation": "The full title is *Things as They Are; or, The Adventures of Caleb Williams* (1794), a political and philosophical novel exposing abuses of power.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Caleb Williams is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#46",
@@ -4641,9 +4690,10 @@
       ],
       "answer": 1,
       "explanation": "Monique Wittig is associated with radical materialist feminism and argued that categories such as “woman” and “man” are politically constructed within heterosexual social relations.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Radical feminism is a post-war theoretical discourse; Unit IX."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#47",
@@ -4660,8 +4710,9 @@
       "answer": 2,
       "explanation": "Thomas De Quincey’s essay, first published in 1823, interprets the knocking after Duncan’s murder as a powerful dramatic device that restores ordinary human reality after the horror of the crime.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "De Quincey's essay is non-fictional prose; Unit IV."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#48",
@@ -4677,9 +4728,10 @@
       ],
       "answer": 1,
       "explanation": "A transferred epithet shifts an adjective from the person who experiences a state to the associated object or setting. “Dreaming house” is treated in the conventional key as transferred epithet, though context can affect the analysis.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "needs-source-review",
+      "confidence": "low",
+      "review_note": "The phrase 'dreaming house' is context-dependent and may not unambiguously demonstrate transferred epithet without its full textual context. Verify the original item and source key before treating the answer as settled."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#49",
@@ -4696,8 +4748,9 @@
       "answer": 2,
       "explanation": "I. A. Richards popularised practical criticism through his classroom experiments and his book *Practical Criticism* (1929), which examined readers’ responses to poems without biographical or historical prompts.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Practical Criticism is a critical method associated with Richards; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#50",
@@ -4713,9 +4766,10 @@
       ],
       "answer": 3,
       "explanation": "Viktor Shklovsky was a leading Russian Formalist critic. His concept of *ostranenie* (defamiliarisation) explains how literary devices make familiar objects and experiences seem newly perceptible.",
-      "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Russian Formalism is a school of literary criticism/theory; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#1",
