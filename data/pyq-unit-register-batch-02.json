@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2010 Paper II reviewed question by question; multiple-correct/under-specified items retained for source review.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2010 and December 2010 Paper II reviewed question by question; source-ambiguous/invalid items retained for source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -1929,10 +1929,10 @@
       "answer": 2,
       "explanation": "Collier's 1698 pamphlet attacked the immorality and profanity of Restoration drama, including Congreve.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Restoration stage controversy: Collier's attack on Congreve belongs to the history of drama."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#2",
@@ -1948,11 +1948,11 @@
       ],
       "answer": 2,
       "explanation": "Joseph Paxton designed the Crystal Palace for the Great Exhibition of 1851.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Crystal Palace and the Great Exhibition are Victorian cultural and institutional history; Unit VII is the closest fit."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#3",
@@ -1968,11 +1968,11 @@
       ],
       "answer": 3,
       "explanation": "Eliot's poetry, especially The Waste Land and Four Quartets, engages with Hindu and Buddhist thought.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The question concerns Indian philosophical influence in Eliot and cross-cultural intellectual exchange, not English-language use in India."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#4",
@@ -1988,11 +1988,11 @@
       ],
       "answer": 1,
       "explanation": "Brobdingnag is the land of giants; Gulliver appears tiny there.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Gulliver's Travels is a prose fiction narrative."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#5",
@@ -2009,10 +2009,10 @@
       "answer": 2,
       "explanation": "Voss is inspired by an inland Australian expedition and explores the Australian landscape and its psychological/spiritual dimensions.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Voss is a novel; classify under fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#6",
@@ -2028,11 +2028,11 @@
       ],
       "answer": 2,
       "explanation": "Heaney's poetry is deeply rooted in Irish landscape, history, culture and experience.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Heaney's poetic voice and subject matter; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#7",
@@ -2048,11 +2048,11 @@
       ],
       "answer": 2,
       "explanation": "The 1818 edition is dedicated to William Godwin, her father.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Frankenstein is a novel; fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#8",
@@ -2068,11 +2068,11 @@
       ],
       "answer": 2,
       "explanation": "The Whitsun Weddings follows a train journey from Hull towards London and observes newly married couples.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Whitsun Weddings is a poem; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#9",
@@ -2088,11 +2088,11 @@
       ],
       "answer": 2,
       "explanation": "Dryden's panegyrics and ironic praise could function as pointed satire; the question's intended answer is Dryden.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Dryden's satirical practice is examined through his literary writing; classify with poetry rather than general prose."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#10",
@@ -2108,11 +2108,11 @@
       ],
       "answer": 1,
       "explanation": "The line occurs at the end of Chapter 38 of Jane Eyre.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Jane Eyre is a novel; fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#11",
@@ -2128,11 +2128,11 @@
       ],
       "answer": 3,
       "explanation": "The poem criticises corruption and abuses among the clergy and other estates, with the clergy a conventional answer here.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Piers Plowman is a major Middle English alliterative poem; classify as poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#12",
@@ -2149,10 +2149,10 @@
       "answer": 2,
       "explanation": "Derrida is associated with deconstruction. The source scan has broken formatting in the other pairs; this is the clear correct match.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Derrida and deconstruction are post-war literary theory; Unit IX."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#13",
@@ -2168,11 +2168,11 @@
       ],
       "answer": 2,
       "explanation": "Othello dramatises jealousy and the manipulation of Othello by Iago.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Othello is Shakespearean drama."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#14",
@@ -2189,10 +2189,10 @@
       "answer": 1,
       "explanation": "John Crowe Ransom's The New Criticism (1941) helped name and define the critical movement.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Ransom's The New Criticism is a work in the history of literary criticism; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#15",
@@ -2209,10 +2209,10 @@
       "answer": 2,
       "explanation": "Doctor Faustus is a tragedy about ambition, knowledge and damnation, not conventionally a revenge tragedy.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The question distinguishes dramatic genres; drama."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#16",
@@ -2228,11 +2228,11 @@
       ],
       "answer": 2,
       "explanation": "Brecht's epic theatre challenges Aristotelian dramatic identification and illusion.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Brecht's challenge to Aristotelian tragedy concerns dramatic theory and theatre practice; Unit I."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#17",
@@ -2249,10 +2249,10 @@
       "answer": 3,
       "explanation": "Meena Alexander and Kiran Desai are the intended diasporic writers among the four listed.",
       "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Diasporic identity and writing are treated as cultural studies; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#18",
@@ -2268,11 +2268,11 @@
       ],
       "answer": 3,
       "explanation": "The letter's meanings develop from Adultery to Able and Angel; Appetite is not one of the novel's established symbolic meanings.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Scarlet Letter is a novel; fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#19",
@@ -2289,10 +2289,10 @@
       "answer": 2,
       "explanation": "Masculine rhyme consists of a single stressed syllable at the end of the rhyming words.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Masculine rhyme is a prosodic feature; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#20",
@@ -2308,11 +2308,11 @@
       ],
       "answer": 2,
       "explanation": "The controversy followed publication of The Satanic Verses in 1988.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Satanic Verses is a novel; fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#21",
@@ -2329,10 +2329,10 @@
       "answer": 2,
       "explanation": "The phrase is associated with Derrida's Of Grammatology and deconstructive thought.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The phrase is associated with Derrida's deconstruction; Unit IX."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#22",
@@ -2348,11 +2348,11 @@
       ],
       "answer": 1,
       "explanation": "English writers consciously modelled their literature on classical Roman writers, especially those of Augustus's age.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Augustan Age label concerns literary-cultural periodisation and classical reception; Unit VII is the closest fit."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#23",
@@ -2368,11 +2368,11 @@
       ],
       "answer": 2,
       "explanation": "Kingsley Amis's Lucky Jim (1954) is a key novel associated with the Angry Young Men.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Lucky Jim is a novel; fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#24",
@@ -2388,11 +2388,11 @@
       ],
       "answer": 3,
       "explanation": "In Epistle to Dr Arbuthnot, Pope's portrait of Sporus attacks John, Lord Hervey.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Pope's satirical portrait is a poetic text; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#25",
@@ -2408,11 +2408,11 @@
       ],
       "answer": 2,
       "explanation": "Tamburlaine is introduced as a Scythian shepherd who rises to become a conqueror.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Tamburlaine is a stage play; drama."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#26",
@@ -2429,10 +2429,10 @@
       "answer": 0,
       "explanation": "Keats contrasts his imaginative method with Wordsworth's descriptive practice.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Keats's comparison with Wordsworth concerns Romantic poetic practice; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#27",
@@ -2449,10 +2449,10 @@
       "answer": 0,
       "explanation": "Alliteration is the repetition of consonant sounds, usually at the beginnings of nearby words; assonance repeats vowel sounds.",
       "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The question tests phonological terminology; Unit V."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#28",
@@ -2468,11 +2468,11 @@
       ],
       "answer": 2,
       "explanation": "The Reformation was a major religious movement that transformed Western Christianity.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Reformation is a religious and cultural-historical movement; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#29",
@@ -2488,11 +2488,11 @@
       ],
       "answer": 3,
       "explanation": "'Only connect' is the epigraphic motto of Forster's Howards End.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Howards End is a novel; fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#30",
@@ -2509,10 +2509,10 @@
       "answer": 1,
       "explanation": "Many question banks identify dramatic verse (B) as the intended answer. However, the supplied EnglishFolio edition marks this item “MORE THAN ONE OPTION FITS”; since iambic pentameter also developed through the sonnet tradition, this is retained as a study question but excluded from scoring.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "needs-source-review",
+      "confidence": "low",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The source edition explicitly marks 'MORE THAN ONE OPTION FITS'. The bank retains B as the commonly intended answer, but the item is excluded from scoring; do not count this unit assignment as cleared."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#31",
@@ -2528,11 +2528,11 @@
       ],
       "answer": 3,
       "explanation": "Churchill was not a member of the Bloomsbury Group.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Bloomsbury Group is a cultural/intellectual formation; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#32",
@@ -2548,11 +2548,11 @@
       ],
       "answer": 3,
       "explanation": "Locke develops the mind-as-blank-slate account in An Essay Concerning Human Understanding.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Locke's tabula rasa is an intellectual-historical/philosophical concept; Unit VII is the closest syllabus fit."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#33",
@@ -2568,11 +2568,11 @@
       ],
       "answer": 0,
       "explanation": "Greenblatt uses resonance and wonder to describe modes of engaging with cultural objects and exhibitions.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Greenblatt's resonance and wonder belong to cultural criticism/New Historicist discourse; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#34",
@@ -2588,11 +2588,11 @@
       ],
       "answer": 0,
       "explanation": "The General Prologue is written in decasyllabic rhyming couplets, often called heroic couplets.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The General Prologue is verse; classify under poetry, noting its decasyllabic couplets."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#35",
@@ -2608,11 +2608,11 @@
       ],
       "answer": 0,
       "explanation": "The first edition appeared in 1859.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Darwin's publication is a major Victorian intellectual and cultural event; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#36",
@@ -2628,11 +2628,11 @@
       ],
       "answer": 3,
       "explanation": "Juno and the Paycock (1924) is a play by Sean O'Casey.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Juno and the Paycock is a play; drama."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#37",
@@ -2648,11 +2648,11 @@
       ],
       "answer": 1,
       "explanation": "The title echoes Macbeth's 'Tomorrow, and tomorrow, and tomorrow' soliloquy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Faulkner's novel title draws on Shakespeare's Macbeth; the tested work is fiction, so classify by the question's principal focus as fiction."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#38",
@@ -2668,11 +2668,11 @@
       ],
       "answer": 3,
       "explanation": "The names stand for the writers' works; this is metonymy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Metonymy is a figure of language/rhetoric; Unit V."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#39",
@@ -2689,10 +2689,10 @@
       "answer": 3,
       "explanation": "Wimsatt and Beardsley introduced the term in their 1946 essay 'The Intentional Fallacy'.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Intentional Fallacy is a concept in literary criticism; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#40",
@@ -2709,10 +2709,10 @@
       "answer": 3,
       "explanation": "The poem reflects on imperial pride and human transience, expresses religious humility, and was written for the 1897 Diamond Jubilee.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Recessional is a poem; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#41",
@@ -2729,10 +2729,10 @@
       "answer": 2,
       "explanation": "Ben Jonson belongs to the earlier Jacobean/Caroline theatre, not the Restoration period.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The question tests dramatic periodisation and playwrights; drama."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#42",
@@ -2748,11 +2748,11 @@
       ],
       "answer": 2,
       "explanation": "These are the opening lines of Shelley's 'To a Skylark'.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "To a Skylark is a lyric poem; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#43",
@@ -2769,10 +2769,10 @@
       "answer": 3,
       "explanation": "The intended answer in standard question-bank keys is Swinburne; this biographical detail is relatively obscure and should be checked against the original source.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "needs-source-review",
+      "confidence": "low",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The source bank itself says the biographical claim that Swinburne disliked his middle name is obscure and requires verification against the original paper/source. Retain the provisional poetry placement but do not treat the answer as verified."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#44",
@@ -2788,11 +2788,11 @@
       ],
       "answer": 1,
       "explanation": "Aston is one of the three central characters in The Caretaker.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Caretaker is a play; drama."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#45",
@@ -2809,10 +2809,10 @@
       "answer": 3,
       "explanation": "The satire surveys and attacks contemporary British literary culture, especially poets and reviewers.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "English Bards and Scotch Reviewers is a verse satire; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#46",
@@ -2828,11 +2828,11 @@
       ],
       "answer": 1,
       "explanation": "The question occurs in 'The Love Song of J. Alfred Prufrock'.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Prufrock is a poetic speaker in Eliot's poem; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#47",
@@ -2848,11 +2848,11 @@
       ],
       "answer": 2,
       "explanation": "The satirical pamphlet The Shortest Way with the Dissenters (1702) led to Defoe's prosecution and pillory.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Shortest Way with the Dissenters is a satirical pamphlet; non-fictional prose, Unit IV."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#48",
@@ -2868,11 +2868,11 @@
       ],
       "answer": 3,
       "explanation": "William Caxton established the first printing press in England at Westminster in 1476.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The arrival of printing in England is cultural and material literary history; Unit VII."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#49",
@@ -2888,11 +2888,11 @@
       ],
       "answer": 3,
       "explanation": "The question-bank attribution is De Quincey on Crabbe; the wording is a literary-critical judgement on Crabbe's independence from prevailing taste.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Crabbe is treated as a poet in a literary-critical judgement; poetry."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#50",
@@ -2909,10 +2909,10 @@
       "answer": 2,
       "explanation": "The Double Dealer (1693) is a comedy by William Congreve.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Double Dealer is a Restoration comedy; drama."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#1",
