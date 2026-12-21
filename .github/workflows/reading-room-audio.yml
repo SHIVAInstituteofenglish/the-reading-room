@@ -58,28 +58,14 @@ jobs:
             echo "all=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Generate MP3 narration
+        shell: bash
         run: |
           if [[ "${{ steps.changed.outputs.all }}" == "true" ]]; then
             python scripts/generate_reading_room_audio.py --all
+          elif grep -Eq '^(audio/audio-pages.json|scripts/generate_reading_room_audio.py|.github/workflows/reading-room-audio.yml)$' changed-pages.txt; then
+            python scripts/generate_reading_room_audio.py --all
           else
-            if grep -Eq '^(audio/audio-pages.json|scripts/generate_reading_room_audio.py|.github/workflows/reading-room-audio.yml)
-          fi
-      - name: Commit generated audio
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audio/
-          if git diff --cached --quiet; then
-            echo "Audio files are already up to date."
-          else
-            git commit -m "Generate updated Reading Room page audio"
-            git push
-          fi
- changed-pages.txt; then
-              python scripts/generate_reading_room_audio.py --all
-            else
-              python scripts/generate_reading_room_audio.py --changed-files "$(cat changed-pages.txt)"
-            fi
+            python scripts/generate_reading_room_audio.py --changed-files "$(cat changed-pages.txt)"
           fi
       - name: Commit generated audio
         run: |
