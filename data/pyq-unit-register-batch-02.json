@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2010, December 2010 and December 2011 Paper II reviewed question by question; source-ambiguous/invalid items retained for source review.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2011 Paper II has been reviewed question by question; one answer-key conflict remains in source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -2928,9 +2928,10 @@
       ],
       "answer": 3,
       "explanation": "Little Nell is the young central character in The Old Curiosity Shop, Dickens’s novel published in 1840–41.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Little Nell is a character in Dickens’s novel; Unit III fiction."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#2",
@@ -2946,9 +2947,10 @@
       ],
       "answer": 2,
       "explanation": "R.K. Narayan created Malgudi, the fictional South Indian town that recurs across many of his works.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Malgudi and Narayan’s novels belong to Indian writing in English; Unit VI."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#3",
@@ -2965,8 +2967,9 @@
       "answer": 2,
       "explanation": "Stanley Fish is associated with reader-response criticism and interpretive communities, rather than the New Critical/formalist tradition.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#4",
@@ -2983,8 +2986,9 @@
       "answer": 0,
       "explanation": "The Spenserian sonnet links its quatrains through an interlocking rhyme scheme: abab bcbc cdcd ee.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#5",
@@ -3000,9 +3004,10 @@
       ],
       "answer": 0,
       "explanation": "Barabas, the protagonist of The Jew of Malta, is driven by avarice and revenge.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Barabas is a character in Marlowe’s drama The Jew of Malta; Unit I."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#6",
@@ -3018,9 +3023,10 @@
       ],
       "answer": 1,
       "explanation": "Idylls of the King retells Arthurian legend through a sequence of narrative poems.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Tennyson’s Idylls of the King is a narrative poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#7",
@@ -3036,9 +3042,10 @@
       ],
       "answer": 0,
       "explanation": "Patrick White was Australian; Nadine Gordimer South African; Margaret Atwood Canadian; and Keri Hulme from New Zealand.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "The item tests authors of literary fiction from several national traditions; Unit III is the closest fit, though it spans national literatures."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#8",
@@ -3055,8 +3062,9 @@
       "answer": 2,
       "explanation": "The Shakespearean (English) sonnet consists of three quatrains and a couplet: ABAB CDCD EFEF GG.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#9",
@@ -3073,8 +3081,9 @@
       "answer": 1,
       "explanation": "Shelley’s A Defence of Poetry argues for poetry’s enduring civilising and imaginative power.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#10",
@@ -3090,9 +3099,10 @@
       ],
       "answer": 3,
       "explanation": "The Coral Island is a nineteenth-century adventure novel, not a dystopian society narrative.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The question compares novels and their literary classification; Unit III."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#11",
@@ -3108,9 +3118,10 @@
       ],
       "answer": 3,
       "explanation": "Thomas Browne was a prose writer and physician, not a major figure in English Bible translation.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Bible translation is treated here through the history of English prose and textual transmission; Unit IV."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#12",
@@ -3127,8 +3138,9 @@
       "answer": 0,
       "explanation": "A conventional dramatic structure moves from exposition to conflict, then climax, and finally denouement.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#13",
@@ -3145,8 +3157,9 @@
       "answer": 2,
       "explanation": "Hopkins called his shortened sonnet form a curtal sonnet; “Pied Beauty” is a well-known example.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#14",
@@ -3163,8 +3176,9 @@
       "answer": 1,
       "explanation": "Jeremy Collier attacked the immorality and profanity he perceived in Restoration and contemporary English drama.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#15",
@@ -3180,9 +3194,10 @@
       ],
       "answer": 2,
       "explanation": "Saints and Sinners is not a play by Oscar Wilde; the other three are among his well-known plays.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The item identifies a play and its dramatist; Unit I."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#16",
@@ -3199,8 +3214,9 @@
       "answer": 0,
       "explanation": "Bleak House (1852–53) precedes Hard Times (1854), A Tale of Two Cities (1859), and Great Expectations (1860–61).",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#17",
@@ -3217,8 +3233,9 @@
       "answer": 0,
       "explanation": "The Spanish Tragedy draws on Senecan revenge-tragedy conventions, including ghosts, revenge, and violent catastrophe.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#18",
@@ -3234,9 +3251,10 @@
       ],
       "answer": 1,
       "explanation": "The commonly cited final published text of The Waste Land contains 433 lines.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Waste Land is a modernist poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#19",
@@ -3252,9 +3270,10 @@
       ],
       "answer": 2,
       "explanation": "The novel is set chiefly in the Caribbean, especially Jamaica and Dominica.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Wide Sargasso Sea is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#20",
@@ -3270,9 +3289,10 @@
       ],
       "answer": 2,
       "explanation": "Prolepsis is anticipation or representation of a future event as though it has already occurred.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Prolepsis is a rhetorical/linguistic term; Unit V."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#21",
@@ -3288,9 +3308,10 @@
       ],
       "answer": 0,
       "explanation": "Horace Walpole’s The Castle of Otranto (1764) is conventionally regarded as an early Gothic novel.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Castle of Otranto is a Gothic novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#22",
@@ -3306,9 +3327,10 @@
       ],
       "answer": 2,
       "explanation": "James Thomson (1834–82) wrote The City of Dreadful Night, a bleak poem of urban alienation and despair.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The City of Dreadful Night is a long poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#23",
@@ -3325,8 +3347,9 @@
       "answer": 1,
       "explanation": "A Bend in the River is set in an unnamed postcolonial African country and is often discussed alongside Conrad’s Heart of Darkness.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#24",
@@ -3342,9 +3365,10 @@
       ],
       "answer": 1,
       "explanation": "Shock is Belinda’s lapdog in The Rape of the Lock.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Rape of the Lock is a poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#25",
@@ -3361,8 +3385,9 @@
       "answer": 2,
       "explanation": "Kingsley Amis published You Can’t Do Both in 1994.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#26",
@@ -3379,8 +3404,9 @@
       "answer": 2,
       "explanation": "Nathan Zuckerman is Philip Roth’s recurring fictional novelist and narrator.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#27",
@@ -3397,8 +3423,9 @@
       "answer": 2,
       "explanation": "In the Republic, Plato argues that mimetic poetry is removed from truth because it imitates appearances rather than reality.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#28",
@@ -3414,9 +3441,10 @@
       ],
       "answer": 3,
       "explanation": "Tithonus speaks in his own voice, addressing Aurora; it is a dramatic monologue.",
-      "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Tithonus is a dramatic monologue in verse; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#29",
@@ -3432,9 +3460,10 @@
       ],
       "answer": 1,
       "explanation": "Giovanni is the central male character in John Ford’s tragedy ’Tis Pity She’s a Whore.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "’Tis Pity She’s a Whore is a tragedy by John Ford; Unit I."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#30",
@@ -3450,9 +3479,10 @@
       ],
       "answer": 3,
       "explanation": "The phrase occurs in “Lines Composed a Few Miles above Tintern Abbey”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Tintern Abbey is a poem by Wordsworth; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#31",
@@ -3468,9 +3498,10 @@
       ],
       "answer": 2,
       "explanation": "Molly Bloom is Leopold Bloom’s wife in Ulysses; her interior monologue closes the novel.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Ulysses is a novel; Unit III."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#32",
@@ -3486,9 +3517,10 @@
       ],
       "answer": 1,
       "explanation": "Eliot discusses the objective correlative in his essay “Hamlet and His Problems”.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The objective correlative is discussed in Eliot’s critical essay Hamlet and His Problems; Unit VIII."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#33",
@@ -3505,8 +3537,12 @@
       "answer": 3,
       "explanation": "Heaney received the Nobel Prize in Literature in 1995.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "high",
+      "accepted_answers": [
+        0
+      ],
+      "review_note": "The stem asks the Nobel year; the correct year is 1995 (option A), but the source bank’s answer index is 3 (option D, 1998). The supplied explanation itself says 1995. Check the original paper/official key before correcting; exclude this item from single-answer scoring meanwhile."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#34",
@@ -3522,9 +3558,10 @@
       ],
       "answer": 2,
       "explanation": "The pamphlet is attributed to Jonathan Swift and belongs to his political writing on Ireland.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Swift’s Irish political pamphlet is non-fictional prose; Unit IV."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#35",
@@ -3541,8 +3578,9 @@
       "answer": 2,
       "explanation": "Kim (1901) precedes Sons and Lovers (1913), A Passage to India (1924), and Brave New World (1932).",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#36",
@@ -3559,8 +3597,9 @@
       "answer": 3,
       "explanation": "Jonathan Swift wrote the satirical poem “Verses on the Death of Dr. Swift, D.S.P.D.”",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#37",
@@ -3576,9 +3615,10 @@
       ],
       "answer": 3,
       "explanation": "Widowers’ Houses (1892) is an early play by George Bernard Shaw.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Widowers’ Houses is a play by G.B. Shaw; Unit I."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#38",
@@ -3595,8 +3635,9 @@
       "answer": 1,
       "explanation": "Raymond Williams reworked Marxist cultural theory, especially the relationship between material social processes and cultural production.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#39",
@@ -3612,9 +3653,10 @@
       ],
       "answer": 1,
       "explanation": "Bakhtin’s heteroglossia describes the interaction of socially distinct languages, registers, and voices within discourse.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Heteroglossia is a Bakhtinian concept in post-war literary theory; Unit IX."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#40",
@@ -3630,9 +3672,10 @@
       ],
       "answer": 1,
       "explanation": "The Witch of Exmoor is a novel by Margaret Drabble, published in 1996.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Witch of Exmoor is a novel by Margaret Drabble; Unit III."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#41",
@@ -3648,9 +3691,10 @@
       ],
       "answer": 1,
       "explanation": "Dryden’s mock-heroic satire attacks Thomas Shadwell, presenting him as the successor to the supposedly inept Flecknoe.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Mac Flecknoe is a verse satire; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#42",
@@ -3667,8 +3711,9 @@
       "answer": 0,
       "explanation": "Augustan satire commonly exposed social, political, and personal vices and follies.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#43",
@@ -3684,9 +3729,10 @@
       ],
       "answer": 3,
       "explanation": "Byron’s poem satirises Robert Southey, the Poet Laureate, and his “A Vision of Judgement”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Vision of Judgment is Byron’s satirical poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#44",
@@ -3702,9 +3748,10 @@
       ],
       "answer": 1,
       "explanation": "Part I of The Rights of Man appeared in 1791; Part II followed in 1792.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Rights of Man is political prose/pamphlet writing; Unit IV."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#45",
@@ -3721,8 +3768,9 @@
       "answer": 2,
       "explanation": "The ode was composed in 1650, following Cromwell’s return from the Irish campaign.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#46",
@@ -3738,9 +3786,10 @@
       ],
       "answer": 3,
       "explanation": "The poem traces the Mariner’s crime, suffering, moral awakening, and eventual compulsion to tell his tale.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Rime of the Ancient Mariner is a narrative poem; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#47",
@@ -3756,9 +3805,10 @@
       ],
       "answer": 0,
       "explanation": "Robert Herrick’s “To Daffodils” meditates on the brevity of human life through the short life of the flowers.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "To Daffodils is a lyric poem by Herrick; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#48",
@@ -3775,8 +3825,9 @@
       "answer": 1,
       "explanation": "J.G. Farrell’s The Siege of Krishnapur fictionalises the 1857 Indian Rebellion and the siege of a British residency.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Question and keyed response reviewed against the wording and literary subject; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#49",
@@ -3792,9 +3843,10 @@
       ],
       "answer": 3,
       "explanation": "“England, My England” is a poem by Rudyard Kipling.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "England, My England is a poem by Kipling; Unit II."
     },
     {
       "source_id": "ugc-net-english-june-2011-paper-ii.html#50",
@@ -3810,9 +3862,10 @@
       ],
       "answer": 1,
       "explanation": "Shelley was expelled from University College, Oxford, in 1811 after publishing the pamphlet The Necessity of Atheism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Necessity of Atheism is a pamphlet; Unit IV."
     },
     {
       "source_id": "ugc-net-english-december-2011-paper-ii.html#1",
