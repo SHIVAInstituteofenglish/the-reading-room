@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#14283f">
+<title>SHIVA Blog Editorial Desk</title>
+<link rel="stylesheet" href="article.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+body{background:#f5f2eb}.desk{width:min(980px,94%);margin:34px auto 70px}.panel{background:#fffefa;border:1px solid #e6dfd2;border-radius:12px;padding:clamp(18px,4vw,34px);margin:18px 0;box-shadow:0 8px 25px #2433420b}.intro{max-width:760px;margin:auto;text-align:center}.intro h1{font:500 clamp(32px,5vw,48px)/1.15 "Playfair Display",Georgia,serif;color:#14283f}.intro p{color:#65717b}.field{display:grid;gap:6px;margin:14px 0}.field label{font-weight:700;font-size:13px;color:#203d5c}.field input,.field select,.field textarea{width:100%;border:1px solid #cfc7b9;border-radius:7px;padding:12px 13px;font:15px/1.5 "DM Sans",Arial,sans-serif;background:white;color:#252b32}.field textarea{min-height:150px;resize:vertical}.field small,.hint{color:#65717b;font-size:12px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:7px;padding:12px 18px;background:#14283f;color:#fff;font:700 13px "DM Sans",Arial,sans-serif;cursor:pointer}.btn.secondary{background:#eee7d9;color:#14283f;border:1px solid #d8cdbb}.btn:disabled{opacity:.55;cursor:wait}.status{padding:12px 15px;border-radius:7px;background:#eee7d9;color:#28394b;margin-top:14px;white-space:pre-wrap}.status.error{background:#f8e8e5;color:#7a2f2a}.status.success{background:#e8f1e9;color:#245334}.requirements{padding-left:20px;color:#59636c;font-size:13px}.danger{border-left:4px solid #b58b4b}.preview{background:#f7f5ef;border:1px dashed #cfc3b0;padding:14px;border-radius:7px;white-space:pre-wrap;min-height:40px;color:#39434d}.token-note{font-size:13px;color:#5c6268}.footer-note{text-align:center;color:#6c737a;font-size:12px;margin:25px 0}@media(max-width:650px){.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="mast"><img src="../SHIVA.png" alt="SHIVA Institute of English"><div><b>THE READING ROOM</b><small>SHIVA Institute of English</small></div></div><nav><a href="index.html">Blog archive</a><a href="../index.html">Reading Room home</a></nav></header>
+<div class="desk">
+<section class="intro"><div class="tag">Editorial tools · Private workflow</div><h1>SHIVA Blog Editorial Desk</h1><p>Create a dated article and publish it to the Blog archive and RSS feed in one guided operation. No HTML editing is required.</p></section>
+<section class="panel danger">
+<h2 style="margin-top:0">Before publishing</h2>
+<p class="token-note">This is a static page, so GitHub requires a personal access token to authorise changes. Create a <b>fine-grained token</b> for <code>SHIVAInstituteofenglish/the-reading-room</code> with <b>Contents: Read and write</b>. Paste it below only when publishing. It is kept in this page's memory, is not saved in browser storage, and is cleared when you leave or refresh.</p>
+<div class="field"><label for="token">GitHub fine-grained token</label><input id="token" type="password" autocomplete="off" placeholder="github_pat_…"><small>Use a repository-only token. Never paste a classic token with broader access.</small></div>
+</section>
+<section class="panel">
+<h2 style="margin-top:0">1. Article details</h2>
+<div class="field"><label for="title">Article title *</label><input id="title" maxlength="150" placeholder="A clear, specific title"></div>
+<div class="grid2">
+<div class="field"><label for="category">Category *</label><input id="category" list="categories" maxlength="40" placeholder="Literature, Poetry, Exam plan…"><datalist id="categories"><option>Literature</option><option>Fiction</option><option>Drama</option><option>Poetry</option><option>Literature news</option><option>Exam plan</option><option>Our method</option><option>Research</option><option>Language</option><option>Teaching</option></datalist></div>
+<div class="field"><label for="date">Publication date *</label><input id="date" type="date"></div>
+</div>
+<div class="field"><label for="description">Short description *</label><textarea id="description" rows="2" maxlength="280" placeholder="A concise 1–2 sentence summary for the archive and RSS feed."></textarea><small>Maximum 280 characters.</small></div>
+<div class="field"><label for="body">Article text *</label><textarea id="body" rows="12" placeholder="Write your article in plain text.&#10;&#10;Use ## before a line for a section heading.&#10;Use - at the start of a line for a bullet.&#10;Separate paragraphs with a blank line."></textarea><small>Supported formatting: paragraphs, ## section headings, - bullet points and &gt; block quotations. Text is safely escaped before publication.</small></div>
+<div class="field"><label for="sources">Sources and further reading</label><textarea id="sources" rows="4" placeholder="One source per line:&#10;Official NTA notice | https://example.org/notice&#10;Project Gutenberg | https://www.gutenberg.org/"></textarea><small>One source per line in the format: Source title | https://full-url. Only HTTP/HTTPS links are accepted.</small></div>
+</section>
+<section class="panel">
+<h2 style="margin-top:0">2. Preview</h2>
+<p class="hint">Check the title, date, category and summary before publishing. The article page will use the SHIVA Blog's standard academic layout.</p>
+<div class="preview" id="preview">Your article preview will appear here as you type.</div>
+<div class="actions"><button class="btn secondary" type="button" id="previewBtn">Refresh preview</button><button class="btn" type="button" id="publishBtn">Publish article + update archive + RSS</button></div>
+<div id="status" class="status" role="status" aria-live="polite">Ready. Your existing 13 posts will remain in place.</div>
+</section>
+<section class="panel">
+<h2 style="margin-top:0">3. Publishing checklist</h2>
+<ul class="requirements"><li>Check names, dates, quotations and factual claims against primary or authoritative sources.</li><li>Use a unique title and a concise, accurate description.</li><li>For exam notices and prize announcements, link the official source and date checked.</li><li>After publishing, allow GitHub Pages / Cloudflare Pages time to rebuild, then open the archive and article.</li></ul>
+<p class="token-note">Publishing creates one new HTML article, adds its card to the top of <code>blog/index.html</code>, adds one RSS item to <code>blog/feed.xml</code>, updates the archive statistics and adds a category filter if needed. The operation uses GitHub's Contents API and creates three commits.</p>
+</section>
+<p class="footer-note">SHIVA Institute of English · The Reading Room · Editorial access requires your own GitHub authorisation.</p>
+</div>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const repo="SHIVAInstituteofenglish/the-reading-room";
+const base="https://shivainstituteofenglish.github.io/the-reading-room/blog/";
+const fields=["title","category","date","description","body","sources"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const slugify=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,90);
+const prettyDate=s=>{const d=new Date(s+"T12:00:00");return d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});};
+const xml=s=>esc(s);
+function bodyHtml(raw){
+ const lines=raw.replace(/\r/g,"").split("\n");let out="",para=[],list=[];
+ const flushPara=()=>{if(para.length){out+="<p>"+para.map(esc).join("<br>")+"</p>";para=[];}};
+ const flushList=()=>{if(list.length){out+="<ul>"+list.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>";list=[];}};
+ for(const line of lines){const t=line.trim();if(!t){flushPara();flushList();continue;}
+  if(t.startsWith("## ")){flushPara();flushList();out+="<h2>"+esc(t.slice(3))+"</h2>";}
+  else if(t.startsWith("- ")){flushPara();list.push(t.slice(2));}
+  else if(t.startsWith("> ")){flushPara();flushList();out+='<blockquote class="note">'+esc(t.slice(2))+"</blockquote>";}
+  else{flushList();para.push(t);}
+ }
+ flushPara();flushList();return out;
+}
+function parseSources(raw){
+ const rows=raw.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);const out=[];
+ for(const row of rows){const parts=row.split("|");if(parts.length<2)throw Error("Each source must use: Source title | https://full-url");const label=parts.shift().trim(),url=parts.join("|").trim();let u;try{u=new URL(url);}catch{throw Error("Invalid source URL: "+url);}if(!["https:","http:"].includes(u.protocol))throw Error("Only HTTP/HTTPS source links are allowed.");if(!label)throw Error("Every source needs a title.");out.push({label,url:u.href});}
+ return out;
+}
+function makeArticle(data,slug,sources){
+ const title=esc(data.title),category=esc(data.category),date=prettyDate(data.date),description=esc(data.description);
+ const sourceHtml=sources.length?'<section class="sources"><h2>Sources and further reading</h2><ol>'+sources.map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a></li>').join("")+'</ol><p>Sources are provided for verification and further study. Check the original publication and relevant edition before quoting.</p></section>':'<section class="sources"><h2>Editorial note</h2><p>This article is an educational resource from SHIVA Institute of English. Add primary and authoritative sources when the subject requires factual verification.</p></section>';
+ return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+description+'"><meta name="theme-color" content="#14283f"><title>'+title+' | The SHIVA Blog</title><link rel="canonical" href="'+base+slug+'.html"><link rel="stylesheet" href="article.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"></head><body><header><div class="mast"><img src="../SHIVA.png" alt="SHIVA Institute of English"><div><b>THE READING ROOM</b><small>SHIVA Institute of English</small></div></div><nav aria-label="Article navigation"><a href="../index.html">Home</a><a href="index.html">Blog archive</a><a href="../literature-library.html">Literature Library</a><a href="../research-methodology-for-research-scholars.html">Research &amp; Writing</a><a href="../ugc-net-paper-2-course/index.html">UGC NET English</a></nav></header><section class="hero"><div class="tag">'+category+' · The SHIVA Blog</div><h1>'+title+'</h1><div class="meta">Published '+date+' · SHIVA Institute of English</div></section><main><p><a href="index.html">← Back to Loose Leaves</a></p><p class="lead">'+description+'</p>'+bodyHtml(data.body)+sourceHtml+'<a class="back" href="index.html">← Return to The SHIVA Blog</a></main><footer><b>SHIVA Institute of English</b><br>The Reading Room · Literature · Language · Research · Education<br><a href="../index.html">Home</a> · <a href="index.html">Blog archive</a><br>© 2026 SHIVA Institute of English</footer></body></html>';
+}
+function makeCard(data,slug){
+ const search=(data.title+" "+data.category+" "+data.description).toLowerCase();
+ return '<article class="post" data-category="'+esc(data.category)+'" data-search="'+esc(search)+'"><div class="post-top"><span class="category">'+esc(data.category)+'</span><time class="date" datetime="'+data.date+'">'+prettyDate(data.date)+'</time></div><h3>'+esc(data.title)+'</h3><p>'+esc(data.description)+'</p><a class="read" href="'+slug+'.html">Read the full article ↗</a></article>\n    ';
+}
+function preview(){
+ const d=Object.fromEntries(fields.map(k=>[k,$(k).value.trim()]));
+ $("preview").textContent=(d.title||"Untitled article")+"\n"+(d.category||"No category")+" · "+(d.date?prettyDate(d.date):"No date")+"\n\n"+(d.description||"No description")+"\n\n"+(d.body||"No article text").slice(0,700);
+}
+fields.forEach(id=>$(id).addEventListener("input",preview));
+$("previewBtn").addEventListener("click",preview);
+function toBase64Utf8(s){const bytes=new TextEncoder().encode(s);let binary="";for(let i=0;i<bytes.length;i+=0x8000)binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));return btoa(binary);}
+async function api(path,token,method="GET",payload){
+ const res=await fetch("https://api.github.com/repos/"+repo+"/contents/"+path,{method,headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+token,"X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"},...(payload?{body:JSON.stringify(payload)}:{})});
+ const data=await res.json().catch(()=>({}));
+ if(!res.ok)throw Error((data.message||"GitHub API error")+" ("+res.status+") · "+path);
+ return data;
+}
+async function publish(){
+ const button=$("publishBtn"),status=$("status");button.disabled=true;status.className="status";status.textContent="Checking details and GitHub access…";
+ try{
+  const d=Object.fromEntries(fields.map(k=>[k,$(k).value.trim()]));
+  const token=$("token").value.trim();
+  if(!token)throw Error("Paste your GitHub fine-grained token first.");
+  if(!d.title||!d.category||!d.date||!d.description||!d.body)throw Error("Complete all required fields: title, category, date, description and article text.");
+  if(d.description.length>280)throw Error("The description must be 280 characters or fewer.");
+  const slug=slugify(d.title);if(!slug)throw Error("The title cannot be converted into a safe file name.");
+  const sources=parseSources(d.sources);
+  const paths=["blog/index.html","blog/feed.xml","blog/"+slug+".html"];
+  const current=await Promise.all(paths.map(p=>api(p,token)));
+  if(current[2]&&current[2].sha)throw Error("An article file with this title already exists. Change the title or update the existing article manually.");
+  const decode=b64=>new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g,"")),c=>c.charCodeAt(0)));
+  let index=decode(current[0].content),feed=decode(current[1].content);
+  if(!index.includes('<div class="posts" id="postList">')||!feed.includes("</channel>"))throw Error("The archive or RSS file has an unexpected structure. No files were changed.");
+  const card=makeCard(d,slug);
+  index=index.replace('<div class="posts" id="postList">','<div class="posts" id="postList">\n    '+card);
+  const cats=[...new Set([...index.matchAll(/data-category="([^"]+)"/g)].map(m=>m[1]))];
+  const filters='<div class="filters" role="group" aria-label="Filter posts by category">';
+  const existingFilters=[...index.matchAll(/<button type="button" data-filter="([^"]+)"/g)].map(m=>m[1]);
+  if(!existingFilters.includes(d.category)){
+   const closing='  </div>\n  <div class="posts" id="postList">';
+   index=index.replace(closing,'    <button type="button" data-filter="'+esc(d.category)+'" aria-pressed="false">'+esc(d.category)+'</button>\n'+closing);
+  }
+  index=index.replace(/(<div class="stat"><strong>)\d+(<\/strong><span>Archive posts)/,'$1'+(cats.length?index.match(/<article class="post"/g).length+1:14)+'$2');
+  index=index.replace(/(<div class="stat"><strong>)\d+(<\/strong><span>Subject areas)/,'$1'+cats.length+'$2');
+  const pub=new Date(d.date+"T00:00:00+05:30").toUTCString();
+  const item='<item><title>'+xml(d.title)+'</title><link>'+base+slug+'.html</link><pubDate>'+pub+'</pubDate><category>'+xml(d.category)+'</category><description>'+xml(d.description)+'</description></item>';
+  feed=feed.replace(/<lastBuildDate>[\s\S]*?<\/lastBuildDate>/,'<lastBuildDate>'+new Date().toUTCString()+'</lastBuildDate>');
+  feed=feed.replace("</channel>",item+"\n</channel>");
+  const article=makeArticle(d,slug,sources);
+  status.textContent="Validated. Publishing the article, archive card and RSS item…";
+  const createPayload={message:"Publish blog article: "+d.title,content:toBase64Utf8(article)};
+  await api(paths[2],token,"PUT",createPayload);
+  await api(paths[0],token,"PUT",{message:"Add blog archive entry: "+d.title,content:toBase64Utf8(index),sha:current[0].sha});
+  await api(paths[1],token,"PUT",{message:"Update SHIVA Blog RSS: "+d.title,content:toBase64Utf8(feed),sha:current[1].sha});
+  status.className="status success";
+  status.textContent="Published to GitHub successfully.\nArticle: "+base+slug+".html\nArchive: "+base+"\nRSS: "+base+"feed.xml\n\nThree repository updates were created. Allow the site deployment to finish before checking the public links.";
+  $("token").value="";
+ }catch(err){status.className="status error";status.textContent="Not completed: "+err.message+"\nIf a network error occurred, check the repository before retrying: an earlier file may have been committed before a later update failed.";}
+ finally{button.disabled=false;}
+}
+$("publishBtn").addEventListener("click",publish);
+const today=new Date();$("date").value=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);preview();
+})();
+</script>
+</body></html>
