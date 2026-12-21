@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Conservative provisional mapping from explicit source topic and question wording. Ambiguous or overlapping labels remain unassigned. Structural and answer-key validation is not official verification.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. December 2009 Paper II reviewed question by question; malformed, duplicated, overlapping or under-specified items retained for source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -18,9 +18,10 @@
       ],
       "answer": 0,
       "explanation": "Volpone draws on Roman satire, especially Juvenal, alongside classical comedy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Jonson’s Volpone and classical Roman satire; drama."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#2",
@@ -36,9 +37,10 @@
       ],
       "answer": 0,
       "explanation": "Published in 1899, the poem addresses the United States in the context of its takeover of the Philippines.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Kipling’s imperial poem and the politics of empire; cultural-historical context."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#3",
@@ -55,8 +57,9 @@
       "answer": 3,
       "explanation": "Harriet Monroe founded Poetry in Chicago in 1912.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Harriet Monroe’s poetry magazine and modern poetic institutions."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#4",
@@ -72,9 +75,10 @@
       ],
       "answer": 1,
       "explanation": "John Gower was a contemporary and literary associate of Chaucer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Chaucer’s contemporary John Gower; medieval poetry and literary history."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#5",
@@ -90,9 +94,10 @@
       ],
       "answer": 3,
       "explanation": "The English Mail-Coach is by Thomas De Quincey.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "De Quincey’s prose work distinguished from Scott’s fiction."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#6",
@@ -108,9 +113,10 @@
       ],
       "answer": 3,
       "explanation": "Dipesh Chakrabarty’s Provincializing Europe critiques the assumed universality of European historical categories.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Dipesh Chakrabarty’s postcolonial critique of Eurocentric historical categories; theory."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#7",
@@ -126,9 +132,10 @@
       ],
       "answer": 3,
       "explanation": "Mary Astell’s A Serious Proposal to the Ladies (1694) predates the other listed works.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Mary Astell and early feminist thought; critical and theoretical history."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#8",
@@ -145,8 +152,9 @@
       "answer": 1,
       "explanation": "The circulated key is B, but the printed matching data contain a substantive error: Egdon Heath is part of Thomas Hardy’s Wessex, not an Emily Brontë setting. Lowood belongs to Charlotte Brontë’s *Jane Eyre*, and Coketown to Dickens’s *Hard Times*. Because the list assigns Egdon Heath to Emily Brontë, the question cannot be matched consistently as printed. B is retained as the commonly circulated key and flagged; review the explanation rather than treating it as a clean item.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "low",
+      "review_note": "Source review: the printed match list incorrectly associates Egdon Heath with Emily Brontë; circulated key cannot repair the malformed data."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#9",
@@ -162,9 +170,10 @@
       ],
       "answer": 2,
       "explanation": "The House of Fame is a dream-vision poem engaging with and parodying aspects of Dante.",
-      "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Chaucer’s dream-vision poem The House of Fame."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#10",
@@ -181,8 +190,9 @@
       "answer": 1,
       "explanation": "Charles Lamb’s Essays of Elia appeared in book form in 1823.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Charles Lamb’s essay collection and periodical prose."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#11",
@@ -204,7 +214,8 @@
       "explanation": "The broad phrase “homosexual fiction” can include Radclyffe Hall’s *The Well of Loneliness*, E. M. Forster’s *Maurice*, and Virginia Woolf’s *Orlando*. The question does not specify whether it means a novel centred explicitly on male homosexual love, lesbian identity, or broader queer/gender representation. The commonly circulated key is B (*Maurice*), but A and C are also defensible under the wording. The item is flagged; all three are accepted.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "low",
+      "review_note": "Source review: multiple works among the options can be read as queer/homosexual fiction; wording and key are under-specified."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#12",
@@ -220,9 +231,10 @@
       ],
       "answer": 0,
       "explanation": "The poem responds to the Easter Rising in Dublin in 1916.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Yeats’s poem on the Easter Rising; poetry and political history."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#13",
@@ -238,9 +250,10 @@
       ],
       "answer": 3,
       "explanation": "Empson analyses ambiguity and multiple meanings in poetry through close verbal analysis.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "William Empson’s close reading of poetic ambiguity; literary criticism."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#14",
@@ -256,9 +269,10 @@
       ],
       "answer": 2,
       "explanation": "John Stuart Mill was a major philosopher of utilitarianism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "J. S. Mill and utilitarian philosophy in Victorian intellectual history."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#15",
@@ -274,9 +288,10 @@
       ],
       "answer": 2,
       "explanation": "It describes Victorian writing exposing poverty, industrial exploitation and working-class conditions.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Condition-of-England writing and representation of labouring-class conditions."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#16",
@@ -292,9 +307,10 @@
       ],
       "answer": 2,
       "explanation": "Sidney’s Defence of Poesy responds to Stephen Gosson’s attack on poetry and drama.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Sidney’s Defence of Poesy and its critical controversy with Gosson."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#17",
@@ -310,9 +326,10 @@
       ],
       "answer": 2,
       "explanation": "Vijay Tendulkar wrote the Marathi play Shantata! Court Chalu Aahe.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Tendulkar’s Marathi drama; Indian drama."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#18",
@@ -329,8 +346,9 @@
       "answer": 2,
       "explanation": "An epigram is brief; a stanza is a poem unit; a sonnet is 14 lines; an epic is extended.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Forms and scales of poetic composition."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#19",
@@ -346,9 +364,10 @@
       ],
       "answer": 0,
       "explanation": "These lines are from Browning’s “Rabbi Ben Ezra.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Browning’s dramatic/poetic monologue."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#20",
@@ -364,9 +383,10 @@
       ],
       "answer": 2,
       "explanation": "The poem’s moral vision is stoic: worldly ambition is transient, while virtue and resignation matter.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Johnson’s moral-philosophical poem and critical interpretation."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#21",
@@ -383,8 +403,9 @@
       "answer": 3,
       "explanation": "Oscar Wilde gave The Importance of Being Earnest this subtitle.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Wilde’s comedy and its subtitle."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#22",
@@ -401,8 +422,9 @@
       "answer": 2,
       "explanation": "The lines close Auden’s elegy “In Memory of W. B. Yeats.”",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Auden’s elegy for Yeats."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#23",
@@ -418,9 +440,10 @@
       ],
       "answer": 2,
       "explanation": "George Herbert’s The Temple was published in 1633.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "George Herbert’s metaphysical poetry collection."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#24",
@@ -436,9 +459,10 @@
       ],
       "answer": 1,
       "explanation": "Volpone, The Alchemist and Epicoene are Jonson comedies; the other named plays are by other dramatists.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Ben Jonson’s comedies."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#25",
@@ -454,9 +478,10 @@
       ],
       "answer": 2,
       "explanation": "“Il Penseroso” is Milton’s contemplative companion poem to “L’Allegro.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Milton’s companion poems."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#26",
@@ -473,8 +498,9 @@
       "answer": 0,
       "explanation": "Caddy—The Sound and the Fury; Lennie—Of Mice and Men; Jake Barnes—The Sun Also Rises; Tommy Wilhelm—Seize the Day.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "American fiction and character-work matching."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#27",
@@ -490,9 +516,10 @@
       ],
       "answer": 0,
       "explanation": "Allen Ginsberg was a central Beat poet, notably associated with “Howl.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Allen Ginsberg and the Beat poets."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#28",
@@ -508,9 +535,10 @@
       ],
       "answer": 3,
       "explanation": "Gertrude Stein used the phrase; Hemingway popularised it in The Sun Also Rises.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Gertrude Stein and the Lost Generation as a literary-cultural label."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#29",
@@ -526,9 +554,10 @@
       ],
       "answer": 1,
       "explanation": "Hyperbole is both an extravagant exaggeration and a figure of speech; therefore statements 1 and 4 are correct.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Hyperbole as a rhetorical and linguistic figure."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#30",
@@ -544,9 +573,10 @@
       ],
       "answer": 0,
       "explanation": "Anderson’s Imagined Communities (1983) analyses the nation as an imagined political community.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Benedict Anderson’s theory of nation and imagined community."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#31",
@@ -562,9 +592,10 @@
       ],
       "answer": 2,
       "explanation": "Stephen Greenblatt, Louis Montrose and Jonathan Goldberg are associated with New Historicism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "New Historicism as a post-war critical movement."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#32",
@@ -580,9 +611,10 @@
       ],
       "answer": 2,
       "explanation": "The poem responds to Picasso’s painting The Old Guitarist.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Wallace Stevens’s poem and Picasso; modern poetry and visual art."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#33",
@@ -598,9 +630,10 @@
       ],
       "answer": 3,
       "explanation": "Judith Butler’s Gender Trouble (1990) is foundational to queer and feminist theory.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Judith Butler’s feminist and gender theory."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#34",
@@ -616,9 +649,10 @@
       ],
       "answer": 3,
       "explanation": "Roland Barthes applied structuralist methods to signs and cultural systems.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Barthes’s structuralist semiotics and cultural sign systems."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#35",
@@ -635,8 +669,9 @@
       "answer": 1,
       "explanation": "Austen’s Northanger Abbey parodies Gothic conventions.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Austen’s parody of Gothic fiction."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#36",
@@ -652,9 +687,10 @@
       ],
       "answer": 3,
       "explanation": "The phrase refers to Bertha Mason, Rochester’s wife, confined in the attic.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Bertha Mason and the novel Jane Eyre."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#37",
@@ -670,9 +706,10 @@
       ],
       "answer": 1,
       "explanation": "The assertion is true: Johnson’s *Lives of the Most Eminent English Poets* (1779–81) contains no life of Wordsworth, whose major poetic career belongs to a later period. The reason is false: Johnson’s selection is not explained by an alleged distinction between poets he admired and poets he adored; the chronological fact is decisive. B is the defensible answer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Johnson’s Lives of the Poets; eighteenth-century literary criticism."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#38",
@@ -689,8 +726,9 @@
       "answer": 0,
       "explanation": "Moll Flanders (1722), Pamela (1740), Joseph Andrews (1742), Tristram Shandy (begun 1759).",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Chronology of eighteenth-century novels."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#39",
@@ -706,9 +744,10 @@
       ],
       "answer": 3,
       "explanation": "The circulated answer is D (statements 2 and 4). The line is a satirical paradox, implying that an Englishman is presumed not to hold doctrinal beliefs strongly enough for them to be branded heretical, and therefore cannot be said to act upon such beliefs. The wording is context-dependent; this interpretation follows the commonly circulated key.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Shaw quotation framed as dramatic satire; drama."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#40",
@@ -724,9 +763,10 @@
       ],
       "answer": 1,
       "explanation": "Freud’s essay “The Uncanny” (1919) explores the familiar becoming disturbingly strange.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Freud’s concept of the uncanny; psychoanalytic theory."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#41",
@@ -742,9 +782,10 @@
       ],
       "answer": 1,
       "explanation": "V. S. Naipaul wrote “Conrad’s Darkness.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Naipaul’s essay on Conrad; postcolonial criticism and cultural reading."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#42",
@@ -760,9 +801,10 @@
       ],
       "answer": 1,
       "explanation": "García Márquez’s One Hundred Years of Solitude is a landmark of magical realism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "García Márquez and magical realist fiction."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#43",
@@ -778,9 +820,10 @@
       ],
       "answer": 3,
       "explanation": "Amitav Ghosh’s fiction combines archival research, anthropology, history and narrative.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Amitav Ghosh’s Indian English fiction and historical method."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#44",
@@ -796,9 +839,10 @@
       ],
       "answer": 3,
       "explanation": "Anita Desai’s In Custody concerns Urdu poetry and cultural decline, not Partition.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Indian English fiction; distinguish Partition novel from other novels."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#45",
@@ -819,7 +863,8 @@
       "explanation": "Statements (i) and (iv) are unquestionably true. Statement (ii) is false: American Transcendentalism flourished in New England, especially around Concord and Boston. Statement (iii) is also broadly true as a description of its reaction against empiricism and rationalist orthodoxy. Thus both A (i and iv) and C (iii and iv) can be defended. The question is defective because it offers overlapping correct combinations; both are accepted.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "low",
+      "review_note": "Source review: options A and C overlap because statements (i), (iii), and (iv) are defensible; multiple answer combinations."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#46",
@@ -835,9 +880,10 @@
       ],
       "answer": 2,
       "explanation": "The passage describes language as a heterogeneous collection of discourses.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Passage-based question on language as a heterogeneous collection of discourses."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#47",
@@ -858,7 +904,8 @@
       "explanation": "The phrases “range” (II) and “heterogeneous collection” (IV) indicate plurality. In the supplied paper, options A and C are both printed as “II and IV”; both are accepted. This is a duplicated-option defect, not a difference in interpretation.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "low",
+      "review_note": "Source review: options A and C are duplicated in the printed question."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#48",
@@ -874,9 +921,10 @@
       ],
       "answer": 3,
       "explanation": "“More realistically be seen” introduces the alternative description of language as discourses.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Passage-based question on conceptualising language through discourses."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#49",
@@ -892,9 +940,10 @@
       ],
       "answer": 2,
       "explanation": "The passage says dominant discourses appear natural; their apparent naturalness conceals that they are one among many.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Passage-based question distinguishing dominant discourse from its apparent naturalness."
     },
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#50",
@@ -910,9 +959,10 @@
       ],
       "answer": 1,
       "explanation": "The central argument is that discourse structures experience and positions people in different ways.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Passage’s central argument about language and discourse."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#1",
