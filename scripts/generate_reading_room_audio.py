@@ -118,7 +118,26 @@ def split_text(text: str, limit: int = MAX_CHARS) -> list[str]:
 
 
 async def synthesise_chunk(text: str, voice: str, output: Path):
-    await edge_tts.Communicate(text, voice).save(str(output))
+    """Retry transient Edge TTS disconnects and remove incomplete chunk files."""
+    delays = (2, 5, 10, 20, 30, 45)
+    last_error = None
+    for attempt, delay in enumerate(delays, start=1):
+        try:
+            if output.exists():
+                output.unlink()
+            await edge_tts.Communicate(text, voice).save(str(output))
+            if not output.is_file() or output.stat().st_size < 256:
+                raise RuntimeError("TTS returned an empty or incomplete audio chunk.")
+            return
+        except Exception as exc:
+            last_error = exc
+            if output.exists():
+                output.unlink()
+            if attempt == len(delays):
+                break
+            print(f"  TTS attempt {attempt}/{len(delays)} failed: {exc}; retrying in {delay}s.", flush=True)
+            await asyncio.sleep(delay)
+    raise RuntimeError(f"Speech synthesis failed after {len(delays)} attempts: {last_error}") from last_error
 
 
 async def generate_mp3(text: str, voice: str, output: Path):
@@ -134,6 +153,7 @@ async def generate_mp3(text: str, voice: str, output: Path):
             part = temp / f"part-{index:04d}.mp3"
             await synthesise_chunk(chunk, voice, part)
             files.append(part)
+            await asyncio.sleep(0.5)
 
         concat_list = temp / "concat.txt"
         concat_list.write_text(
@@ -201,6 +221,9 @@ def main():
         print("No configured pilot pages changed; nothing to generate.")
         return
 
+    failures = []
+    generated = 0
+    skipped_existing = 0
     for item in pages:
         source = ROOT / item["page"]
         if not source.is_file():
@@ -210,11 +233,27 @@ def main():
             print(f"Skipping page with no meaningful narration text: {item['page']}")
             continue
         target = ROOT / item["audio"]
+        if target.is_file() and target.stat().st_size >= 1024:
+            print(f"Audio already exists; keeping it: {item['audio']}")
+            skipped_existing += 1
+            continue
         print(
             f"Generating {target.relative_to(ROOT)} from {item['page']} "
             f"({len(spoken)} characters; {len(split_text(spoken))} speech chunks)"
         )
-        asyncio.run(generate_mp3(spoken, config["voice"], target))
+        try:
+            asyncio.run(generate_mp3(spoken, config["voice"], target))
+            generated += 1
+        except Exception as exc:
+            failures.append((item["page"], str(exc)))
+            print(f"FAILED page (continuing with remaining pages): {item['page']}: {exc}", flush=True)
+
+    print(f"Audio generation summary: {generated} generated, {skipped_existing} already present, {len(failures)} failed.")
+    if failures:
+        print("Failed pages (rerun to retry; successful MP3s are retained):")
+        for page, error in failures:
+            print(f" - {page}: {error}")
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
