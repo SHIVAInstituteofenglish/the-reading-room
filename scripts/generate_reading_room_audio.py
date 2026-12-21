@@ -1,53 +1,170 @@
 #!/usr/bin/env python3
-"""Generate British-English MP3 narration for the configured pilot pages."""
+"""Generate British-English MP3 narration for configured Reading Room pages.
+
+Long pages are split into sentence-aware chunks before synthesis, then joined
+losslessly with FFmpeg so the speech service never receives an oversized text
+request. Page extraction deliberately excludes navigation, controls and scripts.
+"""
 from __future__ import annotations
-import argparse, asyncio, json, re, subprocess
+
+import argparse
+import asyncio
+import json
+import re
+import subprocess
+import tempfile
 from pathlib import Path
+
 from bs4 import BeautifulSoup
 import edge_tts
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "audio" / "audio-pages.json"
+MAX_CHARS = 3000
+
 
 def narration_for(page: Path) -> str:
     soup = BeautifulSoup(page.read_text(encoding="utf-8"), "html.parser")
     title = soup.title.get_text(" ", strip=True) if soup.title else page.stem.replace("-", " ")
-    for node in soup.select("script, style, noscript, nav, footer, header, aside, form, button, .audio-player, .site-tour, #sree-assistant, .sree-assistant"):
+
+    for node in soup.select(
+        "script, style, noscript, nav, footer, header, aside, form, button, "
+        "select, textarea, input, .audio-player, .rr-audio-player, .site-tour, "
+        "#sree-assistant, .sree-assistant, [aria-hidden='true']"
+    ):
         node.decompose()
+
     main = soup.find("main") or soup.find("article") or soup.body or soup
     parts = [title]
-    for node in main.find_all(["h1", "h2", "h3", "h4", "h5", "h6", "p", "li", "blockquote", "figcaption", "caption"]):
+    selectors = "h1, h2, h3, h4, h5, h6, p, li, blockquote, figcaption, caption, dt, dd"
+    for node in main.select(selectors):
         text = node.get_text(" ", strip=True)
         if text:
             parts.append(text)
+
+    # Include meaningful table content (headers and cells), which is often
+    # essential in chronology, comparison and examination pages.
+    for table in main.find_all("table"):
+        for row in table.find_all("tr"):
+            cells = [cell.get_text(" ", strip=True) for cell in row.find_all(["th", "td"])]
+            cells = [cell for cell in cells if cell]
+            if cells:
+                parts.append(". ".join(cells))
+
     if len(parts) == 1:
         text = main.get_text(" ", strip=True)
         if text:
             parts.append(text)
+
     clean = []
     seen = set()
     for part in parts:
         part = re.sub(r"\s+", " ", part).strip()
         if part and part not in seen:
-            clean.append(part); seen.add(part)
+            clean.append(part)
+            seen.add(part)
     return "\n\n".join(clean)
 
-async def make_audio(text: str, voice: str, output: Path):
+
+def split_text(text: str, limit: int = MAX_CHARS) -> list[str]:
+    """Split on paragraph/sentence boundaries while staying below the limit."""
+    paragraphs = [p.strip() for p in text.splitlines() if p.strip()]
+    chunks: list[str] = []
+    current = ""
+
+    def add_piece(piece: str):
+        nonlocal current
+        piece = piece.strip()
+        if not piece:
+            return
+        candidate = f"{current}\n\n{piece}" if current else piece
+        if len(candidate) <= limit:
+            current = candidate
+        else:
+            if current:
+                chunks.append(current)
+                current = ""
+            if len(piece) <= limit:
+                current = piece
+            else:
+                # Last-resort split for a single exceptionally long table row.
+                for start in range(0, len(piece), limit):
+                    segment = piece[start:start + limit]
+                    if len(segment) == limit:
+                        chunks.append(segment)
+                    else:
+                        current = segment
+
+    for paragraph in paragraphs:
+        if len(paragraph) <= limit:
+            add_piece(paragraph)
+            continue
+        sentences = re.split(r"(?<=[.!?])\s+", paragraph)
+        for sentence in sentences:
+            if len(sentence) <= limit:
+                add_piece(sentence)
+            else:
+                add_piece(sentence[:limit])
+                remainder = sentence[limit:]
+                while len(remainder) > limit:
+                    chunks.append(remainder[:limit])
+                    remainder = remainder[limit:]
+                if remainder:
+                    add_piece(remainder)
+
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+async def synthesise_chunk(text: str, voice: str, output: Path):
+    await edge_tts.Communicate(text, voice).save(str(output))
+
+
+async def generate_mp3(text: str, voice: str, output: Path):
     output.parent.mkdir(parents=True, exist_ok=True)
-    communicate = edge_tts.Communicate(text, voice)
-    await communicate.save(str(output))
+    chunks = split_text(text)
+    if not chunks:
+        raise RuntimeError("No narration text was extracted.")
+
+    with tempfile.TemporaryDirectory(prefix="rr-audio-") as temp_dir:
+        temp = Path(temp_dir)
+        files = []
+        for index, chunk in enumerate(chunks, start=1):
+            part = temp / f"part-{index:04d}.mp3"
+            await synthesise_chunk(chunk, voice, part)
+            files.append(part)
+
+        concat_list = temp / "concat.txt"
+        concat_list.write_text(
+            "".join(f"file '{path.as_posix()}'\n" for path in files),
+            encoding="utf-8",
+        )
+        subprocess.run(
+            ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+             "-f", "concat", "-safe", "0", "-i", str(concat_list),
+             "-c", "copy", str(output)],
+            check=True,
+        )
+    if not output.is_file() or output.stat().st_size < 1024:
+        raise RuntimeError(f"MP3 output is missing or unexpectedly small: {output}")
+
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--changed-files", default="")
     parser.add_argument("--all", action="store_true")
     args = parser.parse_args()
+
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
-    changed = {x.strip() for x in args.changed_files.splitlines() if x.strip()}
-    pages = config["pages"] if args.all else [p for p in config["pages"] if p["page"] in changed]
+    changed = {line.strip() for line in args.changed_files.splitlines() if line.strip()}
+    pages = config["pages"] if args.all else [
+        item for item in config["pages"] if item["page"] in changed
+    ]
     if not pages:
         print("No configured pilot pages changed; nothing to generate.")
         return
+
     for item in pages:
         source = ROOT / item["page"]
         if not source.is_file():
@@ -56,8 +173,12 @@ def main():
         if len(spoken) < 80:
             raise SystemExit(f"Extracted narration is unexpectedly short for {item['page']}")
         target = ROOT / item["audio"]
-        print(f"Generating {target.relative_to(ROOT)} from {item['page']} ({len(spoken)} characters)")
-        asyncio.run(make_audio(spoken, config["voice"], target))
+        print(
+            f"Generating {target.relative_to(ROOT)} from {item['page']} "
+            f"({len(spoken)} characters; {len(split_text(spoken))} speech chunks)"
+        )
+        asyncio.run(generate_mp3(spoken, config["voice"], target))
+
 
 if __name__ == "__main__":
     main()
