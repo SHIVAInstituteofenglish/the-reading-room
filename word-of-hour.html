@@ -272,4 +272,5 @@ renderLetters();updateHourly();window.setInterval(updateHourly,1000);
 if(words.length){const params=new URLSearchParams(location.search),requested=params.get('word');const found=requested?words.findIndex(w=>w.word.toLowerCase()===requested.toLowerCase()):-1;selectWord(found>=0?found:hourlyIndex(),false);renderList();}
 })();
 </script>
+<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body></html>

@@ -60,4 +60,5 @@ function tick(){seconds--;document.getElementById('timer').textContent=Math.floo
 function submitQuiz(){if(submitted)return;submitted=true;clearInterval(clock);let score=0,attempted=0;data.forEach((q,i)=>{let p=document.querySelector('input[name=q'+i+']:checked'),f=document.getElementById('f'+i);if(p){attempted++;if(+p.value===q[2])score++;f.className='feedback '+(+p.value===q[2]?'correct':'wrong');f.textContent=(+p.value===q[2]?'Correct. ':'Incorrect. ')+q[3]}else{f.className='feedback wrong';f.textContent='Not attempted. '+q[3]}});document.getElementById('result').textContent='Score: '+score+' / 50';document.getElementById('summary').textContent='Attempted: '+attempted+' · Correct: '+score+' · Incorrect: '+(attempted-score)+' · Unattempted: '+(50-attempted);document.querySelectorAll('input').forEach(x=>x.disabled=true)}
 function resetQuiz(){clearInterval(clock);seconds=1800;submitted=false;document.getElementById('timer').textContent='30:00';document.getElementById('result').textContent='Your result will appear here.';document.getElementById('summary').textContent='';render();clock=setInterval(tick,1000)}
 render();clock=setInterval(tick,1000);
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

@@ -26,4 +26,5 @@ root.querySelector('#start-'+i).onclick=()=>{if(!s.submitted&&!s.interval)s.inte
 root.querySelector('#submit-'+i).onclick=()=>submit(false);root.querySelector('#prev-'+i).onclick=()=>{s.current=Math.max(0,s.current-1);render()};root.querySelector('#next-'+i).onclick=()=>{s.current=Math.min(49,s.current+1);render()};
 root.querySelector('#reset-'+i).onclick=()=>{clearInterval(s.interval);s.answers=Array(50).fill(null);s.current=0;s.submitted=false;s.remaining=1800;s.interval=null;root.querySelector('#result-'+i).innerHTML='';root.querySelector('#submit-'+i).disabled=false;root.querySelector('#start-'+i).disabled=false;tick();render()};render();tick()
 });
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

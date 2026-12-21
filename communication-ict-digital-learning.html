@@ -14,4 +14,5 @@ function submit(auto){if(done)return;done=true;clearInterval(interval);let score
 el("prev").onclick=()=>{idx--;draw()};el("next").onclick=()=>{idx++;draw()};el("submit").onclick=()=>submit(false);
 function tick(){secs--;el("timer").textContent=String(Math.floor(secs/60)).padStart(2,"0")+":"+String(secs%60).padStart(2,"0");if(secs<=0)submit(true)}
 draw();interval=setInterval(tick,1000);
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

@@ -73,4 +73,5 @@ data.forEach((d,i)=>{const sec=document.createElement('article');sec.className='
 const key='siei-jane-eyre-progress-v1';let saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){saved={}}
 function paint(){let n=0;document.querySelectorAll('[data-read]').forEach(c=>{c.checked=!!saved[c.dataset.read];if(c.checked)n++});document.getElementById('progress').style.width=(n/39*100)+'%';document.getElementById('progressText').textContent=n+' of 39 sections marked read (Preface + 38 chapters).'}
 document.querySelectorAll('[data-read]').forEach(c=>c.addEventListener('change',()=>{saved[c.dataset.read]=c.checked;localStorage.setItem(key,JSON.stringify(saved));paint()}));document.getElementById('clearProgress').addEventListener('click',()=>{saved={};localStorage.removeItem(key);paint()});paint();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

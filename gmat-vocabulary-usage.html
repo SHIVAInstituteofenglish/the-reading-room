@@ -64,4 +64,5 @@ function submit(auto=false){if(finished)return;const unanswered=answers.filter(x
 $("startBtn").addEventListener("click",()=>{$("startPanel").classList.add("hidden");$("testPanel").classList.remove("hidden");startedAt=Date.now();clock();render();interval=setInterval(()=>{remaining--;clock();if(remaining<=0){remaining=0;clock();submit(true)}},1000)});
 $("prevBtn").addEventListener("click",()=>{if(current>0){current--;render()}});$("nextBtn").addEventListener("click",()=>{if(current<questions.length-1){current++;render()}});$("reviewBtn").addEventListener("click",()=>{marked.has(current)?marked.delete(current):marked.add(current);render()});$("submitBtn").addEventListener("click",()=>submit(false));$("retakeBtn").addEventListener("click",()=>{current=0;answers=Array(questions.length).fill(null);marked=new Set();remaining=20*60;finished=false;$("resultPanel").classList.add("hidden");$("startPanel").classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"})});
 </script>
+<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body></html>

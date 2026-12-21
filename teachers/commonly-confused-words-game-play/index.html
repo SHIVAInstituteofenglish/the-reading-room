@@ -15,4 +15,5 @@ function choose(choice){if(answered)return;answered=true;const q=questions[index
 function advance(){if(!answered)return;if(index<questions.length-1){index++;render()}else{$("game").hidden=true;$("result").hidden=false;$("progressBar").style.width="100%";$("finalScore").textContent=score+" / "+questions.length;const pct=score/questions.length;$("resultMessage").textContent=pct>=.8?"Excellent work. You have a strong grasp of this topic.":pct>=.5?"Good effort. Review the explanations and try again to strengthen your understanding.":"Keep practising. Read each explanation, then replay the round."}}
 function restart() {index=0;score=0;$("game").hidden=false;$("result").hidden=true;render()}
 $("next").addEventListener("click",advance);$("restart").addEventListener("click",restart);$("playAgain").addEventListener("click",restart);render();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

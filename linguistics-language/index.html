@@ -145,4 +145,5 @@ function finish(){if(finished)return;finished=true;clearInterval(tick);document.
 start.addEventListener('click',()=>{if(started||finished)return;started=true;document.querySelectorAll('#questions input').forEach(x=>x.disabled=false);submit.disabled=false;start.disabled=true;progress.textContent='Timer running · Answer all 50 questions.';tick=setInterval(()=>{remaining--;showTime();if(remaining<=0){remaining=0;showTime();finish()}},1000)});
 submit.addEventListener('click',finish);
 showTime();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

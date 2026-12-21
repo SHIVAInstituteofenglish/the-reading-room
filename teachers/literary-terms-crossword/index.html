@@ -9,4 +9,5 @@ function check(){let good=0,total=0;entries.forEach(([word,r,c,dir])=>{let ok=tr
 function fill(){entries.forEach(([word,r,c,dir])=>{for(let i=0;i<word.length;i++){const k=coordKey(r+(dir?i:0),c+(dir?0:i));const input=document.querySelector('input[data-key="'+k+'"]');if(input)input.value=word[i]}});$("status").textContent="Solution revealed. Review the clue explanations on the answer-key page."}
 function clear(){document.querySelectorAll("#grid input").forEach(x=>x.value="");$("status").textContent="Grid cleared."}
 $("check").onclick=check;$("reveal").onclick=fill;$("clear").onclick=clear;
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

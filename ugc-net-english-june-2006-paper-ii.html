@@ -24,4 +24,5 @@ $('start').onclick=()=>{if(started)return;started=true;$('intro').style.display=
 $('prev').onclick=()=>{if(index>0){index--;draw()}};$('next').onclick=()=>{if(index<bank.length-1){index++;draw()}else finish()};$('submit').onclick=finish;
 function reset(){clearInterval(clock);answers=Array(bank.length).fill(null);index=0;remaining=4500;started=false;submitted=false;$('intro').style.display='block';$('test').style.display='none';$('result').style.display='none';$('allreview').innerHTML='';$('status').textContent='Not started';updateTimer()}
 $('reset').onclick=$('again').onclick=reset;updateTimer();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

@@ -19,4 +19,5 @@ $("reset").onclick=()=>{if(confirm("Reset all answers and timer?")){Object.keys(
 $("reveal").onclick=()=>{showKey=!showKey;$("reveal").textContent=showKey?"Hide answer key":"Show answer key";render()};
 ["search","unit","type","mode"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
 units();render();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

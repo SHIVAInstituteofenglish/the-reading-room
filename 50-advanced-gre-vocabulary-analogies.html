@@ -26,4 +26,5 @@ function finish(auto=false){if(done)return;done=true;clearInterval(clock);let sc
 document.getElementById("start").onclick=()=>{if(started)return;started=true;clock=setInterval(()=>{remaining--;document.getElementById("timer").textContent=Math.floor(remaining/60)+":"+String(remaining%60).padStart(2,"0");if(remaining<=0)finish(true)},1000);document.getElementById("start").disabled=true};
 document.getElementById("submit").onclick=()=>finish(false);
 document.getElementById("reset").onclick=()=>location.reload();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

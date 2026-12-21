@@ -12,4 +12,5 @@ function finish(){const levelsScore=levels.map(l=>{let n=0;for(let i=l.start;i<=
 function next(){if(!answered)return;if(index<questions.length-1){index++;render()}else finish()}
 function restart(){index=0;score=0;answered=false;answers=Array(questions.length).fill(null);$('questionArea').style.display='block';$('result').classList.remove('show');render()}
 $('next').addEventListener('click',next);$('restart').addEventListener('click',restart);$('again').addEventListener('click',restart);$('reviewJump').addEventListener('click',()=>$('review').scrollIntoView({behavior:'smooth'}));render();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

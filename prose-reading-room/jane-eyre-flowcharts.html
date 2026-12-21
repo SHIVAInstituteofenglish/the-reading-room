@@ -88,4 +88,5 @@ themeData.forEach(([name,desc,chapters])=>{let d=document.createElement('div');d
 notes.forEach(([title,desc],i)=>{let d=document.createElement('article');d.className='chapter-row';d.dataset.n=i+1;d.innerHTML='<h3>Chapter '+(i+1)+' · '+title+'</h3><p>'+desc+'</p>';list.appendChild(d)});
 document.getElementById('reset').addEventListener('click',()=>selectChapter(1));selectChapter(1);
 try{const saved=JSON.parse(localStorage.getItem('siei-jane-eyre-progress-v1')||'{}');document.querySelectorAll('.node').forEach(b=>{if(saved[+b.dataset.n])b.classList.add('read')})}catch(e){}
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

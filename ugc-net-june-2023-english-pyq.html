@@ -35,4 +35,5 @@ header{background:#fffaf2;border-bottom:1px solid var(--line)}.head{padding:17px
 </main><footer>SHIVA INSTITUTE OF ENGLISH · THE READING ROOM<br>UGC NET June 2023 · 14 June · Shift 1 · English</footer>
 <script>
 (()=>{const full=7200;let left=full,end=0,id=null;const clock=document.getElementById('clock'),status=document.getElementById('status');function draw(){let h=Math.floor(left/3600),m=Math.floor(left%3600/60),s=left%60;clock.textContent=[h,m,s].map(x=>String(x).padStart(2,'0')).join(':')}function tick(){left=Math.max(0,Math.ceil((end-Date.now())/1000));draw();if(!left){clearInterval(id);id=null;status.textContent='Time is up · End your attempt and review.'}}document.getElementById('start').onclick=()=>{if(id)return;if(left<=0)left=full;end=Date.now()+left*1000;id=setInterval(tick,250);status.textContent='Timer running · 2-hour attempt'};document.getElementById('pause').onclick=()=>{if(!id)return;tick();clearInterval(id);id=null;status.textContent='Paused · Press Start to resume'};document.getElementById('reset').onclick=()=>{clearInterval(id);id=null;left=full;draw();status.textContent='Reset · Ready'};draw()})();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>

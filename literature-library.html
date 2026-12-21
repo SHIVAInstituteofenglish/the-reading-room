@@ -100,5 +100,6 @@ section{padding:52px 0}.section-head{margin-bottom:22px}.section-head .eyebrow{c
 <script>
 (function(){const input=document.getElementById('library-search');const cards=[...document.querySelectorAll('.searchable .item')];const empty=document.createElement('p');empty.className='empty';empty.textContent='No matching entries. Try another author, movement or work.';document.querySelectorAll('.searchable').forEach(g=>g.after(empty));function filter(){const q=input.value.trim().toLowerCase();let total=0;document.querySelectorAll('.searchable').forEach((group,i)=>{let count=0;group.querySelectorAll('.item').forEach(card=>{const hay=(card.textContent+' '+(card.dataset.search||'')).toLowerCase();const match=!q||hay.includes(q);card.hidden=!match;if(match)count++});const msg=group.nextElementSibling;if(msg&&msg.classList.contains('empty'))msg.style.display=q&&count===0?'block':'none';group.style.display=count?'grid':'none';});}input.addEventListener('input',filter);})();
 </script>
+<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body>
 </html>

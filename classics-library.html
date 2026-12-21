@@ -81,4 +81,5 @@ document.getElementById("themeBtn").addEventListener("click",()=>{try{const d=fr
 frame.addEventListener("load",()=>{try{const d=frame.contentDocument;d.body.style.fontFamily="Georgia,serif";d.body.style.fontSize=document.getElementById("fontSize").value+"px";d.body.style.lineHeight="1.8";d.body.style.padding="20px clamp(16px,5vw,65px)";d.body.style.color="#252525";d.querySelectorAll("img").forEach(img=>{img.style.maxWidth="100%";img.style.height="auto"})}catch(_){}});
 const requested=new URLSearchParams(location.search).get("book");if(requested&&books[requested])choose(requested);
 </script>
+<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body></html>

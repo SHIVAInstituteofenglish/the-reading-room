@@ -93,4 +93,5 @@ document.getElementById('next').addEventListener('click',()=>{index=(index+1)%ca
 document.getElementById('quiz').addEventListener('submit',e=>{e.preventDefault();const key={q1:'b',q2:'a',q3:'b',q4:'a',q5:'b',q6:'a',q7:'a',q8:'b',q9:'a',q10:'b',q11:'a'};let score=0,answered=0;for(const [q,v] of Object.entries(key)){const picked=document.querySelector('input[name="'+q+'"]:checked');if(picked){answered++;if(picked.value===v)score++}}document.getElementById('result').textContent='Score: '+score+'/11 · Answered: '+answered+'/11'+(answered<11?' · Complete all questions for a full score.':' · Review the concepts you missed.')});
 document.getElementById('reset').addEventListener('click',()=>{document.getElementById('result').textContent=''});
 </script>
+<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body></html>
