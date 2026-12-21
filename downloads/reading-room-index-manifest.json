@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-21T07:43:46.280978+00:00",
-  "commit": "52b1c4fe12ceaf275e166e724d632b3e435605b2",
-  "html_pages_scanned": 830,
+  "generated_utc": "2026-12-21T07:55:11.007065+00:00",
+  "commit": "f27c1cdf19e3062f0c4adeee6c5f3e7a45b094cc",
+  "html_pages_scanned": 839,
   "question_blocks_extracted": 992,
   "pages": [
     {
@@ -4916,6 +4916,35 @@
       ]
     },
     {
+      "path": "university-english-notes/epg-pathshala/module-15-william-langland.html",
+      "title": "Module 15 · William Langland | SHIVA Institute of English",
+      "period": "Middle English (1066–c. 1500)",
+      "publication_year": null,
+      "headings": [
+        "William Langland",
+        "1. William Langland: life and evidence",
+        "2. Works attributed to Langland",
+        "3. The A, B and C texts",
+        "4. Form and narrative method: dream vision and allegory",
+        "4.1 The field full of folk",
+        "4.2 Piers as guide and symbol",
+        "5. The major visions and passus",
+        "6. Lady Meed and the critique of corruption",
+        "7. The Seven Deadly Sins",
+        "8. Do-well, Do-better and Do-best",
+        "9. Social, political and religious criticism",
+        "10. Language and dialect",
+        "11. Alliterative metre",
+        "11.1 The alliterative long line",
+        "11.2 How to recognise the metre",
+        "12. Langland and Chaucer: a useful comparison",
+        "13. High-yield UGC-NET revision",
+        "14. Key terms",
+        "15. Self-assessment: 15 questions",
+        "Official source and further reading"
+      ]
+    },
+    {
       "path": "university-english-notes/epg-pathshala/module-07-middle-english-romances.html",
       "title": "Module 7 · Middle English Romances | SHIVA Institute of English",
       "period": "Middle English (1066–c. 1500)",
@@ -7049,6 +7078,22 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/critical-debates-and-comparison.html",
+      "title": "Critical debates and comparison | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1609,
+      "headings": [
+        "Critical debates and comparison",
+        "Who counts which plays?",
+        "Why do the lists differ?",
+        "Comparative essay framework",
+        "Question: Compare the problem plays.",
+        "Question: Is Measure for Measure the clearest problem play?",
+        "Question: Are the problem plays an expression of Shakespeare's emotions?",
+        "Dates and documentary evidence"
+      ]
+    },
+    {
       "path": "prose-reading-room/john-donne-sermons-devotional-prose.html",
       "title": "John Donne — Sermons and Devotional Prose | SHIVA Prose Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7717,6 +7762,24 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/common-themes.html",
+      "title": "Common themes | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Common themes",
+        "8.3 · Common themes",
+        "1. The instability of moral judgement",
+        "2. Appearance, reality and performance",
+        "3. Gender, sexuality and power",
+        "4. Marriage, fidelity and social exchange",
+        "5. Power, authority and institutions",
+        "6. Honour, reputation and value",
+        "7. The limits of comic resolution",
+        "Key terms"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-13-the-tempest/context-and-sources.html",
       "title": "Context, date and sources | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7742,6 +7805,20 @@
         "Sources: a plot assembled from several strands",
         "The wedding theory: conjecture, not fact",
         "May Day or Midsummer?"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/definition-and-critical-history.html",
+      "title": "Definition and critical history | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Definition and critical history",
+        "8.1 · What is a problem play?",
+        "F. S. Boas and the origin of the label",
+        "Why Boas included Hamlet",
+        "Major critical definitions and changing lists",
+        "What makes the category difficult?"
       ]
     },
     {
@@ -7861,6 +7938,23 @@
         "Key terms",
         "Quotation prompts for close reading",
         "Self-check quiz"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/exam-practice.html",
+      "title": "Exam practice | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Exam practice",
+        "Long-answer questions and essay plans",
+        "1. Define the problem play and discuss the views of major critics.",
+        "2. Discuss the common features of Shakespeare's problem plays.",
+        "3. Discuss Measure for Measure as a problem play.",
+        "4. Are the problem plays an expression of Shakespeare's emotions?",
+        "5. Compare All's Well That Ends Well and Troilus and Cressida.",
+        "Quick revision table",
+        "Interactive self-check quiz"
       ]
     },
     {
@@ -8156,7 +8250,7 @@
         "Tragic Plays",
         "Comedy",
         "History Plays",
-        "Problem Plays",
+        "Problem Plays ↗",
         "Last Plays ↗",
         "Elizabethan Theatres and Audience ↗",
         "Hamlet and A Midsummer Night's Dream",
@@ -8254,6 +8348,34 @@
         "3. Parallel avengers",
         "4. Theatre as a method of knowing",
         "5. Dramatic structure and recurring patterns"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/problem-plays-and-emotions.html",
+      "title": "Problem plays and emotions | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Problem plays and emotions",
+        "8.2 · Problem plays as an expression of emotions",
+        "Emotional shocks and the young protagonist",
+        "Emotion as dramatic structure",
+        "Can we read the plays as Shakespeare's personal distress?",
+        "Emotional registers in the three plays",
+        "How to write an answer"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/index.html",
+      "title": "Problem Plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Problem Plays",
+        "When comedy does not settle the problem",
+        "Learning outcomes",
+        "Individual topic pages",
+        "Scope note"
       ]
     },
     {
@@ -8668,6 +8790,21 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-08-problem-plays/three-plays-and-context.html",
+      "title": "The three central plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "The three central plays",
+        "Three plays at the centre of the TNOU discussion",
+        "1. All's Well That Ends Well",
+        "Why it is problematic",
+        "2. Measure for Measure",
+        "3. Troilus and Cressida",
+        "Comparison at a glance"
       ]
     },
     {
@@ -14995,6 +15132,30 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "24-five-minute-revision-leopold-senghor-negritude-african-humanism.html",
+      "title": "Module 24: Léopold Sédar Senghor | The Reading Room",
+      "period": "World Literature",
+      "publication_year": 1956,
+      "headings": [
+        "THE READING ROOM",
+        "Léopold Sédar Senghor: Negritude, African Humanism and the Poetics of Black Identity",
+        "1. READ — Understand the Concepts",
+        "A. Who was Léopold Sédar Senghor?",
+        "B. Senghor and the emergence of Negritude",
+        "C. “Emotion is Negro, as reason is Hellenic” — a debated formulation",
+        "D. African humanism and civilisation of the universal",
+        "E. Poetry: rhythm, image, memory and identity",
+        "F. Major poetry collections and dates",
+        "G. Essays and political thought",
+        "H. Negritude, Césaire and Damas: similarities and differences",
+        "I. Connections with other thinkers",
+        "2. SPEAK — Recall Drill",
+        "3. LINK — Connect the Thinkers and Ideas",
+        "4. COVER — Test Your Memory",
+        "5. TEST — UGC NET-Style MCQs"
       ]
     },
     {
