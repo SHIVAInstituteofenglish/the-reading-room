@@ -5518,11 +5518,11 @@
       ],
       "answer": 0,
       "explanation": "The lines identify Eliot's Prufrock, Melville's Moby-Dick, Shakespeare's Macbeth, Auden's In Memory of W. B. Yeats, and Sterne's Tristram Shandy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The matching item spans a poem, a novel, a play, a poem of elegy and a prose fiction work; Unit VII is used as the closest cross-genre literary-historical identification category rather than assigning it to a single genre."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#36",
