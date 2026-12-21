@@ -8160,8 +8160,9 @@
       "answer": 3,
       "explanation": "*The Princess* (1847; revised 1850) explores women’s education, social roles and the debate over women’s place in society. Tennyson later described it as a “medley” on the position of women.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Princess is Tennyson’s poem on women’s education and social position; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#2",
@@ -8178,8 +8179,9 @@
       "answer": 0,
       "explanation": "Thomas Gray wrote “Hymn to Adversity” (1742), a poem that reflects on adversity as a force that can cultivate virtue and moral strength.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "“Hymn to Adversity” is Thomas Gray’s poem; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#3",
@@ -8195,9 +8197,10 @@
       ],
       "answer": 2,
       "explanation": "The authorised King James Version of the Bible was published in 1611, during the reign of James I.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The King James Bible is a prose translation and a major influence on English prose; Unit IV Non-fictional prose."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#4",
@@ -8213,9 +8216,10 @@
       ],
       "answer": 3,
       "explanation": "Eliot dedicated *The Waste Land* to Ezra Pound as “il miglior fabbro” (“the better craftsman”), acknowledging Pound’s editorial assistance.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The phrase “il miglior fabbro” refers to Ezra Pound in Eliot’s dedication to The Waste Land; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#5",
@@ -8231,9 +8235,10 @@
       ],
       "answer": 2,
       "explanation": "Robert Frost’s essay “The Figure a Poem Makes” (1939) describes the poem as beginning in delight and ending in wisdom.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Figure a Poem Makes is Robert Frost’s essay on poetic form and effect; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#6",
@@ -8249,9 +8254,10 @@
       ],
       "answer": 0,
       "explanation": "The line is spoken by Edgar in Act V, Scene II of *King Lear*: “Ripeness is all.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "“Ripeness is all” occurs in Shakespeare’s King Lear; Unit I Drama."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#7",
@@ -8267,9 +8273,10 @@
       ],
       "answer": 1,
       "explanation": "A. C. Bradley’s influential lectures on Shakespearean tragedy were published as *Shakespearean Tragedy* in 1904.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Bradley’s Shakespearean Tragedy is a major work of Shakespeare criticism; Unit VIII Literary Criticism."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#8",
@@ -8286,8 +8293,9 @@
       "answer": 0,
       "explanation": "Topsy is the enslaved child character in Harriet Beecher Stowe’s *Uncle Tom’s Cabin* (1852).",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Topsy is a character in Stowe’s novel Uncle Tom’s Cabin; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#9",
@@ -8304,8 +8312,9 @@
       "answer": 3,
       "explanation": "Haiku is a concise Japanese poetic form that often captures a moment in nature or experience through a sharply observed image. Traditional haiku has a 5–7–5 on pattern in Japanese, though English adaptations vary.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Haiku is a poetic form; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#10",
@@ -8322,8 +8331,9 @@
       "answer": 3,
       "explanation": "The intended sequence is *Romeo and Juliet* (often dated c. 1591–95), *Richard II* (c. 1595), *Henry IV, Part I* (mid-1590s; printed 1598) and *The Merchant of Venice* (c. 1596–98). The date ranges overlap, especially for the last three plays, so this is an approximate chronology rather than a provable sequence. D is the intended answer because it begins with the earliest candidate.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "The item asks for approximate chronology among Shakespeare plays whose dating ranges overlap substantially. Keep the dramatic unit noted, but retain source review because the sequence is not securely established as a unique chronology."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#11",
@@ -8340,8 +8350,9 @@
       "answer": 2,
       "explanation": "In eighteenth-century criticism, “nature” frequently refers to universal human nature and the general principles of human behaviour, although the term can also denote the external world. The question is broad; C is the likely intended answer.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "The term “nature” has several eighteenth-century senses (human nature, external nature and universal order); the stem's “most often” is too broad to establish a unique answer. Unit IX is plausible only if treated as critical thought; retain source review."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#12",
@@ -8358,8 +8369,9 @@
       "answer": 0,
       "explanation": "Friedrich Schlegel and other German Romantic theorists helped establish “romantic” as a literary-critical term around the turn of the nineteenth century. The attribution of a single first user is historically complicated; A is the conventional answer among these options.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "The claim that one person first used “romantic” in its modern critical sense is historically contested; Schlegel is associated with Romantic theory, but the single-origin wording is unreliable. Retain source review."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#13",
@@ -8375,9 +8387,10 @@
       ],
       "answer": 2,
       "explanation": "Gudrun Brangwen is one of the central characters in D. H. Lawrence’s *Women in Love* (1920), the companion novel to *The Rainbow*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Gudrun Brangwen appears in Lawrence’s Women in Love; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#14",
@@ -8394,8 +8407,9 @@
       "answer": 3,
       "explanation": "Nadine Gordimer’s *July’s People* (1981) imagines the upheaval of apartheid South Africa through the flight of a white family to the rural home of their Black servant, July.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "July’s People is a novel by Nadine Gordimer; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#15",
@@ -8412,8 +8426,9 @@
       "answer": 0,
       "explanation": "A heroic couplet consists of two successive rhyming lines of iambic pentameter, often forming a self-contained unit of sense. It is strongly associated with Dryden and Pope.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "A heroic couplet is a poetic form; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#16",
@@ -8430,8 +8445,9 @@
       "answer": 1,
       "explanation": "Gestalt theory emphasises the organisation of parts into a meaningful whole: the total configuration is not reducible to a mere sum of isolated elements.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Gestalt theory is a critical approach to the literary text; Unit IX Literary Theory after World War II."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#17",
@@ -8448,8 +8464,9 @@
       "answer": 2,
       "explanation": "Margaret Laurence (1926–1987) was a major Canadian novelist, best known for the Manawaka sequence, including *The Stone Angel*.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Margaret Laurence is a Canadian novelist; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#18",
@@ -8466,8 +8483,9 @@
       "answer": 2,
       "explanation": "Thomas Carlyle’s *Sartor Resartus* (1833–34) is a philosophical satire presented through the fictional editor’s account of the German philosopher Diogenes Teufelsdröckh.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Sartor Resartus is a prose work by Thomas Carlyle; Unit IV Non-fictional prose."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#19",
@@ -8484,8 +8502,9 @@
       "answer": 0,
       "explanation": "The University Wits were a loose group of educated late-Elizabethan writers, including Marlowe and Greene. John Webster belongs to a later generation of dramatists.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "The University Wits category and the “not usually classified” wording require source verification; the grouping is historically imprecise. Unit I Drama is the likely topic, but retain source review."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#20",
@@ -8502,8 +8521,9 @@
       "answer": 1,
       "explanation": "Bosola is a central character in John Webster’s *The Duchess of Malfi* (c. 1612–13), serving the Duchess’s brothers as a spy and agent.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Bosola is a character in Webster’s The Duchess of Malfi; Unit I Drama."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#21",
@@ -8520,8 +8540,9 @@
       "answer": 0,
       "explanation": "Wordsworth wrote these lines in *The Prelude*, Book XI, recalling the early enthusiasm generated by the French Revolution.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The quotation is from Wordsworth’s “The French Revolution as It Appeared to Enthusiasts at Its Commencement”; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#22",
@@ -8538,8 +8559,9 @@
       "answer": 3,
       "explanation": "Wole Soyinka wrote *A Dance of the Forests*, first performed in 1960 as part of Nigeria’s independence celebrations. The play interrogates national history and postcolonial self-congratulation.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "A Dance of the Forests is a play by Wole Soyinka; Unit I Drama."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#23",
@@ -8556,8 +8578,9 @@
       "answer": 1,
       "explanation": "The intended answer is Oliver Goldsmith (1794–1861), the Canadian-born poet who wrote *The Rising Village* (1825). The wording “first Canadian poet” is too broad: earlier poetry was composed or published in what is now Canada, including Robert Hayman’s *Quodlibets* (1628). Goldsmith is more accurately described as the first native-born Canadian poet to write in English.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "The “first native-born Canadian poet” designation is contested and depends on definition and historical scope. Unit II Poetry is clear; verify the original source and intended key."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#24",
@@ -8574,8 +8597,9 @@
       "answer": 2,
       "explanation": "A heroic quatrain is a four-line stanza in iambic pentameter, commonly using an alternating or enclosed rhyme scheme. The term is less standardised than “heroic couplet,” but C is the intended definition.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "A heroic quatrain is a stanzaic poetic form; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#25",
@@ -8592,8 +8616,9 @@
       "answer": 0,
       "explanation": "The German term combines *Bildung* (formation or education) and *Roman* (novel): a novel of formation or development, tracing a protagonist’s growth.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Bildungsroman is a novel of formation or development; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#26",
@@ -8609,9 +8634,10 @@
       ],
       "answer": 0,
       "explanation": "James Joyce’s *A Portrait of the Artist as a Young Man* traces Stephen Dedalus’s intellectual, emotional and artistic development, including his adolescent experience of desire and rejection.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The question concerns the coming-of-age/artist novel; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#27",
@@ -8628,8 +8654,9 @@
       "answer": 0,
       "explanation": "The Victorian period was marked by tension between inherited religious faith and new forms of scientific and historical reasoning, especially after developments in geology, biblical criticism and Darwinian biology.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "The clash between science and religion is Victorian intellectual-cultural history rather than a single literary genre. Provisionally Unit VII Cultural Studies, but keep the unit assignment under source review."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#28",
@@ -8645,9 +8672,10 @@
       ],
       "answer": 2,
       "explanation": "The lines describe the Doctor of Physic in the General Prologue to *The Canterbury Tales*. Chaucer’s portrait satirically links the physician’s medical knowledge with his love of gold.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The lines describe Chaucer’s Physician in The General Prologue; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#29",
@@ -8663,9 +8691,10 @@
       ],
       "answer": 3,
       "explanation": "The historical novel is conventionally associated with the Romantic period and the pioneering success of Sir Walter Scott, beginning with *Waverley* (1814).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The historical novel is a fiction genre; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#30",
@@ -8682,8 +8711,9 @@
       "answer": 1,
       "explanation": "Kingsley Amis’s *Lucky Jim* (1954), a satire on academic life, is a landmark of the British campus novel. Margaret Drabble also wrote university novels, but B is the standard answer.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The campus novel is a subgenre of fiction; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#31",
@@ -8699,9 +8729,10 @@
       ],
       "answer": 2,
       "explanation": "Matthew Arnold wrote the narrative poem *Sohrab and Rustum* (1853). *Hard Times* is by Charles Dickens; *On Heroes, Hero-Worship, and the Heroic in History* is by Thomas Carlyle; *The Ethics of the Dust* is by John Ruskin.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The author–book matching question tests fictional works; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#32",
@@ -8717,9 +8748,10 @@
       ],
       "answer": 0,
       "explanation": "The title comes from Macbeth’s soliloquy in Act V, Scene V of Shakespeare’s *Macbeth*: life is “a tale / Told by an idiot, full of sound and fury, / Signifying nothing.”",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Faulkner’s title is drawn from Macbeth, but the item asks about a novel’s literary source; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#33",
@@ -8736,8 +8768,9 @@
       "answer": 0,
       "explanation": "New Humanism, associated especially with Irving Babbitt and Paul Elmer More, became influential in the United States in the 1920s and 1930s. A is the best fit among the supplied ranges.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "New Humanism is a school of literary criticism; Unit VIII Literary Criticism."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#34",
@@ -8754,8 +8787,9 @@
       "answer": 2,
       "explanation": "Internal rhyme occurs within a single line of verse, rather than only at line endings. For example, “I bring fresh showers for the thirsting flowers” contains internal sound patterning.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Internal rhyme is a poetic device; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#35",
@@ -8772,8 +8806,9 @@
       "answer": 3,
       "explanation": "John Webster’s tragedies, especially *The Duchess of Malfi* and *The White Devil*, are renowned for their macabre imagery, violence and atmosphere of decay.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The macabre element is associated with Jacobean tragedy and drama; Unit I Drama."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#36",
@@ -8790,8 +8825,9 @@
       "answer": 1,
       "explanation": "The line occurs in “The Love Song of J. Alfred Prufrock” (1915), where the speaker rejects the heroic stature of Shakespeare’s Hamlet.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The line occurs in Eliot’s “The Love Song of J. Alfred Prufrock”; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#37",
@@ -8808,8 +8844,9 @@
       "answer": 0,
       "explanation": "In *Biographia Literaria*, Coleridge distinguishes fancy from imagination: fancy is a mechanical, aggregative faculty working with fixed and ready-made materials, whereas imagination transforms them organically.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Coleridge’s distinction between fancy and imagination is a critical concept; Unit IX Literary Theory after World War II."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#38",
@@ -8825,9 +8862,10 @@
       ],
       "answer": 0,
       "explanation": "The essay adopts the voice and structure of a calculated economic proposal, recommending the sale of poor Irish children as food. Its chilling pseudo-rationality exposes English exploitation and the dehumanising logic of political economy. A is the most precise formal answer; the work is also social satire.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "A Modest Proposal is an essay/satirical prose work; Unit IV Non-fictional prose."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#39",
@@ -8843,9 +8881,10 @@
       ],
       "answer": 1,
       "explanation": "Dryden’s *Mac Flecknoe* (1682), which mock-heroically crowns Shadwell as king of dullness, is the principal model for Pope’s *The Dunciad*.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Dunciad and Mac Flecknoe are mock-heroic poems; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#40",
@@ -8862,8 +8901,9 @@
       "answer": 3,
       "explanation": "*The Palace of Art* is a poem by Alfred, Lord Tennyson. Browning’s collections include *Dramatic Lyrics*, *Men and Women* and *Dramatis Personae*.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The question concerns Browning’s poetic works; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#41",
@@ -8879,9 +8919,10 @@
       ],
       "answer": 2,
       "explanation": "Johnson’s *Lives of the Poets* combines biographical narrative with critical evaluation of the poets’ works; its distinctive strength lies in the interplay of biography and criticism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Lives of the Poets combines biography and literary criticism; Unit VIII Literary Criticism."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#42",
@@ -8898,8 +8939,9 @@
       "answer": 3,
       "explanation": "The line occurs in section 5 of “Song of Myself”: “And that a kelson of the creation is love.” The question paraphrases the line and changes its article; Whitman’s wording is not “The Kelson”.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The quotation is from Whitman’s “Song of Myself”; Unit II Poetry."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#43",
@@ -8915,9 +8957,10 @@
       ],
       "answer": 0,
       "explanation": "James Boswell became Johnson’s close friend and biographer. His *Life of Samuel Johnson* (1791) remains a major work of English biography.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "The question concerns Johnson’s biography and literary circle; Unit IV Non-fictional prose."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#44",
@@ -8934,8 +8977,9 @@
       "answer": 3,
       "explanation": "Medieval religious drama developed through miracle or saints’ plays and morality plays; mystery plays, based on biblical stories, also became central to the cycle tradition. D is the best answer among the options.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Miracle and morality plays are forms of medieval drama; Unit I Drama."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#45",
@@ -8951,9 +8995,10 @@
       ],
       "answer": 3,
       "explanation": "The description points to Sydney Carton: a self-destructive barrister who loves Lucie, recognises that she does not return his love, and ultimately sacrifices his life for her family. The phrase “romantic hero with a weakness” is interpretive, but D is the best fit.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Sydney Carton is a character in Dickens’s novel; Unit III Fiction and short story."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#46",
@@ -8969,9 +9014,10 @@
       ],
       "answer": 0,
       "explanation": "*The Rivals* premiered in 1775 and was Sheridan’s first major performed play. *St. Patrick’s Day* followed in the same year; *The School for Scandal* appeared in 1777.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "The Rivals is Sheridan’s comedy; Unit I Drama."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#47",
@@ -8988,8 +9034,9 @@
       "answer": 1,
       "explanation": "Anti-sentimental comedy reacted against the emotional excess and idealised moral earnestness of sentimental comedy, restoring wit, satire and comic exposure of human folly.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Anti-sentimental comedy is a dramatic genre; Unit I Drama."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#48",
@@ -9005,9 +9052,10 @@
       ],
       "answer": 3,
       "explanation": "Only D is correct. Arun Joshi wrote *The Apprentice* (1974). *All About H. Hatterr* is by G. V. Desani, *Cry, the Peacock* by Anita Desai, and *A Bend in the Ganges* by Manohar Malgonkar.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Arun Joshi’s The Apprentice is an Indian English novel; Unit VI English in India."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#49",
@@ -9023,9 +9071,10 @@
       ],
       "answer": 0,
       "explanation": "The cited paper’s answer is Nissim Ezekiel (A), whose first collection was *A Time to Change* (1952). However, “addressed the question of time” is not a standard critical label uniquely attached to Ezekiel; treat A as the expected key, not an uncontested literary fact.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "The item concerns an Indian English poet; Unit VI English in India."
     },
     {
       "source_id": "ugc-net-english-june-2008-paper-ii.html#50",
@@ -9041,9 +9090,10 @@
       ],
       "answer": 0,
       "explanation": "Edgar Allan Poe’s theories of poetic effect and musicality, especially as mediated through Charles Baudelaire, strongly influenced French Symbolism. Mallarmé was himself a major Symbolist poet, rather than the movement’s external source of influence.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
+      "review_note": "Symbolism is a literary movement/theoretical-historical topic; Unit IX Literary Theory after World War II."
     },
     {
       "source_id": "ugc-net-english-december-2008-paper-ii.html#1",
