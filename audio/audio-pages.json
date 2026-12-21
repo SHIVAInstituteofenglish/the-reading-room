@@ -1,0 +1,31 @@
+{
+  "voice": "en-GB-SoniaNeural",
+  "language": "en-GB",
+  "pages": [
+    {
+      "page": "index.html",
+      "audio": "audio/index.mp3",
+      "title": "The Reading Room"
+    },
+    {
+      "page": "literary-history/index.html",
+      "audio": "audio/literary-history/index.mp3",
+      "title": "Literary History"
+    },
+    {
+      "page": "literary-criticism/master-revision-centre.html",
+      "audio": "audio/literary-criticism-master-revision-centre.mp3",
+      "title": "Literary Criticism Master Revision Centre"
+    },
+    {
+      "page": "prose-reading-room/jane-austen/index.html",
+      "audio": "audio/prose-reading-room-jane-austen-index.mp3",
+      "title": "Jane Austen Reading Room"
+    },
+    {
+      "page": "cat-varc.html",
+      "audio": "audio/cat-varc.mp3",
+      "title": "CAT VARC Resources"
+    }
+  ]
+}
