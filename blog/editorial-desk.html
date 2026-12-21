@@ -125,7 +125,7 @@ async function publish(){
   const pub=new Date(d.date+"T00:00:00+05:30").toUTCString();
   const item='<item><title>'+xml(d.title)+'</title><link>'+base+slug+'.html</link><pubDate>'+pub+'</pubDate><category>'+xml(d.category)+'</category><description>'+xml(d.description)+'</description></item>';
   feed=feed.replace(/<lastBuildDate>[\s\S]*?<\/lastBuildDate>/,'<lastBuildDate>'+new Date().toUTCString()+'</lastBuildDate>');
-  feed=feed.replace("</channel>",item+"\n</channel>");
+  feed=feed.replace("<item>",item+"\n<item>");
   const article=makeArticle(d,slug,sources);
   status.textContent="Validated. Publishing the article, archive card and RSS item…";
   const createPayload={message:"Publish blog article: "+d.title,content:toBase64Utf8(article)};
