@@ -28,6 +28,7 @@ concurrency:
 
 jobs:
   generate:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -44,6 +45,8 @@ jobs:
           sudo apt-get install -y ffmpeg
           python -m pip install --upgrade pip
           pip install beautifulsoup4 edge-tts
+      - name: Install the shared audio player on all configured pages
+        run: python scripts/generate_reading_room_audio.py --install-player-only
       - name: Identify changed pilot pages
         id: changed
         shell: bash
@@ -73,7 +76,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audio/
+          git add -A -- audio/ '*.html'
           if git diff --cached --quiet; then
             echo "Audio files are already up to date."
           else
