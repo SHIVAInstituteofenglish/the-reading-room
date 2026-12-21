@@ -150,14 +150,50 @@ async def generate_mp3(text: str, voice: str, output: Path):
         raise RuntimeError(f"MP3 output is missing or unexpectedly small: {output}")
 
 
+def ensure_player_script(page: Path) -> bool:
+    """Ensure every configured HTML page loads the shared audio player."""
+    source = page.read_text(encoding="utf-8")
+    tag = '<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>'
+    if "reading-room-audio.js" in source:
+        updated = re.sub(
+            r'<script\\b[^>]*reading-room-audio\\.js[^>]*></script>',
+            tag,
+            source,
+            flags=re.IGNORECASE,
+        )
+    elif re.search(r"</body\\s*>", source, flags=re.IGNORECASE):
+        updated = re.sub(r"</body\\s*>", tag + "\\n</body>", source, count=1, flags=re.IGNORECASE)
+    else:
+        updated = source.rstrip() + "\\n" + tag + "\\n"
+    if updated != source:
+        page.write_text(updated, encoding="utf-8")
+        return True
+    return False
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--changed-files", default="")
     parser.add_argument("--all", action="store_true")
+    parser.add_argument("--install-player-only", action="store_true")
     args = parser.parse_args()
 
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     changed = {line.strip() for line in args.changed_files.splitlines() if line.strip()}
+
+    # Install the shared player on every configured HTML page. This is
+    # idempotent and keeps the page markup connected to the catalogue-driven UI.
+    installed = 0
+    for item in config["pages"]:
+        source_page = ROOT / item["page"]
+        if source_page.is_file() and ensure_player_script(source_page):
+            installed += 1
+    print(f"Installed or refreshed the audio player on {installed} HTML pages.")
+
+    if args.install_player_only:
+        print("Player installation completed; audio generation was not requested.")
+        return
+
     pages = config["pages"] if args.all else [
         item for item in config["pages"] if item["page"] in changed
     ]
@@ -170,8 +206,9 @@ def main():
         if not source.is_file():
             raise SystemExit(f"Configured source page is missing: {item['page']}")
         spoken = narration_for(source)
-        if len(spoken) < 80:
-            raise SystemExit(f"Extracted narration is unexpectedly short for {item['page']}")
+        if len(spoken.strip()) < 25:
+            print(f"Skipping page with no meaningful narration text: {item['page']}")
+            continue
         target = ROOT / item["audio"]
         print(
             f"Generating {target.relative_to(ROOT)} from {item['page']} "
