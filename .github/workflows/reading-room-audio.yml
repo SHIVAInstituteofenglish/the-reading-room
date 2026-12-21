@@ -10,23 +10,43 @@ on:
       - '.github/workflows/reading-room-audio.yml'
   workflow_dispatch:
     inputs:
-      regenerate_all:
-        description: Regenerate audio for every configured Reading Room page
+      mode:
+        description: Start with the pilot pages or process the full catalogue in batches
+        required: true
+        type: choice
+        options:
+          - pilot
+          - all
+        default: pilot
+      batch_index:
+        description: Zero-based batch number (used in all mode)
         required: false
-        type: boolean
-        default: true
+        type: number
+        default: 0
+      batch_size:
+        description: Number of pages per batch
+        required: false
+        type: number
+        default: 25
+      pass_number:
+        description: Retry pass (the workflow automatically runs up to two passes)
+        required: false
+        type: number
+        default: 1
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: reading-room-audio
+  group: reading-room-audio-batched-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   generate:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -44,12 +64,15 @@ jobs:
           pip install beautifulsoup4 edge-tts
       - name: Install the shared audio player on all configured pages
         run: python scripts/generate_reading_room_audio.py --install-player-only
-      - name: Identify changed pilot pages
-        id: changed
+      - name: Identify generation scope
+        id: scope
         shell: bash
         run: |
           if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            echo "all=true" >> "$GITHUB_OUTPUT"
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+            echo "batch_index=${{ inputs.batch_index || 0 }}" >> "$GITHUB_OUTPUT"
+            echo "batch_size=${{ inputs.batch_size || 25 }}" >> "$GITHUB_OUTPUT"
+            echo "pass_number=${{ inputs.pass_number || 1 }}" >> "$GITHUB_OUTPUT"
           else
             BEFORE="${{ github.event.before }}"
             if [[ -z "$BEFORE" || "$BEFORE" =~ ^0+$ ]]; then
@@ -57,26 +80,70 @@ jobs:
             else
               git diff --name-only "$BEFORE" "${{ github.sha }}" > changed-pages.txt
             fi
-            echo "all=false" >> "$GITHUB_OUTPUT"
+            if grep -Eq '^(audio/audio-pages.json|scripts/generate_reading_room_audio.py|.github/workflows/reading-room-audio.yml)$' changed-pages.txt; then
+              echo "mode=pilot" >> "$GITHUB_OUTPUT"
+            else
+              echo "mode=changed" >> "$GITHUB_OUTPUT"
+            fi
+            echo "batch_index=0" >> "$GITHUB_OUTPUT"
+            echo "batch_size=25" >> "$GITHUB_OUTPUT"
+            echo "pass_number=1" >> "$GITHUB_OUTPUT"
           fi
       - name: Generate MP3 narration
         shell: bash
         run: |
-          if [[ "${{ steps.changed.outputs.all }}" == "true" ]]; then
-            python scripts/generate_reading_room_audio.py --all
-          elif grep -Eq '^(audio/audio-pages.json|scripts/generate_reading_room_audio.py|.github/workflows/reading-room-audio.yml)$' changed-pages.txt; then
-            python scripts/generate_reading_room_audio.py --all
+          MODE="${{ steps.scope.outputs.mode }}"
+          if [[ "$MODE" == "pilot" ]]; then
+            python scripts/generate_reading_room_audio.py --pilot
+          elif [[ "$MODE" == "all" ]]; then
+            python scripts/generate_reading_room_audio.py --all --batch-index "${{ steps.scope.outputs.batch_index }}" --batch-size "${{ steps.scope.outputs.batch_size }}"
           else
             python scripts/generate_reading_room_audio.py --changed-files "$(cat changed-pages.txt)"
           fi
-      - name: Commit generated audio
+      - name: Commit generated audio and player updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- audio/ '*.html'
           if git diff --cached --quiet; then
-            echo "Audio files are already up to date."
+            echo "No new audio or player changes to commit."
           else
-            git commit -m "Generate updated Reading Room page audio"
+            git commit -m "Generate Reading Room audio batch"
             git push
           fi
+      - name: Queue the next batch or retry pass
+        if: steps.scope.outputs.mode == 'pilot' || steps.scope.outputs.mode == 'all'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          MODE="${{ steps.scope.outputs.mode }}"
+          BATCH="${{ steps.scope.outputs.batch_index }}"
+          SIZE="${{ steps.scope.outputs.batch_size }}"
+          PASS="${{ steps.scope.outputs.pass_number }}"
+          TOTAL=$(python -c "import json; print(len(json.load(open('audio/audio-pages.json'))['pages']))")
+          BATCHES=$(( (TOTAL + SIZE - 1) / SIZE ))
+
+          if [[ "$MODE" == "pilot" ]]; then
+            NEXT_MODE="all"
+            NEXT_BATCH=0
+            NEXT_PASS=1
+          elif (( BATCH + 1 < BATCHES )); then
+            NEXT_MODE="all"
+            NEXT_BATCH=$((BATCH + 1))
+            NEXT_PASS="$PASS"
+          elif (( PASS < 2 )); then
+            NEXT_MODE="all"
+            NEXT_BATCH=0
+            NEXT_PASS=$((PASS + 1))
+          else
+            echo "All batches and the retry pass have been scheduled."
+            exit 0
+          fi
+
+          echo "Queueing $NEXT_MODE batch $NEXT_BATCH (pass $NEXT_PASS of 2; $SIZE pages per batch)."
+          gh workflow run reading-room-audio.yml --ref main \
+            -f mode="$NEXT_MODE" \
+            -f batch_index="$NEXT_BATCH" \
+            -f batch_size="$SIZE" \
+            -f pass_number="$NEXT_PASS"
