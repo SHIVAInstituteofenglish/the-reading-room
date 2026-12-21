@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The SHIVA Blog: literature, poetry, fiction, drama, examination updates, research and academic practice from SHIVA Institute of English.">
+<meta name="theme-color" content="#14283f">
+<title>The SHIVA Blog | The Reading Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14283f;--navy2:#203d5c;--gold:#b58b4b;--goldlight:#e0c58f;--paper:#f7f5ef;--card:#fffefa;--ink:#242a31;--muted:#66717b;--line:#e6dfd2;--wine:#57283b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "DM Sans",Arial,sans-serif}
+a{color:var(--wine)}.wrap{width:min(1120px,92%);margin:auto}
+.masthead{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold);padding:22px 0}
+.brand{display:flex;align-items:center;justify-content:center;gap:14px;text-align:left}.brand img{width:66px;height:66px;object-fit:contain;background:#fff;border-radius:50%;padding:5px}.brand strong{display:block;font:600 22px "Playfair Display",Georgia,serif;letter-spacing:.04em}.brand span{display:block;color:#d9c4a0;font-size:11px;letter-spacing:.17em;text-transform:uppercase}
+nav{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;padding:14px 0;background:#1b344f}nav a{color:#fff;text-decoration:none;font-size:13px}nav a:hover{color:var(--goldlight);text-decoration:underline}
+.hero{background:linear-gradient(120deg,#eae2d2,#fbf9f4 65%,#e9dfce);border-bottom:1px solid var(--line);padding:64px 0 55px;text-align:center}.eyebrow{color:#98723c;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.hero h1{font:500 clamp(42px,7vw,72px)/1.08 "Playfair Display",Georgia,serif;color:var(--navy);margin:12px 0}.hero p{max-width:720px;margin:12px auto;color:#5d6268;font-size:18px}.hero .sub{font:italic 20px "Playfair Display",Georgia,serif;color:var(--wine);margin-top:4px}
+main{padding:42px 0 70px}.intro{max-width:800px;margin:0 auto 28px;text-align:center;color:var(--muted)}.stats{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px 0 30px}.stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 18px;text-align:center;min-width:110px}.stat strong{display:block;color:var(--navy);font:600 25px "Playfair Display",Georgia,serif}.stat span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tools{display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:12px;margin:28px 0 18px}.tools input{width:100%;padding:13px 15px;border:1px solid #d8cfbf;border-radius:7px;background:#fff;font:15px "DM Sans",Arial,sans-serif}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}.filters button{border:1px solid #cfc3b0;background:#fff;color:#4b4650;border-radius:99px;padding:8px 13px;font:12px "DM Sans",Arial,sans-serif;cursor:pointer}.filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;margin:24px 0 18px}.section-heading h2{margin:0;color:var(--navy);font:500 26px "Playfair Display",Georgia,serif}.section-heading span{color:var(--muted);font-size:12px}
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.post{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;min-height:230px;box-shadow:0 5px 18px rgba(30,35,40,.035);transition:transform .2s,box-shadow .2s}.post:hover{transform:translateY(-3px);box-shadow:0 12px 25px rgba(30,35,40,.08)}.post-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.category{font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:#8c6734}.date{font-size:12px;color:#777}.post h3{font:500 23px/1.3 "Playfair Display",Georgia,serif;color:var(--wine);margin:13px 0 9px}.post p{font-size:14px;color:#626a72;margin:0 0 18px}.read{margin-top:auto;align-self:flex-start;text-decoration:none;font-size:13px;font-weight:700;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:3px}.read:hover{color:#8c6734}.empty{display:none;text-align:center;padding:30px;background:#fff;border:1px dashed var(--line);border-radius:8px;color:var(--muted)}
+.editorial-note{margin-top:36px;padding:22px 24px;background:#eee7d9;border-left:4px solid var(--gold);border-radius:4px;color:#4d4a45}.editorial-note h2{font:500 22px "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 6px}.editorial-note p{margin:0;font-size:14px}
+footer{background:var(--navy);color:#e9e2d6;text-align:center;padding:30px 0;border-top:4px solid var(--gold);font-size:13px}footer img{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}footer strong{display:block;font:500 20px "Playfair Display",Georgia,serif;color:#fff}footer a{color:var(--goldlight)}
+@media(max-width:700px){.posts{grid-template-columns:1fr}.tools{grid-template-columns:1fr}.hero{padding:48px 0}.brand strong{font-size:17px}.post{min-height:0}.section-heading{align-items:start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="masthead"><div class="wrap brand">
+    <img src="../SHIVA.png" alt="SHIVA Institute of English logo">
+    <div><strong>THE READING ROOM</strong><span>SHIVA Institute of English</span></div>
+  </div></div>
+  <nav aria-label="Blog navigation">
+    <a href="../index.html">Home</a>
+    <a href="../literature-library.html">Literature Library</a>
+    <a href="../research-methodology-for-research-scholars.html">Research &amp; Writing</a>
+    <a href="../ugc-net-paper-2-course/index.html">UGC NET English</a>
+    <a href="../reading-room-review/index.html">The Reading Room Review</a>
+    <a href="../student-enquiry.html">Student Enquiry</a>
+  </nav>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">The Reading Room · Ideas in circulation</div>
+    <h1>The SHIVA Blog</h1>
+    <div class="sub">Loose Leaves</div>
+    <p>Short, dated essays and notes on literature, language, research and examinations — bringing important ideas, new reading and academic developments into view.</p>
+  </div>
+</section>
+<main class="wrap">
+  <p class="intro">A living notebook from SHIVA Institute of English. Each post identifies its subject and date; research-based articles should list their sources, and examination guidance should distinguish verified notices from planning advice.</p>
+  <div class="stats" aria-label="Blog statistics">
+    <div class="stat"><strong>13</strong><span>Archive posts</span></div>
+    <div class="stat"><strong>6</strong><span>Subject areas</span></div>
+    <div class="stat"><strong>2026</strong><span>Archive year</span></div>
+  </div>
+  <div class="section-heading"><h2>Posts, newest first</h2><span>SHIVA Institute of English · Blog archive</span></div>
+  <div class="tools">
+    <input id="blogSearch" type="search" placeholder="Search titles, topics and descriptions…" aria-label="Search blog posts">
+    <a class="read" href="feed.xml" style="align-self:center">RSS feed ↗</a>
+  </div>
+  <div class="filters" role="group" aria-label="Filter posts by category">
+    <button type="button" data-filter="all" aria-pressed="true">All posts</button>
+    <button type="button" data-filter="Literature" aria-pressed="false">Literature</button>
+    <button type="button" data-filter="Fiction" aria-pressed="false">Fiction</button>
+    <button type="button" data-filter="Drama" aria-pressed="false">Drama</button>
+    <button type="button" data-filter="Poetry" aria-pressed="false">Poetry</button>
+    <button type="button" data-filter="Literature news" aria-pressed="false">Literature news</button>
+    <button type="button" data-filter="Exam plan" aria-pressed="false">Exam plan</button>
+    <button type="button" data-filter="Our method" aria-pressed="false">Research &amp; method</button>
+  </div>
+  <div class="posts" id="postList">
+    <article class="post" data-category="Literature" data-search="twelve days christmas literature poems plays stories book season">
+      <div class="post-top"><span class="category">Literature</span><time class="date" datetime="2026-12-05">5 December 2026</time></div>
+      <h3>The Twelve Days of Christmas in Literature</h3>
+      <p>A new book reads the season through its poems, plays and stories, with one chapter for each of the twelve days. Explore the chapter plan, a sample reading and routes into the book.</p>
+      <a class="read" href="the-twelve-days-of-christmas-in-literature.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Literature" data-search="literary devices theory handbook 350 terms metaphor hegemony examples tests">
+      <div class="post-top"><span class="category">Literature</span><time class="date" datetime="2026-12-05">5 December 2026</time></div>
+      <h3>The Literary Devices and Theory Handbook</h3>
+      <p>A guide to more than 350 literary and theoretical terms, from metaphor to hegemony, with examples, tests and practice. See the handbook's organisation and model entry.</p>
+      <a class="read" href="literary-devices-and-theory-handbook.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Literature" data-search="Harvard humanities 10 reading list 2026 2027 Odyssey Ulysses Iliad course">
+      <div class="post-top"><span class="category">Literature</span><time class="date" datetime="2026-11-22">22 November 2026</time></div>
+      <h3>Harvard's Humanities 10 Reading List for 2026–27</h3>
+      <p>A year-long humanities course moves from the Odyssey to Ulysses and back to the Iliad. The article examines the reading list and what students of English can learn from its design.</p>
+      <a class="read" href="harvard-humanities-10-reading-list-2026-27.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Literature" data-search="most taught books British American universities Open Syllabus syllabi theory writing guides">
+      <div class="post-top"><span class="category">Literature</span><time class="date" datetime="2026-10-29">29 October 2026</time></div>
+      <h3>The Most Taught Books in British and American Universities</h3>
+      <p>Open Syllabus data offers a comparison of the titles most often assigned in English Literature courses in Britain and America: the top 25 in each, their overlaps and differences.</p>
+      <a class="read" href="most-taught-books-british-american-universities.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Literature" data-search="most taught authors American universities Open Syllabus canon">
+      <div class="post-top"><span class="category">Literature</span><time class="date" datetime="2026-10-29">29 October 2026</time></div>
+      <h3>The Most Taught Authors in American Universities</h3>
+      <p>Which writers appear most often on American English Literature syllabi? A ranked author-level view of the Open Syllabus data, and what it suggests about the university canon.</p>
+      <a class="read" href="most-taught-authors-american-universities.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Fiction" data-search="most taught short stories American universities fiction Open Syllabus">
+      <div class="post-top"><span class="category">Fiction</span><time class="date" datetime="2026-10-29">29 October 2026</time></div>
+      <h3>The Most Taught Short Stories in American Universities</h3>
+      <p>A look at the short stories most frequently assigned in American English Literature courses, and the writers and traditions represented in the classroom.</p>
+      <a class="read" href="most-taught-short-stories-american-universities.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Drama" data-search="most taught Shakespeare plays American universities 38 plays comedies tragedies histories">
+      <div class="post-top"><span class="category">Drama</span><time class="date" datetime="2026-10-29">29 October 2026</time></div>
+      <h3>The Most Taught Shakespeare Plays in American Universities</h3>
+      <p>All 38 plays considered through their place in university teaching, with attention to the distribution of comedies, tragedies and histories in the ranking.</p>
+      <a class="read" href="most-taught-shakespeare-plays-american-universities.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Fiction" data-search="most taught novels American universities 95 novels eight novellas top 500 canon">
+      <div class="post-top"><span class="category">Fiction</span><time class="date" datetime="2026-10-29">29 October 2026</time></div>
+      <h3>The Most Taught Novels in American Universities</h3>
+      <p>A survey of the 95 novels and eight novellas represented in the top 500 titles, and what their presence tells us about the changing shape of the literary canon.</p>
+      <a class="read" href="most-taught-novels-american-universities.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Poetry" data-search="most taught poems American universities 51 poems top 500 canon">
+      <div class="post-top"><span class="category">Poetry</span><time class="date" datetime="2026-10-29">29 October 2026</time></div>
+      <h3>The Most Taught Poems in American Universities</h3>
+      <p>Fifty-one poems in the top 500 assigned titles provide a snapshot of poetry's place in American university classrooms and the traditions that shape the syllabus.</p>
+      <a class="read" href="most-taught-poems-american-universities.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Literature news" data-search="Nobel Prize Literature 2026 Anne Carson laureates books years reading">
+      <div class="post-top"><span class="category">Literature news</span><time class="date" datetime="2026-10-09">9 October 2026</time></div>
+      <h3>Nobel Prize in Literature 2026: Anne Carson, and the Five Before Her</h3>
+      <p>The supplied archive note covers the citation, books and publication years, the five preceding laureates, and suggested starting points for readers. Verify prize details against the official announcement before publication.</p>
+      <a class="read" href="nobel-prize-literature-2026-anne-carson.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Literature news" data-search="Booker Prize 2026 six novels shortlist judges winner">
+      <div class="post-top"><span class="category">Literature news</span><time class="date" datetime="2026-10-09">9 October 2026</time></div>
+      <h3>Booker Prize 2026: The Six Novels on the Shortlist</h3>
+      <p>An introduction to the six shortlisted novels, the judges' comments and the announcement of the winner, with links to official prize information.</p>
+      <a class="read" href="booker-prize-2026-shortlist.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Exam plan" data-search="UGC NET JRF December 2026 66 day plan dates marks four blocks">
+      <div class="post-top"><span class="category">Exam plan</span><time class="date" datetime="2026-10-09">9 October 2026</time></div>
+      <h3>UGC NET/JRF December 2026: A 66-Day Plan</h3>
+      <p>A structured preparation calendar from 9 October to the first examination day, organised into four blocks of work, with daily revision and practice targets.</p>
+      <a class="read" href="ugc-net-jrf-december-2026-66-day-plan.html">Explore this article ↗</a>
+    </article>
+    <article class="post" data-category="Our method" data-search="check quotation exact character text blind second check verify source">
+      <div class="post-top"><span class="category">Our method</span><time class="date" datetime="2026-10-09">9 October 2026</time></div>
+      <h3>How We Check a Quotation</h3>
+      <p>Our quotation-checking method: compare character by character against the text, record the edition and location, then conduct a blind second check designed to find errors.</p>
+      <a class="read" href="how-we-check-a-quotation.html">Explore this article ↗</a>
+    </article>
+  </div>
+  <p class="empty" id="noResults">No posts match that search. Try another title or category.</p>
+  <aside class="editorial-note">
+    <h2>A note on editorial practice</h2>
+    <p>SHIVA Blog entries are dated and categorised. Articles using rankings, awards, examination notices or institutional reading lists should identify their original sources and the date checked. Interpretations and opinions are distinguished from verifiable facts. Article links will be activated as the full essays are published.</p>
+  </aside>
+</main>
+<footer><div class="wrap">
+  <img src="../SHIVA.png" alt="SHIVA Institute of English logo">
+  <strong>SHIVA Institute of English</strong>
+  <div>The Reading Room · Literature · Language · Research · Education</div>
+  <p><a href="../index.html">Return to The Reading Room</a> · <a href="feed.xml">RSS feed</a></p>
+  <small>© 2026 SHIVA Institute of English. Academic learning and independent scholarship.</small>
+</div></footer>
+<script>
+(function(){
+ const search=document.getElementById('blogSearch');
+ const cards=[...document.querySelectorAll('.post')];
+ const buttons=[...document.querySelectorAll('[data-filter]')];
+ const empty=document.getElementById('noResults');
+ let active='all';
+ function update(){
+  const q=search.value.trim().toLowerCase();let shown=0;
+  cards.forEach(card=>{
+   const category=card.dataset.category;
+   const matchCategory=active==='all'||category===active;
+   const matchText=(card.innerText+' '+card.dataset.search).toLowerCase().includes(q);
+   const visible=matchCategory&&matchText;card.hidden=!visible;if(visible)shown++;
+  });
+  empty.style.display=shown?'none':'block';
+ }
+ buttons.forEach(button=>button.addEventListener('click',()=>{
+  active=button.dataset.filter;
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+  update();
+ }));
+ search.addEventListener('input',update);
+})();
+</script>
+</body>
+</html>
