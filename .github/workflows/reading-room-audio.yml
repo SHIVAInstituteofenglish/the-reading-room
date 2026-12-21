@@ -1,0 +1,77 @@
+name: Generate Reading Room page audio
+
+on:
+  push:
+    paths:
+      - 'index.html'
+      - 'literary-history/index.html'
+      - 'literary-criticism/master-revision-centre.html'
+      - 'prose-reading-room/jane-austen/index.html'
+      - 'cat-varc.html'
+      - 'audio/audio-pages.json'
+      - 'scripts/generate_reading_room_audio.py'
+      - '.github/workflows/reading-room-audio.yml'
+  workflow_dispatch:
+    inputs:
+      regenerate_all:
+        description: Regenerate all five pilot audio files
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reading-room-audio
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install narration tools
+        run: |
+          python -m pip install --upgrade pip
+          pip install beautifulsoup4 edge-tts
+      - name: Identify changed pilot pages
+        id: changed
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "all=true" >> "$GITHUB_OUTPUT"
+          else
+            BEFORE="${{ github.event.before }}"
+            if [[ -z "$BEFORE" || "$BEFORE" =~ ^0+$ ]]; then
+              git diff-tree --no-commit-id --name-only -r HEAD > changed-pages.txt
+            else
+              git diff --name-only "$BEFORE" "${{ github.sha }}" > changed-pages.txt
+            fi
+            echo "all=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Generate MP3 narration
+        run: |
+          if [[ "${{ steps.changed.outputs.all }}" == "true" ]]; then
+            python scripts/generate_reading_room_audio.py --all
+          else
+            python scripts/generate_reading_room_audio.py --changed-files "$(cat changed-pages.txt)"
+          fi
+      - name: Commit generated audio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/*.mp3 audio/literary-history/*.mp3
+          if git diff --cached --quiet; then
+            echo "Audio files are already up to date."
+          else
+            git commit -m "Generate updated Reading Room page audio"
+            git push
+          fi
