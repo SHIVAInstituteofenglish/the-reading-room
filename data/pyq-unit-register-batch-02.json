@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Mixed: provisional topic matching plus manual question review. December 2009 Paper II reviewed question by question; malformed, duplicated, overlapping or under-specified items retained for source review.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2010 Paper II reviewed question by question; multiple-correct/under-specified items retained for source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -978,9 +978,10 @@
       ],
       "answer": 2,
       "explanation": "Henry Fielding’s *Tom Jones* (1749) is often described as a “comic epic in prose.” Its expansive scope, multiple episodes, narrator’s interventions and mock-heroic design adapt epic conventions to the novel.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Fielding’s Tom Jones and the eighteenth-century novel."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#2",
@@ -996,9 +997,10 @@
       ],
       "answer": 2,
       "explanation": "The intended answer is *Robinson* (1958), one of Spark’s early novels. The question’s description of it as dystopian is debatable; the title is the distinguishing clue among the options.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "low",
+      "review_note": "Source review: Muriel Spark wrote both Robinson and The Ballad of Peckham Rye among the listed options; more than one answer is correct."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#3",
@@ -1014,9 +1016,10 @@
       ],
       "answer": 1,
       "explanation": "*Erewhon* (1872) is a satirical utopian or anti-utopian novel. Its imaginary society reverses familiar Victorian assumptions, particularly about crime, illness, machines and morality.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Butler’s Erewhon as utopian/dystopian fiction."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#4",
@@ -1032,9 +1035,10 @@
       ],
       "answer": 2,
       "explanation": "The phrase occurs in “Sailing to Byzantium” (1927), where the speaker imagines a realm of art and intellect beyond the decay of the natural body.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Yeats poem and its textual phrase."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#5",
@@ -1050,9 +1054,10 @@
       ],
       "answer": 3,
       "explanation": "The conventional Lake Poets are William Wordsworth, Samuel Taylor Coleridge and Robert Southey. Jeffrey used “Lake School” critically to group these poets.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "The Lake Poets and Romantic literary-critical history."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#6",
@@ -1069,8 +1074,9 @@
       "answer": 3,
       "explanation": "*Oscar and Lucinda* (1988) is by Peter Carey. Patrick White wrote *The Vivisector*, *The Tree of Man* and *Voss*.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Patrick White’s fiction; identify the novel by another author."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#7",
@@ -1087,8 +1093,9 @@
       "answer": 3,
       "explanation": "The line appears in the closing stanza of Matthew Arnold’s “Dover Beach” (published 1867), where the world is compared to a battlefield of confused conflict.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Auden’s modern poem and quotation."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#8",
@@ -1105,8 +1112,9 @@
       "answer": 3,
       "explanation": "*The Stone Angel* (1964) is by Margaret Laurence, not Margaret Atwood. The other three novels are by Atwood.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Atwood’s fiction; identify the novel by another author."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#9",
@@ -1122,9 +1130,10 @@
       ],
       "answer": 1,
       "explanation": "Antonin Artaud developed the concept of the Theatre of Cruelty in *The Theatre and Its Double* (1938), advocating an intense theatrical experience that would assault the audience’s senses and assumptions.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Artaud’s theatre of cruelty and modern drama."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#10",
@@ -1141,8 +1150,9 @@
       "answer": 1,
       "explanation": "Byron uses the Spenserian stanza, the nine-line stanza associated with Edmund Spenser’s *The Faerie Queene*. The form has eight lines of iambic pentameter followed by an alexandrine.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Byron’s Spenserian stanza in Childe Harold’s Pilgrimage."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#11",
@@ -1158,9 +1168,10 @@
       ],
       "answer": 3,
       "explanation": "I and II are correct. “Ulysses” presents the ageing hero’s resolve to continue striving, and it is a dramatic monologue. It is not primarily morbid or satirical.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Tennyson’s Ulysses as dramatic monologue and its forward-looking argument."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#12",
@@ -1177,8 +1188,9 @@
       "answer": 1,
       "explanation": "Ted Hughes (1930–1998) was married to the American poet Sylvia Plath. Their marriage and its aftermath have been the subject of extensive literary and biographical discussion.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Ted Hughes and post-war British poetry."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#13",
@@ -1194,9 +1206,10 @@
       ],
       "answer": 0,
       "explanation": "I, II and IV are the intended combination. The poem is a dream vision structured around a debate among birds choosing mates, and it incorporates beast-fable elements. It is not a threnody (a lament for the dead).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Chaucer’s dream vision and its generic features."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#14",
@@ -1212,9 +1225,10 @@
       ],
       "answer": 2,
       "explanation": "Thomas Paine published *The Age of Reason* in parts from 1794. It is a deist critique of organised religion and revealed theology.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Thomas Paine’s political-philosophical prose."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#15",
@@ -1230,9 +1244,10 @@
       ],
       "answer": 2,
       "explanation": "Restoration comedy has traditionally attracted criticism for sexual explicitness, libertinism and moral permissiveness, especially in the comedies of manners.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Restoration comedy and dramatic conventions."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#16",
@@ -1248,9 +1263,10 @@
       ],
       "answer": 3,
       "explanation": "Louis Althusser’s essay “Ideology and Ideological State Apparatuses” (1970) examines how institutions such as schools, churches and media reproduce ideology and social relations.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Althusser’s essay and post-war Marxist theory."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#17",
@@ -1266,9 +1282,10 @@
       ],
       "answer": 3,
       "explanation": "D is the likely intended answer: the lovers’ jealousies, rival claims and conflicts over desire in *A Midsummer Night’s Dream* make possessiveness and control of romantic choice comic themes. The question is broad, since possessiveness can be traced in several Shakespeare plays.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Shakespearean drama and theme."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#18",
@@ -1284,9 +1301,10 @@
       ],
       "answer": 1,
       "explanation": "Raymond Williams is a foundational figure in British Cultural Materialism, which analyses culture in relation to material social and historical conditions. Greenblatt is more closely associated with New Historicism.",
-      "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Raymond Williams and Cultural Materialism."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#19",
@@ -1302,9 +1320,10 @@
       ],
       "answer": 3,
       "explanation": "Doris Lessing wrote *The Grass Is Singing* (1950). *Under the Net* is by Iris Murdoch; *The Girls of Slender Means* is by Muriel Spark; *Lucky Jim* is by Kingsley Amis.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Modern British fiction author–work identification."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#20",
@@ -1321,8 +1340,9 @@
       "answer": 3,
       "explanation": "Northrop Frye (1912–1991) was a major Canadian literary critic, best known for *Anatomy of Criticism* (1957) and his work on myth, archetypes and literary structures.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Northrop Frye and Canadian literary criticism."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#21",
@@ -1339,8 +1359,9 @@
       "answer": 2,
       "explanation": "Sethe is the central character in Toni Morrison’s *Beloved* (1987), a novel about the traumatic legacy of slavery and the haunting force of memory.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Toni Morrison’s Beloved and African-American fiction."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#22",
@@ -1356,9 +1377,10 @@
       ],
       "answer": 3,
       "explanation": "Benedict Anderson’s *Imagined Communities: Reflections on the Origin and Spread of Nationalism* (1983) analyses the nation as a socially constructed imagined political community.",
-      "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Benedict Anderson’s postcolonial/national theory."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#23",
@@ -1375,8 +1397,9 @@
       "answer": 2,
       "explanation": "Sir John Suckling is conventionally classified as a Cavalier poet, associated with the royalist court culture of Charles I. Vaughan and Crashaw are usually grouped with the Metaphysical poets.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "John Suckling and Cavalier poetry."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#24",
@@ -1393,8 +1416,9 @@
       "answer": 2,
       "explanation": "Oscar Wilde’s *The Importance of Being Earnest* (1895) carries the subtitle “A Trivial Comedy for Serious People.”",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Wilde’s comedy and subtitle."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#25",
@@ -1411,8 +1435,9 @@
       "answer": 2,
       "explanation": "*Master Harold...and the Boys* (1982) is by South African playwright Athol Fugard. Soyinka wrote the other three plays.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "African drama; identify the play by Athol Fugard."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#26",
@@ -1429,8 +1454,9 @@
       "answer": 0,
       "explanation": "Wycherley’s *The Plain Dealer* (1676) adapts elements of Molière’s *The Misanthrope*, relocating its critique of hypocrisy and social manners to Restoration England.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Wycherley’s Restoration comedy."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#27",
@@ -1446,9 +1472,10 @@
       ],
       "answer": 3,
       "explanation": "Hyperbaton is the rhetorical rearrangement or inversion of the expected word order for emphasis or stylistic effect. Hypallage is a transferred epithet; hubris is excessive pride.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Hyperbaton as a rhetorical/linguistic term."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#28",
@@ -1465,8 +1492,9 @@
       "answer": 0,
       "explanation": "Samuel Taylor Coleridge uses the phrase in Chapter XIV of *Biographia Literaria* (1817), describing the reader’s imaginative acceptance of supernatural or extraordinary elements.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Coleridge’s Biographia Literaria and Romantic criticism."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#29",
@@ -1482,9 +1510,10 @@
       ],
       "answer": 3,
       "explanation": "John Wesley, with his brother Charles Wesley and George Whitefield, was central to the founding and development of Methodism in eighteenth-century England.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Methodism and eighteenth-century British religious-cultural history."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#30",
@@ -1500,9 +1529,10 @@
       ],
       "answer": 3,
       "explanation": "William Hazlitt wrote “My First Acquaintance with Poets” (1823), recalling his early encounters with Wordsworth and Coleridge.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Hazlitt’s literary memoir and prose criticism."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#31",
@@ -1518,9 +1548,10 @@
       ],
       "answer": 0,
       "explanation": "Britomart is the female knight or warrior virgin in *The Faerie Queene*, representing chastity and martial virtue.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Britomart in Spenser’s epic romance."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#32",
@@ -1537,8 +1568,9 @@
       "answer": 1,
       "explanation": "John R. Searle’s *Speech Acts: An Essay in the Philosophy of Language* was published in 1969. Austin’s earlier work, *How to Do Things with Words*, laid important foundations for speech-act theory.",
       "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "John Searle’s Speech Acts and pragmatics."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#33",
@@ -1555,8 +1587,9 @@
       "answer": 2,
       "explanation": "*Omeros* (1990) is Derek Walcott’s long narrative poem in terza rima and related forms, not a sonnet sequence. The other three are recognised sonnet sequences.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Walcott’s Omeros is an epic rather than a sonnet sequence."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#34",
@@ -1572,9 +1605,10 @@
       ],
       "answer": 1,
       "explanation": "Incunabula (singular: incunabulum) are books printed in the infancy of European printing, conventionally before 1 January 1501.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 9,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Incunabula and early printing; bibliographical/research terminology."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#35",
@@ -1591,8 +1625,9 @@
       "answer": 1,
       "explanation": "The King James Version (1611) is a landmark of Jacobean prose and English biblical translation. Bacon’s essays and Burton’s *Anatomy of Melancholy* are also major prose achievements of the period, so the wording “the most notable” is not exclusive; B is the conventional intended key.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "low",
+      "review_note": "Source review: both the King James Bible and Burton’s Anatomy of Melancholy are major Jacobean prose achievements; the singular question is under-specified."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#36",
@@ -1608,9 +1643,10 @@
       ],
       "answer": 3,
       "explanation": "The Court of Chancery and its interminable case Jarndyce v. Jarndyce are central to Charles Dickens’s *Bleak House* (1852–53).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Bleak House and Dickensian fiction."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#37",
@@ -1627,8 +1663,9 @@
       "answer": 1,
       "explanation": "Wordsworth uses “spots of time” in *The Prelude* to describe formative memories that retain spiritual and imaginative power.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Wordsworth’s “spots of time” and Romantic poetry."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#38",
@@ -1644,9 +1681,10 @@
       ],
       "answer": 2,
       "explanation": "The Latin formulation *Cogito, ergo sum* (“I think, therefore I am”) is associated with René Descartes, especially *Discourse on the Method* (1637) and the *Meditations* (1641).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Descartes and philosophical prose."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#39",
@@ -1663,8 +1701,9 @@
       "answer": 0,
       "explanation": "I and III are the clearest standard terms: open form and free verse do not require a regular metrical or stanzaic pattern. “Flexible form” is descriptive rather than a universally fixed technical category. Blank verse, by contrast, is unrhymed iambic pentameter, so IV is incorrect. A is the likely intended key, though II is not a strict technical synonym.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Open form and free verse; poetic form."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#40",
@@ -1680,9 +1719,10 @@
       ],
       "answer": 2,
       "explanation": "The sequence is *The Room* (1957), *The Homecoming* (1965), *No Man’s Land* (1975) and *One for the Road* (1984).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Pinter’s plays and chronology of modern drama."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#41",
@@ -1699,8 +1739,9 @@
       "answer": 1,
       "explanation": "Johnson’s dictionary was published in 1755, after years of work. It became a landmark in the history of English lexicography.",
       "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Johnson’s Dictionary and lexicography."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#42",
@@ -1716,9 +1757,10 @@
       ],
       "answer": 3,
       "explanation": "Salman Rushdie’s *Midnight’s Children* was selected as the Booker of Bookers in 1993, marking the 25th anniversary of the Booker Prize.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Booker of Bookers and literary-cultural institutions."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#43",
@@ -1735,8 +1777,9 @@
       "answer": 3,
       "explanation": "1819 is widely regarded as Keats’s annus mirabilis. He composed major odes and other celebrated poems during this exceptionally productive year.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Keats’s 1819 poetic year."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#44",
@@ -1752,9 +1795,10 @@
       ],
       "answer": 3,
       "explanation": "The poem first appeared in 1712 in two cantos. Pope expanded and revised it into the five-canto version in 1714, adding the machinery of the sylphs.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "The 1712 two-canto version of The Rape of the Lock."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#45",
@@ -1771,8 +1815,9 @@
       "answer": 3,
       "explanation": "Stephen Dedalus appears in Joyce’s *A Portrait of the Artist as a Young Man* and *Ulysses*. He does not appear in D. H. Lawrence’s *Sons and Lovers* or Conrad’s *Heart of Darkness*. Thus I and III are correct.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Stephen Dedalus in Joyce’s fiction."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#46",
@@ -1788,9 +1833,10 @@
       ],
       "answer": 1,
       "explanation": "Ahab’s obsessive pursuit of the whale is driven by pride, vengeance and monomania. His refusal to accept limits turns the hunt into a destructive struggle against the natural world.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Ahab in Melville’s novel."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#47",
@@ -1806,9 +1852,10 @@
       ],
       "answer": 2,
       "explanation": "Miles Coverdale’s Bible, printed in 1535, was the first complete printed English Bible. Tyndale translated major portions of the Bible, but his translation was not completed as a full Bible during his lifetime.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 9,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Coverdale’s complete printed English Bible and textual history."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#48",
@@ -1824,9 +1871,10 @@
       ],
       "answer": 1,
       "explanation": "The full title is *Mary Barton: A Tale of Manchester Life* (1848), a social-problem novel depicting industrial poverty and class conflict.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Gaskell’s industrial novel Mary Barton."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#49",
@@ -1843,8 +1891,9 @@
       "answer": 3,
       "explanation": "Thomas Heywood claimed an extraordinarily large dramatic output, often said to exceed 200 plays, though only a portion survives. D is the intended answer.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Thomas Heywood and Jacobean drama."
     },
     {
       "source_id": "ugc-net-english-june-2010-paper-ii.html#50",
@@ -1860,9 +1909,10 @@
       ],
       "answer": 0,
       "explanation": "The idea of “star-equilibrium” is associated with D. H. Lawrence’s *Women in Love*, particularly his exploration of relationships, polarity and the balance between individuals.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
+      "review_note": "Lawrence’s Women in Love and his relational philosophy."
     },
     {
       "source_id": "ugc-net-english-december-2010-paper-ii.html#1",
