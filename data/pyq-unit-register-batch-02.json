@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2011 Paper II has been reviewed question by question; one answer-key conflict remains in source review.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2012 Paper II has been reviewed question by question; five damaged, incomplete, or ambiguous items remain in source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -4839,10 +4839,10 @@
       "answer": 0,
       "explanation": "Aporia refers to an impasse, contradiction or undecidable difficulty in interpretation.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#2",
@@ -4859,10 +4859,10 @@
       "answer": 3,
       "explanation": "Tom Stoppard co-wrote the screenplay for Shakespeare in Love with Marc Norman.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#3",
@@ -4878,11 +4878,11 @@
       ],
       "answer": 0,
       "explanation": "Percy's Reliques appeared in 1765; the French Revolution began in 1789; Wollstonecraft's Vindication appeared in 1792; Lyrical Ballads was published in 1798.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chronology combines a poetry anthology, political revolution, feminist prose and Romantic poetry; Unit VII is used for the broad literary-historical/cultural chronology rather than treating it as one genre."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#4",
@@ -4899,10 +4899,10 @@
       "answer": 3,
       "explanation": "Heart of Darkness is framed by an unnamed narrator who recounts Marlow's narrative.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#5",
@@ -4919,10 +4919,10 @@
       "answer": 0,
       "explanation": "Yeats, Lady Gregory and Edward Martyn were central figures in the Irish Literary and Dramatic Revival.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#6",
@@ -4938,11 +4938,11 @@
       ],
       "answer": 2,
       "explanation": "The Book of the Duchess is an elegy commemorating Blanche of Lancaster (Blanche of Leicester in some older references).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#7",
@@ -4959,10 +4959,10 @@
       "answer": 0,
       "explanation": "Gorboduc, by Thomas Norton and Thomas Sackville, is also known as The Tragedy of Ferrex and Porrex.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#8",
@@ -4979,10 +4979,10 @@
       "answer": 1,
       "explanation": "Judith Wright was an Australian poet and environmentalist.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#9",
@@ -4998,11 +4998,11 @@
       ],
       "answer": 3,
       "explanation": "Ben Jonson's famous tribute to Shakespeare describes him as having left the English stage enriched; the wording is commonly attributed to Jonson.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The question tests a critical-historical judgement about Shakespeare and Jonson; Unit VIII is the closest fit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#10",
@@ -5020,9 +5020,9 @@
       "explanation": "Withdrawn from scoring: both Toni Morrison (Nobel Prize in Literature, 1993) and Seamus Heaney (1995) are Nobel laureates, so the surviving stem does not yield one unique answer.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The surviving stem is incomplete and both Toni Morrison and Seamus Heaney are Nobel laureates. No unique answer can be recovered from the supplied item; exclude from scoring pending original-paper verification."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#11",
@@ -5039,10 +5039,10 @@
       "answer": 3,
       "explanation": "The quotations are by Emily Dickinson, Walt Whitman, Robert Frost and William Carlos Williams respectively.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#12",
@@ -5058,11 +5058,11 @@
       ],
       "answer": 3,
       "explanation": "Swift uses sustained verbal irony: the speaker's horrifying proposal exposes the cruelty of political and economic attitudes toward the Irish poor.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Swift’s satirical prose pamphlet is non-fictional prose; the question asks about its rhetorical tone."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#13",
@@ -5078,11 +5078,11 @@
       ],
       "answer": 1,
       "explanation": "A 'dive' is a disreputable or inexpensive bar or nightclub.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The item tests the meaning of a lexical item in a poem; Unit V."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#14",
@@ -5098,11 +5098,11 @@
       ],
       "answer": 3,
       "explanation": "Ogden developed Basic English, a controlled vocabulary intended for international communication.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Basic English is a controlled-language project; Unit V."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#15",
@@ -5118,11 +5118,11 @@
       ],
       "answer": 0,
       "explanation": "Mrs. Malaprop is the comic character in Richard Brinsley Sheridan's The Rivals (1775).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#16",
@@ -5138,11 +5138,11 @@
       ],
       "answer": 0,
       "explanation": "Edward II dates from the final period of Marlowe's life, and Doctor Faustus is widely regarded as his major tragedy. The Spanish Tragedy is by Thomas Kyd, and Marlowe was university educated.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#17",
@@ -5158,11 +5158,11 @@
       ],
       "answer": 0,
       "explanation": "The slogan is strongly associated with the Aesthetic Movement and its insistence on art's autonomy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Aestheticism is a literary-cultural movement; Unit VII."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#18",
@@ -5178,11 +5178,11 @@
       ],
       "answer": 2,
       "explanation": "Thomas De Quincey's autobiographical work appeared in 1821.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#19",
@@ -5198,11 +5198,11 @@
       ],
       "answer": 2,
       "explanation": "The Canterbury Tales is unfinished; Chaucer planned a much larger collection than the surviving tales.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#20",
@@ -5218,11 +5218,11 @@
       ],
       "answer": 3,
       "explanation": "Graham Greene worked for British intelligence during the Second World War and often set novels in politically unstable locations.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#21",
@@ -5240,9 +5240,9 @@
       "explanation": "Withdrawn from scoring: the surviving text does not preserve a reliable set of matching options. The quotations are associated with Coleridge, Wordsworth, Brooks and Sidney respectively.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The source extract does not preserve a reliable matching set/options. The quotations and matching codes cannot be reconstructed safely from this bank; exclude pending source recovery."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#22",
@@ -5258,11 +5258,11 @@
       ],
       "answer": 3,
       "explanation": "Following the Equator (1897) records Twain's world tour, including India.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#23",
@@ -5278,11 +5278,11 @@
       ],
       "answer": 1,
       "explanation": "All three poems appear in Songs of Experience (1794).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#24",
@@ -5299,10 +5299,10 @@
       "answer": 2,
       "explanation": "George Cruikshank illustrated works by Dickens and other nineteenth-century novelists.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#25",
@@ -5318,11 +5318,11 @@
       ],
       "answer": 0,
       "explanation": "Gulliver's fourth voyage takes him to the land of the Houyhnhnms.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#26",
@@ -5338,11 +5338,11 @@
       ],
       "answer": 1,
       "explanation": "Madame Merle is a socially accomplished but manipulative character in Henry James's The Portrait of a Lady.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#27",
@@ -5358,11 +5358,11 @@
       ],
       "answer": 1,
       "explanation": "The pub scene uses colloquial, dialectal speech, notably in the pub woman's conversation.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#28",
@@ -5378,11 +5378,11 @@
       ],
       "answer": 3,
       "explanation": "Macbeth speaks these lines while contemplating the murder of Duncan (Macbeth, Act 1, Scene 7).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#29",
@@ -5398,11 +5398,11 @@
       ],
       "answer": 1,
       "explanation": "The poem is a political satire in biblical allegorical form, representing the Exclusion Crisis.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#30",
@@ -5419,10 +5419,10 @@
       "answer": 2,
       "explanation": "The label 'comedy of menace' is closely associated with Harold Pinter's early drama.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#31",
@@ -5438,11 +5438,11 @@
       ],
       "answer": 2,
       "explanation": "Kipling returned to India as a journalist and newspaper editor, not as a police constable in Burma.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The question concerns Kipling’s life and colonial/Indian context; Unit VII is the closest contextual unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#32",
@@ -5460,9 +5460,9 @@
       "explanation": "Withdrawn from scoring: the source extraction has scrambled the title list and answer codes; the options cannot be trusted.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The extracted writer-title matching item has scrambled title associations and an unreliable answer code. Do not infer a corrected key; recover the original scan before scoring."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#33",
@@ -5479,10 +5479,10 @@
       "answer": 2,
       "explanation": "In Mac Flecknoe, Dryden presents Richard Flecknoe as choosing Thomas Shadwell as his poetic successor.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#34",
@@ -5499,10 +5499,10 @@
       "answer": 0,
       "explanation": "The closing line is 'If Winter comes, can Spring be far behind?'",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#35",
@@ -5540,9 +5540,9 @@
       "explanation": "Withdrawn from scoring: both Volpone (a comedy) and Gorboduc (an early Senecan-style tragedy, not a revenge tragedy) are not revenge tragedies, so the question has more than one defensible answer.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The negative-category stem has at least two defensible answers: Volpone is a comedy and Gorboduc is not a revenge tragedy. Retain as multi-answer/source review; exclude from single-answer scoring."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#37",
@@ -5559,10 +5559,10 @@
       "answer": 2,
       "explanation": "A neologism is a newly coined word or a familiar word used with a new meaning.",
       "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#38",
@@ -5578,11 +5578,11 @@
       ],
       "answer": 2,
       "explanation": "Orientalism draws substantially on Foucault's discourse and Gramsci's hegemony; the specific claim about Barthes's 'writerly text' is not a defining theoretical source.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#39",
@@ -5598,11 +5598,11 @@
       ],
       "answer": 2,
       "explanation": "Peacock's satirical essay 'The Four Ages of Poetry' uses the sequence iron, gold, silver and brass.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#40",
@@ -5619,10 +5619,10 @@
       "answer": 2,
       "explanation": "John Fowles's The French Lieutenant's Woman famously offers alternative endings.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#41",
@@ -5638,11 +5638,11 @@
       ],
       "answer": 2,
       "explanation": "The clauses reverse their grammatical and conceptual order, creating chiasmus.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#42",
@@ -5658,11 +5658,11 @@
       ],
       "answer": 3,
       "explanation": "The Book Named the Governor was written by Sir Thomas Elyot, not Chaucer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#43",
@@ -5679,10 +5679,10 @@
       "answer": 2,
       "explanation": "Materialist feminism examines gender in relation to material conditions, labour, class and economic structures.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#44",
@@ -5698,11 +5698,11 @@
       ],
       "answer": 3,
       "explanation": "Thomas Gray was an English poet; Wilde, Goldsmith and Burke were born in Ireland.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "This is a question about Irish literary-cultural identity and national literary history; Unit VII."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#45",
@@ -5720,9 +5720,9 @@
       "explanation": "Withdrawn from scoring: Pepys began his diary on 1 January 1660, before the Restoration of the monarchy in May 1660. The supplied wording has no historically accurate option.",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The question’s premise conflicts with the stated date: Pepys began his diary on 1 January 1660, before the Restoration in May 1660. The surviving options do not provide a defensible answer; exclude pending original source check."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#46",
@@ -5739,10 +5739,10 @@
       "answer": 3,
       "explanation": "A run-on line (enjambment) continues syntactically into the next line without a full stop at the end.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#47",
@@ -5758,11 +5758,11 @@
       ],
       "answer": 3,
       "explanation": "Nissim Ezekiel wrote 'Naipaul's India and Mine', a response to Naipaul's representation of India.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 5,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The essay concerns an Indian English poet’s response to Naipaul; Unit VI."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#48",
@@ -5778,11 +5778,11 @@
       ],
       "answer": 1,
       "explanation": "Richard Ellmann wrote a major biography of Joyce; Peter Ackroyd wrote a biography of Eliot; Boswell wrote Life of Johnson; Johnson wrote Lives of the Poets.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#49",
@@ -5798,11 +5798,11 @@
       ],
       "answer": 3,
       "explanation": "'Pen' stands for writing or ideas, and 'sword' for military force; this is metonymy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Metonymy is a figure of speech/rhetorical language; Unit V."
     },
     {
       "source_id": "ugc-net-english-june-2012-paper-ii.html#50",
@@ -5819,10 +5819,10 @@
       "answer": 1,
       "explanation": "An epilogue is a concluding section or speech, usually placed at the end of a literary work or performance.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed-provisional",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Question and keyed response reviewed against the source wording; assigned to the closest matching NTA Paper II unit."
     },
     {
       "source_id": "ugc-net-english-december-2012-paper-ii.html#1",
