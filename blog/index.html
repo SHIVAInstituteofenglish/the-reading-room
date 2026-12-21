@@ -24,6 +24,55 @@ main{padding:42px 0 70px}.intro{max-width:800px;margin:0 auto 28px;text-align:ce
 footer{background:var(--navy);color:#e9e2d6;text-align:center;padding:30px 0;border-top:4px solid var(--gold);font-size:13px}footer img{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:50%;padding:4px}footer strong{display:block;font:500 20px "Playfair Display",Georgia,serif;color:#fff}footer a{color:var(--goldlight)}
 @media(max-width:700px){.posts{grid-template-columns:1fr}.tools{grid-template-columns:1fr}.hero{padding:48px 0}.brand strong{font-size:17px}.post{min-height:0}.section-heading{align-items:start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* THE LITERARY QUILL — magazine edition */
+:root{--paper:#f4f0e7;--card:#fffdf8;--ink:#202b35;--muted:#69727a;--line:#ded5c5}
+.masthead{padding:17px 0}.brand img{width:58px;height:58px}
+.quill-ribbon{background:#0e2033;color:#e7d7b7;text-align:center;padding:9px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.hero{padding:52px 0 46px;background:radial-gradient(circle at 15% 20%,rgba(181,139,75,.18),transparent 30%),linear-gradient(115deg,#e9dfce,#fbf9f3 58%,#e6dccb);position:relative;overflow:hidden}
+.hero:after{content:"❧";position:absolute;right:7%;bottom:-75px;font:220px Georgia,serif;color:rgba(181,139,75,.13);pointer-events:none}
+.hero h1{font-size:clamp(42px,7vw,76px);letter-spacing:-.025em}
+.hero .sub{font-size:24px;letter-spacing:.04em}
+.hero p{font-size:16px}
+.issue-line{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:22px;color:#75674f;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+main{padding-top:34px}
+.kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#96713d;font-weight:700}
+.featured-layout{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;margin:22px 0 38px}
+.feature-card{position:relative;overflow:hidden;border-radius:10px;min-height:300px;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:linear-gradient(145deg,#14283f,#31506a 60%,#8c6b42)}
+.feature-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(224,197,143,.34),transparent 28%),linear-gradient(0deg,rgba(5,15,25,.76),transparent 80%)}
+.feature-card>*{position:relative}.feature-card h2{font:500 clamp(26px,3.4vw,40px)/1.15 "Playfair Display",Georgia,serif;margin:9px 0}.feature-card p{max-width:590px;color:#eee8dd;margin:0 0 17px;font-size:14px}.feature-card .kicker{color:#e7c98e}
+.feature-side{display:grid;gap:18px}.feature-mini{border:1px solid var(--line);border-radius:10px;padding:22px;background:linear-gradient(135deg,#fffdf8,#eee6d8);display:flex;flex-direction:column;justify-content:center;min-height:140px}.feature-mini h3{font:500 22px/1.2 "Playfair Display",Georgia,serif;color:var(--navy);margin:8px 0}.feature-mini p{font-size:13px;color:var(--muted);margin:0 0 10px}
+.feature-link{color:#f5dba8;text-decoration:none;font-weight:700;font-size:13px}.feature-mini .feature-link{color:var(--navy)}
+.category-deck{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin:18px 0 36px}
+.category-tile{border:1px solid var(--line);border-radius:8px;padding:13px 10px;background:#fffdf8;text-align:center;color:var(--navy);text-decoration:none;font:500 14px "Playfair Display",Georgia,serif;transition:.2s}
+.category-tile span{display:block;color:#9a7745;font:700 9px "DM Sans",sans-serif;letter-spacing:.13em;text-transform:uppercase;margin-bottom:4px}
+.category-tile:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.posts{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.post{padding:0;overflow:hidden;min-height:270px}
+.post:before{content:"";height:92px;display:block;background:linear-gradient(135deg,#203d5c,#b58b4b)}
+.post[data-category="Poetry"]:before{background:linear-gradient(135deg,#6c4254,#d0a978)}
+.post[data-category="Fiction"]:before{background:linear-gradient(135deg,#315c56,#b58b4b)}
+.post[data-category="Drama"]:before{background:linear-gradient(135deg,#57283b,#c18c65)}
+.post[data-category="Exam plan"]:before{background:linear-gradient(135deg,#344e70,#9a9f9c)}
+.post[data-category="Our method"]:before{background:linear-gradient(135deg,#5b5945,#c2a46b)}
+.post[data-category="Literature news"]:before{background:linear-gradient(135deg,#26384c,#a17a49)}
+.post>*{margin-left:19px!important;margin-right:19px!important}
+.post .post-top{margin-top:16px!important}
+.post h3{font-size:20px}
+.post p{font-size:13px}
+.post .read{margin-bottom:19px!important}
+.author-section{margin:42px 0 36px}
+.author-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:17px}
+.author-card{display:flex;gap:17px;align-items:flex-start;background:#fffdf8;border:1px solid var(--line);border-radius:10px;padding:20px}
+.author-mark{flex:0 0 62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#e8c98f;font:600 24px "Playfair Display",Georgia,serif;border:3px solid #e8ddc9}
+.author-card h3{font:500 21px "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 3px}
+.author-role{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:#997340;font-weight:700}
+.author-card p{font-size:13px;color:var(--muted);margin:8px 0 0}
+.section-heading{margin-top:30px}
+.editorial-note{margin-top:30px}
+@media(max-width:900px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}.category-deck{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:620px){.featured-layout,.author-grid{grid-template-columns:1fr}.posts{grid-template-columns:1fr}.feature-card{min-height:270px}.category-deck{grid-template-columns:repeat(2,1fr)}.author-card{padding:16px}}
+
 </style>
 </head>
 <body>
@@ -41,22 +90,42 @@ footer{background:var(--navy);color:#e9e2d6;text-align:center;padding:30px 0;bor
     <a href="../student-enquiry.html">Student Enquiry</a>
   </nav>
 </header>
+<div class="quill-ribbon">A journal of literature · language · ideas · scholarship</div>
 <section class="hero">
   <div class="wrap">
     <div class="eyebrow">The Reading Room · Ideas in circulation</div>
-    <h1>The SHIVA Blog</h1>
-    <div class="sub">The Literary Quill</div>
-    <p>Short, dated essays and notes on literature, language, research and examinations — bringing important ideas, new reading and academic developments into view.</p>
+    <div class="eyebrow">An independent academic magazine</div>
+    <h1>The Literary Quill</h1>
+    <div class="sub">The SHIVA Blog</div>
+    <p>A considered space for literary discovery, critical thought, language learning and academic life. Read essays, explore writers and follow ideas across disciplines.</p>
+    <div class="issue-line"><span>SHIVA Institute of English</span><span>•</span><span>Volume I · 2026</span><span>•</span><span>Read · Reflect · Research</span></div>
   </div>
 </section>
 <main class="wrap">
+  <div class="section-heading"><h2>From the editor’s desk</h2><span>Selected reading · The Literary Quill</span></div>
+  <section class="featured-layout" aria-label="Featured articles">
+    <article class="feature-card"><span class="kicker">Featured essay · Critical reading</span><h2>How to Read Literature Critically</h2><p>A practical route into close reading, interpretation, critical vocabulary and textual analysis for students of English.</p><a class="feature-link" href="how-to-read-literature-critically-a-practical-guide-for-english-students.html">Explore the featured essay ↗</a></article>
+    <div class="feature-side">
+      <article class="feature-mini"><span class="kicker">Literary history · Seasonal reading</span><h3>The Twelve Days of Christmas in Literature</h3><p>Poems, plays and stories for a literary season.</p><a class="feature-link" href="the-twelve-days-of-christmas-in-literature.html">Read the article ↗</a></article>
+      <article class="feature-mini"><span class="kicker">Theory · Reference</span><h3>The Literary Devices and Theory Handbook</h3><p>More than 350 terms, examples and practice routes.</p><a class="feature-link" href="literary-devices-and-theory-handbook.html">Open the handbook feature ↗</a></article>
+    </div>
+  </section>
+  <div class="section-heading"><h2>Explore the magazine</h2><span>Browse by subject</span></div>
+  <div class="category-deck" aria-label="Publication categories">
+    <a class="category-tile" href="#archive" data-jump="Literature"><span>01 · Ideas</span>Literature</a>
+    <a class="category-tile" href="#archive" data-jump="Fiction"><span>02 · Narrative</span>Fiction</a>
+    <a class="category-tile" href="#archive" data-jump="Drama"><span>03 · Stage</span>Drama</a>
+    <a class="category-tile" href="#archive" data-jump="Poetry"><span>04 · Verse</span>Poetry</a>
+    <a class="category-tile" href="#archive" data-jump="Literature news"><span>05 · Updates</span>Literary News</a>
+    <a class="category-tile" href="#archive" data-jump="Exam plan"><span>06 · Learning</span>Exam &amp; Study</a>
+  </div>
   <p class="intro">A living notebook from SHIVA Institute of English. Each post identifies its subject and date; research-based articles should list their sources, and examination guidance should distinguish verified notices from planning advice.</p>
   <div class="stats" aria-label="Blog statistics">
     <div class="stat"><strong>14</strong><span>Archive posts</span></div>
     <div class="stat"><strong>7</strong><span>Subject areas</span></div>
     <div class="stat"><strong>2026</strong><span>Archive year</span></div>
   </div>
-  <div class="section-heading"><h2>Posts, newest first</h2><span>SHIVA Institute of English · Blog archive</span></div>
+  <div class="section-heading" id="archive"><h2>Latest articles &amp; archive</h2><span>SHIVA Institute of English · Blog archive</span></div>
   <div class="tools">
     <input id="blogSearch" type="search" placeholder="Search titles, topics and descriptions…" aria-label="Search blog posts">
     <a class="read" href="feed.xml" style="align-self:center">RSS feed ↗</a>
@@ -154,6 +223,13 @@ footer{background:var(--navy);color:#e9e2d6;text-align:center;padding:30px 0;bor
     </article>
   </div>
   <p class="empty" id="noResults">No posts match that search. Try another title or category.</p>
+  <section class="author-section" aria-labelledby="authors-title">
+    <div class="section-heading"><h2 id="authors-title">Authors &amp; editorial voices</h2><span>People and perspectives behind the publication</span></div>
+    <div class="author-grid">
+      <article class="author-card"><div class="author-mark" aria-hidden="true">SN</div><div><h3>Sibabrata Nayak</h3><div class="author-role">English educator · Academic contributor</div><p>An English educator and CAT VARC faculty member whose interests include English language teaching, phonetics, literary studies and academic preparation. Contributions focus on making rigorous ideas accessible to learners.</p></div></article>
+      <article class="author-card"><div class="author-mark" aria-hidden="true">Q</div><div><h3>The Quill Editorial Desk</h3><div class="author-role">Editorial collective · SHIVA Institute of English</div><p>Institutional notes, reading guides, examination resources and editorial features prepared for The Reading Room community. Individual guest contributors will be credited on their articles.</p></div></article>
+    </div>
+  </section>
   <aside class="editorial-note">
     <h2>A note on editorial practice</h2>
     <p>SHIVA Blog entries are dated and categorised. Articles using rankings, awards, examination notices or institutional reading lists should identify their original sources and the date checked. Interpretations and opinions are distinguished from verifiable facts. Article links will be activated as the full essays are published.</p>
@@ -183,6 +259,7 @@ footer{background:var(--navy);color:#e9e2d6;text-align:center;padding:30px 0;bor
   });
   empty.style.display=shown?'none':'block';
  }
+ document.querySelectorAll('[data-jump]').forEach(link=>link.addEventListener('click',()=>{const target=buttons.find(b=>b.dataset.filter===link.dataset.jump);if(target)target.click();}));
  buttons.forEach(button=>button.addEventListener('click',()=>{
   active=button.dataset.filter;
   buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
