@@ -3,11 +3,8 @@ name: Generate Reading Room page audio
 on:
   push:
     paths:
-      - 'index.html'
-      - 'literary-history/index.html'
-      - 'literary-criticism/master-revision-centre.html'
-      - 'prose-reading-room/jane-austen/index.html'
-      - 'cat-varc.html'
+      - '*.html'
+      - '**/*.html'
       - 'audio/audio-pages.json'
       - 'scripts/generate_reading_room_audio.py'
       - '.github/workflows/reading-room-audio.yml'
