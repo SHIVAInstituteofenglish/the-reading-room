@@ -936,6 +936,38 @@ footer{background:#29252a}
 .word-download-copy .btn{margin-top:5px}
 @media(max-width:650px){.word-download-grid{grid-template-columns:1fr}.word-download-card img{max-height:420px}}
 
+
+/* ADVANCED VOCABULARY CENTRE — two-column thumbnail cards */
+.gre-vocab-hub{max-width:1120px;margin:42px auto;padding:clamp(18px,3vw,34px);background:#f7f4ec;border:1px solid #dfd4bf;border-radius:18px}
+.gre-vocab-heading{text-align:center;max-width:760px;margin:0 auto 28px}
+.gre-vocab-heading h2{font:600 clamp(27px,3.5vw,39px)/1.2 Georgia,serif;color:#172943;margin:10px 0}
+.gre-vocab-heading>p{color:#5b5b56;line-height:1.65;margin:0 auto 15px}
+.gre-vocab-count{display:inline-block;padding:8px 13px;border:1px solid #c8a65e;border-radius:30px;color:#76571e;font-size:11px;font-weight:800;letter-spacing:.09em}
+.gre-vocab-count span{padding:0 5px;color:#b28a3d}
+.gre-vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.gre-vocab-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;background:#fff;border:1px solid #e3dacb;border-radius:13px;box-shadow:0 5px 16px rgba(31,39,48,.07);transition:transform .2s ease,box-shadow .2s ease}
+.gre-vocab-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,39,48,.13)}
+.gre-vocab-thumb{height:112px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;text-decoration:none!important;color:#f8e7b5!important;background:linear-gradient(120deg,#14253d,#294567)}
+.gre-vocab-thumb:before,.gre-vocab-thumb:after{content:"";position:absolute;border:1px solid rgba(230,194,119,.3);border-radius:50%;width:155px;height:155px;right:-24px;top:-88px}
+.gre-vocab-thumb:after{width:105px;height:105px;right:48px;top:56px}
+.gre-vocab-thumb-number{position:absolute;left:14px;top:12px;font-size:12px;font-weight:800;letter-spacing:.12em;color:#e8c779}
+.gre-vocab-glyph{font:500 45px/1 Georgia,serif;color:#f2d58e;text-shadow:0 2px 12px rgba(0,0,0,.2)}
+.gre-vocab-thumb-label{position:absolute;right:13px;bottom:11px;font-size:9px;font-weight:800;letter-spacing:.16em;color:rgba(255,245,220,.8)}
+.gre-thumb-multiple,.gre-thumb-gre-multiple,.gre-thumb-dictionary{background:linear-gradient(125deg,#263c56,#637b8b)}
+.gre-thumb-usage,.gre-thumb-synonyms,.gre-thumb-precision{background:linear-gradient(125deg,#49344b,#916b76)}
+.gre-thumb-error,.gre-thumb-connotation{background:linear-gradient(125deg,#56352f,#a36a50)}
+.gre-thumb-single,.gre-thumb-double,.gre-thumb-gre-double{background:linear-gradient(125deg,#173b43,#397b78)}
+.gre-thumb-analogies,.gre-thumb-context{background:linear-gradient(125deg,#27385b,#687eaa)}
+.gre-thumb-homonyms,.gre-thumb-idioms{background:linear-gradient(125deg,#4a3b27,#9b7942)}
+.gre-thumb-foreign,.gre-thumb-terms,.gre-thumb-literary{background:linear-gradient(125deg,#34334f,#77739b)}
+.gre-vocab-card-body{padding:15px 17px 17px;display:flex;flex-direction:column;flex:1}
+.gre-vocab-meta{display:flex;justify-content:space-between;gap:10px;color:#8b6b32;font-size:10px;font-weight:800;letter-spacing:.08em}
+.gre-vocab-card h3{font:700 18px/1.3 Georgia,serif;color:#172943;margin:10px 0 8px}
+.gre-vocab-card p{color:#55534e;font-size:13px;line-height:1.55;margin:0 0 15px;flex:1}
+.gre-vocab-link{align-self:flex-start;display:inline-flex;gap:9px;align-items:center;padding:9px 13px;background:#172943;color:#f3d58e!important;border:1px solid #b38b43;border-radius:6px;font-size:12px;font-weight:800;text-decoration:none!important}
+.gre-vocab-link:hover{background:#263e5e;color:#fff!important}
+@media(max-width:620px){.gre-vocab-hub{margin:26px 10px;padding:16px;border-radius:13px}.gre-vocab-grid{grid-template-columns:1fr;gap:14px}.gre-vocab-thumb{height:104px}}
+@media(prefers-reduced-motion:reduce){.gre-vocab-card{transition:none}.gre-vocab-card:hover{transform:none}}
 </style>
   <link rel="stylesheet" href="assets/editorial.css?v=4">
 <style id="reading-room-highlighted-navigation">
@@ -4706,21 +4738,214 @@ document.addEventListener("DOMContentLoaded", function () {
 })();
 </script>
 
-<section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · SYNONYM IDENTIFICATION</div><h3>50 Synonym-Pair Challenge</h3><p>50 advanced questions, four words per item, a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-synonym-pair-challenge.html">Attempt the challenge ↗</a><section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · ANTONYM IDENTIFICATION</div><h3>50 Antonym-Pair Challenge</h3><p>50 advanced questions, four words per item, a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-antonym-pair-challenge.html">Attempt the challenge ↗</a></section><section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · MIXED PAIR IDENTIFICATION</div><h3>50 Mixed Synonym & Antonym Pair Challenge</h3><p>25 synonym and 25 antonym questions using the supplied advanced vocabulary, with a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-mixed-synonym-antonym-pair-challenge.html">Attempt the challenge ↗</a></section></section><section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · CONTEXTUAL SENTENCE COMPLETION</div><h3>50 Advanced Vocabulary Sentence Completion Challenge</h3><p>50 context-rich questions using the rococo–zenith vocabulary sequence, with a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-advanced-vocabulary-sentence-completion-challenge.html">Attempt the 30-minute challenge ↗</a></section>\n<section class="shelf-card vocab-highlight"><h3>Advanced Double-Blank Completion Challenge</h3><p>50 timed questions testing contextual vocabulary, collocation and precision.</p><a href="50-advanced-double-blank-completion-challenge.html">Start the 35-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced Multiple-Blank Completion Challenge</h3><p>40-minute timed vocabulary practice with automatic scoring and explanations.</p><a href="50-advanced-multiple-blank-completion-challenge.html">Start the challenge →</a></section><section class="resource-card vocab-highlight"><h3>50 Advanced Appropriate Usage Challenge</h3><p>35-minute challenge on collocation, idiom, grammatical patterns and contextual precision, with automatic scoring and explanations.</p><a href="50-advanced-appropriate-usage-challenge.html">Start the 35-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced Inappropriate Usage Challenge</h3><p>Timed error-identification practice on collocations, idioms, verb patterns, prepositions and formal usage, with automatic scoring and explanations.</p><a href="50-advanced-inappropriate-usage-challenge.html">Start the 35-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced Synonyms &amp; Antonyms in Context</h3><p>25 contextual synonym and 25 antonym questions testing shades of meaning, semantic precision and accurate opposites, with a 35-minute timer and explanations.</p><a href="50-advanced-synonyms-antonyms-in-context.html">Start the 35-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced Single-Blank Vocabulary Challenge</h3><p>40-minute contextual vocabulary challenge testing inference, shades of meaning, collocation and precise word selection, with automatic scoring and answer explanations.</p><a href="50-advanced-single-blank-vocabulary-challenge.html">Start the 40-minute challenge →</a>
-<a href="50-advanced-gre-vocabulary-double-blank-challenge.html">50 Advanced GRE Vocabulary – Double-Blank Completion Challenge</a>
-<a href="50-advanced-gre-vocabulary-multiple-blank-challenge.html">50 Advanced GRE Vocabulary – Multiple-Blank Completion Challenge</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced GRE Vocabulary Analogies</h3><p>50 challenging GRE-style analogies using a broad range of advanced vocabulary, with a 30-minute timer, five options and answer explanations.</p><a href="50-advanced-gre-vocabulary-analogies.html">Start the 30-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced Homonyms Challenge</h3><p>50 challenging questions on homonyms, homophones, homographs and contextual word distinctions, with a 30-minute timer, automatic scoring and explanations.</p><a href="50-advanced-homonyms-challenge.html">Start the 30-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 GRE-Based Phrases &amp; Idioms Challenge</h3><p>50 GRE-style contextual questions on advanced idioms, academic expressions and phrasal verbs, with a 35-minute timer, automatic scoring and explanations.</p><a href="50-gre-based-phrases-idioms-challenge.html">Start the 35-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 GRE Foreign Words &amp; Expressions Challenge</h3><p>50 GRE-style contextual questions on Latin, French and academic expressions, with a 35-minute timer, automatic scoring and explanations.</p><a href="50-gre-foreign-words-expressions-challenge.html">Start the 35-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced GRE Dictionary Skills Challenge</h3><p>50 timed questions on guide words, headwords, pronunciation, etymology, grammatical labels, sense divisions and alphabetical order.</p><a href="50-advanced-gre-dictionary-skills-challenge.html">Start the 40-minute challenge →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Advanced GRE Vocabulary in Context Challenge</h3><p>50 original GRE-style contextual questions on nuance, connotation, tone, precision, evidence and logical fit, with a 40-minute timer and explanatory review.</p><a href="50-advanced-gre-vocabulary-in-context-challenge.html">Start the 40-minute challenge →</a></section><section class="resource-card vocab-highlight"><h3>50 Advanced GRE Connotation &amp; Denotation Challenge</h3><p>50 original GRE-style questions on literal meaning, emotional associations, evaluative force, tone and semantic nuance, with a 40-minute timer and explanatory review.</p><a href="50-advanced-gre-connotation-denotation-challenge.html">Start the 40-minute challenge →</a></section><section class="resource-card vocab-highlight"><h3>50 Advanced GRE Word Choice, Precision &amp; Nuance Challenge</h3><p>50 challenging questions on near-synonyms, collocation, logical fit, register, intensity and shades of meaning, with a 40-minute timer and explanatory review.</p><a href="50-advanced-gre-word-choice-precision-nuance-challenge.html">Start the 40-minute challenge →</a></section><section class="resource-card vocab-highlight"><h3>150 Essential Foreign Words, Latin Expressions &amp; Literary Terms</h3><p>Three searchable collections of 50 terms each, with concise meanings and study notes for advanced vocabulary and literary analysis.</p><a href="50-foreign-words-latin-expressions-literary-terms.html">Explore all 150 entries →</a></section>
-<section class="resource-card vocab-highlight"><h3>50 Literary Terms: Pronunciation, Etymology &amp; Memory Masterclass</h3><p>Explore 50 literary terms with English IPA, etymological notes, clear definitions, analytical fields, original literary examples and memory associations.</p><a href="50-literary-terms-pronunciation-etymology-memory-masterclass.html">Explore the literary terms masterclass →</a></section>
-
+<section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · SYNONYM IDENTIFICATION</div><h3>50 Synonym-Pair Challenge</h3><p>50 advanced questions, four words per item, a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-synonym-pair-challenge.html">Attempt the challenge ↗</a><section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · ANTONYM IDENTIFICATION</div><h3>50 Antonym-Pair Challenge</h3><p>50 advanced questions, four words per item, a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-antonym-pair-challenge.html">Attempt the challenge ↗</a></section><section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · MIXED PAIR IDENTIFICATION</div><h3>50 Mixed Synonym & Antonym Pair Challenge</h3><p>25 synonym and 25 antonym questions using the supplied advanced vocabulary, with a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-mixed-synonym-antonym-pair-challenge.html">Attempt the challenge ↗</a></section></section><section style="margin:22px 0;padding:20px;background:#fff;border:1px solid #dfd2bd;border-radius:12px"><div class="eyebrow">VOCABULARY · CONTEXTUAL SENTENCE COMPLETION</div><h3>50 Advanced Vocabulary Sentence Completion Challenge</h3><p>50 context-rich questions using the rococo–zenith vocabulary sequence, with a 30-minute timer, automatic scoring and explanations.</p><a class="btn" href="50-advanced-vocabulary-sentence-completion-challenge.html">Attempt the 30-minute challenge ↗</a></section>\n<section class="gre-vocab-hub" id="advanced-vocabulary-challenges">
+  <div class="gre-vocab-heading">
+    <div class="eyebrow">SHIVA INSTITUTE OF ENGLISH · THE READING ROOM</div>
+    <h2>Advanced Vocabulary &amp; GRE Practice Centre</h2>
+    <p>Build precision, contextual understanding and advanced verbal reasoning through focused challenges and searchable reference collections.</p>
+    <div class="gre-vocab-count">18 LEARNING RESOURCES <span>·</span> TIMED CHALLENGES &amp; REFERENCE COLLECTIONS</div>
+  </div>
+  <div class="gre-vocab-grid">
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-double" href="50-advanced-double-blank-completion-challenge.html" aria-label="Open Double-Blank Completion">
+        <span class="gre-vocab-thumb-number">01</span><span class="gre-vocab-glyph" aria-hidden="true">✍</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>01 / 18</span><span>35 MIN</span></div>
+        <h3>Double-Blank Completion</h3>
+        <p>50 timed questions testing contextual vocabulary, collocation and precision.</p>
+        <a class="gre-vocab-link" href="50-advanced-double-blank-completion-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-multiple" href="50-advanced-multiple-blank-completion-challenge.html" aria-label="Open Multiple-Blank Completion">
+        <span class="gre-vocab-thumb-number">02</span><span class="gre-vocab-glyph" aria-hidden="true">▤</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>02 / 18</span><span>40 MIN</span></div>
+        <h3>Multiple-Blank Completion</h3>
+        <p>Timed vocabulary practice with automatic scoring and explanations.</p>
+        <a class="gre-vocab-link" href="50-advanced-multiple-blank-completion-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-usage" href="50-advanced-appropriate-usage-challenge.html" aria-label="Open Appropriate Usage">
+        <span class="gre-vocab-thumb-number">03</span><span class="gre-vocab-glyph" aria-hidden="true">✓</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>03 / 18</span><span>35 MIN</span></div>
+        <h3>Appropriate Usage</h3>
+        <p>Collocation, idiom, grammatical patterns and contextual precision.</p>
+        <a class="gre-vocab-link" href="50-advanced-appropriate-usage-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-error" href="50-advanced-inappropriate-usage-challenge.html" aria-label="Open Inappropriate Usage">
+        <span class="gre-vocab-thumb-number">04</span><span class="gre-vocab-glyph" aria-hidden="true">!</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>04 / 18</span><span>35 MIN</span></div>
+        <h3>Inappropriate Usage</h3>
+        <p>Identify errors in collocations, idioms, verb patterns, prepositions and formal usage.</p>
+        <a class="gre-vocab-link" href="50-advanced-inappropriate-usage-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-synonyms" href="50-advanced-synonyms-antonyms-in-context.html" aria-label="Open Synonyms & Antonyms in Context">
+        <span class="gre-vocab-thumb-number">05</span><span class="gre-vocab-glyph" aria-hidden="true">↔</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>05 / 18</span><span>35 MIN</span></div>
+        <h3>Synonyms & Antonyms in Context</h3>
+        <p>25 contextual synonym and 25 antonym questions on shades of meaning and semantic precision.</p>
+        <a class="gre-vocab-link" href="50-advanced-synonyms-antonyms-in-context.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-single" href="50-advanced-single-blank-vocabulary-challenge.html" aria-label="Open Single-Blank Vocabulary">
+        <span class="gre-vocab-thumb-number">06</span><span class="gre-vocab-glyph" aria-hidden="true">▱</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>06 / 18</span><span>40 MIN</span></div>
+        <h3>Single-Blank Vocabulary</h3>
+        <p>Contextual inference, shades of meaning, collocation and precise word selection.</p>
+        <a class="gre-vocab-link" href="50-advanced-single-blank-vocabulary-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-gre-double" href="50-advanced-gre-vocabulary-double-blank-challenge.html" aria-label="Open GRE Double-Blank Completion">
+        <span class="gre-vocab-thumb-number">07</span><span class="gre-vocab-glyph" aria-hidden="true">✒</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>07 / 18</span><span>TIMED</span></div>
+        <h3>GRE Double-Blank Completion</h3>
+        <p>Advanced GRE vocabulary practice through paired contextual blanks.</p>
+        <a class="gre-vocab-link" href="50-advanced-gre-vocabulary-double-blank-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-gre-multiple" href="50-advanced-gre-vocabulary-multiple-blank-challenge.html" aria-label="Open GRE Multiple-Blank Completion">
+        <span class="gre-vocab-thumb-number">08</span><span class="gre-vocab-glyph" aria-hidden="true">▥</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>08 / 18</span><span>TIMED</span></div>
+        <h3>GRE Multiple-Blank Completion</h3>
+        <p>Advanced GRE vocabulary practice requiring precise choices across multiple blanks.</p>
+        <a class="gre-vocab-link" href="50-advanced-gre-vocabulary-multiple-blank-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-analogies" href="50-advanced-gre-vocabulary-analogies.html" aria-label="Open GRE Vocabulary Analogies">
+        <span class="gre-vocab-thumb-number">09</span><span class="gre-vocab-glyph" aria-hidden="true">⌘</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>09 / 18</span><span>30 MIN</span></div>
+        <h3>GRE Vocabulary Analogies</h3>
+        <p>50 GRE-style analogies, five options, a 30-minute timer and answer explanations.</p>
+        <a class="gre-vocab-link" href="50-advanced-gre-vocabulary-analogies.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-homonyms" href="50-advanced-homonyms-challenge.html" aria-label="Open Homonyms Challenge">
+        <span class="gre-vocab-thumb-number">10</span><span class="gre-vocab-glyph" aria-hidden="true">≋</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>10 / 18</span><span>30 MIN</span></div>
+        <h3>Homonyms Challenge</h3>
+        <p>Homonyms, homophones, homographs and contextual word distinctions.</p>
+        <a class="gre-vocab-link" href="50-advanced-homonyms-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-idioms" href="50-gre-based-phrases-idioms-challenge.html" aria-label="Open GRE Phrases & Idioms">
+        <span class="gre-vocab-thumb-number">11</span><span class="gre-vocab-glyph" aria-hidden="true">❝</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>11 / 18</span><span>35 MIN</span></div>
+        <h3>GRE Phrases & Idioms</h3>
+        <p>Advanced idioms, academic expressions and phrasal verbs in context.</p>
+        <a class="gre-vocab-link" href="50-gre-based-phrases-idioms-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-foreign" href="50-gre-foreign-words-expressions-challenge.html" aria-label="Open GRE Foreign Words & Expressions">
+        <span class="gre-vocab-thumb-number">12</span><span class="gre-vocab-glyph" aria-hidden="true">文</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>12 / 18</span><span>35 MIN</span></div>
+        <h3>GRE Foreign Words & Expressions</h3>
+        <p>Contextual questions on Latin, French and academic expressions.</p>
+        <a class="gre-vocab-link" href="50-gre-foreign-words-expressions-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-dictionary" href="50-advanced-gre-dictionary-skills-challenge.html" aria-label="Open GRE Dictionary Skills">
+        <span class="gre-vocab-thumb-number">13</span><span class="gre-vocab-glyph" aria-hidden="true">A–Z</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>13 / 18</span><span>40 MIN</span></div>
+        <h3>GRE Dictionary Skills</h3>
+        <p>Guide words, headwords, pronunciation, etymology, grammatical labels, senses and alphabetical order.</p>
+        <a class="gre-vocab-link" href="50-advanced-gre-dictionary-skills-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-context" href="50-advanced-gre-vocabulary-in-context-challenge.html" aria-label="Open GRE Vocabulary in Context">
+        <span class="gre-vocab-thumb-number">14</span><span class="gre-vocab-glyph" aria-hidden="true">❧</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>14 / 18</span><span>40 MIN</span></div>
+        <h3>GRE Vocabulary in Context</h3>
+        <p>Original GRE-style questions on nuance, connotation, tone, precision, evidence and logical fit.</p>
+        <a class="gre-vocab-link" href="50-advanced-gre-vocabulary-in-context-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-connotation" href="50-advanced-gre-connotation-denotation-challenge.html" aria-label="Open GRE Connotation & Denotation">
+        <span class="gre-vocab-thumb-number">15</span><span class="gre-vocab-glyph" aria-hidden="true">◉</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>15 / 18</span><span>40 MIN</span></div>
+        <h3>GRE Connotation & Denotation</h3>
+        <p>Literal meaning, emotional associations, evaluative force, tone and semantic nuance.</p>
+        <a class="gre-vocab-link" href="50-advanced-gre-connotation-denotation-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-precision" href="50-advanced-gre-word-choice-precision-nuance-challenge.html" aria-label="Open GRE Word Choice, Precision & Nuance">
+        <span class="gre-vocab-thumb-number">16</span><span class="gre-vocab-glyph" aria-hidden="true">✧</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>16 / 18</span><span>40 MIN</span></div>
+        <h3>GRE Word Choice, Precision & Nuance</h3>
+        <p>Near-synonyms, collocation, logical fit, register, intensity and shades of meaning.</p>
+        <a class="gre-vocab-link" href="50-advanced-gre-word-choice-precision-nuance-challenge.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-terms" href="50-foreign-words-latin-expressions-literary-terms.html" aria-label="Open 150 Foreign Words, Latin Expressions & Literary Terms">
+        <span class="gre-vocab-thumb-number">17</span><span class="gre-vocab-glyph" aria-hidden="true">§</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>17 / 18</span><span>150 TERMS</span></div>
+        <h3>150 Foreign Words, Latin Expressions & Literary Terms</h3>
+        <p>Three searchable collections of 50 terms each, with concise meanings and study notes.</p>
+        <a class="gre-vocab-link" href="50-foreign-words-latin-expressions-literary-terms.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="gre-vocab-card">
+      <a class="gre-vocab-thumb gre-thumb-literary" href="50-literary-terms-pronunciation-etymology-memory-masterclass.html" aria-label="Open Literary Terms: Pronunciation, Etymology & Memory">
+        <span class="gre-vocab-thumb-number">18</span><span class="gre-vocab-glyph" aria-hidden="true">¶</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
+      </a>
+      <div class="gre-vocab-card-body">
+        <div class="gre-vocab-meta"><span>18 / 18</span><span>50 TERMS</span></div>
+        <h3>Literary Terms: Pronunciation, Etymology & Memory</h3>
+        <p>50 literary terms with English IPA, etymology, definitions, analytical fields, examples and memory associations.</p>
+        <a class="gre-vocab-link" href="50-literary-terms-pronunciation-etymology-memory-masterclass.html">Open resource <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
 
 <!-- UGC NET ENGLISH · DECEMBER 2012 PAPER III -->
 <section class="resource-card" style="margin:24px auto;padding:24px;max-width:1100px;background:#fff;border:2px solid #b28a50;border-radius:12px">
