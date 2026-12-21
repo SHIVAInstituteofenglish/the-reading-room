@@ -48,7 +48,15 @@
       "title": "11th August",
       "description": "",
       "publishedAt": "2018-08-11T16:35:36Z",
-      "status": "pending"
+      "status": "published",
+      "facebookPosts": {
+        "THESIBABRATA": "563494620185080_122216601626802793",
+        "TEAM_TIME": "255943204862250_1636585431841774",
+        "TIME_ALUMNI": "2246286315421423_1499161442327410",
+        "MY_INSPIRATION": "391899561195313_1511156527792221",
+        "SIBABRATA_NAYAK": "868185720004127_1583669367113511"
+      },
+      "facebookPublishedAt": "2026-12-21T07:46:29.280Z"
     },
     {
       "videoId": "z6t6uj6w-EQ",
@@ -6767,5 +6775,5 @@
   "channelId": "UCkQuqoH08mGrk3OLjdDzJfQ",
   "channelTitle": "Teach & Thrive",
   "lastSyncedAt": "2026-12-21T05:50:20.658Z",
-  "lastPublishedAt": "2026-12-20T06:58:23.764Z"
+  "lastPublishedAt": "2026-12-21T07:46:29.280Z"
 }
