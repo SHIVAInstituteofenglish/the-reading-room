@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       regenerate_all:
-        description: Regenerate all five pilot audio files
+        description: Regenerate audio for every configured Reading Room page
         required: false
         type: boolean
         default: true
