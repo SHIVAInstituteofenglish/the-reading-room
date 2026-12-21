@@ -88,9 +88,10 @@ function preview(){
 fields.forEach(id=>$(id).addEventListener("input",preview));
 $("previewBtn").addEventListener("click",preview);
 function toBase64Utf8(s){const bytes=new TextEncoder().encode(s);let binary="";for(let i=0;i<bytes.length;i+=0x8000)binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));return btoa(binary);}
-async function api(path,token,method="GET",payload){
+async function api(path,token,method="GET",payload,allowNotFound=false){
  const res=await fetch("https://api.github.com/repos/"+repo+"/contents/"+path,{method,headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+token,"X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"},...(payload?{body:JSON.stringify(payload)}:{})});
  const data=await res.json().catch(()=>({}));
+ if(res.status===404&&allowNotFound)return null;
  if(!res.ok)throw Error((data.message||"GitHub API error")+" ("+res.status+") · "+path);
  return data;
 }
@@ -105,7 +106,7 @@ async function publish(){
   const slug=slugify(d.title);if(!slug)throw Error("The title cannot be converted into a safe file name.");
   const sources=parseSources(d.sources);
   const paths=["blog/index.html","blog/feed.xml","blog/"+slug+".html"];
-  const current=await Promise.all(paths.map(p=>api(p,token)));
+  const current=await Promise.all([api(paths[0],token),api(paths[1],token),api(paths[2],token,"GET",undefined,true)]);
   if(current[2]&&current[2].sha)throw Error("An article file with this title already exists. Change the title or update the existing article manually.");
   const decode=b64=>new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g,"")),c=>c.charCodeAt(0)));
   let index=decode(current[0].content),feed=decode(current[1].content);
@@ -119,7 +120,7 @@ async function publish(){
    const closing='  </div>\n  <div class="posts" id="postList">';
    index=index.replace(closing,'    <button type="button" data-filter="'+esc(d.category)+'" aria-pressed="false">'+esc(d.category)+'</button>\n'+closing);
   }
-  index=index.replace(/(<div class="stat"><strong>)\d+(<\/strong><span>Archive posts)/,'$1'+(cats.length?index.match(/<article class="post"/g).length+1:14)+'$2');
+  index=index.replace(/(<div class="stat"><strong>)\d+(<\/strong><span>Archive posts)/,'$1'+(cats.length?index.match(/<article class="post"/g).length:14)+'$2');
   index=index.replace(/(<div class="stat"><strong>)\d+(<\/strong><span>Subject areas)/,'$1'+cats.length+'$2');
   const pub=new Date(d.date+"T00:00:00+05:30").toUTCString();
   const item='<item><title>'+xml(d.title)+'</title><link>'+base+slug+'.html</link><pubDate>'+pub+'</pubDate><category>'+xml(d.category)+'</category><description>'+xml(d.description)+'</description></item>';
