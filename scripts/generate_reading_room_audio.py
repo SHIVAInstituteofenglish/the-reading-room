@@ -21,6 +21,13 @@ import edge_tts
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "audio" / "audio-pages.json"
 MAX_CHARS = 3000
+PILOT_PAGES = {
+    "index.html",
+    "literary-history/index.html",
+    "literary-criticism/master-revision-centre.html",
+    "prose-reading-room/jane-austen/index.html",
+    "cat-varc.html",
+}
 
 
 def narration_for(page: Path) -> str:
@@ -196,7 +203,13 @@ def main():
     parser.add_argument("--changed-files", default="")
     parser.add_argument("--all", action="store_true")
     parser.add_argument("--install-player-only", action="store_true")
+    parser.add_argument("--pilot", action="store_true", help="Generate the five approved pilot pages.")
+    parser.add_argument("--batch-index", type=int, default=0, help="Zero-based batch number.")
+    parser.add_argument("--batch-size", type=int, default=25, help="Pages per batch.")
     args = parser.parse_args()
+
+    if args.batch_index < 0 or args.batch_size < 1:
+        raise SystemExit("Batch index must be non-negative and batch size must be positive.")
 
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     changed = {line.strip() for line in args.changed_files.splitlines() if line.strip()}
@@ -214,9 +227,20 @@ def main():
         print("Player installation completed; audio generation was not requested.")
         return
 
-    pages = config["pages"] if args.all else [
-        item for item in config["pages"] if item["page"] in changed
-    ]
+    if args.pilot:
+        pages = [item for item in config["pages"] if item["page"] in PILOT_PAGES]
+    elif args.all:
+        start = args.batch_index * args.batch_size
+        pages = config["pages"][start:start + args.batch_size]
+        print(
+            "Processing batch {}: pages {}-{} of {} (batch size {}).".format(
+                args.batch_index + 1, start + 1, start + len(pages),
+                len(config["pages"]), args.batch_size
+            ),
+            flush=True,
+        )
+    else:
+        pages = [item for item in config["pages"] if item["page"] in changed]
     if not pages:
         print("No configured pilot pages changed; nothing to generate.")
         return
