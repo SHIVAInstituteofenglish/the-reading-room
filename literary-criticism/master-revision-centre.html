@@ -46,4 +46,5 @@ document.getElementById('reset').addEventListener('click',()=>{clearInterval(int
 document.getElementById('peopleSearch').addEventListener('input',e=>{const v=e.target.value.toLowerCase();document.querySelectorAll('#peopleTable tbody tr').forEach(r=>r.style.display=r.dataset.search.includes(v)?'':'none');});
 document.getElementById('termSearch').addEventListener('input',e=>{const v=e.target.value.toLowerCase();document.querySelectorAll('.term').forEach(t=>t.style.display=t.dataset.search.includes(v)?'':'none');});
 render();paintClock();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=1" defer></script>
+</body></html>
