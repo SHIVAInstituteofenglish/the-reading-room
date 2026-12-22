@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Student registration and paid access to The Reading Room learning resources.">
+<title>Student Access | The Reading Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#57283b;--gold:#b28a50;--ink:#25252b;--muted:#68707a;--paper:#f7f6f2;--line:#e7e1d9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "DM Sans",Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:17px 4%}header a{color:var(--wine);text-decoration:none;font-weight:700}
+main{width:min(980px,92%);margin:42px auto 70px}.intro{text-align:center;margin-bottom:28px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.16em;font-weight:700;text-transform:uppercase}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--wine);font-weight:600}h1{font-size:clamp(32px,5vw,48px);margin:8px 0}p{color:var(--muted)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,30px);box-shadow:0 8px 26px #29252a0b}
+.tabs{display:flex;gap:8px;margin-bottom:20px}.tabs button,.btn{border:1px solid var(--wine);border-radius:7px;padding:10px 16px;background:#fff;color:var(--wine);font-weight:700;cursor:pointer}.tabs button[aria-selected=true],.btn.primary{background:var(--wine);color:#fff}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}label{display:grid;gap:5px;font-size:13px;font-weight:600}input,textarea{width:100%;padding:12px;border:1px solid #d8d1ca;border-radius:7px;font:inherit;background:#fff}textarea{min-height:86px;resize:vertical}.wide{grid-column:1/-1}.hint{font-size:12px;color:var(--muted)}
+.notice{padding:12px 14px;border-radius:8px;background:#f5f0e8;border-left:3px solid var(--gold);margin:14px 0}.status{min-height:24px;margin:12px 0;font-size:14px}.status.error{color:#a12525}.status.ok{color:#176b42}
+#catalogue{margin-top:28px}.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.resource{border:1px solid var(--line);border-radius:10px;padding:18px;background:#fff}.resource h3{font-size:20px;margin:5px 0}.category{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--gold);font-weight:700}.price{font-weight:700;color:var(--wine)}.resource-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.resource-actions button{flex:1;min-width:120px}
+#account{display:none;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:12px}
+@media(max-width:650px){form,.resource-grid{grid-template-columns:1fr}.wide{grid-column:auto}.tabs button{flex:1}}
+</style>
+</head>
+<body>
+<header><a href="index.html">← THE READING ROOM <span style="font-weight:400;color:#777">/ SHIVA INSTITUTE OF ENGLISH</span></a></header>
+<main>
+<section class="intro"><div class="eyebrow">Secure student access</div><h1>Unlock your learning resources</h1><p>Register before purchasing. Pay ₹5 each time you open or download a resource; every successful payment authorises one access action only.</p></section>
+<section class="panel" id="authPanel">
+<div class="tabs"><button type="button" id="registerTab" aria-selected="true">New student registration</button><button type="button" id="loginTab" aria-selected="false">Student sign in</button></div>
+<form id="registerForm">
+<label>Full name<input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+<label>Email address<input name="email" type="email" autocomplete="email" required></label>
+<label>Mobile number<input name="mobile" type="tel" autocomplete="tel" required minlength="10" placeholder="+91"></label>
+<label>Password<input name="password" type="password" autocomplete="new-password" required minlength="12"><span class="hint">Use at least 12 characters.</span></label>
+<label class="wide">Enquiry / purpose of access<textarea name="purpose" required minlength="5" maxlength="500" placeholder="Tell us which course or examination you are preparing for."></textarea></label>
+<label class="wide" style="display:flex;grid-template-columns:auto 1fr;align-items:start"><input type="checkbox" required style="width:auto;margin-top:4px">I agree to the resource-use terms and understand that redistribution of purchased materials is prohibited.</label>
+<div class="wide"><button class="btn primary" type="submit">Register and continue</button></div>
+</form>
+<form id="loginForm" hidden>
+<label>Email address<input name="email" type="email" autocomplete="email" required></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+<div class="wide"><button class="btn primary" type="submit">Sign in</button></div>
+</form>
+<div id="status" class="status" role="status" aria-live="polite"></div>
+</section>
+<section id="catalogue" hidden>
+<div id="account"><div><strong id="welcome"></strong><div class="hint">Your purchases are linked to this account.</div></div><button id="logout" class="btn" type="button">Sign out</button></div>
+<div class="notice"><strong>Access fee: ₹5 per resource.</strong> Each Open or Download action costs ₹5. Repeated access requires a new payment.</div>
+<h2>Available resources</h2><div id="resourceGrid" class="resource-grid"></div>
+<div id="catalogueStatus" class="status" role="status"></div>
+</section>
+</main>
+<footer>© SHIVA Institute of English · The Reading Room · Protected learning resources</footer>
+<script src="assets/secure-access.js" defer></script>
+</body></html>
