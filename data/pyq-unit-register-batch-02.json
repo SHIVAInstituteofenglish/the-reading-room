@@ -6792,11 +6792,11 @@
       ],
       "answer": 2,
       "explanation": "Stanley is presented with a toy drum, an incongruous birthday gift that becomes part of the play’s disturbing celebration.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Pinter’s The Birthday Party; modern drama."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#2",
@@ -6812,11 +6812,11 @@
       ],
       "answer": 0,
       "explanation": "Doramin shoots Jim after Jim voluntarily accepts responsibility for the consequences of his actions. The ending completes the novel’s exploration of honour, idealism and failure.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Conrad’s Lord Jim; novel and narrative."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#3",
@@ -6832,11 +6832,11 @@
       ],
       "answer": 1,
       "explanation": "The statement is attributed to George Orwell and reflects his view that political purpose shaped his most effective writing.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Orwell’s political writing and prose."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#4",
@@ -6852,11 +6852,11 @@
       ],
       "answer": 2,
       "explanation": "The formulation is associated with Lionel Trilling’s account of modernism and its critical relation to inherited cultural assumptions.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Trilling’s critical account of Modernism; literary criticism/theory."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#5",
@@ -6872,11 +6872,11 @@
       ],
       "answer": 2,
       "explanation": "The lines occur in Coleridge’s conversational poem “Frost at Midnight”, where the fluttering film becomes the only disturbance in the quiet room.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Coleridge’s “Frost at Midnight”; Romantic poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#6",
@@ -6893,10 +6893,10 @@
       "answer": 0,
       "explanation": "“Among School Children” by W. B. Yeats is written in eight-line stanzas associated with ottava rima.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Yeats’s “Among School Children”; poetic form and prosody."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#7",
@@ -6912,11 +6912,11 @@
       ],
       "answer": 2,
       "explanation": "Dryden’s All for Love (1677) is a neoclassical reworking of Shakespeare’s Antony and Cleopatra.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Dryden’s All for Love and Shakespearean adaptation; drama."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#8",
@@ -6933,10 +6933,10 @@
       "answer": 2,
       "explanation": "Things Fall Apart (1958), No Longer at Ease (1960), Arrow of God (1964), and A Man of the People (1966) give II, I, IV, III.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Achebe’s novels; African fiction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#9",
@@ -6952,11 +6952,11 @@
       ],
       "answer": 0,
       "explanation": "Pepys’s famous diary covers 1660–1669, providing a vivid record of Restoration London.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Pepys’s diary; Restoration non-fictional prose."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#10",
@@ -6972,11 +6972,11 @@
       ],
       "answer": 2,
       "explanation": "Sidney argues that poetry both teaches and delights. By presenting exemplary actions, it moves readers towards virtuous conduct.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Sidney’s Defence of Poesy; Renaissance literary criticism."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#11",
@@ -6992,11 +6992,11 @@
       ],
       "answer": 0,
       "explanation": "Pope’s satirical Epistle to Dr. Arbuthnot includes attacks on Joseph Addison (under the figure Atticus) and Lord Hervey (Sporus).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Pope’s satirical verse epistle; poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#12",
@@ -7013,7 +7013,7 @@
       "status": "needs-source-review",
       "confidence": "review",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: the matching question’s recovered pairings yield code 2143, but the supplied answer-code choices do not reliably encode that sequence. Retain the item for study; exclude from scoring pending original-paper verification."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#13",
@@ -7030,10 +7030,10 @@
       "answer": 1,
       "explanation": "As You Like It, Cymbeline and The Two Gentlemen of Verona use female characters adopting male disguise. Julius Caesar does not.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Shakespearean drama and cross-dressing as a stage device."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#14",
@@ -7049,11 +7049,11 @@
       ],
       "answer": 2,
       "explanation": "Foucault’s Discipline and Punish is a study of the history and operation of disciplinary power, not a foundational work of postcolonial theory.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Postcolonial theory and Foucault’s Discipline and Punish; theoretical distinction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#15",
@@ -7069,11 +7069,11 @@
       ],
       "answer": 1,
       "explanation": "Locke is a major British empiricist. He argues that knowledge originates in experience rather than innate ideas.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Locke and the empiricist intellectual tradition; literary-cultural history."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#16",
@@ -7089,11 +7089,11 @@
       ],
       "answer": 1,
       "explanation": "Foucault treats power not simply as something possessed at the top but as relational, dispersed and productive throughout social practices.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 8,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Foucault’s relational conception of power; post-war theory."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#17",
@@ -7109,11 +7109,11 @@
       ],
       "answer": 1,
       "explanation": "Peter Carey is an Australian novelist but is not an Aboriginal writer. Kath Walker, Robert Bropho and Jack Davis are associated with Aboriginal writing.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Australian Aboriginal writing and cultural identity."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#18",
@@ -7129,11 +7129,11 @@
       ],
       "answer": 3,
       "explanation": "The Earl of Surrey was Henry Howard (c. 1517–1547), a major early Tudor poet associated with the development of the English sonnet.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Wyatt, Surrey and Tudor sonnet history; poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#19",
@@ -7150,10 +7150,10 @@
       "answer": 3,
       "explanation": "Margaret Laurence—The Stone Angel (2); Margaret Atwood—Surfacing (1); Sinclair Ross—As for Me and My House (4); Thomas King—Medicine River (3). The sequence is 2143.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Canadian novelists and their fiction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#20",
@@ -7170,10 +7170,10 @@
       "answer": 3,
       "explanation": "Restoration comedy draws on the English Elizabethan stage as well as the neoclassical traditions of Italy and France.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Restoration comedy and dramatic traditions."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#21",
@@ -7190,10 +7190,10 @@
       "answer": 1,
       "explanation": "The line is from “Song of Myself” in Walt Whitman’s Leaves of Grass.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Whitman’s poetry; American literature."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#22",
@@ -7209,11 +7209,11 @@
       ],
       "answer": 1,
       "explanation": "Trope derives from Greek tropos, meaning a turn or turning; in rhetoric it denotes figurative use of language.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Trope as a rhetorical/language term."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#23",
@@ -7229,11 +7229,11 @@
       ],
       "answer": 2,
       "explanation": "The definition is from Coleridge’s Biographia Literaria, where imagination is understood as a repetition of the divine creative act.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "primary_unit": 7,
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Coleridge’s theory of imagination in Biographia Literaria; criticism/poetics."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#24",
@@ -7250,10 +7250,10 @@
       "answer": 1,
       "explanation": "Little Nell Trent is the central child character in Charles Dickens’s The Old Curiosity Shop.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Dickens’s The Old Curiosity Shop; fiction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#25",
@@ -7270,7 +7270,7 @@
       "status": "needs-source-review",
       "confidence": "review",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: OCR has interleaved the critical schools/concepts and critic names; the matching columns and code sequence cannot be reconstructed safely."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#26",
@@ -7286,11 +7286,11 @@
       ],
       "answer": 2,
       "explanation": "The controversy opposed the Ancients, who defended classical authority, and the Moderns, who championed contemporary learning and progress.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The Ancients and Moderns controversy; literary-cultural history."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#27",
@@ -7306,11 +7306,11 @@
       ],
       "answer": 2,
       "explanation": "The statement is paradoxical: the pursuit or enjoyment of love’s pleasure destroys the very love it seeks to sustain.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Paradox as a rhetorical figure."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#28",
@@ -7326,11 +7326,11 @@
       ],
       "answer": 1,
       "explanation": "Kingsley Amis—Lucky Jim (4); Alan Sillitoe—Saturday Night and Sunday Morning (1); Doris Lessing—The Golden Notebook (2); Jean Rhys—The Left Bank (3). The sequence is 4123.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Matching modern novelists and novels."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#29",
@@ -7347,10 +7347,10 @@
       "answer": 3,
       "explanation": "Abel Whittle is a farm worker in The Mayor of Casterbridge.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Hardy’s The Mayor of Casterbridge; fiction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#30",
@@ -7366,11 +7366,11 @@
       ],
       "answer": 1,
       "explanation": "The phrase appears in William Blake’s poem “And did those feet in ancient time”, later used as the preface to Milton.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Blake’s “And did those feet in ancient time”; poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#31",
@@ -7386,11 +7386,11 @@
       ],
       "answer": 1,
       "explanation": "The Alph runs through caverns measureless to man and then reaches a sunless sea.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Coleridge’s “Kubla Khan”; poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#32",
@@ -7406,11 +7406,11 @@
       ],
       "answer": 1,
       "explanation": "Seamus Heaney resisted being categorised simply as a British poet, emphasising his Irish identity and cultural inheritance.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Heaney’s Irish identity and literary-cultural context."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#33",
@@ -7427,7 +7427,7 @@
       "status": "needs-source-review",
       "confidence": "review",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: answer options are scrambled in the OCR transcription. The general description of Religio Medici is insufficient to restore the original option code."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#34",
@@ -7443,11 +7443,11 @@
       ],
       "answer": 2,
       "explanation": "The poem introduces Mr Eugenides, the Smyrna merchant. “The Merchant from Eugenides” reverses the relationship and is the incorrectly stated option.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Eliot’s The Waste Land; modern poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#35",
@@ -7463,11 +7463,11 @@
       ],
       "answer": 0,
       "explanation": "The 1890s are strongly associated with aestheticism, decadence, fin-de-siècle unease and cultivated melancholy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Fin-de-siècle literary and cultural tendencies."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#36",
@@ -7483,11 +7483,11 @@
       ],
       "answer": 3,
       "explanation": "Alastor (1816) carries the subtitle “The Spirit of Solitude”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Shelley’s Alastor; Romantic poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#37",
@@ -7503,11 +7503,11 @@
       ],
       "answer": 2,
       "explanation": "The Nun’s Priest’s Tale is a beast fable centred on the rooster Chauntecleer and the fox.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Chaucer’s Nun’s Priest’s Tale; verse narrative."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#38",
@@ -7523,11 +7523,11 @@
       ],
       "answer": 0,
       "explanation": "After his mother’s death and a moment of suicidal despair, Paul turns away from darkness and moves towards the city and life.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Lawrence’s Sons and Lovers; fiction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#39",
@@ -7543,11 +7543,11 @@
       ],
       "answer": 0,
       "explanation": "Enumeration is the listing of a series of details or items, as in the successive naming of features in the sentence.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Enumeration as a rhetorical/language term."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#40",
@@ -7564,7 +7564,7 @@
       "status": "needs-source-review",
       "confidence": "review",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: OCR has lost the play/character columns and answer-code sequence; surviving character fragments are insufficient to reconstruct the match."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#41",
@@ -7581,10 +7581,10 @@
       "answer": 2,
       "explanation": "Bacon’s essays are concise, aphoristic reflections that distil practical and public wisdom rather than intimate personal confession.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Bacon’s essays and the English prose tradition."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#42",
@@ -7600,11 +7600,11 @@
       ],
       "answer": 0,
       "explanation": "Sword of Honour brings together Waugh’s war novels and follows Guy Crouchback’s experiences during the Second World War.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Waugh’s Sword of Honour trilogy; fiction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#43",
@@ -7620,11 +7620,11 @@
       ],
       "answer": 2,
       "explanation": "Benjamin Disraeli popularised the “Two Nations” formulation in Sybil; the phrase describes the gulf between rich and poor.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Disraeli’s Sybil and social prose; Victorian prose."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#44",
@@ -7640,11 +7640,11 @@
       ],
       "answer": 1,
       "explanation": "Moloch and Belial are prominent speakers in the infernal council in Book II.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Milton’s Paradise Lost; epic poetry."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#45",
@@ -7660,11 +7660,11 @@
       ],
       "answer": 0,
       "explanation": "The description is ironic: the Friar’s conduct contradicts the moral and religious ideals implied by the praise.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 4,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Irony as a rhetorical/literary device."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#46",
@@ -7680,11 +7680,11 @@
       ],
       "answer": 1,
       "explanation": "Look Back in Anger is a landmark of the post-war “angry young men” movement and is commonly associated with kitchen-sink realism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Osborne’s Look Back in Anger; post-war drama."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#47",
@@ -7700,11 +7700,11 @@
       ],
       "answer": 1,
       "explanation": "Mr Brocklehurst invokes religion and humility to rationalise harsh treatment of the girls at Lowood School.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Charlotte Brontë’s Jane Eyre; fiction."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#48",
@@ -7720,11 +7720,11 @@
       ],
       "answer": 1,
       "explanation": "The definition is associated with Coleridge’s political and philosophical writing on slavery and the dehumanisation of persons.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Coleridge’s political prose and writing on slavery."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#49",
@@ -7741,10 +7741,10 @@
       "answer": 1,
       "explanation": "Sir John Suckling is one of the Cavalier poets, whose work often features wit, lyricism and courtly themes.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
+      "status": "manually-reviewed-provisional",
       "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Suckling and the Cavalier poets."
     },
     {
       "source_id": "ugc-net-english-june-2013-paper-ii.html#50",
@@ -7760,11 +7760,11 @@
       ],
       "answer": 1,
       "explanation": "Raphael Hythloday is the traveller who recounts the customs and institutions of the island of Utopia.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed-provisional",
+      "confidence": "medium",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "More’s Utopia; Renaissance humanist prose."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#1",
