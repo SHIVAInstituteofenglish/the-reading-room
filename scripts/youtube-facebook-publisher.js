@@ -119,7 +119,7 @@ async function publishToLinkedIn(video, state) {
   if (!token) throw new Error("Missing LINKEDIN_ACCESS_TOKEN repository secret; Facebook publication is saved and can be retried.");
   const author = await getLinkedInAuthorUrn(token);
   const videoUrl = "https://www.youtube.com/watch?v=" + video.videoId;
-  const description = (video.description || "").replace(/https?:\\/\\/\\S+/g, "").replace(/\\s+/g, " ").trim();
+  const description = (video.description || "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim();
   const commentary = [
     PAGE_BRAND, "",
     video.title, "",
@@ -127,7 +127,7 @@ async function publishToLinkedIn(video, state) {
     "Watch the full video: " + videoUrl, "",
     "Explore our learning resources: https://shivainstituteofenglish.github.io/the-reading-room/", "",
     "#SHIVAInstituteOfEnglish #EnglishLiterature #UGCNETEnglish #EnglishLearning"
-  ].join("\\n");
+  ].join("\n");
   const response = await fetch("https://api.linkedin.com/rest/posts", {
     method: "POST",
     headers: {
@@ -165,12 +165,13 @@ async function publishOne() {
     video.facebookPosts = posts;
     saveState(state);
   });
-  video.status = "published";
   video.facebookPosts = postIds;
   video.facebookPublishedAt = video.facebookPublishedAt || new Date().toISOString();
   state.lastPublishedAt = video.facebookPublishedAt;
   saveState(state);
   await publishToLinkedIn(video, state);
+  video.status = "published";
+  saveState(state);
   console.log("Published to all five Facebook Pages:", video.title);
   console.log("YouTube:", "https://www.youtube.com/watch?v=" + video.videoId);
   console.log("Facebook post IDs:", JSON.stringify(postIds));
