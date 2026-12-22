@@ -80,7 +80,7 @@ async function sync() {
   state.channelId = channel.channelId;
   state.channelTitle = channel.channelTitle;
   state.lastSyncedAt = new Date().toISOString();
-  state.videos.sort((a, b) => (a.publishedAt || "").localeCompare(b.publishedAt || ""));
+  state.videos.sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
   saveState(state);
   console.log(JSON.stringify({
     channel: state.channelTitle,
