@@ -18,11 +18,17 @@ header{background:#fff;border-bottom:1px solid var(--line)}.wrap{width:min(1050p
 main{padding:clamp(38px,7vw,76px) 0}.eyebrow{color:#98713d;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 h1{font:600 clamp(36px,6vw,58px)/1.12 "Playfair Display",Georgia,serif;color:var(--wine);margin:12px 0}
 .intro{color:var(--muted);max-width:720px}
-.video-card{margin-top:32px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(14px,3vw,26px);box-shadow:0 8px 28px rgba(39,31,35,.06)}
-.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:9px;overflow:hidden}
-.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video-title{font:600 23px "Playfair Display",Georgia,serif;color:var(--wine);margin:20px 0 6px}
-.video-note{font-size:13px;color:var(--muted)}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;margin-top:32px}
+.video-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;box-shadow:0 6px 22px rgba(39,31,35,.06);transition:transform .18s ease,box-shadow .18s ease}
+.video-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(39,31,35,.12)}
+.video-thumb{display:block;position:relative;aspect-ratio:16/9;background:#171717;border-radius:8px;overflow:hidden}
+.video-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.video-thumb:after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:32px;border-radius:9px;background:rgba(87,40,59,.92);color:#fff;display:grid;place-items:center;font-size:18px;padding-left:3px}
+.video-title{font:600 18px/1.3 "Playfair Display",Georgia,serif;color:var(--wine);margin:12px 4px 5px}
+.video-note{font-size:12px;color:var(--muted);margin:0 4px 5px}
+.video-note a{color:var(--wine);font-weight:600}
+.playlist-card{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:420px;box-shadow:0 6px 22px rgba(39,31,35,.06)}
+@media(max-width:520px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.video-card{padding:7px}.video-title{font-size:15px}}
 footer{text-align:center;background:#302725;color:#f7f1e6;padding:22px 12px;font-size:13px}
 </style>
 </head>
@@ -34,172 +40,157 @@ footer{text-align:center;background:#302725;color:#f7f1e6;padding:22px 12px;font
 <main class="wrap">
 <div class="eyebrow">SHIVA INSTITUTE OF ENGLISH · VIDEO CLASSROOM</div>
 <h1>Video Classroom</h1>
-<p class="intro">Watch the selected lesson below. This page links to the existing YouTube video; the original video and your YouTube channel remain unchanged.</p>
+<p class="intro">Browse the video thumbnails below. Select any thumbnail to open and play that lesson on YouTube.</p>
+<div class="video-grid" aria-label="Video lesson thumbnails">
 <section class="video-card" aria-label="YouTube lesson 1">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/24xTuh5dYV4" title="SHIVA Institute of English — YouTube lesson 1" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/24xTuh5dYV4" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 1 on YouTube">
+<img src="https://img.youtube.com/vi/24xTuh5dYV4/hqdefault.jpg" alt="Thumbnail for Video Lesson 1" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 1</h2>
-<p class="video-note"> <a href="https://youtu.be/24xTuh5dYV4" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/24xTuh5dYV4" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
 <section class="video-card" aria-label="YouTube lesson 2">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/pCylKYy5gyo" title="SHIVA Institute of English — YouTube lesson 2" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/pCylKYy5gyo" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 2 on YouTube">
+<img src="https://img.youtube.com/vi/pCylKYy5gyo/hqdefault.jpg" alt="Thumbnail for Video Lesson 2" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 2</h2>
-<p class="video-note"><a href="https://youtu.be/pCylKYy5gyo" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/pCylKYy5gyo" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
 <section class="video-card" aria-label="YouTube lesson 3">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/4bXiGsuvcp4" title="SHIVA Institute of English — YouTube lesson 3" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/4bXiGsuvcp4" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 3 on YouTube">
+<img src="https://img.youtube.com/vi/4bXiGsuvcp4/hqdefault.jpg" alt="Thumbnail for Video Lesson 3" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 3</h2>
-<p class="video-note"><a href="https://youtu.be/4bXiGsuvcp4" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/4bXiGsuvcp4" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 4">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/sevm0S9CWWY" title="SHIVA Institute of English — YouTube lesson 4" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/sevm0S9CWWY" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 4 on YouTube">
+<img src="https://img.youtube.com/vi/sevm0S9CWWY/hqdefault.jpg" alt="Thumbnail for Video Lesson 4" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 4</h2>
-<p class="video-note"><a href="https://youtu.be/sevm0S9CWWY" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/sevm0S9CWWY" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 5">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/irXEbiT3hXU" title="SHIVA Institute of English — YouTube lesson 5" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/irXEbiT3hXU" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 5 on YouTube">
+<img src="https://img.youtube.com/vi/irXEbiT3hXU/hqdefault.jpg" alt="Thumbnail for Video Lesson 5" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 5</h2>
-<p class="video-note"><a href="https://youtu.be/irXEbiT3hXU" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/irXEbiT3hXU" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 6">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/hi5grQ1X4mw" title="SHIVA Institute of English — YouTube lesson 6" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/hi5grQ1X4mw" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 6 on YouTube">
+<img src="https://img.youtube.com/vi/hi5grQ1X4mw/hqdefault.jpg" alt="Thumbnail for Video Lesson 6" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 6</h2>
-<p class="video-note"><a href="https://youtu.be/hi5grQ1X4mw" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/hi5grQ1X4mw" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 7">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/dAuCTe2KI-g" title="SHIVA Institute of English — YouTube lesson 7" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/dAuCTe2KI-g" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 7 on YouTube">
+<img src="https://img.youtube.com/vi/dAuCTe2KI-g/hqdefault.jpg" alt="Thumbnail for Video Lesson 7" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 7</h2>
-<p class="video-note"><a href="https://youtu.be/dAuCTe2KI-g" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/dAuCTe2KI-g" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 8">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/mAZIYVg1-Zg" title="SHIVA Institute of English — YouTube lesson 8" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/mAZIYVg1-Zg" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 8 on YouTube">
+<img src="https://img.youtube.com/vi/mAZIYVg1-Zg/hqdefault.jpg" alt="Thumbnail for Video Lesson 8" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 8</h2>
-<p class="video-note"><a href="https://youtu.be/mAZIYVg1-Zg" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/mAZIYVg1-Zg" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 9">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/0P4U6aQAT70" title="SHIVA Institute of English — YouTube lesson 9" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/0P4U6aQAT70" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 9 on YouTube">
+<img src="https://img.youtube.com/vi/0P4U6aQAT70/hqdefault.jpg" alt="Thumbnail for Video Lesson 9" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 9</h2>
-<p class="video-note"><a href="https://youtu.be/0P4U6aQAT70" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/0P4U6aQAT70" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 10">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/SMfPepwET1Q" title="SHIVA Institute of English — YouTube lesson 10" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/SMfPepwET1Q" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 10 on YouTube">
+<img src="https://img.youtube.com/vi/SMfPepwET1Q/hqdefault.jpg" alt="Thumbnail for Video Lesson 10" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 10</h2>
-<p class="video-note"><a href="https://youtu.be/SMfPepwET1Q" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/SMfPepwET1Q" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 11">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/y-HnLsXpbKY" title="SHIVA Institute of English — YouTube lesson 11" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/y-HnLsXpbKY" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 11 on YouTube">
+<img src="https://img.youtube.com/vi/y-HnLsXpbKY/hqdefault.jpg" alt="Thumbnail for Video Lesson 11" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 11</h2>
-<p class="video-note"><a href="https://youtu.be/y-HnLsXpbKY" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/y-HnLsXpbKY" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 12">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/NnFFId2v8_Q" title="SHIVA Institute of English — YouTube lesson 12" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/NnFFId2v8_Q" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 12 on YouTube">
+<img src="https://img.youtube.com/vi/NnFFId2v8_Q/hqdefault.jpg" alt="Thumbnail for Video Lesson 12" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 12</h2>
-<p class="video-note"><a href="https://youtu.be/NnFFId2v8_Q" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/NnFFId2v8_Q" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 13">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/ueBSlTG0stw" title="SHIVA Institute of English — YouTube lesson 13" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/ueBSlTG0stw" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 13 on YouTube">
+<img src="https://img.youtube.com/vi/ueBSlTG0stw/hqdefault.jpg" alt="Thumbnail for Video Lesson 13" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 13</h2>
-<p class="video-note"><a href="https://youtu.be/ueBSlTG0stw" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/ueBSlTG0stw" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 14">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/8ofNH-ACVZA" title="SHIVA Institute of English — YouTube lesson 14" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/8ofNH-ACVZA" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 14 on YouTube">
+<img src="https://img.youtube.com/vi/8ofNH-ACVZA/hqdefault.jpg" alt="Thumbnail for Video Lesson 14" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 14</h2>
-<p class="video-note"><a href="https://youtu.be/8ofNH-ACVZA" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/8ofNH-ACVZA" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 15">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/_G1f1S6x6UI" title="SHIVA Institute of English — YouTube lesson 15" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/_G1f1S6x6UI" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 15 on YouTube">
+<img src="https://img.youtube.com/vi/_G1f1S6x6UI/hqdefault.jpg" alt="Thumbnail for Video Lesson 15" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 15</h2>
-<p class="video-note"><a href="https://youtu.be/_G1f1S6x6UI" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/_G1f1S6x6UI" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 16">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/PvSlEpQbrX4" title="SHIVA Institute of English — YouTube lesson 16" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/PvSlEpQbrX4" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 16 on YouTube">
+<img src="https://img.youtube.com/vi/PvSlEpQbrX4/hqdefault.jpg" alt="Thumbnail for Video Lesson 16" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 16</h2>
-<p class="video-note"><a href="https://youtu.be/PvSlEpQbrX4" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/PvSlEpQbrX4" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 17">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/NVZwwSbOSNA" title="SHIVA Institute of English — YouTube lesson 17" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/NVZwwSbOSNA" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 17 on YouTube">
+<img src="https://img.youtube.com/vi/NVZwwSbOSNA/hqdefault.jpg" alt="Thumbnail for Video Lesson 17" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 17</h2>
-<p class="video-note"><a href="https://youtu.be/NVZwwSbOSNA" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/NVZwwSbOSNA" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 18">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/QqbfmWq7Jnw" title="SHIVA Institute of English — YouTube lesson 18" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/QqbfmWq7Jnw" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 18 on YouTube">
+<img src="https://img.youtube.com/vi/QqbfmWq7Jnw/hqdefault.jpg" alt="Thumbnail for Video Lesson 18" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 18</h2>
-<p class="video-note"><a href="https://youtu.be/QqbfmWq7Jnw" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/QqbfmWq7Jnw" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 19">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/hkyQF8-bUFM" title="SHIVA Institute of English — YouTube lesson 19" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/hkyQF8-bUFM" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 19 on YouTube">
+<img src="https://img.youtube.com/vi/hkyQF8-bUFM/hqdefault.jpg" alt="Thumbnail for Video Lesson 19" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 19</h2>
-<p class="video-note"><a href="https://youtu.be/hkyQF8-bUFM" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/hkyQF8-bUFM" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
 <section class="video-card" aria-label="YouTube lesson 20">
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/TS3FZhbU7_Q" title="SHIVA Institute of English — YouTube lesson 20" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<a class="video-thumb" href="https://youtu.be/TS3FZhbU7_Q" target="_blank" rel="noopener noreferrer" aria-label="Play Video Lesson 20 on YouTube">
+<img src="https://img.youtube.com/vi/TS3FZhbU7_Q/hqdefault.jpg" alt="Thumbnail for Video Lesson 20" loading="lazy">
+</a>
 <h2 class="video-title">Video Lesson 20</h2>
-<p class="video-note"><a href="https://youtu.be/TS3FZhbU7_Q" target="_blank" rel="noopener noreferrer">Watch this video on YouTube</a>.</p>
+<p class="video-note"><a href="https://youtu.be/TS3FZhbU7_Q" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
 </section>
-
-<section class="video-card" aria-label="Teach and Thrive channel uploads">
-<h2 class="video-title">Teach &amp; Thrive — All Public Videos</h2>
-<p class="intro">Explore the channel's public video uploads. This playlist updates automatically as new public videos are added to Teach &amp; Thrive.</p>
-<div class="video-frame">
-<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUkQuqoH08mGrk3OLjdDzJfQ" title="Teach and Thrive — channel uploads playlist" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-<p class="video-note"><a href="https://www.youtube.com/playlist?list=UUkQuqoH08mGrk3OLjdDzJfQ" target="_blank" rel="noopener noreferrer">Open the Teach &amp; Thrive uploads playlist on YouTube</a>.</p>
+
+<section class="playlist-card" aria-label="Teach and Thrive channel uploads">
+<h2 class="video-title">Teach &amp; Thrive — All Public Videos</h2>
+<p class="intro">Explore the channel's public video uploads. This playlist updates automatically as new public videos are added.</p>
+<a class="video-thumb" href="https://www.youtube.com/playlist?list=UUkQuqoH08mGrk3OLjdDzJfQ" target="_blank" rel="noopener noreferrer" aria-label="Open Teach and Thrive video playlist">
+<img src="https://img.youtube.com/vi/24xTuh5dYV4/hqdefault.jpg" alt="Teach and Thrive video playlist thumbnail" loading="lazy">
+</a>
+<p class="video-note"><a href="https://www.youtube.com/playlist?list=UUkQuqoH08mGrk3OLjdDzJfQ" target="_blank" rel="noopener noreferrer">Open the full uploads playlist on YouTube ↗</a></p>
 </section>
 </main>
 <footer>SHIVA Institute of English · The Reading Room</footer>
