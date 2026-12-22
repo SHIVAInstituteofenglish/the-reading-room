@@ -53,20 +53,26 @@ export async function onRequestPost({ request, env }) {
   const elapsed = Number.isInteger(body.elapsed_seconds) ? Math.max(0, Math.min(body.elapsed_seconds, 14400)) : 0;
   const attemptId = crypto.randomUUID();
   const percentage = Math.round((score / questions.length) * 10000) / 100;
-  const statements = [env.SECURE_DB.prepare(
+  const attemptStatement = env.SECURE_DB.prepare(
     `INSERT INTO assessment_attempts
      (id,user_id,assessment_id,total_questions,answered_count,score,percentage,elapsed_seconds,topic_breakdown)
      VALUES (?,?,?,?,?,?,?,?,?)`
-  ).bind(attemptId,user.id,assessmentId,questions.length,answered,score,percentage,elapsed,JSON.stringify(topics))];
+  ).bind(attemptId,user.id,assessmentId,questions.length,answered,score,percentage,elapsed,JSON.stringify(topics));
+  const answerPlaceholders = questions.map(() => "(?,?,?,?,?,?,?)").join(",");
+  const answerBindings = [];
   for (const item of questions) {
     const q = key.get(String(item.question_id));
     const selected = item.selected_option;
-    statements.push(env.SECURE_DB.prepare(
-      `INSERT INTO assessment_answers (id,attempt_id,question_id,topic,selected_option,correct_option,is_correct)
-       VALUES (?,?,?,?,?,?,?)`
-    ).bind(crypto.randomUUID(),attemptId,q.question_id,q.topic,selected,q.correct_option,selected !== null && selected === q.correct_option ? 1 : 0));
+    answerBindings.push(
+      crypto.randomUUID(), attemptId, q.question_id, q.topic, selected, q.correct_option,
+      selected !== null && selected === q.correct_option ? 1 : 0
+    );
   }
-  await env.SECURE_DB.batch(statements);
+  const answersStatement = env.SECURE_DB.prepare(
+    `INSERT INTO assessment_answers (id,attempt_id,question_id,topic,selected_option,correct_option,is_correct)
+     VALUES ${answerPlaceholders}`
+  ).bind(...answerBindings);
+  await env.SECURE_DB.batch([attemptStatement, answersStatement]);
   return json({ saved: true, attempt_id: attemptId, score, total_questions: questions.length,
     answered_count: answered, percentage, elapsed_seconds: elapsed, topic_breakdown: topics });
 }
