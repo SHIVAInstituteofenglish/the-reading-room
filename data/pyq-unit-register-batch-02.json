@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2012 Paper II has been reviewed question by question; five damaged, incomplete, or ambiguous items remain in source review.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2013 re-examination Paper II has been reviewed question by question; Q24 and Q41 remain in source review.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -7780,9 +7780,10 @@
       ],
       "answer": 3,
       "explanation": "*Alastor* (1816), subtitled *The Spirit of Solitude*, follows a poet’s quest and journey through a visionary landscape. The voyage motif is central to its narrative.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#2",
@@ -7799,8 +7800,9 @@
       "answer": 0,
       "explanation": "The sequence closes without a conventional resolution of the speaker’s desire. Its final sonnet continues the tension between passion, conscience and self-command.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#3",
@@ -7817,8 +7819,9 @@
       "answer": 0,
       "explanation": "John Milton’s *Areopagitica* (1644) is a celebrated argument against pre-publication licensing and censorship, responding to the 1643 Parliamentary Licensing Order.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#4",
@@ -7835,8 +7838,9 @@
       "answer": 3,
       "explanation": "The statement is associated with Joseph Addison’s self-presentation as a periodical essayist whose writing aimed at public improvement and benevolence.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#5",
@@ -7852,9 +7856,10 @@
       ],
       "answer": 3,
       "explanation": "The episode belongs to Thomas Hardy’s *Tess of the d’Urbervilles*: Tess’s confession to Angel is not read before their marriage and is discovered afterwards.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#6",
@@ -7870,9 +7875,10 @@
       ],
       "answer": 2,
       "explanation": "“Pressurized happiness” metaphorically presents happiness as something subjected to pressure. It is not a simile because no explicit comparison is made.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#7",
@@ -7888,9 +7894,10 @@
       ],
       "answer": 0,
       "explanation": "Brighton rock is a hard stick of striped sugar confectionery, a local seaside sweet. Its name is used in the novel’s title and imagery.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#8",
@@ -7906,9 +7913,10 @@
       ],
       "answer": 1,
       "explanation": "Stephen Spender, Cecil Day-Lewis and Louis MacNeice are central figures associated with the Auden Generation. Alun Lewis is not usually included in that grouping.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#9",
@@ -7924,9 +7932,10 @@
       ],
       "answer": 1,
       "explanation": "Simon understands that the beast is not an external creature but the darkness within human beings. His insight is central to the novel’s moral allegory.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#10",
@@ -7942,9 +7951,10 @@
       ],
       "answer": 1,
       "explanation": "Lytton Strachey’s *Eminent Victorians* (1918) and Samuel Butler’s *The Way of All Flesh* (1903) are both associated with challenges to Victorian ideals and authority.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#11",
@@ -7960,9 +7970,10 @@
       ],
       "answer": 0,
       "explanation": "The Theatres Act 1968 abolished the Lord Chamberlain’s licensing power over stage plays, ending formal theatrical censorship in Britain.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#12",
@@ -7978,9 +7989,10 @@
       ],
       "answer": 0,
       "explanation": "The Wife of Bath asserts female sovereignty in marriage and openly defends her experience and authority. Her prologue challenges conventional clerical and patriarchal views.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#13",
@@ -7996,9 +8008,10 @@
       ],
       "answer": 2,
       "explanation": "Ikemefuna is killed after the Oracle’s pronouncement, despite having become close to Okonkwo’s family. Okonkwo participates against the advice that he should not.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#14",
@@ -8014,9 +8027,10 @@
       ],
       "answer": 1,
       "explanation": "Diacope is repetition of a word or phrase with intervening words. Here “we will do it” is repeated after the intervening phrase “I tell you”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#15",
@@ -8033,8 +8047,9 @@
       "answer": 0,
       "explanation": "Lowell, Plath and Sexton are commonly associated with confessional poetry. Wallace Stevens belongs to a different modernist tradition.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#16",
@@ -8050,9 +8065,10 @@
       ],
       "answer": 2,
       "explanation": "Caliban is closely associated with the island’s physical and elemental world. Ariel, by contrast, is a spirit of air and ethereal service.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#17",
@@ -8068,9 +8084,10 @@
       ],
       "answer": 2,
       "explanation": "Bacon advocated the inductive method as a corrective to faulty learning, not as an obstacle. He criticised inherited scholastic habits, rhetorical display and false systems of knowledge.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#18",
@@ -8087,8 +8104,9 @@
       "answer": 1,
       "explanation": "John Thorpe in *Northanger Abbey* is not presented as a university-educated young gentleman. The other options are associated with the educated landed-gentry milieu.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#19",
@@ -8104,9 +8122,10 @@
       ],
       "answer": 1,
       "explanation": "Thomas Gradgrind in *Hard Times* embodies the utilitarian insistence on facts and measurable instruction. Dickens uses him to criticise an education that suppresses imagination and feeling.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#20",
@@ -8123,8 +8142,9 @@
       "answer": 1,
       "explanation": "Beckett, Ionesco and Genet are standard figures in discussions of the Theatre of the Absurd. Giraudoux is often treated as a precursor, but is not normally classified as an Absurdist.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#21",
@@ -8141,8 +8161,9 @@
       "answer": 0,
       "explanation": "The lines are from Seamus Heaney’s “Digging”; Philip Larkin’s “Church Going”; Dylan Thomas’s “Fern Hill”; and Ted Hughes’s “Hawk-Roosting”, respectively.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#22",
@@ -8158,9 +8179,10 @@
       ],
       "answer": 1,
       "explanation": "Onomatopoeia is sound imitation through words such as “buzz”, “clang” and “whisper”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#23",
@@ -8176,9 +8198,10 @@
       ],
       "answer": 0,
       "explanation": "*The Vanity of Human Wishes* appeared in 1749, the *Dictionary* in 1755, *Rasselas* in 1759 and *Lives of the English Poets* between 1779 and 1781.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#24",
@@ -8195,8 +8218,9 @@
       "answer": 1,
       "explanation": "Commedia dell’arte emerged in sixteenth-century Italy; the picaresque novel developed in sixteenth-century Spain; agitprop theatre became prominent after the Russian Revolution; confessional poetry emerged in the mid-twentieth century. The conventional sequence places commedia before the picaresque.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "unassigned",
+      "review_note": "Source review: chronology combines forms from different genres and traditions; no reliable single primary NTA unit."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#25",
@@ -8212,9 +8236,10 @@
       ],
       "answer": 2,
       "explanation": "“Mending Wall” explores the relationship between neighbours through the annual rebuilding of a stone wall and the question of whether boundaries are necessary.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#26",
@@ -8230,9 +8255,10 @@
       ],
       "answer": 1,
       "explanation": "Prichard wrote *Coonardoo*; Colin Johnson wrote *Wild Cat Falling*; Sally Morgan wrote *My Place*; and Jack Davis wrote *Barungin*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#27",
@@ -8248,9 +8274,10 @@
       ],
       "answer": 2,
       "explanation": "Mill defines happiness in terms of pleasure and the absence of pain, while distinguishing higher from lower pleasures.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#28",
@@ -8266,9 +8293,10 @@
       ],
       "answer": 1,
       "explanation": "The poem combines erotic persuasion with the transience of time: the imagined abundance of time gives way to the urgency of mortality.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#29",
@@ -8285,8 +8313,9 @@
       "answer": 1,
       "explanation": "Etherege wrote *The Man of Mode*; Wycherley, *The Country Wife*; Vanbrugh, *The Provoked Wife*; and Congreve, *The Double Dealer*.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#30",
@@ -8303,8 +8332,9 @@
       "answer": 1,
       "explanation": "Uma Parameswaran wrote *Trishanku*; Bharati Mukherjee wrote *Jasmine*; Michael Ondaatje wrote *Anil’s Ghost*; and Cyril Dabydeen wrote *Drums of My Flesh*.",
       "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#31",
@@ -8321,8 +8351,9 @@
       "answer": 1,
       "explanation": "John Dryden’s *The State of Innocence and Fall of Man* (1677) is a dramatic operatic adaptation of Milton’s *Paradise Lost*.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#32",
@@ -8338,9 +8369,10 @@
       ],
       "answer": 2,
       "explanation": "Both books appeared in 1970 and became influential works of second-wave feminist criticism and activism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#33",
@@ -8357,8 +8389,9 @@
       "answer": 1,
       "explanation": "The formulation is attributed to Samuel Taylor Coleridge, who used it in his discussion of poetic language and form.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#34",
@@ -8374,9 +8407,10 @@
       ],
       "answer": 1,
       "explanation": "Carlyle urged readers to move beyond Byron’s Romantic self-absorption and attend to Goethe’s moral seriousness, breadth and constructive intellectual energy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 3,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#35",
@@ -8392,9 +8426,10 @@
       ],
       "answer": 2,
       "explanation": "The novel is often read through the tension between its exposure of imperial brutality and its persistence within Eurocentric assumptions.",
-      "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#36",
@@ -8411,8 +8446,9 @@
       "answer": 0,
       "explanation": "Robert Frost is credited with the remark that writing free verse is like playing tennis without a net.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#37",
@@ -8428,9 +8464,10 @@
       ],
       "answer": 2,
       "explanation": "*Richard III* is by William Shakespeare. Marlowe wrote *Tamburlaine the Great*, *The Jew of Malta* and *Edward II*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#38",
@@ -8447,8 +8484,9 @@
       "answer": 0,
       "explanation": "The writerly text makes the reader aware of textual production and invites active participation in making meaning, rather than passive consumption.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#39",
@@ -8464,9 +8502,10 @@
       ],
       "answer": 2,
       "explanation": "The poem is a mock-heroic work in heroic couplets, first published in two cantos and later expanded to five. It is not a tribute to Queen Anne.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#40",
@@ -8482,9 +8521,10 @@
       ],
       "answer": 2,
       "explanation": "*A Room of One’s Own* (1929) is by Virginia Woolf. The other three are novels by E. M. Forster.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#41",
@@ -8501,8 +8541,9 @@
       "answer": 3,
       "explanation": "Jerome’s Latin Vulgate provided a standard Latin version of the Bible for the Latin-speaking Christian world. The question’s option “common people” is a simplified description of its intended accessibility.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "unassigned",
+      "review_note": "Source review: the Vulgate question's claim about preparation for 'the common people' is historically simplified; verify original item and key before scoring."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#42",
@@ -8519,8 +8560,9 @@
       "answer": 2,
       "explanation": "A Bildungsroman traces the development, education and maturation of a central character. All three novels are commonly read within this tradition.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#43",
@@ -8537,8 +8579,9 @@
       "answer": 0,
       "explanation": "The ode has five fourteen-line stanzas based on terza rima, with a closing couplet. Shelley adapts the interlocking rhyme scheme to the sonnet-like stanza.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#44",
@@ -8554,9 +8597,10 @@
       ],
       "answer": 1,
       "explanation": "Moneta is the priestess-like figure who guides the poet-narrator in *The Fall of Hyperion*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#45",
@@ -8572,9 +8616,10 @@
       ],
       "answer": 3,
       "explanation": "Dryden’s *Absalom and Achitophel* (1681) is a political satire on the Exclusion Crisis, using biblical allegory to address contemporary political and religious conflict.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#46",
@@ -8590,9 +8635,10 @@
       ],
       "answer": 3,
       "explanation": "Thomas Hardy’s later thought is commonly described as agnostic; he rejected conventional Christian orthodoxy while retaining a profound ethical and tragic vision.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#47",
@@ -8608,9 +8654,10 @@
       ],
       "answer": 2,
       "explanation": "Jean-Paul Sartre wrote the influential preface to the 1961 French edition of Fanon’s *The Wretched of the Earth*.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#48",
@@ -8627,8 +8674,9 @@
       "answer": 2,
       "explanation": "Horace’s *Ars Poetica* advances the ideal that poetry should both delight and instruct, often summarised as *utile dulci*.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#49",
@@ -8644,9 +8692,10 @@
       ],
       "answer": 3,
       "explanation": "Melancholy was a prominent cultural and literary preoccupation in the Jacobean period, reflected in drama, medical writing and the figure of the melancholic scholar.",
-      "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-june-2013-re-exam-paper-ii.html#50",
@@ -8663,8 +8712,9 @@
       "answer": 1,
       "explanation": "Samuel Taylor Coleridge became known as the Sage of Highgate, where he spent his later years receiving visitors and giving informal lectures.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem, options and explanation in the June 2013 re-examination Paper II source bank."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#1",
@@ -9566,5 +9616,8 @@
       "status": "needs-manual-classification",
       "confidence": "unassigned"
     }
-  ]
+  ],
+  "reviewed_paper_notes": {
+    "ugc-net-english-june-2013-re-exam-paper-ii.html": "48 questions manually assigned to a primary NTA unit; Q24 and Q41 retained for source review."
+  }
 }
