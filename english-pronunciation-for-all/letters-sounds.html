@@ -45,13 +45,13 @@ header{background:#fff;border-bottom:1px solid var(--line)}.top{display:flex;jus
 <h3>Letter combinations can represent one sound</h3>
 <p>A grapheme is a written unit. A two-letter grapheme is often called a <strong>digraph</strong>. For example, &lt;ph&gt; represents /f/ in <em>photograph</em>, while &lt;gh&gt; represents /f/ in <em>tough</em>. The number of letters is not necessarily the number of sounds.</p>
 <h3>One spelling can represent different vowel sounds</h3>
-<div class="tablewrap"><table><thead><tr><th>Spelling</th><th>Example</th><th>British</th><th>American</th></tr></thead><tbody>
+<div class="tablewrap"><table class="accent-table"><thead><tr><th>Spelling</th><th>Example</th><th>British</th><th>American</th></tr></thead><tbody>
 <tr><td rowspan="3">&lt;oo&gt;</td><td><em>soon</em></td><td>/suːn/</td><td>/suːn/</td></tr><tr><td><em>good</em></td><td>/ɡʊd/</td><td>/ɡʊd/</td></tr><tr><td><em>blood</em></td><td>/blʌd/</td><td>/blʌd/</td></tr>
 </tbody></table></div>
 <p>The same digraph has different values in these words. The examples are commonly represented this way in RP/GA teaching transcriptions.</p>
 <h3>Silent letters</h3>
 <p>Some letters are present in the spelling but have no corresponding sound in the word's ordinary pronunciation. Examples include the initial &lt;k&gt; in <em>knight</em>, the initial &lt;p&gt; in <em>psychology</em>, and the &lt;b&gt; in <em>comb</em>. Their presence often reflects earlier pronunciations or the history of a word.</p>
-<div class="tablewrap"><table><thead><tr><th>Word</th><th>British</th><th>American</th><th>Silent spelling element</th></tr></thead><tbody>
+<div class="tablewrap"><table class="accent-table"><thead><tr><th>Word</th><th>British</th><th>American</th><th>Silent spelling element</th></tr></thead><tbody>
 <tr><td><em>knight</em></td><td>/naɪt/</td><td>/naɪt/</td><td>initial &lt;k&gt;</td></tr>
 <tr><td><em>psychology</em></td><td>/saɪˈkɒlədʒi/</td><td>/saɪˈkɑːlədʒi/</td><td>initial &lt;p&gt;</td></tr>
 <tr><td><em>comb</em></td><td>/kəʊm/</td><td>/koʊm/</td><td>final &lt;b&gt;</td></tr>
@@ -95,7 +95,7 @@ const host=document.getElementById('questions');
 host.innerHTML=qs.map((q,i)=>'<article class="question"><h3>'+(i+1)+'. '+q[0]+'</h3><div class="choices">'+q[1].map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"><span>'+o+'</span></label>').join('')+'</div><div class="feedback" id="f'+i+'" hidden></div></article>').join('');
 document.getElementById('check').onclick=()=>{let n=0;qs.forEach((q,i)=>{const a=document.querySelector('input[name="q'+i+'"]:checked'),f=document.getElementById('f'+i),ok=a&&Number(a.value)===q[2];if(ok)n++;f.hidden=false;f.className='feedback '+(ok?'correct':'incorrect');f.textContent=(ok?'Correct. ':'Correct answer: '+q[1][q[2]]+'. ')+q[3]});document.getElementById('score').textContent='Your score: '+n+' / '+qs.length;};
 document.getElementById('reset').onclick=()=>{document.querySelectorAll('#questions input').forEach(x=>x.checked=false);document.querySelectorAll('.feedback').forEach(x=>{x.hidden=true;x.textContent=''});document.getElementById('score').textContent=''};
-const accent=document.getElementById('accent');accent.onchange=()=>{document.querySelectorAll('[data-br]').forEach(x=>{x.hidden=accent.value==='am'});document.querySelectorAll('[data-am]').forEach(x=>{x.hidden=accent.value==='br'})};
+const accent=document.getElementById('accent');const applyAccent=()=>{document.querySelectorAll('.accent-table').forEach(t=>{t.querySelectorAll('tr').forEach(row=>{[...row.children].forEach((cell,i)=>{if(i===2)cell.hidden=accent.value==='am';if(i===3&&t.rows[0].cells.length===4&&t.rows[0].cells[2].textContent.trim()==='British')cell.hidden=accent.value==='br'})})})};accent.onchange=applyAccent;applyAccent();
 const voiceSelect=document.getElementById('voice'),refresh=()=>{if(!('speechSynthesis'in window))return;const old=voiceSelect.value;voiceSelect.innerHTML='<option value="">Default voice</option>'+speechSynthesis.getVoices().map(v=>'<option value="'+v.name.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'">'+v.name+' ('+v.lang+')</option>').join('');voiceSelect.value=old};
 document.getElementById('refresh').onclick=refresh;if('speechSynthesis'in window){refresh();speechSynthesis.onvoiceschanged=refresh}
 document.getElementById('say').onclick=()=>{if(!('speechSynthesis'in window)){alert('Speech synthesis is not supported in this browser.');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('knight, city, pie, buy, eye');const v=speechSynthesis.getVoices().find(x=>x.name===voiceSelect.value);if(v)u.voice=v;u.rate=.85;speechSynthesis.speak(u)};
