@@ -98,6 +98,58 @@ function makeMessage(video) {
     "\n\nWatch the full video on YouTube: " + CHANNEL_URL + "\n\n" +
     "#SHIVAInstituteOfEnglish #EnglishLiterature #UGCNETEnglish";
 }
+async function getLinkedInAuthorUrn(token) {
+  const response = await fetch("https://api.linkedin.com/v2/userinfo", {
+    headers: { Authorization: "Bearer " + token, Accept: "application/json" }
+  });
+  const body = await response.text();
+  if (!response.ok) throw new Error("LinkedIn identity lookup returned HTTP " + response.status + ": " + body.slice(0, 800));
+  let profile;
+  try { profile = JSON.parse(body); } catch { throw new Error("LinkedIn identity lookup returned invalid JSON."); }
+  const memberId = profile && profile.sub ? String(profile.sub) : "";
+  if (!/^[A-Za-z0-9_-]+$/.test(memberId)) throw new Error("LinkedIn did not return a valid personal-profile identifier. Check that the token includes openid and profile.");
+  return "urn:li:person:" + memberId;
+}
+async function publishToLinkedIn(video, state) {
+  if (video.linkedinPostId) {
+    console.log("LinkedIn already has this video; skipping duplicate:", video.linkedinPostId);
+    return video.linkedinPostId;
+  }
+  const token = process.env.LINKEDIN_ACCESS_TOKEN;
+  if (!token) throw new Error("Missing LINKEDIN_ACCESS_TOKEN repository secret; Facebook publication is saved and can be retried.");
+  const author = await getLinkedInAuthorUrn(token);
+  const videoUrl = "https://www.youtube.com/watch?v=" + video.videoId;
+  const description = (video.description || "").replace(/https?:\\/\\/\\S+/g, "").replace(/\\s+/g, " ").trim();
+  const commentary = [
+    PAGE_BRAND, "",
+    video.title, "",
+    description ? description.slice(0, 650) : "Watch this lesson from our YouTube learning library.", "",
+    "Watch the full video: " + videoUrl, "",
+    "Explore our learning resources: https://shivainstituteofenglish.github.io/the-reading-room/", "",
+    "#SHIVAInstituteOfEnglish #EnglishLiterature #UGCNETEnglish #EnglishLearning"
+  ].join("\\n");
+  const response = await fetch("https://api.linkedin.com/rest/posts", {
+    method: "POST",
+    headers: {
+      Authorization: "Bearer " + token,
+      "Content-Type": "application/json",
+      "X-Restli-Protocol-Version": "2.0.0",
+      "Linkedin-Version": process.env.LINKEDIN_API_VERSION || "202611"
+    },
+    body: JSON.stringify({
+      author, commentary, visibility: "PUBLIC",
+      distribution: { feedDistribution: "MAIN_FEED", targetEntities: [], thirdPartyDistributionChannels: [] },
+      lifecycleState: "PUBLISHED", isReshareDisabledByAuthor: false
+    })
+  });
+  const body = await response.text();
+  if (!response.ok) throw new Error("LinkedIn API returned HTTP " + response.status + ": " + body.slice(0, 1200));
+  video.linkedinPostId = response.headers.get("x-restli-id") || "created";
+  video.linkedinPublishedAt = new Date().toISOString();
+  saveState(state);
+  console.log("Published YouTube video to the personal LinkedIn profile:", video.title, video.linkedinPostId);
+  return video.linkedinPostId;
+}
 async function publishOne() {
 
   const state = loadState();
@@ -118,9 +170,11 @@ async function publishOne() {
   video.facebookPublishedAt = video.facebookPublishedAt || new Date().toISOString();
   state.lastPublishedAt = video.facebookPublishedAt;
   saveState(state);
+  await publishToLinkedIn(video, state);
   console.log("Published to all five Facebook Pages:", video.title);
   console.log("YouTube:", "https://www.youtube.com/watch?v=" + video.videoId);
   console.log("Facebook post IDs:", JSON.stringify(postIds));
+  console.log("LinkedIn post ID:", video.linkedinPostId);
   console.log("Remaining:", state.videos.filter(v => v.status === "pending").length);
 }
 function selfTest() {
@@ -130,7 +184,7 @@ function selfTest() {
   if (!sample.includes(CHANNEL_URL)) throw new Error("Channel link test failed.");
   if (videoUrl !== "https://www.youtube.com/watch?v=abcdefghijk") throw new Error("Video link test failed.");
   if (!sample.includes("#UGCNETEnglish")) throw new Error("Hashtag test failed.");
-  console.log("YouTube-to-Facebook publisher self-test passed.");
+  console.log("YouTube-to-Facebook-and-LinkedIn publisher self-test passed.");
 }
 (async () => {
   const mode = process.argv[2];
