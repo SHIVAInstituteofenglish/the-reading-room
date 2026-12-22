@@ -28,7 +28,7 @@ jobs:
           node-version: 20
       - name: Validate publisher
         run: node scripts/youtube-facebook-publisher.js self-test
-      - name: Check Facebook credentials
+      - name: Check Facebook and LinkedIn credentials
         env:
           FB_PAGE_ID_THESIBABRATA: ${{ secrets.FB_PAGE_ID_THESIBABRATA }}
           FB_TOKEN_THESIBABRATA: ${{ secrets.FB_TOKEN_THESIBABRATA }}
@@ -40,6 +40,7 @@ jobs:
           FB_TOKEN_MY_INSPIRATION: ${{ secrets.FB_TOKEN_MY_INSPIRATION }}
           FB_PAGE_ID_SIBABRATA_NAYAK: ${{ secrets.FB_PAGE_ID_SIBABRATA_NAYAK }}
           FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
         run: |
           for name in \
             FB_PAGE_ID_THESIBABRATA FB_TOKEN_THESIBABRATA \
@@ -52,7 +53,7 @@ jobs:
               exit 1
             fi
           done
-      - name: Publish the next queued YouTube video
+      - name: Publish the next queued YouTube video to Facebook and personal LinkedIn
         env:
           FB_PAGE_ID_THESIBABRATA: ${{ secrets.FB_PAGE_ID_THESIBABRATA }}
           FB_TOKEN_THESIBABRATA: ${{ secrets.FB_TOKEN_THESIBABRATA }}
@@ -64,6 +65,8 @@ jobs:
           FB_TOKEN_MY_INSPIRATION: ${{ secrets.FB_TOKEN_MY_INSPIRATION }}
           FB_PAGE_ID_SIBABRATA_NAYAK: ${{ secrets.FB_PAGE_ID_SIBABRATA_NAYAK }}
           FB_TOKEN_SIBABRATA_NAYAK: ${{ secrets.FB_TOKEN_SIBABRATA_NAYAK }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_API_VERSION: "202611"
         run: node scripts/youtube-facebook-publisher.js publish-one
       - name: Save publishing progress
         if: always()
