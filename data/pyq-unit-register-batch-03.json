@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Final 2 of 22 historical Paper II source banks",
   "count": 100,
-  "classification_method": "Conservative provisional mapping from explicit source topic and question wording. Ambiguous or overlapping labels remain unassigned. Structural and answer-key validation is not official verification.",
+  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2014 and December 2014 Paper II have been manually reviewed question by question; June 2014 retains eight source-review items and December 2014 retains two.",
   "records": [
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#1",
@@ -956,11 +956,11 @@
       ],
       "answer": 2,
       "explanation": "John Osborne and Kingsley Amis are conventionally associated with the Angry Young Men movement.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Literary-cultural grouping in post-war British literary history; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#2",
@@ -977,10 +977,10 @@
       "answer": 1,
       "explanation": "The Life and Opinions of Tristram Shandy, Gentleman was published in nine volumes.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#3",
@@ -996,11 +996,11 @@
       ],
       "answer": 2,
       "explanation": "Areopagitica is Milton’s 1644 argument against pre-publication licensing, not a plea about free trade.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 3,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#4",
@@ -1017,10 +1017,10 @@
       "answer": 1,
       "explanation": "Jude the Obscure (1895) was Hardy’s final novel.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#5",
@@ -1036,11 +1036,11 @@
       ],
       "answer": 2,
       "explanation": "The parody targets Dryden’s The Hind and the Panther.",
-      "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Verse satire and its target; primary unit: Poetry."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#6",
@@ -1057,10 +1057,10 @@
       "answer": 0,
       "explanation": "Nietzsche: Apollonian/Dionysian; Coleridge: Fancy/Imagination; Matthew Arnold: Hellenism/Hebraism; Gerard Manley Hopkins: Inscape/Instress.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#7",
@@ -1076,11 +1076,11 @@
       ],
       "answer": 1,
       "explanation": "Edgar disguises himself as the Bedlam beggar Poor Tom.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#8",
@@ -1097,10 +1097,10 @@
       "answer": 2,
       "explanation": "The poem describes the boy’s silent imitation of the owls; the question’s wording is often presented in this form, but the source’s intended answer is muteness.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#9",
@@ -1117,10 +1117,10 @@
       "answer": 1,
       "explanation": "The poem names St. Magnus Martyr, St. Mary Woolnoth and Lower Thames Street; King Arthur Street is not mentioned.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#10",
@@ -1136,11 +1136,11 @@
       ],
       "answer": 2,
       "explanation": "The Quiet American is by Graham Greene.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#11",
@@ -1156,11 +1156,11 @@
       ],
       "answer": 2,
       "explanation": "John Dryden was appointed Poet Laureate in 1668.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Poet Laureateship as a literary institution; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#12",
@@ -1177,10 +1177,10 @@
       "answer": 0,
       "explanation": "The lines form Pope’s tribute to his father.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#13",
@@ -1196,11 +1196,11 @@
       ],
       "answer": 1,
       "explanation": "Charles Darwin developed the theory of natural selection and presented it in On the Origin of Species (1859).",
-      "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Natural selection is an intellectual-history context; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#14",
@@ -1216,11 +1216,11 @@
       ],
       "answer": 1,
       "explanation": "Piggy represents rationality, scientific thinking and practical knowledge.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#15",
@@ -1236,11 +1236,11 @@
       ],
       "answer": 2,
       "explanation": "Lévi-Strauss wrote Structural Anthropology; Derrida, Of Grammatology; Frye, Anatomy of Criticism; Foucault, The Archaeology of Knowledge.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#16",
@@ -1256,11 +1256,11 @@
       ],
       "answer": 1,
       "explanation": "The Pardoner sells papal indulgences and counterfeit relics, exploiting religious belief for profit.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#17",
@@ -1276,11 +1276,11 @@
       ],
       "answer": 1,
       "explanation": "Coleridge and Robert Southey planned the Pantisocracy experiment.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Pantisocracy as Romantic literary-intellectual history; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#18",
@@ -1297,10 +1297,10 @@
       "answer": 2,
       "explanation": "Tono-Bungay offers a broad social and national portrait of Edwardian England and its imperial condition.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#19",
@@ -1317,10 +1317,10 @@
       "answer": 2,
       "explanation": "Joothan is Valmiki’s autobiographical account of caste oppression and Dalit experience.",
       "primary_unit": 5,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Dalit autobiography by an Indian writer; primary unit: English in India."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#20",
@@ -1337,10 +1337,10 @@
       "answer": 3,
       "explanation": "The paper groups these plays as comic works, broadly characterised by romantic comedy, wit and laughter.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#21",
@@ -1356,11 +1356,11 @@
       ],
       "answer": 1,
       "explanation": "Abraham Cowley (B) wrote the poem containing the comparison. In “A Lover’s Heart, a Hand Grenado,” the speaker says the lover’s heart will tear and blow up like a grenade.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "The source bank's editorial note says Q21 is excluded from scoring, although the embedded bank supplies answer index 1 and an explanation naming Abraham Cowley. Verify the discrepancy against the original scan/key before classification or scoring."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#22",
@@ -1376,11 +1376,11 @@
       ],
       "answer": 2,
       "explanation": "Werner Heisenberg formulated the uncertainty principle in quantum mechanics.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Uncertainty principle as a science/intellectual-history reference; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#23",
@@ -1396,11 +1396,11 @@
       ],
       "answer": 1,
       "explanation": "“Jabberwocky” appears in Lewis Carroll’s Through the Looking-Glass (1871).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#24",
@@ -1417,10 +1417,10 @@
       "answer": 2,
       "explanation": "Didi and Gogo are familiar names for Vladimir and Estragon in Beckett’s Waiting for Godot.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#25",
@@ -1436,11 +1436,11 @@
       ],
       "answer": 1,
       "explanation": "The circulation of social energy is a key concept in Stephen Greenblatt’s New Historicism.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Greenblatt's social-energy concept and New Historicism; primary unit: Literary Theory after World War II."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#26",
@@ -1456,11 +1456,11 @@
       ],
       "answer": 3,
       "explanation": "The poem’s Prologue refers to a projected series, and the surviving work contains nine completed legends.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#27",
@@ -1477,10 +1477,10 @@
       "answer": 2,
       "explanation": "The Round Table (1817) was written collaboratively by William Hazlitt and Leigh Hunt.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#28",
@@ -1497,10 +1497,10 @@
       "answer": 0,
       "explanation": "Dylan Thomas is commonly associated with the New Apocalypse poets.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#29",
@@ -1516,11 +1516,11 @@
       ],
       "answer": 1,
       "explanation": "Margaret Atwood is a major Canadian novelist and poet.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "National literary-cultural location (Canada), not a single genre; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#30",
@@ -1537,10 +1537,10 @@
       "answer": 0,
       "explanation": "The supplied answer key and multiple published solution sets give (A) “Hour.” However, the grammar of Gray’s sentence makes the things named in the first two lines the subject of “awaits,” and “the inevitable hour” its object. The quiz follows the supplied key for answer matching, but this question’s keyed answer is grammatically disputable.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#31",
@@ -1557,10 +1557,10 @@
       "answer": 2,
       "explanation": "The famous couplet is from William Congreve’s The Mourning Bride (1697).",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#32",
@@ -1577,10 +1577,10 @@
       "answer": 2,
       "explanation": "Frances Burney’s Evelina (1778) bears the subtitle The History of a Young Lady’s Entrance into the World.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#33",
@@ -1597,10 +1597,10 @@
       "answer": 1,
       "explanation": "The supplied answer key gives (B) “Idylls of the King.” Arthur speaks the line in the “Passing of Arthur” narrative incorporated into Idylls of the King. The earlier poem is titled “Morte d’Arthur,” so the options overlap; B follows the supplied key.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#34",
@@ -1617,10 +1617,10 @@
       "answer": 3,
       "explanation": "The History Man is a satirical campus novel and social comedy, not fantasy fiction.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#35",
@@ -1636,11 +1636,11 @@
       ],
       "answer": 1,
       "explanation": "Ernst Cassirer developed the philosophy of symbolic forms.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Cassirer's philosophical framework; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#36",
@@ -1657,10 +1657,10 @@
       "answer": 2,
       "explanation": "Spenser supported the Protestant religious settlement; he did not oppose England’s break with Rome.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#37",
@@ -1676,11 +1676,11 @@
       ],
       "answer": 2,
       "explanation": "The Marriage of Heaven and Hell presents the Prolific and Devouring classes.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Blake's Prolifics/Devourers in The Marriage of Heaven and Hell; primary unit: Literary Criticism."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#38",
@@ -1696,11 +1696,11 @@
       ],
       "answer": 3,
       "explanation": "André Breton was the leading theorist and principal founder of Surrealism.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Surrealism as a modern cultural and artistic movement; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#39",
@@ -1717,10 +1717,10 @@
       "answer": 3,
       "explanation": "The line closes Robert Frost’s “Stopping by Woods on a Snowy Evening.”",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#40",
@@ -1737,10 +1737,10 @@
       "answer": 2,
       "explanation": "These poems respond to visual artworks; Auden’s poem, for example, engages with Bruegel’s paintings.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Ekphrasis as a poetic practice responding to visual artworks; primary unit: Poetry."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#41",
@@ -1757,10 +1757,10 @@
       "answer": 1,
       "explanation": "Bacon’s essay “Of Great Place” describes advancement as occurring by a winding stair.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#42",
@@ -1777,10 +1777,10 @@
       "answer": 2,
       "explanation": "The supplied answer key gives (C) John Vanbrugh. Collier’s 1698 attack criticised several Restoration dramatists, including Vanbrugh, whose plays were among the principal targets.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#43",
@@ -1796,11 +1796,11 @@
       ],
       "answer": 2,
       "explanation": "Dickens’s American experiences informed the satire on the United States in Martin Chuzzlewit.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#44",
@@ -1817,10 +1817,10 @@
       "answer": 1,
       "explanation": "Tony Harrison’s poetry frequently addresses working-class identity, class division and his Leeds background.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#45",
@@ -1836,11 +1836,11 @@
       ],
       "answer": 2,
       "explanation": "Giambattista Vico’s Scienza Nuova (New Science) was first published in 1725.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Vico's New Science as intellectual history; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#46",
@@ -1857,10 +1857,10 @@
       "answer": 0,
       "explanation": "Rerum vulgarium fragmenta, commonly called the Rime Sparse or Canzoniere, is Petrarch’s sequence.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#47",
@@ -1877,10 +1877,10 @@
       "answer": 0,
       "explanation": "Endymion opens in the region of Latmos, associated with the moon-goddess and the shepherd Endymion.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#48",
@@ -1900,7 +1900,7 @@
       "status": "needs-source-review",
       "confidence": "review",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "“Artist Hero” is insufficiently contextualised to identify a unique theatrical concept from these options. Retain for original-source verification; do not score."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#49",
@@ -1916,11 +1916,11 @@
       ],
       "answer": 1,
       "explanation": "Nadine Gordimer received the Nobel Prize in Literature in 1991.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "African literary-cultural history and Nobel recognition; primary unit: Cultural Studies."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#50",
@@ -1937,10 +1937,10 @@
       "answer": 2,
       "explanation": "The syntax runs from the first line into the second without a full stop at the line ending: enjambment, or a run-on line.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject, genre or skill tested."
     }
   ]
 }
