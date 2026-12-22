@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-21T20:24:24.445134+00:00",
-  "commit": "293f6072eb0902eeea141b0f7342541c4ba46160",
-  "html_pages_scanned": 861,
+  "generated_utc": "2026-12-22T07:29:27.933129+00:00",
+  "commit": "a40394e72c1f8df3a4a99d2c7d80dfb2f17dc2ca",
+  "html_pages_scanned": 910,
   "question_blocks_extracted": 992,
   "pages": [
     {
@@ -2954,6 +2954,43 @@
         "PYQ connection",
         "Move between modules",
         "Study record"
+      ]
+    },
+    {
+      "path": "45-five-minute-revision-feminist-literary-criticism-showalter-gynocriticism-ecriture-feminine.html",
+      "title": "Module 45 — Feminist Literary Criticism | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "FEMINIST LITERARY CRITICISM",
+        "Understand the key terms and thinkers",
+        "1. Elaine Showalter: feminist critique and gynocriticism",
+        "2. Hélène Cixous: écriture féminine",
+        "3. Other influential feminist approaches",
+        "4. How to apply feminist criticism to a text",
+        "Recall it aloud",
+        "Connect the ideas across the Reading Room",
+        "Close the page and retrieve",
+        "Five UGC NET-style MCQs"
+      ]
+    },
+    {
+      "path": "46-five-minute-revision-french-feminist-theory-irigaray-kristeva-cixous.html",
+      "title": "Module 46 — French Feminist Theory | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "FRENCH FEMINIST THEORY",
+        "Understand the three major thinkers",
+        "1. Hélène Cixous: écriture féminine",
+        "2. Luce Irigaray: sexual difference and mimicry",
+        "3. Julia Kristeva: the semiotic and the symbolic",
+        "4. Key distinctions for examination",
+        "5. Critical questions",
+        "Recall it aloud",
+        "Connect the ideas across the Reading Room",
+        "Close the page and retrieve",
+        "Five UGC NET-style MCQs"
       ]
     },
     {
@@ -6470,6 +6507,19 @@
       ]
     },
     {
+      "path": "pyq-archive-reconciliation.html",
+      "title": "UGC NET Paper II Archive Reconciliation | SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET Paper II Archive Reconciliation",
+        "1. Historical question-to-unit register",
+        "2. Newer examination cohorts — source and inclusion decision",
+        "3. Inclusion rules for future additions",
+        "4. Continue the audit"
+      ]
+    },
+    {
       "path": "ugc-net-paper-2-course/index.html",
       "title": "UGC NET/JRF English Paper II Course | SHIVA Institute of English",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -6859,6 +6909,50 @@
       ]
     },
     {
+      "path": "39-five-minute-revision-memory-trauma-politics-remembering-holocaust-partition-postcolonial-narratives.html",
+      "title": "Module 39 | Memory, Trauma and the Politics of Remembering | SHIVA Institute of English",
+      "period": "Post-war / Contemporary (1945–present)",
+      "publication_year": null,
+      "headings": [
+        "Memory, Trauma and the Politics of Remembering",
+        "Understand memory as a contested cultural process",
+        "1. Individual, collective and cultural memory",
+        "2. Holocaust memory and testimony",
+        "3. Partition memory: displacement, borders and silence",
+        "4. Postcolonial memory and the afterlives of empire",
+        "5. Memory, archive and counter-memory",
+        "6. Key distinctions for examinations",
+        "7. Ethical questions",
+        "Recall the framework aloud",
+        "Connect this module to the Reading Room",
+        "Close the page and retrieve",
+        "Five UGC NET-style multiple-choice questions"
+      ]
+    },
+    {
+      "path": "43-five-minute-revision-paul-gilroy-black-atlantic-diaspora-postcolonial-modernity.html",
+      "title": "Module 43 | Paul Gilroy: The Black Atlantic, Diaspora and Modernity | SHIVA Institute of English",
+      "period": "Post-war / Contemporary (1945–present)",
+      "publication_year": null,
+      "headings": [
+        "Paul Gilroy: The Black Atlantic, Diaspora and Postcolonial Modernity",
+        "Understand the Black Atlantic as a transnational formation",
+        "1. What is the Black Atlantic?",
+        "2. Routes rather than roots",
+        "3. Double consciousness",
+        "4. Slavery and the making of modernity",
+        "5. Music as a Black Atlantic cultural practice",
+        "6. Anti-essentialism and Black political culture",
+        "7. Diaspora, hybridity and cultural exchange",
+        "8. Key terms for examination",
+        "9. Key texts and intellectual connections",
+        "Recall the central framework",
+        "Connect Gilroy to diaspora and postcolonial theory",
+        "Close the page and retrieve",
+        "Five UGC NET-style multiple-choice questions"
+      ]
+    },
+    {
       "path": "literary-history/works/ishiguro-2.html",
       "title": "Never Let Me Go | The Reading Room",
       "period": "Post-war / Contemporary (1945–present)",
@@ -7085,6 +7179,21 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/sonnet-origin-and-english-tradition.html",
+      "title": "Sonnet: Origin and English Tradition | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1557,
+      "headings": [
+        "Sonnet: Origin and English Tradition",
+        "1. What is a sonnet?",
+        "2. Italian beginnings",
+        "3. The Petrarchan structure",
+        "4. The sonnet enters English",
+        "5. The Elizabethan sonnet vogue",
+        "6. Three influential English patterns"
+      ]
+    },
+    {
       "path": "prose-reading-room/philip-sidney-apology-poetry.html",
       "title": "Sir Philip Sidney — An Apology for Poetry / The Defence of Poesy | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7108,6 +7217,97 @@
         "Quick Revision",
         "Practice prompts",
         "How to Use This Study Edition"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-19-elizabethan-sonneteers.html",
+      "title": "Module 19 · Elizabethan Sonneteers | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1590,
+      "headings": [
+        "Elizabethan Sonneteers",
+        "1. What is a sonnet?",
+        "2. Italian origins and Petrarch",
+        "3. The Petrarchan / Italian sonnet",
+        "4. The sonnet enters England: Wyatt and Surrey",
+        "Sir Thomas Wyatt (c. 1503–1542)",
+        "Henry Howard, Earl of Surrey (c. 1517–1547)",
+        "Tottel’s Miscellany (1557)",
+        "5. The English / Shakespearean sonnet",
+        "6. The Spenserian sonnet",
+        "7. The Elizabethan sonnet vogue",
+        "8. Major Elizabethan sonneteers",
+        "Sir Philip Sidney (1554–1586): Astrophil and Stella",
+        "Edmund Spenser (c. 1552–1599): Amoretti",
+        "William Shakespeare (1564–1616): Sonnets",
+        "Samuel Daniel (1562–1619): Delia",
+        "Michael Drayton (1563–1631): Idea",
+        "Henry Constable (1562–1613): Diana",
+        "Thomas Watson (c. 1555–1592): Hekatompathia",
+        "Other writers",
+        "9. Comparative form table",
+        "10. Chronology for revision",
+        "11. Key terms",
+        "12. High-yield UGC NET revision",
+        "13. Self-assessment: 15 MCQs",
+        "14. Source and editorial note"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-30-christopher-marlowe-tamburlaine-the-great.html",
+      "title": "Module 30 · Christopher Marlowe: Tamburlaine the Great | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1590,
+      "headings": [
+        "Christopher Marlowe: Tamburlaine the Great",
+        "1. Christopher Marlowe and the play",
+        "2. Composition, publication and textual history",
+        "3. The title, source and historical transformation",
+        "4. Principal characters",
+        "5. Part I: the rise of the conqueror",
+        "5.1 Opening situation",
+        "5.2 Tamburlaine attracts followers",
+        "5.3 The Persian throne",
+        "5.4 Zenocrate and the language of beauty",
+        "5.5 Bajazeth's defeat and captivity",
+        "5.6 Egypt and the conclusion",
+        "6. Part II: ambition meets resistance and mortality",
+        "6.1 The next generation",
+        "6.2 Callapine and renewed opposition",
+        "6.3 Calyphas's death",
+        "6.4 Babylon and the final challenge",
+        "6.5 Illness and death",
+        "7. The two-part structure: a comparative reading",
+        "8. Major themes and critical approaches",
+        "8.1 Renaissance humanism and the aspiring mind",
+        "8.2 Ambition and the will to power",
+        "8.3 Beauty, love and possession",
+        "8.4 Violence, spectacle and tyranny",
+        "8.5 Religion, hubris and transgression",
+        "8.6 Fortune, kingship and the de casibus tradition",
+        "8.7 The tragic hero: grandeur and impotence",
+        "9. Blank verse and the “mighty line”",
+        "10. Influence and reception",
+        "11. Key terms",
+        "12. Chronology and high-yield revision",
+        "13. Self-assessment: 15 MCQs",
+        "14. Source and editorial note"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-01-life-works-criticism/works-and-chronology.html",
+      "title": "Works and Chronology | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1590,
+      "headings": [
+        "Works and Chronology",
+        "1. The dramatic and poetic canon",
+        "2. The First Folio categories",
+        "3. Quarto and Folio",
+        "4. Dating the plays",
+        "5. A broad career sequence",
+        "6. Collaboration and authorship",
+        "7. How to answer a chronology question"
       ]
     },
     {
@@ -7159,6 +7359,54 @@
         "13. High-yield UGC-NET revision points",
         "14. Self-assessment: 15 MCQs",
         "15. Sources and further reading"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/dating-and-chronology.html",
+      "title": "Dating and Chronology of the Sonnets | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1599,
+      "headings": [
+        "Dating and Chronology of the Sonnets",
+        "1. Why dating is difficult",
+        "2. Francis Meres, 1598",
+        "3. The Passionate Pilgrim, 1599",
+        "4. The likely 1590s context",
+        "5. Internal clues and their limits",
+        "6. A cautious chronology"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/publication-and-poetic-immortality.html",
+      "title": "Publication and Poetry's Immortalisation | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1599,
+      "headings": [
+        "Publication and Poetry's Immortalisation",
+        "1. The 1609 quarto",
+        "2. The Stationers' Register",
+        "3. The dedication to Mr W. H.",
+        "4. Early circulation and print appearances",
+        "5. The 1640 edition",
+        "6. Poetry's immortalisation",
+        "7. The paradox of poetic immortality",
+        "Unit 3 · Self-assessment quiz"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-04-sonnets/sonnet-144-two-loves.html",
+      "title": "Sonnet 144: Two Loves I Have of Comfort and Despair | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1599,
+      "headings": [
+        "Sonnet 144: Two Loves I Have of Comfort and Despair",
+        "Text of the sonnet",
+        "1. Situation and central conflict",
+        "2. Quatrain-by-quatrain movement",
+        "3. Imagery and language",
+        "4. The volta and the rhyme",
+        "5. Context within the sequence",
+        "6. Critical appreciation: model argument"
       ]
     },
     {
@@ -7316,6 +7564,38 @@
         "Quick revision",
         "UGC NET practice: concept check",
         "Further reading and source pathways"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-02-approaches-to-shakespeare/psychological-approach.html",
+      "title": "The Psychological Approach | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1900,
+      "headings": [
+        "The Psychological Approach",
+        "1. Psychology and literary interpretation",
+        "2. Freud and the unconscious",
+        "3. Ernest Jones and the Hamlet–Oedipus argument",
+        "4. How to read a character psychologically",
+        "5. Other applications in Shakespeare",
+        "6. Strengths and limitations"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-02-approaches-to-shakespeare/new-criticism-and-textual-analysis.html",
+      "title": "New Criticism and Textual Analysis | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": 1904,
+      "headings": [
+        "New Criticism and Textual Analysis",
+        "1. New Criticism and the “new literary analysis”",
+        "2. Close reading",
+        "3. Unity, ambiguity and paradox",
+        "4. Representative critics and ideas",
+        "5. New Criticism and Shakespeare",
+        "6. Textual criticism: establishing the text",
+        "7. Limits of New Criticism",
+        "Unit 2 · Self-assessment quiz"
       ]
     },
     {
@@ -7793,6 +8073,20 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-02-approaches-to-shakespeare/index.html",
+      "title": "Approaches to the Study of Shakespeare | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Approaches to the Study of Shakespeare",
+        "Why do we need different approaches?",
+        "Learning outcomes",
+        "Unit structure and official page guide",
+        "Study the unit",
+        "Compare the approaches"
+      ]
+    },
+    {
       "path": "literary-history/works/milton-1.html",
       "title": "Areopagitica | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -7829,6 +8123,21 @@
         "Audience behaviour",
         "Audience and dramatic form",
         "Use evidence critically"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-01-life-works-criticism/career-periods-and-verse.html",
+      "title": "Career Periods and Verse | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Career Periods and Verse",
+        "1. Periodisation as a critical tool",
+        "2. Edward Dowden's four periods",
+        "3. Chronology and competing schemes",
+        "4. Blank verse",
+        "5. Prose, rhyme and song",
+        "6. Style and dramatic development"
       ]
     },
     {
@@ -8054,6 +8363,21 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-04-sonnets/comparative-reading.html",
+      "title": "Comparative Reading of the Four Sonnets | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Comparative Reading of the Four Sonnets",
+        "1. Four poems, four kinds of conflict",
+        "2. Form and structure",
+        "3. Voice and reliability",
+        "4. Images that organise meaning",
+        "5. Sequence position and critical caution",
+        "6. A comparative essay plan"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-13-the-tempest/context-and-sources.html",
       "title": "Context, date and sources | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8136,6 +8460,40 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-01-life-works-criticism/eighteenth-century-criticism.html",
+      "title": "Eighteenth-Century Criticism | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Eighteenth-Century Criticism",
+        "1. The changing status of Shakespeare",
+        "2. John Dryden",
+        "3. Thomas Rymer",
+        "4. Alexander Pope and Lewis Theobald",
+        "5. Samuel Johnson",
+        "6. Elizabeth Montagu",
+        "7. Maurice Morgann"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-05-tragic-plays/elements-of-tragedy.html",
+      "title": "Elements of Tragedy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Elements of Tragedy",
+        "1. Plot and dramatic action",
+        "2. Exposition",
+        "3. Conflict, complication and crisis",
+        "4. Reversal and recognition",
+        "5. Hamartia",
+        "6. Catastrophe",
+        "7. Pity, fear and catharsis",
+        "8. Fate, chance and responsibility",
+        "9. Tragic waste"
+      ]
+    },
+    {
       "path": "drama-theatre/elizabethan-jacobean-drama.html",
       "title": "Elizabethan & Jacobean Drama — Marlowe, Kyd, Jonson & Webster | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8153,6 +8511,23 @@
         "8. Revenge tragedy: conventions and development",
         "9. Critical vocabulary and quick revision",
         "10. UGC NET practice: 15-question timed test"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-05-tragic-plays/elizabethan-drama.html",
+      "title": "Elizabethan Drama | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Elizabethan Drama",
+        "1. The theatrical world",
+        "2. Public and private playhouses",
+        "3. Acting companies and patronage",
+        "4. Stage conventions",
+        "5. Blank verse and prose",
+        "6. Humanism and intellectual currents",
+        "7. Dramatic forms on the Elizabethan stage",
+        "8. Why context matters"
       ]
     },
     {
@@ -8315,6 +8690,23 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-04-sonnets/exam-practice.html",
+      "title": "Exam Practice: Shakespeare's Sonnets | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Exam Practice: Shakespeare's Sonnets",
+        "1. How to write a critical appreciation",
+        "2. Likely long-answer questions",
+        "Sonnet 144",
+        "Sonnet 147",
+        "Sonnet 86",
+        "Sonnet 126",
+        "3. Short-note questions",
+        "4. Ten-question self-assessment"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-15-twelfth-night/context-and-sources.html",
       "title": "Exposition, context and sources | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8326,6 +8718,39 @@
         "Sources and Shakespeare's transformation",
         "Genre and dramatic character",
         "Title and festive misrule"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-05-tragic-plays/features-of-shakespearean-tragedy.html",
+      "title": "Features of Shakespearean Tragedy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Features of Shakespearean Tragedy",
+        "1. A tragic protagonist and a world in crisis",
+        "2. Conflict within and without",
+        "3. Character and action",
+        "4. High status and public consequence",
+        "5. Moral ambiguity",
+        "6. Language and imagery",
+        "7. Supernatural, fate and chance",
+        "8. Catastrophe and tragic insight",
+        "9. Comic relief and tonal complexity"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-02-approaches-to-shakespeare/feminist-and-postcolonial-approaches.html",
+      "title": "Feminist and Postcolonial Approaches | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Feminist and Postcolonial Approaches",
+        "1. Feminist criticism: gender as a structure of power",
+        "2. Elaine Showalter and feminist literary history",
+        "3. Reading women in Shakespeare",
+        "4. Postcolonial criticism: empire, otherness and voice",
+        "5. The Tempest as a postcolonial text",
+        "6. Strengths and cautions"
       ]
     },
     {
@@ -8351,6 +8776,21 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-02-approaches-to-shakespeare/historical-and-traditional-approaches.html",
+      "title": "Historical and Traditional Approaches | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Historical and Traditional Approaches",
+        "1. What is a traditional approach?",
+        "2. Historical-biographical criticism",
+        "3. Applying historical context to Shakespeare",
+        "4. Biography: useful, but not a master key",
+        "5. Moral-philosophical criticism as a neighbouring tradition",
+        "6. Strengths and limitations"
       ]
     },
     {
@@ -8567,6 +9007,22 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-01-life-works-criticism/life-and-biographical-evidence.html",
+      "title": "Life and Biographical Evidence | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Life and Biographical Evidence",
+        "1. Stratford-upon-Avon and the family",
+        "2. Marriage and children",
+        "3. The “lost years”",
+        "4. London and the professional theatre",
+        "5. Stratford property and final years",
+        "6. The First Folio and posthumous reputation",
+        "7. Fact, inference and legend: a quick audit"
+      ]
+    },
+    {
       "path": "literary-history/works/shakespeare-4.html",
       "title": "Macbeth | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8576,6 +9032,23 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/major-themes.html",
+      "title": "Major Themes in Shakespeare's Sonnets | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Major Themes in Shakespeare's Sonnets",
+        "1. Time as a destructive power",
+        "2. Beauty and procreation",
+        "3. Immortality through poetry",
+        "4. Love as constancy",
+        "5. Friendship, betrayal and reconciliation",
+        "6. Desire, lust and self-disgust",
+        "7. The two loves",
+        "8. Poetry, rivalry and the limits of praise"
       ]
     },
     {
@@ -8600,13 +9073,13 @@
       "headings": [
         "MEGN-11: William Shakespeare",
         "Introduction to Shakespeare",
-        "Shakespeare's Life and Works, and Criticism on Him",
-        "Approaches to the Study of Shakespeare",
+        "Shakespeare's Life and Works, and Criticism on Him ↗",
+        "Approaches to the Study of Shakespeare ↗",
         "Shakespeare's Sonnets",
-        "Sonnets: Features",
-        "Sonnets",
+        "Sonnets: Features ↗",
+        "Sonnets ↗",
         "Types of Shakespeare Plays",
-        "Tragic Plays",
+        "Tragic Plays ↗",
         "Comedy ↗",
         "History Plays ↗",
         "Problem Plays ↗",
@@ -8619,6 +9092,70 @@
         "The Tempest ↗",
         "Antony and Cleopatra ↗",
         "Twelfth Night ↗"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-33-introduction-to-shakespeare-drama-and-the-elizabethan-stage.html",
+      "title": "Module 33 · Shakespeare and the Elizabethan Stage | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Introduction to Shakespeare Drama and the Elizabethan Stage",
+        "1. Roots of Elizabethan drama",
+        "1.1 Medieval dramatic forms",
+        "1.2 Classical influence and native development",
+        "2. The rise of commercial playhouses",
+        "2.1 Key theatres and dates",
+        "2.2 Public and private playhouses",
+        "3. Architecture and stage conventions",
+        "3.1 The bare stage and the power of language",
+        "3.2 Performance and audience",
+        "4. Acting companies and theatrical professionalism",
+        "4.1 Important companies",
+        "4.2 Boy actors and female roles",
+        "5. Licensing, censorship and the Master of the Revels",
+        "5.1 Why censorship mattered",
+        "5.2 The Martin Marprelate controversy (1588–1589)",
+        "6. Playwrights before and around Shakespeare",
+        "7. Shakespeare: life, the “lost years” and the London stage",
+        "7.1 The first London reference: Robert Greene (1592)",
+        "7.2 The Lord Chamberlain's Men",
+        "8. The uncertain chronology of Shakespeare's early plays",
+        "9. Key concepts and quick revision",
+        "10. Self-assessment: 15 MCQs",
+        "11. Official source and editorial note"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-02-approaches-to-shakespeare/new-historicism-and-cultural-materialism.html",
+      "title": "New Historicism and Cultural Materialism | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "New Historicism and Cultural Materialism",
+        "1. From background to historical exchange",
+        "2. New Historicism",
+        "3. Power, subversion and containment",
+        "4. Cultural Materialism",
+        "5. Comparing the approaches",
+        "6. Shakespearean applications",
+        "7. Strengths and limitations"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-05-tragic-plays/origins-and-meaning-of-tragedy.html",
+      "title": "Origins and Meaning of Tragedy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Origins and Meaning of Tragedy",
+        "1. What is tragedy?",
+        "2. Greek beginnings",
+        "3. Aristotle's account",
+        "4. Roman and Senecan influence",
+        "5. Medieval and early English traditions",
+        "6. English tragedy before and around Shakespeare",
+        "7. Tragedy and tragicomedy"
       ]
     },
     {
@@ -8942,6 +9479,35 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/shakespearean-form-rhyme-and-volta.html",
+      "title": "Shakespearean Form, Rhyme and Volta | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Shakespearean Form, Rhyme and Volta",
+        "1. The fourteen-line structure",
+        "2. Iambic pentameter",
+        "3. The quatrains and the couplet",
+        "4. The volta",
+        "5. Examples of different movements",
+        "6. Variations within the sequence"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-01-life-works-criticism/index.html",
+      "title": "Shakespeare’s Life and Works and Criticism on Him | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Shakespeare’s Life and Works and Criticism on Him",
+        "Studying Shakespeare: evidence, works and changing critical judgement",
+        "Learning outcomes",
+        "Study the unit",
+        "A method for reading the biography",
+        "Critical history at a glance"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-09-last-plays/significance-and-world.html",
       "title": "Significance and the world of Shakespeare's plays | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -8996,6 +9562,54 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-04-sonnets/sonnet-126-lovely-boy.html",
+      "title": "Sonnet 126: O Thou, My Lovely Boy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Sonnet 126: O Thou, My Lovely Boy",
+        "Text of the poem",
+        "1. Why Sonnet 126 is unusual",
+        "2. The young man and the sequence ending",
+        "3. Nature, Time and the glass",
+        "4. Nature's power is temporary",
+        "5. Key terms and images",
+        "6. Form, tone and critical appreciation"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-04-sonnets/sonnet-147-my-love-fever.html",
+      "title": "Sonnet 147: My Love Is as a Fever, Longing Still | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Sonnet 147: My Love Is as a Fever, Longing Still",
+        "Text of the sonnet",
+        "1. The central conceit: love as illness",
+        "2. The four stages of the poem",
+        "3. Medical vocabulary and paradox",
+        "4. The couplet: a sudden verdict",
+        "5. Structure, sound and tone",
+        "6. Context and critical appreciation"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-04-sonnets/sonnet-86-proud-full-sail.html",
+      "title": "Sonnet 86: Was It the Proud Full Sail of His Great Verse? | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Sonnet 86: Was It the Proud Full Sail of His Great Verse?",
+        "Text of the sonnet",
+        "1. Situation: a poet silenced",
+        "2. Argument in three movements",
+        "3. The central images",
+        "4. The final couplet and its ambiguity",
+        "5. The rival poet: identity and evidence",
+        "6. Critical appreciation"
+      ]
+    },
+    {
       "path": "literary-history/works/shakespeare-6.html",
       "title": "Sonnets | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -9005,6 +9619,34 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/index.html",
+      "title": "Sonnets: Features | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Sonnets: Features",
+        "Overview",
+        "Learning outcomes",
+        "Official TNOU unit structure",
+        "Study the unit",
+        "Revision map"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-04-sonnets/index.html",
+      "title": "Sonnets: Unit Overview and Study Guide | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Sonnets: Unit Overview and Study Guide",
+        "Overview",
+        "Learning outcomes",
+        "Official TNOU unit structure",
+        "Read the four prescribed poems",
+        "One-minute revision table"
       ]
     },
     {
@@ -9020,6 +9662,23 @@
         "Biography and classical history",
         "Poems, romances and tales",
         "Transformation rather than imitation"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/style-and-poetic-technique.html",
+      "title": "Style and Poetic Technique | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Style and Poetic Technique",
+        "1. A flexible poetic voice",
+        "2. Diction and register",
+        "3. Imagery and metaphor",
+        "4. Conceit and argumentative structure",
+        "5. Rhetorical questions, antithesis and paradox",
+        "6. Wordplay and multiple meanings",
+        "7. Sound, rhythm and metre",
+        "8. Anti-Petrarchan realism"
       ]
     },
     {
@@ -9039,6 +9698,23 @@
         "Success in Shakespeare's own theatrical world",
         "Success in print and classification",
         "Critical success and continuing debate"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-03-sonnets-features/subject-sequence-and-personae.html",
+      "title": "Subject, Sequence and Personae | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Subject, Sequence and Personae",
+        "1. The sonnet sequence",
+        "2. Sonnets 1–17: the marriage or procreation sonnets",
+        "3. Sonnets 1–126: the young man",
+        "4. Sonnets 78–86: the rival poet group",
+        "5. Sonnet 126: a formal boundary",
+        "6. Sonnets 127–152: the so-called Dark Lady",
+        "7. Sonnets 153–154: Cupid and classical epigram",
+        "8. Who are the people?"
       ]
     },
     {
@@ -9075,6 +9751,21 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-02-approaches-to-shakespeare/moralist-approach.html",
+      "title": "The Moralist Approach | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "The Moralist Approach",
+        "1. What does the moralist critic ask?",
+        "2. Classical foundations",
+        "3. Samuel Johnson",
+        "4. Matthew Arnold",
+        "5. Shakespearean examples",
+        "6. Avoiding the “single lesson” fallacy"
       ]
     },
     {
@@ -9186,6 +9877,22 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-05-tragic-plays/the-tragic-hero.html",
+      "title": "The Tragic Hero | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "The Tragic Hero",
+        "1. The tragic hero: a critical concept",
+        "2. Status and scale",
+        "3. Agency and error",
+        "4. Contrasting protagonists",
+        "5. The hero and the tragic antagonist",
+        "6. Recognition and suffering",
+        "7. Is the tragic hero always admirable?"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-10-elizabethan-theatres-and-audience/historical-background.html",
       "title": "Theatre: historical background | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -9214,6 +9921,24 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-05-tragic-plays/theories-of-shakespearean-tragedy.html",
+      "title": "Theories of Shakespearean Tragedy | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Theories of Shakespearean Tragedy",
+        "1. Why theories matter",
+        "2. Aristotle: action, plot and emotional effect",
+        "3. A. C. Bradley: the Shakespearean tragic hero",
+        "4. Bradley's tragic vision",
+        "5. Conflict and later criticism",
+        "6. Limits of Bradley's model",
+        "7. Tragicomedy and genre boundaries",
+        "8. Comparative framework",
+        "Interactive revision quiz"
+      ]
+    },
+    {
       "path": "literary-history/authors/wyatt.html",
       "title": "Thomas Wyatt | The Reading Room",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -9224,6 +9949,19 @@
         "Publications in chronological order",
         "Songs and Sonnets (Tottel's Miscellany)",
         "Bibliography at a glance"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-05-tragic-plays/index.html",
+      "title": "Tragic Plays | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Tragic Plays",
+        "Shakespearean tragedy: the fall of a person and the disturbance of a world",
+        "Learning outcomes",
+        "Individual topic pages",
+        "Core distinction: Aristotle and Bradley"
       ]
     },
     {
@@ -9241,6 +9979,24 @@
       ]
     },
     {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-01-life-works-criticism/twentieth-century-criticism.html",
+      "title": "Twentieth-Century Criticism and Exam Practice | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Twentieth-Century Criticism and Exam Practice",
+        "1. A plurality of methods",
+        "2. Poetry and imagery",
+        "3. Theatre and performance",
+        "4. Historical criticism",
+        "5. New Criticism and close reading",
+        "6. T. S. Eliot",
+        "7. Later directions",
+        "8. Comparative revision",
+        "Interactive revision quiz"
+      ]
+    },
+    {
       "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-06-comedies/types-of-comedy.html",
       "title": "Types of Comedy | SHIVA Institute of English",
       "period": "Renaissance / Early Modern (c. 1500–1660)",
@@ -9255,6 +10011,23 @@
         "5. High and low comedy",
         "6. Intrigue comedy and narrative comedy",
         "7. Tragicomedy, problem plays and romances"
+      ]
+    },
+    {
+      "path": "university-english-notes/tnou/ma-english/megn-11-william-shakespeare/unit-01-life-works-criticism/victorian-and-romantic-criticism.html",
+      "title": "Victorian and Romantic Criticism | SHIVA Institute of English",
+      "period": "Renaissance / Early Modern (c. 1500–1660)",
+      "publication_year": null,
+      "headings": [
+        "Victorian and Romantic Criticism",
+        "1. The Romantic revaluation",
+        "2. August Wilhelm Schlegel",
+        "3. Samuel Taylor Coleridge",
+        "4. William Hazlitt",
+        "5. Charles Lamb",
+        "6. Victorian scholarship",
+        "7. Edward Dowden",
+        "8. A. C. Bradley"
       ]
     },
     {
@@ -10377,6 +11150,42 @@
       ]
     },
     {
+      "path": "university-english-notes/epg-pathshala/module-31-early-drama-and-gorboduc.html",
+      "title": "Module 31 · Early Drama and Gorboduc | SHIVA Institute of English",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": 1592,
+      "headings": [
+        "Early Drama and Gorboduc",
+        "1. Literature, politics and propaganda",
+        "2. Renaissance, Reformation and secularisation",
+        "3. From church performance to public theatre",
+        "4. Classical influence: Seneca, Plautus and Terence",
+        "4.1 Seneca and the English tragic tradition",
+        "4.2 Plautus and Terence: the classical roots of comedy",
+        "5. Gorboduc : the first English Senecan tragedy",
+        "5.1 Authors and division of labour",
+        "5.2 Source and political purpose",
+        "5.3 Plot summary",
+        "5.4 Form and Senecan features",
+        "5.5 Kingship, succession and political interpretation",
+        "6. Arden of Feversham : domestic tragedy",
+        "6.1 Plot and characters",
+        "6.2 Dramatic significance",
+        "7. Ralph Roister Doister : early English comedy",
+        "7.1 Plot and characters",
+        "7.2 Classical structure and English innovation",
+        "8. Gammer Gurton's Needle : rural farce and comedy",
+        "8.1 Plot",
+        "8.2 Dramatic features",
+        "9. Comparative study of the four plays",
+        "10. Important dramatic terms",
+        "11. Chronology for quick revision",
+        "12. UGC NET high-yield revision",
+        "13. Self-assessment: 15 MCQs",
+        "14. Source and editorial note"
+      ]
+    },
+    {
       "path": "fiction-novel/rise-development-english-novel.html",
       "title": "Module 01 — Rise and Development of the English Novel | The Reading Room",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
@@ -10403,6 +11212,36 @@
         "Images from the history of prose fiction",
         "UGC NET English · Module 01 Practice Test",
         "Fiction & The Novel study pathway"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-22-introduction-to-prose-writing-in-english.html",
+      "title": "Module 22 · Introduction to Prose Writing in English | SHIVA Institute of English",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": 1593,
+      "headings": [
+        "Introduction to Prose Writing in English",
+        "1. What is prose? Why is its beginning difficult to date?",
+        "2. Historical conditions behind Renaissance prose",
+        "3. Romantic critics and the rediscovery of Renaissance prose",
+        "4. Influences and stylistic development",
+        "Classical and continental sources",
+        "Major stylistic tendencies",
+        "5. John Lyly and Euphuism",
+        "6. George Gascoigne and early prose experiments",
+        "7. Sir Philip Sidney and prose romance",
+        "8. Robert Greene, Thomas Lodge and prose romance",
+        "9. Thomas Nashe and the prose of adventure and satire",
+        "10. Richard Hooker and serious philosophical prose",
+        "11. Francis Bacon and the English essay",
+        "12. Prose genres of the Renaissance",
+        "13. Pamphlets, character sketches and prose variety",
+        "14. Religious prose, Bible translation and sermons",
+        "15. Translators and the making of English prose",
+        "16. Chronology and key works",
+        "17. High-yield UGC NET revision",
+        "18. Self-assessment: 15 MCQs",
+        "19. Source and editorial note"
       ]
     },
     {
@@ -10517,6 +11356,38 @@
         "UGC NET: analytical distinctions",
         "Practice questions",
         "Revision checklist"
+      ]
+    },
+    {
+      "path": "university-english-notes/epg-pathshala/module-32-ben-jonsons-poetry.html",
+      "title": "Module 32 · Ben Jonson's Poetry | SHIVA Institute of English",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": 1616,
+      "headings": [
+        "Ben Jonson's Poetry",
+        "1. Ben Jonson: life and literary position",
+        "2. Classical learning and poetic style",
+        "3. The three major collections",
+        "3.1 Epigrams (1616)",
+        "3.2 The Forest",
+        "3.3 Underwood (1640)",
+        "4. “On My First Son”: grief, faith and self-command",
+        "4.1 The language of lending and repayment",
+        "4.2 The movement of the poem",
+        "5. “To Celia” / “Come, my Celia, let us prove”",
+        "5.1 Carpe diem and the pressure of time",
+        "5.2 Intertextuality and irony",
+        "6. “To Penshurst”: the country-house poem",
+        "6.1 The ideal estate",
+        "6.2 A critical question: whose labour disappears?",
+        "7. Other important poems and lyrics",
+        "“Queen and huntress, chaste and fair”",
+        "“Drink to me only with thine eyes”",
+        "“On My First Daughter” and “Epitaph on Salathiel Pavy”",
+        "8. Jonson, Donne and the Cavalier tradition",
+        "9. Chronology and high-yield revision",
+        "10. Self-assessment: 15 MCQs",
+        "11. Source and editorial note"
       ]
     },
     {
@@ -13099,6 +13970,38 @@
       ]
     },
     {
+      "path": "university-english-notes/epg-pathshala/module-26-an-apology-for-poetry.html",
+      "title": "Module 26 · An Apology for Poetry | SHIVA Institute of English",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Sir Philip Sidney: An Apology for Poetry",
+        "1. Sir Philip Sidney: life and literary setting",
+        "2. Historical occasion: Stephen Gosson and the attack on poetry",
+        "3. Publication and titles",
+        "4. Sidney's central claim: poetry teaches and moves",
+        "5. Antiquity and universality of poetry",
+        "6. The poet as maker: the golden world",
+        "7. Definition of poetry: mimesis and the speaking picture",
+        "7.1 Mimesis is not mechanical copying",
+        "7.2 Why “speaking picture” matters",
+        "7.3 Verse is not the essence of poetry",
+        "8. Three broad kinds of poet",
+        "9. Poetry compared with philosophy and history",
+        "10. Kinds of poetry and their functions",
+        "11. The four chief objections to poetry",
+        "11.1 Poetry and falsehood",
+        "11.2 Poetry and morality",
+        "11.3 Sidney's reading of Plato",
+        "12. Sidney's review of English poetry and drama",
+        "13. Structure of the work as a classical oration",
+        "14. Influence and critical significance",
+        "15. UGC NET high-yield revision",
+        "16. Self-assessment: 15 MCQs",
+        "17. Source and editorial note"
+      ]
+    },
+    {
       "path": "university-english-notes/epg-pathshala/module-08-development-of-english-drama.html",
       "title": "Module 8 · Development of English Drama | SHIVA Institute of English",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
@@ -14143,6 +15046,28 @@
         "09 · Key terms and glossary",
         "10 · UGC NET practice: MCQs with explanations",
         "11 · Recommended primary and scholarly reading"
+      ]
+    },
+    {
+      "path": "40-five-minute-revision-cultural-studies-raymond-williams-richard-hoggart-stuart-hall.html",
+      "title": "Module 40 | Cultural Studies: Williams, Hoggart and Hall | SHIVA Institute of English",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": 1976,
+      "headings": [
+        "Cultural Studies: Raymond Williams, Richard Hoggart and Stuart Hall",
+        "Understand the foundations of British Cultural Studies",
+        "1. Institutional beginnings: Birmingham and the CCCS",
+        "2. Richard Hoggart: working-class culture and lived experience",
+        "3. Raymond Williams: culture is ordinary",
+        "4. Stuart Hall: representation, ideology and the active audience",
+        "5. Representation and identity",
+        "6. Hegemony and ideology",
+        "7. Key texts and chronology",
+        "8. How to distinguish the three thinkers",
+        "Recall the three foundational voices",
+        "Connect Cultural Studies to other theorists",
+        "Close the page and retrieve",
+        "Five UGC NET-style multiple-choice questions"
       ]
     },
     {
