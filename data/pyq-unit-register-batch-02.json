@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Second 10 of 22 historical Paper II source banks",
   "count": 500,
-  "classification_method": "Mixed: provisional topic matching plus manual question review. June 2013 re-examination Paper II has been reviewed question by question; Q24 and Q41 remain in source review.",
+  "classification_method": "Question-by-question manual review through December 2013 Paper II; 45 items assigned to a primary NTA unit and five retained for source review. This is a reasoned unit classification, not independent official answer-key authentication.",
   "records": [
     {
       "source_id": "ugc-net-english-december-2009-paper-ii.html#1",
@@ -8730,9 +8730,10 @@
       ],
       "answer": 2,
       "explanation": "The word is “Forlorn” in Keats’s “Ode to a Nightingale”; it breaks the speaker’s imaginative absorption.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#2",
@@ -8748,9 +8749,10 @@
       ],
       "answer": 3,
       "explanation": "George Herbert shapes the visual layout of these pattern poems so that the printed form resembles an altar and wings.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#3",
@@ -8766,9 +8768,10 @@
       ],
       "answer": 0,
       "explanation": "In Matthew Arnold’s “The Scholar-Gipsy”, the speaker contrasts the timeless figure with modern fatigue and change.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#4",
@@ -8784,9 +8787,10 @@
       ],
       "answer": 0,
       "explanation": "Mark Rampion is widely understood as a fictional portrait drawing on D. H. Lawrence.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#5",
@@ -8802,9 +8806,10 @@
       ],
       "answer": 1,
       "explanation": "The Wife of Bath is outspoken, sexually self-assertive and vigorously alive. The source’s description of her as a witness to masculine oppression is not the best fit for this combination.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#6",
@@ -8821,8 +8826,9 @@
       "answer": 2,
       "explanation": "Patrick White’s The Solid Mandala (1966) centres on the contrasting twin brothers Waldo and Arthur Brown.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#7",
@@ -8838,9 +8844,10 @@
       ],
       "answer": 2,
       "explanation": "The Scriblerus Club included Pope, Swift, Gay, Arbuthnot and Parnell. Addison was not a member.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#8",
@@ -8857,8 +8864,9 @@
       "answer": 3,
       "explanation": "Joyce adapted “epiphany”, a term with theological associations, to describe a sudden revelation or manifestation in ordinary experience.",
       "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#9",
@@ -8874,9 +8882,10 @@
       ],
       "answer": 0,
       "explanation": "The passage in Paradise Lost I describes Satan: “Him the Almighty Power / Hurled headlong…” The required word is “Him”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#10",
@@ -8892,9 +8901,10 @@
       ],
       "answer": 1,
       "explanation": "The Madwoman in the Attic is a work of feminist literary criticism by Sandra Gilbert and Susan Gubar, not a narrative featuring a madwoman character.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#11",
@@ -8910,9 +8920,10 @@
       ],
       "answer": 2,
       "explanation": "Christabel is a Gothic narrative poem, not conventionally classified as a quest poem; the other works are commonly read through quest patterns.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#12",
@@ -8929,8 +8940,9 @@
       "answer": 2,
       "explanation": "Ralph Ellison’s Invisible Man includes the grotesque “battle royal” episode, in which Black youths fight for the entertainment of white men.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#13",
@@ -8946,9 +8958,10 @@
       ],
       "answer": 0,
       "explanation": "Hopkins’s dedication reads “To Christ our Lord”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#14",
@@ -8966,7 +8979,8 @@
       "explanation": "",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "review",
+      "review_note": "Source review: the source bank withdraws this matching item because the matching-code layout is damaged and the attribution of “Ghost Crabs” is not secure enough to reconstruct the intended answer. Keep excluded from scoring."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#15",
@@ -8982,9 +8996,10 @@
       ],
       "answer": 0,
       "explanation": "The lines describe Corah in Dryden’s Absalom and Achitophel; his stinginess is a defining satirical feature.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#16",
@@ -9000,9 +9015,10 @@
       ],
       "answer": 2,
       "explanation": "Henry James uses the needle-and-thread analogy in “The Art of Fiction” to insist on the inseparability of subject and form.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#17",
@@ -9019,8 +9035,9 @@
       "answer": 1,
       "explanation": "The accepted dates are 1066, c. 1476 (the first dated book printed in England), 1611, 1755 and 1649–1660. Option B gives the intended dates.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Source review: the keyed option gives Caxton’s printing as 1475, while the accompanying explanation says approximately 1476. The chronology item therefore contains a date inconsistency and should not be treated as a clean single-answer item without checking the original paper/key."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#18",
@@ -9036,9 +9053,10 @@
       ],
       "answer": 2,
       "explanation": "Bloom is a Jewish advertising canvasser living in Dublin.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#19",
@@ -9054,9 +9072,10 @@
       ],
       "answer": 1,
       "explanation": "Ernest Mandel’s Late Capitalism (1972) developed and popularised the term in Marxist political economy.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#20",
@@ -9072,9 +9091,10 @@
       ],
       "answer": 1,
       "explanation": "Their Eyes Were Watching God (1937), Native Son (1940), Invisible Man (1952), Another Country (1962).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#21",
@@ -9090,9 +9110,10 @@
       ],
       "answer": 3,
       "explanation": "“Umbrella term” metaphorically describes a broad category that covers several related items.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#22",
@@ -9109,8 +9130,9 @@
       "answer": 0,
       "explanation": "Marianne Moore’s “Spenser’s Ireland” engages critically and ironically with Spenser’s idealised poetic landscape.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#23",
@@ -9126,9 +9148,10 @@
       ],
       "answer": 0,
       "explanation": "Davies, the tramp, gives the name Bernard Jenkins as an assumed identity.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#24",
@@ -9145,8 +9168,9 @@
       "answer": 1,
       "explanation": "Marlowe’s Tamburlaine is a blank-verse heroic tragedy of the later Elizabethan stage, not an early humanist imitation of classical drama in the same sense as the other examples.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#25",
@@ -9162,9 +9186,10 @@
       ],
       "answer": 0,
       "explanation": "The opening scene is set in a chocolate-house, where Mirabell and Fainall converse.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#26",
@@ -9180,9 +9205,10 @@
       ],
       "answer": 0,
       "explanation": "A malapropism is the mistaken use of a word that sounds similar to the intended word, often producing an absurd effect.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 4,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#27",
@@ -9198,9 +9224,10 @@
       ],
       "answer": 1,
       "explanation": "The intended answer is 1900, the year associated with several of these milestones, including Freud’s The Interpretation of Dreams and Planck’s quantum theory.",
-      "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#28",
@@ -9216,9 +9243,10 @@
       ],
       "answer": 1,
       "explanation": "Kipling’s story “The Man Who Would Be King” carries this epigraph, adapted from Freemasonic language.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#29",
@@ -9234,9 +9262,10 @@
       ],
       "answer": 0,
       "explanation": "Chiasmus reverses the order of corresponding elements; the paired reversal of “confusion/understanding” creates the figure.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#30",
@@ -9253,8 +9282,9 @@
       "answer": 0,
       "explanation": "Attributing human-like action to leaves is a form of personification; in the options, pathetic fallacy is the intended category.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Source review: “leaves dancing” is straightforward personification, but “pathetic fallacy” is not an exact synonym in every critical definition; the stem lacks context to establish the intended narrower classification. Retain the keyed response only as provisional source material, not a verified scoring key."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#31",
@@ -9270,9 +9300,10 @@
       ],
       "answer": 0,
       "explanation": "Nick’s accusation refers to Tom and Daisy Buchanan, who retreat into their wealth and leave others to bear the consequences.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#32",
@@ -9288,9 +9319,10 @@
       ],
       "answer": 0,
       "explanation": "The 1800 Preface says Wordsworth sought to use “a selection of language really used by men”.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#33",
@@ -9307,8 +9339,9 @@
       "answer": 2,
       "explanation": "Lord Jim ends with the account of Jim’s final fate (3); To the Lighthouse ends with Lily’s completed vision (1); A Passage to India ends with the land refusing to unite Aziz and Fielding (4); A Portrait ends with Stephen’s diary invocation (2). The correct sequence is 3–1–4–2.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#34",
@@ -9326,7 +9359,8 @@
       "explanation": "",
       "primary_unit": null,
       "status": "needs-source-review",
-      "confidence": "review"
+      "confidence": "review",
+      "review_note": "Source review: the source bank withdraws this sprung-rhythm matching/description item because the defensible incorrect statements do not correspond to an available option combination. Keep excluded from scoring."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#35",
@@ -9342,9 +9376,10 @@
       ],
       "answer": 1,
       "explanation": "Lacan’s famous formulation is that the unconscious is structured like a language.",
-      "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#36",
@@ -9360,9 +9395,10 @@
       ],
       "answer": 0,
       "explanation": "The settlement established royal supremacy and a Protestant national church. It did not recognise papal authority; Roundheads belong to the Civil War period.",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#37",
@@ -9378,9 +9414,10 @@
       ],
       "answer": 0,
       "explanation": "“The Beggar Maid” is a courtship poem; “Ulysses” and “Tithonus” explicitly meditate on ageing and mortality, while “The Lotus-Eaters” contemplates weariness and withdrawal.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#38",
@@ -9396,9 +9433,10 @@
       ],
       "answer": 2,
       "explanation": "Wordsworth’s sonnet “London, 1802” addresses John Milton, praising his moral and spiritual stature.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#39",
@@ -9414,9 +9452,10 @@
       ],
       "answer": 1,
       "explanation": "The collection appeared as Prefaces, Biographical and Critical, to the Works of the English Poets (1779–1781).",
-      "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#40",
@@ -9432,9 +9471,10 @@
       ],
       "answer": 2,
       "explanation": "Frye’s four mythoi or generic plot patterns are comedy, romance, tragedy and irony/satire; lyric is a mode or genre, not one of these four plots.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#41",
@@ -9450,9 +9490,10 @@
       ],
       "answer": 3,
       "explanation": "The sequence is “The Burial of the Dead”, “A Game of Chess”, “The Fire Sermon”, “Death by Water”, and “What the Thunder Said”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#42",
@@ -9468,9 +9509,10 @@
       ],
       "answer": 2,
       "explanation": "Sir Plume is a character in Pope’s The Rape of the Lock, a mock-heroic portrait of fashionable society.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#43",
@@ -9486,9 +9528,10 @@
       ],
       "answer": 1,
       "explanation": "She invokes the “spirits” to remove her feminine tenderness and fill her with cruelty (Macbeth, I.v).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#44",
@@ -9505,8 +9548,9 @@
       "answer": 3,
       "explanation": "These lines occur in Marvell’s “To His Coy Mistress”, contrasting exotic distance with the speaker’s local setting.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#45",
@@ -9522,9 +9566,10 @@
       ],
       "answer": 1,
       "explanation": "Shelley addresses the skylark in “To a Skylark”, asking to share its spontaneous song.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#46",
@@ -9541,8 +9586,9 @@
       "answer": 0,
       "explanation": "Dombey and Son is associated with the train; The Return of the Native with Egdon Heath; Bleak House with London fog; Tess with mist and landscape imagery. Option A gives 2–3–1–4.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#47",
@@ -9558,9 +9604,10 @@
       ],
       "answer": 2,
       "explanation": "Jeanette Winterson’s Written on the Body withholds the narrator’s gender, unsettling assumptions about identity and desire.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 8,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#48",
@@ -9576,9 +9623,10 @@
       ],
       "answer": 1,
       "explanation": "England Made Me does not end with the protagonist’s suicide; the other options involve protagonists who die by suicide or are driven to self-destruction.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium"
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Source review: the explanation claims the other three novels end with suicide or self-destruction, but The Power and the Glory ends with the protagonist’s execution rather than suicide. The item may have more than one defensible response; verify the original wording/key before scoring."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#49",
@@ -9594,9 +9642,10 @@
       ],
       "answer": 1,
       "explanation": "Nahum Tate’s 1681 adaptation altered the tragic ending, allowing Cordelia and Edgar to survive and marry.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2013-paper-ii.html#50",
@@ -9612,9 +9661,10 @@
       ],
       "answer": 1,
       "explanation": "The ironic opening reflects the marriage-market assumptions of surrounding families and particularly Mrs Bennet, while also exposing the social pressures on women of Austen’s era. Mr Bennet is not the primary viewpoint.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the question stem and supplied options. Primary NTA unit selected by the principal literary subject or skill tested."
     }
   ],
   "reviewed_paper_notes": {
