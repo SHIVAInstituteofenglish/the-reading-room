@@ -1426,9 +1426,10 @@
       ],
       "answer": 1,
       "explanation": "**Editorial flag — defective in the supplied paper; corrected for practice.** The original options omit the right answer. Dickens’s Office of Circumlocution is in *Little Dorrit* (1855–57), not in any of the four titles originally offered. Option B has been editorially replaced with *Little Dorrit* so the question can be practised, but this is not a verbatim reproduction of the original option set.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Fiction (Unit III). The editorial correction supplies Little Dorrit, but this is not a verbatim original option set; preserve the editorial flag."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#24",
@@ -1520,9 +1521,10 @@
       ],
       "answer": 2,
       "explanation": "**Editorial flag — author’s name and stem are defective.** The author is Sir James George Frazer, not “G. S. Fraser”. *The Golden Bough* is a comparative study of magic, religion, ritual and myth; it is not properly described as a work that simply “focuses on” one of the four listed literary-critical categories. D, “Archetypes”, is likely the intended answer because Frazer’s comparative patterns later influenced archetypal criticism, but it is an indirect association rather than a precise description of the book. Treat D as the intended/best available option, not an unqualified fact.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Literary Criticism (Unit VIII): Frazer's comparative myth/ritual work is invoked as a precursor to archetypal criticism. The stem and author attribution are defective; D is only the likely intended association."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#29",
@@ -1614,9 +1616,10 @@
       ],
       "answer": 0,
       "explanation": "**Editorial flag — more than one option is defensible.** A is directly supported by the subtitle and project: *Survival* is a thematic guide to Canadian literature and argues that Canadian writing merits sustained study. B is also defensible because the book helped articulate a distinct Canadian literary identity and is widely discussed as an example of nationalist literary criticism. A is the most precise answer to the wording; B describes an important implication and critical framing. The question should accept A and B or be rewritten to ask for the book’s subtitle.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Cultural Studies (Unit VII), but both Canadian literary studies and Canadian nationalism are defensible. Accept A and B or rewrite the stem; do not score as an unambiguous single-answer item."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#34",
@@ -1632,9 +1635,10 @@
       ],
       "answer": 3,
       "explanation": "*Half a Life* was published in 2001, later than the other listed titles. “Latest” is time-sensitive and is being interpreted relative to the 2004 examination.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Fiction (Unit III). 'Latest' is relative to December 2004; Half a Life (2001) is later than the other listed titles."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#35",
@@ -1722,9 +1726,10 @@
       ],
       "answer": 1,
       "explanation": "**Editorial flag — two communities are wrongly combined in one stem.** B, Wole Soyinka, is associated with Yoruba culture, mythology and cosmology. C, Chinua Achebe, is closely associated with Igbo society and its social world. “Yoruba/Ibo” names two distinct cultural-linguistic communities, so both B and C can fit the question as written. The item has no unique answer and should not be scored as a single-answer question. Oxford’s reference works identify Soyinka’s Yoruba cultural context and Achebe as an Igbo writer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 6,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Cultural Studies (Unit VII), but the stem wrongly combines Yoruba and Igbo communities. Soyinka is associated with Yoruba culture; Achebe with Igbo society. Both B and C can fit; do not score as single-answer."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#40",
@@ -1854,9 +1859,10 @@
       ],
       "answer": 0,
       "explanation": "**Editorial flag — category error; more than one option can be defended.** Sprung rhythm is a metrical/rhythmic system devised by Gerard Manley Hopkins. Its feet begin with a stressed syllable and allow a variable number of unstressed syllables. C, “Stress”, describes its organising principle; D, “Metre”, describes the formal system it constitutes. A, “Verse”, is too broad to identify the distinctive feature. The question mixes levels of classification and should not be used as a strict single-answer item. Hopkins’s own note and the Poetry Foundation definition both describe its stress-led feet.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned"
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Poetry (Unit II): sprung rhythm is Hopkins's stress-based metrical system. Options mix broad category and defining principle; preserve the editorial caution."
     },
     {
       "source_id": "ugc-net-english-december-2004-paper-ii.html#47",
@@ -6230,11 +6236,11 @@
       ],
       "answer": 0,
       "explanation": "The expression is generally credited in literary-historical discussion to David Cecil.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": "Held pending: question spans literary history or mixed literary forms and a defensible single primary NTA unit is not yet established."
+      "review_note": "Cultural Studies (Unit VII): Victorian literary-historical period concept; David Cecil is the supplied conventional attribution."
     },
     {
       "source_id": "ugc-net-english-june-2007-paper-ii.html#12",
@@ -6550,11 +6556,11 @@
       ],
       "answer": 3,
       "explanation": "The first three appeared in 1859; Unto This Last was published as a book in 1862, after periodical publication in 1860.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": "Held pending: question spans literary history or mixed literary forms and a defensible single primary NTA unit is not yet established."
+      "review_note": "Cultural Studies (Unit VII): publication chronology across major intellectual and literary works; Unto This Last appeared in book form in 1862."
     },
     {
       "source_id": "ugc-net-english-june-2007-paper-ii.html#28",
@@ -6750,11 +6756,11 @@
       ],
       "answer": 1,
       "explanation": "Beatrice (c.1598), Hermione (c.1611), Vittoria Corombona (1612), Christiana (1684).",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
       "accepted_answers": null,
-      "review_note": "Held pending: question spans literary history or mixed literary forms and a defensible single primary NTA unit is not yet established."
+      "review_note": "Drama (Unit I): sequence is built from dramatic characters and their first appearances in plays."
     },
     {
       "source_id": "ugc-net-english-june-2007-paper-ii.html#38",
@@ -7166,12 +7172,12 @@
       "answer": 2,
       "explanation": "By first publication, Paradise Lost (1667), The Pilgrim's Progress (1678), and The Hind and the Panther (1687) precede Hutchinson's Memoirs, published posthumously centuries later. The memoirs were written in the seventeenth century, so a sequence based on composition differs.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
+      "status": "needs-source-review",
+      "confidence": "review",
       "accepted_answers": [
         2
       ],
-      "review_note": "Chronology mixes genres and is not cleanly attributable to one primary NTA unit; retain pending."
+      "review_note": "Cross-genre literary-history chronology (memoirs, epic, allegory and satire), not cleanly attributable to one unit. The sequence depends on composition versus posthumous publication date; retain unassigned pending policy clarification."
     },
     {
       "source_id": "ugc-net-english-december-2007-paper-ii.html#8",
