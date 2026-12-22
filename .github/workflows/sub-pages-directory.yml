@@ -1,0 +1,45 @@
+name: Automatically rebuild Sub Pages directory
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - '**/*.html'
+      - 'scripts/build_sub_pages.py'
+      - '.github/workflows/sub-pages-directory.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sub-pages-directory-main
+  cancel-in-progress: false
+
+jobs:
+  rebuild-directory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the Reading Room
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Build searchable directory from every HTML page
+        run: python3 scripts/build_sub_pages.py
+
+      - name: Commit updated directory when changes exist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sub-pages/index.html
+          if git diff --cached --quiet; then
+            echo "Sub Pages directory is already up to date."
+          else
+            git commit -m "Automatically update Sub Pages directory"
+            git push origin HEAD:main
+          fi
