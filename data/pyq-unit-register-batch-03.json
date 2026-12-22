@@ -19,10 +19,9 @@
       "answer": 2,
       "explanation": "The unusual grammatical and lexical collocation of “just” and “justices” foregrounds a pattern of collocation.",
       "primary_unit": 4,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#2",
@@ -38,8 +37,7 @@
       "primary_unit": null,
       "status": "needs-source-review",
       "confidence": "review",
-      "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: the entry itself says the OCR question and answer choices are corrupted and may belong to a different paper. Excluded; do not reconstruct."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#3",
@@ -55,8 +53,7 @@
       "primary_unit": null,
       "status": "needs-source-review",
       "confidence": "review",
-      "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: the supplied source extract contains no Question 3 stem or options. Excluded; do not invent content."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#4",
@@ -72,8 +69,7 @@
       "primary_unit": null,
       "status": "needs-source-review",
       "confidence": "review",
-      "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: the supplied source extract contains no Question 4 stem or options. Excluded; do not invent content."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#5",
@@ -90,10 +86,9 @@
       "answer": 2,
       "explanation": "The Spenserian stanza consists of eight iambic pentameter lines followed by a ninth line in alexandrine.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#6",
@@ -109,11 +104,10 @@
       ],
       "answer": 0,
       "explanation": "Brooks is associated with paradox; Empson with ambiguity; Schorer with techniques as discovery; Bodkin with archetypal patterns.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#7",
@@ -129,11 +123,10 @@
       ],
       "answer": 0,
       "explanation": "James describes the author’s impersonality: the artist’s controlling presence should be felt without appearing directly.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#8",
@@ -149,8 +142,7 @@
       "primary_unit": null,
       "status": "needs-source-review",
       "confidence": "review",
-      "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: OCR has merged two matching questions and displaced the lists/codes. The original item(s) cannot be reconstructed reliably."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#9",
@@ -166,11 +158,10 @@
       ],
       "answer": 0,
       "explanation": "T. S. Eliot criticised Arnold’s formulation of the relation between ideas and poetry.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#10",
@@ -187,10 +178,9 @@
       "answer": 0,
       "explanation": "Hartman, de Man and J. Hillis Miller were central figures in the Yale reception of deconstruction.",
       "primary_unit": 8,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#11",
@@ -209,8 +199,7 @@
       "primary_unit": null,
       "status": "needs-source-review",
       "confidence": "review",
-      "accepted_answers": null,
-      "review_note": ""
+      "review_note": "Source review: the options repeat the same five playhouses in two different orders (A and C), while the stored answer is -1. The item does not support a unique answer."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#12",
@@ -226,11 +215,10 @@
       ],
       "answer": 1,
       "explanation": "Othello addresses Brabantio and the armed group accompanying him, urging them to put up their swords.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#13",
@@ -246,11 +234,10 @@
       ],
       "answer": 1,
       "explanation": "Edward is murdered at Berkeley Castle.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 0,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#14",
@@ -267,10 +254,9 @@
       "answer": 0,
       "explanation": "Tottel’s Miscellany appeared in 1557; The Shepheardes Calender in 1579; The Spanish Tragedie around 1585; Astrophel and Stella was written around 1580s and published in 1591.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Source review: the dates in the keyed option conflict with the explanation and established publication chronology (notably Tottel’s Miscellany 1557 and The Spanish Tragedie c.1587). Verify the original item and key before scoring."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#15",
@@ -287,10 +273,9 @@
       "answer": 2,
       "explanation": "Lucy Hutchinson wrote Memoirs of the Life of Colonel Hutchinson; Bunyan wrote The Life and Death of Mr Badman; Evelyn wrote Sylva; Cavendish wrote Natures Pictures.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#16",
@@ -307,10 +292,9 @@
       "answer": 0,
       "explanation": "Jonson advocates representing contemporary manners and human folly, opposing artificiality and emphasising moral observation; farce with melodrama is not his point.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#17",
@@ -326,11 +310,10 @@
       ],
       "answer": 2,
       "explanation": "The line is from Donne’s “The Canonization”: the lovers will build “sonnets” as their memorial.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#18",
@@ -346,11 +329,10 @@
       ],
       "answer": 0,
       "explanation": "Satan’s defiant claim is that he will never submit or yield.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#19",
@@ -367,10 +349,9 @@
       "answer": 2,
       "explanation": "Laurence Sterne’s Tristram Shandy began publication in 1759; the 1760 date in the question refers to its early volumes.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#20",
@@ -387,10 +368,9 @@
       "answer": 1,
       "explanation": "Samuel Richardson was apprenticed to a printer and developed his skill in letter-writing through composing letters for others.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#21",
@@ -406,11 +386,10 @@
       ],
       "answer": 1,
       "explanation": "The lines conclude Thomas Gray’s “Ode on a Distant Prospect of Eton College”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#22",
@@ -427,10 +406,9 @@
       "answer": 1,
       "explanation": "Pope’s An Essay on Man is a philosophical poem in heroic couplets, not a prose essay.",
       "primary_unit": 3,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#23",
@@ -447,10 +425,9 @@
       "answer": 1,
       "explanation": "Mirabell pretends to court Lady Wishfort in order to manage her opposition and secure his marriage to Millamant.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#24",
@@ -467,10 +444,9 @@
       "answer": 0,
       "explanation": "The passage is from Charles Lamb’s writing to his sister Mary (often called Bridget in his essays); the intended answer in this option set is Lamb to Bridget.",
       "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Source review: the quoted exchange and addressee are not securely represented by the supplied explanation; “Bridget” is a pseudonym for Mary Lamb, but the source attribution needs checking against the original paper."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#25",
@@ -486,11 +462,10 @@
       ],
       "answer": 3,
       "explanation": "The Prelude was published posthumously in 1850.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#26",
@@ -506,11 +481,10 @@
       ],
       "answer": 1,
       "explanation": "These lines occur in Keats’s “Ode to Psyche”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#27",
@@ -526,11 +500,10 @@
       ],
       "answer": 0,
       "explanation": "“The Clod and the Pebble” contrasts selfless and possessive forms of love.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#28",
@@ -546,11 +519,10 @@
       ],
       "answer": 0,
       "explanation": "Mary Wollstonecraft wrote both Mary: A Fiction and the unfinished The Wrongs of Woman.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 3,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#29",
@@ -566,11 +538,10 @@
       ],
       "answer": 0,
       "explanation": "James opposed sentimental convention and insisted on the novel’s seriousness, realism and artistic integrity.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 7,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#30",
@@ -586,11 +557,10 @@
       ],
       "answer": 1,
       "explanation": "Molly Bloom belongs to Ulysses; Mrs Moore to A Passage to India; Lily Briscoe to To the Lighthouse; Gerald Crich to Women in Love.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#31",
@@ -606,11 +576,10 @@
       ],
       "answer": 3,
       "explanation": "Ulysses, Jacob’s Room and Aaron’s Rod appeared in 1922; A Passage to India was published in 1924.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#32",
@@ -626,11 +595,10 @@
       ],
       "answer": 0,
       "explanation": "The lines are from Yeats’s “Leda and the Swan”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#33",
@@ -646,11 +614,10 @@
       ],
       "answer": 1,
       "explanation": "The lines are from “Sailing to Byzantium”.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#34",
@@ -667,10 +634,9 @@
       "answer": 3,
       "explanation": "C. Day Lewis is primarily associated with the Auden generation and the 1930s poets, rather than British surrealism.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#35",
@@ -687,10 +653,9 @@
       "answer": 3,
       "explanation": "The episode belongs to Our Man in Havana, Greene’s comic espionage novel.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#36",
@@ -707,10 +672,9 @@
       "answer": 1,
       "explanation": "The trilogy consists of Molloy, Malone Dies and The Unnamable.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#37",
@@ -727,10 +691,9 @@
       "answer": 0,
       "explanation": "Eugene O’Neill received the 1920 Pulitzer Prize for Drama for Beyond the Horizon.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#38",
@@ -747,10 +710,9 @@
       "answer": 2,
       "explanation": "Lawrence’s fiction often privileges instinct, bodily life and a return to elemental or primitive modes of experience.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#39",
@@ -767,10 +729,9 @@
       "answer": 2,
       "explanation": "Channing the Younger was a nineteenth-century Transcendentalist poet, not a modernist.",
       "primary_unit": 1,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#40",
@@ -786,11 +747,10 @@
       ],
       "answer": 1,
       "explanation": "Amiri Baraka (LeRoi Jones) was a leading figure in the Black Arts Movement.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#41",
@@ -806,11 +766,10 @@
       ],
       "answer": 2,
       "explanation": "Naipaul wrote The Mimic Men; Rhys wrote Wide Sargasso Sea; Warner wrote Indigo; Coetzee wrote Foe.",
-      "primary_unit": 6,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 2,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#42",
@@ -826,11 +785,10 @@
       ],
       "answer": 3,
       "explanation": "The novel is set in the imaginary island nation of Amnesia.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#43",
@@ -846,11 +804,10 @@
       ],
       "answer": 3,
       "explanation": "Meena Alexander was an Indian-American poet and scholar, not an Asian-Canadian writer.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 6,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#44",
@@ -866,11 +823,10 @@
       ],
       "answer": 0,
       "explanation": "Aurora Leigh is Elizabeth Barrett Browning’s verse-novel in nine books.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#45",
@@ -886,11 +842,10 @@
       ],
       "answer": 2,
       "explanation": "The lines occur in Tennyson’s “Morte d’Arthur”, later incorporated into Idylls of the King.",
-      "primary_unit": null,
-      "status": "needs-manual-classification",
-      "confidence": "unassigned",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#46",
@@ -907,10 +862,9 @@
       "answer": 3,
       "explanation": "Romola is Eliot’s historical novel set in fifteenth-century Florence.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#47",
@@ -926,11 +880,10 @@
       ],
       "answer": 0,
       "explanation": "The description points to Heathcliff’s passionate revenge and suffering in Emily Brontë’s Wuthering Heights.",
-      "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": null,
+      "status": "needs-source-review",
+      "confidence": "review",
+      "review_note": "Source review: the topic label says Thomas Hardy, but the stem’s keyed answer is Wuthering Heights by Emily Brontë. The author/stem mismatch makes the item unreliable without the original source."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#48",
@@ -947,10 +900,9 @@
       "answer": 0,
       "explanation": "Bathsheba Everdene is from Far from the Madding Crowd; Eustacia Vye, Elizabeth-Jane and Lucetta are from The Return of the Native.",
       "primary_unit": 2,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#49",
@@ -966,11 +918,10 @@
       ],
       "answer": 2,
       "explanation": "The Parson is poor but virtuous, criticises corrupt clergy and lives by his own teaching; he does not love money.",
-      "primary_unit": 7,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "primary_unit": 1,
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-june-2014-paper-ii.html#50",
@@ -987,10 +938,9 @@
       "answer": 2,
       "explanation": "Vittoria Corombona appears in The White Devil; Aspatia in The Maid’s Tragedy; Old Knowell in Every Man in His Humour; Hieronimo in The Spanish Tragedy.",
       "primary_unit": 0,
-      "status": "provisional-topic-match",
-      "confidence": "medium",
-      "accepted_answers": null,
-      "review_note": ""
+      "status": "manually-reviewed",
+      "confidence": "high",
+      "review_note": "Manually classified from the supplied question stem, options and explanation. Primary NTA unit selected by the principal literary subject or skill tested."
     },
     {
       "source_id": "ugc-net-english-december-2014-paper-ii.html#1",
