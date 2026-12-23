@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Appendix A: The English sound chart. Oxford British and American IPA symbols, key words, voice-place-manner labels and links to pronunciation lessons.">
+<title>The English sound chart | English Pronunciation for All</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#252832;--muted:#68717d;--paper:#f7f6f2;--panel:#fffdfa;--wine:#57283b;--gold:#b28a50;--line:#e7e1d9;--soft:#efe9df;--green:#526b54}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}
+a{color:var(--wine);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{background:#252a32;color:#f8f4ed;border-bottom:3px solid var(--gold)}
+.top{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{color:#f8f4ed;font-weight:700;letter-spacing:.1em;font-size:14px;text-decoration:none}
+.brand img{width:36px;height:36px;object-fit:contain;vertical-align:middle;margin-right:10px}
+.brand small{display:block;margin-left:47px;color:#d7c6a6;font-size:9px;letter-spacing:.2em}
+nav a{color:#f8f4ed;font-size:13px}
+.hero{padding:48px 0 32px;background:linear-gradient(120deg,#f0e9dd,#fbfaf7 62%)}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--wine);font-size:11px;font-weight:700}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2}
+h1{font-size:clamp(34px,5vw,52px);margin:10px 0 12px;color:#2e2930}
+.hero p{max-width:820px;color:#55545a;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{border:1px solid #d8cbb9;background:#fffaf2;color:#55463c;border-radius:999px;padding:5px 11px;font-size:11px;font-weight:600}
+main{padding:28px 0 58px}
+section{margin:0 0 30px;scroll-margin-top:18px}
+.section-head{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.section-head h2{font-size:27px;margin:0}
+.level{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--wine);font-weight:700}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0}
+.note{border-left:4px solid var(--gold);background:#f5efe5;border-radius:0 10px 10px 0;padding:13px 16px;margin:14px 0;color:#4f4944}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.accent-panel{background:#fffdfa;border:1px solid var(--line);border-radius:14px;padding:17px}
+.switch-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}
+.switch-label{font-size:12px;font-weight:700;color:#534b45;margin-right:4px}
+.accent-btn{border:1px solid #cfc5b8;border-radius:999px;background:#fff;color:var(--ink);padding:8px 15px;font:600 13px "DM Sans",Arial,sans-serif;cursor:pointer}
+.accent-btn[aria-pressed="true"]{background:var(--wine);border-color:var(--wine);color:white}
+.current-accent{font-size:12px;color:var(--green);font-weight:700;margin-left:4px}
+.swap-value{font-size:22px;font-weight:700;color:var(--wine);margin-top:4px;display:block}
+.swap-caption{font-size:12px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:13px;background:#fffdfa}
+th,td{padding:10px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f1ece4;color:#39343a;font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+.symbol{font-size:19px;font-weight:700;white-space:nowrap;color:#3f2837}
+.key-word{font-weight:600}
+.key-form{white-space:nowrap}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.table-wrap table{min-width:700px}
+.anchor-grid{display:flex;gap:8px;flex-wrap:wrap}
+.anchor-grid a{font-size:12px;background:#f1ece4;border-radius:999px;padding:5px 10px}
+details{background:#faf7f2;border:1px solid var(--line);border-radius:10px;padding:12px 15px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;color:#43343a}
+dl{display:grid;grid-template-columns:160px 1fr;gap:8px 16px}
+dt{font-weight:700;color:var(--wine)}
+dd{margin:0}
+ul,ol{padding-left:22px}
+li{margin:5px 0}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700}
+footer{text-align:center;background:#252a32;color:#f7f3ec;padding:24px;font-size:12px}
+@media(max-width:760px){.two-col,.three-col{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column;padding:16px 0}.hero{padding:35px 0 24px}.section-head h2{font-size:23px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:9px}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="index.html"><img src="../SHIVA.png" alt="">THE READING ROOM<small>SHIVA INSTITUTE OF ENGLISH</small></a>
+<nav><a href="index.html">Course directory</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Appendix A · British and American</div>
+<h1>The English sound chart</h1>
+<p>The symbols of this book’s British and American transcriptions, each with a key word and a link to the chapter that teaches the sound.</p>
+<div class="meta"><span class="pill">Written by Bharat Choudhary</span><span class="pill">Updated 1 December 2026</span><span class="pill">24 consonants</span><span class="pill">22 vowels and diphthongs</span></div>
+</div></div>
+<main class="wrap">
+<section id="how-to-use">
+<div class="section-head"><h2>How to use this chart</h2><span class="level">Reference guide</span></div>
+<div class="card">
+<p>This chart covers the symbols in this book’s British and American transcriptions. Each symbol has a key word, the transcription of that word, and a link to the chapter that teaches the sound. The symbols, their order and the key words follow the pronunciation guide of the Oxford Learner’s Dictionaries; the transcriptions are Oxford’s.</p>
+<div class="switch-row" role="group" aria-label="Choose accent for the three accent-dependent chart examples">
+<span class="switch-label">Show</span>
+<button class="accent-btn" type="button" data-accent="Br" aria-pressed="true">British English</button>
+<button class="accent-btn" type="button" data-accent="Am" aria-pressed="false">American English</button>
+<span class="current-accent" id="current-accent" aria-live="polite">Showing British English</span>
+</div>
+<div class="note"><strong>Accent switch:</strong> it changes three accent-dependent groups below: <em>got</em>, <em>go</em>, and the <em>near / hair / pure</em> group. Rows and passages that compare both accents always show Br and Am together. A form with no Br or Am label is the same in both accents.</div>
+<p class="small muted">Most key words use the same symbols in both accents and are therefore shown once. Oxford labels five symbols British English; their American alternatives are explained in the sections below.</p>
+<div class="anchor-grid">
+<a href="#consonants">Consonants</a><a href="#vowels">Vowels</a><a href="#diphthongs">Diphthongs</a><a href="#accent-only">Symbols for one accent</a><a href="#marks">The marks</a><a href="#weak-vowels">Weak vowels</a><a href="#syllabic">Syllabic l and n</a><a href="#weak-strong">Weak and strong forms</a><a href="#tap-glottal">Tap and glottal stop</a><a href="#rarer">Rarer symbols</a><a href="#check">Check yourself</a>
+</div>
+</div>
+</section>
+
+<section id="consonants">
+<div class="section-head"><h2>Consonants</h2><span class="level">Essential</span></div>
+<p>Oxford’s guide gives 24 consonant symbols. The third column uses Knight’s labels for the consonants of SSBE: voice, place and manner of articulation. The /h/ row needs a source note because Knight’s list of voice-place-manner labels leaves it out.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Symbol</th><th>Key word</th><th>Voice, place and manner</th><th>Teaching chapter</th></tr></thead>
+<tbody>
+<tr><td class="symbol">/p/</td><td class="key-word">pen</td><td>voiceless bilabial plosive</td><td><a href="plosives.html">Plosives</a></td></tr>
+<tr><td class="symbol">/b/</td><td class="key-word">bad</td><td>voiced bilabial plosive</td><td><a href="plosives.html">Plosives</a></td></tr>
+<tr><td class="symbol">/t/</td><td class="key-word">tea</td><td>voiceless alveolar plosive</td><td><a href="plosives.html">Plosives</a></td></tr>
+<tr><td class="symbol">/d/</td><td class="key-word">did</td><td>voiced alveolar plosive</td><td><a href="plosives.html">Plosives</a></td></tr>
+<tr><td class="symbol">/k/</td><td class="key-word">cat</td><td>voiceless velar plosive</td><td><a href="plosives.html">Plosives</a></td></tr>
+<tr><td class="symbol">/ɡ/</td><td class="key-word">get</td><td>voiced velar plosive</td><td><a href="plosives.html">Plosives</a></td></tr>
+<tr><td class="symbol">/tʃ/</td><td class="key-word">chain</td><td>voiceless postalveolar affricate</td><td><a href="affricates.html">Affricates</a></td></tr>
+<tr><td class="symbol">/dʒ/</td><td class="key-word">jam</td><td>voiced postalveolar affricate</td><td><a href="affricates.html">Affricates</a></td></tr>
+<tr><td class="symbol">/f/</td><td class="key-word">fall</td><td>voiceless labiodental fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/v/</td><td class="key-word">van</td><td>voiced labiodental fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/θ/</td><td class="key-word">thin</td><td>voiceless dental fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/ð/</td><td class="key-word">this</td><td>voiced dental fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/s/</td><td class="key-word">see</td><td>voiceless alveolar fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/z/</td><td class="key-word">zoo</td><td>voiced alveolar fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/ʃ/</td><td class="key-word">shoe</td><td>voiceless postalveolar fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/ʒ/</td><td class="key-word">vision</td><td>voiced postalveolar fricative</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/h/</td><td class="key-word">hat</td><td>Knight: voiceless, glottal (his list of labels omits /h/); Gut: voiceless glottal fricative; Carr: glottal fricative, taken to be voiceless</td><td><a href="fricatives.html">Fricatives</a></td></tr>
+<tr><td class="symbol">/m/</td><td class="key-word">man</td><td>voiced bilabial nasal</td><td><a href="nasals.html">Nasals</a></td></tr>
+<tr><td class="symbol">/n/</td><td class="key-word">now</td><td>voiced alveolar nasal</td><td><a href="nasals.html">Nasals</a></td></tr>
+<tr><td class="symbol">/ŋ/</td><td class="key-word">sing</td><td>voiced velar nasal</td><td><a href="nasals.html">Nasals</a></td></tr>
+<tr><td class="symbol">/l/</td><td class="key-word">leg</td><td>voiced alveolar lateral approximant</td><td><a href="approximants.html">Approximants</a></td></tr>
+<tr><td class="symbol">/r/</td><td class="key-word">red</td><td>voiced postalveolar approximant</td><td><a href="approximants.html">Approximants</a></td></tr>
+<tr><td class="symbol">/j/</td><td class="key-word">yes</td><td>voiced palatal approximant</td><td><a href="approximants.html">Approximants</a></td></tr>
+<tr><td class="symbol">/w/</td><td class="key-word">wet</td><td>voiced labial-velar approximant</td><td><a href="approximants.html">Approximants</a></td></tr>
+</tbody></table></div>
+<p class="small muted">Two further symbols, /x/ and the tilde used for nasalised vowels, are introduced under <a href="#rarer">Rarer symbols</a>.</p>
+</section>
+
+<section id="vowels">
+<div class="section-head"><h2>Vowels</h2><span class="level">Essential</span></div>
+<p>The guide lists monophthongs before diphthongs. A long vowel is represented by a vowel symbol followed by the length mark ː, as in /iː/ (Roach).</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Symbol</th><th>Key word</th><th>Note</th><th>Teaching chapter</th></tr></thead>
+<tbody>
+<tr><td class="symbol">/iː/</td><td class="key-word">see /siː/</td><td></td><td><a href="long-vowels.html">Long vowels</a></td></tr>
+<tr><td class="symbol">/i/</td><td class="key-word">happy /ˈhæpi/</td><td>Weak vowel; see <a href="#weak-vowels">below</a>.</td><td><a href="schwa-weak-vowels.html">Schwa and weak vowels</a></td></tr>
+<tr><td class="symbol">/ɪ/</td><td class="key-word">sit /sɪt/</td><td></td><td><a href="short-vowels.html">Short vowels</a></td></tr>
+<tr><td class="symbol">/e/</td><td class="key-word">ten /ten/</td><td></td><td><a href="short-vowels.html">Short vowels</a></td></tr>
+<tr><td class="symbol">/æ/</td><td class="key-word">cat /kæt/</td><td></td><td><a href="short-vowels.html">Short vowels</a></td></tr>
+<tr><td class="symbol">/ɑː/</td><td class="key-word">father <span class="key-form">Br/ˈfɑːðə(r)/ · Am/ˈfɑːðər/</span></td><td>Both accent forms are shown.</td><td><a href="long-vowels.html">Long vowels</a></td></tr>
+<tr><td class="symbol">/ɒ/</td><td class="key-word">got <span class="swap-value" data-accent-swap data-br="Br/ɡɒt/" data-am="Am/ɡɑːt/">Br/ɡɒt/</span></td><td>British English symbol; American English has /ɑː/ or /ɔː/ in these words (Oxford).</td><td><a href="short-vowels.html">Short vowels</a></td></tr>
+<tr><td class="symbol">/ɔː/</td><td class="key-word">saw /sɔː/</td><td></td><td><a href="long-vowels.html">Long vowels</a></td></tr>
+<tr><td class="symbol">/ʊ/</td><td class="key-word">put /pʊt/</td><td></td><td><a href="short-vowels.html">Short vowels</a></td></tr>
+<tr><td class="symbol">/u/</td><td class="key-word">actual /ˈæktʃuəl/</td><td>Weak vowel; see <a href="#weak-vowels">below</a>.</td><td><a href="schwa-weak-vowels.html">Schwa and weak vowels</a></td></tr>
+<tr><td class="symbol">/uː/</td><td class="key-word">too /tuː/</td><td></td><td><a href="long-vowels.html">Long vowels</a></td></tr>
+<tr><td class="symbol">/ʌ/</td><td class="key-word">cup /kʌp/</td><td></td><td><a href="short-vowels.html">Short vowels</a></td></tr>
+<tr><td class="symbol">/ɜː/</td><td class="key-word">fur <span class="key-form">Br/fɜː(r)/ · Am/fɜːr/</span></td><td>British and American forms shown together.</td><td><a href="long-vowels.html">Long vowels</a> · <a href="vowels-before-r.html">Vowels before r</a></td></tr>
+<tr><td class="symbol">/ə/</td><td class="key-word">about /əˈbaʊt/</td><td>Schwa.</td><td><a href="schwa-weak-vowels.html">Schwa and weak vowels</a></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="diphthongs">
+<div class="section-head"><h2>Diphthongs</h2><span class="level">Essential</span></div>
+<p>A diphthong is a movement or glide from one vowel to another (Roach); its symbol has two parts (Knight).</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Symbol</th><th>Key word</th><th>Note</th><th>Teaching chapter</th></tr></thead>
+<tbody>
+<tr><td class="symbol">/eɪ/</td><td class="key-word">say /seɪ/</td><td></td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+<tr><td class="symbol">/əʊ/</td><td class="key-word">go <span class="swap-value" data-accent-swap data-br="Br/ɡəʊ/" data-am="Am/ɡoʊ/">Br/ɡəʊ/</span></td><td>British guide symbol; this book prints /oʊ/ for the American form.</td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+<tr><td class="symbol">/aɪ/</td><td class="key-word">my /maɪ/</td><td></td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+<tr><td class="symbol">/ɔɪ/</td><td class="key-word">boy /bɔɪ/</td><td></td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+<tr><td class="symbol">/aʊ/</td><td class="key-word">now /naʊ/</td><td></td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+<tr><td class="symbol">/ɪə/</td><td class="key-word">near <span class="swap-value" data-accent-swap data-br="Br/nɪə(r)/" data-am="Am/nɪr/">Br/nɪə(r)/</span></td><td>British centring diphthong; American form has a simple vowel followed by /r/.</td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+<tr><td class="symbol">/eə/</td><td class="key-word">hair <span data-br="Br/heə(r)/" data-am="Am/her/" data-accent-swap>Br/heə(r)/</span></td><td>British centring diphthong; American form has a simple vowel followed by /r/.</td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+<tr><td class="symbol">/ʊə/</td><td class="key-word">pure <span data-br="Br/pjʊə(r)/" data-am="Am/pjʊr/" data-accent-swap>Br/pjʊə(r)/</span></td><td>British centring diphthong; American form has a simple vowel followed by /r/.</td><td><a href="diphthongs-triphthongs.html">Diphthongs</a></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="accent-only">
+<div class="section-head"><h2>Symbols for one accent</h2><span class="level">Essential</span></div>
+<p>Oxford labels five symbols British English. The American alternatives are given here alongside them so the comparison remains visible regardless of the switch setting.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Oxford label</th><th>British English</th><th>American English</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>British-only vowel</td><td>/ɒ/</td><td>/ɑː/ or /ɔː/ instead</td><td><em>got</em> Br/ɡɒt/ · Am/ɡɑːt/</td></tr>
+<tr><td>British-only diphthong</td><td>/əʊ/</td><td>/oʊ/ in this book’s transcription</td><td><em>go</em> Br/ɡəʊ/ · Am/ɡoʊ/</td></tr>
+<tr><td>British-only centring diphthong</td><td>/ɪə/</td><td>simple vowel + /r/</td><td><em>near</em> Br/nɪə(r)/ · Am/nɪr/</td></tr>
+<tr><td>British-only centring diphthong</td><td>/eə/</td><td>simple vowel + /r/</td><td><em>hair</em> Br/heə(r)/ · Am/her/</td></tr>
+<tr><td>British-only centring diphthong</td><td>/ʊə/</td><td>simple vowel + /r/</td><td><em>pure</em> Br/pjʊə(r)/ · Am/pjʊr/</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>/ɒ/:</strong> the vowel does not occur in American English. Words with British /ɒ/ have /ɑː/ or /ɔː/ in American English instead. Oxford’s example is <em>got</em>; <em>dog</em> is another.</li>
+<li><strong>/ɪə/, /eə/ and /ʊə/:</strong> these centring diphthongs are listed as British English only. American English has a simple vowel followed by /r/ in the same word positions.</li>
+<li><strong>/ʊə/:</strong> many British speakers use /ɔː/ instead, especially in common words such as <em>sure</em> (Oxford).</li>
+<li><strong>/əʊ/:</strong> Oxford’s guide labels this British English. Its American example <em>potato</em> uses oʊ. Oxford’s entries also print əʊ on the American side in some words; the source note for this chart says that two printed pronouncing dictionaries give American oʊ. This book therefore prints Am/ɡoʊ/ for <em>go</em>.</li>
+</ul>
+</section>
+
+<section id="marks">
+<div class="section-head"><h2>The marks</h2><span class="level">Essential</span></div>
+<div class="table-wrap"><table>
+<thead><tr><th>Mark</th><th>What it shows</th><th>Teaching chapter</th></tr></thead>
+<tbody>
+<tr><td class="symbol">ː</td><td>Length mark: two dots after a vowel symbol, as in /iː/ in <em>see</em>.</td><td><a href="long-vowels.html">Long vowels</a></td></tr>
+<tr><td class="symbol">ˈ</td><td>Primary stress mark immediately before the start of the stressed syllable: <em>happy</em> /ˈhæpi/, <em>about</em> /əˈbaʊt/. Carr notes that pronouncing dictionaries use this notation.</td><td><a href="word-stress.html">Word stress</a></td></tr>
+<tr><td class="symbol">(r)</td><td>In a British form, /r/ is pronounced when a vowel sound begins the next word directly after it.</td><td><a href="approximants.html">Approximants</a> · <a href="vowels-before-r.html">Vowels before r</a></td></tr>
+</tbody></table></div>
+<h3>The (r) symbol</h3>
+<p>In a British form, (r) means that /r/ is pronounced only if a vowel sound follows directly at the beginning of the next word, as in <em>far away</em>. Otherwise, the /r/ is left out. In American English, all the /r/ sounds are pronounced (Oxford).</p>
+<div class="two-col">
+<div class="accent-panel"><div class="kicker">British English</div><p><strong>fur</strong> Br/fɜː(r)/</p><p><strong>father</strong> Br/ˈfɑːðə(r)/</p></div>
+<div class="accent-panel"><div class="kicker">American English</div><p><strong>fur</strong> Am/fɜːr/</p><p><strong>father</strong> Am/ˈfɑːðər/</p></div>
+</div>
+<p class="small muted">Compare the two accents side by side. More: <a href="approximants.html">Where r is pronounced</a> and <a href="vowels-before-r.html">Vowels before r</a>.</p>
+</section>
+
+<section id="weak-vowels">
+<div class="section-head"><h2>The weak vowels i and u</h2><span class="level">Essential</span></div>
+<div class="two-col">
+<div class="card">
+<div class="symbol">/i/</div>
+<p>/iː/ and /ɪ/ must remain distinct, as in <em>heat</em> and <em>hit</em>. The weak vowel /i/, with no length mark, can be pronounced like either vowel or somewhere between them.</p>
+<p>In <em>happy</em> /ˈhæpi/, younger speakers often use a quality closer to /iː/, but short. Before /ə/, /i/ may also be realised as /j/ plus /ə/, as in <em>dubious</em> (Oxford).</p>
+</div>
+<div class="card">
+<div class="symbol">/u/</div>
+<p>/uː/ and /ʊ/ must remain distinct. The weak vowel /u/ varies between them, as in <em>actual</em> /ˈæktʃuəl/.</p>
+<p>Immediately before a consonant sound, /u/ may also be pronounced as /ə/, as in <em>stimulate</em> (Oxford).</p>
+</div>
+</div>
+<p>More: <a href="schwa-weak-vowels.html">Schwa and weak vowels</a>.</p>
+</section>
+
+<section id="syllabic">
+<div class="section-head"><h2>Syllabic l and n</h2><span class="level">Developing</span></div>
+<p>/l/ and /n/ can form a syllable by themselves, without a vowel. Oxford gives a syllabic /l/ in the usual pronunciation of <em>middle</em> and a syllabic /n/ in <em>sudden</em>.</p>
+<p>More: <a href="syllabic-consonants.html">Syllabic consonants</a>.</p>
+</section>
+
+<section id="weak-strong">
+<div class="section-head"><h2>Weak and strong forms</h2><span class="level">Developing</span></div>
+<p>Very common words such as <em>at</em>, <em>for</em> and <em>can</em> have two pronunciations. Oxford gives the usual weak pronunciation first. The strong form is used when the word is stressed and generally at the end of a sentence, as in <em>I’ll help if I can.</em></p>
+<p>More: <a href="strong-weak-forms.html">Strong and weak forms</a>.</p>
+</section>
+
+<section id="tap-glottal">
+<div class="section-head"><h2>The tap and the glottal stop</h2><span class="level">Developing</span></div>
+<div class="two-col">
+<div class="card">
+<h3>The tap, t̬</h3>
+<p>In American English, /t/ between two vowels may be produced quickly and voiced like a brief /d/ when the second vowel is unstressed. Oxford calls this a tap and gives t̬. In <em>potato</em>, the second /t/ can be tapped but the first cannot because of the stress pattern.</p>
+<p>British speakers do not generally use this word-internal pattern. Across words, as in <em>not only</em> and <em>what I</em>, British speakers may use taps too, though Oxford describes the effect as rather casual.</p>
+<p>More: <a href="plosives.html">Plosives</a>.</p>
+</div>
+<div class="card">
+<h3>The glottal stop, ʔ</h3>
+<p>In both British and American English, a /t/ at the end of a word or syllable may be realised as a glottal stop: a brief closure at the glottis. Oxford says the following sound must not be a vowel or a syllabic /l/.</p>
+<p><em>Football</em> and <em>button</em> may have a glottal stop; <em>bottle</em> and <em>better</em> do not in the described environments because of what follows /t/.</p>
+<p>More: <a href="plosives.html">Plosives</a>.</p>
+</div>
+</div>
+</section>
+
+<section id="rarer">
+<div class="section-head"><h2>Rarer symbols</h2><span class="level">Developing</span></div>
+<div class="two-col">
+<div class="card">
+<h3>/x/</h3>
+<p>A fricative found in Scottish <em>loch</em> and Irish <em>lough</em> (Oxford). Oxford gives <em>loch</em> as Br/lɒk/, /lɒx/ and Am/lɑːk/, /lɑːx/.</p>
+<p>More: <a href="fricatives.html">Fricatives</a>.</p>
+</div>
+<div class="card">
+<h3>Nasalised vowels</h3>
+<p>A tilde above a vowel, as in [ɒ̃], marks nasalisation. Such vowels may be retained in certain words borrowed from French, including <em>penchant</em> and <em>coq au vin</em> (Oxford).</p>
+<p>More: <a href="nasals.html">Nasals</a>.</p>
+</div>
+</div>
+</section>
+
+<section id="traps">
+<div class="section-head"><h2>Traps</h2><span class="level">Revision notes</span></div>
+<div class="card">
+<ul>
+<li><strong>/j/ is the first sound of <em>yes</em>.</strong> The first sound of <em>jam</em> is /dʒ/.</li>
+<li><strong>/i/ is not /ɪ/.</strong> The weak vowel at the end of <em>happy</em> has its own symbol, without a length mark; the vowel in <em>sit</em> is /ɪ/.</li>
+<li><strong>/ə/ is not /ʌ/.</strong> Schwa is the first vowel in <em>about</em>; the vowel in <em>cup</em> is /ʌ/.</li>
+<li><strong>(r) is not always silent.</strong> In British English, /r/ is pronounced when a vowel sound begins the next word directly after it, as in <em>far away</em>; otherwise it is omitted. American English pronounces all /r/ sounds (Oxford).</li>
+<li><strong>Do not mix accent labels.</strong> The five symbols Oxford labels British English do not become American symbols simply because the word has an American form.</li>
+</ul>
+</div>
+</section>
+
+<section id="check">
+<div class="section-head"><h2>Check yourself</h2><span class="level">Essential review</span></div>
+<ol>
+<li><strong>Which symbol represents the first sound of <em>yes</em>?</strong><details><summary>Answer</summary><p>/j/. The first sound of <em>jam</em> is /dʒ/.</p></details></li>
+<li><strong>Which five symbols does Oxford’s guide label British English?</strong><details><summary>Answer</summary><p>/ɒ/, /əʊ/, /ɪə/, /eə/ and /ʊə/.</p></details></li>
+<li><strong>What does (r) in a British form tell you?</strong><details><summary>Answer</summary><p>The /r/ is pronounced only if a vowel sound follows directly at the beginning of the next word, as in <em>far away</em>.</p></details></li>
+<li><strong>How does /i/ in <em>happy</em> differ from /iː/ and /ɪ/?</strong><details><summary>Answer</summary><p>It is a weak vowel that can vary between those qualities or somewhere in between. Younger speakers may use a quality closer to /iː/, but short.</p></details></li>
+<li><strong>Give Knight’s three labels for /ŋ/.</strong><details><summary>Answer</summary><p>Voiced velar nasal.</p></details></li>
+</ol>
+</section>
+
+<section id="sources">
+<div class="section-head"><h2>Sources and method</h2><span class="level">Reference notes</span></div>
+<div class="card">
+<p><strong>Symbols and key words.</strong> Oxford Learner’s Dictionaries, <a href="https://www.oxfordlearnersdictionaries.com/about/pronunciation_english" target="_blank" rel="noopener">pronunciation guide</a> for the English and Academic English dictionaries, and word entries. The chart keeps the guide’s symbol order and key words.</p>
+<p><strong>Phonetics books.</strong> Rachael-Anne Knight, <em>Phonetics: A Coursebook</em> (Cambridge University Press, 2012), for voice, place and manner labels; Philip Carr, <em>English Phonetics and Phonology: An Introduction</em>, 2nd ed. (Wiley-Blackwell, 2013); Ulrike Gut, <em>Introduction to English Phonetics and Phonology</em> (Peter Lang, 2009).</p>
+<p><strong>Transcriptions.</strong> A word shown once without an accent label has the same form in both accents. Br and Am forms are Oxford’s, compared by eye with two printed pronouncing dictionaries. One change is made for <em>go</em>: Oxford entries sometimes print əʊ for American English as well, while the guide labels əʊ British English and the printed dictionaries give American oʊ; this chart therefore prints Am/ɡoʊ/.</p>
+<p><strong>Audio.</strong> This appendix has no recordings yet. Sound will be added only from human recordings a person has listened to.</p>
+<p><strong>Example words.</strong> Key words are taken from Oxford’s guide or from examples included in its notes.</p>
+</div>
+</section>
+<div class="two-col">
+<a class="card" href="narrow-transcription.html">← Narrow transcription and diacritics</a>
+<a class="card" href="index.html#appendices">English Pronunciation for All: contents →</a>
+</div>
+</main>
+<footer>THE READING ROOM · SHIVA INSTITUTE OF ENGLISH<br>English Pronunciation for All · British and American English</footer>
+<script>
+(function(){
+ const buttons=[...document.querySelectorAll("[data-accent]")];
+ const fields=[...document.querySelectorAll("[data-accent-swap]")];
+ const label=document.getElementById("current-accent");
+ function setAccent(accent){
+   buttons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.accent===accent)));
+   fields.forEach(field=>{field.textContent=accent==="Am"?field.dataset.am:field.dataset.br;});
+   label.textContent=accent==="Am"?"Showing American English":"Showing British English";
+ }
+ buttons.forEach(button=>button.addEventListener("click",()=>setAccent(button.dataset.accent)));
+ setAccent("Br");
+})();
+</script>
+</body></html>
