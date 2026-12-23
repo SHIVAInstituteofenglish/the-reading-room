@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-23T08:35:17.862884+00:00",
-  "commit": "b13c27710b2e5f9f1e83cafdd834b908bbb52a55",
-  "html_pages_scanned": 1243,
+  "generated_utc": "2026-12-23T14:07:28.847702+00:00",
+  "commit": "e0fd660b80c2bf5619e2df14534d2b4f53dd3161",
+  "html_pages_scanned": 1245,
   "question_blocks_extracted": 1147,
   "pages": [
     {
@@ -269,6 +269,23 @@
       ]
     },
     {
+      "path": "literary-history/authors/emily-dickinson.html",
+      "title": "Emily Dickinson | SHIVA Reading Room",
+      "period": "American Literature",
+      "publication_year": 1890,
+      "headings": [
+        "Emily Dickinson",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
       "path": "hawthorne-study/f-o-matthiessen.html",
       "title": "F. O. Matthiessen | Nathaniel Hawthorne Study | The Reading Room",
       "period": "American Literature",
@@ -393,23 +410,6 @@
       ]
     },
     {
-      "path": "literary-history/authors/emily-dickinson.html",
-      "title": "Emily Dickinson | SHIVA Reading Room",
-      "period": "American Literature",
-      "publication_year": null,
-      "headings": [
-        "Emily Dickinson",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "Poems (1890, posthumous)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
       "path": "literary-history/authors/ernest-hemingway.html",
       "title": "Ernest Hemingway | SHIVA Reading Room",
       "period": "American Literature",
@@ -418,11 +418,11 @@
         "Ernest Hemingway",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Sun Also Rises (1926)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -7240,6 +7240,23 @@
       ]
     },
     {
+      "path": "literary-history/authors/federico-garcia-lorca.html",
+      "title": "Federico García Lorca | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1921,
+      "headings": [
+        "Federico García Lorca",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
       "path": "literary-history/authors/dylan-thomas.html",
       "title": "Dylan Thomas | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -9311,11 +9328,11 @@
         "Elizabeth Rowe",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Poems on Several Occasions (1696)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9328,11 +9345,11 @@
         "Ernst Toller",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Man and the Masses (1920)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9345,11 +9362,11 @@
         "Erwin Piscator",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Political Theatre (1929)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9379,11 +9396,11 @@
         "Eugène Ionesco",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Bald Soprano (1950)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9422,6 +9439,23 @@
       ]
     },
     {
+      "path": "literary-history/authors/f-r-leavis.html",
+      "title": "F. R. Leavis | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "F. R. Leavis",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
       "path": "literary-history/authors/f-scott-fitzgerald.html",
       "title": "F. Scott Fitzgerald | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -9448,23 +9482,6 @@
         "Biography and literary significance",
         "Major work and publication chronology",
         "Naqsh-e-Faryadi (1941)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/federico-garcia-lorca.html",
-      "title": "Federico García Lorca | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Federico García Lorca",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "1933",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
@@ -12130,11 +12147,11 @@
         "Émile Zola",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Germinal (1885)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -18157,6 +18174,22 @@
       ]
     },
     {
+      "path": "writers-works-encyclopedia/british-poetry-memory-lab.html",
+      "title": "British Poetry: Works, Years & Memory Lab | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": 1789,
+      "headings": [
+        "British Poetry Works, Years & Memory Lab",
+        "How to remember poetry chronology",
+        "Chronological poet & work cards",
+        "Chronology at a glance",
+        "Flashcard trainer",
+        "Quick chronology challenge",
+        "Mnemonic games & revision routines",
+        "Editorial and date policy"
+      ]
+    },
+    {
       "path": "prose-reading-room/olaudah-equiano-interesting-narrative.html",
       "title": "Olaudah Equiano — The Interesting Narrative of the Life of Olaudah Equiano | SHIVA Reading Room",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
@@ -22417,6 +22450,26 @@
       ]
     },
     {
+      "path": "literary-history/authors/emily-bronte.html",
+      "title": "Emily Brontë | The Reading Room",
+      "period": "Victorian (1832–1901)",
+      "publication_year": 1847,
+      "headings": [
+        "Emily Brontë",
+        "Biography and literary significance",
+        "Publications in chronological order",
+        "Poems by Currer, Ellis, and Acton Bell",
+        "Wuthering Heights",
+        "The Complete Poems of Emily Jane Brontë",
+        "Bibliography at a glance",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources"
+      ]
+    },
+    {
       "path": "prose-reading-room/emily-bronte-wuthering-heights.html",
       "title": "Emily Brontë — Wuthering Heights | SHIVA Institute of English",
       "period": "Victorian (1832–1901)",
@@ -22669,19 +22722,6 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
-      ]
-    },
-    {
-      "path": "literary-history/authors/emily-bronte.html",
-      "title": "Emily Brontë | The Reading Room",
-      "period": "Victorian (1832–1901)",
-      "publication_year": null,
-      "headings": [
-        "Emily Brontë",
-        "Biography and literary significance",
-        "Publications in chronological order",
-        "Wuthering Heights",
-        "Bibliography at a glance"
       ]
     },
     {
