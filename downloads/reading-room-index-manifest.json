@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-23T07:55:45.350339+00:00",
-  "commit": "a2746cdbb7780d9f94ef70eff391dd38c4f52164",
-  "html_pages_scanned": 1224,
-  "question_blocks_extracted": 1117,
+  "generated_utc": "2026-12-23T08:35:17.862884+00:00",
+  "commit": "b13c27710b2e5f9f1e83cafdd834b908bbb52a55",
+  "html_pages_scanned": 1243,
+  "question_blocks_extracted": 1147,
   "pages": [
     {
       "path": "hawthorne-study/my-kinsman-major-molineux.html",
@@ -383,11 +383,12 @@
         "Edgar Allan Poe",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Raven (1845)",
+        "“The Raven” (1845)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -4310,6 +4311,26 @@
       ]
     },
     {
+      "path": "85-five-minute-revision-indian-ocean-diaspora-cinema-film-adaptation-popular-culture-visual-representation.html",
+      "title": "Module 85 | Indian Ocean Diaspora Cinema, Film Adaptation and Visual Representation | SHIVA Institute of English",
+      "period": "Indian Writing",
+      "publication_year": 2014,
+      "headings": [
+        "THE READING ROOM",
+        "01 READ — Core concepts, films and critical contexts",
+        "1. Cinema as a diasporic cultural form",
+        "2. A Pacific comparison: The Land Has Eyes (2004)",
+        "3. Indo-Caribbean music, film and transoceanic popular culture",
+        "4. Documentary, music and cultural memory",
+        "5. Adaptation and visual representation",
+        "6. Critical anchors for examination",
+        "02 SPEAK — Oral recall and mnemonic",
+        "03 LINK — Connect writers, concepts and previous modules",
+        "04 COVER — Closed-book retrieval",
+        "05 TEST — Five UGC NET-style MCQs"
+      ]
+    },
+    {
       "path": "prose-reading-room/amitav-ghosh-shadow-lines-antique-land.html",
       "title": "Amitav Ghosh | Indian and South Asian Prose | The Reading Room",
       "period": "Indian Writing",
@@ -4338,12 +4359,19 @@
       "headings": [
         "Arun Kolatkar",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1976",
+        "Major works and publication chronology",
+        "Jejuri (1976)",
+        "Arun Kolatkarchyā Kavita (1976)",
+        "Bhijki Vahi (A Soaked Notebook) (2003/2004)",
+        "Kala Ghoda Poems (2004)",
+        "Sarpa Satra (2004)",
+        "The Boatride and Other Poems (2008)",
+        "Collected Poems in English (2010)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -5205,6 +5233,199 @@
         "LINK — Connect the Texts and Concepts",
         "COVER — Closed-Book Retrieval",
         "TEST — Five UGC NET-Style MCQs"
+      ]
+    },
+    {
+      "path": "86-five-minute-revision-indian-ocean-diaspora-translation-transnational-publishing-global-reception.html",
+      "title": "Module 86 | Indian Ocean Diaspora Translation, Publishing and Global Reception | SHIVA Institute of English",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "01 READ — Concepts, writers and publishing routes",
+        "1. Translation is cultural negotiation",
+        "2. Peter Hawkins: linguistic strategies in the Francophone Indian Ocean",
+        "3. Khal Torabully and the translation of Coolitude",
+        "4. Transnational publishing and literary gatekeeping",
+        "5. Reception, paratext and the global literary marketplace",
+        "6. Critical framework and examination vocabulary",
+        "02 SPEAK — Oral recall and mnemonic",
+        "03 LINK — Connect concepts and previous modules",
+        "04 COVER — Closed-book retrieval",
+        "05 TEST — Five UGC NET-style MCQs"
+      ]
+    },
+    {
+      "path": "87-five-minute-revision-indian-ocean-diaspora-literary-prizes-canon-academic-institutions-global-recognition.html",
+      "title": "Module 87 | Indian Ocean Diaspora Prizes, Canon Formation and Global Recognition | SHIVA Institute of English",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "01 READ — Prizes, institutions and the making of literary value",
+        "1. What is canon formation?",
+        "2. The Indianocéanie Prize: a regional Indian Ocean literary initiative",
+        "3. Ananda Devi: international recognition for a Mauritian writer",
+        "4. M. G. Vassanji and the relationship between awards and reception",
+        "5. Academic institutions and the production of knowledge",
+        "6. Critical vocabulary: recognition, gatekeeping and literary value",
+        "02 SPEAK — Oral recall and mnemonic",
+        "03 LINK — Connect prizes, translation and literary circulation",
+        "04 COVER — Closed-book retrieval",
+        "05 TEST — Five UGC NET-style MCQs"
+      ]
+    },
+    {
+      "path": "88-five-minute-revision-indian-ocean-diaspora-comparative-literary-historiography-regional-canons-future-diaspora-studies.html",
+      "title": "Module 88 | Indian Ocean Diaspora: Comparative Literary Historiography and Regional Canons | SHIVA Institute of English",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "01 READ — Rethinking literary history across the ocean",
+        "1. What is comparative literary historiography?",
+        "2. Isabel Hofmeyr: the Indian Ocean as a comparative method",
+        "3. Indian Ocean literary circularities and networked histories",
+        "4. Beyond a predictable super-canon",
+        "5. Oceanic comparativism and the world-literature frame",
+        "6. Future directions: archives, methods and ethical comparison",
+        "02 SPEAK — Oral recall and mnemonic",
+        "03 LINK — Connect the full revision sequence",
+        "04 COVER — Closed-book retrieval",
+        "05 TEST — Five UGC NET-style MCQs"
+      ]
+    },
+    {
+      "path": "89-five-minute-revision-indian-ocean-diaspora-ugc-net-master-revision-chronology-authors-texts-critical-concepts.html",
+      "title": "Module 89 | Indian Ocean Diaspora Literature — UGC NET Master Revision | SHIVA Institute of English",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "Indian Ocean Diaspora Literature",
+        "1. READ — Master Revision",
+        "A. Chronology and historical frames",
+        "B. Authors, regions and anchor texts",
+        "C. Critical concepts: learn the distinction",
+        "D. Critical scholarship and high-yield pairings",
+        "E. Exam method: avoid common confusions",
+        "2. SPEAK — Oral Recall",
+        "3. LINK — Comparative Connections",
+        "4. COVER — Closed-Book Retrieval",
+        "5. TEST — UGC NET-Style MCQs"
+      ]
+    },
+    {
+      "path": "90-five-minute-revision-indian-ocean-diaspora-ugc-net-practice-pyqs-assertion-reason-chronology-matching.html",
+      "title": "Module 90 | Indian Ocean Diaspora Literature — UGC NET Practice | SHIVA Institute of English",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "Indian Ocean Diaspora Literature",
+        "1. READ — Exam Strategy and Evidence Bank",
+        "A. Core author–text–context bank",
+        "B. Chronology anchors",
+        "C. Concepts that exam questions distinguish",
+        "D. How to approach question formats",
+        "2. SPEAK — One-Minute Exam Recall",
+        "3. LINK — Cross-Module Revision",
+        "4. COVER — Closed-Book Practice",
+        "5. TEST — Five UGC NET-Style Questions"
+      ]
+    },
+    {
+      "path": "91-five-minute-revision-indian-ocean-diaspora-100-question-grand-mock-test.html",
+      "title": "Module 91 | Indian Ocean Diaspora Literature — 100-Question Grand Mock | SHIVA Institute of English",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "Indian Ocean Diaspora Literature",
+        "1. READ — Mock Test Instructions",
+        "Coverage map",
+        "2. SPEAK — Pre-Test Recall",
+        "3. LINK — Topic Connections",
+        "4. COVER — Closed-Book Challenge",
+        "5. TEST — 100-Question Grand Mock"
+      ]
+    },
+    {
+      "path": "92-five-minute-revision-indian-ocean-diaspora-advanced-critical-theory-research-scholars-100q.html",
+      "title": "Module 92 | Advanced Indian Ocean Diaspora Literature | SHIVA Reading Room",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "Indian Ocean Diaspora Literature",
+        "1. READ — Advanced Critical Revision",
+        "High-value distinctions",
+        "2. SPEAK — Scholar–Concept Recall",
+        "3. LINK — Comparative Research Pathways",
+        "4. COVER — Closed-Book Challenge",
+        "5. TEST — 100 Advanced Questions"
+      ]
+    },
+    {
+      "path": "93-five-minute-revision-indian-ocean-diaspora-case-based-literary-extracts-critical-interpretation.html",
+      "title": "Module 93 | Indian Ocean Diaspora Literature",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "INDIAN OCEAN DIASPORA LITERATURE",
+        "01 READ — Interpret Text and Context",
+        "Case-study clusters",
+        "Critical cautions",
+        "02 SPEAK — Oral Recall",
+        "03 LINK — Scholars and Critical Concepts",
+        "04 COVER — Closed-Book Retrieval",
+        "05 TEST — 100 Case-Based Questions"
+      ]
+    },
+    {
+      "path": "94-five-minute-revision-indian-ocean-diaspora-comparative-extracts-assertion-reason-matching-chronology.html",
+      "title": "Module 94 | Indian Ocean Diaspora Comparative Challenge",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "INDIAN OCEAN DIASPORA LITERATURE",
+        "01 READ — Comparative Method",
+        "Four examination formats",
+        "Critical distinctions",
+        "02 SPEAK — Oral Comparison",
+        "03 LINK — Scholars, Works and Concepts",
+        "04 COVER — Closed-Book Retrieval",
+        "05 TEST — 100-Question UGC NET Challenge"
+      ]
+    },
+    {
+      "path": "95-five-minute-revision-indian-ocean-diaspora-master-revision-test-100-mixed-questions-literary-chronology-final-ugc-net-assessment.html",
+      "title": "Module 95 | The Reading Room",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "History, texts, regions and critical vocabulary",
+        "Chronology checkpoints",
+        "Oral recall",
+        "Connect writers and theories",
+        "Closed-book retrieval",
+        "100-question UGC NET master assessment"
+      ]
+    },
+    {
+      "path": "96-five-minute-revision-indian-ocean-diaspora-final-ugc-net-pyq-style-assertion-reason-comparative-analysis.html",
+      "title": "Module 96 | The Reading Room",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "Exam approach: PYQ patterns, not invented PYQs",
+        "High-value distinctions",
+        "Oral defence of an answer",
+        "Comparative literary analysis",
+        "Closed-book retrieval",
+        "100-question final practice set"
       ]
     },
     {
@@ -6079,6 +6300,34 @@
       ]
     },
     {
+      "path": "literary-history/authors/d-h-lawrence.html",
+      "title": "D. H. Lawrence | SHIVA Reading Room",
+      "period": "Modernism / Early Twentieth Century (1901–1945)",
+      "publication_year": 1928,
+      "headings": [
+        "D. H. Lawrence",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "The White Peacock (1911)",
+        "The Trespasser (1912)",
+        "Sons and Lovers (1913)",
+        "The Rainbow (1915)",
+        "Women in Love (1920)",
+        "The Lost Girl (1920)",
+        "Aaron's Rod (1922)",
+        "Kangaroo (1923)",
+        "The Plumed Serpent (1926)",
+        "Lady Chatterley's Lover (1928)",
+        "Studies in Classic American Literature (1923)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
+      ]
+    },
+    {
       "path": "literary-criticism/virginia-woolf.html",
       "title": "Virginia Woolf | Feminist Literary Criticism & Modernism | The Reading Room",
       "period": "Modernism / Early Twentieth Century (1901–1945)",
@@ -6134,23 +6383,6 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
-      ]
-    },
-    {
-      "path": "literary-history/authors/d-h-lawrence.html",
-      "title": "D. H. Lawrence | SHIVA Reading Room",
-      "period": "Modernism / Early Twentieth Century (1901–1945)",
-      "publication_year": null,
-      "headings": [
-        "D. H. Lawrence",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "Sons and Lovers (1913)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
       ]
     },
     {
@@ -6708,29 +6940,26 @@
       ]
     },
     {
-      "path": "literary-history/authors/beowulf.html",
-      "title": "Anonymous Beowulf Poet | The Reading Room",
-      "period": "Old English / Anglo-Saxon (c. 450–1066)",
-      "publication_year": null,
-      "headings": [
-        "Anonymous Beowulf Poet",
-        "Biography and literary significance",
-        "Publications in chronological order",
-        "Beowulf",
-        "Bibliography at a glance"
-      ]
-    },
-    {
       "path": "literary-history/authors/bede.html",
-      "title": "Bede | The Reading Room",
+      "title": "Bede (The Venerable Bede) | SHIVA Reading Room",
       "period": "Old English / Anglo-Saxon (c. 450–1066)",
       "publication_year": null,
       "headings": [
-        "Bede",
+        "Bede (The Venerable Bede)",
         "Biography and literary significance",
-        "Publications in chronological order",
-        "Ecclesiastical History of the English People",
-        "Bibliography at a glance"
+        "Major works and publication chronology",
+        "Historia ecclesiastica gentis Anglorum (Ecclesiastical History of the English People) (Completed c. 731)",
+        "Historia abbatum (Lives of the Abbots) (c. 716)",
+        "De temporum ratione (The Reckoning of Time) (725)",
+        "De natura rerum (On the Nature of Things) (c. 703)",
+        "Commentaries and biblical exegesis (8th century)",
+        "Bede's Death Song (Before 735)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -6766,19 +6995,6 @@
       ]
     },
     {
-      "path": "literary-history/authors/caedmon.html",
-      "title": "Caedmon | The Reading Room",
-      "period": "Old English / Anglo-Saxon (c. 450–1066)",
-      "publication_year": null,
-      "headings": [
-        "Caedmon",
-        "Biography and literary significance",
-        "Publications in chronological order",
-        "Hymn",
-        "Bibliography at a glance"
-      ]
-    },
-    {
       "path": "literary-history/works/cynewulf-1.html",
       "title": "Christ II (The Ascension) | The Reading Room",
       "period": "Old English / Anglo-Saxon (c. 450–1066)",
@@ -6802,6 +7018,26 @@
         "Christ II (The Ascension)",
         "Juliana",
         "Bibliography at a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/caedmon.html",
+      "title": "Cædmon | SHIVA Reading Room",
+      "period": "Old English / Anglo-Saxon (c. 450–1066)",
+      "publication_year": null,
+      "headings": [
+        "Cædmon",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Cædmon's Hymn (7th century; recorded by Bede c. 731)",
+        "Biblical poems attributed to the Cædmonian tradition (Attribution disputed)",
+        "Other religious verse (Lost / uncertain)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -6944,6 +7180,42 @@
       ]
     },
     {
+      "path": "literary-history/authors/beowulf.html",
+      "title": "The Beowulf Poet (Anonymous) | SHIVA Reading Room",
+      "period": "Old English / Anglo-Saxon (c. 450–1066)",
+      "publication_year": null,
+      "headings": [
+        "The Beowulf Poet (Anonymous)",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Beowulf (Composition date disputed; manuscript c. 1000)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
+      ]
+    },
+    {
+      "path": "literary-history/authors/edward-gibbon.html",
+      "title": "Edward Gibbon | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1776,
+      "headings": [
+        "Edward Gibbon",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "The History of the Decline and Fall of the Roman Empire (1776–88)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
       "path": "literary-history/authors/alexander-pushkin.html",
       "title": "Alexander Pushkin | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -6968,6 +7240,49 @@
       ]
     },
     {
+      "path": "literary-history/authors/dylan-thomas.html",
+      "title": "Dylan Thomas | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1934,
+      "headings": [
+        "Dylan Thomas",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and source pathways",
+        "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/c-l-r-james.html",
+      "title": "C. L. R. James | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1938,
+      "headings": [
+        "C. L. R. James",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "The Life of Captain Cipriani (1932)",
+        "Minty Alley (1936)",
+        "World Revolution 1917–1936 (1937)",
+        "The Black Jacobins: Toussaint L'Ouverture and the San Domingo Revolution (1938)",
+        "Notes on Dialectics: Hegel, Marx, Lenin (1948)",
+        "American Civilization (written 1950; published later)",
+        "Mariners, Renegades and Castaways (1953)",
+        "Beyond a Boundary (1963)",
+        "A History of Pan-African Revolt (1969)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
+      ]
+    },
+    {
       "path": "literary-history/authors/alan-paton.html",
       "title": "Alan Paton | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -6989,6 +7304,120 @@
         "UGC NET English revision points",
         "Further reading and verification",
         "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/badal-sircar.html",
+      "title": "Badal Sircar | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1965,
+      "headings": [
+        "Badal Sircar",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Ebong Indrajit (And Indrajit) (Written 1963; published/performed 1965)",
+        "Baki Itihas (The Remaining History) (1965)",
+        "Pralap (1966)",
+        "Pagla Ghoda (Mad Horse) (1967)",
+        "Shesh Naai (1969)",
+        "Michhil (Procession) (1970s)",
+        "Bhoma (1970s)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
+      ]
+    },
+    {
+      "path": "literary-history/authors/ayi-kwei-armah.html",
+      "title": "Ayi Kwei Armah | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1968,
+      "headings": [
+        "Ayi Kwei Armah",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "The Beautyful Ones Are Not Yet Born (1968)",
+        "Fragments (1970)",
+        "Why Are We So Blest? (1972)",
+        "Two Thousand Seasons (1973)",
+        "The Healers (1978)",
+        "Osiris Rising (1995)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
+      ]
+    },
+    {
+      "path": "literary-history/authors/e-m-forster.html",
+      "title": "E. M. Forster | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1971,
+      "headings": [
+        "E. M. Forster",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "A Passage to India (1924)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/ben-okri.html",
+      "title": "Ben Okri | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1991,
+      "headings": [
+        "Ben Okri",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Flowers and Shadows (1980)",
+        "The Landscapes Within (1981)",
+        "Incidents at the Shrine (1986)",
+        "Stars of the New Curfew (1988)",
+        "The Famished Road (1991)",
+        "An African Elegy (1992)",
+        "Songs of Enchantment (1993)",
+        "Astonishing the Gods (1995)",
+        "Infinite Riches (1998)",
+        "The Freedom Artist (2019)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
+      ]
+    },
+    {
+      "path": "literary-history/authors/bama.html",
+      "title": "Bama | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1992,
+      "headings": [
+        "Bama",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Karukku (1992)",
+        "Sangati (1994)",
+        "Kisumbukkaran (1996)",
+        "Vanmam (2002)",
+        "Oru Tattvum Erumaiyum (Children's writing)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -7685,12 +8114,22 @@
       "headings": [
         "Amitav Ghosh",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
+        "The Circle of Reason (1986)",
         "The Shadow Lines (1988)",
+        "In an Antique Land (1992)",
+        "The Calcutta Chromosome (1995)",
+        "The Glass Palace (2000)",
+        "The Hungry Tide (2004)",
+        "Sea of Poppies (2008)",
+        "River of Smoke (2011; Flood of Fire)",
+        "The Great Derangement (2016)",
+        "Gun Island (2019; Jungle Nama)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7702,12 +8141,22 @@
       "headings": [
         "Amos Tutuola",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "The Palm-Wine Drinkard (1952)",
+        "Major works and publication chronology",
+        "The Palm-Wine Drinkard and His Dead Palm-Wine Tapster in the Deads’ Town (1952)",
+        "My Life in the Bush of Ghosts (1954)",
+        "Simbi and the Satyr of the Dark Jungle (1955)",
+        "The Brave African Huntress (1958)",
+        "The Feather Woman of the Jungle (1962)",
+        "Ajaiyi and His Inherited Poverty (1967)",
+        "The Witch-Herbalist of the Remote Town (1981)",
+        "Yoruba Folktales (1986)",
+        "Pauper, Brawler, and Slanderer (1987)",
+        "The Village Witch Doctor and Other Stories (1990)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7719,12 +8168,19 @@
       "headings": [
         "Amrita Pritam",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
+        "Amrit Lehran (1936)",
+        "Lok Peed (1944)",
+        "Sunehade (1955)",
         "Pinjar (1950)",
+        "Rasidi Ticket (1976)",
+        "Kagaz te Canvas (1981)",
+        "Selected poems and prose (Various dates)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7736,12 +8192,15 @@
       "headings": [
         "Andal",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Tiruppavai (early medieval period)",
+        "Major works and publication chronology",
+        "Tiruppavai (30 verses)",
+        "Nachiyar Tirumoli (14 decades / 143 verses)",
+        "Nalayira Divya Prabandham (Compilation tradition)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7753,12 +8212,19 @@
       "headings": [
         "Andrew Marvell",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "To His Coy Mistress (published 1681)",
+        "Major works and publication chronology",
+        "‘An Horatian Ode upon Cromwell’s Return from Ireland’ (1650)",
+        "‘To His Coy Mistress’ (Written c. 1650s; published 1681)",
+        "‘The Garden’ (Published 1681)",
+        "‘Upon Appleton House, to my Lord Fairfax’ (Published 1681)",
+        "‘The Definition of Love’ (Published 1681)",
+        "Miscellaneous Poems (1681)",
+        "‘Last Instructions to a Painter’ (1667)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7770,12 +8236,22 @@
       "headings": [
         "Angela Carter",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "The Bloody Chamber (1979)",
+        "Major works and publication chronology",
+        "Shadow Dance (1966)",
+        "The Magic Toyshop (1967)",
+        "Heroes and Villains (1969)",
+        "The Infernal Desire Machines of Doctor Hoffman (1972)",
+        "The Passion of New Eve (1977)",
+        "The Sadeian Woman (1979)",
+        "The Bloody Chamber and Other Stories (1979)",
+        "Nights at the Circus (1984)",
+        "Black Venus (1985)",
+        "Wise Children (1991)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7787,12 +8263,21 @@
       "headings": [
         "Anna Laetitia Barbauld",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
         "Poems (1773)",
+        "Miscellaneous Pieces in Prose (1773)",
+        "Lessons for Children (1778–1779)",
+        "Hymns in Prose for Children (1781)",
+        "An Address to the Opposers of the Repeal of the Corporation and Test Acts (1790)",
+        "Epistle to William Wilberforce (1791)",
+        "Evenings at Home (1792–1796)",
+        "The British Novelists (1810)",
+        "Eighteen Hundred and Eleven (1812)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7804,12 +8289,20 @@
       "headings": [
         "Anna Seward",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Elegy on Captain Cook (1780)",
+        "Major works and publication chronology",
+        "Elegy on Captain Cook; to which is added An Ode to the Sun (1780)",
+        "Monody on the Death of Major André (1781)",
+        "Louisa: A Poetical Novel in Four Epistles (1784)",
+        "Llangollen Vale, with Other Poems (1796)",
+        "Original Sonnets on Various Subjects; and Odes Paraphrased from Horace (1799)",
+        "Memoirs of the Life of Dr. Darwin (1804)",
+        "The Poetical Works of Anna Seward (1810)",
+        "Letters of Anna Seward (1811)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7821,12 +8314,19 @@
       "headings": [
         "Anne Finch",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "The Spleen; A Nocturnal Reverie",
+        "Major works and publication chronology",
+        "‘The Introduction’ (published 1713)",
+        "‘A Nocturnal Reverie’ (published 1713)",
+        "‘The Spleen’ (published 1701; revised 1713)",
+        "‘The Petition for an Absolute Retreat’ (published 1713)",
+        "‘Adam Pos’d’ (published 1713)",
+        "Miscellany Poems, on Several Occasions (1713)",
+        "‘The Bird and the Arras’ (published 1713)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7838,12 +8338,41 @@
       "headings": [
         "Anne Killigrew",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Poems (1686)",
+        "Major works and publication chronology",
+        "‘Alexandreis’ (published 1686)",
+        "‘Upon the saying that my verses were made by another’ (published 1686)",
+        "‘On the Birth-Day of Queen Catherine’ (published 1686)",
+        "‘A Pastoral Dialogue’ (published 1686)",
+        "‘To the Queen’ (published 1686)",
+        "Poems by Mrs. Anne Killigrew (1686)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
+        "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/burgess.html",
+      "title": "Anthony Burgess | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "Anthony Burgess",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "A Clockwork Orange (1962)",
+        "The Wanting Seed (1962)",
+        "Nothing Like the Sun (1964)",
+        "Enderby quartet (1963–1984)",
+        "Earthly Powers (1980)",
+        "A Dead Man in Deptford (1993)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7855,12 +8384,19 @@
       "headings": [
         "Anthony Trollope",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
+        "The Warden (1855)",
+        "Barchester Towers (1857)",
+        "Doctor Thorne (1858)",
+        "Framley Parsonage (1861)",
+        "The Eustace Diamonds (1871–1873)",
         "The Way We Live Now (1875)",
+        "Autobiography (1883)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7872,12 +8408,19 @@
       "headings": [
         "Anton Chekhov",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1896",
+        "Major works and publication chronology",
+        "The Steppe (1888)",
+        "A Dreary Story (1889)",
+        "The Seagull (1896)",
+        "Uncle Vanya (1897)",
+        "Three Sisters (1901)",
+        "The Cherry Orchard (1904)",
+        "The Lady with the Dog (1899)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7889,12 +8432,18 @@
       "headings": [
         "Antonin Artaud",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
+        "Tric-trac du ciel (Heavenly Backgammon) (1923)",
+        "The Seashell and the Clergyman (1928)",
+        "The Theatre of Cruelty: First Manifesto (1932)",
+        "The Cenci (Les Cenci) (1935)",
         "The Theatre and Its Double (1938)",
+        "To Have Done with the Judgment of God (1947)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7906,12 +8455,44 @@
       "headings": [
         "Aristophanes",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "5th century BCE",
+        "Major works and publication chronology",
+        "The Acharnians (425 BCE)",
+        "The Knights (424 BCE)",
+        "The Clouds (423 BCE)",
+        "The Wasps (422 BCE)",
+        "Peace (421 BCE)",
+        "The Birds (414 BCE)",
+        "Lysistrata (411 BCE)",
+        "The Frogs (405 BCE)",
+        "Assemblywomen (c. 392 BCE)",
+        "Wealth (Plutus) (388 BCE)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
+        "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/aristotle.html",
+      "title": "Aristotle | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "Aristotle",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Poetics (4th century BCE)",
+        "Rhetoric (4th century BCE)",
+        "Nicomachean Ethics (4th century BCE)",
+        "Politics and Metaphysics (4th century BCE)",
+        "De Anima and History of Animals (4th century BCE)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7923,12 +8504,19 @@
       "headings": [
         "Arthur Adamov",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Professor Taranne (1953)",
+        "Major works and publication chronology",
+        "L’Aveu (The Confession) (1938–1943 / 1946)",
+        "La Parodie (1947)",
+        "L’Invasion (1950)",
+        "La Grande et la Petite Manœuvre (1950)",
+        "Le Professeur Taranne (1953)",
+        "Ping-Pong (1955)",
+        "Paolo Paoli (1957)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -7940,63 +8528,22 @@
       "headings": [
         "Athol Fugard",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Master Harold...and the Boys (1982)",
+        "Major works and publication chronology",
+        "No-Good Friday (1958)",
+        "Nongogo (1959)",
+        "The Blood Knot (1961)",
+        "Boesman and Lena (1969)",
+        "Sizwe Bansi Is Dead (1972)",
+        "The Island (1973)",
+        "A Lesson from Aloes (1978)",
+        "Master Harold…and the Boys (1982)",
+        "The Road to Mecca (1984)",
+        "My Children! My Africa! (1989)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/ayi-kwei-armah.html",
-      "title": "Ayi Kwei Armah | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Ayi Kwei Armah",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "1968",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/badal-sircar.html",
-      "title": "Badal Sircar | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Badal Sircar",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "1962",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/bama.html",
-      "title": "Bama | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Bama",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "Karukku (1992)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -8008,13 +8555,22 @@
       "headings": [
         "Bankim Chandra Chattopadhyay",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
+        "Rajmohan's Wife (1864 (serialised))",
+        "Durgeshnandini (1865)",
+        "Kapalkundala (1866)",
+        "Mrinalini (1869)",
+        "Vishbriksha (The Poison Tree) (1873)",
+        "Krishnakanter Will (1878)",
+        "Rajsimha (1881)",
         "Anandamath (1882)",
+        "Devi Chaudhurani (1884)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -8025,13 +8581,17 @@
       "headings": [
         "Basavanna",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
         "Vachanas (12th century)",
+        "“The master of the house…” (Vachana (variously translated))",
+        "“Cripple Me, Father” (Vachana / English translation title)",
+        "Kayakave Kailasa (Teaching / maxim)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -8042,30 +8602,47 @@
       "headings": [
         "Ben Jonson",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1598",
+        "Major works and publication chronology",
+        "Every Man in His Humour (1598)",
+        "Every Man Out of His Humour (1599)",
+        "Sejanus His Fall (1603)",
+        "Volpone; or, The Fox (1606)",
+        "Epicoene; or, The Silent Woman (1609)",
+        "The Alchemist (1610)",
+        "Bartholomew Fair (1614)",
+        "The Workes of Benjamin Jonson (1616)",
+        "To Penshurst (published 1616)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
-      "path": "literary-history/authors/ben-okri.html",
-      "title": "Ben Okri | SHIVA Reading Room",
+      "path": "literary-history/authors/evaristo.html",
+      "title": "Bernardine Evaristo | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
       "publication_year": null,
       "headings": [
-        "Ben Okri",
+        "Bernardine Evaristo",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1991",
+        "Major works and publication chronology",
+        "Lara (1997; revised edition 2009)",
+        "The Emperor's Babe (2001)",
+        "Soul Tourists (2005)",
+        "Blonde Roots (2008)",
+        "Hello Mum (2010)",
+        "Mr Loverman (2013)",
+        "Girl, Woman, Other (2019)",
+        "Manifesto: On Never Giving Up (2021)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -8250,6 +8827,29 @@
       ]
     },
     {
+      "path": "literary-history/authors/charles-lamb.html",
+      "title": "Charles Lamb | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "Charles Lamb",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "Poems (1796)",
+        "Tales from Shakespeare (with Mary Lamb) (1807)",
+        "Specimens of English Dramatic Poets Who Lived About the Time of Shakespeare (1808)",
+        "Mrs. Leicester's School (with Mary Lamb) (1809)",
+        "Essays of Elia (1823)",
+        "The Last Essays of Elia (1833)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
+      ]
+    },
+    {
       "path": "literary-history/authors/charlotte-smith.html",
       "title": "Charlotte Smith | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -8291,13 +8891,25 @@
       "headings": [
         "Chinua Achebe",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1958",
+        "Major works and publication chronology",
+        "Things Fall Apart (1958)",
+        "No Longer at Ease (1960)",
+        "The Sacrificial Egg and Other Stories (1962)",
+        "Arrow of God (1964)",
+        "A Man of the People (1966)",
+        "Beware, Soul Brother and Other Poems (1971)",
+        "Girls at War and Other Stories (1972)",
+        "Morning Yet on Creation Day (1975)",
+        "The Trouble with Nigeria (1983)",
+        "Anthills of the Savannah (1987)",
+        "Hopes and Impediments (1988)",
+        "There Was a Country (2012)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -8308,13 +8920,19 @@
       "headings": [
         "Christina Rossetti",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1862",
+        "Major works and publication chronology",
+        "Goblin Market and Other Poems (1862)",
+        "The Prince's Progress and Other Poems (1866)",
+        "Sing-Song: A Nursery Rhyme Book (1872)",
+        "A Pageant and Other Poems (1881)",
+        "The Face of the Deep: A Devotional Commentary on the Apocalypse (1892)",
+        "Verses (1893)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -8373,6 +8991,8 @@
         "Emergence of Postmodernism",
         "Postmodern",
         "Contemporary",
+        "Writers, Works & Years Memory Centre",
+        "Remember every writer, work and year",
         "Examination centre",
         "UGC NET English: Timed Tests"
       ]
@@ -8385,12 +9005,12 @@
       "headings": [
         "Dadabhai Naoroji",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Poverty and Un-British Rule in India (1901)",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8402,13 +9022,21 @@
       "headings": [
         "Dante Alighieri",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "c. 1308–1321",
+        "Major works and publication chronology",
+        "Vita nuova (La Vita Nuova) (c. 1292–1294)",
+        "Rime (late 13th–early 14th century)",
+        "De vulgari eloquentia (c. 1303–1305; Latin treatise)",
+        "Convivio (The Banquet) (c. 1304–1307; incomplete)",
+        "Inferno (first canticle of the Commedia; circulated by c. 1313–1314)",
+        "Purgatorio (second canticle; composed/circulated in the 14th century)",
+        "Paradiso (third canticle; completed before Dante's death in 1321)",
+        "Monarchia (probably c. 1317; date debated)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -8419,12 +9047,12 @@
       "headings": [
         "David Hume",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Essays, Moral and Political (1741–42)",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8436,12 +9064,12 @@
       "headings": [
         "Dennis Brutus",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "A Simple Lust (1973)",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8453,12 +9081,12 @@
       "headings": [
         "Derek Walcott",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1990",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8470,12 +9098,12 @@
       "headings": [
         "Dharamvir Bharati",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Andha Yug (1954)",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8487,12 +9115,12 @@
       "headings": [
         "Dionne Brand",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Land to Light On (1997)",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8504,12 +9132,12 @@
       "headings": [
         "Dom Moraes",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "A Beginning (1957)",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8521,46 +9149,12 @@
       "headings": [
         "Doris Lessing",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "The Golden Notebook (1962)",
+        "Major works and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/dylan-thomas.html",
-      "title": "Dylan Thomas | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Dylan Thomas",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "Deaths and Entrances (1946)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/e-m-forster.html",
-      "title": "E. M. Forster | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "E. M. Forster",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "A Passage to India (1924)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "Further reading and source pathways",
         "At a glance"
       ]
     },
@@ -8573,11 +9167,12 @@
         "Earl Lovelace",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Dragon Can’t Dance (1979)",
+        "The Dragon Can't Dance (1979)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -8595,6 +9190,7 @@
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -8635,19 +9231,20 @@
       ]
     },
     {
-      "path": "literary-history/authors/edward-gibbon.html",
-      "title": "Edward Gibbon | SHIVA Reading Room",
+      "path": "literary-history/authors/thomas-poet.html",
+      "title": "Edward Thomas | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
       "publication_year": null,
       "headings": [
-        "Edward Gibbon",
+        "Edward Thomas",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Decline and Fall of the Roman Empire (1776–88)",
+        "Poems (1917)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -8665,6 +9262,7 @@
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -8682,6 +9280,7 @@
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -8699,6 +9298,7 @@
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9960,13 +10560,25 @@
       "headings": [
         "Marcus Tullius Cicero",
         "Biography and literary significance",
-        "Major work and publication chronology",
+        "Major works and publication chronology",
+        "De Inventione (youthful work, c. 80s BCE)",
+        "In Verrem (Verrine Orations) (70 BCE)",
         "De Oratore (55 BCE)",
+        "De Re Publica (54–51 BCE)",
+        "De Legibus (c. 52 BCE; incomplete)",
+        "In Catilinam (Catilinarian Orations) (63 BCE)",
+        "Brutus (46 BCE)",
+        "Orator (46 BCE)",
+        "De Finibus Bonorum et Malorum (45 BCE)",
+        "Tusculanae Disputationes (45 BCE)",
+        "De Officiis (44 BCE)",
+        "Letters (especially Ad Atticum and Ad Familiares) (1st century BCE; collected and transmitted after composition)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -13537,13 +14149,21 @@
       "headings": [
         "Christopher Marlowe",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "1587",
+        "Major works and publication chronology",
+        "Dido, Queen of Carthage (with Thomas Nashe) (published 1594; composition date uncertain)",
+        "Tamburlaine the Great, Parts I and II (performed c. 1587–88; printed 1590)",
+        "The Jew of Malta (probably late 1580s; printed 1633)",
+        "Doctor Faustus (probably composed c. 1588–89; earliest surviving printed text 1604)",
+        "Edward II (probably early 1590s; printed 1594)",
+        "The Massacre at Paris (probably early 1590s; printed 1594)",
+        "Hero and Leander (begun before 1593; completed by George Chapman and published 1598)",
+        "The Passionate Shepherd to His Love (published 1599 in The Passionate Pilgrim)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
-        "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
@@ -13740,11 +14360,12 @@
         "Edmund Spenser",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "1590",
+        "The Faerie Queene (1590; 1596)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -15467,12 +16088,19 @@
       "headings": [
         "Aphra Behn",
         "Biography and literary significance",
-        "Major work and publication chronology",
-        "Oroonoko (1688)",
+        "Major works and publication chronology",
+        "The Forc’d Marriage (1670)",
+        "The Rover (1677)",
+        "The Feign’d Curtizans (1679)",
+        "The Rover, Part II (1681)",
+        "Poems upon Several Occasions (1684)",
+        "Lycidus; or, The Lover in Fashion (1688)",
+        "Oroonoko; or, The Royal Slave (1688)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "UGC NET English revision points",
+        "Further reading and verification",
         "At a glance"
       ]
     },
@@ -17349,7 +17977,7 @@
         "Critical appreciation",
         "Quick revision",
         "UGC NET practice: concept check",
-        "Further reading and source pathways"
+        "Further reading and scholarly source pathways"
       ]
     },
     {
@@ -21940,6 +22568,34 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "literary-history/authors/charles-dickens.html",
+      "title": "Charles Dickens | SHIVA Reading Room",
+      "period": "Victorian (1832–1901)",
+      "publication_year": null,
+      "headings": [
+        "Charles Dickens",
+        "Biography and literary significance",
+        "Major works and publication chronology",
+        "The Pickwick Papers (1836–1837)",
+        "Oliver Twist (1837–1839)",
+        "Nicholas Nickleby (1838–1839)",
+        "The Old Curiosity Shop (1840–1841)",
+        "A Christmas Carol (1843)",
+        "David Copperfield (1849–1850)",
+        "Bleak House (1852–1853)",
+        "Hard Times (1854)",
+        "A Tale of Two Cities (1859)",
+        "Great Expectations (1860–1861)",
+        "Our Mutual Friend (1864–1865)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "UGC NET English revision checklist",
+        "Further reading and verification",
+        "Study facts",
+        "Revision method"
       ]
     },
     {
