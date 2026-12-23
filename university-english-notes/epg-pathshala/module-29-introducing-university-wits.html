@@ -118,9 +118,8 @@
 <tr><td>c. 1587–1588</td><td>Marlowe's <i>Tamburlaine</i> plays establish a new scale of tragic ambition and blank verse.</td></tr>
 <tr><td>c. 1589</td><td>Greene's <i>Friar Bacon and Friar Bungay</i>.</td></tr>
 <tr><td>1590</td><td>Lodge publishes <i>Rosalynde</i>.</td></tr>
-<tr><td>1592</td><td>Greene's <i>A Groatsworth of Wit</i>; Nashe's <i>Pierce Penniless</i>; Marlowe's death occurs in 1593, not 1592.</td></tr>
-<tr><td>1592</td><td><i>The Spanish Tragedy</i> appears in print.</td></tr>
-<tr><td>1593</td><td>Marlowe dies; Greene dies in 1592.</td></tr>
+<tr><td>1592</td><td>Greene's <i>A Groatsworth of Wit</i>; Nashe's <i>Pierce Penniless</i>; <i>The Spanish Tragedy</i> appears in print.</td></tr>
+<tr><td>1593</td><td>Christopher Marlowe dies; Greene had died in 1592.</td></tr>
 <tr><td>1594</td><td>Nashe's <i>The Unfortunate Traveller</i> and Marlowe/Nashe's <i>Dido, Queen of Carthage</i> are printed.</td></tr>
 <tr><td>1599</td><td>The Globe Theatre opens.</td></tr>
 </tbody></table></div>
@@ -167,7 +166,7 @@ const questions=[
 ];
 const host=document.getElementById('quiz');
 questions.forEach((x,i)=>{const d=document.createElement('section');d.className='quiz';const p=document.createElement('p');const b=document.createElement('b');b.textContent='Q'+(i+1)+'. '+x.q;p.appendChild(b);d.appendChild(p);x.o.forEach((v,j)=>{const label=document.createElement('label');const inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.value=j;label.append(inp,document.createTextNode(String.fromCharCode(65+j)+'. '+v));d.appendChild(label)});const f=document.createElement('div');f.className='feedback';f.id='f'+i;d.appendChild(f);host.appendChild(d)});
-document.getElementById('check').addEventListener('click',()=>{let score=0,answered=0;questions.forEach((x,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const f=document.getElementById('f'+i);if(chosen){answered++;if(+chosen.value===x.a){score++;f.className='feedback correct';f.textContent='Correct. '+x.e}else{f.className='feedback wrong';f.textContent='Not quite. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}}else{f.className='feedback wrong';f.textContent='Not answered. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}});document.getElementById('score').textContent='Score: '+score+' / '+questions.length+' · Answered: '+answered+' / '+questions.length});
+document.getElementById('check').addEventListener('click',()=>{let score=0,answered=0;questions.forEach((x,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const f=document.getElementById('f'+i);if(chosen){answered++;if(+chosen.value===x.a){score++;f.className='feedback correct';f.textContent='Correct. '+x.e}else{f.className='feedback wrong';f.textContent='Incorrect. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}}else{f.className='feedback wrong';f.textContent='Not answered. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}});document.getElementById('score').textContent='Score: '+score+' / '+questions.length+' · Answered: '+answered+' / '+questions.length});
 document.getElementById('reset').addEventListener('click',()=>{document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);document.querySelectorAll('.feedback').forEach(x=>{x.textContent='';x.className='feedback'});document.getElementById('score').textContent=''});
 </script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body></html>
