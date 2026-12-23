@@ -56,7 +56,7 @@
 </tbody></table></div>
 <p>Typical comic situations included mistaken identity, intrigue, long-lost children and the boastful soldier. English dramatists adapted these motifs to local settings, speech and social types.</p>
 <h2>5. <i>Gorboduc</i>: the first English Senecan tragedy</h2>
-<p><i>Gorboduc</i>, also known as <i>The Tragedy of Ferrex and Porrex</i>, is often identified as the first English tragedy. It was performed during the Christmas revels of 1561–62 at the Inner Temple in London and again before Queen Elizabeth I at Whitehall in January 1562. It was printed in 1565.</p>
+<p><i>Gorboduc</i>, also known as <i>The Tragedy of Ferrex and Porrex</i>, is often identified as the first English tragedy. It was performed during the Christmas revels of 1561–62 at the Inner Temple in London and again before Queen Elizabeth I at Whitehall in January 1562. It was printed in 1565. It is commonly described as the first English tragedy in blank verse or the first regular English tragedy; treat the label as a conventional literary-historical description rather than an uncontested absolute.</p>
 <h3>5.1 Authors and division of labour</h3>
 <ul><li><b>Thomas Norton</b> wrote Acts I–III.</li><li><b>Thomas Sackville</b> wrote Acts IV–V.</li></ul>
 <p>Both authors were politically connected and educated men. Norton was a lawyer and diplomat. Sackville later became Lord Treasurer in 1599 and was created Earl of Dorset in 1604. The play's political subject matter is inseparable from the authors' interest in questions of succession and government.</p>
@@ -89,7 +89,7 @@
 <h2>6. <i>Arden of Feversham</i>: domestic tragedy</h2>
 <p><i>Arden of Feversham</i> is an anonymous play first performed and published in 1592. It is often described as the first English domestic tragedy. Its plot is based on the actual murder of Thomas Arden at Faversham in Kent in 1551, a story recorded in Holinshed's <i>Chronicles</i>.</p>
 <h3>6.1 Plot and characters</h3>
-<p>The play centres on Alice Arden, who conspires with her lover Mosbie to murder her husband, Thomas Arden. Their plan unfolds through deception and repeated attempts at violence. The crime is discovered, and Alice and Mosbie are executed along with the consequences of their conspiracy.</p>
+<p>The play centres on Alice Arden, who conspires with her lover Mosbie to murder her husband, Thomas Arden. Their plan unfolds through deception and repeated attempts at violence. The crime is discovered, and Alice and Mosbie are executed for their roles in the conspiracy.</p>
 <h3>6.2 Dramatic significance</h3>
 <ul>
 <li><b>Domestic setting:</b> the action is drawn from ordinary household and community life rather than legendary kingship.</li>
@@ -204,7 +204,7 @@ const questions=[
 ];
 const host=document.getElementById('quiz');
 questions.forEach((x,i)=>{const d=document.createElement('section');d.className='quiz';const p=document.createElement('p');const b=document.createElement('b');b.textContent='Q'+(i+1)+'. '+x.q;p.appendChild(b);d.appendChild(p);x.o.forEach((v,j)=>{const label=document.createElement('label');const inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.value=j;label.append(inp,document.createTextNode(String.fromCharCode(65+j)+'. '+v));d.appendChild(label)});const f=document.createElement('div');f.className='feedback';f.id='f'+i;d.appendChild(f);host.appendChild(d)});
-document.getElementById('check').addEventListener('click',()=>{let score=0,answered=0;questions.forEach((x,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const f=document.getElementById('f'+i);if(chosen){answered++;if(+chosen.value===x.a){score++;f.className='feedback correct';f.textContent='Correct. '+x.e}else{f.className='feedback wrong';f.textContent='Not quite. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}}else{f.className='feedback wrong';f.textContent='Not answered. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}});document.getElementById('score').textContent='Score: '+score+' / '+questions.length+' · Answered: '+answered+' / '+questions.length});
+document.getElementById('check').addEventListener('click',()=>{let score=0,answered=0;questions.forEach((x,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const f=document.getElementById('f'+i);if(chosen){answered++;if(+chosen.value===x.a){score++;f.className='feedback correct';f.textContent='Correct. '+x.e}else{f.className='feedback wrong';f.textContent='Incorrect. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}}else{f.className='feedback wrong';f.textContent='Not answered. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}});document.getElementById('score').textContent='Score: '+score+' / '+questions.length+' · Answered: '+answered+' / '+questions.length});
 document.getElementById('reset').addEventListener('click',()=>{document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);document.querySelectorAll('.feedback').forEach(x=>{x.textContent='';x.className='feedback'});document.getElementById('score').textContent=''});
 </script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body></html>
