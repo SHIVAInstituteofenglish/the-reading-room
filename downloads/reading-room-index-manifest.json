@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-23T05:13:26.546945+00:00",
-  "commit": "ae066c3651cae006efdeed0eaee9547ba97ed004",
-  "html_pages_scanned": 917,
+  "generated_utc": "2026-12-23T05:23:41.211570+00:00",
+  "commit": "11cff27033b11eaa055542a2f661c72b8ca653e2",
+  "html_pages_scanned": 918,
   "question_blocks_extracted": 997,
   "pages": [
     {
@@ -601,6 +601,49 @@
         "What the numbers leave out",
         "Close-reading prompts",
         "Sources and further reading"
+      ]
+    },
+    {
+      "path": "english-pronunciation-for-all/word-stress.html",
+      "title": "Word Stress: British and American English | SHIVA Reading Room",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "Word Stress",
+        "1. What is word stress?",
+        "2. How is prominence produced?",
+        "3. Levels of stress",
+        "Primary stress",
+        "Secondary stress",
+        "Unstressed syllables",
+        "Tertiary stress: a terminology caution",
+        "4. Stress-marking conventions",
+        "5. Is English word stress predictable?",
+        "6. Strong and weak syllables; heavy and light syllables",
+        "7. Stress in simple words: useful tendencies",
+        "Two-syllable nouns",
+        "Two-syllable verbs",
+        "Noun–verb stress alternations",
+        "Three-syllable and longer words",
+        "8. Stress in words with affixes: comparing six accounts",
+        "8.1 Roach: suffixes carrying primary stress",
+        "8.2 Roach: suffixes that do not affect stress placement",
+        "8.3 Roach: suffixes that influence stress in the stem",
+        "8.4 Roach: -ance, -ant and -ary",
+        "8.5 Roach on prefixes",
+        "8.6 Knight: three effects of affixation",
+        "8.7 Carr: stress-neutral and stress-shifting suffixes",
+        "8.8 Carr on prefixes",
+        "8.9 Gut: stress-attracting, stress-shifting and stress-neutral",
+        "8.10 Brinton: stress and part of speech",
+        "8.11 Where the authors differ",
+        "9. British and American English: stress and pronunciation",
+        "10. Noun–verb stress pairs",
+        "Roach: BBC pronunciation",
+        "Knight: SSBE",
+        "Carr",
+        "Rogers",
+        "Gut"
       ]
     },
     {
