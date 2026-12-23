@@ -163,5 +163,5 @@ const qs=[
 ];
 const letters=["A","B","C","D"];
 document.getElementById("questions").innerHTML=qs.map((q,i)=>'<article class="question"><p><strong>Q'+(i+1)+'.</strong> '+q[0]+'</p><ol class="options" type="A">'+q.slice(1,5).map(v=>'<li>'+v+'</li>').join('')+'</ol><div class="answer"><strong>Correct answer: '+q[5]+'. '+q[1+letters.indexOf(q[5])]+'</strong><p>'+q[6]+'</p></div></article>').join("");
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

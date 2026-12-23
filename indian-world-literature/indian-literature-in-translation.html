@@ -36,5 +36,5 @@ function restart(){if(interval)clearInterval(interval);seconds=45*60;started=fal
 document.getElementById('start').addEventListener('click',start);document.getElementById('submit').addEventListener('click',submitTest);document.getElementById('restart').addEventListener('click',restart);
 document.getElementById('authorSearch').addEventListener('input',e=>{const term=e.target.value.toLowerCase();document.querySelectorAll('#authorRows tr').forEach(tr=>tr.hidden=!tr.textContent.toLowerCase().includes(term));});
 render();paintClock();
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

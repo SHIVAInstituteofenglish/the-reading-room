@@ -126,5 +126,5 @@ document.getElementById('submitBtn').addEventListener('click',()=>submit(false))
 document.getElementById('resetBtn').addEventListener('click',()=>{if(interval)clearInterval(interval);remaining=45*60;started=false;submitted=false;paint();status.textContent='Not started';document.getElementById('startBtn').disabled=false;document.getElementById('submitBtn').disabled=false;document.getElementById('result').style.display='none';quiz.querySelectorAll('input').forEach(x=>{x.disabled=false;x.checked=false});quiz.querySelectorAll('.feedback').forEach(x=>x.style.display='none');updateProgress();window.scrollTo({top:document.getElementById('mock').offsetTop,behavior:'smooth'})});
 document.getElementById('poetSearch').addEventListener('input',e=>{const term=e.target.value.toLowerCase();document.querySelectorAll('#poetRows tr').forEach(row=>row.hidden=!row.textContent.toLowerCase().includes(term))});
 paint();updateProgress();
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

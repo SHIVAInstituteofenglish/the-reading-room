@@ -1246,5 +1246,5 @@ And blights with plagues the Marriage hearse.</div><div class="meta">Text source
 const search=document.getElementById('search'),period=document.getElementById('period'),kind=document.getElementById('kind'),cards=[...document.querySelectorAll('#poems .card')],count=document.getElementById('count');
 function filter(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(!q||c.dataset.search.includes(q)||c.innerText.toLowerCase().includes(q))&&(!period.value||c.dataset.period===period.value)&&(!kind.value||c.dataset.kind===kind.value);c.classList.toggle('hidden',!ok);if(ok)n++;});count.textContent=n+' of '+cards.length+' complete texts shown in this release.';}
 search.addEventListener('input',filter);period.addEventListener('change',filter);kind.addEventListener('change',filter);
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

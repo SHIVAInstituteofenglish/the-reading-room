@@ -79,5 +79,5 @@
 <script>
 document.getElementById('check').addEventListener('click',()=>{let score=0;document.querySelectorAll('.q').forEach(q=>{const chosen=q.querySelector('input:checked');const fb=q.querySelector('.feedback');if(!chosen){fb.textContent='Not answered. '+q.dataset.e;fb.className='feedback incorrect'}else if(chosen.value===q.dataset.a){score++;fb.textContent='Correct. '+q.dataset.e;fb.className='feedback correct'}else{fb.textContent='Incorrect. '+q.dataset.e;fb.className='feedback incorrect'}});document.getElementById('score').textContent='Your score: '+score+' / 10';});
 document.getElementById('reset').addEventListener('click',()=>{document.querySelectorAll('.q input').forEach(x=>x.checked=false);document.querySelectorAll('.feedback').forEach(x=>{x.textContent='';x.className='feedback'});document.getElementById('score').textContent='';});
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

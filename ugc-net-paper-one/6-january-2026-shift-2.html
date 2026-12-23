@@ -12,5 +12,5 @@ document.getElementById("start").onclick=()=>{clearInterval(timer);seconds=3600;
 document.getElementById("submit").onclick=()=>submitTest(false);
 document.getElementById("reset").onclick=()=>{clearInterval(timer);started=false;submitted=false;cards.forEach(c=>{c.querySelectorAll("input").forEach(x=>{x.checked=false;x.disabled=false});c.querySelector(".feedback").style.display="none"});document.querySelectorAll(".jump").forEach(x=>x.classList.remove("done"));document.getElementById("result").style.display="none";seconds=3600;update()};
 document.getElementById("reveal").onclick=()=>cards.forEach(c=>c.querySelector(".feedback").style.display="block");
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

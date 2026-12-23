@@ -77,5 +77,5 @@ $("#reset").onclick=()=>{if(!confirm("Clear all answers and reset the timer?"))r
 $("#reveal").onclick=()=>{revealed=!revealed;render();$("#reveal").textContent=revealed?"Hide answer key":"Show answer key"};
 function filter(){let s=$("#search").value.toLowerCase(),u=$("#unit").value,t=$("#type").value,m=$("#mode").value;let filtered=Q.filter(q=>(!s||(q[3]+" "+q[2]+" "+q[1]).toLowerCase().includes(s))&&(!u||q[2]===u)&&(!t||q[1]===t)&&(m==="all"||(m==="flagged"&&q[5]===null)||(m==="wrong"&&(answers[q[0]]===undefined||q[5]!==null&&answers[q[0]]!==q[5]))));$("#shown").textContent="Showing "+filtered.length+" matching questions";$("#nav").innerHTML="";filtered.forEach(q=>{let b=document.createElement("button");b.className="jump"+(answers[q[0]]!==undefined?" done":"");b.textContent=q[0];b.onclick=()=>{current=q[0];render()};$("#nav").append(b)})}
 ["search","unit","type","mode"].forEach(id=>$("#"+id).addEventListener(id==="search"?"input":"change",filter));render();
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

@@ -96,5 +96,5 @@ main{padding:30px 0 60px}.layout{display:grid;grid-template-columns:minmax(0,1fr
 <footer>SHIVA Institute of English · The Reading Room · UGC NET/JRF English Paper II</footer>
 <script>
 (()=>{const form=document.getElementById('test');const answers=[1,1,1,1,1,0,1,1,0,1,1,0,1,2,2];document.getElementById('check').addEventListener('click',()=>{let score=0,answered=0;form.querySelectorAll('.quiz-q').forEach((q,i)=>{q.classList.remove('answered','incorrect');const selected=q.querySelector('input:checked');if(selected){answered++;if(Number(selected.value)===answers[i])score++;else q.classList.add('incorrect')}q.classList.add('answered')});document.getElementById('score').textContent='Score: '+score+'/15 · Answered: '+answered+'/15';});document.getElementById('clear').addEventListener('click',()=>{form.querySelectorAll('.quiz-q').forEach(q=>q.classList.remove('answered','incorrect'));document.getElementById('score').textContent='';});})();
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

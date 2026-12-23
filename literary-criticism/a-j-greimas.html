@@ -233,5 +233,5 @@ const qs=[
 const root=document.getElementById('questions');
 qs.forEach((q,i)=>{const d=document.createElement('article');d.className='question';const title=document.createElement('p');title.innerHTML='<strong>Q'+(i+1)+'.</strong> '+q[0];d.appendChild(title);const ol=document.createElement('ol');ol.type='A';q[1].forEach((v,j)=>{const li=document.createElement('li');li.textContent=v;ol.appendChild(li)});d.appendChild(ol);const details=document.createElement('details');details.className='answer';const summary=document.createElement('summary');summary.textContent='Show answer and explanation';details.appendChild(summary);const p=document.createElement('p');p.innerHTML='<span class="correct"><strong>Correct answer: '+String.fromCharCode(65+q[2])+'. '+q[1][q[2]]+'</strong></span><br>'+q[3];details.appendChild(p);d.appendChild(details);root.appendChild(d)});
 </script>
-<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+<script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

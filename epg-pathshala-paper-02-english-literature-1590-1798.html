@@ -18,5 +18,5 @@ body{background:var(--paper);color:var(--ink);font:15px/1.75 Georgia,serif}.topb
 <script>
 document.querySelectorAll('.question').forEach(q=>q.querySelector('.check').addEventListener('click',()=>{const chosen=q.querySelector('input:checked');const f=q.querySelector('.feedback');q.classList.add('done');if(!chosen){f.textContent='Choose an option first.';f.className='feedback incorrect';return}const ok=Number(chosen.value)===Number(q.dataset.answer);f.textContent=ok?'Correct.':'Not quite. Review the explanation below.';f.className='feedback '+(ok?'correct':'incorrect')}));
 document.getElementById('scoreBtn').addEventListener('click',()=>{let n=0,done=0;document.querySelectorAll('.question').forEach(q=>{const c=q.querySelector('input:checked');if(c){done++;if(Number(c.value)===Number(q.dataset.answer))n++}});document.getElementById('score').textContent='Score: '+n+' / 20 · Attempted: '+done+' / 20';});
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

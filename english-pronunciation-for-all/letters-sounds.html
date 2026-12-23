@@ -100,5 +100,5 @@ const voiceSelect=document.getElementById('voice'),refresh=()=>{if(!('speechSynt
 document.getElementById('refresh').onclick=refresh;if('speechSynthesis'in window){refresh();speechSynthesis.onvoiceschanged=refresh}
 document.getElementById('say').onclick=()=>{if(!('speechSynthesis'in window)){alert('Speech synthesis is not supported in this browser.');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('knight, city, pie, buy, eye');const v=speechSynthesis.getVoices().find(x=>x.name===voiceSelect.value);if(v)u.voice=v;u.rate=.85;speechSynthesis.speak(u)};
 </script>
-<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+<script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

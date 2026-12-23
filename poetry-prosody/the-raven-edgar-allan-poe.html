@@ -174,5 +174,5 @@ list.addEventListener("change",e=>{if(e.target.matches('input[type="radio"]')){s
 document.getElementById("check-quiz").addEventListener("click",()=>submitQuiz(false));
 document.getElementById("reset-quiz").addEventListener("click",()=>{if(quizInterval)clearInterval(quizInterval);quizSeconds=1800;quizStarted=false;quizSubmitted=false;document.querySelectorAll("#quiz-list input").forEach(x=>{x.checked=false;x.disabled=false;});document.querySelectorAll(".answer").forEach(x=>x.classList.remove("show"));document.querySelectorAll(".quiz-q").forEach(x=>x.classList.remove("correct","wrong"));document.getElementById("check-quiz").disabled=false;document.getElementById("quiz-result").textContent="Quiz reset. Your 30-minute clock will begin with your first answer.";paintClock();updateQuizProgress();});
 paintClock();updateQuizProgress();
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

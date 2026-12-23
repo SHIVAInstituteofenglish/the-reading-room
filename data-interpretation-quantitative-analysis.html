@@ -115,5 +115,5 @@ function renderSection(si){
 }
 sections.forEach((s,i)=>{const article=document.createElement("article");article.className="unit";article.innerHTML='<button class="unit-head" type="button" aria-expanded="false"><span><small>SECTION '+String(i+1).padStart(2,"0")+' · 50 QUESTIONS</small><strong>'+s.title+'</strong><em>'+s.desc+'</em></span><b>＋</b></button><div class="unit-body" id="body-'+i+'"></div>';const head=article.querySelector(".unit-head");head.addEventListener("click",()=>{const opening=!article.classList.contains("open");article.classList.toggle("open",opening);head.setAttribute("aria-expanded",String(opening));head.querySelector("b").textContent=opening?"−":"＋";if(opening&&!state["s"+i])renderSection(i)});units.append(article)});
 })();
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>

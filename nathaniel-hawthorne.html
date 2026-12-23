@@ -79,5 +79,5 @@
 function checkQ(btn){const q=btn.closest(".quizq"),picked=q.querySelector("input:checked"),out=q.querySelector(".feedback");if(!picked){out.textContent="Choose an option first.";out.className="feedback wrong";return}const ok=Number(picked.value)===Number(q.dataset.answer);out.textContent=(ok?"Correct. ":"Not quite. ")+q.dataset.explain;out.className="feedback "+(ok?"correct":"wrong");q.dataset.checked="1";q.dataset.correct=ok?"1":"0"}
 function showScore(){const qs=[...document.querySelectorAll(".quizq")],done=qs.filter(q=>q.dataset.checked==="1"),right=done.filter(q=>q.dataset.correct==="1").length;document.getElementById("quiz-score").textContent="Checked: "+done.length+"/10 · Correct: "+right+" · Not yet checked: "+(10-done.length)+". Check each answer to complete your review."}
 function resetQuiz(){document.querySelectorAll(".quizq").forEach(q=>{q.querySelectorAll("input").forEach(i=>i.checked=false);q.querySelector(".feedback").textContent="";q.querySelector(".feedback").className="feedback";delete q.dataset.checked;delete q.dataset.correct});document.getElementById("quiz-score").textContent=""}
-</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 </body></html>
