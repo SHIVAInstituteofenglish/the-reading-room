@@ -1,3 +1,4 @@
+# Manual rebuild workflow: push HTML changes or run this workflow manually from GitHub Actions.
 name: Automatically rebuild Sub Pages directory
 
 on:
