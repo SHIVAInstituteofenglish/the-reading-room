@@ -18,13 +18,17 @@
 <p><b>1367:</b> Enters royal service as a valet to Edward III.</p>
 <p><b>1369–1374:</b> Writes <i>The Book of the Duchess</i>, an elegy for Blanche of Lancaster, wife of his patron John of Gaunt.</p>
 <p><b>1373:</b> Travels to Genoa and Florence and encounters Italian medieval poetry.</p>
+<p><b>1378:</b> Undertakes a second Italian mission, travelling to Lombardy. The source chapter notes his meeting with Barnabò Visconti, whose death is later mentioned in the Monk’s Tale.</p>
 <p><b>1374:</b> Appointed Comptroller of Customs for the Port of London; he writes much of his poetry during the period of this appointment.</p>
 <p><b>1379–1380:</b> Works on <i>The House of Fame</i>.</p>
 <p><b>1382–1388:</b> Composes <i>Troilus and Criseyde</i> and other major works.</p>
+<p><b>1385:</b> Becomes a Justice of the Peace.</p>
 <p><b>1386:</b> Serves as a Member of Parliament representing Kent and begins <i>The Legend of Good Women</i>.</p>
+<p><b>1387:</b> Philippa Chaucer dies; the source chapter notes that the exact date and cause are unknown.</p>
 <p><b>1388:</b> Begins <i>The Canterbury Tales</i>.</p>
 <p><b>1389:</b> Appointed Clerk of the King’s Works.</p>
-<p><b>1391:</b> Becomes Deputy Forester in the royal forest of North Petherton.</p>
+<p><b>1390:</b> Is robbed while at work; surviving records suggest that he may have been injured.</p>
+<p><b>1391:</b> Leaves the King’s Works and becomes Deputy Forester in the royal forest of North Petherton.</p>
 <p><b>25 October 1400:</b> Dies; his remains are later moved to a more elaborate tomb in Westminster Abbey in 1556. He is associated with the beginnings of what became Poet’s Corner.</p>
 </div>
 <div class="callout"><b>Chronology caution:</b> The source itself notes uncertainty about Chaucer’s exact birth details and the dates of composition of several poems. Treat dates such as the beginning of individual works as approximate rather than exact biographical facts.</div>
@@ -107,7 +111,7 @@ const questions=[
 {q:"Where do the pilgrims meet before beginning their storytelling journey?",o:["The Mermaid Tavern","The Tabard Inn","Westminster Abbey","The Canterbury Cathedral"],a:1,e:"The pilgrims meet at the Tabard Inn in Southwark; the General Prologue introduces the company."}
 ];
 const host=document.getElementById('quiz');questions.forEach((x,i)=>{const d=document.createElement('section');d.className='quiz';const p=document.createElement('p');const b=document.createElement('b');b.textContent='Q'+(i+1)+'. '+x.q;p.appendChild(b);d.appendChild(p);x.o.forEach((v,j)=>{const label=document.createElement('label');const inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.value=j;inp.style.marginRight='8px';label.append(inp,document.createTextNode(String.fromCharCode(65+j)+'. '+v));d.appendChild(label)});const f=document.createElement('div');f.className='feedback';f.id='f'+i;d.appendChild(f);host.appendChild(d)});
-document.getElementById('check').addEventListener('click',()=>{let score=0,answered=0;questions.forEach((x,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const f=document.getElementById('f'+i);if(chosen){answered++;if(+chosen.value===x.a){score++;f.className='feedback correct';f.textContent='Correct. '+x.e}else{f.className='feedback wrong';f.textContent='Not quite. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}}else{f.className='feedback wrong';f.textContent='Not answered. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}});document.getElementById('score').textContent='Score: '+score+' / '+questions.length+' · Answered: '+answered+' / '+questions.length});
+document.getElementById('check').addEventListener('click',()=>{let score=0,answered=0;questions.forEach((x,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const f=document.getElementById('f'+i);if(chosen){answered++;if(+chosen.value===x.a){score++;f.className='feedback correct';f.textContent='Correct. '+x.e}else{f.className='feedback wrong';f.textContent='Incorrect. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}}else{f.className='feedback wrong';f.textContent='Not answered. Correct answer: '+String.fromCharCode(65+x.a)+'. '+x.o[x.a]+'. '+x.e}});document.getElementById('score').textContent='Score: '+score+' / '+questions.length+' · Answered: '+answered+' / '+questions.length});
 document.getElementById('reset').addEventListener('click',()=>{document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);document.querySelectorAll('.feedback').forEach(x=>x.textContent='');document.getElementById('score').textContent=''});
 </script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
 </body></html>
