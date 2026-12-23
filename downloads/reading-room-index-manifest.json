@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-23T14:07:28.847702+00:00",
-  "commit": "e0fd660b80c2bf5619e2df14534d2b4f53dd3161",
-  "html_pages_scanned": 1245,
+  "generated_utc": "2026-12-23T18:13:10.529700+00:00",
+  "commit": "f663ca06a28516e6fcfe1ef67ce883774ed34fff",
+  "html_pages_scanned": 1252,
   "question_blocks_extracted": 1147,
   "pages": [
     {
@@ -3937,6 +3937,23 @@
       ]
     },
     {
+      "path": "writers-works-encyclopedia/indian-novelists-memory-lab.html",
+      "title": "Indian Novelists Memory Lab | SHIVA Reading Room",
+      "period": "Indian Writing",
+      "publication_year": 1887,
+      "headings": [
+        "Indian Novelists Memory Lab",
+        "How to use this lab",
+        "Part II · Regional-language expansion",
+        "Chronological landmark works",
+        "Chronology anchors to memorise",
+        "Memory architecture",
+        "Flashcard practice",
+        "Ten-question checkpoint",
+        "Seven-minute revision routine"
+      ]
+    },
+    {
       "path": "prose-reading-room/dadabhai-naoroji-poverty-unbritish-rule.html",
       "title": "Dadabhai Naoroji | Indian and South Asian Prose | The Reading Room",
       "period": "Indian Writing",
@@ -4498,6 +4515,23 @@
       ]
     },
     {
+      "path": "writers-works-encyclopedia/indian-dramatists-memory-lab.html",
+      "title": "Indian Dramatists Memory Lab | SHIVA Reading Room",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "Indian Dramatists Memory Lab",
+        "How to study Indian drama",
+        "Chronology at a glance",
+        "Playwright & landmark-play directory",
+        "Memory architecture",
+        "Flashcards",
+        "Ten-question checkpoint",
+        "Seven-minute revision routine",
+        "Research and date notes"
+      ]
+    },
+    {
       "path": "prose-reading-room/indian-south-asian-prose-textbook.html",
       "title": "Indian English and South Asian Prose | The Reading Room",
       "period": "Indian Writing",
@@ -4622,6 +4656,27 @@
         "Self-translation vs translation",
         "Script vs language",
         "UGC NET-style practice test"
+      ]
+    },
+    {
+      "path": "writers-works-encyclopedia/indian-poets-memory-lab.html",
+      "title": "Indian Poets Memory Lab | SHIVA Reading Room",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "Indian Poets Memory Lab",
+        "First, understand the date problem",
+        "Poets and landmark works",
+        "Chronology mnemonics",
+        "1 · Tamil classical roots",
+        "2 · Bhakti in the south",
+        "3 · North Indian Bhakti",
+        "4 · Nineteenth-century English",
+        "5 · Modern Indian English",
+        "6 · The 1970s book cluster",
+        "Flashcards: poet ↔ work ↔ date",
+        "Indian poetry checkpoint",
+        "Seven-minute recall plan"
       ]
     },
     {
@@ -5829,6 +5884,23 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "literary-history/authors/geoffrey-chaucer.html",
+      "title": "Geoffrey Chaucer | SHIVA Reading Room",
+      "period": "Middle English (1066–c. 1500)",
+      "publication_year": null,
+      "headings": [
+        "Gabriel García Márquez",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
       ]
     },
     {
@@ -7198,6 +7270,23 @@
       ]
     },
     {
+      "path": "literary-history/authors/francis-bacon.html",
+      "title": "Francis Bacon | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1612,
+      "headings": [
+        "Francis Bacon",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
       "path": "literary-history/authors/edward-gibbon.html",
       "title": "Edward Gibbon | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -7240,12 +7329,63 @@
       ]
     },
     {
+      "path": "literary-history/authors/franz-kafka.html",
+      "title": "Franz Kafka | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1913,
+      "headings": [
+        "Franz Kafka",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/georg-kaiser.html",
+      "title": "Georg Kaiser | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1917,
+      "headings": [
+        "Georg Kaiser",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
       "path": "literary-history/authors/federico-garcia-lorca.html",
       "title": "Federico García Lorca | SHIVA Reading Room",
       "period": "Outside identified UGC NET English syllabus — exclude",
       "publication_year": 1921,
       "headings": [
         "Federico García Lorca",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/herman-melville.html",
+      "title": "Herman Melville | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1924,
+      "headings": [
+        "Herman Melville",
         "Biography and literary significance",
         "Major work and publication chronology",
         "Literary contribution and close-reading guide",
@@ -7380,6 +7520,23 @@
         "Biography and literary significance",
         "Major work and publication chronology",
         "A Passage to India (1924)",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
+      "path": "literary-history/authors/girish-karnad.html",
+      "title": "Girish Karnad | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1975,
+      "headings": [
+        "Girish Karnad",
+        "Biography and literary significance",
+        "Major work and publication chronology",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
@@ -9498,11 +9655,11 @@
         "Femi Osofisan",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Women of Owu (2004)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9515,28 +9672,11 @@
         "Frances Burney",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Evelina (1778)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/franz-kafka.html",
-      "title": "Franz Kafka | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Franz Kafka",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "The Metamorphosis (1915)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9560,11 +9700,11 @@
         "Fyodor Dostoevsky",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Brothers Karamazov (1880)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9577,28 +9717,11 @@
         "Gabriel García Márquez",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "1967",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/georg-kaiser.html",
-      "title": "Georg Kaiser | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Georg Kaiser",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "From Morn to Midnight (1912)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9611,11 +9734,11 @@
         "George Bernard Shaw",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Pygmalion (1913)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9628,11 +9751,11 @@
         "George Herbert",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Temple (1633)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9645,11 +9768,11 @@
         "George Lamming",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "In the Castle of My Skin (1953)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9662,11 +9785,11 @@
         "George Orwell",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Nineteen Eighty-Four (1949)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9679,11 +9802,11 @@
         "Gerard Manley Hopkins",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "1918",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9696,28 +9819,11 @@
         "Ghalib",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Diwan-e-Ghalib (c. 1841)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/girish-karnad.html",
-      "title": "Girish Karnad | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Girish Karnad",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "1961",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9730,11 +9836,11 @@
         "H. L. V. Derozio",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Fakeer of Jungheera (1828)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9747,11 +9853,11 @@
         "Habib Tanvir",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Charandas Chor (1974)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9764,11 +9870,11 @@
         "Hanif Kureishi",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "The Buddha of Suburbia (1990)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9786,6 +9892,7 @@
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9798,11 +9905,11 @@
         "Harsha",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Nagananda; Ratnavali",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9815,11 +9922,11 @@
         "Henrik Ibsen",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "1879",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9832,11 +9939,11 @@
         "Henry Fielding",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Tom Jones (1749)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9849,28 +9956,11 @@
         "Henry Howard, Earl of Surrey",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Certain Bokes of Virgiles Aeneis (1557)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
-        "At a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/herman-melville.html",
-      "title": "Herman Melville | SHIVA Reading Room",
-      "period": "Outside identified UGC NET English syllabus — exclude",
-      "publication_year": null,
-      "headings": [
-        "Herman Melville",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "Moby-Dick (1851)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9883,11 +9973,11 @@
         "Honoré de Balzac",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "La Comédie humaine (1830–47)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -9900,11 +9990,11 @@
         "Ian McEwan",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "Atonement (2001)",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -12454,11 +12544,11 @@
         "Harold Pinter",
         "Biography and literary significance",
         "Major work and publication chronology",
-        "1957",
         "Literary contribution and close-reading guide",
         "Historical and literary context",
         "Awards, honours and milestones",
         "UGC NET English revision checklist",
+        "Further reading and research sources",
         "At a glance"
       ]
     },
@@ -18726,11 +18816,12 @@
       "path": "prose-reading-room/gustave-flaubert-madame-bovary.html",
       "title": "Gustave Flaubert | The Reading Room",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
-      "publication_year": 1857,
+      "publication_year": 1856,
       "headings": [
         "Gustave Flaubert",
         "Core reading",
         "Author, context and central concerns",
+        "Gustave Flaubert: life, works and literary method",
         "Guided reading questions",
         "Key terms and UGC NET focus",
         "Madame Bovary: realism, desire and narrative technique",
@@ -19330,6 +19421,33 @@
         "Additional UGC NET practice",
         "Practice questions",
         "Revision checklist"
+      ]
+    },
+    {
+      "path": "prose-reading-room/haruki-murakami-study-guide.html",
+      "title": "Haruki Murakami | The Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": 1999,
+      "headings": [
+        "Haruki Murakami",
+        "Core reading",
+        "Author and context",
+        "Haruki Murakami: author chronology and bibliography",
+        "Guided reading",
+        "Revision glossary",
+        "Exam revision checklist",
+        "Expanded reading: selected novels and essays",
+        "Reading Murakami across genres",
+        "Norwegian Wood (1987)",
+        "The Wind-Up Bird Chronicle (1994–95)",
+        "Kafka on the Shore (2002)",
+        "1Q84 (2009–10)",
+        "What I Talk About When I Talk About Running (2007)",
+        "Recurring motifs and critical approaches",
+        "Key vocabulary and concepts",
+        "UGC NET revision points",
+        "Additional UGC NET practice",
+        "UGC NET practice check"
       ]
     },
     {
@@ -20051,32 +20169,6 @@
         "9. The novel attacks the reduction of people to",
         "10. The novel’s central corrective to fact-worship is",
         "8. Primary text and further reading"
-      ]
-    },
-    {
-      "path": "prose-reading-room/haruki-murakami-study-guide.html",
-      "title": "Haruki Murakami | The Reading Room",
-      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
-      "publication_year": null,
-      "headings": [
-        "Haruki Murakami",
-        "Core reading",
-        "Author and context",
-        "Guided reading",
-        "Revision glossary",
-        "Exam revision checklist",
-        "Expanded reading: selected novels and essays",
-        "Reading Murakami across genres",
-        "Norwegian Wood (1987)",
-        "The Wind-Up Bird Chronicle (1994–95)",
-        "Kafka on the Shore (2002)",
-        "1Q84 (2009–10)",
-        "What I Talk About When I Talk About Running (2007)",
-        "Recurring motifs and critical approaches",
-        "Key vocabulary and concepts",
-        "UGC NET revision points",
-        "Additional UGC NET practice",
-        "UGC NET practice check"
       ]
     },
     {
@@ -22541,6 +22633,23 @@
       ]
     },
     {
+      "path": "literary-history/authors/george-eliot.html",
+      "title": "George Eliot | SHIVA Reading Room",
+      "period": "Victorian (1832–1901)",
+      "publication_year": 1859,
+      "headings": [
+        "George Eliot",
+        "Biography and literary significance",
+        "Major work and publication chronology",
+        "Literary contribution and close-reading guide",
+        "Historical and literary context",
+        "Awards, honours and milestones",
+        "UGC NET English revision checklist",
+        "Further reading and research sources",
+        "At a glance"
+      ]
+    },
+    {
       "path": "prose-reading-room/george-eliot-middlemarch-mill-floss.html",
       "title": "George Eliot — The Mill on the Floss; Middlemarch | The Reading Room",
       "period": "Victorian (1832–1901)",
@@ -22749,23 +22858,6 @@
         "Middlemarch",
         "Daniel Deronda",
         "Bibliography at a glance"
-      ]
-    },
-    {
-      "path": "literary-history/authors/george-eliot.html",
-      "title": "George Eliot | SHIVA Reading Room",
-      "period": "Victorian (1832–1901)",
-      "publication_year": null,
-      "headings": [
-        "George Eliot",
-        "Biography and literary significance",
-        "Major work and publication chronology",
-        "Middlemarch (1871–72)",
-        "Literary contribution and close-reading guide",
-        "Historical and literary context",
-        "Awards, honours and milestones",
-        "UGC NET English revision checklist",
-        "At a glance"
       ]
     },
     {
@@ -23126,6 +23218,26 @@
       ]
     },
     {
+      "path": "writers-works-encyclopedia/african-caribbean-dramatists-memory-lab.html",
+      "title": "African & Caribbean Dramatists Memory Lab | SHIVA Reading Room",
+      "period": "World Literature",
+      "publication_year": null,
+      "headings": [
+        "African & Caribbean Dramatists Memory Lab",
+        "How to use this lab",
+        "Find a playwright or play",
+        "Chronology at a glance",
+        "Memory strategies",
+        "Soyinka: independence-era anchors",
+        "Walcott: sea → drums → mountain",
+        "Kenya: theatre and resistance",
+        "South Africa: collaborative stage",
+        "Flashcard practice",
+        "Ten-question checkpoint",
+        "Seven-minute revision routine"
+      ]
+    },
+    {
       "path": "african-literature-50-question-ugc-net-challenge.html",
       "title": "African Literature: 50-Question Challenge | The Reading Room",
       "period": "World Literature",
@@ -23289,6 +23401,23 @@
         "Publication details",
         "Introduction",
         "Detailed study headings"
+      ]
+    },
+    {
+      "path": "writers-works-encyclopedia/translators-translation-studies-memory-lab.html",
+      "title": "Translators & Translation Studies Memory Lab | SHIVA Reading Room",
+      "period": "World Literature",
+      "publication_year": null,
+      "headings": [
+        "Translators & Translation Studies",
+        "How to study translation history",
+        "Four chronological landmarks",
+        "Search the memory cards",
+        "Six memory clusters",
+        "Flashcard practice",
+        "Ten-question checkpoint",
+        "Seven-minute revision routine",
+        "Core reading and verification"
       ]
     },
     {
