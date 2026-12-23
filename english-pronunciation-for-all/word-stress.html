@@ -189,4 +189,5 @@ const form=document.getElementById('quiz'), questions=[...document.querySelector
 form.addEventListener('submit',function(e){e.preventDefault();let total=0,answered=0;questions.forEach(q=>{const chosen=q.querySelector('input:checked'),correct=Number(q.dataset.answer),box=q.querySelector('.feedback');box.className='feedback';box.style.display='block';if(chosen){answered++;if(Number(chosen.value)===correct){total++;box.classList.add('ok');box.textContent='Correct. '+q.dataset.explain;}else{box.classList.add('no');box.textContent='Not quite. '+q.dataset.explain;}}else{box.classList.add('no');box.textContent='Not answered. '+q.dataset.explain;}});score.textContent='Your score: '+total+' / '+questions.length+' · Answered: '+answered+' / '+questions.length+'.';});
 document.getElementById('reset-quiz').addEventListener('click',()=>{form.reset();questions.forEach(q=>{const b=q.querySelector('.feedback');b.className='feedback';b.textContent='';b.style.display='none';});score.textContent='';});
 })();
-</script></body></html>
+</script><script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>
+</body></html>
