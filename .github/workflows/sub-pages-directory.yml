@@ -42,5 +42,7 @@ jobs:
             echo "Sub Pages directory is already up to date."
           else
             git commit -m "Automatically update Sub Pages directory"
+            # Integrate any commits that reached main after checkout before pushing.
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
