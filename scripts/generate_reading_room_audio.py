@@ -26,6 +26,7 @@ PILOT_PAGES = {
     "literary-history/index.html",
     "literary-criticism/master-revision-centre.html",
     "prose-reading-room/jane-austen/index.html",
+    "prose-reading-room/robert-louis-stevenson-jekyll-hyde.html",
     "cat-varc.html",
 }
 
@@ -180,7 +181,7 @@ async def generate_mp3(text: str, voice: str, output: Path):
 def ensure_player_script(page: Path) -> bool:
     """Ensure every configured HTML page loads the shared audio player."""
     source = page.read_text(encoding="utf-8")
-    tag = '<script src="/the-reading-room/assets/reading-room-audio.js?v=2" defer></script>'
+    tag = '<script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>'
     if "reading-room-audio.js" in source:
         updated = re.sub(
             r'<script\b[^>]*reading-room-audio\.js[^>]*></script>',
@@ -203,7 +204,7 @@ def main():
     parser.add_argument("--changed-files", default="")
     parser.add_argument("--all", action="store_true")
     parser.add_argument("--install-player-only", action="store_true")
-    parser.add_argument("--pilot", action="store_true", help="Generate the five approved pilot pages.")
+    parser.add_argument("--pilot", action="store_true", help="Generate the approved pilot pages.")
     parser.add_argument("--batch-index", type=int, default=0, help="Zero-based batch number.")
     parser.add_argument("--batch-size", type=int, default=25, help="Pages per batch.")
     args = parser.parse_args()
