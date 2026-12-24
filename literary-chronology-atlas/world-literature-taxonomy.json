@@ -226,6 +226,36 @@
       "tradition": "Europe",
       "language": "English / French",
       "period": "20th Century"
+    },
+    "Abdulrazak Gurnah": {
+      "tradition": "Africa & Indian Ocean",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Chimamanda Ngozi Adichie": {
+      "tradition": "Africa",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Eileen Chang": {
+      "tradition": "East Asia",
+      "language": "Chinese / English",
+      "period": "20th Century"
+    },
+    "Orhan Pamuk": {
+      "tradition": "West Asia",
+      "language": "Turkish",
+      "period": "Contemporary"
+    },
+    "Miguel Ángel Asturias": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
+    },
+    "Carlos Fuentes": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
     }
   }
 }
