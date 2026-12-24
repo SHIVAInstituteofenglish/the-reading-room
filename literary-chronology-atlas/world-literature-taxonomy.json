@@ -321,6 +321,36 @@
       "tradition": "Southeast Asia",
       "language": "Indonesian",
       "period": "Contemporary"
+    },
+    "Ama Ata Aidoo": {
+      "tradition": "West Africa / Ghana",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Ousmane Sembène": {
+      "tradition": "West Africa / Senegal",
+      "language": "French",
+      "period": "Modern"
+    },
+    "Tsitsi Dangarembga": {
+      "tradition": "Southern Africa / Zimbabwe",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Edwidge Danticat": {
+      "tradition": "Caribbean / Haiti",
+      "language": "English; Haitian Creole context",
+      "period": "Contemporary"
+    },
+    "Edward Kamau Brathwaite": {
+      "tradition": "Caribbean / Barbados",
+      "language": "English; Caribbean nation language",
+      "period": "Modern"
+    },
+    "Juan Rulfo": {
+      "tradition": "Latin America / Mexico",
+      "language": "Spanish",
+      "period": "Modern"
     }
   }
 }
