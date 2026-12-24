@@ -135813,6 +135813,806 @@
       "status": "pending"
     },
     {
+      "id": "d5d54c6538d198021952395fe39c18629a44a7353fac41f8c0cc174868f7b03a",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 1,
+      "question": "The distinction between synchronic and diachronic linguistics concerns:",
+      "options": [
+        "Language at one point versus language change over time",
+        "Speech versus writing",
+        "Sounds versus meanings",
+        "Individual versus social language"
+      ],
+      "answerIndex": 0,
+      "explanation": "Synchronic study describes a language system at a given time; diachronic study examines its historical development.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f9632ef8ebe4a5f6ca6f04541b71d99f3c7895504568068f71aea5d87146bd51",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 2,
+      "question": "In Saussurean linguistics, langue refers to:",
+      "options": [
+        "The shared system of a language",
+        "An individual utterance",
+        "A speech error",
+        "A written text"
+      ],
+      "answerIndex": 0,
+      "explanation": "Langue is the social, abstract system; parole is its individual use.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c35c4db5aa5e1bf2a6990d387cee1cfffadf2030d474073272760e8ee4e42d57",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 3,
+      "question": "Saussure’s linguistic sign consists of:",
+      "options": [
+        "Signifier and signified",
+        "Morpheme and phoneme",
+        "Subject and predicate",
+        "Sound and letter"
+      ],
+      "answerIndex": 0,
+      "explanation": "The sign unites a sound-image (signifier) with a concept (signified).",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "555693613695557fdfa631b5d0a7d4dd5029536fe11a2ced5bf01bb56c262c7d",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 4,
+      "question": "The arbitrariness of the linguistic sign means that:",
+      "options": [
+        "There is generally no inherent natural bond between form and concept",
+        "All words imitate sounds",
+        "Meanings never change",
+        "Every language has identical words"
+      ],
+      "answerIndex": 0,
+      "explanation": "The relation between signifier and signified is conventional rather than naturally necessary.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cfb6fdca3a650641ec80be83dd076e2ad3149b59f77fc9eb07a94d87c0c05397",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 5,
+      "question": "Chomsky’s competence/performance distinction broadly contrasts:",
+      "options": [
+        "Knowledge of language and actual language use",
+        "Speech and writing",
+        "Syntax and semantics",
+        "First and second language"
+      ],
+      "answerIndex": 0,
+      "explanation": "Competence is an idealised speaker-hearer’s linguistic knowledge; performance is language use in concrete conditions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "69b0eddd59964db45faa6e023ee9f43f87e4a64ca80419b2e49757b24fd73191",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 6,
+      "question": "The International Phonetic Alphabet is designed to provide:",
+      "options": [
+        "A consistent system for representing speech sounds",
+        "A universal spelling reform",
+        "A system for grammatical parsing",
+        "A notation for sentence meaning"
+      ],
+      "answerIndex": 0,
+      "explanation": "IPA symbols represent speech sounds, aiming for a consistent relationship between symbol and sound.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "566525bd4f9fc030697f7482fccafd8a080925af52bcdaf16cbac8334324d7d7",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 7,
+      "question": "Which articulator is active in producing most alveolar consonants?",
+      "options": [
+        "Tongue tip or blade",
+        "Lower lip",
+        "Vocal folds alone",
+        "Soft palate alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alveolar sounds involve the tongue tip or blade making contact or forming a constriction at the alveolar ridge.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8d5dcf55a0feea1a5242d8fbc2cdc6c5a29c41742c91be1b83fc2868070aa091",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 8,
+      "question": "Which set consists entirely of voiceless English plosives?",
+      "options": [
+        "/p, t, k/",
+        "/b, d, g/",
+        "/m, n, ŋ/",
+        "/v, ð, z/"
+      ],
+      "answerIndex": 0,
+      "explanation": "/p/, /t/ and /k/ are voiceless oral stops in English.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e755c9375b1128ada8fa2a73ce882c7c2dc8c0eb6fa00f378f3ce3b1f1ffe9b4",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 9,
+      "question": "The consonant /ʃ/ in ship is classified as a:",
+      "options": [
+        "Voiceless postalveolar fricative",
+        "Voiced alveolar fricative",
+        "Voiceless bilabial plosive",
+        "Voiced palatal approximant"
+      ],
+      "answerIndex": 0,
+      "explanation": "/ʃ/ is produced with turbulent airflow at a postalveolar constriction without vocal-fold vibration.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e20faa818e2b88670f88dbd4b8e1218091416f3b360644c54e8084801935b68e",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 10,
+      "question": "Which pair illustrates a minimal pair in English?",
+      "options": [
+        "ship / sheep",
+        "cat / cats",
+        "walk / walked",
+        "write / writing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ship and sheep differ in one phoneme and contrast in meaning, illustrating a minimal pair.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7d3afbd8dbf76256a82f7ba80f123519a7ac8049737f7764e91a70c68791fa6d",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 11,
+      "question": "An allophone is:",
+      "options": [
+        "A contextually conditioned phonetic variant of a phoneme",
+        "A morpheme with two meanings",
+        "A synonym",
+        "A letter with two spellings"
+      ],
+      "answerIndex": 0,
+      "explanation": "Allophones are phonetic realisations of the same phoneme that do not normally distinguish meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fa48489cd9801d0637addfa8e2066b0f756d3de1ab995435ee3b6728d729e12b",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 12,
+      "question": "The study of how a language organises sounds into contrastive patterns is:",
+      "options": [
+        "Phonology",
+        "Articulatory phonetics",
+        "Morphology",
+        "Lexicography"
+      ],
+      "answerIndex": 0,
+      "explanation": "Phonology analyses sound systems, phonemes, distribution and phonological processes.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "50ec6928bb4b45177c6b97a6ad1302ea4555653382a6acc9bac7cc37f74b82f2",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 13,
+      "question": "Which is a suprasegmental feature?",
+      "options": [
+        "Word stress",
+        "Bilabial place",
+        "Nasal manner",
+        "Vowel height"
+      ],
+      "answerIndex": 0,
+      "explanation": "Stress, rhythm and intonation operate over segments or larger units and are suprasegmental.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "528551ec2fedbfbe314458dcff77f9c80200648393e8e88da388c3de1790ec77",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 14,
+      "question": "In English, intonation primarily concerns:",
+      "options": [
+        "Pitch movement across an utterance",
+        "The spelling of vowels",
+        "The number of morphemes",
+        "The place of articulation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Intonation describes pitch patterns that contribute to discourse and pragmatic meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2533670cf6d4a300d371eaaf1956b9186dc65a3acfcee40aae2ddde86b86eda6",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 15,
+      "question": "Assimilation is a process in which:",
+      "options": [
+        "A sound becomes more like a neighbouring sound",
+        "A syllable gains an extra stress",
+        "A word changes its syntactic category",
+        "A vowel is always lengthened"
+      ],
+      "answerIndex": 0,
+      "explanation": "Assimilation involves a segment taking on one or more features of an adjacent segment.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e32601af3939d42becba73bcace9de0f8e92ca10d5504450137052ff11679c77",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 16,
+      "question": "A morpheme is best defined as:",
+      "options": [
+        "The smallest grammatical unit with meaning or function",
+        "The smallest contrastive sound unit",
+        "A complete sentence",
+        "A written character"
+      ],
+      "answerIndex": 0,
+      "explanation": "Morphemes are minimal meaningful or grammatical units; they need not be independently pronounceable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3be969340b9f42f44bfba391c1a1742f024f293a253e96bd726e21c00be8e01a",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 17,
+      "question": "Which is a bound morpheme?",
+      "options": [
+        "-ness",
+        "book",
+        "green",
+        "house"
+      ],
+      "answerIndex": 0,
+      "explanation": "The suffix -ness cannot normally occur as an independent word.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c2c9801103251bc7429437a2d9fb21ff32c822831c11c35d254ca93c3a7d30cb",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 18,
+      "question": "The plural ending in cats, dogs and horses has different pronunciations. These are examples of:",
+      "options": [
+        "Allomorphs",
+        "Allophones of vowels",
+        "Free morphemes",
+        "Syntactic constituents"
+      ],
+      "answerIndex": 0,
+      "explanation": "The plural morpheme has phonologically conditioned forms /s/, /z/ and /ɪz/.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "273f61b0483d702c1681a5db1823c8217804ab21de2d315d2dddc70b8cc43ee4",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 19,
+      "question": "Adding -ness to kind to form kindness is an example of:",
+      "options": [
+        "Derivational morphology",
+        "Inflectional morphology",
+        "Conversion without affixation",
+        "Back-formation"
+      ],
+      "answerIndex": 0,
+      "explanation": "The suffix creates a noun from an adjective and changes lexical category.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e1b1512fa668d928b8f28f8033fb2727dac78abf5c8c870f0f8e0d398df4d50a",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 20,
+      "question": "Which process forms the word brunch from breakfast and lunch?",
+      "options": [
+        "Blending",
+        "Clipping",
+        "Back-formation",
+        "Acronymy"
+      ],
+      "answerIndex": 0,
+      "explanation": "A blend combines parts of two or more words.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1e9e134de9b64ab60ba8d7dd2f520f7a158f32c2f5472867290cd8f8e866533a",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 21,
+      "question": "The word edit, historically formed from editor, illustrates:",
+      "options": [
+        "Back-formation",
+        "Reduplication",
+        "Compounding",
+        "Borrowing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Back-formation creates a shorter form by removing a perceived affix; edit was formed from editor.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a5927258e1d61b9d260fa5245885e2434e1bc8267659aae4913a08e04ce063f3",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 22,
+      "question": "A constituent in syntax is:",
+      "options": [
+        "A word or group of words functioning as a unit",
+        "Any sequence of letters",
+        "A speech sound",
+        "A dictionary definition"
+      ],
+      "answerIndex": 0,
+      "explanation": "Constituency identifies units that behave as syntactic blocks within a sentence.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5c28c6c16122b66c8c782c4c00c6fe363024ff11371093d462b6a11046878336",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 23,
+      "question": "In the sentence ‘The very old house collapsed’, ‘the very old house’ functions as a:",
+      "options": [
+        "Noun phrase",
+        "Verb phrase",
+        "Prepositional phrase",
+        "Adverb phrase"
+      ],
+      "answerIndex": 0,
+      "explanation": "The phrase is headed by the noun house and functions as the subject.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "518cc21e1e0e0c15e7d7e3125809f8b8ef3e0c7a18d6d8a27839b1a22b7cb82f",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 24,
+      "question": "Structural ambiguity occurs when:",
+      "options": [
+        "A sentence permits more than one syntactic grouping",
+        "A word has one clear sense",
+        "A sound has two allophones",
+        "A speaker changes accent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Structural ambiguity arises from alternative constituent structures, as in ‘old men and women’.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e0df59f0a61c9ac4bb83c381683b239df8a528a061b06d5966a9c38216a315c5",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 25,
+      "question": "In generative grammar, transformational rules were proposed to relate:",
+      "options": [
+        "Different syntactic structures or representations",
+        "Spelling and pronunciation only",
+        "Words and their etymologies",
+        "Dialects and registers"
+      ],
+      "answerIndex": 0,
+      "explanation": "Transformational grammar models relationships between structures through formal operations; theories have evolved over time.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "790dce84007816a5821e07665d8e60e8ffaeef426e84312acaa50a3a37eec596",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 26,
+      "question": "The study of meaning in language is broadly called:",
+      "options": [
+        "Semantics",
+        "Phonetics",
+        "Morphology",
+        "Graphology"
+      ],
+      "answerIndex": 0,
+      "explanation": "Semantics investigates linguistic meaning, including lexical and compositional meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f9c4b47851161a30748b12c9396d35beb5b1f5a77e37f3f89e01f67648213791",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 27,
+      "question": "The relation between rose and flower is one of:",
+      "options": [
+        "Hyponymy",
+        "Antonymy",
+        "Homophony",
+        "Meronymy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rose is a hyponym of flower; flower is its superordinate term.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "542e83d19e66e22a65722513cb2f7bfa64a351e6715b5ef86e101c32681403cb",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 28,
+      "question": "The relation between hot and cold is commonly described as:",
+      "options": [
+        "Gradable antonymy",
+        "Complementary antonymy",
+        "Converseness",
+        "Hyponymy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hot and cold are gradable opposites, allowing intermediate degrees such as warm.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0b3cb8df2cd80d67094564f37cff9e1484eb86c3a723c66af160436d95fbf990",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 29,
+      "question": "If sentence A entails sentence B, then:",
+      "options": [
+        "Whenever A is true, B must be true",
+        "A and B must be synonyms",
+        "B always causes A",
+        "A must be a question"
+      ],
+      "answerIndex": 0,
+      "explanation": "Entailment is a truth-conditional relation: the truth of A guarantees the truth of B.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6f77e3689f6586464b33f8985d0868b2d88977f7c4d7cb761cc9b10acb4e1acf",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 30,
+      "question": "The sentence ‘Mira has stopped smoking’ presupposes that:",
+      "options": [
+        "Mira used to smoke",
+        "Mira has never smoked",
+        "Mira dislikes all cigarettes",
+        "Mira is currently smoking"
+      ],
+      "answerIndex": 0,
+      "explanation": "The change-of-state verb stop carries the presupposition of a prior activity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5f9845aeaca8c1c79ca835ca1f6c14a750423c89af3f2a00d039a0f3f0c858c5",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 31,
+      "question": "In pragmatics, deixis concerns expressions whose interpretation depends on:",
+      "options": [
+        "The context of utterance",
+        "Their syllable count",
+        "Their historical spelling",
+        "Their word class alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Deictic expressions such as I, here and tomorrow require contextual reference.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bfd93525a1281e785eded889db3c131e2bd7a1b868be310b577b234e15acacca",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 32,
+      "question": "The utterance ‘Can you pass the salt?’ commonly functions as:",
+      "options": [
+        "An indirect request",
+        "A literal enquiry about physical ability only",
+        "A declaration",
+        "A promise"
+      ],
+      "answerIndex": 0,
+      "explanation": "Its grammatical form is interrogative, but its conventional context-dependent force is a request.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "472829ff3d2b2c74b290393ee351f27e91675c448662f0a5bc9ab051c07db094",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 33,
+      "question": "In speech act theory, the illocutionary act is:",
+      "options": [
+        "The communicative force performed in saying something",
+        "The physical production of sounds",
+        "The effect on a listener only",
+        "The dictionary meaning of each word"
+      ],
+      "answerIndex": 0,
+      "explanation": "Illocution concerns what act is performed, such as promising, warning or requesting.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cfd51248e3e22901d8630d94e061036f8c775f2d8adf619c30b279904762e3b9",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 34,
+      "question": "Grice’s Cooperative Principle is elaborated through maxims of:",
+      "options": [
+        "Quantity, quality, relation and manner",
+        "Person, number, tense and mood",
+        "Place, manner, voice and aspect",
+        "Form, content, style and genre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Grice proposes conversational maxims concerning amount, truthfulness, relevance and clarity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c387ce1592008b346d1866be98408a9792bb27dccfae8856d57fd58105cbac76",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 35,
+      "question": "A conversational implicature is meaning that is:",
+      "options": [
+        "Inferred from an utterance in context rather than fully encoded",
+        "Always stated explicitly",
+        "Identical to entailment",
+        "Independent of context"
+      ],
+      "answerIndex": 0,
+      "explanation": "Implicatures are context-sensitive inferences and can often be cancelled without contradiction.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d9a730a4cd77db365bb058900055330b0d4e1b8b25c6bd733b559af1cf20ccc3",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 36,
+      "question": "A dialect is best understood as:",
+      "options": [
+        "A language variety associated with a group or region",
+        "An incorrect form of a language",
+        "A formal writing style only",
+        "A single speaker’s accidental error"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dialects vary systematically in grammar, vocabulary and pronunciation; they are not inherently inferior.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3a9145c8ad7f283bbd1eafb834a4f9084cc46601e6c2f88daea38c5eca15d7b5",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 37,
+      "question": "An idiolect refers to:",
+      "options": [
+        "The distinctive language variety of an individual",
+        "A national standard language",
+        "A professional register",
+        "A language family"
+      ],
+      "answerIndex": 0,
+      "explanation": "An idiolect is an individual speaker’s characteristic linguistic system and habits.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1254302d2eeaa463b846aa68375d3431ac29e1a13aa4c14ab7e5a24d75a2d136",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 38,
+      "question": "Register is variation associated especially with:",
+      "options": [
+        "Context, field, tenor and mode of use",
+        "An individual’s genetic inheritance",
+        "Only geographical location",
+        "Only historical sound change"
+      ],
+      "answerIndex": 0,
+      "explanation": "Register reflects situational factors, including activity, relationships and channel.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4f3414194d8697aabbb167e006d20b3fd07479763f6c218878fc04de8f7e2910",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 39,
+      "question": "Code-switching refers to:",
+      "options": [
+        "Alternation between languages or varieties in interaction",
+        "The replacement of all dialects by one standard",
+        "A change from active to passive voice",
+        "The loss of a phoneme"
+      ],
+      "answerIndex": 0,
+      "explanation": "Speakers alternate codes within or across conversations for social and communicative purposes.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5eb4d522dbdcffd212da30f9703911129d51346f5d00268a7e9cafa75ba9b7ad",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 40,
+      "question": "Diglossia traditionally describes:",
+      "options": [
+        "The use of distinct varieties for different social functions",
+        "The ability to speak two unrelated languages only",
+        "A speech disorder",
+        "The disappearance of a language"
+      ],
+      "answerIndex": 0,
+      "explanation": "In classic diglossia, high and low varieties have differentiated functions within a community.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fa34745d0f470fd6b18a9338ea81fddb6fe6e6bb3c911e86fe1438a862a9d503",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 41,
+      "question": "The term World Englishes highlights:",
+      "options": [
+        "The plural, localised forms and uses of English worldwide",
+        "One single native-speaker norm as the only valid model",
+        "English spelling reform alone",
+        "The history of Old English only"
+      ],
+      "answerIndex": 0,
+      "explanation": "World Englishes recognises the development and legitimacy of diverse English varieties.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ff4543cfc421ac275a8f1847cb8c8ffae2316d55c56178240b9e7641cba7f78a",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 42,
+      "question": "In second-language acquisition, interlanguage is:",
+      "options": [
+        "A developing learner language system",
+        "A list of translation equivalents",
+        "A native speaker’s ideal grammar",
+        "A method of teaching pronunciation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Interlanguage is a systematic, evolving learner system influenced by several processes.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e47f9723c8e54fd79d8747a2967fdbd7dad1ecbced446b088b4ca62b794d0143",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 43,
+      "question": "A learner’s overgeneralisation of a grammatical rule is an example of:",
+      "options": [
+        "Intralingual developmental error",
+        "Random noise without pattern",
+        "Code-switching",
+        "A phonetic allophone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Intralingual errors arise from learning processes such as extending a rule beyond its target contexts.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4f27713b5c0590c094366fcfd4f4ade7f8bcdcb2cfaecb3d419219c5c3de57f8",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 44,
+      "question": "The Critical Period Hypothesis is concerned with:",
+      "options": [
+        "Age-related constraints or advantages in language acquisition",
+        "The number of words in a textbook",
+        "The history of the printing press",
+        "The classification of consonants"
+      ],
+      "answerIndex": 0,
+      "explanation": "The hypothesis proposes a biologically constrained period relevant to language learning; its scope and evidence remain debated.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8273b93127c79df081aa282db04e18d154c29e5a4a0cd2ce93cc431539e783c4",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 45,
+      "question": "Communicative Language Teaching primarily emphasises:",
+      "options": [
+        "Developing communicative competence through meaningful language use",
+        "Memorising grammar rules in isolation",
+        "Translation as the sole classroom activity",
+        "Repeating drills without meaningful context"
+      ],
+      "answerIndex": 0,
+      "explanation": "CLT prioritises meaningful interaction and the ability to use language appropriately.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a9ad27ae07863c50e3687724952e24cd86393ba0a7ba798694e1ab67778d6929",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 46,
+      "question": "The Audio-Lingual Method is strongly associated with:",
+      "options": [
+        "Pattern drills and habit formation",
+        "Free reading as the only classroom practice",
+        "Silent individual translation",
+        "Project work without language practice"
+      ],
+      "answerIndex": 0,
+      "explanation": "The method draws on behaviourist learning assumptions and structural linguistics, using repetition and drills.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "48352434e7c8bc1df36a356274cd7b16f8ffb1a4afff3e63fce3ba04339929a6",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 47,
+      "question": "Task-Based Language Teaching organises learning around:",
+      "options": [
+        "Meaning-focused tasks with an outcome",
+        "Lists of isolated grammar rules only",
+        "Teacher translation of every sentence",
+        "Pronunciation drills exclusively"
+      ],
+      "answerIndex": 0,
+      "explanation": "TBLT uses tasks as central units of instruction, with learners using language to achieve outcomes.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "030f6941c965fbd0ce2cfc8f428d202ec3781a45d0c68f37abd7b5d03e814048",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 48,
+      "question": "In language testing, validity concerns whether:",
+      "options": [
+        "A test measures what it is intended to measure",
+        "All candidates finish at the same time",
+        "A test contains many questions",
+        "The answer key is kept secret"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validity concerns the interpretations and uses of test scores and the evidence supporting them.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "58eafd51845c1f64038b5f2669d293e9067ade1d8ae095c7de88ae222f861393",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 49,
+      "question": "Discourse analysis studies:",
+      "options": [
+        "Language in use beyond isolated sentences and in context",
+        "Only the sounds of individual vowels",
+        "Only word origins",
+        "The spelling conventions of one language"
+      ],
+      "answerIndex": 0,
+      "explanation": "Discourse analysis examines connected language, cohesion, interaction, context and communicative organisation.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2e18c8dc6ff848c0379f3c986bc4259d57f20c860dc56c51d56bd12fb814a44c",
+      "file": "ugc-net-jrf-english/units/unit-05-language-english-in-use-50-question-test.html",
+      "number": 50,
+      "question": "A corpus in corpus linguistics is:",
+      "options": [
+        "A systematically compiled collection of language data",
+        "A list of grammatical rules invented by one teacher",
+        "A single literary quotation",
+        "A phonetic alphabet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Corpora are organised collections of spoken or written language used for empirical analysis.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "38699164097dab84ac78be13f041aff444daf1a0d4d6c0e215439bde0f28bb51",
       "file": "ugc-net-june-2025-combined-pyq.html",
       "number": 1,
