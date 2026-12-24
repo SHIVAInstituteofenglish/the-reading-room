@@ -133,6 +133,37 @@ const GRE_HEADWORDS = [
 ["hydrophone","hydro + phone — water + sound","hydrophone · hydrophones","A device that detects or records sound underwater.","The research vessel lowered a hydrophone."],
 ["hydrodynamics","hydro + dynamics — water + forces/motion","hydrodynamics · hydrodynamic · hydrodynamical · hydrodynamically","The branch of fluid mechanics concerned with liquids in motion.","Hydrodynamics explains water flow around a ship."],
 ["hydrangea","Greek hydr — water; angeion — vessel","hydrangea · hydrangeas","A flowering shrub; its name refers to water and a vessel, alluding to its cup-shaped seed capsules.","The hydrangea produced blue flowers in acidic soil."]
+["year","Old English ġēar — year","year · yearly · yearbook · year-end · yearlong · year-round · yearling","A period of twelve months or the time taken by Earth to orbit the Sun.","The academic year begins in July."],
+["yearbook","year + book","yearbook · yearbooks","A book recording the events and members of a particular year.","Her photograph appeared in the college yearbook."],
+["yearling","year + -ling","yearling · yearlings","An animal, especially a horse, about one year old.","The yearling was moved to a larger pasture."],
+["yearly","year + -ly","yearly","Happening or calculated once every year.","The institute publishes a yearly report."],
+["yearlong","year + long","yearlong","Continuing for the duration of a year.","They completed a yearlong research project."],
+["year-round","year + round","year-round","Continuing or available throughout the year.","The centre offers year-round support."],
+["year-on-year","year + on + year","year-on-year","Comparing a figure with the corresponding period in the previous year.","Sales showed year-on-year growth."],
+["year-over-year","year + over + year","year-over-year","Compared with the same period one year earlier.","Revenue increased year-over-year."],
+["year-to-date","year + to + date","year-to-date","From the beginning of the current year up to the present date.","Year-to-date expenditure is below forecast."],
+["calendar year","calendar + year","calendar year","A twelve-month period from 1 January through 31 December.","The tax is calculated for each calendar year."],
+["academic year","academic + year","academic year","The annual period during which an educational institution conducts classes.","The academic year includes two semesters."],
+["fiscal year","fiscal + year","fiscal year","A twelve-month period used for organisational or government accounting.","The company's fiscal year ends in March."],
+["leap year","leap + year","leap year","A year containing an extra day, 29 February.","2028 is a leap year."],
+["anniversary","Latin annus + versus","anniversary · anniversaries · annual · annually","The yearly recurrence of the date of an event.","The college celebrated its fiftieth anniversary."],
+["biennial","Latin biennium — two-year period","biennial · biennially","Occurring every two years or lasting for two years.","The biennial conference attracts scholars."],
+["triennial","Latin triennium — three-year period","triennial · triennially","Occurring every three years or lasting for three years.","The society holds a triennial election."],
+["perennial","Latin perennis — lasting through the year","perennial · perennially","Lasting a long time or recurring year after year.","The perennial debate returned."],
+["youth","Old English geoguþ — youth","youth · youths · youthful · youthfully · youthfulness","The period of life when someone is young; young people collectively.","The novel explores the uncertainties of youth."],
+["youthful","youth + -ful","youthful · youthfully · youthfulness","Having qualities, energy or appearance associated with being young.","Her youthful enthusiasm encouraged the team."],
+["youthfulness","youth + -ful + -ness","youthfulness","The state or quality of being youthful.","The poem celebrates the restlessness of youthfulness."],
+["youthquake","youth + quake","youthquake · youthquakes","A significant cultural, social or political change driven by young people.","The youthquake reshaped the political debate."],
+["youth worker","youth + worker","youth worker · youth workers","A person employed to support and engage young people.","The youth worker organised a reading programme."],
+["youth work","youth + work","youth work","Supportive and educational activities designed to help young people develop.","Youth work can build confidence and civic skills."],
+["youth culture","youth + culture","youth culture","Shared styles, practices, values and interests associated with young people.","The essay examines youth culture in post-war Britain."],
+["youth movement","youth + movement","youth movement","An organised social or political movement led or shaped by young people.","The youth movement demanded educational reform."],
+["youth-centred","youth + centred","youth-centred","Designed around the needs and participation of young people.","The library introduced a youth-centred programme."],
+["youth-led","youth + led","youth-led","Planned or directed by young people.","The youth-led campaign promoted environmental awareness."],
+["youth-friendly","youth + friendly","youth-friendly","Suitable, welcoming or accessible to young people.","The clinic developed a youth-friendly service."],
+["youth-oriented","youth + oriented","youth-oriented","Aimed primarily at young people.","The channel produces youth-oriented programmes."],
+["youth unemployment","youth + unemployment","youth unemployment","Unemployment among young people within a defined age group.","The report analyses youth unemployment."],
+["youth empowerment","youth + empowerment","youth empowerment","Increasing young people's agency, confidence and influence over decisions.","The programme focuses on youth empowerment."]
 ];
 const headEsc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function greWordArt(word){const w=String(word).toLowerCase();const themes=[[/circum|around|circle/,'🧭'],[/face|front|confront/,'🎭'],[/counter|oppose|balance/,'⚖️'],[/press|suppress|compress/,'💪'],[/semin|seed|grow/,'🌱'],[/nihil|nothing|nil/,'🕳️'],[/sanct|sacr|holy|sacred/,'✨'],[/grad|gress|step|walk/,'👣'],[/cept|capt|take|seize/,'🫴'],[/tend|tent|stretch/,'⛺'],[/gnos|know|cogn/,'🧠'],[/vig|watch|alert/,'👀'],[/sangu|blood/,'🩸'],[/somn|sleep/,'😴'],[/cerebr|mind|brain/,'🧠'],[/celest|sky|heaven/,'🌟'],[/corros|decay|rust/,'🧪'],[/edif|build|facilit/,'🧱'],[/ephemer|transient|brief/,'🦋'],[/pugn|fight|combat/,'🥊'],[/plac|calm|appease/,'🕊️'],[/mort|death|immortal/,'💀'],[/unda|wave|undulat/,'🌊'],[/therap|heal/,'🩹'],[/menac|threat|predat/,'🐺'],[/formid|fear|arduous|difficult/,'⛰️'],[/approve|prob|grat|benefact/,'👍'],[/erase|expung|obliter|del/,'🧽'],[/reticent|tacit|silent|scrut/,'🤫']];let icon='💡';for(const [re,em] of themes){if(re.test(w)){icon=em;break}}const palette=['#f5dfb9','#dcebe4','#e8def1','#f5e0df','#dce8f5','#f1e8cb'];let n=0;for(let i=0;i<w.length;i++)n=(n*31+w.charCodeAt(i))>>>0;return '<span class="word-art" role="img" aria-label="Illustration for '+headEsc(word)+'" title="Visual cue: '+headEsc(word)+'"><svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="36" height="36" rx="11" fill="'+palette[n%palette.length]+'"/><circle cx="20" cy="19" r="13" fill="#fff" opacity=".48"/><text x="20" y="27" text-anchor="middle" font-size="21">'+icon+'</text><path d="M8 8l2-2m22 2l-2-2" stroke="#b38a45" stroke-width="1.5" stroke-linecap="round"/></svg></span>';}
@@ -141,7 +172,7 @@ function renderGreHeadwords(){
  const host=document.getElementById('headRows');
  if(!box||!host)return;
  const q=box.value.toLowerCase().trim();
- const rows=GRE_HEADWORDS.filter(x=>!q||x.join(' ').toLowerCase().includes(q));
+ const rows=GRE_HEADWORDS.slice().sort((a,b)=>a[0].localeCompare(b[0])).filter(x=>!q||x.join(' ').toLowerCase().includes(q));
  host.innerHTML=rows.map(x=>'<article class="headrow"><div><span class="headword-name">'+headEsc(x[0])+greWordArt(x[0])+'</span></div><div><span class="tag">'+headEsc(x[1])+'</span></div><div><b>Word family:</b><div class="family-words">'+x[2].split(/\s*[·,;]\s*/).filter(Boolean).map(v=>'<span class="family-word">'+headEsc(v)+greWordArt(v)+'</span>').join('')+'</div></div><div>'+headEsc(x[3])+'<p class="example">“'+headEsc(x[4])+'”</p></div></article>').join('')||'<p>No matching headwords.</p>';
  const count=document.getElementById('headCount');
  if(count)count.textContent='Showing '+rows.length+' of '+GRE_HEADWORDS.length+' additional headwords. Existing SANGUIN/sanguine and PRESS/suppress lessons remain in the root-family index.';
