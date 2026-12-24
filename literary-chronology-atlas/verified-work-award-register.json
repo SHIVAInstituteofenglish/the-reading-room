@@ -1,7 +1,7 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 11,
+    "version": 12,
     "updated": "2026-12-24",
     "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions. Expanded with Korean, Filipino, Indonesian and Indigenous North American literary authors; original-language publication dates are distinguished from English translation dates where sources document them."
   },
@@ -3627,6 +3627,180 @@
         "dateType": "first publication (Indonesian)",
         "source": "https://www.bigskylibrary.net/authors/kurniawan-eka.html",
         "note": "The English translation was published in 2015."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ama Ata Aidoo": {
+    "works": [
+      {
+        "title": "The Dilemma of a Ghost",
+        "date": "1965",
+        "dateType": "first publication",
+        "source": "https://www.faber.co.uk/author/ama-ata-aidoo/",
+        "note": "Breakthrough play; first published female African dramatist according to the publisher biography."
+      },
+      {
+        "title": "No Sweetness Here",
+        "date": "1970",
+        "dateType": "first publication",
+        "source": "https://obnb.uk/a00035271-ama-ata-aidoo"
+      },
+      {
+        "title": "Our Sister Killjoy",
+        "date": "1977",
+        "dateType": "first publication",
+        "source": "https://www.faber.co.uk/author/ama-ata-aidoo/"
+      },
+      {
+        "title": "Changes: A Love Story",
+        "date": "1991",
+        "dateType": "first publication",
+        "source": "https://www.faber.co.uk/author/ama-ata-aidoo/",
+        "note": "Won the 1992 Commonwealth Writers’ Prize."
+      }
+    ],
+    "awards": {
+      "label": "Commonwealth Writers’ Prize",
+      "note": "Changes: A Love Story won the 1992 Commonwealth Writers’ Prize.",
+      "source": "https://www.faber.co.uk/author/ama-ata-aidoo/"
+    }
+  },
+  "Ousmane Sembène": {
+    "works": [
+      {
+        "title": "Le Docker noir (Black Docker)",
+        "date": "1956",
+        "dateType": "first publication (French)",
+        "source": "https://www.ousmane-sembene.com/index_en.html"
+      },
+      {
+        "title": "Les Bouts de bois de Dieu (God’s Bits of Wood)",
+        "date": "1960",
+        "dateType": "first publication (French)",
+        "source": "https://academic.oup.com/reference/62328/reference-article-abstract/553809319",
+        "note": "English translation appeared in 1962."
+      },
+      {
+        "title": "Xala",
+        "date": "1973",
+        "dateType": "first publication (French)",
+        "source": "https://www.ousmane-sembene.com/index_en.html",
+        "note": "English translation appeared in 1976."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Tsitsi Dangarembga": {
+    "works": [
+      {
+        "title": "Nervous Conditions",
+        "date": "1988",
+        "dateType": "first publication",
+        "source": "https://www.hachetteindia.com/Home/bookdetails/Info/9780571368129/nervous-conditions",
+        "note": "Won the Commonwealth Writers’ Prize (Africa region) in 1989."
+      },
+      {
+        "title": "The Book of Not",
+        "date": "2006",
+        "dateType": "first publication",
+        "source": "https://www.theguardian.com/books/2006/nov/04/featuresreviews.guardianreview25",
+        "note": "Second novel in the Tambudzai trilogy."
+      },
+      {
+        "title": "This Mournable Body",
+        "date": "2018",
+        "dateType": "first publication",
+        "source": "https://www.graywolfpress.org/books/mournable-body",
+        "note": "Shortlisted for the 2020 Booker Prize."
+      }
+    ],
+    "awards": {
+      "label": "Commonwealth Writers’ Prize; Booker Prize shortlist",
+      "note": "Nervous Conditions won the Commonwealth Writers’ Prize (Africa region) in 1989; This Mournable Body was shortlisted for the 2020 Booker Prize.",
+      "source": "https://www.graywolfpress.org/books/mournable-body"
+    }
+  },
+  "Edwidge Danticat": {
+    "works": [
+      {
+        "title": "Breath, Eyes, Memory",
+        "date": "1994",
+        "dateType": "first publication",
+        "source": "https://guides.library.cornell.edu/danticat/books"
+      },
+      {
+        "title": "Krik? Krak!",
+        "date": "1995",
+        "dateType": "first publication",
+        "source": "https://guides.library.cornell.edu/danticat/books",
+        "note": "Short-story collection; nominated for the 1995 National Book Award."
+      },
+      {
+        "title": "The Farming of Bones",
+        "date": "1998",
+        "dateType": "first publication",
+        "source": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/danticat-edwidge"
+      }
+    ],
+    "awards": {
+      "label": "American Book Award; National Book Critics Circle Award; Pushcart Prize",
+      "note": "Awards and honours are listed in the Oxford Academic overview; individual award years should be checked against award records before adding dates.",
+      "source": "https://academic.oup.com/cww/article-abstract/doi/10.1093/cww/vpae035/7962054"
+    }
+  },
+  "Edward Kamau Brathwaite": {
+    "works": [
+      {
+        "title": "Rights of Passage",
+        "date": "1967",
+        "dateType": "first publication",
+        "source": "https://www.yorku.ca/gradstudies/english/wp-content/uploads/sites/362/2023/09/PostColonial-Final.pdf"
+      },
+      {
+        "title": "Masks",
+        "date": "1968",
+        "dateType": "first publication",
+        "source": "https://www.yorku.ca/gradstudies/english/wp-content/uploads/sites/362/2023/09/PostColonial-Final.pdf"
+      },
+      {
+        "title": "Islands",
+        "date": "1969",
+        "dateType": "first publication",
+        "source": "https://www.yorku.ca/gradstudies/english/wp-content/uploads/sites/362/2023/09/PostColonial-Final.pdf"
+      },
+      {
+        "title": "The Arrivants: A New World Trilogy",
+        "date": "1973",
+        "dateType": "first publication",
+        "source": "https://www.yorku.ca/gradstudies/english/wp-content/uploads/sites/362/2023/09/PostColonial-Final.pdf",
+        "note": "Collected trilogy comprising Rights of Passage, Masks and Islands."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Juan Rulfo": {
+    "works": [
+      {
+        "title": "El Llano en llamas (The Burning Plain)",
+        "date": "1953",
+        "dateType": "first publication (Spanish)",
+        "source": "https://www.elem.mx/obra/datos/1921"
+      },
+      {
+        "title": "Pedro Páramo",
+        "date": "1955",
+        "dateType": "first publication (Spanish)",
+        "source": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-the-latin-american-novel/pedro-paramo-by-juan-rulfo/5346A1C16BF51E58906DF8BF0AFA133A"
       }
     ],
     "awards": {
