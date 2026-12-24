@@ -23,7 +23,7 @@ section{padding:52px 0}.section-head{margin-bottom:22px}.section-head .eyebrow{c
 .work-cover{height:168px;margin:-20px -20px 16px;border-radius:8px 8px 0 0;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;color:#fff;position:relative;overflow:hidden}.work-cover:before{content:"";position:absolute;inset:10px;border:1px solid rgba(255,255,255,.42);pointer-events:none}.work-cover span{position:relative;z-index:1;display:block;max-width:18ch;font:500 23px/1.2 "Playfair Display",Georgia,serif;letter-spacing:.02em}.work-cover small{display:block;font:700 10px/1.5 "DM Sans",Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-top:10px}.cover-raven{background:radial-gradient(circle at 75% 25%,#6e7780 0,#293c50 25%,#111d2c 70%)}.cover-scarlet{background:radial-gradient(circle at 50% 20%,#a75a54 0,#642d3a 42%,#291b2a 100%)}.work-card{min-height:0}.work-card .more{display:block;margin-top:auto}</style>
 
 <script>(function(){var s=document.createElement("script");s.src=(location.hostname.endsWith("github.io")?"/the-reading-room/":"/")+"site-branding-loader.js";s.defer=true;document.head.appendChild(s);})();</script>
-</head>
+<style>.rr-has-thumb{display:grid!important;grid-template-columns:104px minmax(0,1fr);column-gap:15px;align-items:start}.rr-literary-thumb{width:104px;height:136px;object-fit:cover;object-position:center top;border-radius:7px;border:1px solid #d8c9ad;background:#eee8dd;grid-row:1/span 8}@media(max-width:560px){.rr-has-thumb{grid-template-columns:78px minmax(0,1fr);column-gap:10px}.rr-literary-thumb{width:78px;height:108px}}</style></head>
 <body>
 <header><div class="wrap top">
 <a class="brand" href="index.html"><img src="SHIVA.png" alt="SHIVA Institute of English logo"><span><strong>The Reading Room</strong><small>SHIVA Institute of English</small></span></a>
@@ -101,5 +101,5 @@ section{padding:52px 0}.section-head{margin-bottom:22px}.section-head .eyebrow{c
 (function(){const input=document.getElementById('library-search');const cards=[...document.querySelectorAll('.searchable .item')];const empty=document.createElement('p');empty.className='empty';empty.textContent='No matching entries. Try another author, movement or work.';document.querySelectorAll('.searchable').forEach(g=>g.after(empty));function filter(){const q=input.value.trim().toLowerCase();let total=0;document.querySelectorAll('.searchable').forEach((group,i)=>{let count=0;group.querySelectorAll('.item').forEach(card=>{const hay=(card.textContent+' '+(card.dataset.search||'')).toLowerCase();const match=!q||hay.includes(q);card.hidden=!match;if(match)count++});const msg=group.nextElementSibling;if(msg&&msg.classList.contains('empty'))msg.style.display=q&&count===0?'block':'none';group.style.display=count?'grid':'none';});}input.addEventListener('input',filter);})();
 </script>
 <script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
-</body>
+<script src="assets/literary-thumbnails.js" defer></script></body>
 </html>
