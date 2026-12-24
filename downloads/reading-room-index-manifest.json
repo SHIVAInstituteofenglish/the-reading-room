@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-23T18:13:10.529700+00:00",
-  "commit": "f663ca06a28516e6fcfe1ef67ce883774ed34fff",
-  "html_pages_scanned": 1252,
-  "question_blocks_extracted": 1147,
+  "generated_utc": "2026-12-24T06:09:52.361985+00:00",
+  "commit": "1cbcd5786ce28b3e97effcffb0000fc4b7c9785f",
+  "html_pages_scanned": 1258,
+  "question_blocks_extracted": 1262,
   "pages": [
     {
       "path": "hawthorne-study/my-kinsman-major-molineux.html",
@@ -353,6 +353,36 @@
       "headings": [
         "American Literature: 50-Question Challenge",
         "Instructions"
+      ]
+    },
+    {
+      "path": "writers-works-encyclopedia/american-writers-memory-lab-part-2.html",
+      "title": "American Writers Memory Lab Part II | SHIVA",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "American Writers Memory Lab · Part II",
+        "Extended study pathway",
+        "Chronology landmarks",
+        "Search the extended collection",
+        "Flashcard recall",
+        "Ten-question checkpoint",
+        "Seven-minute revision"
+      ]
+    },
+    {
+      "path": "writers-works-encyclopedia/american-writers-memory-lab.html",
+      "title": "American Writers Memory Lab | SHIVA",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "American Writers Memory Lab",
+        "How to study",
+        "Movement map",
+        "Search and filter",
+        "Flashcards",
+        "Ten-question checkpoint",
+        "Seven-minute revision"
       ]
     },
     {
@@ -4262,6 +4292,49 @@
       ]
     },
     {
+      "path": "100-five-minute-revision-indian-ocean-diaspora-centenary-master-chronology-100-scholars-texts-grand-ugc-net-mock.html",
+      "title": "Module 100 | Indian Ocean Diaspora Literature Grand Mock",
+      "period": "Indian Writing",
+      "publication_year": 1992,
+      "headings": [
+        "THE READING ROOM",
+        "FIVE-MINUTE REVISION SERIES · MODULE 100 · CENTENARY SPECIAL",
+        "INDIAN OCEAN DIASPORA LITERATURE",
+        "1 · READ — Master Chronology and Revision Map",
+        "Critical scholars and conceptual anchors",
+        "Chronology anchors",
+        "2 · SPEAK — Recall Framework",
+        "3 · LINK — Cumulative Connections",
+        "4 · COVER — Closed-Book Challenge",
+        "5 · TEST — 100-Question Grand Mock",
+        "Which author is associated with Cale d’étoiles—Coolitude ?",
+        "In which year was Cale d’étoiles—Coolitude published?",
+        "Which description best fits Cale d’étoiles—Coolitude ?",
+        "Which pairing is correctly matched?",
+        "Which author is associated with Coolitude: An Anthology of the Indian Labour Diaspora ?",
+        "In which year was Coolitude: An Anthology of the Indian Labour Diaspora published?",
+        "Which description best fits Coolitude: An Anthology of the Indian Labour Diaspora ?",
+        "Which author is associated with A House for Mr Biswas ?",
+        "In which year was A House for Mr Biswas published?",
+        "Which description best fits A House for Mr Biswas ?",
+        "Which author is associated with The Mimic Men ?",
+        "In which year was The Mimic Men published?",
+        "Which description best fits The Mimic Men ?",
+        "Which author is associated with The Enigma of Arrival ?",
+        "In which year was The Enigma of Arrival published?",
+        "Which description best fits The Enigma of Arrival ?",
+        "Which author is associated with The Lonely Londoners ?",
+        "In which year was The Lonely Londoners published?",
+        "Which description best fits The Lonely Londoners ?",
+        "Which author is associated with A Brighter Sun ?",
+        "In which year was A Brighter Sun published?",
+        "Which description best fits A Brighter Sun ?",
+        "Which author is associated with The Jumbie Bird ?",
+        "In which year was The Jumbie Bird published?",
+        "Which description best fits The Jumbie Bird ?"
+      ]
+    },
+    {
       "path": "prose-reading-room/vikram-seth-suitable-boy.html",
       "title": "Vikram Seth | Indian and South Asian Prose | The Reading Room",
       "period": "Indian Writing",
@@ -5481,6 +5554,79 @@
         "Comparative literary analysis",
         "Closed-book retrieval",
         "100-question final practice set"
+      ]
+    },
+    {
+      "path": "97-five-minute-revision-indian-ocean-diaspora-research-methodology-historiography-archival-studies.html",
+      "title": "Module 97 | Research Methodology",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "FIVE-MINUTE REVISION SERIES · MODULE 97",
+        "Indian Ocean Diaspora Literature: Research Methodology, Historiography, Archival Studies and Advanced Critical Debates",
+        "1. READ",
+        "2. SPEAK",
+        "3. LINK",
+        "4. COVER",
+        "5. TEST",
+        "1. Which approach connects regional literary histories?",
+        "2. Which practice interrogates archival bias?",
+        "3. Which method compares narrative form closely?",
+        "4. What should oral testimony retain?",
+        "5. What distinguishes historiography?"
+      ]
+    },
+    {
+      "path": "98-five-minute-revision-indian-ocean-diaspora-research-proposals-dissertation-abstract-mla-documentation.html",
+      "title": "Module 98 | Research Proposals and MLA Documentation",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "FIVE-MINUTE REVISION SERIES · MODULE 98",
+        "INDIAN OCEAN DIASPORA LITERATURE",
+        "1 · READ",
+        "From topic to researchable question",
+        "Proposal architecture",
+        "Abstract and argument",
+        "Comparative framework",
+        "MLA 9 documentation",
+        "2 · SPEAK",
+        "3 · LINK",
+        "4 · COVER",
+        "5 · TEST",
+        "1. What is the strongest feature of a research problem?",
+        "2. What is the main purpose of a literature review?",
+        "3. Which statement best describes an abstract?",
+        "4. Which is the MLA 9 in-text pattern for a paraphrase from page 45 by Woolf?",
+        "5. What does triangulation strengthen?"
+      ]
+    },
+    {
+      "path": "99-five-minute-revision-indian-ocean-diaspora-digital-humanities-corpus-linguistics-text-mining-ai-research-ethics.html",
+      "title": "Module 99 | Digital Humanities",
+      "period": "Indian Writing",
+      "publication_year": null,
+      "headings": [
+        "THE READING ROOM",
+        "FIVE-MINUTE REVISION SERIES · MODULE 99",
+        "INDIAN OCEAN DIASPORA LITERATURE",
+        "1 · READ",
+        "Digital humanities and literary study",
+        "Corpus linguistics and distant reading",
+        "Digital archives and text preparation",
+        "AI-assisted research and ethics",
+        "Selected scholarly resources",
+        "2 · SPEAK",
+        "3 · LINK",
+        "4 · COVER",
+        "5 · TEST",
+        "1. What is a corpus in corpus linguistics?",
+        "2. What does distant reading enable?",
+        "3. What is a key risk in OCR-based research?",
+        "4. Which is an ethical concern in online corpus building?",
+        "5. What is a responsible use of generative AI in literary research?"
       ]
     },
     {
