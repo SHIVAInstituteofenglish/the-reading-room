@@ -1,0 +1,231 @@
+{
+  "_meta": {
+    "title": "World Literature author taxonomy",
+    "version": 1,
+    "updated": "2026-12-24",
+    "scopeNote": "Editorial browsing classifications for the World Literature section. Language indicates the principal literary language associated with the author; multilingual careers and translated publication histories may require more nuance. Period labels are broad study groupings, not claims that an author belongs exclusively to one period.",
+    "basis": "Regional and linguistic breadth follows comparative world-literature frameworks; classifications are practical study filters."
+  },
+  "authors": {
+    "Homer": {
+      "tradition": "Classical Mediterranean",
+      "language": "Ancient Greek",
+      "period": "Classical Antiquity"
+    },
+    "Sophocles": {
+      "tradition": "Classical Mediterranean",
+      "language": "Ancient Greek",
+      "period": "Classical Antiquity"
+    },
+    "Virgil": {
+      "tradition": "Classical Mediterranean",
+      "language": "Latin",
+      "period": "Classical Antiquity"
+    },
+    "Ovid": {
+      "tradition": "Classical Mediterranean",
+      "language": "Latin",
+      "period": "Classical Antiquity"
+    },
+    "Ferdowsi": {
+      "tradition": "West & Central Asia",
+      "language": "Persian",
+      "period": "Medieval"
+    },
+    "Murasaki Shikibu": {
+      "tradition": "East Asia",
+      "language": "Classical Japanese",
+      "period": "Medieval"
+    },
+    "Matsuo Bashō": {
+      "tradition": "East Asia",
+      "language": "Japanese",
+      "period": "Early Modern"
+    },
+    "Miguel de Cervantes": {
+      "tradition": "Europe",
+      "language": "Spanish",
+      "period": "Early Modern"
+    },
+    "Johann Wolfgang von Goethe": {
+      "tradition": "Europe",
+      "language": "German",
+      "period": "18th–19th Century"
+    },
+    "Leo Tolstoy": {
+      "tradition": "Europe",
+      "language": "Russian",
+      "period": "19th Century"
+    },
+    "Fyodor Dostoevsky": {
+      "tradition": "Europe",
+      "language": "Russian",
+      "period": "19th Century"
+    },
+    "Franz Kafka": {
+      "tradition": "Europe",
+      "language": "German",
+      "period": "20th Century"
+    },
+    "Albert Camus": {
+      "tradition": "Europe",
+      "language": "French",
+      "period": "20th Century"
+    },
+    "Lu Xun": {
+      "tradition": "East Asia",
+      "language": "Chinese",
+      "period": "20th Century"
+    },
+    "Jorge Luis Borges": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
+    },
+    "Gabriel García Márquez": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
+    },
+    "Pablo Neruda": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
+    },
+    "Chinua Achebe": {
+      "tradition": "Africa",
+      "language": "English",
+      "period": "20th Century"
+    },
+    "Wole Soyinka": {
+      "tradition": "Africa",
+      "language": "English",
+      "period": "20th Century"
+    },
+    "Ngũgĩ wa Thiong’o": {
+      "tradition": "Africa",
+      "language": "Gikuyu / English",
+      "period": "20th Century"
+    },
+    "Naguib Mahfouz": {
+      "tradition": "Africa & Arab World",
+      "language": "Arabic",
+      "period": "20th Century"
+    },
+    "Isabel Allende": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "Contemporary"
+    },
+    "J. M. Coetzee": {
+      "tradition": "Africa",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Derek Walcott": {
+      "tradition": "Caribbean & Pacific",
+      "language": "English",
+      "period": "20th Century"
+    },
+    "Yasunari Kawabata": {
+      "tradition": "East Asia",
+      "language": "Japanese",
+      "period": "20th Century"
+    },
+    "Kenzaburō Ōe": {
+      "tradition": "East Asia",
+      "language": "Japanese",
+      "period": "20th Century"
+    },
+    "Kazuo Ishiguro": {
+      "tradition": "Europe & East Asia",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Octavio Paz": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
+    },
+    "Mario Vargas Llosa": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
+    },
+    "Julio Cortázar": {
+      "tradition": "Latin America",
+      "language": "Spanish",
+      "period": "20th Century"
+    },
+    "Clarice Lispector": {
+      "tradition": "Latin America",
+      "language": "Portuguese",
+      "period": "20th Century"
+    },
+    "José Saramago": {
+      "tradition": "Europe",
+      "language": "Portuguese",
+      "period": "20th Century"
+    },
+    "Ben Okri": {
+      "tradition": "Africa",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Nawal El Saadawi": {
+      "tradition": "Africa & Arab World",
+      "language": "Arabic",
+      "period": "20th Century"
+    },
+    "Tayeb Salih": {
+      "tradition": "Africa & Arab World",
+      "language": "Arabic",
+      "period": "20th Century"
+    },
+    "Amos Tutuola": {
+      "tradition": "Africa",
+      "language": "English",
+      "period": "20th Century"
+    },
+    "Bessie Head": {
+      "tradition": "Africa",
+      "language": "English",
+      "period": "20th Century"
+    },
+    "Jamaica Kincaid": {
+      "tradition": "Caribbean & Pacific",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Marlon James": {
+      "tradition": "Caribbean & Pacific",
+      "language": "English",
+      "period": "Contemporary"
+    },
+    "Keri Hulme": {
+      "tradition": "Caribbean & Pacific",
+      "language": "English / Māori",
+      "period": "Contemporary"
+    },
+    "Marguerite Duras": {
+      "tradition": "Europe & Southeast Asia",
+      "language": "French",
+      "period": "20th Century"
+    },
+    "Umberto Eco": {
+      "tradition": "Europe",
+      "language": "Italian",
+      "period": "20th Century"
+    },
+    "Thomas Mann": {
+      "tradition": "Europe",
+      "language": "German",
+      "period": "20th Century"
+    },
+    "Samuel Beckett": {
+      "tradition": "Europe",
+      "language": "English / French",
+      "period": "20th Century"
+    }
+  }
+}
