@@ -133413,6 +133413,806 @@
       "status": "pending"
     },
     {
+      "id": "69eaa6196c2669667d8d85aecf5f737dbb0a007ff4b3af17cd15a5f2e01aa5b6",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 1,
+      "question": "In Aristotle’s account, which element of tragedy is the ‘soul’ of the plot?",
+      "options": [
+        "Plot",
+        "Character",
+        "Diction",
+        "Spectacle"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aristotle gives primacy to plot (mythos), the arrangement of incidents, as the organising principle of tragedy.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3b1df0ff4c4f7befd750d752f1c0514047120f79a3d0591767364cbf0f944493",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 2,
+      "question": "Which pair of concepts describes a reversal of fortune and a recognition or discovery?",
+      "options": [
+        "Catharsis and mimesis",
+        "Peripeteia and anagnorisis",
+        "Hamartia and hubris",
+        "Ethos and pathos"
+      ],
+      "answerIndex": 1,
+      "explanation": "Peripeteia is reversal; anagnorisis is recognition or a movement from ignorance to knowledge.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "dfaf16ef781e5f01b76b50ef24718e2c45755d627915aa363a6b79ba77579ef0",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 3,
+      "question": "The term hamartia in Aristotle is most accurately understood as:",
+      "options": [
+        "A deliberate crime in every tragedy",
+        "A fatal flaw that must be inherited",
+        "An error or mistake in judgement",
+        "A comic misunderstanding"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hamartia is commonly explained as an error or mistake; reducing it only to a fixed character flaw is misleading.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d508761843bc3599bd67c37ba5a2f59806e819742d3233ebb2f596d10041bfa4",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 4,
+      "question": "Which Greek tragedian wrote the Oresteia trilogy?",
+      "options": [
+        "Aeschylus",
+        "Sophocles",
+        "Euripides",
+        "Aristophanes"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aeschylus wrote the Oresteia: Agamemnon, The Libation Bearers and The Eumenides.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "06d1786613da87bc5e2d8041e4a79931d0b3d3ec2ffc86dfc59c131197216bb3",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 5,
+      "question": "Who wrote Oedipus the King (Oedipus Tyrannus)?",
+      "options": [
+        "Euripides",
+        "Sophocles",
+        "Aeschylus",
+        "Menander"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sophocles’ Oedipus the King is a central example in discussions of recognition and reversal.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4440c719d61755a7b7af8ba2079fa1afc179ce76d0049a2eee245dc9e7c69b75",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 6,
+      "question": "Which playwright is associated with Medea and The Bacchae?",
+      "options": [
+        "Aeschylus",
+        "Sophocles",
+        "Euripides",
+        "Aristophanes"
+      ],
+      "answerIndex": 2,
+      "explanation": "Medea and The Bacchae are tragedies by Euripides.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f375a0dbaf2629685b51c65b6bd84da1f8634aa102f3ba48fcafd3ca608b193e",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 7,
+      "question": "The Frogs, a comedy that stages a contest between tragedians, was written by:",
+      "options": [
+        "Aristophanes",
+        "Menander",
+        "Plautus",
+        "Terence"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aristophanes’ Frogs features a comic contest involving Aeschylus and Euripides.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1798372cce48910bbf1c1058cf727d7788f538161a53ffe784f259cd2d20fc12",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 8,
+      "question": "The Roman playwright most closely associated with the comedy of intrigue Menaechmi is:",
+      "options": [
+        "Seneca",
+        "Plautus",
+        "Terence",
+        "Horace"
+      ],
+      "answerIndex": 1,
+      "explanation": "Plautus wrote Menaechmi, a comedy built around mistaken identity and separated twins.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a8e04775b0dd645b139441300fac2174a8edfec42e3e62d5e2b0268d320edb51",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 9,
+      "question": "Which classical treatise is the principal surviving ancient work of dramatic criticism?",
+      "options": [
+        "On the Sublime",
+        "Ars Poetica",
+        "Poetics",
+        "Republic"
+      ],
+      "answerIndex": 2,
+      "explanation": "Aristotle’s Poetics is the foundational surviving treatise on tragedy and poetry.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9eb89ebe0e5f144d2598f421350bd7cf1ba1dbdd2014277725bc5966994b3ecb",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 10,
+      "question": "In Sanskrit dramaturgy, the Natyashastra is traditionally attributed to:",
+      "options": [
+        "Bharata",
+        "Bhasa",
+        "Kalidasa",
+        "Dandin"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Natyashastra, a foundational treatise on performance and dramaturgy, is traditionally attributed to Bharata.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4061386d48fa482f05e333ff0f7d026bab4f288b852a06d522872bce7b80c816",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 11,
+      "question": "The concept of rasa is centrally developed in which tradition?",
+      "options": [
+        "Roman rhetoric",
+        "Sanskrit aesthetics",
+        "French neoclassicism",
+        "German expressionism"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rasa theory explains aesthetic relish or experience in Indian poetics and performance theory.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9b444484737ebbcb4bccb3a2cff432c3952b9e71ea88c4b5f28971fd8aa16249",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 12,
+      "question": "Which Sanskrit playwright is associated with Abhijnanasakuntalam?",
+      "options": [
+        "Bhavabhuti",
+        "Bhasa",
+        "Kalidasa",
+        "Sudraka"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kalidasa wrote Abhijnanasakuntalam, often known in English as Shakuntala.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9a31c1470624d245b987407d4a0bc2f66f5341767231e9f785390fb877a58b59",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 13,
+      "question": "Mrichchhakatika (The Little Clay Cart) is traditionally attributed to:",
+      "options": [
+        "Sudraka",
+        "Kalidasa",
+        "Bharavi",
+        "Bhavabhuti"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mrichchhakatika is attributed to Sudraka and depicts a broad social world beyond royal characters.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ded651a54eaa88a8dd9714a02fb09729fc1534cdcfc5a22498c2fd4d0abe06d2",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 14,
+      "question": "Who wrote the medieval morality play Everyman?",
+      "options": [
+        "John Skelton",
+        "Anonymous author",
+        "Thomas Kyd",
+        "John Bale"
+      ],
+      "answerIndex": 1,
+      "explanation": "Everyman is an anonymous English morality play personifying abstractions such as Fellowship and Good Deeds.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1fa7730057d9db837c28c15e83c444c580617cbe3aa3f82b3ec3f1f2b08ed91b",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 15,
+      "question": "The Vice character is most characteristic of which dramatic tradition?",
+      "options": [
+        "Greek satyr play",
+        "Restoration comedy",
+        "Morality play",
+        "Problem play"
+      ],
+      "answerIndex": 2,
+      "explanation": "The Vice is a stock figure in morality drama, often associated with temptation, mischief and comic energy.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b1bbfa041df17193bc44dc1d8b3dc523142d62efa70b73072aa2fab370998c6e",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 16,
+      "question": "Who is the author of The Spanish Tragedy?",
+      "options": [
+        "Thomas Kyd",
+        "Christopher Marlowe",
+        "John Webster",
+        "Thomas Dekker"
+      ],
+      "answerIndex": 0,
+      "explanation": "Thomas Kyd’s The Spanish Tragedy helped establish the Elizabethan revenge-tragedy tradition.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4ecb66435994f20c21c29e8fb65c551945075ef9f55ef51a1ef9468819a5be8c",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 17,
+      "question": "Doctor Faustus was written by:",
+      "options": [
+        "Ben Jonson",
+        "Christopher Marlowe",
+        "Thomas Kyd",
+        "John Lyly"
+      ],
+      "answerIndex": 1,
+      "explanation": "Marlowe’s Doctor Faustus dramatises the scholar’s pact with Lucifer and the desire for forbidden knowledge.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a4f1346c7884fec54d011675a13a1591df93b6923dff5c970455f3664dc4a275",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 18,
+      "question": "Which Shakespeare play is generally classified as a problem play?",
+      "options": [
+        "Twelfth Night",
+        "King Lear",
+        "Measure for Measure",
+        "Richard III"
+      ],
+      "answerIndex": 2,
+      "explanation": "Measure for Measure is frequently grouped with Shakespeare’s problem plays, alongside works such as All’s Well That Ends Well and Troilus and Cressida.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9bd1680c31b8f90975d8ae0125e5e461f5544fad71bab61a329fd9521628fd47",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 19,
+      "question": "The ‘theatre within the theatre’ device is prominently used in which Shakespeare play?",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "The Tempest",
+        "Julius Caesar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hamlet stages The Mousetrap to test Claudius through a play-within-the-play.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3022665ecbdeff908cd9eefda3c4e2818290d0b8602e6855ae1aa3ca77a69b9f",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 20,
+      "question": "Who wrote Volpone?",
+      "options": [
+        "John Webster",
+        "Ben Jonson",
+        "Thomas Middleton",
+        "George Chapman"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ben Jonson’s Volpone is a satirical comedy exposing greed and deception.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ba816949231b0e32ab882cc72c1bcbeccf914369df17bf8553567d4da310d6f0",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 21,
+      "question": "The Duchess of Malfi is a tragedy by:",
+      "options": [
+        "Thomas Middleton",
+        "John Ford",
+        "John Webster",
+        "Thomas Dekker"
+      ],
+      "answerIndex": 2,
+      "explanation": "John Webster’s The Duchess of Malfi is a major Jacobean tragedy.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2a793e92b86d8cb9fda19d14e06f8576a06afb3e5a8a4559da70607802dbaad9",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 22,
+      "question": "Which work is a city comedy by Thomas Middleton and Thomas Dekker?",
+      "options": [
+        "The Roaring Girl",
+        "The Alchemist",
+        "The Revenger’s Tragedy",
+        "The White Devil"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Roaring Girl, written collaboratively by Middleton and Dekker, is associated with city comedy.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8d905f5c2ab13eaf39905cbc9ce19b49949ec53aa425e0af32601bf2b62ba954",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 23,
+      "question": "The term ‘comedy of humours’ is especially associated with:",
+      "options": [
+        "William Congreve",
+        "Ben Jonson",
+        "Richard Sheridan",
+        "Oliver Goldsmith"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jonson’s comedy of humours presents characters dominated by particular temperamental traits.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2f7956a5c0681666ca10e26c056747bd0a80e30291bb7300d60212cd3477b488",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 24,
+      "question": "Who wrote The Way of the World?",
+      "options": [
+        "William Wycherley",
+        "George Etherege",
+        "William Congreve",
+        "Aphra Behn"
+      ],
+      "answerIndex": 2,
+      "explanation": "Congreve’s The Way of the World (1700) is a defining Restoration comedy of manners.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7e4042715ce655880b18731a6df98b741cdf75f5a30d428967935322310e8af2",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 25,
+      "question": "The Country Wife is a Restoration comedy by:",
+      "options": [
+        "William Wycherley",
+        "John Dryden",
+        "William Congreve",
+        "George Farquhar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wycherley’s The Country Wife satirises sexual hypocrisy and social manners.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "12fcdcfc1591929a9999aae5fec6a4a1bd686dee5fd3f6f24e84373ccb90232d",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 26,
+      "question": "Which playwright wrote The Rover?",
+      "options": [
+        "Susanna Centlivre",
+        "Aphra Behn",
+        "Mary Pix",
+        "Elizabeth Cary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aphra Behn’s The Rover is a major Restoration comedy and an important work by an early professional woman dramatist.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2e4c6588251c55541ce9008d2b71b668b481eda37a85948dd8d38e6b4af30fe7",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 27,
+      "question": "The School for Scandal was written by:",
+      "options": [
+        "Oliver Goldsmith",
+        "William Congreve",
+        "Richard Brinsley Sheridan",
+        "George Farquhar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sheridan’s comedy satirises gossip, hypocrisy and reputation.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f9a97178d00a94ae001ce13f28898f959e273f3f661c22cd7845501106a850b0",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 28,
+      "question": "She Stoops to Conquer is by:",
+      "options": [
+        "Oliver Goldsmith",
+        "Richard Brinsley Sheridan",
+        "John Gay",
+        "Henry Fielding"
+      ],
+      "answerIndex": 0,
+      "explanation": "Goldsmith’s play (1773) helped revive laughing comedy against sentimental comedy.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "13b74dfb52945c58ad167486fd8a997a0f739e309700d5c3b2c52982a3eb1d1e",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 29,
+      "question": "The term ‘well-made play’ is most closely associated with:",
+      "options": [
+        "Henrik Ibsen",
+        "Eugène Scribe",
+        "Anton Chekhov",
+        "August Strindberg"
+      ],
+      "answerIndex": 1,
+      "explanation": "Scribe’s tightly plotted construction, secrets and reversals became the model for the pièce bien faite.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "210b00a13c7f7c78a187088307d5d2baccabac015f41fd44435aea6829a213b5",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 30,
+      "question": "A Doll’s House was first published and performed in:",
+      "options": [
+        "1872",
+        "1889",
+        "1879",
+        "1895"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ibsen’s A Doll’s House appeared in 1879 and challenged conventional marriage and gender roles.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1b32e354b72f2ba0548c541f85d61b500ba970e4ebcf9f83cf9b6567c1da0698",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 31,
+      "question": "The concept of the ‘fourth wall’ refers to:",
+      "options": [
+        "An imagined barrier between performers and audience",
+        "The back wall of a stage",
+        "A wall separating actors from orchestra",
+        "A painted scenic backdrop"
+      ],
+      "answerIndex": 0,
+      "explanation": "The fourth wall is the imaginary boundary of a realistic stage world, as if the audience were looking through a wall.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9224558cee7596e1651811c3d2255fa915d8e136555f90b2da75c338737973be",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 32,
+      "question": "Which playwright is associated with the ‘theatre of cruelty’?",
+      "options": [
+        "Bertolt Brecht",
+        "Antonin Artaud",
+        "Jerzy Grotowski",
+        "Peter Brook"
+      ],
+      "answerIndex": 1,
+      "explanation": "Artaud proposed a theatre that would assault the senses and disrupt conventional representational habits.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "668ebfd7de543839bbe21ec643d6b8ac5ef0af332e8401af6e4665e1b8db2782",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 33,
+      "question": "The alienation effect (Verfremdungseffekt) is associated with:",
+      "options": [
+        "Stanislavski",
+        "Artaud",
+        "Bertolt Brecht",
+        "Eugène Ionesco"
+      ],
+      "answerIndex": 2,
+      "explanation": "Brecht’s alienation effect interrupts passive identification and encourages critical reflection.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "951c2f43a8fd39aec77838c64e180bf1eb083469012341662a3d38fe20fca69d",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 34,
+      "question": "The ‘epic theatre’ form is most closely associated with:",
+      "options": [
+        "Bertolt Brecht",
+        "Samuel Beckett",
+        "Harold Pinter",
+        "J. L. Styan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Brecht developed epic theatre, using episodic structure, narration and distancing devices.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d89e46dd82b345159d356dca7510bc6d062bdf91c4c56f324aefdb9d3aaf8bb2",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 35,
+      "question": "Waiting for Godot is commonly associated with:",
+      "options": [
+        "Kitchen-sink realism",
+        "Theatre of the Absurd",
+        "Theatre of cruelty",
+        "Restoration comedy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Beckett’s play is a landmark of the Theatre of the Absurd, with circular action and existential uncertainty.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3a1cedf5bfef227ef70bf0d9d1a4e04230e79441969b8f73169aaeb2f38f14ec",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 36,
+      "question": "The Birthday Party was written by:",
+      "options": [
+        "John Osborne",
+        "Arnold Wesker",
+        "Harold Pinter",
+        "Tom Stoppard"
+      ],
+      "answerIndex": 2,
+      "explanation": "Harold Pinter’s The Birthday Party is known for menace, ambiguity and destabilising dialogue.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "acf3ab1dd2e65443d6873fe0067403236f37a85d49840ed864b0def5a1e23b92",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 37,
+      "question": "Look Back in Anger is associated with which movement?",
+      "options": [
+        "Angry Young Men",
+        "Bloomsbury Group",
+        "Pre-Raphaelites",
+        "New Drama"
+      ],
+      "answerIndex": 0,
+      "explanation": "John Osborne’s 1956 play became emblematic of the Angry Young Men and post-war British social drama.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "67d752d70522c1325242603ccb8836b9bfd2407e480969aecb604d69156e5f82",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 38,
+      "question": "The Cherry Orchard was written by:",
+      "options": [
+        "Maxim Gorky",
+        "Anton Chekhov",
+        "Henrik Ibsen",
+        "August Strindberg"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chekhov’s The Cherry Orchard explores social transition and the decline of the Russian landed gentry.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "45f70e54c719209346f20822708ac34d7bbee0f5e2b90b094b717a622456d8f3",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 39,
+      "question": "The ‘subtext’ in drama refers to:",
+      "options": [
+        "The printed footnotes",
+        "The stage directions only",
+        "Underlying meanings and unspoken intentions",
+        "A summary printed before the play"
+      ],
+      "answerIndex": 2,
+      "explanation": "Subtext is the implied meaning beneath spoken dialogue and observable action.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9384a257a7b6aca1002e1ed470615a09678b32cae59e1d52f1968e0ebb17c846",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 40,
+      "question": "A ‘closet drama’ is primarily intended to be:",
+      "options": [
+        "Read rather than staged",
+        "Performed without dialogue",
+        "Presented only in a theatre",
+        "Improvised by actors"
+      ],
+      "answerIndex": 0,
+      "explanation": "Closet drama is composed chiefly for reading, though it may contain performative elements.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "36e2ab9f53ef10c77e63cb5a65ded422a9bbcb7ac8c40b0f46d5e8c347eeea57",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 41,
+      "question": "Which of the following is a play by T. S. Eliot?",
+      "options": [
+        "The Birthday Party",
+        "Murder in the Cathedral",
+        "The Caretaker",
+        "Rosencrantz and Guildenstern Are Dead"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eliot’s verse drama Murder in the Cathedral (1935) depicts the martyrdom of Thomas Becket.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2c070e695e3f79b42d2b68ee9bec90df7cda00ef18ceeff1905b6efef3fb2e7d",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 42,
+      "question": "The play Riders to the Sea was written by:",
+      "options": [
+        "W. B. Yeats",
+        "Sean O’Casey",
+        "J. M. Synge",
+        "Lady Gregory"
+      ],
+      "answerIndex": 2,
+      "explanation": "Synge’s one-act tragedy draws on the lives and speech of the Aran Islands.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "31d5936facc6bd4164c7ea5a99183d2fbc50f1cf6cb8d04818f712627d1cd11b",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 43,
+      "question": "The Shadow of a Gunman is a play by:",
+      "options": [
+        "Sean O’Casey",
+        "J. M. Synge",
+        "Brendan Behan",
+        "W. B. Yeats"
+      ],
+      "answerIndex": 0,
+      "explanation": "O’Casey’s play is set during the Irish War of Independence and examines political violence and illusion.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "64ce163355814cb11a24fdf502065f25fb787447cba12202934ce059f105984f",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 44,
+      "question": "Which Indian playwright wrote Tughlaq?",
+      "options": [
+        "Girish Karnad",
+        "Vijay Tendulkar",
+        "Badal Sircar",
+        "Habib Tanvir"
+      ],
+      "answerIndex": 0,
+      "explanation": "Girish Karnad’s Tughlaq (1964) uses the fourteenth-century ruler to explore idealism, power and political failure.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a3b98d27f2ed79876e22fa6484937c26b1b5ed8e54ded4b2396f0d2c5bf945a3",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 45,
+      "question": "Silence! The Court Is in Session was written by:",
+      "options": [
+        "Mohan Rakesh",
+        "Vijay Tendulkar",
+        "Girish Karnad",
+        "Mahesh Dattani"
+      ],
+      "answerIndex": 1,
+      "explanation": "Vijay Tendulkar’s play exposes social hypocrisy and gendered power through a mock trial.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "297d04b25851f531606a3f63212ccd3e951002b2b93a07939f48645f2bbdb7db",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 46,
+      "question": "Evam Indrajit is a play by:",
+      "options": [
+        "Girish Karnad",
+        "Vijay Tendulkar",
+        "Badal Sircar",
+        "Dharamvir Bharati"
+      ],
+      "answerIndex": 2,
+      "explanation": "Badal Sircar’s Evam Indrajit is a landmark of modern Indian experimental theatre.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4a7d9ac8bacae0441c00db41daa1a6189811cb7524e1104797b7be1828bd8d8e",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 47,
+      "question": "Final Solutions, which explores communal identity and conflict, was written by:",
+      "options": [
+        "Mahesh Dattani",
+        "Girish Karnad",
+        "Vijay Tendulkar",
+        "Manjula Padmanabhan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mahesh Dattani’s Final Solutions examines communal prejudice, memory and family tensions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7cddc3ea23f3083a69c5b60fc8fd4f38ec7fb8d14a18dc870b46b97440c07f98",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 48,
+      "question": "In dramatic structure, an ‘aside’ is:",
+      "options": [
+        "A speech addressed to the audience or another character, unheard by others on stage",
+        "A long speech by a chorus",
+        "A scene change between acts",
+        "A speech delivered offstage"
+      ],
+      "answerIndex": 0,
+      "explanation": "An aside is conventionally understood by the audience but not by the other characters present.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b448af7c98c346bfc7b6d3760f1fe8a77618d0b897fbcb39f44a70bdd95bfb86",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 49,
+      "question": "A soliloquy differs from a monologue chiefly because it:",
+      "options": [
+        "Must be spoken by a villain",
+        "Presents a character’s thoughts aloud, often alone",
+        "Is always addressed to the audience as a joke",
+        "Contains no first-person pronouns"
+      ],
+      "answerIndex": 1,
+      "explanation": "A soliloquy gives access to a character’s private thoughts, typically when alone or apparently unobserved.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "76fba6eced2c07c215a6cfde793f568ff2d249b64d7d0c5be614be3eed1d5421",
+      "file": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "number": 50,
+      "question": "Which term describes a recurring image, phrase or idea in a play?",
+      "options": [
+        "Denouement",
+        "Exposition",
+        "Motif",
+        "Catharsis"
+      ],
+      "answerIndex": 2,
+      "explanation": "A motif is a recurring element that contributes to the play’s patterns of meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "38699164097dab84ac78be13f041aff444daf1a0d4d6c0e215439bde0f28bb51",
       "file": "ugc-net-june-2025-combined-pyq.html",
       "number": 1,
