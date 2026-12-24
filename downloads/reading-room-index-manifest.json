@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-24T06:09:52.361985+00:00",
-  "commit": "1cbcd5786ce28b3e97effcffb0000fc4b7c9785f",
-  "html_pages_scanned": 1258,
+  "generated_utc": "2026-12-24T11:35:10.967149+00:00",
+  "commit": "e7d500ed8f7ea9be8066d83595c72f233e9bf82f",
+  "html_pages_scanned": 1259,
   "question_blocks_extracted": 1262,
   "pages": [
     {
@@ -353,6 +353,21 @@
       "headings": [
         "American Literature: 50-Question Challenge",
         "Instructions"
+      ]
+    },
+    {
+      "path": "writers-works-encyclopedia/american-writers-master-chronology.html",
+      "title": "American Writers Master Chronology | SHIVA Institute of English",
+      "period": "American Literature",
+      "publication_year": null,
+      "headings": [
+        "American Writers Master Chronology",
+        "How to use this chronology",
+        "Broad literary-period map",
+        "Search and filter the complete collection",
+        "Flashcard recall",
+        "Ten-question checkpoint",
+        "Seven-minute revision routine"
       ]
     },
     {
