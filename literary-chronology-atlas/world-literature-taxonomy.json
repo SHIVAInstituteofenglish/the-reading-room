@@ -256,6 +256,31 @@
       "tradition": "Latin America",
       "language": "Spanish",
       "period": "20th Century"
+    },
+    "Han Kang": {
+      "tradition": "East Asia",
+      "language": "Korean",
+      "period": "Contemporary"
+    },
+    "José Rizal": {
+      "tradition": "Southeast Asia",
+      "language": "Spanish",
+      "period": "19th Century"
+    },
+    "Leslie Marmon Silko": {
+      "tradition": "Indigenous Americas",
+      "language": "English / Laguna Pueblo oral traditions",
+      "period": "Contemporary"
+    },
+    "N. Scott Momaday": {
+      "tradition": "Indigenous Americas",
+      "language": "English / Kiowa oral traditions",
+      "period": "20th Century"
+    },
+    "Pramoedya Ananta Toer": {
+      "tradition": "Southeast Asia",
+      "language": "Indonesian",
+      "period": "20th Century"
     }
   }
 }
