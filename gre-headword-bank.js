@@ -62,7 +62,7 @@ function renderGreHeadwords(){
  if(!box||!host)return;
  const q=box.value.toLowerCase().trim();
  const rows=GRE_HEADWORDS.filter(x=>!q||x.join(' ').toLowerCase().includes(q));
- host.innerHTML=rows.map(x=>'<article class="headrow"><div><span class="headword-name">'+headEsc(x[0])+greWordArt(x[0])+'</span></div><div><span class="tag">'+headEsc(x[1])+'</span></div><div><b>Word family:</b><div class="family-words">'+x[2].split(/\\s*[·,;]\\s*/).filter(Boolean).map(v=>'<span class="family-word">'+headEsc(v)+greWordArt(v)+'</span>').join('')+'</div></div><div>'+headEsc(x[3])+'<p class="example">“'+headEsc(x[4])+'”</p></div></article>').join('')||'<p>No matching headwords.</p>';
+ host.innerHTML=rows.map(x=>'<article class="headrow"><div><span class="headword-name">'+headEsc(x[0])+greWordArt(x[0])+'</span></div><div><span class="tag">'+headEsc(x[1])+'</span></div><div><b>Word family:</b><div class="family-words">'+x[2].split(/\s*[·,;]\s*/).filter(Boolean).map(v=>'<span class="family-word">'+headEsc(v)+greWordArt(v)+'</span>').join('')+'</div></div><div>'+headEsc(x[3])+'<p class="example">“'+headEsc(x[4])+'”</p></div></article>').join('')||'<p>No matching headwords.</p>';
  const count=document.getElementById('headCount');
  if(count)count.textContent='Showing '+rows.length+' of '+GRE_HEADWORDS.length+' additional headwords. Existing SANGUIN/sanguine and PRESS/suppress lessons remain in the root-family index.';
 }
