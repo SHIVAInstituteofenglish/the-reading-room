@@ -381,6 +381,26 @@
       "tradition": "Persian / Iran",
       "language": "Persian",
       "period": "Modern"
+    },
+    "Cao Xueqin": {
+      "tradition": "East Asia / China",
+      "language": "Chinese",
+      "period": "Classical"
+    },
+    "Luo Guanzhong": {
+      "tradition": "East Asia / China",
+      "language": "Chinese",
+      "period": "Classical"
+    },
+    "Omar Khayyam": {
+      "tradition": "Persian literature",
+      "language": "Persian",
+      "period": "Classical"
+    },
+    "Yi Kwangsu": {
+      "tradition": "East Asia / Korea",
+      "language": "Korean",
+      "period": "Modern"
     }
   }
 }
