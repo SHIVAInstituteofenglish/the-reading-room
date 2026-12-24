@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 5,
+    "version": 6,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes."
   },
   "Bede": {
     "works": [
@@ -1548,6 +1548,441 @@
         "date": "1896",
         "dateType": "first publication",
         "source": "https://www.poetryfoundation.org/poets/paul-laurence-dunbar"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Henry Louis Vivian Derozio": {
+    "works": [
+      {
+        "title": "The Fakeer of Jungheera",
+        "date": "1828",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Henry-Louis-Vivian-Derozio"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Toru Dutt": {
+    "works": [
+      {
+        "title": "A Sheaf Gleaned in French Fields",
+        "date": "1876",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Toru-Dutt"
+      },
+      {
+        "title": "Ancient Ballads and Legends of Hindustan",
+        "date": "1882",
+        "dateType": "posthumous first publication",
+        "source": "https://www.britannica.com/biography/Toru-Dutt"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Sri Aurobindo": {
+    "works": [
+      {
+        "title": "Savitri: A Legend and a Symbol",
+        "date": "1950–1951",
+        "dateType": "publication in parts",
+        "source": "https://www.sriaurobindoashram.org/ashram/sriauro/writings.php"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Rabindranath Tagore": {
+    "works": [
+      {
+        "title": "Gitanjali (Bengali collection)",
+        "date": "1910",
+        "dateType": "first publication",
+        "source": "https://ngmaindia.gov.in/pdf/Rabindranath-Tagore-Timeline-Text.pdf"
+      },
+      {
+        "title": "Gitanjali: Song Offerings (English version)",
+        "date": "1912",
+        "dateType": "English edition publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/"
+      },
+      {
+        "title": "The Home and the World",
+        "date": "1916",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/topic/The-Home-and-the-World"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded 1913; first non-European Nobel laureate in Literature.",
+      "source": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/"
+    }
+  },
+  "Mulk Raj Anand": {
+    "works": [
+      {
+        "title": "Untouchable",
+        "date": "1935",
+        "dateType": "first publication",
+        "source": "https://ebooks.inflibnet.ac.in/engp14/chapter/a-historical-study-of-the-origin-and-evolution-of-indian-fiction-in-english/"
+      },
+      {
+        "title": "Coolie",
+        "date": "1936",
+        "dateType": "first publication",
+        "source": "https://ebooks.inflibnet.ac.in/engp14/chapter/a-historical-study-of-the-origin-and-evolution-of-indian-fiction-in-english/"
+      },
+      {
+        "title": "Two Leaves and a Bud",
+        "date": "1937",
+        "dateType": "first publication",
+        "source": "https://ebooks.inflibnet.ac.in/engp14/chapter/a-historical-study-of-the-origin-and-evolution-of-indian-fiction-in-english/"
+      },
+      {
+        "title": "The Village",
+        "date": "1939",
+        "dateType": "first publication",
+        "source": "https://humanities.wisc.edu/wp-content/uploads/sites/900/2023/06/GOST-Guide-Readings.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "R. K. Narayan": {
+    "works": [
+      {
+        "title": "Swami and Friends",
+        "date": "1935",
+        "dateType": "first publication",
+        "source": "https://humanities.wisc.edu/wp-content/uploads/sites/900/2023/06/GOST-Guide-Readings.pdf"
+      },
+      {
+        "title": "The Bachelor of Arts",
+        "date": "1937",
+        "dateType": "first publication",
+        "source": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/d9fc930a-31ef-47ba-a156-18ae3d5fabc9/content"
+      },
+      {
+        "title": "The Dark Room",
+        "date": "1938",
+        "dateType": "first publication",
+        "source": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/d9fc930a-31ef-47ba-a156-18ae3d5fabc9/content"
+      },
+      {
+        "title": "The English Teacher",
+        "date": "1945",
+        "dateType": "first publication",
+        "source": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/d9fc930a-31ef-47ba-a156-18ae3d5fabc9/content"
+      },
+      {
+        "title": "The Guide",
+        "date": "1958",
+        "dateType": "first publication",
+        "source": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/d9fc930a-31ef-47ba-a156-18ae3d5fabc9/content"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Raja Rao": {
+    "works": [
+      {
+        "title": "Kanthapura",
+        "date": "1938",
+        "dateType": "first publication",
+        "source": "https://humanities.wisc.edu/wp-content/uploads/sites/900/2023/06/GOST-Guide-Readings.pdf"
+      },
+      {
+        "title": "The Serpent and the Rope",
+        "date": "1960",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Raja-Rao"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Kamala Markandaya": {
+    "works": [
+      {
+        "title": "Nectar in a Sieve",
+        "date": "1954",
+        "dateType": "first publication",
+        "source": "https://humanities.wisc.edu/wp-content/uploads/sites/900/2023/06/GOST-Guide-Readings.pdf"
+      },
+      {
+        "title": "A Handful of Rice",
+        "date": "1966",
+        "dateType": "first publication",
+        "source": "https://humanities.wisc.edu/wp-content/uploads/sites/900/2023/06/GOST-Guide-Readings.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Nayantara Sahgal": {
+    "works": [
+      {
+        "title": "A Time to Be Happy",
+        "date": "1958",
+        "dateType": "first publication",
+        "source": "https://ebooks.inflibnet.ac.in/engp14/chapter/a-historical-study-of-the-origin-and-evolution-of-indian-fiction-in-english/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Anita Desai": {
+    "works": [
+      {
+        "title": "Cry, the Peacock",
+        "date": "1963",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Anita-Desai"
+      },
+      {
+        "title": "Clear Light of Day",
+        "date": "1980",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Anita-Desai"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Salman Rushdie": {
+    "works": [
+      {
+        "title": "Midnight’s Children",
+        "date": "1981",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/midnights-children"
+      },
+      {
+        "title": "The Satanic Verses",
+        "date": "1988",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Salman-Rushdie"
+      }
+    ],
+    "awards": {
+      "label": "Booker Prize",
+      "note": "Midnight’s Children won the 1981 Booker Prize; it later won the 1993 Booker of Bookers.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/midnights-children"
+    }
+  },
+  "Vikram Seth": {
+    "works": [
+      {
+        "title": "The Golden Gate",
+        "date": "1986",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Vikram-Seth"
+      },
+      {
+        "title": "A Suitable Boy",
+        "date": "1993",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Vikram-Seth"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Amitav Ghosh": {
+    "works": [
+      {
+        "title": "The Shadow Lines",
+        "date": "1988",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Amitav-Ghosh"
+      },
+      {
+        "title": "The Glass Palace",
+        "date": "2000",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Amitav-Ghosh"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Arundhati Roy": {
+    "works": [
+      {
+        "title": "The God of Small Things",
+        "date": "1997",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/the-god-of-small-things"
+      }
+    ],
+    "awards": {
+      "label": "Booker Prize",
+      "note": "The God of Small Things won the 1997 Booker Prize.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/the-god-of-small-things"
+    }
+  },
+  "Rohinton Mistry": {
+    "works": [
+      {
+        "title": "Such a Long Journey",
+        "date": "1991",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Rohinton-Mistry"
+      },
+      {
+        "title": "A Fine Balance",
+        "date": "1995",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Rohinton-Mistry"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Jhumpa Lahiri": {
+    "works": [
+      {
+        "title": "Interpreter of Maladies",
+        "date": "1999",
+        "dateType": "first publication",
+        "source": "https://www.pulitzer.org/winners/jhumpa-lahiri"
+      },
+      {
+        "title": "The Namesake",
+        "date": "2003",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Jhumpa-Lahiri"
+      }
+    ],
+    "awards": {
+      "label": "Pulitzer Prize for Fiction",
+      "note": "Interpreter of Maladies won the 2000 Pulitzer Prize for Fiction.",
+      "source": "https://www.pulitzer.org/winners/jhumpa-lahiri"
+    }
+  },
+  "Kiran Desai": {
+    "works": [
+      {
+        "title": "The Inheritance of Loss",
+        "date": "2006",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/the-inheritance-of-loss"
+      }
+    ],
+    "awards": {
+      "label": "Booker Prize",
+      "note": "The Inheritance of Loss won the 2006 Booker Prize.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/the-inheritance-of-loss"
+    }
+  },
+  "Aravind Adiga": {
+    "works": [
+      {
+        "title": "The White Tiger",
+        "date": "2008",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/the-white-tiger"
+      }
+    ],
+    "awards": {
+      "label": "Booker Prize",
+      "note": "The White Tiger won the 2008 Booker Prize.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/the-white-tiger"
+    }
+  },
+  "V. S. Naipaul": {
+    "works": [
+      {
+        "title": "A House for Mr Biswas",
+        "date": "1961",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/2001/naipaul/biographical/"
+      },
+      {
+        "title": "In a Free State",
+        "date": "1971",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/in-a-free-state"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded 2001; In a Free State won the 1971 Booker Prize.",
+      "source": "https://www.nobelprize.org/prizes/literature/2001/naipaul/facts/"
+    }
+  },
+  "Mahasweta Devi": {
+    "works": [
+      {
+        "title": "Hajar Churashir Ma (Mother of 1084)",
+        "date": "1974",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Mahasweta-Devi"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "U. R. Ananthamurthy": {
+    "works": [
+      {
+        "title": "Samskara",
+        "date": "1965",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/U-R-Ananthamurthy"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Premchand": {
+    "works": [
+      {
+        "title": "Sevasadan",
+        "date": "1918",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Premchand"
+      },
+      {
+        "title": "Godaan",
+        "date": "1936",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Premchand"
       }
     ],
     "awards": {
