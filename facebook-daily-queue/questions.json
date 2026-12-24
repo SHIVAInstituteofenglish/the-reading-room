@@ -136613,6 +136613,806 @@
       "status": "pending"
     },
     {
+      "id": "ea243eca44efeaf4897ab7a2830a5eadbbaadbcb193a04956a7fcf621696dbbb",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 1,
+      "question": "The CCCS at the University of Birmingham was established in:",
+      "options": [
+        "1964",
+        "1954",
+        "1974",
+        "1984"
+      ],
+      "answerIndex": 0,
+      "explanation": "Richard Hoggart founded the Centre for Contemporary Cultural Studies in 1964.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8cb860115e4c6065ce9d5c437459600b2bbe51632bf21c8446be086511d361a5",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 2,
+      "question": "The Uses of Literacy (1957) was written by:",
+      "options": [
+        "Richard Hoggart",
+        "Raymond Williams",
+        "E. P. Thompson",
+        "Stuart Hall"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hoggart examined working-class culture and the effects of mass culture.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "39efb194ff9adca80947973312be5e2a9d11c8f41dfac3278bd788afa524f0e0",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 3,
+      "question": "Culture and Society (1958) is associated with:",
+      "options": [
+        "Raymond Williams",
+        "Stuart Hall",
+        "Richard Hoggart",
+        "Terry Eagleton"
+      ],
+      "answerIndex": 0,
+      "explanation": "Williams traced changing meanings of culture and society in modern Britain.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6b2fb82cd147119a005f2b767538652386902dcf87e53129cc8ca60033071970",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 4,
+      "question": "The Making of the English Working Class (1963) was written by:",
+      "options": [
+        "E. P. Thompson",
+        "Raymond Williams",
+        "Richard Hoggart",
+        "Perry Anderson"
+      ],
+      "answerIndex": 0,
+      "explanation": "Thompson's social history foregrounds working-class agency and experience.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5bea6bf136ddcdeaada47becf8e7f015b7a5ef4b2e08250d84c6023f75cd52c6",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 5,
+      "question": "Encoding/decoding in media studies is especially associated with:",
+      "options": [
+        "Stuart Hall",
+        "Theodor Adorno",
+        "Walter Benjamin",
+        "Louis Althusser"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hall distinguishes dominant, negotiated and oppositional audience readings.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1b73a7f438ffbe4b7924a63b945582c33fe510944be4cb29b99341790f8b8400",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 6,
+      "question": "The concept of hegemony is especially associated with:",
+      "options": [
+        "Antonio Gramsci",
+        "Max Weber",
+        "Émile Durkheim",
+        "Claude Lévi-Strauss"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gramsci explains dominance sustained substantially through consent and cultural institutions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f7515a2558e7f951c7ca9c9000d14ab853f708991f106045cef0498d86f46886",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 7,
+      "question": "In Gramsci, 'common sense' is best understood as:",
+      "options": [
+        "Historically formed and often contradictory assumptions",
+        "A timeless scientific consensus",
+        "A synonym for grammatical correctness",
+        "A purely individual instinct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Common sense is historically produced, contested and internally contradictory.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2f88c4955a46aa04346f0a7a01d33d72341c2bc771d2e41715891f0e3929ef7e",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 8,
+      "question": "Raymond Williams's phrase 'culture is ordinary' challenges the idea that culture:",
+      "options": [
+        "Belongs only to elite artistic achievement",
+        "Includes everyday practices",
+        "Is socially produced",
+        "Changes historically"
+      ],
+      "answerIndex": 0,
+      "explanation": "Williams extends culture beyond elite works to ordinary practices and shared meanings.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "270592bb5b317eb20d864d20787273ccdf8590ccb372fd77fe19d0944f5419b7",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 9,
+      "question": "The Frankfurt School is institutionally associated with the:",
+      "options": [
+        "Institute for Social Research in Frankfurt",
+        "Birmingham CCCS",
+        "Russian Formalist Circle",
+        "Geneva School"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Institute for Social Research became the institutional centre of the Frankfurt School.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3ccfcb656ac3ebdf94f88cec6dca23c7700225c24497a1205dc6ed169c87d6f6",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 10,
+      "question": "The concept of the 'culture industry' is associated with:",
+      "options": [
+        "Adorno and Horkheimer",
+        "Hall and Hoggart",
+        "Williams and Thompson",
+        "Barthes and Eco"
+      ],
+      "answerIndex": 0,
+      "explanation": "They criticised standardisation and commodification in mass-produced culture.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1601dec7408b2b5367d3b37a3c8bc187cb1797043784d10f898c066752911612",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 11,
+      "question": "Dialectic of Enlightenment was written by:",
+      "options": [
+        "Theodor Adorno and Max Horkheimer",
+        "Walter Benjamin and Herbert Marcuse",
+        "Stuart Hall and Raymond Williams",
+        "Louis Althusser and Antonio Gramsci"
+      ],
+      "answerIndex": 0,
+      "explanation": "Adorno and Horkheimer's work first appeared in 1944.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "324e1d2ce0d50f0ab02d1e9ea999edac55c39ed7c9724f1a7fad099f85dcdb9d",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 12,
+      "question": "Walter Benjamin's essay on mechanical reproduction examines changes to:",
+      "options": [
+        "Aura and modes of reception",
+        "Narrative point of view",
+        "The linguistic sign",
+        "Poetic metre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Benjamin explores how technological reproduction transforms aura and the circulation of art.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "060e805f3122a16b3cdc71af13e48bbf203924aecce8e7170dd436689ddda12c",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 13,
+      "question": "Benjamin's 'aura' refers broadly to an artwork's:",
+      "options": [
+        "Unique presence and singular authority",
+        "Market price alone",
+        "Narrative voice",
+        "Formal metre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aura names an artwork's unique presence and embeddedness in time and space.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5ba6229306859933d5351a48bc8754ec77bb0cab153489f38a01643fe20fa833",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 14,
+      "question": "The idea of 'repressive tolerance' is associated with:",
+      "options": [
+        "Herbert Marcuse",
+        "Jürgen Habermas",
+        "Louis Althusser",
+        "Antonio Gramsci"
+      ],
+      "answerIndex": 0,
+      "explanation": "Marcuse critiques tolerance that can preserve existing structures of domination.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "17007c7e5b87184d85113e4345a56a7752c9d4da17a96a480390e381adebfe7d",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 15,
+      "question": "In Saussurean semiotics, a sign consists of:",
+      "options": [
+        "Signifier and signified",
+        "Sign and referent only",
+        "Langue and parole only",
+        "Icon and index"
+      ],
+      "answerIndex": 0,
+      "explanation": "The sign unites a sound-image (signifier) and a concept (signified).",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2fa4c0c336f7370ea5f3c7eebafad5aee9db33a32668ef8acdb80cd19e1e0e01",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 16,
+      "question": "Roland Barthes's Mythologies analyses how popular signs:",
+      "options": [
+        "Make historical meanings appear natural",
+        "Eliminate ideology",
+        "Operate without meaning",
+        "Reflect only private psychology"
+      ],
+      "answerIndex": 0,
+      "explanation": "Barthes shows how myth naturalises historically contingent cultural meanings.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "86025c19fdb80274566afb9a4f403a86af07b31ec489ee14be6e137b43cd3ae0",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 17,
+      "question": "In Barthes's framework, denotation generally refers to:",
+      "options": [
+        "A first-order level of signification",
+        "Hidden unconscious meaning only",
+        "The sign's market value",
+        "The author's intention"
+      ],
+      "answerIndex": 0,
+      "explanation": "Denotation is a first-order signifying level; connotation adds cultural associations.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bd23ca971e8de66127f14b2c3535180e3ead2e81320976942c315ef8b809de37",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 18,
+      "question": "The concept of 'interpellation' is associated with:",
+      "options": [
+        "Louis Althusser",
+        "Raymond Williams",
+        "Walter Benjamin",
+        "Pierre Bourdieu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Althusser describes ideology as 'hailing' individuals and constituting them as subjects.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "98a4acea1eed10535109e37b806616078235354ed3f94adad749d983a942fef7",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 19,
+      "question": "Althusser's ideological state apparatuses function predominantly through:",
+      "options": [
+        "Ideology",
+        "Direct physical coercion alone",
+        "Economic exchange alone",
+        "Aesthetic form alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "ISAs function predominantly through ideology, while the repressive state apparatus functions predominantly through repression.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "22c757d0303631c2c05c4f90f9a27aac9462e196714c12090bfc9caec7308543",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 20,
+      "question": "Foucault's concept of power/knowledge suggests that:",
+      "options": [
+        "Knowledge and power relations are mutually implicated",
+        "Knowledge always exists outside institutions",
+        "Power belongs only to the state",
+        "Truth is simply personal preference"
+      ],
+      "answerIndex": 0,
+      "explanation": "Foucault studies how regimes of knowledge and practices of power produce subjects.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f5a8f5205e211e462ea3c0d68d1cae73bffbc101db170f193a195665f67201a5",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 21,
+      "question": "Panopticism is associated with the model of the:",
+      "options": [
+        "Panopticon prison",
+        "Greek amphitheatre",
+        "Medieval monastery",
+        "Printing press"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bentham's Panopticon becomes Foucault's model for disciplinary surveillance.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "46d659718ae3205800bb49ea7804e610062532f191b257306f22fab83d15b436",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 22,
+      "question": "Discipline and Punish was first published in:",
+      "options": [
+        "1975",
+        "1961",
+        "1984",
+        "1991"
+      ],
+      "answerIndex": 0,
+      "explanation": "Foucault's Surveiller et punir appeared in 1975.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "875d21030dd5296f19dc2c7acc60a3d7f0f59a819c0dc2718c854c283c390c71",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 23,
+      "question": "Representation in cultural studies concerns:",
+      "options": [
+        "The production of meaning through signifying practices",
+        "A transparent copy of reality",
+        "Only theatrical impersonation",
+        "The exclusion of language"
+      ],
+      "answerIndex": 0,
+      "explanation": "Representation produces and circulates meanings rather than merely mirroring reality.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "86213adf2b6e47abcfbdbaa76d88898a57101a30ff5102f0958c4c16653df559",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 24,
+      "question": "Hall's preferred reading position is also called:",
+      "options": [
+        "Dominant-hegemonic reading",
+        "Oppositional reading",
+        "Aberrant decoding",
+        "Readerly reading"
+      ],
+      "answerIndex": 0,
+      "explanation": "A dominant-hegemonic decoding accepts the preferred code.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7807cfc1831efb2a0ee358f220d307b458138edb4e96bd559ea85572d9e0cc4e",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 25,
+      "question": "A negotiated reading occurs when an audience:",
+      "options": [
+        "Accepts the broad framework but adapts it to circumstances",
+        "Rejects every encoded meaning",
+        "Repeats the message without interpretation",
+        "Cannot understand the message"
+      ],
+      "answerIndex": 0,
+      "explanation": "Negotiated decoding combines acceptance with local modifications or exceptions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "142c78b8bd6a7f482bcde75f95c6ecca8cd85d5b4198448948fd09a3352fa931",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 26,
+      "question": "An oppositional reading occurs when a viewer:",
+      "options": [
+        "Understands the preferred meaning but interprets it through an alternative framework",
+        "Accepts the preferred code fully",
+        "Fails to recognise any message",
+        "Repeats the producer's intention"
+      ],
+      "answerIndex": 0,
+      "explanation": "The oppositional reader understands but contests the dominant framework.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a31054eb6949f9b57beaecfa54580ca4498c5097f401d7cb42d1d258a11fc99e",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 27,
+      "question": "The concept of cultural capital is associated with:",
+      "options": [
+        "Pierre Bourdieu",
+        "Stuart Hall",
+        "Edward Said",
+        "Judith Butler"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bourdieu uses cultural capital for valued knowledge and competencies that reproduce distinction.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fa694a3331f85c73a602acc7ff165a0655db8e2c4916140e72e3895f0009678d",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 28,
+      "question": "Distinction: A Social Critique of the Judgement of Taste was written by:",
+      "options": [
+        "Pierre Bourdieu",
+        "Michel Foucault",
+        "Raymond Williams",
+        "Richard Hoggart"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bourdieu analyses how taste and consumption mark social class distinctions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6e02d1a68a5cbaa99bcfeb7aae6affee8ee3562ddf650efca59fbda06b216bfa",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 29,
+      "question": "Bourdieu's 'habitus' refers to:",
+      "options": [
+        "Durable, embodied dispositions shaped by social conditions",
+        "A literary genre",
+        "A media institution",
+        "A biological instinct"
+      ],
+      "answerIndex": 0,
+      "explanation": "Habitus describes socially acquired dispositions shaping perception and action.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5a9d44467928fd08b5ff559ac12df72ee43f592a51aa10c8ed743d0aa42a2b80",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 30,
+      "question": "The 'male gaze' in feminist film theory is especially associated with:",
+      "options": [
+        "Laura Mulvey",
+        "bell hooks",
+        "Judith Butler",
+        "Elaine Showalter"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mulvey's 'Visual Pleasure and Narrative Cinema' analyses gendered looking in classical cinema.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "79e349d37c11de2e13ae9ffe931ea97450681cae66eacf624bccf4c92afc8748",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 31,
+      "question": "Judith Butler's gender performativity argues that gender is:",
+      "options": [
+        "Constituted through repeated, socially regulated acts",
+        "A simple expression of biological essence",
+        "Chosen outside social norms",
+        "Stable before language"
+      ],
+      "answerIndex": 0,
+      "explanation": "Performativity concerns reiterative acts and norms through which gender is produced.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b1dab648ae56c99e86c84360082f3360746bd9af62afc54d3b9c2b8d567f2a3c",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 32,
+      "question": "bell hooks's work often foregrounds the intersection of:",
+      "options": [
+        "Race, class and gender",
+        "Metre, rhyme and genre",
+        "Nation, syntax and phonology",
+        "Authorship and copyright"
+      ],
+      "answerIndex": 0,
+      "explanation": "hooks analyses interlocking structures of race, class and gender.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "deea99cba67edd7675521d69bc24d53db7f2f3320939e05330c63d4c451ea3b2",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 33,
+      "question": "Intersectionality was coined and developed as a legal analytic by:",
+      "options": [
+        "Kimberlé Crenshaw",
+        "Judith Butler",
+        "Laura Mulvey",
+        "Simone de Beauvoir"
+      ],
+      "answerIndex": 0,
+      "explanation": "Crenshaw showed how overlapping structures of discrimination can be obscured by single-axis analysis.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6c089959f04de994b8e58084846bcd55292b6ba7847af13499a76efd9d6357cd",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 34,
+      "question": "Edward Said's Orientalism was first published in:",
+      "options": [
+        "1978",
+        "1968",
+        "1985",
+        "1992"
+      ],
+      "answerIndex": 0,
+      "explanation": "Orientalism analyses Western knowledge and representation of the Orient in relation to power.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0b0fd52fc01e4bb1003e38b90044c16c9d26fa6ef06f1c0a12982344f727fcf3",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 35,
+      "question": "In Said's argument, Orientalism is best understood as:",
+      "options": [
+        "A discourse constructing the Orient as an object of Western knowledge and authority",
+        "A neutral catalogue of Eastern languages",
+        "A movement led by Asian writers",
+        "A theory of poetic metre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Said examines Orientalism as a discourse linked to institutions, scholarship and imperial power.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "040b911accbc288ef67014c28ad4e2f1e795d22f64ad46c29b184f9d911d6791",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 36,
+      "question": "Homi Bhabha's concept of hybridity challenges:",
+      "options": [
+        "Claims of fixed and pure cultural identities",
+        "All cultural exchange",
+        "The existence of colonial discourse",
+        "The study of migration"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hybridity unsettles claims to cultural purity and exposes colonial ambivalence.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2cb5641ef5ecc50c66b01bbad47f115c51cdce2d48a4c9f1b6b40172713ed9f9",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 37,
+      "question": "Colonial mimicry in Bhabha is often described as:",
+      "options": [
+        "Almost the same, but not quite",
+        "Completely identical and neutral",
+        "A rejection of all imitation",
+        "A return to precolonial purity"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mimicry produces resemblance with difference, potentially unsettling colonial authority.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bcfd18d104ab77c3785af8910764eed88ccb2858109f08248d34288301b42179",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 38,
+      "question": "Diaspora centrally involves:",
+      "options": [
+        "Dispersal, memory, belonging and cross-location relations",
+        "One unchanging national identity",
+        "Temporary tourism only",
+        "The disappearance of cultural memory"
+      ],
+      "answerIndex": 0,
+      "explanation": "Diaspora studies displacement and continuing connections among people, places and histories.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a6f355501a0c716b4c7163e877f337f23c970c0c3670ce900f6ad34dd609a676",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 39,
+      "question": "The study of youth subcultures is prominent in the work of:",
+      "options": [
+        "Dick Hebdige",
+        "Jacques Derrida",
+        "Northrop Frye",
+        "I. A. Richards"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hebdige's work analyses youth subcultures, style and resistance.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d7b0167d3e13cadd2d3b4fc6422f8842ae5c72b394fa1d4ca8695764bd73f033",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 40,
+      "question": "Subculture: The Meaning of Style (1979) was written by:",
+      "options": [
+        "Dick Hebdige",
+        "Stuart Hall",
+        "Raymond Williams",
+        "Angela McRobbie"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hebdige studies punk and other subcultures through style and signification.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2920a79382f50752d57d125f4e5c3396a6a9ad3f6e17cec98719713df5fd8522",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 41,
+      "question": "In cultural studies, 'bricolage' refers to:",
+      "options": [
+        "Recombining available objects and signs to make new meanings",
+        "Separating high and low culture",
+        "Reproducing one official meaning",
+        "Phonetic transcription"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bricolage describes creative re-use and re-signification of objects and signs.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fd9594105464fe3e47cdb20c7055fb11904fbc22dad89498f35cb0dd500bdc03",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 42,
+      "question": "The concept of 'moral panic' is associated with:",
+      "options": [
+        "Stanley Cohen",
+        "Pierre Bourdieu",
+        "Edward Said",
+        "Walter Benjamin"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cohen's Folk Devils and Moral Panics examines public reactions that construct groups as threats.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f3452b2de4cee1e7214bae1984aac35692e8d106a12f99a4c19f1591f47e5139",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 43,
+      "question": "'Folk devils' are groups:",
+      "options": [
+        "Represented as threats to societal values and interests",
+        "Of traditional storytellers only",
+        "In a folk music ensemble",
+        "Outside mass media"
+      ],
+      "answerIndex": 0,
+      "explanation": "Folk devils are stereotyped as the source of a perceived social threat.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7330c960cc081bee99b80bc002d68acb0bb8ff3ea351f3ca00dc709aadad373e",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 44,
+      "question": "Globalisation in cultural studies raises questions about:",
+      "options": [
+        "Transnational flows, uneven power and cultural change",
+        "The disappearance of every local identity",
+        "Isolated national cultures only",
+        "The end of media circulation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cultural globalisation involves uneven flows of media, capital, people and ideas.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3cbe8a6b3d51f3c00b972d7f3b9156ec893ed61affabd4d12985b992b8e90a6a",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 45,
+      "question": "'Glocalisation' combines attention to:",
+      "options": [
+        "Global processes and local adaptation",
+        "Global uniformity alone",
+        "Local traditions without contact",
+        "Language policy only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Glocalisation describes the adaptation and reworking of global forms in local contexts.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9033ebddedf631cb224fa32adda99cb139a8bed7ec2046730af5f32705b4d037",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 46,
+      "question": "Commodification refers to the process by which:",
+      "options": [
+        "Objects, practices or meanings become commodities for exchange",
+        "All goods lose market value",
+        "Cultural works become public property",
+        "Audiences stop consuming media"
+      ],
+      "answerIndex": 0,
+      "explanation": "Commodification makes things available for exchange and reshapes cultural production.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "85a5ccd59d99e640fd2aeb8c8576461547072160042a7e23081616f452223d1b",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 47,
+      "question": "Popular culture is generally approached as:",
+      "options": [
+        "A contested field of production, circulation, pleasure and meaning",
+        "Always politically innocent",
+        "Canonical literature alone",
+        "A form without audiences"
+      ],
+      "answerIndex": 0,
+      "explanation": "Popular culture is a site of power, negotiation, identification and resistance.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "99694568d286895db4fcb37e0a704a5879c9fe21bd48e89321c42ccda0d77b05",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 48,
+      "question": "A 'text' in cultural studies may include:",
+      "options": [
+        "Films, advertisements, television, fashion and everyday cultural forms",
+        "Printed novels only",
+        "Works with named authors only",
+        "Religious scriptures only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cultural studies treats many signifying objects and practices as texts.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b1e61031b942654d02081cffc71f2e9a2a1c008e18d24e842404938896fc6119",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 49,
+      "question": "Audience reception research challenges the assumption that audiences:",
+      "options": [
+        "Passively absorb identical meanings from media",
+        "Interpret media socially",
+        "May negotiate preferred meanings",
+        "Bring varied experiences"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reception approaches examine active interpretation and diverse audience readings.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0056b314c9290041136d749aba23ff424cae1f9169ced6ce5212986cecae4d0d",
+      "file": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "number": 50,
+      "question": "Advertising as a cultural form is often studied for how it:",
+      "options": [
+        "Links commodities to identities, desires and social meanings",
+        "Communicates product facts only",
+        "Operates outside ideology",
+        "Eliminates consumer distinction"
+      ],
+      "answerIndex": 0,
+      "explanation": "Advertising attaches symbolic meanings and identities to commodities.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "38699164097dab84ac78be13f041aff444daf1a0d4d6c0e215439bde0f28bb51",
       "file": "ugc-net-june-2025-combined-pyq.html",
       "number": 1,
