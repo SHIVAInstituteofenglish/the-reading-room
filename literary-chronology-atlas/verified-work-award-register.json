@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 6,
+    "version": 7,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such."
   },
   "Bede": {
     "works": [
@@ -1988,6 +1988,578 @@
     "awards": {
       "label": "Award research pending",
       "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Homer": {
+    "works": [
+      {
+        "title": "Iliad",
+        "date": "c. 750–700 BCE",
+        "dateType": "approximate composition",
+        "note": "Traditional attribution; the date and authorship remain subjects of scholarly debate.",
+        "source": "https://academic.oup.com/reference/62365/reference-article-abstract/554615572"
+      },
+      {
+        "title": "Odyssey",
+        "date": "c. 750–650 BCE",
+        "dateType": "approximate composition",
+        "note": "Traditional attribution; the date and relationship to the Iliad remain debated.",
+        "source": "https://academic.oup.com/reference/62365/reference-article-abstract/554615572"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Sophocles": {
+    "works": [
+      {
+        "title": "Antigone",
+        "date": "c. 441 BCE",
+        "dateType": "first performance (approximate)",
+        "source": "https://www.britannica.com/topic/Antigone-by-Sophocles"
+      },
+      {
+        "title": "Oedipus the King (Oedipus Tyrannus)",
+        "date": "c. 429 BCE",
+        "dateType": "first performance (approximate)",
+        "source": "https://www.britannica.com/topic/Oedipus-Rex"
+      },
+      {
+        "title": "Electra",
+        "date": "c. 420–410 BCE",
+        "dateType": "approximate first performance",
+        "source": "https://www.britannica.com/biography/Sophocles"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Virgil": {
+    "works": [
+      {
+        "title": "Eclogues",
+        "date": "c. 39–38 BCE",
+        "dateType": "publication (approximate)",
+        "source": "https://www.britannica.com/biography/Virgil"
+      },
+      {
+        "title": "Georgics",
+        "date": "29 BCE",
+        "dateType": "publication",
+        "source": "https://www.britannica.com/biography/Virgil"
+      },
+      {
+        "title": "Aeneid",
+        "date": "19 BCE",
+        "dateType": "posthumous publication",
+        "note": "Virgil died before the poem received its final revision; it was published after his death.",
+        "source": "https://www.britannica.com/biography/Virgil"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ovid": {
+    "works": [
+      {
+        "title": "Metamorphoses",
+        "date": "8 CE",
+        "dateType": "publication",
+        "source": "https://www.britannica.com/topic/Metamorphoses"
+      },
+      {
+        "title": "Ars Amatoria (The Art of Love)",
+        "date": "c. 1 BCE–1 CE",
+        "dateType": "publication (approximate)",
+        "source": "https://www.britannica.com/biography/Ovid-Roman-poet"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ferdowsi": {
+    "works": [
+      {
+        "title": "Shahnameh (The Book of Kings)",
+        "date": "c. 977–1010",
+        "dateType": "composition; completion traditionally dated c. 1010",
+        "note": "Persian epic; dates refer to composition, not a modern printed edition.",
+        "source": "https://www.iranicaonline.org/articles ferdowsi"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Murasaki Shikibu": {
+    "works": [
+      {
+        "title": "Genji monogatari (The Tale of Genji)",
+        "date": "early 11th century (c. 1008–1021)",
+        "dateType": "approximate composition / circulation",
+        "note": "Classical Japanese original; English translation dates are edition-specific.",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "Murasaki Shikibu Nikki (The Diary of Lady Murasaki)",
+        "date": "early 11th century",
+        "dateType": "approximate composition",
+        "source": "https://www.britannica.com/biography/Murasaki-Shikibu"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Matsuo Bashō": {
+    "works": [
+      {
+        "title": "Oku no Hosomichi (The Narrow Road to the Deep North)",
+        "date": "1689 (journey); 1702 (first publication)",
+        "dateType": "composition / posthumous first publication",
+        "note": "Written after Bashō's journey and published posthumously; English titles vary by translation.",
+        "source": "https://www.britannica.com/biography/Matsuo-Basho"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Miguel de Cervantes": {
+    "works": [
+      {
+        "title": "Don Quixote, Part I",
+        "date": "1605",
+        "dateType": "first publication",
+        "source": "https://www.cambridge.org/core/journals/bjpsych-advances/article/cervantes-and-don-quixote-de-la-mancha/F2BCFE3AC531DC4F57038EB7C2E80F8E"
+      },
+      {
+        "title": "Novelas ejemplares (Exemplary Novels)",
+        "date": "1613",
+        "dateType": "first publication",
+        "source": "https://www.cambridge.org/core/journals/bjpsych-advances/article/cervantes-and-don-quixote-de-la-mancha/F2BCFE3AC531DC4F57038EB7C2E80F8E"
+      },
+      {
+        "title": "Don Quixote, Part II",
+        "date": "1615",
+        "dateType": "first publication",
+        "source": "https://www.cambridge.org/core/journals/bjpsych-advances/article/cervantes-and-don-quixote-de-la-mancha/F2BCFE3AC531DC4F57038EB7C2E80F8E"
+      },
+      {
+        "title": "Los trabajos de Persiles y Sigismunda",
+        "date": "1617",
+        "dateType": "posthumous first publication",
+        "source": "https://www.cambridge.org/core/journals/bjpsych-advances/article/cervantes-and-don-quixote-de-la-mancha/F2BCFE3AC531DC4F57038EB7C2E80F8E"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Johann Wolfgang von Goethe": {
+    "works": [
+      {
+        "title": "The Sorrows of Young Werther",
+        "date": "1774",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/topic/The-Sorrows-of-Young-Werther"
+      },
+      {
+        "title": "Faust, Part I",
+        "date": "1808",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/topic/Faust-play-by-Goethe"
+      },
+      {
+        "title": "Faust, Part II",
+        "date": "1832",
+        "dateType": "posthumous first publication",
+        "source": "https://www.britannica.com/topic/Faust-play-by-Goethe"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Leo Tolstoy": {
+    "works": [
+      {
+        "title": "War and Peace",
+        "date": "1865–1869",
+        "dateType": "serial and book publication",
+        "note": "First appeared serially as 1805 in 1865; the complete novel was published in 1869.",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "Anna Karenina",
+        "date": "1875–1877",
+        "dateType": "serial publication",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "The Death of Ivan Ilyich",
+        "date": "1886",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Leo-Tolstoy"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Fyodor Dostoevsky": {
+    "works": [
+      {
+        "title": "Notes from Underground",
+        "date": "1864",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Fyodor-Dostoyevsky"
+      },
+      {
+        "title": "Crime and Punishment",
+        "date": "1866",
+        "dateType": "serial publication",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "The Brothers Karamazov",
+        "date": "1879–1880",
+        "dateType": "serial publication",
+        "source": "https://www.britannica.com/biography/Fyodor-Dostoyevsky"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Franz Kafka": {
+    "works": [
+      {
+        "title": "Die Verwandlung (The Metamorphosis)",
+        "date": "1915",
+        "dateType": "first publication",
+        "note": "German original; the year refers to the first book publication.",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "Der Prozess (The Trial)",
+        "date": "1925",
+        "dateType": "posthumous first publication",
+        "note": "German original; published after Kafka's death.",
+        "source": "https://www.britannica.com/topic/The-Trial-novel-by-Kafka"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Albert Camus": {
+    "works": [
+      {
+        "title": "L’Étranger (The Stranger / The Outsider)",
+        "date": "1942",
+        "dateType": "first publication",
+        "note": "French original; English title varies by translation.",
+        "source": "https://www.britannica.com/biography/Albert-Camus"
+      },
+      {
+        "title": "La Peste (The Plague)",
+        "date": "1947",
+        "dateType": "first publication",
+        "note": "French original; English translation followed in 1948.",
+        "source": "https://www.britannica.com/biography/Albert-Camus"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1957.",
+      "source": "https://www.nobelprize.org/prizes/literature/1957/camus/facts/"
+    }
+  },
+  "Lu Xun": {
+    "works": [
+      {
+        "title": "狂人日记 (Diary of a Madman)",
+        "date": "1918",
+        "dateType": "first publication",
+        "note": "Chinese original; English translation dates vary by edition.",
+        "source": "https://www.britannica.com/biography/Lu-Xun"
+      },
+      {
+        "title": "呐喊 (Call to Arms)",
+        "date": "1923",
+        "dateType": "first collection publication",
+        "note": "Chinese short-story collection.",
+        "source": "https://www.britannica.com/biography/Lu-Xun"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Jorge Luis Borges": {
+    "works": [
+      {
+        "title": "Ficciones (Fictions)",
+        "date": "1944",
+        "dateType": "first publication",
+        "note": "Spanish original; expanded edition appeared in 1956.",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "El Aleph (The Aleph)",
+        "date": "1949",
+        "dateType": "first publication",
+        "note": "Spanish original.",
+        "source": "https://www.britannica.com/biography/Jorge-Luis-Borges"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Gabriel García Márquez": {
+    "works": [
+      {
+        "title": "Cien años de soledad (One Hundred Years of Solitude)",
+        "date": "1967",
+        "dateType": "first publication",
+        "note": "Spanish original; English translation published in 1970.",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "El otoño del patriarca (The Autumn of the Patriarch)",
+        "date": "1975",
+        "dateType": "first publication",
+        "note": "Spanish original.",
+        "source": "https://www.britannica.com/biography/Gabriel-Garcia-Marquez"
+      },
+      {
+        "title": "Crónica de una muerte anunciada (Chronicle of a Death Foretold)",
+        "date": "1981",
+        "dateType": "first publication",
+        "note": "Spanish original.",
+        "source": "https://www.britannica.com/biography/Gabriel-Garcia-Marquez"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1982.",
+      "source": "https://www.nobelprize.org/prizes/literature/1982/marquez/facts/"
+    }
+  },
+  "Pablo Neruda": {
+    "works": [
+      {
+        "title": "Veinte poemas de amor y una canción desesperada (Twenty Love Poems and a Song of Despair)",
+        "date": "1924",
+        "dateType": "first publication",
+        "note": "Spanish original.",
+        "source": "https://www.britannica.com/biography/Pablo-Neruda"
+      },
+      {
+        "title": "Canto general",
+        "date": "1950",
+        "dateType": "first publication",
+        "note": "Spanish original; major epic collection.",
+        "source": "https://www.britannica.com/biography/Pablo-Neruda"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1971.",
+      "source": "https://www.nobelprize.org/prizes/literature/1971/neruda/facts/"
+    }
+  },
+  "Chinua Achebe": {
+    "works": [
+      {
+        "title": "Things Fall Apart",
+        "date": "1958",
+        "dateType": "first publication",
+        "source": "https://libguides.utdallas.edu/c.php?g=1522724&p=11400189"
+      },
+      {
+        "title": "No Longer at Ease",
+        "date": "1960",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Chinua-Achebe"
+      },
+      {
+        "title": "Arrow of God",
+        "date": "1964",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Chinua-Achebe"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Wole Soyinka": {
+    "works": [
+      {
+        "title": "The Interpreters",
+        "date": "1965",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Wole-Soyinka"
+      },
+      {
+        "title": "Death and the King’s Horseman",
+        "date": "1975",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Wole-Soyinka"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1986.",
+      "source": "https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/"
+    }
+  },
+  "Ngũgĩ wa Thiong’o": {
+    "works": [
+      {
+        "title": "Weep Not, Child",
+        "date": "1964",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Ngugi-wa-Thiongo"
+      },
+      {
+        "title": "A Grain of Wheat",
+        "date": "1967",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Ngugi-wa-Thiongo"
+      },
+      {
+        "title": "Petals of Blood",
+        "date": "1977",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Ngugi-wa-Thiongo"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Naguib Mahfouz": {
+    "works": [
+      {
+        "title": "The Cairo Trilogy: Palace Walk",
+        "date": "1956",
+        "dateType": "first publication",
+        "note": "Arabic original; trilogy volumes appeared across 1956–1957.",
+        "source": "https://www.britannica.com/biography/Naguib-Mahfouz"
+      },
+      {
+        "title": "The Cairo Trilogy: Palace of Desire",
+        "date": "1957",
+        "dateType": "first publication",
+        "note": "Arabic original.",
+        "source": "https://www.britannica.com/biography/Naguib-Mahfouz"
+      },
+      {
+        "title": "The Cairo Trilogy: Sugar Street",
+        "date": "1957",
+        "dateType": "first publication",
+        "note": "Arabic original.",
+        "source": "https://www.britannica.com/biography/Naguib-Mahfouz"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1988.",
+      "source": "https://www.nobelprize.org/prizes/literature/1988/mahfouz/facts/"
+    }
+  },
+  "Isabel Allende": {
+    "works": [
+      {
+        "title": "La casa de los espíritus (The House of the Spirits)",
+        "date": "1982",
+        "dateType": "first publication",
+        "note": "Spanish original; English translation published in 1985.",
+        "source": "https://www.britannica.com/biography/Isabel-Allende"
+      },
+      {
+        "title": "De amor y de sombra (Of Love and Shadows)",
+        "date": "1984",
+        "dateType": "first publication",
+        "note": "Spanish original.",
+        "source": "https://www.britannica.com/biography/Isabel-Allende"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "J. M. Coetzee": {
+    "works": [
+      {
+        "title": "Dusklands",
+        "date": "1974",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/J-M-Coetzee"
+      },
+      {
+        "title": "Waiting for the Barbarians",
+        "date": "1980",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/J-M-Coetzee"
+      },
+      {
+        "title": "Disgrace",
+        "date": "1999",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/J-M-Coetzee"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 2003.",
+      "source": "https://www.nobelprize.org/prizes/literature/2003/coetzee/facts/"
+    }
+  },
+  "Derek Walcott": {
+    "works": [
+      {
+        "title": "In a Green Night: Poems 1948–1960",
+        "date": "1962",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Derek-Walcott"
+      },
+      {
+        "title": "Omeros",
+        "date": "1990",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Derek-Walcott"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1992.",
+      "source": "https://www.nobelprize.org/prizes/literature/1992/walcott/facts/"
     }
   }
 }
