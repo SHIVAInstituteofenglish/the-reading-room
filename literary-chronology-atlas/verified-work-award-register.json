@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 3,
+    "version": 4,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work."
   },
   "Bede": {
     "works": [
@@ -784,6 +784,332 @@
         "date": "1945",
         "dateType": "publication",
         "source": "https://www.cambridge.org/core/books/the-cambridge-companion-to-english-novelists/C24311B7758149BCF671600B41887117"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Edgar Allan Poe": {
+    "works": [
+      {
+        "title": "The Fall of the House of Usher",
+        "date": "1839",
+        "dateType": "first publication",
+        "source": "https://www.poemuseum.org/the-fall-of-the-house-of-usher"
+      },
+      {
+        "title": "The Murders in the Rue Morgue",
+        "date": "1841",
+        "dateType": "first publication",
+        "source": "https://www.poemuseum.org/the-murders-in-the-rue-morgue"
+      },
+      {
+        "title": "The Raven",
+        "date": "1845",
+        "dateType": "first publication",
+        "source": "https://www.poemuseum.org/the-raven"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Nathaniel Hawthorne": {
+    "works": [
+      {
+        "title": "The Scarlet Letter",
+        "date": "1850",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/exhibits/books-that-shaped-america/1850-to-1900.html"
+      },
+      {
+        "title": "The House of the Seven Gables",
+        "date": "1851",
+        "dateType": "publication",
+        "source": "https://www.britannica.com/topic/The-House-of-the-Seven-Gables"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Herman Melville": {
+    "works": [
+      {
+        "title": "Moby-Dick; or, The Whale",
+        "date": "1851",
+        "dateType": "first publication",
+        "note": "Published in London in October and in the United States in November.",
+        "source": "https://www.loc.gov/exhibits/america-reads/exhibition-items.html"
+      },
+      {
+        "title": "Bartleby, the Scrivener",
+        "date": "1853",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/topic/Bartleby-the-Scrivener"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Harriet Beecher Stowe": {
+    "works": [
+      {
+        "title": "Uncle Tom’s Cabin",
+        "date": "1851–1852",
+        "dateType": "serial publication; book publication in 1852",
+        "source": "https://www.loc.gov/classroom-materials/american-authors-in-the-nineteenth-century-whitman-dickinson-longfellow-stowe-and-poe/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Henry David Thoreau": {
+    "works": [
+      {
+        "title": "Walden; or, Life in the Woods",
+        "date": "1854",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/exhibits/america-reads/exhibition-items.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Walt Whitman": {
+    "works": [
+      {
+        "title": "Leaves of Grass",
+        "date": "1855",
+        "dateType": "first publication",
+        "note": "Expanded through successive editions; the ninth or deathbed edition appeared in 1891–1892.",
+        "source": "https://www.loc.gov/exhibits/whitman/leavesofgrass.html"
+      },
+      {
+        "title": "Drum-Taps",
+        "date": "1865",
+        "dateType": "publication",
+        "source": "https://www.loc.gov/collections/feinberg-whitman/articles-and-essays/timeline/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Emily Dickinson": {
+    "works": [
+      {
+        "title": "Poems",
+        "date": "1890",
+        "dateType": "posthumous first collection",
+        "note": "Most of Dickinson’s poems were unpublished during her lifetime; the first collection appeared after her death.",
+        "source": "https://www.loc.gov/exhibits/books-that-shaped-america/1850-to-1900.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Mark Twain": {
+    "works": [
+      {
+        "title": "The Adventures of Tom Sawyer",
+        "date": "1876",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/topic/The-Adventures-of-Tom-Sawyer"
+      },
+      {
+        "title": "Adventures of Huckleberry Finn",
+        "date": "1884 (United Kingdom); 1885 (United States)",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/exhibits/books-that-shaped-america/1850-to-1900.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Louisa May Alcott": {
+    "works": [
+      {
+        "title": "Little Women",
+        "date": "1868–1869",
+        "dateType": "publication in two volumes",
+        "source": "https://www.loc.gov/exhibits/books-that-shaped-america/exhibititems.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Kate Chopin": {
+    "works": [
+      {
+        "title": "The Awakening",
+        "date": "1899",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/exhibits/america-reads/exhibition-items.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Stephen Crane": {
+    "works": [
+      {
+        "title": "The Red Badge of Courage",
+        "date": "1895",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/exhibits/books-that-shaped-america/exhibititems.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Theodore Dreiser": {
+    "works": [
+      {
+        "title": "Sister Carrie",
+        "date": "1900",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Edith Wharton": {
+    "works": [
+      {
+        "title": "The House of Mirth",
+        "date": "1905",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Robert Frost": {
+    "works": [
+      {
+        "title": "North of Boston",
+        "date": "1914",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Willa Cather": {
+    "works": [
+      {
+        "title": "My Ántonia",
+        "date": "1918",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "T. S. Eliot": {
+    "works": [
+      {
+        "title": "Tradition and the Individual Talent",
+        "date": "1919",
+        "dateType": "first publication",
+        "note": "First published in The Egoist in 1919.",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      },
+      {
+        "title": "The Waste Land",
+        "date": "1922",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Jean Toomer": {
+    "works": [
+      {
+        "title": "Cane",
+        "date": "1923",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "F. Scott Fitzgerald": {
+    "works": [
+      {
+        "title": "The Great Gatsby",
+        "date": "1925",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ernest Hemingway": {
+    "works": [
+      {
+        "title": "The Sun Also Rises",
+        "date": "1926",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "William Faulkner": {
+    "works": [
+      {
+        "title": "The Sound and the Fury",
+        "date": "1929",
+        "dateType": "first publication",
+        "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
       }
     ],
     "awards": {
