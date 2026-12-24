@@ -1,9 +1,19 @@
 {
-  "generated_utc": "2026-12-24T11:59:31.813767+00:00",
-  "commit": "27d529068fd7936bbf733dd123dbe5d80fe37752",
-  "html_pages_scanned": 1259,
+  "generated_utc": "2026-12-24T13:02:06.886549+00:00",
+  "commit": "b41a92052592d0859236487cd17635253ed5f719",
+  "html_pages_scanned": 1260,
   "question_blocks_extracted": 1262,
   "pages": [
+    {
+      "path": "writers-works-encyclopedia/american-writers-visual-index.html",
+      "title": "American Writers · Visual Chronological Index | SHIVA Institute of English",
+      "period": "American Literature",
+      "publication_year": 1771,
+      "headings": [
+        "American Writers Visual Chronological Index",
+        "Read the timeline visually"
+      ]
+    },
     {
       "path": "hawthorne-study/my-kinsman-major-molineux.html",
       "title": "My Kinsman, Major Molineux | Nathaniel Hawthorne Study | The Reading Room",
@@ -363,6 +373,7 @@
       "headings": [
         "American Writers Master Chronology",
         "How to use this chronology",
+        "UGC NET English · high-yield recall clusters",
         "Broad literary-period map",
         "Search and filter the complete collection",
         "Flashcard recall",
