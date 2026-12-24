@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-24T22:01:42.994577+00:00",
-  "commit": "e6927f36d476b852ccb6c8f9d2394c3e6880c43d",
-  "html_pages_scanned": 1281,
+  "generated_utc": "2026-12-24T22:48:07.650482+00:00",
+  "commit": "66f9d87959f1158a4d2a2c6ba8337af7f30edf00",
+  "html_pages_scanned": 1287,
   "question_blocks_extracted": 1262,
   "pages": [
     {
@@ -12200,6 +12200,67 @@
       "publication_year": null,
       "headings": [
         "UGC NET · Full Grand Mock Examination"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-02.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 2"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-03.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 3"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-04.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 4"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-05.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 5"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-06.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 6"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-series.html",
+      "title": "UGC NET Grand Mock Series · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Series",
+        "Full Grand Mock Examination",
+        "Drama and Poetry Focus",
+        "Fiction and Non-Fictional Prose",
+        "Language and English in India",
+        "Cultural Studies and Literary Criticism",
+        "Literary Theory and Research Methods",
+        "Advanced Integrated Mock"
       ]
     },
     {
