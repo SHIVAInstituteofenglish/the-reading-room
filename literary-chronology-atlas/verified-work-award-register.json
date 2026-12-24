@@ -1,7 +1,7 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 10,
+    "version": 11,
     "updated": "2026-12-24",
     "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions. Expanded with Korean, Filipino, Indonesian and Indigenous North American literary authors; original-language publication dates are distinguished from English translation dates where sources document them."
   },
@@ -3473,6 +3473,165 @@
       "label": "Ramon Magsaysay Award; Fukuoka Asian Culture Prize",
       "note": "Ramon Magsaysay Award 1995; Fukuoka Prize Grand Prize 2000.",
       "source": "https://rmaward.asia/rmawardees/pramoedya-ananta-toer/"
+    }
+  },
+  "Oodgeroo Noonuccal": {
+    "works": [
+      {
+        "title": "We Are Going",
+        "date": "1964",
+        "dateType": "first publication",
+        "source": "https://australian.museum/publications/200-treasures/100-people/oodgeroo-noonuccal/",
+        "note": "First published volume of poems by an Indigenous Australian."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Kim Scott": {
+    "works": [
+      {
+        "title": "Benang: From the Heart",
+        "date": "1999",
+        "dateType": "first publication",
+        "source": "https://freotopia.org/authors/scottkim.html",
+        "note": "Won the 2000 Miles Franklin Literary Award."
+      },
+      {
+        "title": "That Deadman Dance",
+        "date": "2010",
+        "dateType": "first publication",
+        "source": "https://readingaustralia.com.au/books/that-deadman-dance/",
+        "note": "Won the 2011 Miles Franklin Award and several other Australian literary awards."
+      }
+    ],
+    "awards": {
+      "label": "Miles Franklin Literary Award; Western Australian Premier’s Book Award; Commonwealth Writers’ Prize",
+      "note": "Benang won the 2000 Miles Franklin Literary Award; That Deadman Dance won the 2011 Miles Franklin Award and the 2011 Commonwealth Writers’ Prize regional award.",
+      "source": "https://readingaustralia.com.au/authors/kim-scott/"
+    }
+  },
+  "Albert Wendt": {
+    "works": [
+      {
+        "title": "Sons for the Return Home",
+        "date": "1973",
+        "dateType": "first publication",
+        "source": "https://uhpress.hawaii.edu/title/sons-for-the-return-home/",
+        "note": "First published in 1973; the University of Hawai‘i Press page identifies this as the original publication year."
+      },
+      {
+        "title": "Leaves of the Banyan Tree",
+        "date": "1979",
+        "dateType": "first publication",
+        "source": "https://natlib.govt.nz/records/22277978",
+        "note": "First published by Longman Paul in Auckland in 1979; won the 1980 New Zealand Wattie Book of the Year Award."
+      }
+    ],
+    "awards": {
+      "label": "New Zealand Wattie Book of the Year Award",
+      "note": "Leaves of the Banyan Tree won the 1980 Wattie Book of the Year Award.",
+      "source": "https://uhpress.hawaii.edu/title/leaves-of-the-banyan-tree/"
+    }
+  },
+  "Epeli Hau‘ofa": {
+    "works": [
+      {
+        "title": "Tales of the Tikongs",
+        "date": "1983",
+        "dateType": "first publication",
+        "source": "https://natlib.govt.nz/records/22175876",
+        "note": "Originally published in Auckland by Longman Paul in 1983; the cited National Library record describes the 1994 University of Hawai‘i Press edition."
+      },
+      {
+        "title": "We Are the Ocean: Selected Works",
+        "date": "2008",
+        "dateType": "first publication",
+        "source": "https://uhpress.hawaii.edu/title/we-are-the-ocean-selected-works/",
+        "note": "Collection of essays, fiction and poetry."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Sia Figiel": {
+    "works": [
+      {
+        "title": "Where We Once Belonged",
+        "date": "1996",
+        "dateType": "first publication",
+        "source": "https://obnb.uk/p9702385-where-we-once-belonged",
+        "note": "First published in Auckland by Pasifika Press in 1996; the cited British National Bibliography record describes a later 1998 edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Hwang Sok-yong": {
+    "works": [
+      {
+        "title": "The Guest",
+        "date": "2001",
+        "dateType": "first publication (Korean)",
+        "source": "https://library.ltikorea.or.kr/originalworks/101625",
+        "note": "Korean original 손님 (Sonnim); English translation appeared later."
+      },
+      {
+        "title": "At Dusk",
+        "date": "2015",
+        "dateType": "first publication (Korean)",
+        "source": "https://www.klwave.or.kr/klw/books/103402/featuredView.do",
+        "note": "Korean original 해질 무렵; English translation appeared later."
+      }
+    ],
+    "awards": {
+      "label": "Émile Guimet Prize for Asian Literature",
+      "note": "At Dusk received the 2018 Émile Guimet Prize for Asian Literature.",
+      "source": "https://en.yna.co.kr/view/AEN20180626010700315"
+    }
+  },
+  "Shin Kyung-sook": {
+    "works": [
+      {
+        "title": "Take Care of Mom (Please Look After Mom)",
+        "date": "2008",
+        "dateType": "first publication (Korean; serialised 2007–2008)",
+        "source": "https://klwave.or.kr/klw/books/101954/featuredView.do",
+        "note": "Original Korean title 엄마를 부탁해; the English translation was published later. The original work page records publication in 2008 and serialisation from winter 2007 to summer 2008."
+      }
+    ],
+    "awards": {
+      "label": "Man Asian Literary Prize",
+      "note": "Please Look After Mom received the 2012 Man Asian Literary Prize.",
+      "source": "https://klwave.or.kr/klw/books/409000/translatedView.do"
+    }
+  },
+  "Eka Kurniawan": {
+    "works": [
+      {
+        "title": "Beauty Is a Wound",
+        "date": "2002",
+        "dateType": "first publication (Indonesian)",
+        "source": "https://www.bigskylibrary.net/authors/kurniawan-eka.html",
+        "note": "The English translation was published in 2015."
+      },
+      {
+        "title": "Man Tiger",
+        "date": "2004",
+        "dateType": "first publication (Indonesian)",
+        "source": "https://www.bigskylibrary.net/authors/kurniawan-eka.html",
+        "note": "The English translation was published in 2015."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
     }
   }
 }
