@@ -1,0 +1,159 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Interactive GRE root word dictionary with word families, IPA, parts of speech, examples, mnemonics and practice."><title>GRE Root Words to Head Words | SHIVA Reading Room</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"><style>
+:root{--w:#6d2638;--g:#b38a45;--i:#272321;--m:#70645c;--p:#f7f1e6;--c:#fffdf8;--l:#dfd2bd;--ok:#246b4b;--bad:#9b3943}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:16px/1.65 'DM Sans',sans-serif}a{color:var(--w)}.wrap{width:min(1100px,93%);margin:auto}header{background:#fbf7ef;border-bottom:1px solid var(--l);padding:17px 0}.brand{color:var(--w);font-weight:700;letter-spacing:.13em;font-size:.8rem}.hero{padding:40px 0 25px}.eyebrow{color:var(--g);font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}h1,h2{font-family:'Playfair Display',Georgia,serif}h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.1;color:var(--w);margin:.4rem 0}h2{color:var(--w);margin:.2rem 0 .6rem}.lead,.muted{color:var(--m)}.stats{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.stat,.tag{background:#efe5d4;border:1px solid var(--l);border-radius:8px;padding:6px 11px;font-weight:700;font-size:.85rem}.toolbar{position:sticky;top:0;z-index:4;background:#f7f1e6ed;backdrop-filter:blur(8px);padding:11px 0;border-block:1px solid var(--l);display:flex;gap:8px;flex-wrap:wrap}.toolbar input,.toolbar select{font:inherit;padding:10px 12px;border:1px solid #cdbfae;border-radius:8px;background:white;min-width:180px;flex:1}.panel{background:var(--c);border:1px solid var(--l);border-radius:13px;padding:19px;margin:17px 0}.note{background:#f1e8d9;border-left:4px solid var(--g);padding:11px 14px;border-radius:5px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:11px;margin:14px 0}.rootcard{background:white;border:1px solid var(--l);border-radius:10px;padding:14px;text-align:left;cursor:pointer}.rootcard:hover{border-color:var(--g)}.rootcard strong{display:block;color:var(--w);font:700 1.2rem 'Playfair Display'}.rootcard small{color:var(--m)}.lesson{scroll-margin-top:80px}.word{background:white;border:1px solid var(--l);border-radius:9px;padding:12px}.word h3{margin:0;color:var(--w);font:700 1.08rem 'DM Sans'}.ipa{color:#7b6c61;font-size:.87rem}.pos{display:inline-block;color:#245a77;background:#eaf2f6;padding:1px 7px;border-radius:5px;font-size:.74rem;font-weight:700;margin:4px 0}.word p{margin:5px 0}.example{font-style:italic;color:#62594f;font-size:.92rem}.memory{background:#fbf6ec;padding:7px;border-radius:6px;font-size:.87rem;margin-top:7px}.btn,button{font:600 .92rem 'DM Sans';border:0;border-radius:8px;padding:10px 14px;cursor:pointer}.primary{background:var(--w);color:white}.secondary{background:#eadfcf;color:var(--i)}.q{background:white;border:1px solid var(--l);border-radius:9px;padding:13px;margin:10px 0}.choice{display:block;padding:7px 9px;border:1px solid var(--l);border-radius:7px;margin:6px 0;cursor:pointer}.feedback{font-size:.9rem;margin-top:7px}.correct{color:var(--ok);font-weight:700}.incorrect{color:var(--bad);font-weight:700}.result{background:#f1e8d9;padding:11px;border-radius:7px;font-weight:700;margin:12px 0}.hidden{display:none!important}footer{text-align:center;padding:25px;color:var(--m);border-top:1px solid var(--l);margin-top:30px}@media(max-width:600px){.panel{padding:14px}.toolbar{position:static}.toolbar input,.toolbar select{min-width:100%}.grid{grid-template-columns:1fr}}
+</style><script>(function(){var s=document.createElement("script");s.src=(location.hostname.endsWith("github.io")?"/the-reading-room/":"/")+"site-branding-loader.js";s.defer=true;document.head.appendChild(s)})();</script></head><body><header><div class="wrap"><div class="brand">THE READING ROOM · SHIVA INSTITUTE OF ENGLISH</div><a href="gre-vocabulary.html">← Back to GRE Vocabulary Masterclass</a></div></header><main class="wrap"><section class="hero"><div class="eyebrow">GRE Section · Vocabulary Development</div><h1>Root Words to Head Words</h1><p class="lead">An interactive A–Z learning centre. Open a root lesson to study its origin, meaning, related words, IPA pronunciation, parts of speech, contextual examples and memory cues. Finish with a GRE-style retrieval quiz.</p><div class="stats"><span class="stat" id="rootCount">14 root families</span><span class="stat" id="wordCount">Word families</span><span class="stat">IPA pronunciation</span><span class="stat">Interactive quiz</span></div></section><section class="panel"><h2>How to study</h2><p>Learn the root, compare related forms, identify each part of speech and read the example sentence. Related words are grouped by historical derivation where possible; similar-looking words are not automatically treated as etymological relatives.</p><div class="note"><b>Study sequence:</b> Root → Head word → IPA → Part of speech → Meaning → Example → Mnemonic → Retrieval practice. IPA is broad and may vary by accent.</div></section><div class="toolbar"><input id="search" type="search" placeholder="Search root, head word or meaning…" aria-label="Search"><select id="origin"><option value="">All origins</option><option>Latin</option><option>Greek</option><option>Other / mixed</option></select><button class="secondary" id="clear">Clear</button></div><section class="panel"><h2>Root family index</h2><p class="muted">Select a root family to open its lesson.</p><div class="grid" id="index"></div></section><section class="panel"><h2>GRE Root Word Check</h2><p class="muted">Choose the best answer. Submit for explanations and score.</p><form id="quiz"></form><button class="primary" id="submit" type="button">Submit answers</button> <button class="secondary" id="reset" type="button">Reset</button><div id="score" class="result hidden" aria-live="polite"></div></section><div id="lessons"></div></main><footer>SHIVA Institute of English · The Reading Room · GRE Vocabulary Development</footer>
+<script>
+const F=[
+["circum","CIRCUM","Latin","around; on all sides","Picture a circle around something: circum- means around.",[
+["circumspect","adjective","/ˈsɜːrkəmˌspekt/","Cautious and prudent; considering all sides.","A circumspect negotiator checked every clause.","SPECT = look: look around before acting."],
+["circumspection","noun","/ˌsɜːrkəmˈspekʃən/","Careful consideration of risks and circumstances.","Her circumspection prevented an avoidable error.","The quality of looking around carefully."],
+["circumvent","verb","/ˌsɜːrkəmˈvent/","Find a way around an obstacle or rule; evade.","The firm tried to circumvent the regulation.","Find a route around."],
+["circumvention","noun","/ˌsɜːrkəmˈvenʃən/","The act of evading or bypassing.","The loophole enabled circumvention of the restriction.","The noun form of circumvent."],
+["circumference","noun","/sərˈkʌmfərəns/","The distance around a circle.","Measure the circumference of the wheel.","The line that goes around."],
+["circumnavigate","verb","/ˌsɜːrkəmˈnævɪɡeɪt/","Travel all the way around something.","The crew planned to circumnavigate the island.","Navigate around."],
+["circumlocution","noun","/ˌsɜːrkəmləˈkjuːʃən/","An indirect or wordy way of expressing something.","His circumlocution obscured a simple answer.","A locution that circles around the point."]]],
+["front","FRONT / FRONS","Latin (via French)","forehead; front; forward-facing part","Think of facing someone directly: front words concern facing or position.",[
+["affront","noun / verb","/əˈfrʌnt/","An intentional insult; to insult openly.","The accusation was an affront to her integrity.","An insult that strikes at someone's dignity."],
+["confront","verb","/kənˈfrʌnt/","Face, challenge or deal directly with.","The committee had to confront the evidence.","Stand face to face."],
+["confrontation","noun","/ˌkɒnfrʌnˈteɪʃən/","A direct conflict or hostile encounter.","The confrontation exposed the disagreement.","A face-to-face clash."],
+["forefront","noun","/ˈfɔːfrʌnt/","The leading or most important position.","She remained at the forefront of research.","The front-most position."],
+["frontal","adjective","/ˈfrʌntl/","Situated at or relating to the front.","The frontal section was renovated.","Located at the front."],
+["upfront","adjective / adverb","/ˌʌpˈfrʌnt/","Open and honest; also paid or stated in advance.","Be upfront about the limitations.","Put the facts right in front."]]],
+["counter","COUNTER","Latin (via French)","against; opposite; in response","A counter-argument is set against another argument.",[
+["counteract","verb","/ˌkaʊntərˈækt/","Act against and reduce an effect.","The measures aimed to counteract inflation.","Act against."],
+["counterbalance","verb / noun","/ˌkaʊntərˈbæləns/","Offset or balance an opposing force.","The benefits counterbalance the expense.","Balance from the opposite side."],
+["counterculture","noun","/ˈkaʊntərkʌltʃər/","A culture opposing dominant social values.","The movement became a counterculture.","A culture against the mainstream."],
+["countermand","verb","/ˌkaʊntərˈmænd/","Revoke or cancel an earlier order.","The director countermanded the instruction.","Issue an order against the earlier one."],
+["countermeasure","noun","/ˈkaʊntərmeʒər/","An action taken to oppose a threat.","The agency introduced a countermeasure.","A measure taken in opposition."],
+["counterproductive","adjective","/ˌkaʊntərprəˈdʌktɪv/","Having the opposite of the intended effect.","Excessive supervision can be counterproductive.","Producing an opposite result."],
+["countervail","verb","/ˌkaʊntərˈveɪl/","Counteract or offset with equivalent force.","The gains may countervail the losses.","Avail against; oppose with force."]]],
+["press","PRESS / PREM","Latin","press; squeeze; push down","Press something down: suppress, compress and oppress preserve the idea of pressure.",[
+["compress","verb","/kəmˈpres/","Press or squeeze into a smaller space; condense.","The editor compressed the report into two pages.","Press together."],
+["compression","noun","/kəmˈpreʃən/","The act or result of pressing together.","Data compression reduces file size.","The process of pressing together."],
+["depress","verb","/dɪˈpres/","Lower, weaken or make someone feel low.","The news seemed to depress the team.","Press down."],
+["impress","verb","/ɪmˈpres/","Affect strongly or make a favourable impact.","Her argument impressed the panel.","Press an idea into the mind."],
+["impressionable","adjective","/ɪmˈpreʃənəbəl/","Easily influenced by people or experiences.","Young learners can be impressionable.","A mind easily marked by impressions."],
+["irrepressible","adjective","/ˌɪrɪˈpresəbəl/","Impossible to restrain or control.","His irrepressible enthusiasm lifted the group.","Cannot be pressed back."],
+["oppressive","adjective","/əˈpresɪv/","Harsh, burdensome or exercising unjust control.","The oppressive regime restricted speech.","Pressing people down."],
+["suppress","verb","/səˈpres/","Restrain, put an end to or keep from expression.","The authorities attempted to suppress dissent.","Press down or hold back."]]],
+["semin","SEMIN","Latin","seed; seedbed","Seeds spread and grow: disseminate ideas; seminal ideas generate later work.",[
+["disseminate","verb","/dɪˈsemɪneɪt/","Spread information, ideas or knowledge widely.","The journal disseminates research internationally.","Scatter seeds of information."],
+["dissemination","noun","/dɪˌsemɪˈneɪʃən/","The process of spreading information or ideas.","Dissemination of findings followed peer review.","The spreading of seeds or ideas."],
+["disseminator","noun","/dɪˈsemɪneɪtər/","A person or organisation that spreads information.","The institute became a disseminator of resources.","One who scatters information."],
+["inseminate","verb","/ɪnˈsemɪneɪt/","Introduce semen into the reproductive tract; historically, sow or implant seed.","The veterinarian explained how to inseminate livestock.","Place seed within."],
+["insemination","noun","/ɪnˌsemɪˈneɪʃən/","The act or process of inseminating.","Artificial insemination is used in animal breeding.","The placing of seed."],
+["seminal","adjective","/ˈsemɪnəl/","Highly influential and formative.","The essay was a seminal contribution to criticism.","A seed idea from which a field grows."],
+["seminary","noun","/ˈsemɪnəri/","An institution for theological education; historically a place of formation.","He studied at a theological seminary.","A place where ideas or people are cultivated."]]],
+["nihil","NIHIL","Latin","nothing; nonexistence","Nihil = nothing; annihilate means reduce to nothing.",[
+["nihilism","noun","/ˈnaɪɪlɪzəm/","A philosophy questioning or rejecting established values or meanings.","The novel explores moral uncertainty and nihilism.","A worldview centred on negation."],
+["nihilist","noun","/ˈnaɪɪlɪst/","A person who adheres to nihilism.","The fictional nihilist rejected inherited certainties.","A person associated with nihilism."],
+["nihilistic","adjective","/ˌnaɪɪˈlɪstɪk/","Relating to or expressing nihilism.","The speech adopted a nihilistic tone.","Marked by nihilism."],
+["nil","noun","/nɪl/","Nothing; zero.","The final vote was three to nil.","A concise word for nothing."],
+["annihilate","verb","/əˈnaɪəleɪt/","Destroy completely; reduce to nothing.","The force threatened to annihilate the settlement.","Make into nothing."],
+["annihilation","noun","/əˌnaɪəˈleɪʃən/","Complete destruction or obliteration.","The text depicts the annihilation of an empire.","The state of being reduced to nothing."]]],
+["sanct","SANCT / SACR","Latin","holy; sacred; set apart","A sanctuary is sacred; sacrosanct means too sacred to violate.",[
+["sanctify","verb","/ˈsæŋktɪfaɪ/","Make or declare sacred.","The ceremony was held to sanctify the site.","Make holy."],
+["sanctification","noun","/ˌsæŋktɪfɪˈkeɪʃən/","The act or process of making sacred.","The text discusses sanctification.","The process of making holy."],
+["sanctimonious","adjective","/ˌsæŋktɪˈməʊniəs/","Displaying moral or religious superiority, often hypocritically.","His sanctimonious lecture irritated the audience.","A show of holiness without genuine humility."],
+["sanctimony","noun","/ˈsæŋktɪməʊni/","Hypocritical or ostentatious piety.","The novel satirises courtly sanctimony.","Holiness displayed for effect."],
+["sanctity","noun","/ˈsæŋktɪti/","Holiness or inviolability.","The constitution protects the sanctity of rights.","The quality of being sacred."],
+["sanctuary","noun","/ˈsæŋktʃuəri/","A sacred place or place of refuge.","The library became a sanctuary from noise.","A protected sacred place."],
+["sacrosanct","adjective","/ˈsækroʊsæŋkt/","Too important or sacred to be changed or violated.","No policy should be treated as sacrosanct without debate.","Sacred in the highest degree."],
+["sanction","noun / verb","/ˈsæŋkʃən/","Official approval or authorisation; also a penalty.","The board sanctioned the proposal; later, sanctions were imposed.","Remember both senses: approval and penalty."]]],
+["grad","GRAD / GRESS","Latin","step; walk; go","Progress goes forward; retrogress goes backward; transgress goes beyond a limit.",[
+["degrade","verb","/dɪˈɡreɪd/","Lower in rank, quality or dignity.","The remarks degraded the discussion.","Move down a grade."],
+["degradation","noun","/ˌdeɡrəˈdeɪʃən/","A reduction in quality, status or dignity.","The report documented environmental degradation.","The process of being lowered."],
+["gradation","noun","/ɡrəˈdeɪʃən/","A progression through stages or degrees.","The painting uses subtle gradations of colour.","A series of steps."],
+["gradient","noun","/ˈɡreɪdiənt/","A slope or measure of change over distance.","The path rises at a steep gradient.","A degree of slope."],
+["gradual","adjective","/ˈɡrædʒuəl/","Taking place slowly or by degrees.","Gradual reform improved access.","Step by step."],
+["progress","noun / verb","/ˈprəʊɡres/","Forward movement or development.","The project made steady progress.","Move forward."],
+["retrograde","adjective","/ˈretrəɡreɪd/","Moving backward or returning to an earlier state.","The policy was criticised as retrograde.","Step backward."],
+["retrogress","verb","/ˌretrəˈɡres/","Go backward or deteriorate.","Without maintenance, the system may retrogress.","Go backward."],
+["transgress","verb","/trænzˈɡres/","Go beyond a boundary or violate a rule.","The protagonist transgresses social conventions.","Step across a boundary."],
+["transgression","noun","/trænzˈɡreʃən/","An act that violates a rule or moral boundary.","The poem explores guilt after transgression.","The act of crossing a limit."]]],
+["cept","CEPT / CAPT","Latin","take; seize; receive; grasp","CAPT = capture: take or seize. A concept is an idea the mind grasps.",[
+["accept","verb","/əkˈsept/","Receive or agree to something.","She accepted the invitation.","Take willingly."],
+["acceptance","noun","/əkˈseptəns/","The act of receiving or agreeing.","The proposal gained acceptance.","The state of taking in."],
+["capture","verb / noun","/ˈkæptʃər/","Take by force or record successfully.","The camera captured the moment.","Take or seize."],
+["captivate","verb","/ˈkæptɪveɪt/","Attract and hold attention.","The lecturer captivated the audience.","Capture the attention."],
+["concept","noun","/ˈkɒnsept/","A general idea or mental understanding.","The concept of justice varies across traditions.","An idea grasped by the mind."],
+["conception","noun","/kənˈsepʃən/","Formation of an idea; an understanding.","Her conception of freedom changed.","The act of forming an idea."],
+["exception","noun","/ɪkˈsepʃən/","A person or thing excluded from a general rule.","The rule applies to everyone, with one exception.","A taking out or excluding."],
+["exceptional","adjective","/ɪkˈsepʃənəl/","Unusually good or outside the ordinary.","Her exceptional work earned recognition.","Beyond the ordinary."],
+["intercept","verb","/ˌɪntərˈsept/","Stop, seize or divert something in transit.","The defenders intercepted the pass.","Take between."],
+["inception","noun","/ɪnˈsepʃən/","The beginning of something.","The project has grown since its inception.","The point at which something begins."],
+["perceptive","adjective","/pərˈseptɪv/","Having keen insight and understanding.","The perceptive reviewer noticed the irony.","Able to grasp or notice."]]],
+["tent","TENT / TEND","Latin","stretch; extend; direct or attend","Attend to a task; extend an idea; intend an action.",[
+["attend","verb","/əˈtend/","Be present at; give attention to; take care of.","Please attend to the central argument.","Direct attention towards."],
+["attention","noun","/əˈtenʃən/","Focused notice or consideration.","The detail deserves careful attention.","The mind directed towards something."],
+["attentive","adjective","/əˈtentɪv/","Paying close attention; observant.","The attentive reader noticed the allusion.","One who directs attention."],
+["contend","verb","/kənˈtend/","Struggle, compete or assert.","The candidates contend for the same position.","Strive against."],
+["contention","noun","/kənˈtenʃən/","An assertion or heated disagreement.","Her central contention was supported by evidence.","A striving or dispute."],
+["contentious","adjective","/kənˈtenʃəs/","Argumentative or likely to cause disagreement.","The committee postponed the contentious issue.","A matter people contend over."],
+["extend","verb","/ɪkˈstend/","Make longer, larger or more comprehensive.","The university will extend the deadline.","Stretch out."],
+["extension","noun","/ɪkˈstenʃən/","An act of extending; an added period or part.","She requested an extension.","The act of stretching out."],
+["extensive","adjective","/ɪkˈstensɪv/","Covering a large area or range.","The researcher conducted extensive interviews.","Spread over a wide range."],
+["intend","verb","/ɪnˈtend/","Plan or mean to do something.","They intend to publish the findings.","Direct the mind towards an aim."],
+["intention","noun","/ɪnˈtenʃən/","A plan, aim or purpose.","The intention was to clarify the issue.","The aim towards which one directs oneself."],
+["pretentious","adjective","/prɪˈtenʃəs/","Trying to appear more important or cultured than one is.","The pretentious prose obscured a simple point.","A claim stretched beyond what is justified."],
+["portend","verb","/pɔːˈtend/","Be a sign or warning of something likely to happen.","The silence seemed to portend trouble.","A sign pointing towards the future."],
+["portent","noun","/ˈpɔːtent/","An omen or sign of a future event, often ominous.","The dark clouds were a portent of disaster.","A sign of what is coming."],
+["ostentation","noun","/ˌɒstenˈteɪʃən/","Showy display intended to impress.","The mansion's ostentation contrasted with the village.","A display put forward for notice."]]],
+["gnost","GNOST / GNOSIS","Greek","know; knowledge","Gnosis = knowledge: diagnosis identifies; prognosis predicts.",[
+["agnostic","noun / adjective","/æɡˈnɒstɪk/","One who holds that God's existence is unknown or unknowable; relating to that position.","The agnostic philosopher suspended judgement.","A- means without; gnosis means knowledge."],
+["agnosticism","noun","/æɡˈnɒstɪsɪzəm/","The position that knowledge of God's existence is unavailable or uncertain.","Agnosticism is distinct from atheism.","The doctrine associated with agnostic."],
+["diagnosis","noun","/ˌdaɪəɡˈnəʊsɪs/","Identification of a condition through examination.","Accurate diagnosis depends on careful assessment.","Knowledge reached by examination."],
+["diagnostic","adjective / noun","/ˌdaɪəɡˈnɒstɪk/","Used to identify a condition or problem.","The diagnostic test clarified the cause.","A tool for knowing what is wrong."],
+["prognosis","noun","/prɒɡˈnəʊsɪs/","Forecast of the likely course or outcome of a disease or situation.","The doctor discussed the long-term prognosis.","Knowledge looking ahead."],
+["prognostic","adjective","/prɒɡˈnɒstɪk/","Predictive; indicating a likely future outcome.","The findings have prognostic value.","Knowledge that forecasts."],
+["prognosticate","verb","/prɒɡˈnɒstɪkeɪt/","Predict or foretell.","Analysts tried to prognosticate the result.","To speak from foreknowledge."],
+["prognostication","noun","/prɒɡˌnɒstɪˈkeɪʃən/","The act or result of predicting.","The report offered cautious prognostication.","An act of forecasting."]]],
+["cata","CATA","Greek","down; against; thoroughly (varies by compound)","Cata- has different functions in Greek compounds; learn each word in context.",[
+["cataclysm","noun","/ˈkætəklɪzəm/","A violent upheaval or large-scale disaster.","The war was a cataclysm for the region.","A sweeping upheaval."],
+["cataclysmic","adjective","/ˌkætəˈklɪzmɪk/","Extremely destructive or disruptive.","The discovery caused a cataclysmic change.","Of a cataclysm."],
+["catalyst","noun","/ˈkætəlɪst/","A substance that speeds a chemical reaction without being consumed; a stimulus for change.","The speech became a catalyst for reform.","A trigger that speeds change."],
+["catalysis","noun","/kəˈtæləsɪs/","Acceleration of a chemical reaction by a catalyst.","Enzymatic catalysis is essential to metabolism.","The process involving a catalyst."],
+["catapult","noun / verb","/ˈkætəpʌlt/","A device for hurling objects; propel suddenly.","The invention catapulted her to fame.","A launching device; propel forward."],
+["cataract","noun","/ˈkætərækt/","Clouding of the eye's lens; also a large waterfall.","The cataract impaired his vision.","A medical and geographical sense."],
+["catastrophe","noun","/kəˈtæstrəfi/","A sudden disaster or disastrous ending.","The flood was an economic catastrophe.","A major disaster."],
+["category","noun","/ˈkætəɡəri/","A class or division of things sharing features.","The words belong to the same grammatical category.","A classification term; not a transparent cata + thoroughly formation."]]],
+["vig","VIG / VIGIL","Latin","awake; lively; energetic (related forms)","A vigil keeps you awake; vigour gives energy; vigilance keeps you alert.",[
+["vigil","noun","/ˈvɪdʒɪl/","A period of staying awake, especially to watch, pray or remember.","The community held a candlelight vigil.","Stay awake and watch."],
+["vigilance","noun","/ˈvɪdʒɪləns/","Careful and continuous watchfulness.","Cybersecurity requires constant vigilance.","The state of staying alert."],
+["vigilant","adjective","/ˈvɪdʒɪlənt/","Keeping careful watch for danger or difficulty.","The vigilant guard noticed the open gate.","Alert and watchful."],
+["vigilante","noun","/ˌvɪdʒɪˈlænti/","A person who takes law enforcement into their own hands without legal authority.","The novel portrays a vigilante seeking revenge.","A self-appointed enforcer."],
+["vigilantism","noun","/ˌvɪdʒɪˈlæntɪzəm/","The practice of taking law enforcement into private hands.","The essay criticises vigilantism.","The practice associated with vigilantes."],
+["vigour","noun","/ˈvɪɡər/","Physical or mental strength, energy and enthusiasm.","She defended her thesis with vigour.","Energy and force."],
+["vigorous","adjective","/ˈvɪɡərəs/","Strong, energetic and forceful.","The proposal prompted vigorous debate.","Full of vigour."],
+["invigorate","verb","/ɪnˈvɪɡəreɪt/","Give strength, energy or vitality.","A short walk can invigorate the mind.","Put vigour into."],
+["invigorating","adjective","/ɪnˈvɪɡəreɪtɪŋ/","Refreshing and energising.","The invigorating discussion generated new ideas.","Giving energy."]]],
+["sanguin","SANGUIN","Latin","blood","Sanguis = blood; sanguine now commonly means optimistic.",[
+["sanguine","adjective","/ˈsæŋɡwɪn/","Optimistic or confidently hopeful.","Despite the setback, she remained sanguine.","A hopeful outlook; remember the historical blood association."],
+["sanguinary","adjective","/ˈsæŋɡwɪnəri/","Involving or characterised by bloodshed.","The chronicle describes a sanguinary conflict.","Bloodshed."],
+["sanguineous","adjective","/sæŋˈɡwɪniəs/","Consisting of, relating to or containing blood.","The medical text used the term sanguineous.","Blood-related."],
+["sanguinolent","adjective","/sæŋˈɡwɪnələnt/","Bloody or tinged with blood.","The description was deliberately sanguinolent.","Marked by blood."],
+["sanguinity","noun","/sæŋˈɡwɪnɪti/","A sanguine disposition or quality; uncommon.","Her sanguinity sustained the group.","The quality of being sanguine."]]],
+["somn","SOMN","Latin","sleep","Somn = sleep: somnolent is sleepy; insomnia is difficulty sleeping.",[
+["somnolent","adjective","/ˈsɒmnələnt/","Sleepy or drowsy; inducing sleep.","The somnolent audience struggled to follow the lecture.","Somn = sleep."],
+["somnolence","noun","/ˈsɒmnələns/","A state of drowsiness or sleepiness.","The medication may cause somnolence.","The state of being sleepy."],
+["somnambulist","noun","/sɒmˈnæmbjəlɪst/","A sleepwalker.","The somnambulist walked safely back to bed.","Sleep + walk."],
+["somnambulism","noun","/sɒmˈnæmbjəlɪzəm/","The condition or practice of sleepwalking.","Somnambulism is also called sleepwalking.","Walking while asleep."],
+["insomnia","noun","/ɪnˈsɒmniə/","Persistent difficulty falling or staying asleep.","Stress can contribute to insomnia.","In- + somn: absence of sleep."]]]
+];
+const Q=[
+["What does Latin CIRCUM mean?","around","under","speak","seed",0,"Circum- means around, as in circumference and circumvent."],
+["Which word means cautiously considering all sides?","circumspect","circumvent","circulatory","circumference",0,"Circumspect combines circum (around) and specere (look)."],
+["Which word means a highly influential, formative contribution?","seminal","seminar","insemination","disseminator",0,"Seminal means foundational or highly influential."],
+["Which word means impossible to restrain?","irrepressible","oppressive","compressible","depressed",0,"Irrepressible cannot be pressed back or restrained."],
+["NIHIL is associated with:","nothing","holy","blood","knowledge",0,"Nihil is Latin for nothing."],
+["Which word can mean official approval and also a penalty?","sanction","sanctuary","sanctity","sanctify",0,"Sanction has two important senses: authorisation and a penalty."],
+["Which word means violate a boundary or rule?","transgress","retrogress","degrade","gradient",0,"Transgress means to go across or beyond an accepted limit."],
+["GNOSIS is associated with:","knowledge","sleep","seed","pressure",0,"Greek gnosis means knowledge."],
+["Which word means a sign or omen of a future event?","portent","ostentation","contention","extent",0,"A portent is a sign of something significant, often ominous."],
+["Which word means careful, continuous watchfulness?","vigilance","vigour","vigilante","invigorate",0,"Vigilance is watchful alertness."]
+];
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){let q=$('search').value.toLowerCase().trim(),o=$('origin').value;let list=F.filter(f=>(!o||f[2]===o||o==='Other / mixed'&&f[2].includes('Other'))&&(!q||[f[1],f[2],f[3],...f[5].flat().join(' ').split(' ')].join(' ').toLowerCase().includes(q)));$('index').innerHTML=list.map(f=>'<button class="rootcard" data-root="'+f[0]+'"><span class="tag">'+esc(f[2])+'</span><strong>'+esc(f[1])+'</strong>'+esc(f[3])+'<br><small>'+f[5].length+' words · Open lesson →</small></button>').join('')||'<p>No matching root family.</p>';$('lessons').innerHTML=list.map(f=>'<section class="panel lesson" id="lesson-'+f[0]+'"><div class="eyebrow">'+esc(f[2])+' root family</div><h2>'+esc(f[1])+' = '+esc(f[3])+'</h2><p class="muted">'+f[5].length+' study entries · IPA · part of speech · contextual example</p><div class="note"><b>Mnemonic:</b> '+esc(f[4])+'</div><div class="grid">'+f[5].map(w=>'<article class="word"><h3>'+esc(w[0])+'</h3><div class="ipa">'+esc(w[2])+'</div><span class="pos">'+esc(w[1])+'</span><p>'+esc(w[3])+'</p><p class="example">“'+esc(w[4])+'”</p><div class="memory"><b>Memory cue:</b> '+esc(w[5])+'</div></article>').join('')+'</div></section>').join('');document.querySelectorAll('[data-root]').forEach(b=>b.addEventListener('click',()=> $('lesson-'+b.dataset.root).scrollIntoView({behavior:'smooth'})));$('rootCount').textContent=list.length+' root families';$('wordCount').textContent=list.reduce((n,f)=>n+f[5].length,0)+' study entries';}
+$('search').addEventListener('input',render);$('origin').addEventListener('change',render);$('clear').addEventListener('click',()=>{$('search').value='';$('origin').value='';render()});
+function buildQuiz(){$('quiz').innerHTML=Q.map((q,i)=>'<fieldset class="q" data-q="'+i+'"><legend>'+(i+1)+'. '+q[0]+'</legend>'+q.slice(1,5).map((a,j)=>'<label class="choice"><input type="radio" name="q'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+'. '+esc(a)+'</label>').join('')+'<div class="feedback"></div></fieldset>').join('');}
+$('submit').addEventListener('click',()=>{let score=0;Q.forEach((q,i)=>{let box=document.querySelector('[data-q="'+i+'"]'),sel=box.querySelector('input:checked'),ok=sel&&+sel.value===q[5],fb=box.querySelector('.feedback');if(ok)score++;fb.className='feedback '+(ok?'correct':'incorrect');fb.textContent=(ok?'Correct. ':'Review. ')+q[6]});$('score').classList.remove('hidden');$('score').textContent='Your score: '+score+' / '+Q.length+'. Review the explanations and retry.';});$('reset').addEventListener('click',()=>{buildQuiz();$('score').classList.add('hidden');});render();buildQuiz();
+</script><script src="assets/visitor-tracking.js?v=1" defer></script><script src="/the-reading-room/assets/site-tour.js?v=3" defer></script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script></body></html>
