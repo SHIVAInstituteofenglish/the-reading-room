@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 7,
+    "version": 8,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records."
   },
   "Bede": {
     "works": [
@@ -2560,6 +2560,471 @@
       "label": "Nobel Prize in Literature",
       "note": "Awarded in 1992.",
       "source": "https://www.nobelprize.org/prizes/literature/1992/walcott/facts/"
+    }
+  },
+  "Yasunari Kawabata": {
+    "works": [
+      {
+        "title": "雪国 (Snow Country)",
+        "date": "1935–1937 (serial); 1948 (book edition)",
+        "dateType": "serial and book publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1968/kawabata/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "千羽鶴 (Thousand Cranes)",
+        "date": "1949–1952",
+        "dateType": "serial publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1968/kawabata/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1968.",
+      "source": "https://www.nobelprize.org/prizes/literature/1968/kawabata/facts/"
+    }
+  },
+  "Kenzaburō Ōe": {
+    "works": [
+      {
+        "title": "個人的な体験 (A Personal Matter)",
+        "date": "1964",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1994/oe/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "万延元年のフットボール (The Silent Cry)",
+        "date": "1967",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1994/oe/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1994.",
+      "source": "https://www.nobelprize.org/prizes/literature/1994/oe/facts/"
+    }
+  },
+  "Kazuo Ishiguro": {
+    "works": [
+      {
+        "title": "A Pale View of Hills",
+        "date": "1982",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/authors/kazuo-ishiguro",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "An Artist of the Floating World",
+        "date": "1986",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/an-artist-of-the-floating-world",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "The Remains of the Day",
+        "date": "1989",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/the-remains-of-the-day",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Never Let Me Go",
+        "date": "2005",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/never-let-me-go",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature; Booker Prize",
+      "note": "Nobel Prize in Literature 2017; The Remains of the Day won the 1989 Booker Prize.",
+      "source": "https://thebookerprizes.com/the-booker-library/authors/kazuo-ishiguro"
+    }
+  },
+  "Octavio Paz": {
+    "works": [
+      {
+        "title": "El laberinto de la soledad (The Labyrinth of Solitude)",
+        "date": "1950",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1990/paz/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Piedra de sol (Sunstone)",
+        "date": "1957",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1990/paz/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1990.",
+      "source": "https://www.nobelprize.org/prizes/literature/1990/paz/facts/"
+    }
+  },
+  "Mario Vargas Llosa": {
+    "works": [
+      {
+        "title": "La ciudad y los perros (The Time of the Hero)",
+        "date": "1963",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "La casa verde (The Green House)",
+        "date": "1966",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Conversación en La Catedral (Conversation in the Cathedral)",
+        "date": "1969",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 2010.",
+      "source": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/facts/"
+    }
+  },
+  "Julio Cortázar": {
+    "works": [
+      {
+        "title": "Bestiario (Bestiary)",
+        "date": "1951",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Julio-Cortazar",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Rayuela (Hopscotch)",
+        "date": "1963",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Julio-Cortazar",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Clarice Lispector": {
+    "works": [
+      {
+        "title": "Perto do coração selvagem (Near to the Wild Heart)",
+        "date": "1943",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Clarice-Lispector",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "A paixão segundo G.H. (The Passion According to G.H.)",
+        "date": "1964",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Clarice-Lispector",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "José Saramago": {
+    "works": [
+      {
+        "title": "Memorial do Convento (Baltasar and Blimunda)",
+        "date": "1982",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1998/saramago/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "O Evangelho segundo Jesus Cristo (The Gospel According to Jesus Christ)",
+        "date": "1991",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1998/saramago/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1998.",
+      "source": "https://www.nobelprize.org/prizes/literature/1998/saramago/facts/"
+    }
+  },
+  "Ben Okri": {
+    "works": [
+      {
+        "title": "The Famished Road",
+        "date": "1991",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/the-famished-road",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Astonishing the Gods",
+        "date": "1995",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Ben-Okri",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Booker Prize",
+      "note": "The Famished Road won the 1991 Booker Prize.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/the-famished-road"
+    }
+  },
+  "Nawal El Saadawi": {
+    "works": [
+      {
+        "title": "امرأة عند نقطة الصفر (Woman at Point Zero)",
+        "date": "1975",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Nawal-El-Saadawi",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "مذكرات طبيبة (Memoirs of a Woman Doctor)",
+        "date": "1958",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Nawal-El-Saadawi",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Tayeb Salih": {
+    "works": [
+      {
+        "title": "موسم الهجرة إلى الشمال (Season of Migration to the North)",
+        "date": "1966",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Tayeb-Salih",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "عرس الزين (The Wedding of Zein)",
+        "date": "1966",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Tayeb-Salih",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Amos Tutuola": {
+    "works": [
+      {
+        "title": "The Palm-Wine Drinkard",
+        "date": "1952",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Amos-Tutuola",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "My Life in the Bush of Ghosts",
+        "date": "1954",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Amos-Tutuola",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Bessie Head": {
+    "works": [
+      {
+        "title": "When Rain Clouds Gather",
+        "date": "1968",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Bessie-Head",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "A Question of Power",
+        "date": "1973",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Bessie-Head",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Jamaica Kincaid": {
+    "works": [
+      {
+        "title": "Annie John",
+        "date": "1985",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Jamaica-Kincaid",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "A Small Place",
+        "date": "1988",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Jamaica-Kincaid",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Marlon James": {
+    "works": [
+      {
+        "title": "The Book of Night Women",
+        "date": "2009",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Marlon-James",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "A Brief History of Seven Killings",
+        "date": "2014",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/a-brief-history-of-seven-killings",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Booker Prize",
+      "note": "A Brief History of Seven Killings won the 2015 Man Booker Prize.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/a-brief-history-of-seven-killings"
+    }
+  },
+  "Keri Hulme": {
+    "works": [
+      {
+        "title": "The Bone People",
+        "date": "1984",
+        "dateType": "first publication",
+        "source": "https://thebookerprizes.com/the-booker-library/books/the-bone-people",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Booker Prize",
+      "note": "The Bone People won the 1985 Booker Prize.",
+      "source": "https://thebookerprizes.com/the-booker-library/books/the-bone-people"
+    }
+  },
+  "Marguerite Duras": {
+    "works": [
+      {
+        "title": "Un barrage contre le Pacifique (The Sea Wall)",
+        "date": "1950",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Marguerite-Duras",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "L’Amant (The Lover)",
+        "date": "1984",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Marguerite-Duras",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Umberto Eco": {
+    "works": [
+      {
+        "title": "Il nome della rosa (The Name of the Rose)",
+        "date": "1980",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Umberto-Eco",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Il pendolo di Foucault (Foucault’s Pendulum)",
+        "date": "1988",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Umberto-Eco",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Thomas Mann": {
+    "works": [
+      {
+        "title": "Buddenbrooks",
+        "date": "1901",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1929/mann/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Der Zauberberg (The Magic Mountain)",
+        "date": "1924",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/prizes/literature/1929/mann/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1929.",
+      "source": "https://www.nobelprize.org/prizes/literature/1929/mann/facts/"
+    }
+  },
+  "Samuel Beckett": {
+    "works": [
+      {
+        "title": "En attendant Godot (Waiting for Godot)",
+        "date": "1952 (French); 1954 (English)",
+        "dateType": "first publication; English translation",
+        "source": "https://www.nobelprize.org/prizes/literature/1969/beckett/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      },
+      {
+        "title": "Molloy",
+        "date": "1951 (French); 1955 (English)",
+        "dateType": "first publication; English translation",
+        "source": "https://www.nobelprize.org/prizes/literature/1969/beckett/biographical/",
+        "note": "Original-language and translation distinctions are recorded where applicable; translation dates should be checked against the specific edition."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1969.",
+      "source": "https://www.nobelprize.org/prizes/literature/1969/beckett/facts/"
     }
   }
 }
