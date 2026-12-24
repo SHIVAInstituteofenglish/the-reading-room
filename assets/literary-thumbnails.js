@@ -1,7 +1,7 @@
 /* SHIVA Reading Room — automatic literary thumbnails.
    Uses Wikimedia Commons/Wikipedia page thumbnails; failures leave the original layout intact. */
 (()=>{'use strict';
-const selectors=['.person','.author','.writer','.poet','.novelist','.essayist','.playwright','.book','.literary-work','.work','.author-card','.book-card','.poet-card','.award-card','.writer-card'];
+const selectors=['.person','.author','.writer','.poet','.novelist','.essayist','.playwright','.book','.literary-work','.work','.author-card','.book-card','.poet-card','.award-card','.writer-card','.award'];
 const seen=new Set();const clean=s=>(s||'').replace(/\s+/g,' ').trim().slice(0,110);
 function titleOf(el){const h=el.querySelector('h2,h3,h4,.title,b,strong,a');return clean(h?.textContent||el.textContent)}
 function makeImage(url,alt){const im=document.createElement('img');im.src=url;im.alt=alt;im.loading='lazy';im.decoding='async';im.className='rr-literary-thumb';im.referrerPolicy='no-referrer';return im}
