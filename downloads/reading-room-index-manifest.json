@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-24T20:16:28.624692+00:00",
-  "commit": "87da9cbc70c6afbb7d5a3d1beac7c45bf69b35fb",
-  "html_pages_scanned": 1274,
+  "generated_utc": "2026-12-24T21:15:31.440795+00:00",
+  "commit": "40f09e8b7943b30b9f42f4f3d5ceb3342c3477f9",
+  "html_pages_scanned": 1276,
   "question_blocks_extracted": 1262,
   "pages": [
     {
@@ -22809,6 +22809,26 @@
         "MLA (Modern Language Association)",
         "APA (American Psychological Association)",
         "Chicago"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-06-english-in-india-50-question-test.html",
+      "title": "Unit 6 English in India · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "English in India",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "title": "Unit 7 Cultural Studies · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "Cultural Studies",
+        "Your result"
       ]
     },
     {
