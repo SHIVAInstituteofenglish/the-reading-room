@@ -351,6 +351,36 @@
       "tradition": "Latin America / Mexico",
       "language": "Spanish",
       "period": "Modern"
+    },
+    "Natsume Sōseki": {
+      "tradition": "East Asia / Japan",
+      "language": "Japanese",
+      "period": "Modern"
+    },
+    "Ryūnosuke Akutagawa": {
+      "tradition": "East Asia / Japan",
+      "language": "Japanese",
+      "period": "Modern"
+    },
+    "Mo Yan": {
+      "tradition": "East Asia / China",
+      "language": "Chinese",
+      "period": "Contemporary"
+    },
+    "Nizami Ganjavi": {
+      "tradition": "Persian",
+      "language": "Persian",
+      "period": "Medieval"
+    },
+    "Saadi Shirazi": {
+      "tradition": "Persian",
+      "language": "Persian",
+      "period": "Medieval"
+    },
+    "Forugh Farrokhzad": {
+      "tradition": "Persian / Iran",
+      "language": "Persian",
+      "period": "Modern"
     }
   }
 }
