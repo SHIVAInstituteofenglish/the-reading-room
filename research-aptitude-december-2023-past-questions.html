@@ -22,7 +22,7 @@ section{padding:26px 0}.head h2{font:500 28px 'Playfair Display',Georgia,serif;c
 </head><body>
 <header><div class="wrap top"><div class="brand">SHIVA INSTITUTE OF ENGLISH<small>THE READING ROOM · UGC NET PAPER I</small></div><nav style="display:flex;gap:14px;flex-wrap:wrap"><a href="index.html">← Reading Room home</a><a href="research-aptitude.html">Research Aptitude notes</a><a href="ugc-net-paper-one/index.html">Paper I Centre</a></nav></div></header>
 <div class="hero"><div class="wrap"><div class="ey">Paper I · Unit II · Question archive</div><h1>Research Aptitude<br>Past Questions</h1><p class="lead">December 2023 · Shift-wise question archive. Attempt each question, check your answer and expand the explanation. The original question formats and option structures are retained.</p>
-<div class="stats"><div class="stat"><b id="totalCount">75</b>Questions</div><div class="stat"><b>15</b>Shift papers</div><div class="stat"><b>6–19 Dec</b>2023 session</div><div class="stat"><b>5</b>Question formats</div></div>
+<div class="stats"><div class="stat"><b id="totalCount">75</b>Questions</div><div class="stat"><b>15</b>Shift papers</div><div class="stat"><b>6–19 Dec</b>2023 session</div><div class="stat"><b>4</b>Question formats</div></div>
 <a class="btn" href="#archive">Browse questions</a> <a class="btn alt" href="research-aptitude.html">Study Research Aptitude notes</a></div></div>
 <main class="wrap"><section><div class="head"><div class="ey">Study · Attempt · Review</div><h2>Question archive</h2><p>Search question wording or concepts, filter by date, shift or format, and use the answer check to review your understanding.</p></div>
 <div class="note"><b>Editorial and source note:</b> Questions are transcribed from the supplied EnglishFolio Research Aptitude collection. Explanations and working answers are editorial study aids, not a representation that an official NTA key has been independently verified. The source contains a few ambiguous or malformed items; these are explicitly flagged in their explanations. For formal scoring, compare with the original question paper and official answer key.</div>
@@ -78,7 +78,8 @@ fetch(DATA_URL).then(r=>{if(!r.ok)throw new Error("Question data could not be lo
  $("totalCount").textContent=data.length;
  const dates=[...new Set(data.map(q=>q.date))];
  dates.forEach(d=>{const o=document.createElement("option");o.value=d;o.textContent=d;$("dateFilter").append(o)});
- $("dateLinks").innerHTML=dates.map(d=>'<a href="#paper-'+d.replaceAll(" ","-")+'-Shift-1">'+esc(d)+'</a>').join("");
+ $("dateLinks").innerHTML=dates.map(d=>{const first=allQuestions.find(q=>q.date===d);return '<a data-date-jump href="#paper-'+d.replaceAll(" ","-")+'-'+first.shift.replaceAll(" ","-")+'">'+esc(d)+'</a>'}).join("");
+ $("dateLinks").addEventListener("click",e=>{if(!e.target.closest("a[data-date-jump]"))return;["search","dateFilter","shiftFilter","kindFilter"].forEach(id=>$(id).value="");render()});
  render();
 }).catch(err=>{$("papers").innerHTML='<div class="note">The question archive could not be loaded. Please refresh the page or contact the Reading Room administrator.</div>';console.error(err)});
 ["search","dateFilter","shiftFilter","kindFilter"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
