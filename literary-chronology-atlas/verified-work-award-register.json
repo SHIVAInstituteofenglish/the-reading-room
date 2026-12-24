@@ -1,7 +1,7 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 12,
+    "version": 13,
     "updated": "2026-12-24",
     "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions. Expanded with Korean, Filipino, Indonesian and Indigenous North American literary authors; original-language publication dates are distinguished from English translation dates where sources document them."
   },
@@ -3806,6 +3806,195 @@
     "awards": {
       "label": "Award research pending",
       "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Natsume Sōseki": {
+    "works": [
+      {
+        "title": "I Am a Cat",
+        "date": "1905–1906",
+        "dateType": "serial publication; first book volumes 1905–1907",
+        "source": "https://soseki-museum.jp/eng/soseki-natsume/work-introduction/"
+      },
+      {
+        "title": "Botchan",
+        "date": "1906",
+        "dateType": "first appearance in Hototogisu; book publication 1907",
+        "source": "https://soseki-museum.jp/eng/soseki-natsume/work-introduction/"
+      },
+      {
+        "title": "Sanshirō",
+        "date": "1908",
+        "dateType": "serial publication; book publication 1909",
+        "source": "https://www.library.tohoku.ac.jp/en/collections/soseki/works.html"
+      },
+      {
+        "title": "Kokoro",
+        "date": "1914",
+        "dateType": "serial publication; first book edition September 1914",
+        "source": "https://soseki-museum.jp/eng/soseki-natsume/work-introduction/"
+      },
+      {
+        "title": "Grass on the Wayside",
+        "date": "1915",
+        "dateType": "serial publication; first book edition October 1915",
+        "source": "https://soseki-museum.jp/eng/soseki-natsume/work-introduction/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ryūnosuke Akutagawa": {
+    "works": [
+      {
+        "title": "Rashōmon",
+        "date": "1915",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Akutagawa-Ryunosuke"
+      },
+      {
+        "title": "The Nose",
+        "date": "1916",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Akutagawa-Ryunosuke"
+      },
+      {
+        "title": "In a Grove",
+        "date": "1922",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Akutagawa-Ryunosuke"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "The Akutagawa Prize was established in 1935 in his memory; it is not an award he received."
+    }
+  },
+  "Mo Yan": {
+    "works": [
+      {
+        "title": "Red Sorghum",
+        "date": "1986",
+        "dateType": "first publication (Chinese; serialised)",
+        "source": "https://library.brown.edu/create/libnews/nobel-prize-winner-mo-yans-works-on-exhibit/",
+        "note": "English translation appeared in 1993/1994 depending on edition."
+      },
+      {
+        "title": "The Garlic Ballads",
+        "date": "1988",
+        "dateType": "first publication (Chinese)",
+        "source": "https://library.brown.edu/create/libnews/nobel-prize-winner-mo-yans-works-on-exhibit/"
+      },
+      {
+        "title": "Life and Death Are Wearing Me Out",
+        "date": "2006",
+        "dateType": "first publication (Chinese)",
+        "source": "https://www.nobelprize.org/prizes/literature/2012/yan/facts/"
+      },
+      {
+        "title": "Frog",
+        "date": "2009",
+        "dateType": "first publication (Chinese)",
+        "source": "https://library.brown.edu/create/libnews/nobel-prize-winner-mo-yans-works-on-exhibit/"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature; Mao Dun Literature Prize",
+      "note": "Nobel Prize in Literature 2012; Mo Yan also received the Mao Dun Literature Prize in 2011.",
+      "source": "https://www.nobelprize.org/prizes/literature/2012/yan/facts/"
+    }
+  },
+  "Nizami Ganjavi": {
+    "works": [
+      {
+        "title": "Makhzan al-Asrar (Treasury of Secrets)",
+        "date": "c. 1177",
+        "dateType": "approximate composition",
+        "source": "https://media.unesco.org/sites/default/files/webform/mow001/iran_nezami_panj.pdf"
+      },
+      {
+        "title": "Khosrow and Shirin",
+        "date": "c. 1180",
+        "dateType": "approximate composition",
+        "source": "https://media.unesco.org/sites/default/files/webform/mow001/iran_nezami_panj.pdf"
+      },
+      {
+        "title": "Layli and Majnun",
+        "date": "c. 1188",
+        "dateType": "approximate composition",
+        "source": "https://media.unesco.org/sites/default/files/webform/mow001/iran_nezami_panj.pdf"
+      },
+      {
+        "title": "Haft Paykar (Seven Beauties)",
+        "date": "c. 1197",
+        "dateType": "approximate composition",
+        "source": "https://media.unesco.org/sites/default/files/webform/mow001/iran_nezami_panj.pdf"
+      },
+      {
+        "title": "Eskandar-nameh (The Book of Alexander)",
+        "date": "c. 1202",
+        "dateType": "approximate composition",
+        "source": "https://media.unesco.org/sites/default/files/webform/mow001/iran_nezami_panj.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical poet; modern literary prizes are not applicable."
+    }
+  },
+  "Saadi Shirazi": {
+    "works": [
+      {
+        "title": "Būstān (The Orchard)",
+        "date": "1257",
+        "dateType": "completed composition",
+        "source": "https://www.iranicaonline.org/articles/bustan-sadi/"
+      },
+      {
+        "title": "Gulistān (The Rose Garden)",
+        "date": "1258",
+        "dateType": "approximate composition",
+        "source": "https://www.iranicaonline.org/articles/sadi-sirazi/",
+        "note": "Traditionally dated to 656 AH; Gregorian conversion is approximate."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical poet; modern literary prizes are not applicable."
+    }
+  },
+  "Forugh Farrokhzad": {
+    "works": [
+      {
+        "title": "Asir (The Captive)",
+        "date": "1955",
+        "dateType": "first publication (Persian)",
+        "source": "https://www.poetryfoundation.org/poets/forugh-farrokhzad"
+      },
+      {
+        "title": "Divār (The Wall)",
+        "date": "1956",
+        "dateType": "first publication (Persian)",
+        "source": "https://www.poetryfoundation.org/poets/forugh-farrokhzad"
+      },
+      {
+        "title": "ʿEṣyān (Rebellion)",
+        "date": "1958",
+        "dateType": "first publication (Persian)",
+        "source": "https://www.poetryfoundation.org/poets/forugh-farrokhzad"
+      },
+      {
+        "title": "Tavallodi Digar (Another Birth)",
+        "date": "1964",
+        "dateType": "first publication (Persian)",
+        "source": "https://www.poetryfoundation.org/poets/forugh-farrokhzad"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete literary award history has not yet been established in this register."
     }
   }
 }
