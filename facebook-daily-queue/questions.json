@@ -135013,6 +135013,806 @@
       "status": "pending"
     },
     {
+      "id": "8c1ee76618d053654bb5c63dfeb7170ae580e4abe31ed4f994b9ee355a95b639",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 1,
+      "question": "Early English novel by Defoe?",
+      "options": [
+        "Robinson Crusoe",
+        "Tom Jones",
+        "Clarissa",
+        "Tristram Shandy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Robinson Crusoe (1719) is a landmark in the English novel.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f17f6ad72801bfd47531e7b548a91c79ec56a5c6d6f615472b3ded5ec2eb58ba",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 2,
+      "question": "Pamela (1740) was written by:",
+      "options": [
+        "Fielding",
+        "Richardson",
+        "Smollett",
+        "Sterne"
+      ],
+      "answerIndex": 1,
+      "explanation": "Samuel Richardson’s Pamela is an influential epistolary novel.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "93337ab9edb88dcd01addcbb5ed6c39f2ac6a6f4f774e1ee77e7c97501bee724",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 3,
+      "question": "Joseph Andrews is by:",
+      "options": [
+        "Defoe",
+        "Richardson",
+        "Fielding",
+        "Goldsmith"
+      ],
+      "answerIndex": 2,
+      "explanation": "Henry Fielding published Joseph Andrews in 1742.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "367c48e42a98a2a5f40f5666bc05e51e59c12d8a76a0efe0d8123e8c337da05e",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 4,
+      "question": "Tristram Shandy is a novel by:",
+      "options": [
+        "Laurence Sterne",
+        "Tobias Smollett",
+        "Henry Mackenzie",
+        "Samuel Johnson"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sterne’s experimental novel appeared between 1759 and 1767.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5865467c86c199fea760eaef6024981c5ed16458a16592d0806557f63991b0b9",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 5,
+      "question": "A story told through letters is:",
+      "options": [
+        "Picaresque",
+        "Epistolary",
+        "Bildungsroman",
+        "Gothic"
+      ],
+      "answerIndex": 1,
+      "explanation": "Epistolary fiction is presented through letters or documents.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "54e25fbaebd3112bf09a58bc2497af9cde0856ae2c7bb28f8ebcd5afa9bdc337",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 6,
+      "question": "A picaresque novel follows:",
+      "options": [
+        "A rogue through episodic adventures",
+        "A royal dynasty",
+        "A detective only",
+        "A knightly quest"
+      ],
+      "answerIndex": 0,
+      "explanation": "The picaro’s episodic adventures often expose social institutions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cf5835a84bde519214ad42770c98d1b47db5f42fda08bad1d88f2db065523f65",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 7,
+      "question": "Bildungsroman means a novel of:",
+      "options": [
+        "Revolution",
+        "Formation and development",
+        "Horror",
+        "Travel"
+      ],
+      "answerIndex": 1,
+      "explanation": "A Bildungsroman traces a protagonist’s moral, psychological or social growth.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3c54a77514a5a337ee55bbee2b01deadd3fbedfa5ccba93ceedf33984674d2b8",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 8,
+      "question": "An early Gothic novel by Horace Walpole is:",
+      "options": [
+        "The Castle of Otranto",
+        "The Monk",
+        "Frankenstein",
+        "Dracula"
+      ],
+      "answerIndex": 0,
+      "explanation": "Walpole’s 1764 work is commonly treated as an early Gothic novel.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "487a14a3631119768fa0dd811c756b4fca8606c4659d6a0016fece5d13ac8a3a",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 9,
+      "question": "Northanger Abbey satirises the conventions of:",
+      "options": [
+        "Pastoral",
+        "Gothic fiction",
+        "Historical romance",
+        "Detective fiction"
+      ],
+      "answerIndex": 1,
+      "explanation": "Austen parodies Gothic reading and its effects.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6153eba825410f133dedcc27380ccb146e96f161b53818c3acb42e1136b3a658",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 10,
+      "question": "Waverley (1814) was written by:",
+      "options": [
+        "Walter Scott",
+        "William Godwin",
+        "James Hogg",
+        "Thomas Love Peacock"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scott helped establish the historical novel.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a4b50cb02baadc3d3bef151423071a9587ff8d30017d7cd316ac8158a37737bc",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 11,
+      "question": "Jane Eyre is by:",
+      "options": [
+        "George Eliot",
+        "Charlotte Brontë",
+        "Emily Brontë",
+        "Elizabeth Gaskell"
+      ],
+      "answerIndex": 1,
+      "explanation": "Charlotte Brontë’s novel appeared in 1847.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1f58485f694f0cfa0881a434dde8b1072f67df238811588dc01b40db872095bd",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 12,
+      "question": "Wuthering Heights was written by:",
+      "options": [
+        "Anne Brontë",
+        "Charlotte Brontë",
+        "Emily Brontë",
+        "Elizabeth Gaskell"
+      ],
+      "answerIndex": 2,
+      "explanation": "Emily Brontë’s only novel was published in 1847.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3557b6a4abeabb4dcd84321c818bb325570e9f1b390130f60130e847e1ab580e",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 13,
+      "question": "Middlemarch is by:",
+      "options": [
+        "George Eliot",
+        "Elizabeth Gaskell",
+        "George Meredith",
+        "Mary Braddon"
+      ],
+      "answerIndex": 0,
+      "explanation": "George Eliot’s major realist novel appeared in 1871–72.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1a887cf2b757875a897f6210876efab1e3b422024e883afa6b27640bbb3ad7aa",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 14,
+      "question": "Condition-of-England novels address:",
+      "options": [
+        "Chivalric romance",
+        "Victorian industrial and social problems",
+        "American frontier life",
+        "Classical mythology"
+      ],
+      "answerIndex": 1,
+      "explanation": "They engage with industrialisation, class, poverty and reform.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ebe56c5e4e81d9f9e6944fce781ba344e066f97eba3bd373bd09edbd0b3893d6",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 15,
+      "question": "Hard Times critiques industrial utilitarianism. Its author is:",
+      "options": [
+        "Charles Dickens",
+        "Thackeray",
+        "Trollope",
+        "Hardy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dickens’s novel (1854) depicts utilitarian education and Coketown.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "25d2726d86bf5c7cc0af8c6d777b3cd8cec551cafe48c88edca6ef40b66cd376",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 16,
+      "question": "Tess of the d’Urbervilles is by:",
+      "options": [
+        "George Eliot",
+        "Thomas Hardy",
+        "George Gissing",
+        "Samuel Butler"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hardy published Tess in 1891.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4584181f734a8e7295efb65dbefcda21277fe627b7d2665eb6ded0a7e0468e5a",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 17,
+      "question": "Dracula was written by:",
+      "options": [
+        "Bram Stoker",
+        "Mary Shelley",
+        "Wilkie Collins",
+        "Sheridan Le Fanu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Stoker’s 1897 novel uses documentary and epistolary devices.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "adc01eab329f4d770912b32d2d7d97ee9ee1014802bbd4d8a2ac180ed9fdd929",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 18,
+      "question": "Stream of consciousness represents:",
+      "options": [
+        "Public records",
+        "The flow of mental experience",
+        "Only dialogue",
+        "Omniscient moralising"
+      ],
+      "answerIndex": 1,
+      "explanation": "The technique renders shifting thoughts and sensations.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3b11d4794c3d07a9fffcf5739d943f6a069e723a50ab8dce54573cd37f3c577e",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 19,
+      "question": "A Portrait of the Artist as a Young Man is by:",
+      "options": [
+        "Conrad",
+        "James Joyce",
+        "D. H. Lawrence",
+        "E. M. Forster"
+      ],
+      "answerIndex": 1,
+      "explanation": "Joyce’s novel traces Stephen Dedalus’s artistic development.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "103abb3bf2cbfa39aec8e372e19e997e2cc43da9bd8034b1064ae5085f924122",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 20,
+      "question": "Mrs Dalloway is by:",
+      "options": [
+        "Virginia Woolf",
+        "Katherine Mansfield",
+        "Dorothy Richardson",
+        "May Sinclair"
+      ],
+      "answerIndex": 0,
+      "explanation": "Woolf’s 1925 novel uses shifting consciousness across one day.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4c5ad4df6a92f5aa855dbf165349649f82e401f3ee8375a7e810402c0a48c0ed",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 21,
+      "question": "Free indirect discourse:",
+      "options": [
+        "Uses only dialogue",
+        "Blends third-person narration with a character’s idiom",
+        "Uses second person throughout",
+        "Excludes consciousness"
+      ],
+      "answerIndex": 1,
+      "explanation": "It combines narrator grammar with a character’s language or perspective.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d02170d55ffca424f7795b86e3de7caa8c96e49ea32010940257b55594e9faf6",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 22,
+      "question": "Focalization concerns:",
+      "options": [
+        "Who speaks",
+        "Who perceives",
+        "Chapter count",
+        "Author biography"
+      ],
+      "answerIndex": 1,
+      "explanation": "Focalization identifies the perspective through which information is filtered.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0a08090d24c5d5aac5a6e29b915b32b422b616af02fd8dbeb7d87dc8ab66d914",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 23,
+      "question": "An unreliable narrator has an account compromised by:",
+      "options": [
+        "Present tense",
+        "No textual evidence",
+        "Bias, deception or limited knowledge",
+        "Third-person grammar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Readers detect distortions, gaps or contradictions in the narrator’s account.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "125ce03b96236c917e2c6477bfdadac750c6b559e365aaeecf71cadf87cbe952",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 24,
+      "question": "Fabula and syuzhet are terms associated with:",
+      "options": [
+        "Russian Formalism",
+        "New Historicism",
+        "Ecocriticism",
+        "Psychoanalysis"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fabula is reconstructed story chronology; syuzhet is its arrangement.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "410a17011c8f10ec09c6075a4f158e252bfdb0c5b65f14fe19e136ea1fff8eb3",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 25,
+      "question": "Narrative Discourse is associated with:",
+      "options": [
+        "Gérard Genette",
+        "I. A. Richards",
+        "Raymond Williams",
+        "Northrop Frye"
+      ],
+      "answerIndex": 0,
+      "explanation": "Genette analyses order, duration, frequency, mood and voice.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "80dff0d439bd58906e6d7c725572917ddbf22fe1dd6d04122ee33a55636d655b",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 26,
+      "question": "A frame narrative is one in which:",
+      "options": [
+        "There is no narrator",
+        "One story encloses another",
+        "All events are reversed",
+        "There is one setting"
+      ],
+      "answerIndex": 1,
+      "explanation": "An outer narrative situation embeds one or more inner stories.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "977332681fe0e70e179955eaceb3cfce9d0a37b94cb6e50d4f6a412ee205de02",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 27,
+      "question": "Heart of Darkness uses a frame around the narration of:",
+      "options": [
+        "Kurtz",
+        "Marlow",
+        "Jim",
+        "Razumov"
+      ],
+      "answerIndex": 1,
+      "explanation": "An unnamed narrator listens to Marlow aboard a ship.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "27f9ebfe8e2349e1fe94b4f8416045a3588d37838280daacd6d7a9f7fa9e5941",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 28,
+      "question": "The Great Gatsby is narrated by:",
+      "options": [
+        "Gatsby",
+        "Nick Carraway",
+        "Tom Buchanan",
+        "George Wilson"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nick narrates retrospectively and mediates the reader’s view.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "96f28ae96d8b4e151665cd2efc400b84eca9003a9971570d56f6f8edf22b2ca3",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 29,
+      "question": "The Sound and the Fury is by:",
+      "options": [
+        "Hemingway",
+        "William Faulkner",
+        "Steinbeck",
+        "Fitzgerald"
+      ],
+      "answerIndex": 1,
+      "explanation": "Faulkner’s 1929 novel uses multiple narrators and fractured chronology.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "906b16661a749982cdd6e4249e413daf12472ad885f99b7a6c215b1d505375c9",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 30,
+      "question": "The Philosophy of Composition was written by:",
+      "options": [
+        "Edgar Allan Poe",
+        "Hawthorne",
+        "Melville",
+        "Irving"
+      ],
+      "answerIndex": 0,
+      "explanation": "Poe discusses deliberate construction and unity of effect.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "991bb09a064156db5b39c3cd329a2f76dac3de2186b64e000794b3d12341cfb9",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 31,
+      "question": "Henry James’s The Art of Fiction responds to a lecture by:",
+      "options": [
+        "Walter Besant",
+        "Matthew Arnold",
+        "T. S. Eliot",
+        "Virginia Woolf"
+      ],
+      "answerIndex": 0,
+      "explanation": "James’s 1884 essay responds to Besant’s lecture on fiction.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "67fe3bf64e778349f92df187910585d25dde5ecadfea845b2ee9101aee535b35",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 32,
+      "question": "A short-story writer associated with open endings and understatement is:",
+      "options": [
+        "Anton Chekhov",
+        "John Bunyan",
+        "Walter Scott",
+        "Samuel Richardson"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chekhov often favours ambiguity and unresolved endings.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bd0ba1a9a40a8deef658468837cce20ca2eaa05b4174f482c92d75da966b0655",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 33,
+      "question": "The Garden Party is a story by:",
+      "options": [
+        "Katherine Mansfield",
+        "Virginia Woolf",
+        "Doris Lessing",
+        "Jean Rhys"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mansfield’s story is a landmark of modern short fiction.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2c695ffdc75f54c167b8ea309581558ae9e10004c42cc246f06f193cde9ea9d9",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 34,
+      "question": "The Dead concludes which Joyce collection?",
+      "options": [
+        "Dubliners",
+        "Ulysses",
+        "Exiles",
+        "Chamber Music"
+      ],
+      "answerIndex": 0,
+      "explanation": "‘The Dead’ is the final story in Dubliners (1914).",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "01fc1740e3638f744b379b682318f5e3172ce5ad0d0544e5c0d5631d9426e58f",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 35,
+      "question": "O. Henry is especially associated with:",
+      "options": [
+        "Twist endings",
+        "Stream of consciousness",
+        "Historical romance",
+        "Campus fiction"
+      ],
+      "answerIndex": 0,
+      "explanation": "His stories are known for ironic reversals and surprise endings.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "917ad8246a49c7311b3d457719853695e992701203ba436c012a11c71927dad3",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 36,
+      "question": "Moby-Dick was written by:",
+      "options": [
+        "Hawthorne",
+        "Herman Melville",
+        "Mark Twain",
+        "Henry James"
+      ],
+      "answerIndex": 1,
+      "explanation": "Melville’s 1851 novel combines adventure, symbolism and digression.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6e21fbc9482e2917abb91aca08f83a920133864dfaff1d875f7ac9b2ead2b985",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 37,
+      "question": "Adventures of Huckleberry Finn is by:",
+      "options": [
+        "Mark Twain",
+        "Walt Whitman",
+        "Stephen Crane",
+        "Theodore Dreiser"
+      ],
+      "answerIndex": 0,
+      "explanation": "Twain’s novel is a major work of American realism.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5993b8870227ea111802cb4ccfc91a2b939d7c7a5287231036e8c896fc017e1f",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 38,
+      "question": "Beloved was written by:",
+      "options": [
+        "Alice Walker",
+        "Toni Morrison",
+        "Maya Angelou",
+        "Zora Neale Hurston"
+      ],
+      "answerIndex": 1,
+      "explanation": "Morrison’s 1987 novel explores slavery, trauma and memory.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7cd6a8c3759b805083bfb3c89b92f214c6de482a7489f5575ff9e0b27110ca06",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 39,
+      "question": "One Hundred Years of Solitude is by:",
+      "options": [
+        "Borges",
+        "Gabriel García Márquez",
+        "Vargas Llosa",
+        "Cortázar"
+      ],
+      "answerIndex": 1,
+      "explanation": "García Márquez’s novel is a landmark of magical realism.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "51d962c5a04ba5f867b6c720affb321ab614a5ecdc21bcbfed11d5cd75baacb4",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 40,
+      "question": "Things Fall Apart was written by:",
+      "options": [
+        "Chinua Achebe",
+        "Ngũgĩ wa Thiong’o",
+        "Wole Soyinka",
+        "Ben Okri"
+      ],
+      "answerIndex": 0,
+      "explanation": "Achebe’s 1958 novel depicts Igbo society and colonial disruption.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "24cc5bfe28d5fdaf82c6fa8b5b8ccd9ecb3fd337a0bc28b550df2dd2cf2c5df2",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 41,
+      "question": "Swami and Friends is by:",
+      "options": [
+        "Raja Rao",
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Khushwant Singh"
+      ],
+      "answerIndex": 1,
+      "explanation": "Narayan’s novel introduces the fictional town of Malgudi.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f6078343a656f49ea7d13a02edd3c1568c21a63611a96854f2a9b2f364b03bf7",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 42,
+      "question": "Kanthapura was written by:",
+      "options": [
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "R. K. Narayan",
+        "Bhabani Bhattacharya"
+      ],
+      "answerIndex": 1,
+      "explanation": "Raja Rao’s novel depicts Gandhian nationalism in a village.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7b2760baf7037b5ae45edb6ba9898faa3638a10a712a7a1e3aeeeba2c524ca53",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 43,
+      "question": "Untouchable (1935) is by:",
+      "options": [
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "Khushwant Singh",
+        "Manohar Malgonkar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Anand’s novel follows Bakha and exposes caste oppression.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b10c7f0cacfa3bd6080c3d06478cd52232624cb1b0141335211b6c08de6e55dd",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 44,
+      "question": "Midnight’s Children was written by:",
+      "options": [
+        "Amitav Ghosh",
+        "Salman Rushdie",
+        "Vikram Seth",
+        "A. K. Ramanujan"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rushdie links Saleem Sinai’s life to independent India.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "010d154b7f0f7ff525b766492fe9453d5e6114f1779b1f698930f2404f609bf8",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 45,
+      "question": "The Shadow Lines is by:",
+      "options": [
+        "Amitav Ghosh",
+        "Rohinton Mistry",
+        "Anita Desai",
+        "Shashi Deshpande"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ghosh explores memory, borders and national identity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1a9f2355c517df0db32b9f806aabe9736afd701114ab335e114ae81000403d8c",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 46,
+      "question": "The God of Small Things is by:",
+      "options": [
+        "Kiran Desai",
+        "Arundhati Roy",
+        "Jhumpa Lahiri",
+        "Anita Nair"
+      ],
+      "answerIndex": 1,
+      "explanation": "Roy’s debut won the 1997 Booker Prize.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6b06810e1647fcc79de819ce0ca806e142cf41485b871ededed045ee2c1b8c9a",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 47,
+      "question": "A Suitable Boy is by:",
+      "options": [
+        "Vikram Seth",
+        "Amit Chaudhuri",
+        "Rohinton Mistry",
+        "Upamanyu Chatterjee"
+      ],
+      "answerIndex": 0,
+      "explanation": "Seth’s 1993 novel follows families in post-independence India.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fc188fd16715b0be6f9eb36574645ead6c7a8e6c45f94ca229da04653a1977f9",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 48,
+      "question": "Waiting for the Barbarians is by:",
+      "options": [
+        "J. M. Coetzee",
+        "Nadine Gordimer",
+        "Doris Lessing",
+        "Chinua Achebe"
+      ],
+      "answerIndex": 0,
+      "explanation": "Coetzee’s novel examines empire, violence and complicity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2b82d6e1fd689581eee658f89bbe063235f5ffcfc01b3f7f772d662fea0b1f75",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 49,
+      "question": "Magical realism is internationally associated with:",
+      "options": [
+        "García Márquez",
+        "Samuel Beckett",
+        "James Joyce",
+        "Virginia Woolf"
+      ],
+      "answerIndex": 0,
+      "explanation": "The mode places extraordinary events within a matter-of-fact social world.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7b36678e0a63c01ac6a84aa65e826c99893ae4c3fb0bc72ceb22cc499048282b",
+      "file": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "number": 50,
+      "question": "A novella is generally:",
+      "options": [
+        "Always in verse",
+        "Shorter and more concentrated than a novel",
+        "Exactly one narrator",
+        "Without subplots"
+      ],
+      "answerIndex": 1,
+      "explanation": "A novella is intermediate in length and often compressed in scope.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "38699164097dab84ac78be13f041aff444daf1a0d4d6c0e215439bde0f28bb51",
       "file": "ugc-net-june-2025-combined-pyq.html",
       "number": 1,
