@@ -1,7 +1,7 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 13,
+    "version": 14,
     "updated": "2026-12-24",
     "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions. Expanded with Korean, Filipino, Indonesian and Indigenous North American literary authors; original-language publication dates are distinguished from English translation dates where sources document them."
   },
@@ -3995,6 +3995,66 @@
     "awards": {
       "label": "Award research pending",
       "note": "A complete literary award history has not yet been established in this register."
+    }
+  },
+  "Cao Xueqin": {
+    "works": [
+      {
+        "title": "Dream of the Red Chamber (Honglou meng)",
+        "date": "c.1759–1791",
+        "dateType": "manuscript circulation and early printed edition",
+        "source": "https://www.nlb.gov.sg/main/about-us/press-room-and-publications/media-releases/2025/-/media/1D48ACCB11944ACC92054DCA9916B377.ashx",
+        "note": "Attributed to Cao Xueqin; the manuscript circulated in the eighteenth century and the complete 120-chapter printed text appeared after his death. Authorship of the final forty chapters is debated."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical author; modern literary awards are not applicable."
+    }
+  },
+  "Luo Guanzhong": {
+    "works": [
+      {
+        "title": "Romance of the Three Kingdoms (Sanguo yanyi)",
+        "date": "14th century",
+        "dateType": "approximate composition / first circulation",
+        "source": "https://www.nlb.gov.sg/main/about-us/press-room-and-publications/media-releases/2025/-/media/1D48ACCB11944ACC92054DCA9916B377.ashx",
+        "note": "Historical novel attributed to Luo Guanzhong; composed in the late Yuan or early Ming period."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical author; modern literary awards are not applicable."
+    }
+  },
+  "Omar Khayyam": {
+    "works": [
+      {
+        "title": "Rubāʿiyāt (Quatrains)",
+        "date": "11th–12th century",
+        "dateType": "poems composed; later anthologised",
+        "source": "https://www.britannica.com/biography/Omar-Khayyam-Persian-poet-and-astronomer",
+        "note": "The quatrains attributed to Khayyam circulated in manuscript collections; the familiar Rubáiyát corpus is not a single author-supervised book published in one year."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Medieval Persian poet; modern literary awards are not applicable."
+    }
+  },
+  "Yi Kwangsu": {
+    "works": [
+      {
+        "title": "Mujŏng (The Heartless)",
+        "date": "1917",
+        "dateType": "serial publication",
+        "source": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/memories-of-korean-modernity-yi-kwangsus-the-heartless-and-new-perspectives-in-colonial-alterity/F551F1B85E772EE002839843DCF774CB",
+        "note": "Serialised in Maeil Sinbo from 1 January to 14 June 1917; first book edition appeared in 1918."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
     }
   }
 }
