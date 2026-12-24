@@ -1,1 +1,1 @@
-(function(){var base=location.hostname.endsWith("github.io")?"/the-reading-room/":"/";["site-branding.js","assets/author-portraits.js"].forEach(function(file){var s=document.createElement("script");s.src=base+file;s.defer=true;document.head.appendChild(s);});})();
+(function(){var base=location.hostname.endsWith("github.io")?"/the-reading-room/":"/";["site-branding.js","assets/author-portraits.js","assets/work-covers.js"].forEach(function(file){var s=document.createElement("script");s.src=base+file;s.defer=true;document.head.appendChild(s);});})();
