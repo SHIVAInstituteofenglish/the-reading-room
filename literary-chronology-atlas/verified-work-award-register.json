@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 8,
+    "version": 9,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions."
   },
   "Bede": {
     "works": [
@@ -3025,6 +3025,264 @@
       "label": "Nobel Prize in Literature",
       "note": "Awarded in 1969.",
       "source": "https://www.nobelprize.org/prizes/literature/1969/beckett/facts/"
+    }
+  },
+  "Abdulrazak Gurnah": {
+    "works": [
+      {
+        "title": "Memory of Departure",
+        "date": "1987",
+        "dateType": "first publication",
+        "source": "https://www.bnf.fr/sites/default/files/2021-11/Abdulrazak%20Gurnah_biblio.pdf",
+        "note": "Chronological bibliography of original-language novels."
+      },
+      {
+        "title": "Paradise",
+        "date": "1994",
+        "dateType": "first publication",
+        "source": "https://www.bnf.fr/sites/default/files/2021-11/Abdulrazak%20Gurnah_biblio.pdf"
+      },
+      {
+        "title": "By the Sea",
+        "date": "2001",
+        "dateType": "first publication",
+        "source": "https://www.bnf.fr/sites/default/files/2021-11/Abdulrazak%20Gurnah_biblio.pdf"
+      },
+      {
+        "title": "Desertion",
+        "date": "2005",
+        "dateType": "first publication",
+        "source": "https://www.bnf.fr/sites/default/files/2021-11/Abdulrazak%20Gurnah_biblio.pdf"
+      },
+      {
+        "title": "Afterlives",
+        "date": "2020",
+        "dateType": "first publication",
+        "source": "https://literaturfestival.com/en/authors/abdulrazak-gurnah/"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 2021.",
+      "source": "https://www.nobelprize.org/uploads/2021/10/press-literatureprize2021.pdf"
+    }
+  },
+  "Chimamanda Ngozi Adichie": {
+    "works": [
+      {
+        "title": "Purple Hibiscus",
+        "date": "2003",
+        "dateType": "first publication",
+        "source": "https://www.cerep.ulg.ac.be/adichie/cnaprim.html"
+      },
+      {
+        "title": "Half of a Yellow Sun",
+        "date": "2006",
+        "dateType": "first publication",
+        "source": "https://www.cerep.ulg.ac.be/adichie/cnaprim.html"
+      },
+      {
+        "title": "The Thing Around Your Neck",
+        "date": "2009",
+        "dateType": "first publication",
+        "source": "https://www.cerep.ulg.ac.be/adichie/cnaprim.html",
+        "note": "Short-story collection."
+      },
+      {
+        "title": "Americanah",
+        "date": "2013",
+        "dateType": "first publication",
+        "source": "https://www.cerep.ulg.ac.be/adichie/cnaprim.html"
+      },
+      {
+        "title": "Dream Count",
+        "date": "2025",
+        "dateType": "first publication",
+        "source": "https://www.penguinrandomhouse.com/books/"
+      },
+      {
+        "title": "We Should All Be Feminists",
+        "date": "2014",
+        "dateType": "first publication",
+        "source": "https://www.penguinrandomhouse.com/books/"
+      }
+    ],
+    "awards": {
+      "label": "National Book Critics Circle Award; Commonwealth Writers’ Prize; Women’s Prize for Fiction",
+      "note": "Americanah won the 2013 National Book Critics Circle Award; Purple Hibiscus received the Commonwealth Writers’ Prize for Best First Book; Half of a Yellow Sun won the 2007 Orange Prize (now Women’s Prize for Fiction).",
+      "source": "https://www.penguinrandomhouse.com/books/878/americanah-by-chimamanda-ngozi-adichie/"
+    }
+  },
+  "Eileen Chang": {
+    "works": [
+      {
+        "title": "Love in a Fallen City",
+        "date": "1943",
+        "dateType": "first publication",
+        "source": "https://scalar.usc.edu/works/eileen-chang-exhibit/love-in-fallen-cities.14"
+      },
+      {
+        "title": "Romances",
+        "date": "1944",
+        "dateType": "first publication",
+        "source": "https://www.penguinrandomhouse.com/books/"
+      },
+      {
+        "title": "Written on Water",
+        "date": "1945",
+        "dateType": "first publication",
+        "source": "https://www.penguinrandomhouse.com/books/"
+      },
+      {
+        "title": "The Rice-Sprout Song",
+        "date": "1955",
+        "dateType": "first publication",
+        "source": "https://www.ucpress.edu/books/the-rice-sprout-song/paper"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Orhan Pamuk": {
+    "works": [
+      {
+        "title": "Cevdet Bey and His Sons",
+        "date": "1982",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/uploads/2018/06/pamuk-bio-bibl-2.pdf"
+      },
+      {
+        "title": "The House of Silence",
+        "date": "1983",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/uploads/2018/06/pamuk-bio-bibl-2.pdf"
+      },
+      {
+        "title": "The White Castle",
+        "date": "1985",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/uploads/2018/06/pamuk-bio-bibl-2.pdf"
+      },
+      {
+        "title": "The Black Book",
+        "date": "1990",
+        "dateType": "first publication",
+        "source": "https://www.nobelprize.org/uploads/2018/06/pamuk-bio-bibl-2.pdf"
+      },
+      {
+        "title": "The New Life",
+        "date": "1994",
+        "dateType": "first publication",
+        "source": "https://www.orhanpamuk.net/page.aspx?id=7"
+      },
+      {
+        "title": "My Name Is Red",
+        "date": "1998",
+        "dateType": "first publication",
+        "source": "https://www.orhanpamuk.net/page.aspx?id=7"
+      },
+      {
+        "title": "Snow",
+        "date": "2002",
+        "dateType": "first publication",
+        "source": "https://www.orhanpamuk.net/page.aspx?id=7"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 2006.",
+      "source": "https://www.nobelprize.org/prizes/literature/2006/summary/"
+    }
+  },
+  "Miguel Ángel Asturias": {
+    "works": [
+      {
+        "title": "Leyendas de Guatemala (Legends of Guatemala)",
+        "date": "1930",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n79084755/miguel-angel-asturias/"
+      },
+      {
+        "title": "El Señor Presidente (The President)",
+        "date": "1946",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n79084755/miguel-angel-asturias/"
+      },
+      {
+        "title": "Hombres de maíz (Men of Maize)",
+        "date": "1949",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n79084755/miguel-angel-asturias/"
+      },
+      {
+        "title": "Viento fuerte (Strong Wind)",
+        "date": "1950",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n79084755/miguel-angel-asturias/"
+      },
+      {
+        "title": "El Papa Verde (The Green Pope)",
+        "date": "1954",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n79084755/miguel-angel-asturias/"
+      },
+      {
+        "title": "Los ojos de los enterrados (The Eyes of the Interred)",
+        "date": "1960",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n79084755/miguel-angel-asturias/"
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature",
+      "note": "Awarded in 1967.",
+      "source": "https://www.nobelprize.org/prizes/literature/1967/summary/"
+    }
+  },
+  "Carlos Fuentes": {
+    "works": [
+      {
+        "title": "La región más transparente (Where the Air Is Clear)",
+        "date": "1958",
+        "dateType": "first publication",
+        "source": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/praga_carlos_fuentes_1.htm"
+      },
+      {
+        "title": "Las buenas consciencias (The Good Conscience)",
+        "date": "1959",
+        "dateType": "first publication",
+        "source": "https://www.lib.uci.edu/docs/cdfs/2007/fuentes.pdf"
+      },
+      {
+        "title": "La muerte de Artemio Cruz (The Death of Artemio Cruz)",
+        "date": "1962",
+        "dateType": "first publication",
+        "source": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/praga_carlos_fuentes_1.htm"
+      },
+      {
+        "title": "Aura",
+        "date": "1962",
+        "dateType": "first publication",
+        "source": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/praga_carlos_fuentes_1.htm"
+      },
+      {
+        "title": "Terra Nostra",
+        "date": "1975",
+        "dateType": "first publication",
+        "source": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/praga_carlos_fuentes_1.htm"
+      },
+      {
+        "title": "Gringo viejo (The Old Gringo)",
+        "date": "1985",
+        "dateType": "first publication",
+        "source": "https://www.cervantes.es/bibliotecas_documentacion_espanol/biografias/praga_carlos_fuentes_1.htm"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
     }
   }
 }
