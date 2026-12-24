@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 9,
+    "version": 10,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions. Expanded with Korean, Filipino, Indonesian and Indigenous North American literary authors; original-language publication dates are distinguished from English translation dates where sources document them."
   },
   "Bede": {
     "works": [
@@ -3283,6 +3283,196 @@
     "awards": {
       "label": "Award research pending",
       "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Han Kang": {
+    "works": [
+      {
+        "title": "Love of Yeosu",
+        "date": "1995",
+        "dateType": "first publication (Korean)",
+        "source": "https://www.nobelprize.org/uploads/2024/10/bio-bibliography-literatureprize2024.pdf",
+        "note": "Short-story collection; English title is a translation."
+      },
+      {
+        "title": "Fruits of My Woman",
+        "date": "2000",
+        "dateType": "first publication (Korean)",
+        "source": "https://www.nobelprize.org/uploads/2024/10/bio-bibliography-literatureprize2024.pdf",
+        "note": "Short-story collection."
+      },
+      {
+        "title": "Your Cold Hands",
+        "date": "2002",
+        "dateType": "first publication (Korean)",
+        "source": "https://www.nobelprize.org/uploads/2024/10/bio-bibliography-literatureprize2024.pdf"
+      },
+      {
+        "title": "The Vegetarian",
+        "date": "2007",
+        "dateType": "first publication (Korean)",
+        "source": "https://www.nobelprize.org/uploads/2024/10/bio-bibliography-literatureprize2024.pdf",
+        "note": "English translation published in 2015; International Booker Prize 2016."
+      },
+      {
+        "title": "Human Acts",
+        "date": "2014",
+        "dateType": "first publication (Korean)",
+        "source": "https://www.nobelprize.org/uploads/2024/10/bio-bibliography-literatureprize2024.pdf",
+        "note": "English translation published in 2016."
+      },
+      {
+        "title": "The White Book",
+        "date": "2016",
+        "dateType": "first publication (Korean)",
+        "source": "https://literaturfestival.com/en/authors/han-kang/",
+        "note": "English translation published in 2017."
+      },
+      {
+        "title": "We Do Not Part",
+        "date": "2021",
+        "dateType": "first publication (Korean)",
+        "source": "https://literaturfestival.com/en/authors/han-kang/",
+        "note": "English translation published in 2025."
+      }
+    ],
+    "awards": {
+      "label": "Nobel Prize in Literature; International Booker Prize",
+      "note": "Nobel Prize in Literature 2024; The Vegetarian won the 2016 International Booker Prize.",
+      "source": "https://www.nobelprize.org/prizes/literature/2024/summary/"
+    }
+  },
+  "José Rizal": {
+    "works": [
+      {
+        "title": "Noli Me Tangere",
+        "date": "1887",
+        "dateType": "first publication",
+        "source": "https://apps.lib.umich.edu/online-exhibits/exhibits/show/translation-memory/rizals-noli-and-fili",
+        "note": "Written in Spanish; first published in Berlin."
+      },
+      {
+        "title": "El Filibusterismo",
+        "date": "1891",
+        "dateType": "first publication",
+        "source": "https://www.jstor.org/stable/j.ctt6wqr7s",
+        "note": "Written in Spanish; first published in Ghent."
+      },
+      {
+        "title": "The Philippines a Century Hence",
+        "date": "1889–1890",
+        "dateType": "serial publication",
+        "source": "https://legacy.ched.gov.ph/wp-content/uploads/2017/10/The-Life-and-Works-of-Jose-Rizal.pdf",
+        "note": "Essay published in La Solidaridad."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Leslie Marmon Silko": {
+    "works": [
+      {
+        "title": "Ceremony",
+        "date": "1977",
+        "dateType": "first publication",
+        "source": "https://penguinrandomhouselibrary.com/book/?isbn=9780143104919"
+      },
+      {
+        "title": "Storyteller",
+        "date": "1981",
+        "dateType": "first publication",
+        "source": "https://ikdll.nau.edu/id/eprint/120/1/ReadingIndigenousLiteraturesPoetryandProse_Berglund.pdf"
+      },
+      {
+        "title": "Almanac of the Dead",
+        "date": "1991",
+        "dateType": "first publication",
+        "source": "https://www.cambridge.org/core/books/abs/cambridge-introduction-to-contemporary-american-fiction/works-cited/F6A6F493B7BADFC3927B588F187ECFEE"
+      },
+      {
+        "title": "Gardens in the Dunes",
+        "date": "1999",
+        "dateType": "first publication",
+        "source": "https://www.penguinrandomhouse.com/books/322262/almanac-of-the-dead-by-leslie-marmon-silko/"
+      }
+    ],
+    "awards": {
+      "label": "MacArthur Fellowship; Native Writers’ Circle of the Americas Lifetime Achievement Award",
+      "note": "Honours documented in publisher biography.",
+      "source": "https://www.penguinrandomhouse.com/books/322262/almanac-of-the-dead-by-leslie-marmon-silko/"
+    }
+  },
+  "N. Scott Momaday": {
+    "works": [
+      {
+        "title": "House Made of Dawn",
+        "date": "1968",
+        "dateType": "first publication",
+        "source": "https://www.pulitzer.org/winners/n-scott-momaday",
+        "note": "Won the 1969 Pulitzer Prize for Fiction."
+      },
+      {
+        "title": "The Way to Rainy Mountain",
+        "date": "1969",
+        "dateType": "first publication",
+        "source": "https://www.nlm.nih.gov/nativevoices/resources/suggested-readings-general-public.html"
+      },
+      {
+        "title": "The Names: A Memoir",
+        "date": "1976",
+        "dateType": "first publication",
+        "source": "https://files.eric.ed.gov/fulltext/ED380311.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Pulitzer Prize for Fiction",
+      "note": "Awarded in 1969 for House Made of Dawn.",
+      "source": "https://www.pulitzer.org/winners/n-scott-momaday"
+    }
+  },
+  "Pramoedya Ananta Toer": {
+    "works": [
+      {
+        "title": "This Earth of Mankind",
+        "date": "1980",
+        "dateType": "first publication (Indonesian)",
+        "source": "https://fukuoka-prize.org/en/laureates/detail/288992cf-2192-4479-bcc4-ee259aa020f2",
+        "note": "First volume of the Buru tetralogy; English translation published later."
+      },
+      {
+        "title": "Child of All Nations",
+        "date": "1980",
+        "dateType": "first publication (Indonesian)",
+        "source": "https://penguinrandomhousehighereducation.com/author/?authorid=242697",
+        "note": "Second volume of the Buru tetralogy."
+      },
+      {
+        "title": "Footsteps",
+        "date": "1985",
+        "dateType": "first publication (Indonesian)",
+        "source": "https://penguinrandomhousehighereducation.com/author/?authorid=242697",
+        "note": "Third volume of the Buru tetralogy."
+      },
+      {
+        "title": "House of Glass",
+        "date": "1988",
+        "dateType": "first publication (Indonesian)",
+        "source": "https://penguinrandomhousehighereducation.com/author/?authorid=242697",
+        "note": "Fourth volume of the Buru tetralogy."
+      },
+      {
+        "title": "The Girl from the Coast",
+        "date": "1982",
+        "dateType": "first publication (Indonesian)",
+        "source": "https://rmaward.asia/rmawardees/pramoedya-ananta-toer/"
+      }
+    ],
+    "awards": {
+      "label": "Ramon Magsaysay Award; Fukuoka Asian Culture Prize",
+      "note": "Ramon Magsaysay Award 1995; Fukuoka Prize Grand Prize 2000.",
+      "source": "https://rmaward.asia/rmawardees/pramoedya-ananta-toer/"
     }
   }
 }
