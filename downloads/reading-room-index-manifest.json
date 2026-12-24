@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-24T19:30:04.039800+00:00",
-  "commit": "ab31dfba29cbaddcf3e668b13435f7bbbd210aeb",
-  "html_pages_scanned": 1261,
+  "generated_utc": "2026-12-24T20:01:50.621794+00:00",
+  "commit": "4475584d8361637832519c5d01078ccfc1c30a83",
+  "html_pages_scanned": 1274,
   "question_blocks_extracted": 1262,
   "pages": [
     {
@@ -3476,6 +3476,36 @@
         "Barthes and Bloom",
         "Foucault and J. Hillis Miller",
         "Lyotard and Fredric Jameson"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-08-literary-criticism.html",
+      "title": "Paper 2 Unit 8: Literary Criticism | SHIVA Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Literary Criticism",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-09-literary-theory.html",
+      "title": "Paper 2 Unit 9: Literary Theory | SHIVA Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Literary Theory",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
       ]
     },
     {
@@ -20997,6 +21027,66 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/units/unit-01-drama.html",
+      "title": "Paper 2 Unit 1: Drama | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Drama",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-02-poetry.html",
+      "title": "Paper 2 Unit 2: Poetry | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Poetry",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-03-fiction-short-story.html",
+      "title": "Paper 2 Unit 3: Fiction and Short Story | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Fiction and Short Story",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-04-non-fictional-prose.html",
+      "title": "Paper 2 Unit 4: Non-Fictional Prose | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Non-Fictional Prose",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
       "path": "prose-reading-room/jane-austen/persuasion-chapter-guide.html",
       "title": "Persuasion — Chapter-by-Chapter Guide | SHIVA Reading Room",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
@@ -21775,6 +21865,46 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "title": "Unit 1 Drama · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Drama and Theatre",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "title": "Unit 2 Poetry · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Poetry and Prosody",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "title": "Unit 3 Fiction and Short Story · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Fiction and Short Story",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-04-non-fictional-prose-50-question-test.html",
+      "title": "Unit 4 Non-Fictional Prose · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Non-Fictional Prose",
+        "Your result"
+      ]
+    },
+    {
       "path": "teachers/phrasal-verbs-game-play/index.html",
       "title": "Up, Off or Out? | SHIVA Institute of English",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
@@ -22353,6 +22483,51 @@
         "Cellphone Cultures",
         "Sports Cultures",
         "Comics Culture"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-10-research-methods.html",
+      "title": "Paper 2 Unit 10: Research Methods | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "Research Methods",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-06-english-in-india.html",
+      "title": "Paper 2 Unit 6: English in India | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "English in India",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-07-cultural-studies.html",
+      "title": "Paper 2 Unit 7: Cultural Studies | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "Cultural Studies",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
       ]
     },
     {
