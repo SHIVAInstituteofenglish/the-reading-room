@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 2,
+    "version": 3,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the source supports the distinction. Award records remain pending unless explicitly documented."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented."
   },
   "Bede": {
     "works": [
@@ -413,6 +413,382 @@
     "awards": {
       "label": "Historical context",
       "note": "Modern literary-award systems postdate Austen; no award is claimed."
+    }
+  },
+  "John Bunyan": {
+    "works": [
+      {
+        "title": "The Pilgrim’s Progress",
+        "date": "1678",
+        "dateType": "first publication",
+        "source": "https://www.usm.edu/humanities/documents/comp_exam_reading_list.pdf"
+      },
+      {
+        "title": "The Holy War",
+        "date": "1682",
+        "dateType": "publication",
+        "source": "https://www.gutenberg.org/cache/epub/7201/pg7201.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "John Dryden": {
+    "works": [
+      {
+        "title": "Absalom and Achitophel",
+        "date": "1681",
+        "dateType": "publication",
+        "source": "https://www.cambridge.org/core/books/abs/cambridge-history-of-early-modern-english-literature/select-bibliography-primary-and-secondary-sources/B1DCD989E9143BDE7CB29AD9904FA847"
+      },
+      {
+        "title": "The Conquest of Granada",
+        "date": "1672",
+        "dateType": "publication",
+        "source": "https://www.cambridge.org/core/books/abs/cambridge-history-of-early-modern-english-literature/select-bibliography-primary-and-secondary-sources/B1DCD989E9143BDE7CB29AD9904FA847"
+      },
+      {
+        "title": "All for Love",
+        "date": "1677",
+        "dateType": "publication",
+        "source": "https://www.gutenberg.org/cache/epub/7201/pg7201.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Daniel Defoe": {
+    "works": [
+      {
+        "title": "Robinson Crusoe",
+        "date": "1719",
+        "dateType": "first publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "Moll Flanders",
+        "date": "1722",
+        "dateType": "publication",
+        "source": "https://bidoonism.com/wp-content/uploads/2019/12/the_oxford_companion_to_english_literature-chronology.pdf"
+      },
+      {
+        "title": "A Journal of the Plague Year",
+        "date": "1722",
+        "dateType": "publication",
+        "source": "https://bidoonism.com/wp-content/uploads/2019/12/the_oxford_companion_to_english_literature-chronology.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Jonathan Swift": {
+    "works": [
+      {
+        "title": "Gulliver’s Travels",
+        "date": "1726",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "A Modest Proposal",
+        "date": "1729",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "A Tale of a Tub",
+        "date": "1704",
+        "dateType": "publication",
+        "source": "https://bidoonism.com/wp-content/uploads/2019/12/the_oxford_companion_to_english_literature-chronology.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Alexander Pope": {
+    "works": [
+      {
+        "title": "An Essay on Criticism",
+        "date": "1711",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "The Rape of the Lock",
+        "date": "1714",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "An Essay on Man",
+        "date": "1733–1734",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Samuel Richardson": {
+    "works": [
+      {
+        "title": "Pamela",
+        "date": "1740",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "Clarissa",
+        "date": "1747–1748",
+        "dateType": "publication in instalments",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Henry Fielding": {
+    "works": [
+      {
+        "title": "Joseph Andrews",
+        "date": "1742",
+        "dateType": "publication",
+        "source": "https://www.usm.edu/humanities/documents/comp_exam_reading_list.pdf"
+      },
+      {
+        "title": "Tom Jones",
+        "date": "1749",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Samuel Johnson": {
+    "works": [
+      {
+        "title": "The Rambler",
+        "date": "1750–1752",
+        "dateType": "periodical publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "A Dictionary of the English Language",
+        "date": "1755",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "The History of Rasselas, Prince of Abissinia",
+        "date": "1759",
+        "dateType": "publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Laurence Sterne": {
+    "works": [
+      {
+        "title": "The Life and Opinions of Tristram Shandy, Gentleman",
+        "date": "1759–1767",
+        "dateType": "publication in volumes",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Oliver Goldsmith": {
+    "works": [
+      {
+        "title": "The Vicar of Wakefield",
+        "date": "1766",
+        "dateType": "publication",
+        "source": "https://www.gutenberg.org/cache/epub/7201/pg7201.html"
+      },
+      {
+        "title": "She Stoops to Conquer",
+        "date": "1773",
+        "dateType": "first performance / publication",
+        "source": "https://www.victorianweb.org/vn/littime.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Mary Wollstonecraft": {
+    "works": [
+      {
+        "title": "A Vindication of the Rights of Men",
+        "date": "1790",
+        "dateType": "publication",
+        "source": "https://www.gutenberg.org/cache/epub/7201/pg7201.html"
+      },
+      {
+        "title": "A Vindication of the Rights of Woman",
+        "date": "1792",
+        "dateType": "publication",
+        "source": "https://www.gutenberg.org/cache/epub/7201/pg7201.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Mary Shelley": {
+    "works": [
+      {
+        "title": "Frankenstein; or, The Modern Prometheus",
+        "date": "1818",
+        "dateType": "first publication",
+        "source": "https://www.usm.edu/humanities/documents/comp_exam_reading_list.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Charlotte Brontë": {
+    "works": [
+      {
+        "title": "Jane Eyre",
+        "date": "1847",
+        "dateType": "first publication",
+        "source": "https://books.moswrat.com/moswrat.com-03131218Bg9T9.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Emily Brontë": {
+    "works": [
+      {
+        "title": "Wuthering Heights",
+        "date": "1847",
+        "dateType": "first publication",
+        "source": "https://books.moswrat.com/moswrat.com-03131218Bg9T9.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "George Eliot": {
+    "works": [
+      {
+        "title": "The Mill on the Floss",
+        "date": "1860",
+        "dateType": "publication",
+        "source": "https://www.usm.edu/humanities/documents/comp_exam_reading_list.pdf"
+      },
+      {
+        "title": "Middlemarch",
+        "date": "1871–1872",
+        "dateType": "publication in instalments",
+        "source": "https://books.moswrat.com/moswrat.com-03131218Bg9T9.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Wilkie Collins": {
+    "works": [
+      {
+        "title": "The Woman in White",
+        "date": "1859–1860",
+        "dateType": "serial publication",
+        "source": "https://books.moswrat.com/moswrat.com-03131218Bg9T9.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Robert Louis Stevenson": {
+    "works": [
+      {
+        "title": "Strange Case of Dr Jekyll and Mr Hyde",
+        "date": "1886",
+        "dateType": "publication",
+        "source": "https://books.moswrat.com/moswrat.com-03131218Bg9T9.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Joseph Conrad": {
+    "works": [
+      {
+        "title": "Heart of Darkness",
+        "date": "1899",
+        "dateType": "serial publication",
+        "source": "https://books.moswrat.com/moswrat.com-03131218Bg9T9.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Virginia Woolf": {
+    "works": [
+      {
+        "title": "Mrs Dalloway",
+        "date": "1925",
+        "dateType": "publication",
+        "source": "https://books.moswrat.com/moswrat.com-03131218Bg9T9.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "George Orwell": {
+    "works": [
+      {
+        "title": "Animal Farm",
+        "date": "1945",
+        "dateType": "publication",
+        "source": "https://www.cambridge.org/core/books/the-cambridge-companion-to-english-novelists/C24311B7758149BCF671600B41887117"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
     }
   }
 }
