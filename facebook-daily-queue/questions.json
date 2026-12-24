@@ -137413,6 +137413,806 @@
       "status": "pending"
     },
     {
+      "id": "e9b30cc1ad27f52c65af43cf52bd129a8587f51ce195ceae55c8a4d1224062b7",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 1,
+      "question": "Russian Formalism's concept of ostranenie is most closely associated with:",
+      "options": [
+        "Viktor Shklovsky",
+        "Georg Lukács",
+        "Hans Robert Jauss",
+        "Edward Said"
+      ],
+      "answerIndex": 0,
+      "explanation": "Shklovsky uses ostranenie, or defamiliarisation, for devices that make familiar objects seem strange and renew perception.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ab00a1c67adbbff63d9fb826e941157a79c8630b9244c6dc6ad44c80f90a35ff",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 2,
+      "question": "For the Russian Formalists, literariness refers to:",
+      "options": [
+        "Features that make a verbal work specifically literary",
+        "The author's private intention",
+        "A text's commercial success",
+        "The moral value of its subject"
+      ],
+      "answerIndex": 0,
+      "explanation": "Literariness concerns the devices and properties that distinguish literary language from ordinary discourse.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "98764142fe343741c0f18556c53ed6fd16ad5ce1b7c6952faffbcfdfd48ac8d1",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 3,
+      "question": "In Formalist narratology, fabula refers to:",
+      "options": [
+        "Events in their chronological or causal sequence",
+        "The order in which a narrative presents events",
+        "The narrator's moral judgement",
+        "The reader's biography"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fabula is the reconstructed story sequence; sjuzhet is the arrangement presented by the text.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "851f5444683def6a9801c1f50bc36ea84993af446c9f816f6850bf6b19296fa1",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 4,
+      "question": "Roman Jakobson's model of poetic language foregrounds which function?",
+      "options": [
+        "Poetic function",
+        "Phatic function only",
+        "Referential function only",
+        "Conative function only"
+      ],
+      "answerIndex": 0,
+      "explanation": "The poetic function foregrounds the message for its own sake, drawing attention to its form.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b886dd6c71f926236b5b6d3db13093089b949fdc27be3c89bdd1379b8382096f",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 5,
+      "question": "The distinction between langue and parole was developed by:",
+      "options": [
+        "Ferdinand de Saussure",
+        "Viktor Shklovsky",
+        "Mikhail Bakhtin",
+        "Northrop Frye"
+      ],
+      "answerIndex": 0,
+      "explanation": "Saussure distinguishes the social system of language (langue) from individual acts of speech (parole).",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3eeff56a738c9c07e803e0ddf123b05ea195a4a4670090ae23036b87e408a2b8",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 6,
+      "question": "In Saussurean linguistics, the linguistic sign consists of:",
+      "options": [
+        "Signifier and signified",
+        "Symbol and referent only",
+        "Author and reader",
+        "Text and context"
+      ],
+      "answerIndex": 0,
+      "explanation": "The sign unites a sound-image (signifier) with a concept (signified).",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "add489d205940af68cf6000aad47248380df00cf88906ca204acfb3d3e8851ca",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 7,
+      "question": "Structuralism generally understands meaning as produced through:",
+      "options": [
+        "Relations and differences within a system",
+        "An author's intention alone",
+        "Universal moral rules",
+        "A reader's emotions alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Structuralist analysis studies systems of relations rather than treating elements as self-contained.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9d6e7662a8806f9da4bf864db206456bb427ea21973289bdb9cc6e066e344f74",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 8,
+      "question": "Claude Lévi-Strauss's structural anthropology often examines:",
+      "options": [
+        "Binary oppositions and underlying structures in myth",
+        "The author's handwriting",
+        "The market value of books",
+        "The metre of lyric poetry"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lévi-Strauss analyses recurring structures and oppositions that organise myths and cultural systems.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a83cb692e021233654fd4086255daf451fa8c4399f1c8c0f7b100db18ab2e43f",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 9,
+      "question": "Roland Barthes's Mythologies examines how popular culture:",
+      "options": [
+        "Turns historically produced meanings into apparently natural myths",
+        "Eliminates ideology from signs",
+        "Separates language from society",
+        "Makes all meanings universal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Barthes shows how signs in everyday culture naturalise historically specific ideological meanings.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cb8f9a1300b691eb7966d48ca0fa931e80a6080bc11503d9910c035072f109f5",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 10,
+      "question": "In narratology, focalisation primarily concerns:",
+      "options": [
+        "The perspective through which narrative information is filtered",
+        "The chronological date of publication",
+        "The number of chapters",
+        "The author's nationality"
+      ],
+      "answerIndex": 0,
+      "explanation": "Focalisation asks who perceives or whose knowledge regulates the information supplied.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9979e6a94753c4ddea1810dfae8ed5e9ab07a336de3ecae55d0fc655235789bf",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 11,
+      "question": "Gérard Genette's category of narrative duration compares:",
+      "options": [
+        "Story time with the time or space devoted to narration",
+        "The author's age with the narrator's age",
+        "Publication date with historical period",
+        "Dialogue with stage directions"
+      ],
+      "answerIndex": 0,
+      "explanation": "Duration analyses relations such as scene, summary, pause and ellipsis between story and discourse.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "54e7f270e2e3c8f32af3f207ba04c170eafa2f11d414206d9b0077f41bec2697",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 12,
+      "question": "Analepsis in Genette's narratology means:",
+      "options": [
+        "A flashback to an earlier event",
+        "A flash-forward",
+        "A repeated description",
+        "A change of narrator"
+      ],
+      "answerIndex": 0,
+      "explanation": "Analepsis is a retrospective narrative movement to an earlier point in story time.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3d4b4f9af2267b7edab1c84d225b7290a97b03abaec77b78e82f52cad48405b4",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 13,
+      "question": "The concept of intertextuality is strongly associated with:",
+      "options": [
+        "Julia Kristeva",
+        "Elaine Showalter",
+        "Cleanth Brooks",
+        "Matthew Arnold"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kristeva develops intertextuality to describe how texts absorb and transform other texts and discourses.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5acb2b2d7e30e474953edb572b17386c4d72f993b84363e31c87339ec6b73ee1",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 14,
+      "question": "In Marxist theory, the economic base is conventionally distinguished from the:",
+      "options": [
+        "Superstructure of legal, political and ideological forms",
+        "Unconscious",
+        "Signifier",
+        "Horizon of expectations"
+      ],
+      "answerIndex": 0,
+      "explanation": "The base/superstructure model relates material production to institutions and dominant ideas, though Marxist theorists debate the relation.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c8fc14d5e4de594d80397e590bbff87b8db7b9e421cd65aac309ae5d23e8d4c0",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 15,
+      "question": "The concept of ideology as a system that interpellates individuals is associated with:",
+      "options": [
+        "Louis Althusser",
+        "Raymond Williams",
+        "Terry Eagleton",
+        "Georg Lukács"
+      ],
+      "answerIndex": 0,
+      "explanation": "Althusser describes ideology as addressing or 'hailing' individuals into subject positions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3be1a1407698cc83f1bdc9640236acdaae6a9ff382e248c5eebcef0dd15a6845",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 16,
+      "question": "Gramsci's hegemony refers to:",
+      "options": [
+        "Leadership and consent through which dominance is secured",
+        "Only direct military force",
+        "A purely grammatical structure",
+        "The rejection of popular culture"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hegemony combines leadership and consent, making a social order appear broadly acceptable or common-sensical.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b53e29585c01e364b13bda21cb88962415c2191947b12e64221d1fcb2e003f2c",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 17,
+      "question": "The concept of reification is especially associated with:",
+      "options": [
+        "Georg Lukács",
+        "Jacques Derrida",
+        "Wolfgang Iser",
+        "Homi Bhabha"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lukács analyses how social relations under capitalism take on the appearance of relations between things.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d83f87e7be180609f3c89a5b29928561e7346bdc8445927b1f0eb4211cc37be7",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 18,
+      "question": "Raymond Williams's concept of 'structures of feeling' refers to:",
+      "options": [
+        "Lived, emerging social experiences not yet fully formalised",
+        "A fixed list of literary genres",
+        "A universal grammar",
+        "A reader's physiological response"
+      ],
+      "answerIndex": 0,
+      "explanation": "Structures of feeling name social experience as it is lived and emerging within a historical moment.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5cddde19046cbbe97c97cfad5119988d5b70d0aa70866118f07e67e89d3ec966",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 19,
+      "question": "Freud's term 'condensation' in dream-work describes:",
+      "options": [
+        "Several ideas or chains of association combined in one image",
+        "A memory consciously suppressed by a critic",
+        "A narrative told backwards",
+        "The displacement of a character"
+      ],
+      "answerIndex": 0,
+      "explanation": "Condensation fuses multiple latent thoughts into a single manifest element of a dream.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2b88babfc1eabe9da4a878544186177dc418da90a314001918f2f7a012eb0a9a",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 20,
+      "question": "In Freudian psychoanalysis, the Oedipus complex concerns:",
+      "options": [
+        "A child's unconscious desires and rivalries within the family triangle",
+        "The reader's response to an open ending",
+        "The relation between base and superstructure",
+        "A linguistic binary"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Oedipus complex describes a formative pattern of desire, identification and rivalry in Freud's account.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "76c27d6776f1c02253f5f391dc44321a894e4aea9adc0dbc4293112c9bb08f23",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 21,
+      "question": "Jacques Lacan's mirror stage is associated with the formation of:",
+      "options": [
+        "The ego through identification with an image",
+        "The economic base",
+        "The implied reader",
+        "The author function"
+      ],
+      "answerIndex": 0,
+      "explanation": "The mirror stage describes the child's identification with a seemingly coherent image, shaping the ego.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "eaf08ec2112fa6b1633ab3d6428ea5b470a8bf5417f14c3e02c89dcd0edcb50d",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 22,
+      "question": "In Lacanian theory, the Symbolic order is principally structured by:",
+      "options": [
+        "Language, law and systems of social relations",
+        "Biological instinct alone",
+        "Purely visual images",
+        "The natural environment"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Symbolic is the order of signifiers, law and social structures into which the subject enters.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "064f4cec670241292d7d153a466b50aa2e3d8255a976310963fc5c40e4e0767a",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 23,
+      "question": "For Lacan, desire is understood as:",
+      "options": [
+        "Structured through lack and the signifying chain",
+        "A simple biological need",
+        "A stable possession",
+        "Independent of language"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lacan distinguishes desire from need and links it to lack and the metonymic movement of signification.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "67b59922e5110cdec11bcdfc073e5fb7784cb7b3ef3757a0ead10be03cc62944",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 24,
+      "question": "Simone de Beauvoir's The Second Sex famously argues that:",
+      "options": [
+        "One is not born, but rather becomes, a woman",
+        "Gender is purely biological destiny",
+        "Literature has no relation to power",
+        "All readers share one identity"
+      ],
+      "answerIndex": 0,
+      "explanation": "Beauvoir analyses womanhood as a social and historical becoming rather than a fixed natural essence.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7391be5ae32defbd798750961d9adcbcf39a9992c30a43c65a8d362235d00c2a",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 25,
+      "question": "Elaine Showalter's term gynocriticism describes:",
+      "options": [
+        "The study of women as writers and the history of women's literary production",
+        "The study of male readers only",
+        "A method of textual counting",
+        "A theory of ecological writing"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gynocriticism builds a female-centred framework for studying women writers, traditions and literary cultures.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e9da8a85687de86bb8f37aac8ff11a3959bfb58b9bb9173302231f63d9ee4120",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 26,
+      "question": "The 'madwoman in the attic' is a critical figure associated with:",
+      "options": [
+        "Sandra Gilbert and Susan Gubar",
+        "Cixous and Irigaray",
+        "Iser and Jauss",
+        "Said and Spivak"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gilbert and Gubar examine the ways nineteenth-century women writers negotiate restrictive gender conventions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "33d10b4028fb41b3ffb5d0ba400d3a0c8fcc8669fe4953a3f986dbfa7ba60582",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 27,
+      "question": "Hélène Cixous's concept of écriture féminine calls for:",
+      "options": [
+        "Writing that challenges phallocentric language and thought",
+        "A return to strict neoclassical rules",
+        "The exclusion of the body from writing",
+        "A purely statistical study of texts"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cixous uses écriture féminine to imagine writing that unsettles dominant phallocentric structures.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fcc33a6276a78c378df0f0b225fe1211659d3fba2e2f97fe9216940687d6938d",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 28,
+      "question": "Judith Butler's theory of gender performativity argues that gender is:",
+      "options": [
+        "Produced through repeated, socially regulated acts",
+        "A fixed inner essence expressed without mediation",
+        "Identical to biological sex in every respect",
+        "Chosen once and then unchanged"
+      ],
+      "answerIndex": 0,
+      "explanation": "Performativity describes how repeated acts and norms produce the appearance of a stable gender identity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fecb52932b843f8777aa4f4bc4437a73ef6ff591cf0edb62f8367724660cedb0",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 29,
+      "question": "Laura Mulvey's 'male gaze' analyses:",
+      "options": [
+        "How visual narratives position women as objects of a masculine look",
+        "How readers decode poetry's metre",
+        "How colonial archives classify languages",
+        "How novels represent climate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mulvey's influential essay analyses gendered looking and spectatorship in classical cinema.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8edc99516de1ac9cc827745787289dce95f978375767764e05a00b827b5100c7",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 30,
+      "question": "Wolfgang Iser's implied reader is:",
+      "options": [
+        "A role or set of reading operations anticipated by the text",
+        "The actual author of a novel",
+        "A historical bookseller",
+        "A narrator who knows everything"
+      ],
+      "answerIndex": 0,
+      "explanation": "The implied reader is a textual structure that guides the reader's participation in meaning-making.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3017ed1f4162c72ceedabd846653ddf08fb63a6e41a6a313c787b3ebe9abf569",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 31,
+      "question": "Iser's 'gaps' or blanks in a literary text:",
+      "options": [
+        "Invite readers to connect and complete textual perspectives",
+        "Prove that a text has no structure",
+        "Refer only to missing pages",
+        "Are always printing errors"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gaps prompt readers to form connections and negotiate the text's indeterminacies.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c1fc0152c6dd5738c28896f0608efa66bf47ec16a1fd2be5b4313a872a68d99a",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 32,
+      "question": "Hans Robert Jauss's 'horizon of expectations' concerns:",
+      "options": [
+        "The historically changing assumptions readers bring to works",
+        "The author's private dream life",
+        "The plot's chronological order",
+        "A fixed universal standard of taste"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reception theory studies how readers' historically situated expectations shape a work's reception.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "182894542319fd80ead3acb2c74dee0bc9620e4e809e9fafa2b41a81574b952f",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 33,
+      "question": "Stanley Fish's interpretive communities are groups that:",
+      "options": [
+        "Share strategies and conventions for producing readings",
+        "Share the same nationality necessarily",
+        "Reject all interpretive conventions",
+        "Determine an author's intention"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fish argues that interpretive strategies are socially learned and shape what readers recognise as meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "431f802a7ac4cb8af9e334847a5d1de9fd051feb357303883f7dd291d4fc8aca",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 34,
+      "question": "Derrida's différance suggests that meaning is:",
+      "options": [
+        "Differential and continually deferred",
+        "Fixed by a final dictionary definition",
+        "Guaranteed by authorial intention",
+        "Independent of signs"
+      ],
+      "answerIndex": 0,
+      "explanation": "Différance combines difference and deferral: signs signify through relations and never deliver a final self-present meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "15c8fa095cb4b142192c73965321358a8a9c525f365a2ec5b72dddef4551fcb9",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 35,
+      "question": "Logocentrism names the privileging of:",
+      "options": [
+        "A supposedly present, self-grounding logos or centre of meaning",
+        "The reader's emotional response",
+        "Popular speech over writing",
+        "Historical context over language"
+      ],
+      "answerIndex": 0,
+      "explanation": "Derrida critiques traditions that privilege presence, origin or speech as guarantees of meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "43132bf09cb5b9ca8631a74c4d8d0676932051ffdfb90f1bc6ef31df46f90e4c",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 36,
+      "question": "In deconstruction, a binary opposition is examined to show:",
+      "options": [
+        "Its hierarchy and dependence on what it excludes",
+        "That both terms are always identical",
+        "That one term is historically timeless",
+        "That language has no differences"
+      ],
+      "answerIndex": 0,
+      "explanation": "Deconstructive readings expose how hierarchies depend on unstable exclusions and internal tensions.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2b4bdcddb4b560e6526d6695de98e19de64ca14f8d643a48c218b0f8bfb67f2c",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 37,
+      "question": "An aporia is best described as:",
+      "options": [
+        "An impasse or undecidable tension within an argument or text",
+        "A reliable chronological sequence",
+        "A fixed authorial message",
+        "A type of poetic metre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aporia marks a point where a text's logic encounters an irresolvable difficulty or contradiction.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "87ff9d319339cb56d92be9007b0849fa56ed534debf7603274633eaf51ce7c31",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 38,
+      "question": "Michel Foucault's concept of discourse links knowledge with:",
+      "options": [
+        "Power and historically specific practices",
+        "Only individual intention",
+        "A universal literary canon",
+        "The unconscious alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Foucault examines how discursive practices produce objects of knowledge and are bound up with power.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ffeb72bff9b52495a4f15126f694ac03aa5f854420b66e7043123b1a08702aca",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 39,
+      "question": "In 'The Death of the Author', Roland Barthes shifts emphasis towards:",
+      "options": [
+        "The reader and the plurality of textual meanings",
+        "The author's biography as final authority",
+        "The publisher's marketing plan",
+        "The recovery of a single original intention"
+      ],
+      "answerIndex": 0,
+      "explanation": "Barthes challenges authorial intention as the final source of textual meaning and foregrounds reading.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ee2084ae7b88f6f23cf3540e9c0dd3ad5ba4b46dce37e19516502f584410d61a",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 40,
+      "question": "Edward Said's Orientalism analyses:",
+      "options": [
+        "Western representations that construct the East as an object of knowledge and power",
+        "The formal structure of the sonnet",
+        "The unconscious in family romance",
+        "The history of English metre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Said examines Orientalism as a discourse through which the West represents and exercises authority over the Orient.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "687c2b5286815b912a130508b1786ef4cc104253a60525617449ca50754f2cb5",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 41,
+      "question": "Frantz Fanon's The Wretched of the Earth addresses:",
+      "options": [
+        "Colonialism, decolonisation and the psychological and political effects of violence",
+        "The rules of neoclassical drama",
+        "Reader-response theory",
+        "The ecology of pastoral poetry"
+      ],
+      "answerIndex": 0,
+      "explanation": "Fanon analyses colonial domination and the struggles and transformations involved in decolonisation.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "783588355ed2fbae712eb84a0c0f634bf679be0bf38f298490f1d09b95dd7a2d",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 42,
+      "question": "Gayatri Chakravorty Spivak's essay 'Can the Subaltern Speak?' interrogates:",
+      "options": [
+        "The conditions under which marginalised subjects can be represented and heard",
+        "The origin of the English sonnet",
+        "The relation of plot to character",
+        "The distinction between comedy and tragedy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Spivak questions intellectual representation and the structures that silence or mediate subaltern voices.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4d9d3e948deea22d4ff2ad0e7ef448396426236ee7d592acdbac549c51f93fde",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 43,
+      "question": "Homi Bhabha's hybridity refers to:",
+      "options": [
+        "Cultural forms produced in the ambivalent contact zones of colonial encounter",
+        "A pure and untouched national culture",
+        "A fixed biological category",
+        "A single, stable literary genre"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hybridity unsettles claims to cultural purity and emerges through the negotiation of colonial difference.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2685eeb867e679af52633e5ad2f753e1cbd0e715299a4d4b73b190b0f433ca8c",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 44,
+      "question": "Bhabha's 'mimicry' is characterised by colonial imitation that is:",
+      "options": [
+        "Almost the same, but not quite",
+        "Perfectly identical and politically neutral",
+        "Entirely unrelated to colonial authority",
+        "A form of ecological adaptation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mimicry produces resemblance with difference, making colonial authority both repeatable and unstable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f7ab2e73cb19068010d54d0fe9596f7098c8afb01323502460d00eac0d0bfe47",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 45,
+      "question": "New Historicism is closely associated with:",
+      "options": [
+        "Stephen Greenblatt",
+        "Northrop Frye",
+        "I. A. Richards",
+        "Cleanth Brooks"
+      ],
+      "answerIndex": 0,
+      "explanation": "Greenblatt is a central figure in New Historicism, which reads literary and non-literary texts in historical relation.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "02abf2e2a2875f5befe22bd512708e39c195c65d126b0b7ee76c7c8fb7f69c73",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 46,
+      "question": "Cultural Materialism is particularly associated with critics such as:",
+      "options": [
+        "Jonathan Dollimore and Alan Sinfield",
+        "Jauss and Iser",
+        "Shklovsky and Tynianov",
+        "Genette and Todorov"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dollimore and Sinfield helped develop British Cultural Materialism, attending to institutions, ideology and power.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "631d715fdbb912dee15d2025a0ce8ac22b3dcea36f381257502c51465c4c8c92",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 47,
+      "question": "Cheryll Glotfelty is associated with the institutional development of:",
+      "options": [
+        "Ecocriticism",
+        "Psychoanalytic criticism",
+        "Russian Formalism",
+        "Reception theory"
+      ],
+      "answerIndex": 0,
+      "explanation": "Glotfelty's work helped establish ecocriticism as the study of literature and the physical environment.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e4de0d682adb490eb84753578fd1b495d0f593d4a9a8907bf3fd8d1b360b5933",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 48,
+      "question": "Lawrence Buell's environmental criticism emphasises:",
+      "options": [
+        "How literary texts engage the nonhuman environment and environmental imagination",
+        "The exclusion of setting from interpretation",
+        "Only urban architecture",
+        "The author's unconscious"
+      ],
+      "answerIndex": 0,
+      "explanation": "Buell develops criteria and approaches for reading environmental representation and ecological awareness.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bba23efeda4bda87a0721ffdf2238f9228b79c1c4955a4a08f433b9983c92e15",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 49,
+      "question": "Eve Kosofsky Sedgwick's Epistemology of the Closet is foundational to:",
+      "options": [
+        "Queer theory",
+        "New Criticism",
+        "Classical rhetoric",
+        "Formalism"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sedgwick analyses the cultural organisation of sexuality and the epistemology of the closet.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3f63d68e1c1a39e9d831b04174b017ac68999abbd1d0aebb2d233c9c26de922b",
+      "file": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "number": 50,
+      "question": "The term heteronormativity describes:",
+      "options": [
+        "The institutional privileging of heterosexuality as the presumed norm",
+        "The rejection of all social norms",
+        "A method of narratorial focalisation",
+        "A theory of poetic sound"
+      ],
+      "answerIndex": 0,
+      "explanation": "Heteronormativity treats heterosexual identities and relations as natural or default, marginalising alternatives.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "38699164097dab84ac78be13f041aff444daf1a0d4d6c0e215439bde0f28bb51",
       "file": "ugc-net-june-2025-combined-pyq.html",
       "number": 1,
