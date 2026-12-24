@@ -401,6 +401,46 @@
       "tradition": "East Asia / Korea",
       "language": "Korean",
       "period": "Modern"
+    },
+    "Li Qingzhao": {
+      "tradition": "East Asia / China",
+      "language": "Chinese",
+      "period": "Classical"
+    },
+    "Su Shi": {
+      "tradition": "East Asia / China",
+      "language": "Chinese",
+      "period": "Classical"
+    },
+    "Sei Shōnagon": {
+      "tradition": "East Asia / Japan",
+      "language": "Japanese",
+      "period": "Classical"
+    },
+    "Higuchi Ichiyō": {
+      "tradition": "East Asia / Japan",
+      "language": "Japanese",
+      "period": "Modern"
+    },
+    "Izumi Shikibu": {
+      "tradition": "East Asia / Japan",
+      "language": "Japanese",
+      "period": "Classical"
+    },
+    "Yi Sang": {
+      "tradition": "East Asia / Korea",
+      "language": "Korean",
+      "period": "Modern"
+    },
+    "Kim Sowol": {
+      "tradition": "East Asia / Korea",
+      "language": "Korean",
+      "period": "Modern"
+    },
+    "Taha Hussein": {
+      "tradition": "Arabic literature / Egypt",
+      "language": "Arabic",
+      "period": "Modern"
     }
   }
 }
