@@ -1,9 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 4,
+    "version": 5,
     "updated": "2026-12-24",
-    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work."
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction."
   },
   "Bede": {
     "works": [
@@ -1110,6 +1110,444 @@
         "date": "1929",
         "dateType": "first publication",
         "source": "https://www.slu.edu/arts-and-sciences/english/pdfs/phd-reading-lists-combined.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Langston Hughes": {
+    "works": [
+      {
+        "title": "The Weary Blues",
+        "date": "1926",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      },
+      {
+        "title": "Not Without Laughter",
+        "date": "1930",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      },
+      {
+        "title": "The Big Sea",
+        "date": "1940",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Zora Neale Hurston": {
+    "works": [
+      {
+        "title": "Mules and Men",
+        "date": "1935",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      },
+      {
+        "title": "Their Eyes Were Watching God",
+        "date": "1937",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/classroom-materials/harlem-renaissance/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Claude McKay": {
+    "works": [
+      {
+        "title": "Harlem Shadows",
+        "date": "1922",
+        "dateType": "first publication",
+        "source": "https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/the-beginnings-of-the-harlem-renaissance-overview-and-timeline-of-key-events.7"
+      },
+      {
+        "title": "Home to Harlem",
+        "date": "1928",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Countee Cullen": {
+    "works": [
+      {
+        "title": "Color",
+        "date": "1925",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      },
+      {
+        "title": "The Ballad of the Brown Girl",
+        "date": "1927",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Nella Larsen": {
+    "works": [
+      {
+        "title": "Quicksand",
+        "date": "1928",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      },
+      {
+        "title": "Passing",
+        "date": "1929",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Jessie Redmon Fauset": {
+    "works": [
+      {
+        "title": "There Is Confusion",
+        "date": "1924",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      },
+      {
+        "title": "Plum Bun",
+        "date": "1928",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "James Weldon Johnson": {
+    "works": [
+      {
+        "title": "The Book of American Negro Poetry",
+        "date": "1922",
+        "dateType": "first publication (editor)",
+        "source": "https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/the-beginnings-of-the-harlem-renaissance-overview-and-timeline-of-key-events.7"
+      },
+      {
+        "title": "God’s Trombones",
+        "date": "1927",
+        "dateType": "first publication",
+        "source": "https://guides.osu.edu/harlemrenaissance/bibliography"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "James Baldwin": {
+    "works": [
+      {
+        "title": "Go Tell It on the Mountain",
+        "date": "1953",
+        "dateType": "first publication",
+        "source": "https://www.archives.gov/research/african-americans/black-power/arts"
+      },
+      {
+        "title": "The Fire Next Time",
+        "date": "1963",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Gwendolyn Brooks": {
+    "works": [
+      {
+        "title": "A Street in Bronzeville",
+        "date": "1945",
+        "dateType": "first publication",
+        "source": "https://www.poetryfoundation.org/poets/gwendolyn-brooks"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ralph Ellison": {
+    "works": [
+      {
+        "title": "Invisible Man",
+        "date": "1952",
+        "dateType": "first publication",
+        "source": "https://www.nationalbook.org/books/invisible-man/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Richard Wright": {
+    "works": [
+      {
+        "title": "Native Son",
+        "date": "1940",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Maya Angelou": {
+    "works": [
+      {
+        "title": "I Know Why the Caged Bird Sings",
+        "date": "1969",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/nls/new-materials/book-lists/maya-angelou-author-poet/"
+      },
+      {
+        "title": "Just Give Me a Cool Drink of Water ’fore I Diiie",
+        "date": "1971",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/nls/new-materials/book-lists/maya-angelou-author-poet/"
+      },
+      {
+        "title": "And Still I Rise",
+        "date": "1978",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/nls/new-materials/book-lists/maya-angelou-author-poet/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Toni Morrison": {
+    "works": [
+      {
+        "title": "The Bluest Eye",
+        "date": "1970",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n80131379/toni-morrison/"
+      },
+      {
+        "title": "Song of Solomon",
+        "date": "1977",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n80131379/toni-morrison/"
+      },
+      {
+        "title": "Beloved",
+        "date": "1987",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/item/n80131379/toni-morrison/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Arthur Miller": {
+    "works": [
+      {
+        "title": "Death of a Salesman",
+        "date": "1949",
+        "dateType": "first performance and publication",
+        "source": "https://amplibrary.wvwc.edu/c.php?g=521891&p=3568501"
+      },
+      {
+        "title": "The Crucible",
+        "date": "1953",
+        "dateType": "first performance / publication",
+        "source": "https://egyankosh.ac.in/bitstream/123456789/120527/1/Unit-1.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Tennessee Williams": {
+    "works": [
+      {
+        "title": "The Glass Menagerie",
+        "date": "1944",
+        "dateType": "first performance",
+        "source": "https://egyankosh.ac.in/bitstream/123456789/120527/1/Unit-1.pdf"
+      },
+      {
+        "title": "A Streetcar Named Desire",
+        "date": "1947",
+        "dateType": "first performance",
+        "source": "https://egyankosh.ac.in/bitstream/123456789/120527/1/Unit-1.pdf"
+      },
+      {
+        "title": "Cat on a Hot Tin Roof",
+        "date": "1955",
+        "dateType": "first performance",
+        "source": "https://amplibrary.wvwc.edu/c.php?g=521891&p=3568501"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Lorraine Hansberry": {
+    "works": [
+      {
+        "title": "A Raisin in the Sun",
+        "date": "1959",
+        "dateType": "first performance",
+        "source": "https://egyankosh.ac.in/bitstream/123456789/120527/1/Unit-1.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Edward Albee": {
+    "works": [
+      {
+        "title": "The Zoo Story",
+        "date": "1959",
+        "dateType": "first performance",
+        "source": "https://egyankosh.ac.in/bitstream/123456789/120527/1/Unit-1.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "August Wilson": {
+    "works": [
+      {
+        "title": "Fences",
+        "date": "1985",
+        "dateType": "first performance",
+        "source": "https://www.arts.gov/initiatives/nea-big-read/fences"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "John Steinbeck": {
+    "works": [
+      {
+        "title": "The Grapes of Wrath",
+        "date": "1939",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/exhibits/books-that-shaped-america/exhibititems.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "J. D. Salinger": {
+    "works": [
+      {
+        "title": "The Catcher in the Rye",
+        "date": "1951",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/exhibits/books-that-shaped-america/exhibititems.html"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ursula K. Le Guin": {
+    "works": [
+      {
+        "title": "The Left Hand of Darkness",
+        "date": "1969",
+        "dateType": "first publication",
+        "source": "https://www.ursulakleguin.com/left-hand-of-darkness"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Ralph Waldo Emerson": {
+    "works": [
+      {
+        "title": "Nature",
+        "date": "1836",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/topic/Nature-essay-by-Emerson"
+      },
+      {
+        "title": "Self-Reliance",
+        "date": "1841",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/topic/Self-Reliance"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Frederick Douglass": {
+    "works": [
+      {
+        "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+        "date": "1845",
+        "dateType": "first publication",
+        "source": "https://www.loc.gov/"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Paul Laurence Dunbar": {
+    "works": [
+      {
+        "title": "Lyrics of Lowly Life",
+        "date": "1896",
+        "dateType": "first publication",
+        "source": "https://www.poetryfoundation.org/poets/paul-laurence-dunbar"
       }
     ],
     "awards": {
