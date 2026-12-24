@@ -1,0 +1,180 @@
+{
+  "_meta": {
+    "title": "Sourced author–work register",
+    "version": 1,
+    "updated": "2026-12-24"
+  },
+  "Bede": {
+    "works": [
+      {
+        "title": "Historia ecclesiastica gentis Anglorum (Ecclesiastical History of the English People)",
+        "date": "completed by 731",
+        "dateType": "completion date",
+        "source": "https://academic.oup.com/reference/62337/reference-article-abstract/567251700"
+      }
+    ],
+    "awards": {
+      "label": "Historical context",
+      "note": "Modern literary-award systems postdate Bede; no award is claimed."
+    }
+  },
+  "Geoffrey Chaucer": {
+    "works": [
+      {
+        "title": "The Book of the Duchess",
+        "date": "c. 1368–1372",
+        "dateType": "approximate composition",
+        "source": "https://academic.oup.com/reference/62384/reference-article-abstract/555079874"
+      },
+      {
+        "title": "Troilus and Criseyde",
+        "date": "c. 1380–1388",
+        "dateType": "approximate composition",
+        "source": "https://academic.oup.com/reference/62384/reference-article-abstract/555079874"
+      },
+      {
+        "title": "The Canterbury Tales",
+        "date": "c. 1390–1400",
+        "dateType": "approximate composition",
+        "source": "https://academic.oup.com/reference/62384/reference-article-abstract/555079874"
+      }
+    ],
+    "awards": {
+      "label": "Historical context",
+      "note": "Modern literary-award systems postdate Chaucer; no award is claimed."
+    }
+  },
+  "John Milton": {
+    "works": [
+      {
+        "title": "Areopagitica",
+        "date": "1644",
+        "dateType": "publication",
+        "source": "https://academic.oup.com/edited-volume/34332/chapter/291349569"
+      },
+      {
+        "title": "Paradise Lost",
+        "date": "1667",
+        "dateType": "first publication",
+        "note": "First edition in ten books; twelve-book edition in 1674.",
+        "source": "https://academic.oup.com/edited-volume/34332/chapter/291349569"
+      },
+      {
+        "title": "Paradise Regained",
+        "date": "1671",
+        "dateType": "publication",
+        "source": "https://academic.oup.com/edited-volume/34332/chapter/291349569"
+      },
+      {
+        "title": "Samson Agonistes",
+        "date": "1671",
+        "dateType": "publication",
+        "source": "https://academic.oup.com/edited-volume/34332/chapter/291349569"
+      }
+    ],
+    "awards": {
+      "label": "Historical context",
+      "note": "Modern literary-award systems postdate Milton; no award is claimed."
+    }
+  },
+  "Charles Dickens": {
+    "works": [
+      {
+        "title": "The Pickwick Papers",
+        "date": "1836–1837",
+        "dateType": "monthly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      },
+      {
+        "title": "Oliver Twist",
+        "date": "1837–1839",
+        "dateType": "monthly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      },
+      {
+        "title": "Nicholas Nickleby",
+        "date": "1838–1839",
+        "dateType": "monthly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      },
+      {
+        "title": "David Copperfield",
+        "date": "1849–1850",
+        "dateType": "monthly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      },
+      {
+        "title": "Bleak House",
+        "date": "1852–1853",
+        "dateType": "monthly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      },
+      {
+        "title": "Hard Times",
+        "date": "1854",
+        "dateType": "weekly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      },
+      {
+        "title": "A Tale of Two Cities",
+        "date": "1859",
+        "dateType": "weekly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      },
+      {
+        "title": "Great Expectations",
+        "date": "1860–1861",
+        "dateType": "weekly serial publication",
+        "source": "https://academic.oup.com/reference/62420/reference-article-abstract/556028688"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "This initial register does not yet establish a complete award history."
+    }
+  },
+  "Jane Austen": {
+    "works": [
+      {
+        "title": "Sense and Sensibility",
+        "date": "November 1811",
+        "dateType": "first publication",
+        "source": "https://janeaustensociety.org.uk/jane-austen/the-novels/"
+      },
+      {
+        "title": "Pride and Prejudice",
+        "date": "January 1813",
+        "dateType": "first publication",
+        "source": "https://janeaustensociety.org.uk/jane-austen/the-novels/"
+      },
+      {
+        "title": "Mansfield Park",
+        "date": "May 1814",
+        "dateType": "first publication",
+        "source": "https://janeaustensociety.org.uk/jane-austen/the-novels/"
+      },
+      {
+        "title": "Emma",
+        "date": "December 1815 (title page dated 1816)",
+        "dateType": "first publication",
+        "source": "https://janeaustensociety.org.uk/jane-austen/the-novels/"
+      },
+      {
+        "title": "Northanger Abbey",
+        "date": "December 1817 (title page dated 1818)",
+        "dateType": "posthumous first publication",
+        "source": "https://janeaustensociety.org.uk/jane-austen/the-novels/"
+      },
+      {
+        "title": "Persuasion",
+        "date": "December 1817 (title page dated 1818)",
+        "dateType": "posthumous first publication",
+        "source": "https://janeaustensociety.org.uk/jane-austen/the-novels/"
+      }
+    ],
+    "awards": {
+      "label": "Historical context",
+      "note": "Modern literary-award systems postdate Austen; no award is claimed."
+    }
+  }
+}
