@@ -1,8 +1,9 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 1,
-    "updated": "2026-12-24"
+    "version": 2,
+    "updated": "2026-12-24",
+    "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the source supports the distinction. Award records remain pending unless explicitly documented."
   },
   "Bede": {
     "works": [
@@ -44,6 +45,49 @@
       "note": "Modern literary-award systems postdate Chaucer; no award is claimed."
     }
   },
+  "Edmund Spenser": {
+    "works": [
+      {
+        "title": "The Faerie Queene, Book I",
+        "date": "1590",
+        "dateType": "publication",
+        "source": "https://www.usm.edu/humanities/documents/comp_exam_reading_list.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Christopher Marlowe": {
+    "works": [
+      {
+        "title": "Doctor Faustus",
+        "date": "c. 1592–1593",
+        "dateType": "approximate composition / early performance dating",
+        "note": "The source gives an approximate date range rather than a single first-publication date.",
+        "source": "https://www.usm.edu/humanities/documents/comp_exam_reading_list.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "William Shakespeare": {
+    "works": [
+      {
+        "title": "The Tempest",
+        "date": "c. 1610",
+        "dateType": "approximate composition",
+        "source": "https://www.usm.edu/humanities/documents/comp_exam_reading_list.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
   "John Milton": {
     "works": [
       {
@@ -75,6 +119,200 @@
     "awards": {
       "label": "Historical context",
       "note": "Modern literary-award systems postdate Milton; no award is claimed."
+    }
+  },
+  "William Blake": {
+    "works": [
+      {
+        "title": "Songs of Innocence",
+        "date": "1789",
+        "dateType": "publication",
+        "source": "https://www.plus.ac.at/wp-content/uploads/2021/02/highlighted_2016_Leseliste.pdf"
+      },
+      {
+        "title": "Songs of Experience",
+        "date": "1794",
+        "dateType": "publication",
+        "source": "https://www.plus.ac.at/wp-content/uploads/2021/02/highlighted_2016_Leseliste.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "William Wordsworth": {
+    "works": [
+      {
+        "title": "Lyrical Ballads (with Samuel Taylor Coleridge)",
+        "date": "1798",
+        "dateType": "first publication",
+        "source": "https://www.cambridge.org/core/books/cambridge-history-of-english-romantic-literature/FFFC5325AD8D7A82933D565100DD21C0"
+      },
+      {
+        "title": "The Prelude",
+        "date": "1850",
+        "dateType": "posthumous first publication",
+        "note": "The cited chronology notes composition in 1804–1805.",
+        "source": "https://engines.egr.uh.edu/english-romanticism/poetschronology"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Samuel Taylor Coleridge": {
+    "works": [
+      {
+        "title": "The Rime of the Ancient Mariner (in Lyrical Ballads)",
+        "date": "1798",
+        "dateType": "first publication",
+        "source": "https://engines.egr.uh.edu/english-romanticism/poetschronology"
+      },
+      {
+        "title": "Biographia Literaria",
+        "date": "1817",
+        "dateType": "publication",
+        "source": "https://engines.egr.uh.edu/english-romanticism/poetschronology"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Lord Byron": {
+    "works": [
+      {
+        "title": "Childe Harold’s Pilgrimage",
+        "date": "1812–1818",
+        "dateType": "publication in cantos",
+        "source": "https://www.fadedpage.com/books/20230601/html.php"
+      },
+      {
+        "title": "Don Juan",
+        "date": "1819–1824",
+        "dateType": "serial / cantos publication",
+        "source": "https://www.fadedpage.com/books/20230601/html.php"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Percy Bysshe Shelley": {
+    "works": [
+      {
+        "title": "Prometheus Unbound",
+        "date": "1820",
+        "dateType": "publication",
+        "source": "https://www.plus.ac.at/wp-content/uploads/2021/02/highlighted_2016_Leseliste.pdf"
+      },
+      {
+        "title": "Adonais",
+        "date": "1821",
+        "dateType": "publication",
+        "source": "https://www.fadedpage.com/books/20230601/html.php"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "John Keats": {
+    "works": [
+      {
+        "title": "Endymion",
+        "date": "1818",
+        "dateType": "publication",
+        "source": "https://www.fadedpage.com/books/20230601/html.php"
+      },
+      {
+        "title": "Ode to a Nightingale",
+        "date": "1820",
+        "dateType": "publication",
+        "source": "https://engines.egr.uh.edu/english-romanticism/poetschronology"
+      },
+      {
+        "title": "Ode on a Grecian Urn",
+        "date": "1820",
+        "dateType": "publication",
+        "source": "https://engines.egr.uh.edu/english-romanticism/poetschronology"
+      },
+      {
+        "title": "To Autumn",
+        "date": "1820",
+        "dateType": "publication",
+        "source": "https://www.plus.ac.at/wp-content/uploads/2021/02/highlighted_2016_Leseliste.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Alfred, Lord Tennyson": {
+    "works": [
+      {
+        "title": "Poems",
+        "date": "1842",
+        "dateType": "publication",
+        "source": "https://victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "In Memoriam A.H.H.",
+        "date": "1850",
+        "dateType": "publication",
+        "source": "https://www.plus.ac.at/wp-content/uploads/2021/02/highlighted_2016_Leseliste.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Robert Browning": {
+    "works": [
+      {
+        "title": "Dramatic Lyrics",
+        "date": "1842",
+        "dateType": "publication",
+        "source": "https://victorianweb.org/vn/littime.html"
+      },
+      {
+        "title": "The Ring and the Book",
+        "date": "1868–1869",
+        "dateType": "publication in volumes",
+        "source": "https://www.fadedpage.com/books/20230601/html.php"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Thomas Hardy": {
+    "works": [
+      {
+        "title": "Far from the Madding Crowd",
+        "date": "1874",
+        "dateType": "serial and volume publication",
+        "note": "Serialized January–December 1874; issued in two volumes in November 1874.",
+        "source": "https://academic.oup.com/oxford-dnb/entry/10.1093/ref:odnb/33706"
+      },
+      {
+        "title": "Tess of the d’Urbervilles",
+        "date": "1891",
+        "dateType": "publication",
+        "source": "https://www.es.ruhr-uni-bochum.de/es/mam/reading_list_19th_century.pdf"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
     }
   },
   "Charles Dickens": {
