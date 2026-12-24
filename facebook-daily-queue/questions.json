@@ -134213,6 +134213,806 @@
       "status": "pending"
     },
     {
+      "id": "17d9fc7e6c78a138f22ac801d56b4c7d01a8b8b61c588f3abf35affe4efc6aed",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 1,
+      "question": "Which metrical foot consists of an unstressed syllable followed by a stressed syllable?",
+      "options": [
+        "Trochee",
+        "Iamb",
+        "Dactyl",
+        "Spondee"
+      ],
+      "answerIndex": 1,
+      "explanation": "An iamb has the pattern unstressed–stressed (˘ ´), as in ‘reLAX’.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8a5312198e05849543e447bdac0185d622215c4c3f7f3756afc3a37ef4592723",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 2,
+      "question": "A trochaic foot is best represented as:",
+      "options": [
+        "´ ˘",
+        "˘ ´",
+        "´ ´",
+        "˘ ˘"
+      ],
+      "answerIndex": 0,
+      "explanation": "A trochee begins with a stressed syllable followed by an unstressed syllable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "03e319076219234647065ae2f85b84695cb1a617d48f48f8ede9edfcfec5e6dc",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 3,
+      "question": "Which foot contains one stressed syllable followed by two unstressed syllables?",
+      "options": [
+        "Anapaest",
+        "Dactyl",
+        "Amphibrach",
+        "Spondee"
+      ],
+      "answerIndex": 1,
+      "explanation": "A dactyl follows the pattern stressed–unstressed–unstressed.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "26c40ffcd8b5c40c594f694495870509c360aad7ee9491a925239b85d7c74d41",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 4,
+      "question": "An anapaest consists of:",
+      "options": [
+        "´ ˘ ˘",
+        "˘ ´ ˘",
+        "˘ ˘ ´",
+        "´ ´"
+      ],
+      "answerIndex": 2,
+      "explanation": "An anapaest has two unstressed syllables followed by a stressed syllable.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "69683eee9a7e81c46b06354d71d9853f70bc537d311da3dcbc3cfb4cdebbf3bb",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 5,
+      "question": "A line of iambic pentameter normally contains:",
+      "options": [
+        "Four iambic feet",
+        "Five iambic feet",
+        "Six iambic feet",
+        "Seven iambic feet"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pentameter indicates five metrical feet; iambic pentameter is a common English verse line.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a066067f992cd0560efdf890839e575724b6c1d80de06fd2cb0aaee9a4557edd",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 6,
+      "question": "Blank verse is:",
+      "options": [
+        "Unrhymed iambic pentameter",
+        "Rhymed iambic tetrameter",
+        "Unrhymed trochaic trimeter",
+        "Free verse with regular rhyme"
+      ],
+      "answerIndex": 0,
+      "explanation": "Blank verse is unrhymed iambic pentameter, widely used in English drama and poetry.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "629ee3e40a546829dc017d6ac710d7cadccb7ddb1427cc070b38cbc57adb3f54",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 7,
+      "question": "The heroic couplet consists of:",
+      "options": [
+        "Two rhyming lines of iambic pentameter",
+        "Two unrhymed lines of tetrameter",
+        "Four lines of alternating rhyme",
+        "A pair of alexandrines"
+      ],
+      "answerIndex": 0,
+      "explanation": "The heroic couplet is a rhyming pair of iambic pentameter lines, prominent in Restoration and Augustan poetry.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cf72e772fe8b0d78cffb1fae86e0b582858c6d64bfcdd81e022255bfb2a9eccf",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 8,
+      "question": "Enjambment occurs when:",
+      "options": [
+        "A line ends with a full stop",
+        "A sentence or phrase runs beyond the line ending",
+        "A poem repeats its opening stanza",
+        "A rhyme is deliberately omitted"
+      ],
+      "answerIndex": 1,
+      "explanation": "Enjambment carries syntax or sense across a verse-line boundary without a terminal pause.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "77f56ec7f5c72aadb17a2323f8aa849123cd443e9fbb5c16e6da8ec5c775cb21",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 9,
+      "question": "A caesura is:",
+      "options": [
+        "A pause within a line of verse",
+        "A repeated end rhyme",
+        "A stanza of six lines",
+        "A substitution of a foot"
+      ],
+      "answerIndex": 0,
+      "explanation": "A caesura is a pause or break within a poetic line, often marked by punctuation or syntax.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a30535a6a53d3dd0a58878f2e22ac3099eef72af5c134ca8a9129646ca1e9c3e",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 10,
+      "question": "The rhyme scheme of a Shakespearean sonnet is usually:",
+      "options": [
+        "ABBA ABBA CDE CDE",
+        "ABAB CDCD EFEF GG",
+        "AABB CCDD EEFF GG",
+        "ABAB BCBC CDCD EE"
+      ],
+      "answerIndex": 1,
+      "explanation": "The English or Shakespearean sonnet uses three quatrains and a closing couplet.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ff324e4b0f49f0787bf98b5bcf744019e920a7dcdbd4c63ab4320c2e9188a28d",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 11,
+      "question": "The octave of a conventional Petrarchan sonnet commonly follows:",
+      "options": [
+        "ABAB CDCD",
+        "AABB CCDD",
+        "ABBA ABBA",
+        "ABCB DEFE"
+      ],
+      "answerIndex": 2,
+      "explanation": "The Petrarchan octave commonly follows ABBA ABBA; sestet patterns vary.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e1e7274e6f6347793a5ff3c389d62b643f41435d3540c7a6fa682fa37711cf7b",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 12,
+      "question": "The volta in a sonnet refers to:",
+      "options": [
+        "A change or turn in thought",
+        "The final rhyme",
+        "A repeated refrain",
+        "A metrical substitution"
+      ],
+      "answerIndex": 0,
+      "explanation": "The volta is the rhetorical or conceptual turn, often between octave and sestet or before the closing couplet.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0d4dd7b5224085f9531e4a8c6270e0a66b1d8e23f2a12e5f60107dc8ca821f75",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 13,
+      "question": "A Spenserian sonnet is distinguished by:",
+      "options": [
+        "A closing couplet only",
+        "Interlocking quatrain rhymes ABAB BCBC CDCD EE",
+        "An octave of ABBA ABBA",
+        "Fourteen unrhymed lines"
+      ],
+      "answerIndex": 1,
+      "explanation": "Spenser’s pattern links the quatrains through interlocking rhymes: ABAB BCBC CDCD EE.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1990ddf954909f81574110d31e5dccf111c17186577e8a47f927860e9621db8a",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 14,
+      "question": "Which form is traditionally a lament for the dead?",
+      "options": [
+        "Ode",
+        "Pastoral",
+        "Elegy",
+        "Epigram"
+      ],
+      "answerIndex": 2,
+      "explanation": "An elegy is a poem of mourning or reflection on death and loss.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e6042796b433911fe93338325ae7b6f6564a265061eaf9132d1e5c49493f18b2",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 15,
+      "question": "A Pindaric ode is traditionally associated with:",
+      "options": [
+        "A triadic structure of strophe, antistrophe and epode",
+        "Fourteen lines and a couplet",
+        "A refrain after every two lines",
+        "A fixed ballad stanza"
+      ],
+      "answerIndex": 0,
+      "explanation": "The classical Pindaric ode uses triadic movement: strophe, antistrophe and epode.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fba70c1191375af82474aee68f01ae7f708aea8aec2063f1f9809f7507bcf84b",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 16,
+      "question": "A ballad stanza commonly alternates:",
+      "options": [
+        "Iambic pentameter and trimeter in every line",
+        "Four lines with alternating tetrameter and trimeter",
+        "Six lines of heroic couplets",
+        "Three lines of equal length"
+      ],
+      "answerIndex": 1,
+      "explanation": "The common ballad stanza has four lines, often alternating iambic tetrameter and trimeter, with ABCB or similar rhyme.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "dc348f0399efc3887e56753da969f8e1d9e1bf6e5c8ce2489ae105cc34ce233a",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 17,
+      "question": "A villanelle is characterised by:",
+      "options": [
+        "Five tercets and a quatrain with two recurring refrains",
+        "Seven unrhymed stanzas",
+        "A fourteen-line structure",
+        "A sequence of heroic couplets"
+      ],
+      "answerIndex": 0,
+      "explanation": "The traditional villanelle has five tercets and a final quatrain, with two refrains and repeated rhyme sounds.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4876e790a7c30f70ec8d3e1666cfcfde01e1b83a305f21f0980352081f4813e6",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 18,
+      "question": "A sestina is organised through:",
+      "options": [
+        "Six-line stanzas and recurring end-words in changing order",
+        "Seven syllables in each line",
+        "A refrain repeated at the start of every stanza",
+        "Couplets in iambic pentameter"
+      ],
+      "answerIndex": 0,
+      "explanation": "A sestina uses six end-words rotated through six six-line stanzas, followed by a three-line envoi.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d7703f974341bd3c710885a93722cac8f788746ddc522c32c9d2a23bc28ae745",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 19,
+      "question": "The term ‘conceit’ in metaphysical poetry refers to:",
+      "options": [
+        "An extended and often ingenious comparison",
+        "A repeated consonant sound",
+        "A fixed stanza pattern",
+        "A narrative interruption"
+      ],
+      "answerIndex": 0,
+      "explanation": "A metaphysical conceit develops an elaborate, intellectually surprising comparison.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6ae8cd7f2773e2005149581e20c590628e0a3f1a388db873951374b627a7b328",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 20,
+      "question": "Who wrote ‘The Flea’?",
+      "options": [
+        "George Herbert",
+        "John Donne",
+        "Andrew Marvell",
+        "Richard Crashaw"
+      ],
+      "answerIndex": 1,
+      "explanation": "John Donne’s ‘The Flea’ turns a small insect into an elaborate erotic argument.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "522ef2a909b43399c04f5432899d4100c1c38fa2d9a5c3f18b01faf18db098c7",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 21,
+      "question": "‘To His Coy Mistress’ is by:",
+      "options": [
+        "Andrew Marvell",
+        "John Donne",
+        "Henry Vaughan",
+        "Abraham Cowley"
+      ],
+      "answerIndex": 0,
+      "explanation": "Marvell’s poem uses the carpe diem argument, compressed time and persuasive wit.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7c84dc896c42c9622ae3bb6862e29208d8de67df949baf0e6e6b7757ef1a785b",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 22,
+      "question": "The phrase ‘metaphysical poets’ was famously used as a critical category by:",
+      "options": [
+        "Samuel Johnson",
+        "T. S. Eliot",
+        "John Dryden",
+        "Matthew Arnold"
+      ],
+      "answerIndex": 0,
+      "explanation": "Samuel Johnson discussed the metaphysical poets in his Life of Cowley, though the category was later reshaped by modern critics.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5ccc05d99b30d4ca7e6cc1f1bc0a8af2f2421e365b1ad0b4675e2caf9ca6ba75",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 23,
+      "question": "Who wrote The Faerie Queene?",
+      "options": [
+        "Philip Sidney",
+        "Edmund Spenser",
+        "John Milton",
+        "Michael Drayton"
+      ],
+      "answerIndex": 1,
+      "explanation": "Edmund Spenser’s The Faerie Queene is an unfinished allegorical epic.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6eb43a00258a00c52e21344dfb3d4d8a529d5092fd6714ce1914a5adf53ef640",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 24,
+      "question": "The Spenserian stanza consists of:",
+      "options": [
+        "Eight pentameter lines and a final alexandrine",
+        "Seven lines of iambic pentameter",
+        "Four lines with alternate rhyme",
+        "Ten lines of blank verse"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Spenserian stanza has nine lines: eight iambic pentameters and a final alexandrine, rhyming ABABBCBCC.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9b3fae805139a2fceb3e46345a9f907912293b8ea4ab07dbc42148433389d694",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 25,
+      "question": "Paradise Lost is written primarily in:",
+      "options": [
+        "Heroic couplets",
+        "Blank verse",
+        "Ottava rima",
+        "Terza rima"
+      ],
+      "answerIndex": 1,
+      "explanation": "Milton chose unrhymed iambic pentameter, or blank verse, for Paradise Lost.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "f8bff229819476935a9a324a9225548d8697bd9f15f69eab7f648fb66f5dc9f5",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 26,
+      "question": "Who wrote ‘Lycidas’?",
+      "options": [
+        "John Milton",
+        "John Dryden",
+        "Alexander Pope",
+        "Thomas Gray"
+      ],
+      "answerIndex": 0,
+      "explanation": "Milton’s ‘Lycidas’ is a pastoral elegy mourning Edward King.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3321c8affac8a8cb72705d44f138702cec3b267ad3118c4f97ade0e7dc342c93",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 27,
+      "question": "‘The Rape of the Lock’ is best described as:",
+      "options": [
+        "A mock-heroic poem",
+        "A tragic epic",
+        "A pastoral elegy",
+        "A verse drama"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pope’s mock-heroic poem applies epic conventions to a trivial social quarrel.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "137d0d08a1e269f4787b57dbc6978b69372df3c91c3f1b04941c26182c1e8235",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 28,
+      "question": "Which poet is associated with the phrase ‘poetry is the spontaneous overflow of powerful feelings’?",
+      "options": [
+        "S. T. Coleridge",
+        "William Wordsworth",
+        "John Keats",
+        "P. B. Shelley"
+      ],
+      "answerIndex": 1,
+      "explanation": "Wordsworth’s Preface to Lyrical Ballads defines poetry through spontaneous feeling recollected in tranquillity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "61c40783f8a2df04443b4eddf19584178692f3f14230c31a0373ed004cbc7de9",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 29,
+      "question": "The Preface to Lyrical Ballads (1800/1802) is chiefly associated with:",
+      "options": [
+        "Wordsworth",
+        "Byron",
+        "Shelley",
+        "Blake"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wordsworth’s Preface articulates key Romantic principles about ordinary life, poetic language and emotion.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "0883b3f8f39540048bd4f1aa9f40219fcf847bdb213a8dac1fa44c6ec820ee1e",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 30,
+      "question": "Biographia Literaria, including the distinction between primary and secondary imagination, was written by:",
+      "options": [
+        "William Wordsworth",
+        "S. T. Coleridge",
+        "William Hazlitt",
+        "Charles Lamb"
+      ],
+      "answerIndex": 1,
+      "explanation": "Coleridge develops his account of imagination and fancy in Biographia Literaria (1817).",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b4d3fd8bc3d0dab388b3b4f336eabe07b7c19caa924d3f20acf0baa6288ac5a9",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 31,
+      "question": "Who wrote ‘Ode to the West Wind’?",
+      "options": [
+        "John Keats",
+        "Lord Byron",
+        "P. B. Shelley",
+        "William Blake"
+      ],
+      "answerIndex": 2,
+      "explanation": "Shelley’s ode uses the west wind as a force of destruction, preservation and renewal.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1a4405e7a8ee1592057ab0ef759adc1d4f44518f750766e6fc265f656797599a",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 32,
+      "question": "‘Negative capability’ is a phrase associated with:",
+      "options": [
+        "John Keats",
+        "William Wordsworth",
+        "S. T. Coleridge",
+        "Lord Byron"
+      ],
+      "answerIndex": 0,
+      "explanation": "Keats describes negative capability as remaining in uncertainties without irritable reaching after fact and reason.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "718021918f9396f9bcb3dcc096d50a229ed408342577e4e5deb9183211caa335",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 33,
+      "question": "Who wrote ‘My Last Duchess’?",
+      "options": [
+        "Alfred Tennyson",
+        "Robert Browning",
+        "Matthew Arnold",
+        "Dante Gabriel Rossetti"
+      ],
+      "answerIndex": 1,
+      "explanation": "Browning’s dramatic monologue reveals the Duke’s character through his speech about the Duchess.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "51868bd95581b5c665bf2f5fe696501724eaf3b375a522620fb3df0e8ebf9de5",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 34,
+      "question": "‘Dover Beach’ is written by:",
+      "options": [
+        "Matthew Arnold",
+        "Alfred Tennyson",
+        "Robert Browning",
+        "Gerard Manley Hopkins"
+      ],
+      "answerIndex": 0,
+      "explanation": "Arnold’s ‘Dover Beach’ reflects religious doubt and the retreat of the ‘Sea of Faith’.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b5960a046572e20617ac881129d0534887f2fdbc8a36b76ca1386dfc211564a0",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 35,
+      "question": "Sprung rhythm is particularly associated with:",
+      "options": [
+        "Gerard Manley Hopkins",
+        "Algernon Swinburne",
+        "Dante Gabriel Rossetti",
+        "Thomas Hardy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hopkins developed sprung rhythm, counting stressed syllables while allowing variable unstressed syllables.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "710b573a3d31d5d4b4a111c73a21b644af06a34ee23743ab4532cd6a7fd9adf5",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 36,
+      "question": "The term ‘objective correlative’ was popularised by T. S. Eliot in:",
+      "options": [
+        "Tradition and the Individual Talent",
+        "Hamlet and His Problems",
+        "The Metaphysical Poets",
+        "The Function of Criticism"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eliot’s essay ‘Hamlet and His Problems’ defines the objective correlative as a set of objects, situation or events evoking an emotion.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "611d62347ab4625aeb42a1b4e68668496796b1b04f7073619976faf9dd3db2b3",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 37,
+      "question": "The Imagist principles are strongly associated with:",
+      "options": [
+        "Ezra Pound",
+        "W. H. Auden",
+        "Dylan Thomas",
+        "Philip Larkin"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ezra Pound helped formulate Imagist principles, including direct treatment and economy of language.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "61f373f8ca08d994085a748da735b40ea3080b7a39aaa7bb9587901d771e0799",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 38,
+      "question": "The Waste Land was first published in 1922 in:",
+      "options": [
+        "The Criterion and The Dial",
+        "Poetry and The Egoist",
+        "The Little Review and Blast",
+        "The Athenaeum and The Nation"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Waste Land appeared in The Criterion in London and The Dial in New York in 1922.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6b753577f98b0455f262f07dca1123ab51205635e26f6f98f21cbd70e445fc74",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 39,
+      "question": "‘Make it new’ is a maxim associated with:",
+      "options": [
+        "T. S. Eliot",
+        "Ezra Pound",
+        "W. B. Yeats",
+        "Wallace Stevens"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ezra Pound adopted ‘Make it new’ as a modernist slogan, drawing on a phrase associated with Chinese antiquity.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "e2d0bb8718d5a6d7d91a5f495442766a89a5559f87dd5ca1516b612cd281f8ec",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 40,
+      "question": "Who wrote ‘The Second Coming’?",
+      "options": [
+        "W. B. Yeats",
+        "T. S. Eliot",
+        "W. H. Auden",
+        "Dylan Thomas"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yeats’s ‘The Second Coming’ (1920) imagines historical disintegration through the gyre and the rough beast.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a312b6f614711137bab762706cbfeae1cda643549388d397d081f20ee2685958",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 41,
+      "question": "‘Musee des Beaux Arts’ was written by:",
+      "options": [
+        "Stephen Spender",
+        "W. H. Auden",
+        "Louis MacNeice",
+        "C. Day-Lewis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Auden’s poem reflects on the ordinary continuation of life amid individual suffering.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "18bff4c1698b600052cf117061d9b9d56d28f70a60b7d0fd77d3c71504715762",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 42,
+      "question": "‘Do not go gentle into that good night’ is a:",
+      "options": [
+        "Villanelle",
+        "Sestina",
+        "Ode",
+        "Sonnet sequence"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dylan Thomas’s poem is a villanelle, using two refrains and recurring rhyme.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "111495b67247a8ec32c9b05748babe2acdf29c6d6687110c0e272ac324a7d81c",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 43,
+      "question": "‘The Love Song of J. Alfred Prufrock’ is narrated by:",
+      "options": [
+        "An omniscient third-person narrator",
+        "A first-person dramatic speaker",
+        "A chorus of citizens",
+        "An anonymous balladeer"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eliot’s poem uses a first-person dramatic speaker whose monologue exposes hesitation and self-consciousness.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4b22b49579e4e1612d39d800daf660e41d7043351050b62b1b7a617520c4312b",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 44,
+      "question": "Which Indian English poet wrote ‘An Introduction’?",
+      "options": [
+        "Kamala Das",
+        "Toru Dutt",
+        "Sarojini Naidu",
+        "Eunice de Souza"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kamala Das’s ‘An Introduction’ explores language, identity, gender and poetic self-assertion.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8522eabc3a45de726b3c0a83de10b3fbf5e816a97a5d8519c1570c99ba684eb3",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 45,
+      "question": "‘Our Casuarina Tree’ was written by:",
+      "options": [
+        "Sarojini Naidu",
+        "Toru Dutt",
+        "Kamala Das",
+        "Moniza Alvi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Toru Dutt’s poem combines memory, loss and the symbolic presence of the casuarina tree.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7d0e7348d949a399beebc066e3af57e18b1dd166001da202535b9e9c0b3c6beb",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 46,
+      "question": "Who wrote ‘The Bangle Sellers’?",
+      "options": [
+        "Toru Dutt",
+        "Kamala Das",
+        "Sarojini Naidu",
+        "Nissim Ezekiel"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sarojini Naidu’s poem presents the bangles as symbols associated with stages of women’s lives.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ed204ec0054bd7f26ccb53f85830a49ebab37b51b95f0e163c7ffd12ff236b5d",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 47,
+      "question": "‘Night of the Scorpion’ is a poem by:",
+      "options": [
+        "Nissim Ezekiel",
+        "A. K. Ramanujan",
+        "Jayanta Mahapatra",
+        "Arun Kolatkar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ezekiel’s poem examines a family and village response to a scorpion sting with irony and compassion.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3ef4141a789d20cabf67ba84913819289ed2ce2d05b4aac8bbd5b50aedfa569a",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 48,
+      "question": "‘An Old Woman’ appears in which collection by Arun Kolatkar?",
+      "options": [
+        "Jejuri",
+        "The Descendants",
+        "A Country Without a Post Office",
+        "The Golden Threshold"
+      ],
+      "answerIndex": 0,
+      "explanation": "‘An Old Woman’ is from Kolatkar’s Jejuri, a sequence engaging with pilgrimage, faith and perception.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "76416e41b236c92df93f02e6004d5613cb8aa5eb3a2923ceb108a2531ea4ad4b",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 49,
+      "question": "‘Hunger’ is a well-known poem by:",
+      "options": [
+        "Keki N. Daruwalla",
+        "Jayanta Mahapatra",
+        "Dom Moraes",
+        "A. K. Ramanujan"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mahapatra’s ‘Hunger’ confronts poverty, exploitation and sexual vulnerability in coastal Odisha.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "490c8bb2f979975d056191f05806bb9b4e49e07a7662de6d9a5ce8060839954f",
+      "file": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "number": 50,
+      "question": "Which term describes a poem whose speaker is distinct from the poet?",
+      "options": [
+        "Persona",
+        "Prosody",
+        "Metonymy",
+        "Anaphora"
+      ],
+      "answerIndex": 0,
+      "explanation": "A persona is the constructed speaking voice or role adopted by a poet; it should not automatically be equated with the author.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "38699164097dab84ac78be13f041aff444daf1a0d4d6c0e215439bde0f28bb51",
       "file": "ugc-net-june-2025-combined-pyq.html",
       "number": 1,
