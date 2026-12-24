@@ -80,4 +80,4 @@ const Q=[
 ["Kabir's verses are strongly associated with which form?","Vachana","Doha / sakhi","Epic blank verse","Sonnets",1]
 ];
 function build(){ $("quiz").innerHTML=Q.map((q,i)=>'<div class="quizq"><b>'+(i+1)+'. '+q[0]+'</b>'+q.slice(1,5).map((v,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+'. '+v+'</label>').join("")+'</div>').join("");$("score").textContent=""}build();$("check").onclick=()=>{let s=0;Q.forEach((q,i)=>{let v=document.querySelector('input[name="q'+i+'"]:checked');if(v&&Number(v.value)===q[5])s++});$("score").textContent="Your score: "+s+" / "+Q.length+". "+(s>=9?"Excellent recall.":s>=7?"Strong work—revise the missed poets.":"Revisit the language and chronology anchors, then try again.")};$("again").onclick=build;
-</script></body></html>
+</script><script src="../assets/literary-thumbnails.js" defer></script></body></html>
