@@ -1,7 +1,7 @@
 {
   "_meta": {
     "title": "Sourced author–work register",
-    "version": 14,
+    "version": 15,
     "updated": "2026-12-24",
     "scopeNote": "Dates distinguish first publication, serial publication, approximate composition, and posthumous publication where the cited source supports the distinction. Award records remain pending unless explicitly documented. American literature entries added in a separate chronological batch; source links identify the bibliographic evidence used for each dated work. Further American entries extend coverage to the Harlem Renaissance, African American writing, modern drama, and later fiction. Indian literature entries include Indian writing in English and selected major works in Bengali, Hindi, and Kannada; language and edition distinctions should be expanded in subsequent editorial passes. World literature expansion adds selected classical Greek and Roman, Persian, Japanese, Chinese, European, African, Latin American, and Caribbean writers. Original-language titles and translation distinctions are noted where verified; approximate ancient composition and performance dates are labelled as such. Further world-literature entries extend Japanese, Latin American, Portuguese, Arabic, African, Caribbean, New Zealand, German and Irish modern writing; documented Nobel and Booker awards are linked to prize records. Additional World Literature entries added in a sourced expansion; first-publication dates are used where bibliographies document original editions. Expanded with Korean, Filipino, Indonesian and Indigenous North American literary authors; original-language publication dates are distinguished from English translation dates where sources document them."
   },
@@ -4050,6 +4050,172 @@
         "dateType": "serial publication",
         "source": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/memories-of-korean-modernity-yi-kwangsus-the-heartless-and-new-perspectives-in-colonial-alterity/F551F1B85E772EE002839843DCF774CB",
         "note": "Serialised in Maeil Sinbo from 1 January to 14 June 1917; first book edition appeared in 1918."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Li Qingzhao": {
+    "works": [
+      {
+        "title": "Shuyu ci (Collected Lyrics)",
+        "date": "12th century",
+        "dateType": "poems composed; later collected",
+        "source": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/li-qingzhao-and-her-lyric-poetry/"
+      },
+      {
+        "title": "Jinshi lu (Records on Metal and Stone)",
+        "date": "12th century",
+        "dateType": "collaborative scholarly work; completed c.1145",
+        "source": "https://www.britannica.com/biography/Li-Qingzhao"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical poet; modern literary awards are not applicable."
+    }
+  },
+  "Su Shi": {
+    "works": [
+      {
+        "title": "Former Ode on the Red Cliffs",
+        "date": "1082",
+        "dateType": "composition",
+        "source": "https://www.britannica.com/biography/Su-Shi"
+      },
+      {
+        "title": "Later Ode on the Red Cliffs",
+        "date": "1082",
+        "dateType": "composition",
+        "source": "https://www.britannica.com/biography/Su-Shi"
+      },
+      {
+        "title": "Dongpo yuefu (Lyrics of Su Dongpo)",
+        "date": "11th century",
+        "dateType": "poems composed; posthumous collection",
+        "source": "https://www.britannica.com/biography/Su-Shi"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical poet and essayist; modern literary awards are not applicable."
+    }
+  },
+  "Sei Shōnagon": {
+    "works": [
+      {
+        "title": "Makura no sōshi (The Pillow Book)",
+        "date": "c.993–1001",
+        "dateType": "approximate composition",
+        "source": "https://libraryguides.bennington.edu/courtly/shonagon",
+        "note": "The surviving manuscript traditions differ in arrangement; no authorial first edition survives."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical author; modern literary awards are not applicable."
+    }
+  },
+  "Higuchi Ichiyō": {
+    "works": [
+      {
+        "title": "Takekurabe (Growing Up)",
+        "date": "1895–1896",
+        "dateType": "serial publication",
+        "source": "https://researchguides.library.wisc.edu/japanstudies/literature",
+        "note": "Serialised in the literary magazine Bungakukai."
+      },
+      {
+        "title": "Nigorie (Troubled Waters)",
+        "date": "1895",
+        "dateType": "first publication",
+        "source": "https://researchguides.library.wisc.edu/japanstudies/literature"
+      },
+      {
+        "title": "Jūsan'ya (The Thirteenth Night)",
+        "date": "1895",
+        "dateType": "first publication",
+        "source": "https://researchguides.library.wisc.edu/japanstudies/literature"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical author; modern literary awards are not applicable."
+    }
+  },
+  "Izumi Shikibu": {
+    "works": [
+      {
+        "title": "Izumi Shikibu nikki (The Izumi Shikibu Diary)",
+        "date": "c.1003",
+        "dateType": "approximate composition",
+        "source": "https://www.gayerowley.com/teaching/women-writers-bibliography/"
+      },
+      {
+        "title": "Gojusshu waka (Fifty-Poem Sequence)",
+        "date": "early 11th century",
+        "dateType": "composition",
+        "source": "https://doi.org/10.5195/jll.2020.15"
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical poet; modern literary awards are not applicable."
+    }
+  },
+  "Yi Sang": {
+    "works": [
+      {
+        "title": "Crow's Eye View (Ogamdo)",
+        "date": "1934",
+        "dateType": "serial publication",
+        "source": "https://library.ltikorea.or.kr/originalworks/101798",
+        "note": "A sequence of poems first published in the newspaper Chosun Ilbo."
+      },
+      {
+        "title": "Wings (Nalgae)",
+        "date": "1936",
+        "dateType": "first publication",
+        "source": "https://library.ltikorea.or.kr/originalworks/101799",
+        "note": "Modernist short story."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "A complete award history has not yet been established in this register."
+    }
+  },
+  "Kim Sowol": {
+    "works": [
+      {
+        "title": "Azaleas (Jindallaekkot)",
+        "date": "1925",
+        "dateType": "first publication",
+        "source": "https://library.ltikorea.or.kr/originalworks/101634",
+        "note": "Poetry collection."
+      }
+    ],
+    "awards": {
+      "label": "Award research pending",
+      "note": "Historical poet; modern literary awards are not applicable."
+    }
+  },
+  "Taha Hussein": {
+    "works": [
+      {
+        "title": "Al-Ayyām (The Days)",
+        "date": "1929–1947",
+        "dateType": "serial and book publication",
+        "source": "https://www.britannica.com/biography/Taha-Husayn",
+        "note": "Autobiography published in successive parts; the first volume appeared in 1929."
+      },
+      {
+        "title": "Mustaqbal al-thaqāfa fī Miṣr (The Future of Culture in Egypt)",
+        "date": "1938",
+        "dateType": "first publication",
+        "source": "https://www.britannica.com/biography/Taha-Husayn"
       }
     ],
     "awards": {
