@@ -49,4 +49,4 @@ function finish(){if(done)return;done=true;clearInterval(clock);let score=0,answ
 function start(){done=false;left=1800;render();tick();document.getElementById('result').style.display='none';document.getElementById('submit').disabled=false;clearInterval(clock);clock=setInterval(()=>{left--;tick();if(left<=0)finish();},1000);}
 document.getElementById('submit').addEventListener('click',finish);document.getElementById('reset').addEventListener('click',start);start();
 </script><script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
-</body></html>
+<script src="../assets/literary-thumbnails.js" defer></script></body></html>
