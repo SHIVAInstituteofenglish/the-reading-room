@@ -1629,6 +1629,27 @@ header .top nav.colour-nav .nav-dropdown a:focus-visible{
 @media(max-width:560px){.resource-directory-grid{grid-template-columns:1fr}.resource-directory-cover{height:175px}}
 
 </style>
+
+<!-- SHIVA-POM
+
+<div id="shivaWelcomeIntro" aria-label="SHIVA Institute of English welcome video" role="dialog" aria-modal="true">
+  <video id="shivaWelcomeVideo" autoplay muted playsinline preload="auto">
+    <source src="assets/pomelli-welcome.mp4" type="video/mp4">
+  </video>
+  <button class="welcome-skip" id="shivaWelcomeSkip" type="button">Enter The Reading Room →</button>
+</div>
+
+ELLI-WELCOME: full-screen first-visit video intro -->
+<style>
+#shivaWelcomeIntro{position:fixed;inset:0;z-index:100000;background:#101b2c;display:grid;place-items:center;opacity:1;visibility:visible;transition:opacity .65s ease,visibility .65s ease}
+#shivaWelcomeIntro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+#shivaWelcomeIntro video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#101b2c}
+#shivaWelcomeIntro .welcome-skip{position:absolute;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:2;border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(12,20,34,.72);color:#fff;padding:11px 19px;font:600 14px Arial,sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+#shivaWelcomeIntro .welcome-skip:focus-visible{outline:3px solid #d9b56e;outline-offset:3px}
+body.shiva-welcome-open{overflow:hidden}
+@media(prefers-reduced-motion:reduce){#shivaWelcomeIntro{transition:none}}
+</style>
+
 </head>
 
 <body>
@@ -5612,5 +5633,35 @@ document.addEventListener("DOMContentLoaded", function () {
 <script src="/the-reading-room/assets/sree-config.js?v=1"></script>
 <script src="/the-reading-room/assets/sree-assistant.js?v=1" defer></script>
 <script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
+
+<script>
+/* SHIVA-POMELLI-WELCOME: play once per browser tab session, then reveal the homepage */
+(function(){
+  const intro=document.getElementById('shivaWelcomeIntro');
+  const video=document.getElementById('shivaWelcomeVideo');
+  const skip=document.getElementById('shivaWelcomeSkip');
+  if(!intro||!video||!skip)return;
+  const key='shivaReadingRoomWelcomeSeen';
+  function closeIntro(){
+    if(intro.classList.contains('is-leaving'))return;
+    try{sessionStorage.setItem(key,'1')}catch(e){}
+    video.pause();
+    intro.classList.add('is-leaving');
+    document.body.classList.remove('shiva-welcome-open');
+    window.setTimeout(function(){intro.remove()},700);
+  }
+  try{
+    if(sessionStorage.getItem(key)==='1'){intro.remove();return}
+  }catch(e){}
+  document.body.classList.add('shiva-welcome-open');
+  skip.addEventListener('click',closeIntro);
+  video.addEventListener('ended',closeIntro,{once:true});
+  video.addEventListener('error',closeIntro,{once:true});
+  const playAttempt=video.play();
+  if(playAttempt&&typeof playAttempt.catch==='function')playAttempt.catch(closeIntro);
+  window.addEventListener('pageshow',function(){if(!document.body.contains(intro))return; if(video.ended)closeIntro()});
+})();
+</script>
+
 </body>
 </html>
