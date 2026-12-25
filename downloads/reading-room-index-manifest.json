@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-25T10:50:01.903981+00:00",
-  "commit": "8cd454d1b5947243545821df45241d1f40a421c0",
-  "html_pages_scanned": 1287,
+  "generated_utc": "2026-12-25T20:40:40.661225+00:00",
+  "commit": "7625b9986051ff6adc0d87e177518eb322338b7a",
+  "html_pages_scanned": 1288,
   "question_blocks_extracted": 1262,
   "pages": [
     {
@@ -8310,6 +8310,15 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/day1-50-important-mcqs.html",
+      "title": "50 Important UGC NET English MCQs | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET English: 50 Important MCQs"
+      ]
+    },
+    {
       "path": "50-literary-terms-advanced-ugc-net-ma-english-practice-challenge.html",
       "title": "60 Literary Terms | Advanced UGC NET & MA English Challenge",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -12367,6 +12376,7 @@
       "headings": [
         "UGC NET/JRF English",
         "Master contents · Study in this order",
+        "50 Important UGC NET English MCQs",
         "UGC NET English Literature",
         "Paper II syllabus units · in sequence",
         "Authors from British Literature",
