@@ -5632,15 +5632,17 @@ document.addEventListener("DOMContentLoaded", function () {
 <script src="/the-reading-room/assets/reading-room-audio.js?v=3" defer></script>
 
 <script>
-/* SHIVA-POMELLI-WELCOME: play once per browser tab session, then reveal the homepage */
+/* SHIVA-POMELLI-WELCOME: play for 30 seconds, then hold the final frame until entry */
 (function(){
   const intro=document.getElementById('shivaWelcomeIntro');
   const video=document.getElementById('shivaWelcomeVideo');
   const skip=document.getElementById('shivaWelcomeSkip');
   if(!intro||!video||!skip)return;
   const key='shivaReadingRoomWelcomeSeen';
+  let finishTimer;
   function closeIntro(markSeen){
     if(intro.classList.contains('is-leaving'))return;
+    if(finishTimer)window.clearTimeout(finishTimer);
     if(markSeen!==false){try{sessionStorage.setItem(key,'1')}catch(e){}}
     video.pause();
     intro.classList.add('is-leaving');
@@ -5652,17 +5654,30 @@ document.addEventListener("DOMContentLoaded", function () {
   }catch(e){}
   document.body.classList.add('shiva-welcome-open');
   skip.addEventListener('click',function(){closeIntro(true)});
-  video.addEventListener('ended',function(){closeIntro(true)},{once:true});
-  video.addEventListener('error',function(){closeIntro(false)},{once:true});
+  video.loop=true;
+  video.addEventListener('error',function(){video.controls=true;video.setAttribute('controls','controls')},{once:true});
+  function holdFinalFrame(){
+    video.pause();
+    try{
+      if(Number.isFinite(video.duration)&&video.duration>0)video.currentTime=video.duration;
+    }catch(e){}
+  }
+  function startThirtySecondRun(){
+    if(finishTimer)return;
+    finishTimer=window.setTimeout(holdFinalFrame,30000);
+  }
+  video.addEventListener('playing',startThirtySecondRun,{once:true});
   const playAttempt=video.play();
   if(playAttempt&&typeof playAttempt.catch==='function'){
     playAttempt.catch(function(){
-      /* If autoplay is blocked, expose native controls so a visitor can start playback. */
       video.controls=true;
       video.setAttribute('controls','controls');
     });
   }
-  window.addEventListener('pageshow',function(){if(!document.body.contains(intro))return; if(video.ended)closeIntro(true)});
+  window.addEventListener('pageshow',function(){
+    if(!document.body.contains(intro))return;
+    if(video.ended)holdFinalFrame();
+  });
 })();
 </script>
 
