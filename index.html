@@ -5642,9 +5642,9 @@ document.addEventListener("DOMContentLoaded", function () {
   const skip=document.getElementById('shivaWelcomeSkip');
   if(!intro||!video||!skip)return;
   const key='shivaReadingRoomWelcomeSeen';
-  function closeIntro(){
+  function closeIntro(markSeen){
     if(intro.classList.contains('is-leaving'))return;
-    try{sessionStorage.setItem(key,'1')}catch(e){}
+    if(markSeen!==false){try{sessionStorage.setItem(key,'1')}catch(e){}}
     video.pause();
     intro.classList.add('is-leaving');
     document.body.classList.remove('shiva-welcome-open');
@@ -5654,12 +5654,18 @@ document.addEventListener("DOMContentLoaded", function () {
     if(sessionStorage.getItem(key)==='1'){intro.remove();return}
   }catch(e){}
   document.body.classList.add('shiva-welcome-open');
-  skip.addEventListener('click',closeIntro);
-  video.addEventListener('ended',closeIntro,{once:true});
-  video.addEventListener('error',closeIntro,{once:true});
+  skip.addEventListener('click',function(){closeIntro(true)});
+  video.addEventListener('ended',function(){closeIntro(true)},{once:true});
+  video.addEventListener('error',function(){closeIntro(false)},{once:true});
   const playAttempt=video.play();
-  if(playAttempt&&typeof playAttempt.catch==='function')playAttempt.catch(closeIntro);
-  window.addEventListener('pageshow',function(){if(!document.body.contains(intro))return; if(video.ended)closeIntro()});
+  if(playAttempt&&typeof playAttempt.catch==='function'){
+    playAttempt.catch(function(){
+      /* If autoplay is blocked, expose native controls so a visitor can start playback. */
+      video.controls=true;
+      video.setAttribute('controls','controls');
+    });
+  }
+  window.addEventListener('pageshow',function(){if(!document.body.contains(intro))return; if(video.ended)closeIntro(true)});
 })();
 </script>
 
