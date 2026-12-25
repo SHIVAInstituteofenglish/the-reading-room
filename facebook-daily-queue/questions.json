@@ -143437,6 +143437,486 @@
       "status": "pending"
     },
     {
+      "id": "00d81594a01ed8067ae60305d290d95f47d6c2253736a026f50ab705b23277dc",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 1,
+      "question": "Communication is best understood as",
+      "options": [
+        "the creation and exchange of meaning",
+        "one-way delivery only",
+        "memorisation",
+        "message storage"
+      ],
+      "answerIndex": 0,
+      "explanation": "Communication is a process of creating and exchanging meaning.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ded759ca429e01d136f8cb1778f8ce79bb1e2af9500d88d42339f4e3e483caae",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 2,
+      "question": "Encoding means",
+      "options": [
+        "converting an idea into symbols or language",
+        "interpreting a received message",
+        "giving feedback",
+        "removing noise"
+      ],
+      "answerIndex": 0,
+      "explanation": "Encoding translates ideas into a communicable message.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6f30b953616e43e9a6e772e2d69a04dc95a9949e41f1f1d35653b7c6ea9a50d9",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 3,
+      "question": "Decoding refers to",
+      "options": [
+        "interpreting a received message",
+        "choosing a sender",
+        "creating a channel",
+        "sending feedback"
+      ],
+      "answerIndex": 0,
+      "explanation": "Decoding is the receiver's interpretation of the message.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ef96b5f1c303afa1cfae3583d627a0782b54b90d25dacb7e142ababa2215fee0",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 4,
+      "question": "Feedback enables a sender to",
+      "options": [
+        "assess the receiver's response",
+        "guarantee agreement",
+        "remove every barrier",
+        "avoid context"
+      ],
+      "answerIndex": 0,
+      "explanation": "Feedback offers evidence about reception and understanding.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "bb0b8b1794d6876f4d9d467fc3e9ad713236bf5b2eef7b3e55d9f1291d0eb7b4",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 5,
+      "question": "Lasswell's formula asks",
+      "options": [
+        "Who says what, through which channel, to whom, with what effect?",
+        "Who learns when?",
+        "What is true?",
+        "Who writes?"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lasswell identifies communicator, content, channel, audience and effect.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "846fbabc3f35e935bfec2a378b32d89309e5b3ef5a1b2656469f5b5c23c16a52",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 6,
+      "question": "Shannon–Weaver foregrounds",
+      "options": [
+        "transmission and noise",
+        "rhetorical ethos only",
+        "cultural identity only",
+        "classroom assessment"
+      ],
+      "answerIndex": 0,
+      "explanation": "The model focuses on signal transmission and interference.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "42e1aaf4550090d5c978df515f0649fd403ed377ba16eb57f1dfbe207c29eb91",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 7,
+      "question": "Schramm emphasises",
+      "options": [
+        "feedback and fields of experience",
+        "one-way transmission only",
+        "grammar rules",
+        "media ownership"
+      ],
+      "answerIndex": 0,
+      "explanation": "Schramm highlights shared experience and feedback.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cb9e120d750028fee41a73bb0f93975fa0abcb4a1f3903d39cab8467ddfd6a8c",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 8,
+      "question": "Berlo's SMCR means",
+      "options": [
+        "Source, Message, Channel, Receiver",
+        "Speech, Meaning, Code, Rhetoric",
+        "Sender, Medium, Culture, Response",
+        "Source, Media, Context, Reaction"
+      ],
+      "answerIndex": 0,
+      "explanation": "SMCR names four major components of communication.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9473c9a955926eaf1889dee886b63f47c1c2c8eaab5e036ff5440bf5a25d12b6",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 9,
+      "question": "Aristotle's rhetorical model centres on",
+      "options": [
+        "speaker, speech and audience",
+        "encoder and decoder",
+        "feedback loops only",
+        "network protocols"
+      ],
+      "answerIndex": 0,
+      "explanation": "The rhetorical model foregrounds speaker, speech and audience.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b5b620feeadaec4cd65970d5ad7a761f1b0029584c7c020223e0caab4e1b2cd6",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 10,
+      "question": "Transactional communication sees participants as",
+      "options": [
+        "simultaneous senders and receivers",
+        "passive recipients only",
+        "unrelated broadcasters",
+        "fixed message containers"
+      ],
+      "answerIndex": 0,
+      "explanation": "Participants exchange messages concurrently in context.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "798e8ab8f85acda729003aeb6a996ab42e291861e6699c969fbfdfbdb9b91923",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 11,
+      "question": "Intrapersonal communication occurs",
+      "options": [
+        "within an individual",
+        "between two people",
+        "in a mass audience",
+        "between institutions"
+      ],
+      "answerIndex": 0,
+      "explanation": "It includes inner speech and thought.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8765685d3342958193d715c47fbcfa22255e091bed6c9bb075fafe268cfaba08",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 12,
+      "question": "Mass communication typically reaches",
+      "options": [
+        "large dispersed audiences through media",
+        "only one individual",
+        "a private dyad",
+        "one person's inner thoughts"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mass media distribute messages to broad audiences.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "a8e2e857bf96a79baed5d28d42f6351dac840388486516628ac1c973e3dad68c",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 13,
+      "question": "Downward organisational communication flows",
+      "options": [
+        "from higher to lower levels",
+        "from staff to managers",
+        "between peers only",
+        "outside the organisation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Downward flow carries directions and information down hierarchy.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "06832c266cb32c6446b5ba425ea63cf898189eb071296b4f6d718121a7932fd0",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 14,
+      "question": "Upward communication flows",
+      "options": [
+        "from lower to higher levels",
+        "from managers to staff",
+        "between peers",
+        "from audience to media"
+      ],
+      "answerIndex": 0,
+      "explanation": "Upward communication carries feedback and concerns.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "75eb4f4f5e968b495013d73c94d6d43c60eceb8f4380ecd1c97768285146f896",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 15,
+      "question": "Horizontal communication occurs",
+      "options": [
+        "between people at similar organisational levels",
+        "only from chief to employee",
+        "only from employee to chief",
+        "only externally"
+      ],
+      "answerIndex": 0,
+      "explanation": "Horizontal flows coordinate peers.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7cc4816c951eb584398334e5d0fb1631c614627a4e6d01b3ff3bc9e9fa0f71e4",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 16,
+      "question": "Kinesics studies",
+      "options": [
+        "body movement and gesture",
+        "space",
+        "time",
+        "voice pitch"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kinesics examines body movement.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "db64826d74cbd79fc77a256a9ad8faed2c31aabb58fb7fe31687d6d49e1eb67f",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 17,
+      "question": "Proxemics concerns",
+      "options": [
+        "space and interpersonal distance",
+        "body movement",
+        "time",
+        "voice quality"
+      ],
+      "answerIndex": 0,
+      "explanation": "Proxemics studies spatial behaviour.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "36cca5b749ae0db85dc3da0c119e0065a5e0e649fa4b8bcdd97b5ebf91b44fa8",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 18,
+      "question": "Chronemics examines",
+      "options": [
+        "the communicative use of time",
+        "touch",
+        "gesture",
+        "eye behaviour"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chronemics studies time as a social signal.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "15210a9da8031628fbf676d68794a1ace8d228295d3b56407e075c9d4740f5be",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 19,
+      "question": "Haptics refers to",
+      "options": [
+        "communication through touch",
+        "space",
+        "time",
+        "voice volume"
+      ],
+      "answerIndex": 0,
+      "explanation": "Haptics studies touch.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "6e0ed9f289973a0f77310a1fe339b61d1777d7de603b20f955af4f6abbb38c62",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 20,
+      "question": "Paralanguage includes",
+      "options": [
+        "pitch, tone, pace and volume",
+        "dictionary meaning",
+        "physical distance",
+        "written spelling"
+      ],
+      "answerIndex": 0,
+      "explanation": "Paralanguage concerns vocal qualities accompanying words.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "26a2bae0120d558df75f1c850b32144d3c4017c68549acc56439455a709888c2",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 21,
+      "question": "A semantic barrier arises from",
+      "options": [
+        "ambiguous language or jargon",
+        "distance",
+        "poor lighting",
+        "network failure"
+      ],
+      "answerIndex": 0,
+      "explanation": "Semantic barriers concern meaning and language.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "8f592a80efc9209fba1e582ffc7ca213c141f1a469c82851186ba37cd1d1be33",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 22,
+      "question": "A psychological barrier may include",
+      "options": [
+        "anxiety and prejudice",
+        "room temperature",
+        "distance",
+        "bandwidth"
+      ],
+      "answerIndex": 0,
+      "explanation": "Emotions and attitudes affect interpretation.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "efadfa62e1cbf74661c6d1e74d2a9432fd34eef45f381f0408214960b54d1055",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 23,
+      "question": "A physical barrier includes",
+      "options": [
+        "noise and distance",
+        "jargon",
+        "stereotyping",
+        "cultural norms"
+      ],
+      "answerIndex": 0,
+      "explanation": "Physical conditions obstruct communication.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5c6af12c13591f07ee88f0d9a2978e7abebf9d7ea1199ceccb3cf54f35955e94",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 24,
+      "question": "Active listening involves",
+      "options": [
+        "attending, interpreting and responding thoughtfully",
+        "waiting only to speak",
+        "interrupting",
+        "ignoring cues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Active listening includes attention and clarification.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b7af019d8a16e466f6daba4fa4e161dc162e12f8f0b8c6c621bb00d8409191fa",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 25,
+      "question": "Open-ended questions invite",
+      "options": [
+        "elaborated responses",
+        "one fixed word only",
+        "no response",
+        "only yes/no answers"
+      ],
+      "answerIndex": 0,
+      "explanation": "Open questions allow multiple defensible responses.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "3842636f035b34f03409cabd1638a7218711e467a4f231c4d2c763c892ada600",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 26,
+      "question": "Synchronous online communication is",
+      "options": [
+        "real-time interaction",
+        "response at any later time",
+        "printed correspondence",
+        "offline recording only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Synchronous communication occurs simultaneously.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "17c2960cd556ab76f26c1c82ae14b0d662f821e19f72d947a5bc70d252822701",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 27,
+      "question": "An online forum with later replies is",
+      "options": [
+        "asynchronous communication",
+        "synchronous communication",
+        "intrapersonal communication",
+        "non-verbal communication"
+      ],
+      "answerIndex": 0,
+      "explanation": "Asynchronous participants respond at different times.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "ed97e147a77da932f94b37266d0a79658342a948bd5e67281aff0a8cdc703cef",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 28,
+      "question": "Ethos is an appeal to",
+      "options": [
+        "credibility",
+        "emotion",
+        "reason",
+        "distance"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ethos concerns speaker credibility.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "45415bf60113d683d76cbda382537a3ae882ec90d5ccec2fedaffb4f3a2d9755",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 29,
+      "question": "Pathos appeals to",
+      "options": [
+        "emotion",
+        "credibility",
+        "formal validity only",
+        "channel noise"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pathos engages audience emotion.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "1528f60749146ad742b3558fd469657c8f796793c0f5b3b2044f3588985b92f5",
+      "file": "ugc-net-paper-one/communication-aptitude-module-3-mcq.html",
+      "number": 30,
+      "question": "Logos appeals to",
+      "options": [
+        "reason and argument",
+        "appearance only",
+        "fear only",
+        "physical setting"
+      ],
+      "answerIndex": 0,
+      "explanation": "Logos relies on reasoning and evidence.",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "ab97ba86d85e937a8feeed6335b44e6421dd622fb1518afb34d39325ae83a5ed",
       "file": "ugc-net-paper-one/grand-mock-examination.html",
       "number": 1,
