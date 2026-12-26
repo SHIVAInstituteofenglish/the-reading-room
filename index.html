@@ -2043,6 +2043,72 @@ body.shiva-welcome-open{overflow:hidden}
 </section>
 
 <!-- HOMEPAGE DISCOVERY: SEARCH, FEATURED SHELVES AND RECENTLY UPDATED RESOURCES -->
+<!-- SHIVA personalised learning pathway -->
+<section id="shiva-start-quiz" aria-labelledby="shiva-start-title" style="padding:38px 0;background:#14263e;color:#fff">
+<div class="wrap">
+<p style="color:#e1c17c;letter-spacing:.12em;text-transform:uppercase;font:600 12px 'DM Sans',sans-serif">Your teacher. Your starting point.</p>
+<h2 id="shiva-start-title" style="font:600 clamp(28px,4vw,42px) 'Playfair Display',Georgia,serif;margin:8px 0">Where should I start?</h2>
+<p>Keep every resource. Discover the one you need now. Answer ten short questions to find your shelf, lesson and practice test.</p>
+<div id="shiva-quiz-app" style="background:#fffdf8;color:#272321;border-radius:12px;padding:clamp(16px,4vw,30px);max-width:780px" aria-live="polite"></div>
+</div>
+</section>
+<style>
+.shiva-q-option{display:block;width:100%;text-align:left;padding:12px 15px;margin:8px 0;border:1px solid #d8cbb8;border-radius:7px;background:white;color:#272321;font:500 15px/1.5 'DM Sans',Arial,sans-serif;cursor:pointer}.shiva-q-option:hover,.shiva-q-option:focus-visible,.shiva-q-option[aria-pressed=true]{border-color:#6d2638;background:#f4e9ed;outline-offset:2px}.shiva-q-button{display:inline-block;padding:10px 17px;border:0;border-radius:6px;background:#6d2638;color:white;font:600 14px 'DM Sans',Arial,sans-serif;cursor:pointer;text-decoration:none}.shiva-q-button:disabled{opacity:.45;cursor:not-allowed}.shiva-q-links a{display:block;margin:10px 0;color:#6d2638;font-weight:bold}
+</style>
+<script>
+(()=>{
+const app=document.getElementById('shiva-quiz-app');
+const questions=[
+['What are you preparing for?',['UGC NET/JRF English — Paper II','UGC NET — Paper I','CAT / XAT','GRE verbal reasoning','University English','Teaching or academic English','General competitive English']],
+['Where do you stand?',['Starting from the beginning','Know some basics','Covered much of the syllabus','Advanced preparation','Need systematic revision']],
+['Which area troubles you most?',['British and American literary history','Literary criticism and critical theory','Poetry and prosody','Fiction, prose and drama','Indian and world literature','Linguistics and English language','Teaching and research aptitude','Vocabulary and verbal reasoning']],
+['What happens with difficult questions?',['I have not studied the concept','I forget the facts','I cannot apply the concept','I confuse close answers','I run out of time','I make careless mistakes']],
+['Which question format is hardest?',['Direct factual questions','Assertion–reason','Matching and chronology','Passage-based questions','Conceptual application','Vocabulary and analogies']],
+['How comfortable are you with academic English?',['I struggle with difficult sentences','I understand simple texts','I understand most academic texts','I read advanced texts comfortably','I need speed and precision']],
+['How much syllabus have you covered?',['0–25%','26–50%','51–75%','76–90%','Almost all','Not sure']],
+['What is your recent practice score?',['Below 30%','30–49%','50–64%','65–79%','80% or above','Not taken a diagnostic test']],
+['How much time can you study daily?',['15–30 minutes','30–60 minutes','1–2 hours','2–3 hours','More than 3 hours']],
+['What do you need most now?',['Beginner roadmap','Clear concept explanations','Reading and revision schedule','Previous-year questions','Timed mock tests','Advanced JRF preparation','Personal academic guidance']]
+];
+const net='ugc-net-jrf-english/index.html', paper='ugc-net-paper-one/case-based-application-challenge.html', verbal='word-of-hour.html';
+const routes=[
+['British Literary History','literary-history/index.html','literary-history/index.html',net,'Build a chronological foundation before attempting exam questions.'],
+['Literary Criticism & Theory','literary-criticism/index.html','literary-criticism/master-revision-centre.html',net,'Learn concepts and critics, then compare and apply them.'],
+['Poetry & Prosody','poetry-prosody/index.html','poetry-prosody/index.html',net,'Read forms and prosody first, then practise close reading.'],
+['Fiction & Prose','fiction-novel/index.html','fiction-novel/index.html',net,'Begin with narrative traditions and techniques.'],
+['Indian & World Literature','indian-world-literature/index.html','indian-world-literature/index.html',net,'Build a reading map before moving to mixed practice.'],
+['Linguistics & Language','linguistics-language/index.html','linguistics-language/index.html',net,'Learn core terminology and examples before testing.'],
+['Teaching & Research Aptitude',paper,paper,paper,'Read the Paper I hub and practise application-based questions.'],
+['Vocabulary & Verbal Reasoning',verbal,verbal,verbal,'Use roots, associations and contextual practice before timed work.']
+];
+let step=-1;const answers=Array(10).fill(null);
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+function render(){
+if(step<0){app.innerHTML='<h3>Discover your learning path</h3><p>10 questions · About 2 minutes · No registration</p><p>Your answers stay on this page and are used only to suggest a starting point.</p><button class="shiva-q-button" id="shiva-q-begin">Discover My Learning Path →</button>';document.getElementById('shiva-q-begin').onclick=()=>{step=0;render()};return;}
+if(step===10){result();return;}
+const q=questions[step];
+app.innerHTML='<p style="font:600 12px Arial;letter-spacing:.08em">QUESTION '+(step+1)+' OF 10</p><progress aria-label="Quiz progress" max="10" value="'+(step+1)+'" style="width:100%;accent-color:#b38a45"></progress><h3>'+esc(q[0])+'</h3>'+q[1].map((s,i)=>'<button class="shiva-q-option" data-choice="'+i+'" aria-pressed="'+(answers[step]===i)+'">'+esc(s)+'</button>').join('')+'<div style="display:flex;justify-content:space-between;margin-top:16px"><button id="shiva-q-back" class="shiva-q-option" style="width:auto">Back</button><button id="shiva-q-next" class="shiva-q-button" '+(answers[step]===null?'disabled':'')+'>'+(step===9?'Show my pathway':'Next →')+'</button></div>';
+app.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{answers[step]=Number(b.dataset.choice);render()});
+document.getElementById('shiva-q-back').onclick=()=>{step--;render()};
+document.getElementById('shiva-q-next').onclick=()=>{if(answers[step]!==null){step++;render()}};
+}
+function result(){
+const a=answers;let route;
+if(a[0]===1||a[2]===6)route=['UGC NET Paper I',paper,paper,paper,'Start with the Paper I hub and application challenge.'];
+else if([2,3,6].includes(a[0]))route=routes[7];
+else route=routes[a[2]];
+const foundation=[0,1].includes(a[1])||a[6]===0||[0,1].includes(a[7]);
+const test=a[0]===1?'ugc-net-paper-one/grand-mock-examination.html':a[0]===2?'xat-analogy-practice-set-02.html':a[0]===3?'word-of-hour.html':a[0]===0?'ugc-net-jrf-english/index.html':route[3];
+const mins=[25,45,90,150,210][a[8]];
+const focus=a[3]===4?'Include a timed practice session after your lesson.':a[3]===0?'Read the concept explanation before attempting questions.':a[3]===1?'Make a short recall list and revisit it tomorrow.':'Review explanations and note the reason for each error.';
+const link=(url,label)=>'<a href="'+esc(url)+'">'+esc(label)+' →</a>';
+app.innerHTML='<p style="color:#6d2638;font-weight:bold">YOUR RECOMMENDED STARTING POINT</p><h3>'+esc(route[0])+'</h3><p>'+esc(route[4])+'</p><p><strong>Suggested stage:</strong> '+(foundation?'Foundation first':a[9]===5?'Advanced revision':'Focused revision and practice')+'</p><div class="shiva-q-links"><p><strong>1. Your shelf</strong></p>'+link(route[1],'Open your study shelf')+'<p><strong>2. Your lesson or revision centre</strong></p>'+link(route[2],'Begin the guided lesson')+'<p><strong>3. Your practice destination</strong></p>'+link(test,'Open recommended practice')+'</div><p>'+esc(focus)+'</p><p><strong>Daily study budget:</strong> approximately '+mins+' minutes. '+(foundation?'Spend about half on learning, then practise and review.':'Divide time between revision, practice and error review.')+'</p><p><strong>Teacher’s guidance:</strong> Start with one manageable lesson. Do not rush to the hardest test until you can explain the underlying concept.</p>'+(a[9]===6?link('student-enquiry.html','Request personal academic guidance'):'')+'<p><button class="shiva-q-button" id="shiva-q-restart">Retake assessment</button></p><p style="font-size:13px">This is a study recommendation based on your answers, not a formal proficiency score. Some broad routes open a subject hub where you can choose a lesson.</p>';
+document.getElementById('shiva-q-restart').onclick=()=>{answers.fill(null);step=-1;render()};
+}
+render();
+})();
+</script>
+
 <section class="home-discovery" aria-labelledby="discovery-title">
   <div class="wrap">
     <div class="section-head">
