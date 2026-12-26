@@ -647,6 +647,22 @@ footer {
 @media(prefers-reduced-motion:reduce){.practice-topic-card{animation:none}}
 
 
+/* QUICK SEARCH + COLLAPSIBLE LONG COLLECTIONS */
+.home-top-search{position:relative;z-index:5;margin:22px auto 8px}
+.home-top-search .discovery-search{display:flex;gap:10px;align-items:center}
+.home-top-search input{flex:1;min-width:0;padding:15px 17px;border:1px solid #cdbb9e;border-radius:9px;background:#fff;font:16px "DM Sans",Arial,sans-serif;box-shadow:0 5px 18px rgba(39,31,35,.06)}
+.home-top-search button{padding:13px 16px;border:1px solid #57283b;border-radius:8px;background:#57283b;color:#fff;font:600 13px "DM Sans",Arial,sans-serif;cursor:pointer}
+.home-top-search .discovery-hint{margin:7px 2px 0;color:#68707a;font-size:12px}
+.collection-fold{margin:20px 0 26px;border:1px solid #e1d5c5;border-radius:12px;background:#fff;overflow:hidden}
+.collection-fold>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 20px;background:#f5efe6;color:#57283b;font-weight:700;cursor:pointer;list-style:none}
+.collection-fold>summary::-webkit-details-marker{display:none}
+.collection-fold>summary:after{content:"＋";font:22px Arial,sans-serif;color:#98713d}
+.collection-fold[open]>summary:after{content:"−"}
+.collection-fold .gre-vocab-grid,.collection-fold .resource-card{margin-top:0}
+.collection-fold .gre-vocab-grid{padding:20px}
+.collection-fold .collection-fold-note{padding:0 20px 16px;color:#68707a;font-size:13px}
+@media(max-width:600px){.home-top-search .discovery-search{align-items:stretch;flex-direction:column}.home-top-search button{width:100%}}
+
 /* =========================================================
    READING ROOM — EDITORIAL REDESIGN
    Clear hierarchy, refined typography and responsive rhythm
@@ -1794,6 +1810,19 @@ body.shiva-welcome-open{overflow:hidden}
   </div>
 </section>
 
+<!-- QUICK RESOURCE SEARCH · positioned directly below the hero -->
+<div class="wrap home-top-search">    <div class="discovery-search" role="search">
+      <input id="home-resource-search" type="search" autocomplete="off" aria-label="Search Reading Room resources" placeholder="Search literature, critics, poetry, linguistics, UGC NET, GRE vocabulary…">
+      <button id="home-search-clear" type="button">Clear search</button>
+    </div>
+    <p class="discovery-hint" id="home-search-hint">Search by author, literary period, subject, exam, resource type or keyword.</p>
+    <div class="discovery-results" id="home-search-results" aria-live="polite" aria-relevant="additions text">
+      <div class="discovery-empty">Start typing to discover matching lessons, tests and study resources.</div>
+    </div>
+
+</div>
+
+
 
 <!-- ACADEMIC RESOURCE DIRECTORY · FOUR CLEAR STUDENT PATHWAYS -->
 <section class="resource-directory" id="academic-resource-directory" aria-labelledby="resource-directory-title">
@@ -2123,15 +2152,7 @@ render();
       <p>Search across the study shelves, practice centres and learning resources. Choose a subject to begin, or revisit the latest additions.</p>
     </div>
 
-    <div class="discovery-search" role="search">
-      <input id="home-resource-search" type="search" autocomplete="off" aria-label="Search Reading Room resources" placeholder="Search literature, critics, poetry, linguistics, UGC NET, GRE vocabulary…">
-      <button id="home-search-clear" type="button">Clear search</button>
-    </div>
-    <p class="discovery-hint" id="home-search-hint">Search by author, literary period, subject, exam, resource type or keyword.</p>
-    <div class="discovery-results" id="home-search-results" aria-live="polite" aria-relevant="additions text">
-      <div class="discovery-empty">Start typing to discover matching lessons, tests and study resources.</div>
-    </div>
-
+    <p class="discovery-hint">Use the search bar above to find lessons, tests and study resources.</p>
     <div class="discovery-subhead">
       <h3>Featured study shelves</h3>
       <p>Explore a subject in depth</p>
@@ -5205,7 +5226,8 @@ document.addEventListener("DOMContentLoaded", function () {
     <p>Build precision, contextual understanding and advanced verbal reasoning through focused challenges and searchable reference collections.</p>
     <div class="gre-vocab-count">18 LEARNING RESOURCES <span>·</span> TIMED CHALLENGES &amp; REFERENCE COLLECTIONS</div>
   </div>
-  <div class="gre-vocab-grid">
+  <details class="collection-fold"><summary>Open the 18 vocabulary learning resources</summary>
+<div class="gre-vocab-grid">
     <article class="gre-vocab-card">
       <a class="gre-vocab-thumb gre-thumb-double" href="50-advanced-double-blank-completion-challenge.html" aria-label="Open Double-Blank Completion">
         <span class="gre-vocab-thumb-number">01</span><span class="gre-vocab-glyph" aria-hidden="true">✍</span><span class="gre-vocab-thumb-label">VOCABULARY SERIES</span>
@@ -5405,6 +5427,7 @@ document.addEventListener("DOMContentLoaded", function () {
       </div>
     </article>
   </div>
+</details>
 </section>
 
 <section class="gre-vocab-hub" id="literature-theory-practice-centre">
@@ -5414,7 +5437,8 @@ document.addEventListener("DOMContentLoaded", function () {
     <p>Nine visual study collections bring together UGC NET English practice, literary traditions, critical theory and advanced GRE vocabulary. Choose a collection, then open its individual learning paths.</p>
     <div class="gre-vocab-count">09 THUMBNAIL COLLECTIONS <span>·</span> 11 LEARNING PATHS</div>
   </div>
-  <div class="gre-vocab-grid">
+  <details class="collection-fold"><summary>Open the 9 literature and language challenge collections</summary>
+<div class="gre-vocab-grid">
     <article class="gre-vocab-card">
       <div class="gre-vocab-thumb gre-thumb-01">
         <span class="gre-vocab-thumb-number">01</span><span class="gre-vocab-glyph" aria-hidden="true">A·A</span><span class="gre-vocab-thumb-label">SHIVA PRACTICE SERIES</span>
@@ -5535,6 +5559,7 @@ document.addEventListener("DOMContentLoaded", function () {
       </div>
     </article>
   </div>
+</details>
 </section>
 
 <!-- UGC NET ENGLISH · DECEMBER 2012 PAPER III -->
@@ -5588,6 +5613,9 @@ document.addEventListener("DOMContentLoaded", function () {
   </div>
 </section>
 
+<details class="collection-fold ugc-paper-archive">
+<summary>Open UGC NET English topic challenges and previous-year papers</summary>
+<p class="collection-fold-note">The complete collection is preserved below, including topic-wise revision challenges and archived examination papers. Expand to browse.</p>
 <!-- TOPIC 21 POETRY PRACTICAL CRITICISM -->
 <section class="resource-card" style="margin:24px auto;padding:24px;max-width:1100px;background:#fff;border:2px solid #b28a50;border-radius:12px">
 <div class="eyebrow">UGC NET ENGLISH · TOPIC 21 · POETRY</div>
@@ -5701,6 +5729,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <!-- UGC NET ENGLISH · DECEMBER 2014 PAPER III -->
 <section class="resource-card" style="margin:24px auto;padding:24px;max-width:1100px;background:#fff;border:2px solid #b28a50;border-radius:12px"><div class="eyebrow">UGC NET ENGLISH · PREVIOUS-YEAR QUESTION PAPER</div><h2>December 2014 — Paper III</h2><p>74 scorable questions · 150-minute countdown · 146 marks. Includes automatic submission, question navigation, instant scoring, detailed explanations and blinking green/red answer feedback. Q39 is missing from the supplied scan; Q55 is retained for study but excluded from scoring because its source context is missing.</p><p><a class="btn" href="ugc-net-english-december-2014-paper-iii.html">Attempt December 2014 Paper III · 150 minutes →</a></p></section>
+
+
+</details>
 
 <!-- STUDENT DOWNLOADS · AUTO-UPDATED WORD COMPENDIA -->
 <section class="resource-card" id="student-downloads" style="margin:28px auto;padding:26px;max-width:1100px;background:#fffdf8;border:2px solid #b28a50;border-radius:12px">
