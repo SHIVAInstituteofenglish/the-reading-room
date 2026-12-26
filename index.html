@@ -2072,14 +2072,14 @@ const questions=[
 ];
 const net='ugc-net-jrf-english/index.html', paper='ugc-net-paper-one/case-based-application-challenge.html', verbal='word-of-hour.html';
 const routes=[
-['British Literary History','literary-history/index.html','literary-history/index.html',net,'Build a chronological foundation before attempting exam questions.'],
-['Literary Criticism & Theory','literary-criticism/index.html','literary-criticism/master-revision-centre.html',net,'Learn concepts and critics, then compare and apply them.'],
-['Poetry & Prosody','poetry-prosody/index.html','poetry-prosody/index.html',net,'Read forms and prosody first, then practise close reading.'],
-['Fiction & Prose','fiction-novel/index.html','fiction-novel/index.html',net,'Begin with narrative traditions and techniques.'],
-['Indian & World Literature','indian-world-literature/index.html','indian-world-literature/index.html',net,'Build a reading map before moving to mixed practice.'],
-['Linguistics & Language','linguistics-language/index.html','linguistics-language/index.html',net,'Learn core terminology and examples before testing.'],
-['Teaching & Research Aptitude',paper,paper,paper,'Read the Paper I hub and practise application-based questions.'],
-['Vocabulary & Verbal Reasoning',verbal,verbal,verbal,'Use roots, associations and contextual practice before timed work.']
+['British Literary History','literary-history/index.html','british-literature-advanced-revision.html','tests/british-literary-history.html','Build a chronological foundation before attempting exam questions.'],
+['Literary Criticism & Theory','literary-criticism/index.html','literary-criticism/master-revision-centre.html','tests/literary-criticism-theory.html','Learn concepts and critics, then compare and apply them.'],
+['Poetry & Prosody','poetry-prosody/index.html','topic-21-poetry-unseen-practical-criticism.html','tests/poetry-prosody.html','Read forms and prosody first, then practise close reading.'],
+['Fiction & Prose','fiction-novel/index.html','fiction-novel/index.html','tests/fiction-prose.html','Begin with narrative traditions and techniques.'],
+['Indian & World Literature','indian-world-literature/index.html','indian-world-literature/index.html','tests/indian-world-literature.html','Build a reading map before moving to mixed practice.'],
+['Linguistics & Language','linguistics-language/index.html','linguistics-language/index.html','tests/linguistics-language.html','Learn core terminology and examples before testing.'],
+['Teaching & Research Aptitude','ugc-net-paper-one/index.html','ugc-net-paper-one/revision-quick-reference.html','ugc-net-paper-one/case-based-application-challenge.html','Read the Paper I hub and practise application-based questions.'],
+['Vocabulary & Verbal Reasoning','word-of-hour.html','word-of-hour.html','xat-analogy-practice-set-01.html','Use roots, associations and contextual practice before timed work.']
 ];
 let step=-1;const answers=Array(10).fill(null);
 const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
@@ -2094,11 +2094,11 @@ document.getElementById('shiva-q-next').onclick=()=>{if(answers[step]!==null){st
 }
 function result(){
 const a=answers;let route;
-if(a[0]===1||a[2]===6)route=['UGC NET Paper I',paper,paper,paper,'Start with the Paper I hub and application challenge.'];
+if(a[0]===1)route=routes[6];
 else if([2,3,6].includes(a[0]))route=routes[7];
 else route=routes[a[2]];
 const foundation=[0,1].includes(a[1])||a[6]===0||[0,1].includes(a[7]);
-const test=a[0]===1?'ugc-net-paper-one/grand-mock-examination.html':a[0]===2?'xat-analogy-practice-set-02.html':a[0]===3?'word-of-hour.html':a[0]===0?'ugc-net-jrf-english/index.html':route[3];
+const test=a[0]===1?(foundation?'ugc-net-paper-one/case-based-application-challenge.html':'ugc-net-paper-one/grand-mock-examination.html'):a[0]===2?'xat-analogy-practice-set-02.html':a[0]===3?'xat-analogy-practice-set-01.html':a[0]===0?(foundation?route[3]:'ugc-net-grand-mock-test/index.html'):route[3];
 const mins=[25,45,90,150,210][a[8]];
 const focus=a[3]===4?'Include a timed practice session after your lesson.':a[3]===0?'Read the concept explanation before attempting questions.':a[3]===1?'Make a short recall list and revisit it tomorrow.':'Review explanations and note the reason for each error.';
 const link=(url,label)=>'<a href="'+esc(url)+'">'+esc(label)+' →</a>';
