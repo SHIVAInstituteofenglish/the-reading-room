@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-26T15:32:33.536209+00:00",
-  "commit": "d4cae15c0a072149b2600a5000bf12c3405c4234",
-  "html_pages_scanned": 1288,
-  "question_blocks_extracted": 1262,
+  "generated_utc": "2026-12-28T09:18:10.423390+00:00",
+  "commit": "8dd43f2cfa9b68e39c1ab76c24932ce9aadd55ac",
+  "html_pages_scanned": 1290,
+  "question_blocks_extracted": 1312,
   "pages": [
     {
       "path": "writers-works-encyclopedia/american-writers-visual-index.html",
@@ -7872,7 +7872,7 @@
       "publication_year": 2005,
       "headings": [
         "December 2005 — Paper II",
-        "50 questions · 75 minutes · 98 scored marks",
+        "50 questions · 75 minutes · 100 paper marks (98 scoreable after Q27 is withdrawn)",
         "Results"
       ]
     },
@@ -7888,6 +7888,20 @@
         "Q38 · Question wording defective",
         "50 questions · 75 minutes · 98 scored marks",
         "Results"
+      ]
+    },
+    {
+      "path": "ugc-net-english-december-2005-paper-ii-solved.html",
+      "title": "UGC NET/JRF English December 2005 Paper II — Solved | SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 2005,
+      "headings": [
+        "UGC NET/JRF English Paper II · December 2005",
+        "Solved questions",
+        "Question navigator",
+        "Question types",
+        "Answer marks",
+        "Exam format"
       ]
     },
     {
@@ -12393,6 +12407,15 @@
         "Full-length and combined examinations",
         "UGC NET/JRF Previous-Year Questions · Year-wise",
         "Return to the Reading Room"
+      ]
+    },
+    {
+      "path": "ugc-net-paper-2-course/modules/index.html",
+      "title": "UGC NET/JRF English · Paper 2 Revision Notes | SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "Revision Notes"
       ]
     },
     {
