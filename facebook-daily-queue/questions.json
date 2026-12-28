@@ -117029,6 +117029,374 @@
       "exclusionReason": "Outside UGC NET English publishing scope"
     },
     {
+      "id": "f10816759d1146ba03f3581fa5c5dd9a7f5ebb0ed81165f31ad25f22769e6d62",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 1,
+      "question": "Which of the following statements is/are true?",
+      "options": [
+        "A, C and D only",
+        "A only",
+        "A, B and D only",
+        "A and D only"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "dc9e426a0ca6f2902ab95a8fb448e659c1546d00de73436b13cd860900f852e4",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 3,
+      "question": "Arrange the following fractions in ascending order of their values.",
+      "options": [
+        "B, A, D, C",
+        "B, D, A, C",
+        "B, A, C, D",
+        "D, B, A, C"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "09f2055a7b113a3f001e75f0afceff792c182a235a7d2ee472705c3f31680de6",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 5,
+      "question": "Which of the following are the assumptions of the Analysis of Variance (ANOVA) test?",
+      "options": [
+        "A, B, C and D",
+        "A and B only",
+        "A, B and D only",
+        "A, B and C only"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "63c356b05b378f254b666580cec4dbe95c77fc460f8335df28e6c7bf722e35d5",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 7,
+      "question": "According to NEP (2020), all stand-alone Teacher Education Institutions will be required to convert to multidisciplinary institutions by the year:",
+      "options": [
+        "2035",
+        "2030",
+        "2040",
+        "2032"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "61195f080dfc36c271ce3f722fd01113cb4af382726c30d485bb96d7a0837439",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 8,
+      "question": "Arrange the values from the greatest to the smallest for the following degrees of freedom at a significance level of 0.01.",
+      "options": [
+        "B, A, D, C",
+        "C, D, A, B",
+        "A, B, C, D",
+        "B, D, A, C"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "fb1f6932a3b4f29ec0ed6fc1011fc07e59016115468bbc330d12a43cef895db2",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 9,
+      "question": "Feeling of confusion and anxiety that a person may feel when living in or visiting another culture/country is called:",
+      "options": [
+        "Cultural shock",
+        "Ethnocentricism",
+        "Acculturation",
+        "Cultural trait"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5eeb991d158451729b989caa0024322dfad03ba82444968f4c5312b73e8471e7",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 10,
+      "question": "Which of the following is a true experimental research design?",
+      "options": [
+        "One-group post-test only design",
+        "Two-group post-test only design",
+        "Randomized two-group pre-test post-test design",
+        "Two-group pre-test post-test design"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "5b68d4dc71594ec77a4c7d01609a79a2e7efb7775f64fcfcb2bce6a0dd12101b",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 12,
+      "question": "Arrange the following countries in descending order of their current investment in research and innovation as a percentage share of their respective GDPs.",
+      "options": [
+        "C, B, A, D",
+        "C, A, B, D",
+        "C, D, B, A",
+        "D, A, B, C"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "4042d68286df86e7f70ecb35ee7e46b90f0638f3947c922a8903fd602b94ea6d",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 13,
+      "question": "Consider the proposition “Some soldiers are cowards” and pick the correct options from the following.",
+      "options": [
+        "B and C only",
+        "D and E only",
+        "A and D only",
+        "C and E only"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "cbe82c8c2dab316aaa65e08ccf35a02f1446fe0db945ebb5c9d4251965e19f22",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 14,
+      "question": "What is the correct decreasing order of concentration of gases in the atmosphere?",
+      "options": [
+        "A, B, C, D",
+        "B, C, D, A",
+        "C, A, B, D",
+        "C, A, D, B"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2c8f9e09cdc3468dfdf9c6f6579e0024b08fe7e6a265eee9e23c232760da3c51",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 15,
+      "question": "John Milton professed that ______ will always defeat falsehood in a “free and open encounter.”",
+      "options": [
+        "Freedom",
+        "Education",
+        "Truth",
+        "Democracy"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7a0be59e87b8900182002b44894ef4d95dbc4a1fb6ec6392854e5d69e869cec8",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 16,
+      "question": "Which of the following is a collection of short stories of Raja Rao?",
+      "options": [
+        "Kanthapura",
+        "The Serpent and the Rope",
+        "The Cat and Shakespeare",
+        "The Cow of the Barricades"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "30efacc3c7b9a068472fc5ae0479e22b398a2f139bc62d4657e7d4c558685c9b",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 17,
+      "question": "Who among the following began the revival of Kipling's reputation with an introduction to A Choice of Kipling's Verse (1941), in which he famously makes the distinction between poetry and verse?",
+      "options": [
+        "Edward Said",
+        "W. B. Yeats",
+        "T. S. Eliot",
+        "Joseph Conrad"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "2bad3af450d007eb6858a09fa0ba439ae932f16986ccc1cff5b282f6c46445ef",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 18,
+      "question": "Arrange the following novels of Mulk Raj Anand in chronological order of their publication.",
+      "options": [
+        "D, C, A, B, E",
+        "D, E, B, A, C",
+        "D, A, C, E, B",
+        "A, D, B, C, E"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "df121b5c5e036a019ccdcc3305e8fa2526b51fcdb3a61b53c2bcf19fdc02f776",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 19,
+      "question": "Which of the following plays of Tagore is a succinct Tagorean version of Kalidasa's Sakuntala?",
+      "options": [
+        "Gandhari's Prayer",
+        "Karna and Kunti",
+        "Chitra",
+        "Mukta-Dhara"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "9eea873fdecd3af854ab80ebc92e8784e22e63ad155166901ae24daf89f1db8f",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 20,
+      "question": "The term for the novel in most European languages is:",
+      "options": [
+        "Roman",
+        "Bildungsroman",
+        "Künstlerroman",
+        "Erziehungsroman"
+      ],
+      "answerIndex": 2,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "7a44b33f2ded8bc32aa2ce6bd32e475149c833f060cf31016a640321cb9e512e",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 22,
+      "question": "Which of the following grammatical morphemes do children acquire first during L1 acquisition?",
+      "options": [
+        "Present progressive -ing (Mommy running)",
+        "Plural -s (two books)",
+        "Irregular past forms (Baby went)",
+        "Possessive -s (Daddy's hat)"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d5a1cd2a7eb9998dc25f75f243652235fae2f2646fadfe9c5b7dbd52d3cbd5f6",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 23,
+      "question": "To which of the following plays has William Shakespeare's collaborator John Fletcher contributed?",
+      "options": [
+        "Richard III",
+        "Henry VIII",
+        "Henry IV",
+        "Henry VI"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "d01b4aac93070d5f1c8a4d055a2251b3c6c95c6e062a73502479b6ded7fff706",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 24,
+      "question": "What will the consonant preceding a vowel be called in the syllables “she”, “sky” and “tea”?",
+      "options": [
+        "Coda",
+        "Rhyme",
+        "Nucleus",
+        "Onset"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "48b98bfba484156bb5691e614086dc32634d3bbc9fc1b4094a76ff2234a18cc7",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 25,
+      "question": "Who wrote that a commodity is “a mysterious thing, simply because in it the social character of men's labour appears to them as an objective character stamped upon the product of that labour”?",
+      "options": [
+        "Theodor Adorno",
+        "Karl Marx",
+        "Fredric Jameson",
+        "Hugh Kenner"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "842bae9f467668b16ecde963a1722ea09efb5d367a26e6dd1cb16e5c46e4fbc4",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 26,
+      "question": "Which approach has been used in the following interpretation? Milton's “On His Deceased Wife” is a tribute to his second wife, Katherine Woodcock. He was already blind when he married her, a fact that is explained in the line, “Her face was veiled.”",
+      "options": [
+        "Moral and Philosophical Approach",
+        "Formalist Approach",
+        "Historical and Biographical Approach",
+        "Psychological Approach"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "c67a7393563eb00c67e7765618624b09fdaf7fb05c14e2971d6b461da3d82396",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 27,
+      "question": "About which of his novels did D. H. Lawrence speak: “Now you will find [Frieda] and me in the novel, I think, and the work is of both of us”?",
+      "options": [
+        "Lady Chatterley's Lover",
+        "The Rainbow",
+        "Sons and Lovers",
+        "Women in Love"
+      ],
+      "answerIndex": 3,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
+      "id": "b6deb23274a1e5ce53ea40c58960f7ab49163eb1e2474f24c747bfa3180564b7",
+      "file": "ugc-net-december-2026-mock-test.html",
+      "number": 28,
+      "question": "Who among the following is known as the originator of the Vakrokti school of Indian Sanskrit Poetics?",
+      "options": [
+        "Dhananjaya",
+        "Kuntaka",
+        "Anandavardhana",
+        "Dandin"
+      ],
+      "answerIndex": 1,
+      "explanation": "",
+      "topic": "",
+      "status": "pending"
+    },
+    {
       "id": "285ce3eab69af42533213477bfaadeeeb1378aee8bb61274a9a4c7a75c63a876",
       "file": "ugc-net-english-december-1994-paper-ii.html",
       "number": 1,
