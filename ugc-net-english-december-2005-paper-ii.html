@@ -58,6 +58,7 @@ $("start").addEventListener("click",start);$("reset").addEventListener("click",(
  },0));
  $("opts").addEventListener("change",()=>setTimeout(snapshot,0));
  ["prev","next","submit"].forEach(id=>$(id).addEventListener("click",()=>setTimeout(()=>{paintMark();snapshot()},0)));
+ $("reset").addEventListener("click",()=>setTimeout(snapshot,0));$("again").addEventListener("click",()=>setTimeout(snapshot,0));
  $("jumps").addEventListener("click",()=>setTimeout(()=>{paintMark();snapshot()},0));
  window.addEventListener("pagehide",snapshot);
  document.addEventListener("keydown",e=>{
