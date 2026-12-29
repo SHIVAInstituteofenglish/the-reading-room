@@ -2,7 +2,663 @@
   "schema_version": 1,
   "id": "terry-eagleton",
   "name": "Terry Eagleton",
-  "status": "pending",
-  "source": null,
-  "questions": []
+  "status": "ready",
+  "source": "literary-criticism/terry-eagleton.html",
+  "total_questions": 50,
+  "duration_minutes": 60,
+  "marks_per_question": 2,
+  "total_marks": 100,
+  "negative_marking": false,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Terry Eagleton was born in which year?",
+      "options": [
+        "1940",
+        "1943",
+        "1946",
+        "1950"
+      ],
+      "answer": "B",
+      "explanation": "Eagleton was born in 1943.",
+      "section": "Biography and intellectual context"
+    },
+    {
+      "id": 2,
+      "question": "Eagleton was born in:",
+      "options": [
+        "London",
+        "Leeds",
+        "Salford",
+        "Oxford"
+      ],
+      "answer": "C",
+      "explanation": "He was born in Salford, Lancashire, in 1943.",
+      "section": "Biography and intellectual context"
+    },
+    {
+      "id": 3,
+      "question": "Eagleton is most closely associated with:",
+      "options": [
+        "New Criticism",
+        "Marxist literary criticism",
+        "Russian Formalism",
+        "Practical stylistics"
+      ],
+      "answer": "B",
+      "explanation": "His work is centrally associated with Marxist literary theory and criticism.",
+      "section": "Biography and intellectual context"
+    },
+    {
+      "id": 4,
+      "question": "Which intellectual tradition strongly shaped Eagleton's early theoretical work?",
+      "options": [
+        "Structural linguistics alone",
+        "Althusserian Marxism",
+        "New Historicism",
+        "Chicago Aristotelianism"
+      ],
+      "answer": "B",
+      "explanation": "Althusserian Marxism is a major influence on Eagleton's early materialist criticism.",
+      "section": "Biography and intellectual context"
+    },
+    {
+      "id": 5,
+      "question": "Which critic's account of literary production and textual silences influenced Eagleton?",
+      "options": [
+        "Pierre Macherey",
+        "Cleanth Brooks",
+        "F. R. Leavis",
+        "Northrop Frye"
+      ],
+      "answer": "A",
+      "explanation": "Macherey's work on literary production and textual gaps informs Eagleton's approach.",
+      "section": "Biography and intellectual context"
+    },
+    {
+      "id": 6,
+      "question": "Which British Marxist critic was an important influence on Eagleton?",
+      "options": [
+        "I. A. Richards",
+        "Raymond Williams",
+        "William Empson",
+        "T. S. Eliot"
+      ],
+      "answer": "B",
+      "explanation": "Raymond Williams is an important influence and interlocutor in British Marxist criticism.",
+      "section": "Biography and intellectual context"
+    },
+    {
+      "id": 7,
+      "question": "Which work by Eagleton appeared in 1975?",
+      "options": [
+        "The Ideology of the Aesthetic",
+        "Myths of Power",
+        "After Theory",
+        "Sweet Violence"
+      ],
+      "answer": "B",
+      "explanation": "Myths of Power: A Marxist Study of the Brontës appeared in 1975.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 8,
+      "question": "Criticism and Ideology: A Study in Marxist Literary Theory was published in:",
+      "options": [
+        "1968",
+        "1972",
+        "1976",
+        "1983"
+      ],
+      "answer": "C",
+      "explanation": "Criticism and Ideology was published in 1976.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 9,
+      "question": "Marxism and Literary Criticism was first published in:",
+      "options": [
+        "1971",
+        "1976",
+        "1981",
+        "1990"
+      ],
+      "answer": "B",
+      "explanation": "The book was first published in 1976.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 10,
+      "question": "Literary Theory: An Introduction was first published in:",
+      "options": [
+        "1976",
+        "1980",
+        "1983",
+        "1996"
+      ],
+      "answer": "C",
+      "explanation": "The first edition appeared in 1983; 1996 is the second edition.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 11,
+      "question": "The second edition of Literary Theory: An Introduction appeared in:",
+      "options": [
+        "1983",
+        "1990",
+        "1996",
+        "2003"
+      ],
+      "answer": "C",
+      "explanation": "The revised second edition appeared in 1996.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 12,
+      "question": "The Ideology of the Aesthetic appeared in:",
+      "options": [
+        "1981",
+        "1986",
+        "1990",
+        "1996"
+      ],
+      "answer": "C",
+      "explanation": "The Ideology of the Aesthetic was published in 1990.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 13,
+      "question": "The Illusions of Postmodernism was published in:",
+      "options": [
+        "1989",
+        "1993",
+        "1996",
+        "2003"
+      ],
+      "answer": "C",
+      "explanation": "Eagleton's critique of postmodernism appeared in 1996.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 14,
+      "question": "After Theory was published in:",
+      "options": [
+        "1996",
+        "1999",
+        "2003",
+        "2008"
+      ],
+      "answer": "C",
+      "explanation": "After Theory appeared in 2003.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 15,
+      "question": "Which Eagleton book is a Marxist study of the Brontës?",
+      "options": [
+        "Myths of Power",
+        "Sweet Violence",
+        "The English Novel",
+        "The Event of Literature"
+      ],
+      "answer": "A",
+      "explanation": "Myths of Power: A Marxist Study of the Brontës is his 1975 study.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 16,
+      "question": "Which work examines tragedy and its cultural and ideological functions?",
+      "options": [
+        "The Rape of Clarissa",
+        "Sweet Violence",
+        "Exiles and Émigrés",
+        "The Function of Criticism"
+      ],
+      "answer": "B",
+      "explanation": "Sweet Violence: The Idea of the Tragic was published in 2003.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 17,
+      "question": "Which book is Eagleton's study of the English novel?",
+      "options": [
+        "The English Novel: An Introduction",
+        "The Novel and the People",
+        "The Rise of the Novel",
+        "The Novel Today"
+      ],
+      "answer": "A",
+      "explanation": "The English Novel: An Introduction appeared in 2004.",
+      "section": "Works and chronology"
+    },
+    {
+      "id": 18,
+      "question": "Which of these is a central concern of Criticism and Ideology?",
+      "options": [
+        "Literary production in relation to ideology",
+        "The author as sole source of meaning",
+        "The autonomy of taste from history",
+        "The rejection of social context"
+      ],
+      "answer": "A",
+      "explanation": "The book develops a materialist account of literary production and ideology.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 19,
+      "question": "In Criticism and Ideology, GMP stands for:",
+      "options": [
+        "General Marxist Principle",
+        "General Mode of Production",
+        "Global Materialist Practice",
+        "Genre and Meaning Process"
+      ],
+      "answer": "B",
+      "explanation": "GMP means General Mode of Production.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 20,
+      "question": "LMP in Eagleton's theoretical vocabulary means:",
+      "options": [
+        "Literary Mode of Production",
+        "Language-Making Process",
+        "Linguistic Material Practice",
+        "Literary Meaning Principle"
+      ],
+      "answer": "A",
+      "explanation": "LMP means Literary Mode of Production.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 21,
+      "question": "Which set correctly names the six categories discussed in Eagleton's model?",
+      "options": [
+        "GMP, LMP, general ideology, authorial ideology, aesthetic ideology, text",
+        "Base, superstructure, class, race, gender, genre",
+        "Signifier, signified, code, myth, reader, author",
+        "Form, content, plot, character, setting, style"
+      ],
+      "answer": "A",
+      "explanation": "The six categories are GMP, LMP, general ideology, authorial ideology, aesthetic ideology and text.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 22,
+      "question": "Eagleton's materialist criticism rejects which reduction?",
+      "options": [
+        "The claim that form matters",
+        "The reduction of a literary text to a direct reflection of the economy",
+        "The study of historical context",
+        "The analysis of ideology"
+      ],
+      "answer": "B",
+      "explanation": "He rejects vulgar economic reductionism: literature is not a simple mirror of the economic base.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 23,
+      "question": "For Eagleton, the relation between literature and ideology is best described as:",
+      "options": [
+        "Identity without difference",
+        "Complete independence",
+        "Mediation and transformation",
+        "A purely biographical relation"
+      ],
+      "answer": "C",
+      "explanation": "Literature works on historically available ideological materials through specific literary forms.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 24,
+      "question": "Which statement best captures Eagleton's account of literary form?",
+      "options": [
+        "Form is socially and historically significant",
+        "Form is unrelated to content",
+        "Form is merely decorative",
+        "Form is determined only by an author's personality"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton examines form as historically shaped and ideologically significant.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 25,
+      "question": "Which of the following is NOT one of the six categories in Eagleton's model?",
+      "options": [
+        "General Mode of Production",
+        "Authorial Ideology",
+        "Aesthetic Ideology",
+        "Reader-response competence"
+      ],
+      "answer": "D",
+      "explanation": "Reader-response competence is not one of the six categories listed in the model.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 26,
+      "question": "The concept of 'text' in Eagleton's materialist model is studied in relation to:",
+      "options": [
+        "Only the author's private intentions",
+        "The interacting levels of production and ideology",
+        "Only the reader's emotions",
+        "A universal timeless canon"
+      ],
+      "answer": "B",
+      "explanation": "The text is considered in relation to the historical and ideological levels of literary production.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 27,
+      "question": "Which theorist is especially associated with the concept of ideological state apparatuses?",
+      "options": [
+        "Louis Althusser",
+        "Roland Barthes",
+        "Wolfgang Iser",
+        "Mikhail Bakhtin"
+      ],
+      "answer": "A",
+      "explanation": "Althusser's account of ideology and ideological state apparatuses is influential in Eagleton's early work.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 28,
+      "question": "Which pair is most closely associated with Eagleton's early materialist theoretical framework?",
+      "options": [
+        "Althusser and Macherey",
+        "Saussure and Jakobson",
+        "Iser and Jauss",
+        "Leavis and Richards"
+      ],
+      "answer": "A",
+      "explanation": "Althusser and Macherey are particularly important influences.",
+      "section": "Criticism and Ideology"
+    },
+    {
+      "id": 29,
+      "question": "Which four-part sequence gives the chapter concerns of Marxism and Literary Criticism?",
+      "options": [
+        "Language, myth, sign, reader",
+        "Literature and history; form and content; writer and commitment; author as producer",
+        "Class, gender, race, nation",
+        "Tragedy, comedy, epic, lyric"
+      ],
+      "answer": "B",
+      "explanation": "These are the book's four central chapter headings.",
+      "section": "Marxism and Literary Criticism"
+    },
+    {
+      "id": 30,
+      "question": "The chapter 'The Author as Producer' engages especially with:",
+      "options": [
+        "Walter Benjamin",
+        "Jacques Lacan",
+        "Roland Barthes",
+        "Northrop Frye"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton's chapter takes up Walter Benjamin's essay and its concern with cultural production.",
+      "section": "Marxism and Literary Criticism"
+    },
+    {
+      "id": 31,
+      "question": "Marxism and Literary Criticism argues that literary works should be studied in relation to:",
+      "options": [
+        "History and social relations",
+        "Only metre and rhyme",
+        "Only authorial biography",
+        "Universal rules of taste"
+      ],
+      "answer": "A",
+      "explanation": "The book situates literary production within history and social relations.",
+      "section": "Marxism and Literary Criticism"
+    },
+    {
+      "id": 32,
+      "question": "Which position does Eagleton resist in Marxist literary analysis?",
+      "options": [
+        "Attention to literary form",
+        "Historical materialism",
+        "Vulgar reflection theory",
+        "Ideological analysis"
+      ],
+      "answer": "C",
+      "explanation": "He resists treating literature as a mechanical reflection of the economic base.",
+      "section": "Marxism and Literary Criticism"
+    },
+    {
+      "id": 33,
+      "question": "The phrase 'the writer and commitment' concerns the relation between:",
+      "options": [
+        "Literary production and political engagement",
+        "The writer's income and publisher",
+        "Genre and readership statistics",
+        "Biography and grammar"
+      ],
+      "answer": "A",
+      "explanation": "The chapter considers the writer's commitment and the political dimensions of literary production.",
+      "section": "Marxism and Literary Criticism"
+    },
+    {
+      "id": 34,
+      "question": "Which work opens with the question 'What is literature?'",
+      "options": [
+        "The Ideology of the Aesthetic",
+        "Literary Theory: An Introduction",
+        "After Theory",
+        "Myths of Power"
+      ],
+      "answer": "B",
+      "explanation": "Literary Theory: An Introduction begins by interrogating the category of literature.",
+      "section": "Literary Theory: An Introduction"
+    },
+    {
+      "id": 35,
+      "question": "Eagleton's opening discussion of 'What is literature?' suggests that literature is:",
+      "options": [
+        "A fixed category defined by timeless properties",
+        "A historically variable category shaped by value and social judgement",
+        "Only writing in verse",
+        "Any text written by a famous author"
+      ],
+      "answer": "B",
+      "explanation": "Eagleton questions whether literature has a stable essence independent of historical judgements and institutions.",
+      "section": "Literary Theory: An Introduction"
+    },
+    {
+      "id": 36,
+      "question": "In Literary Theory: An Introduction, 'The Rise of English' examines:",
+      "options": [
+        "The emergence of English as an academic discipline",
+        "The origin of the English language",
+        "The development of the printing press",
+        "The history of the novel alone"
+      ],
+      "answer": "A",
+      "explanation": "The section traces the historical emergence and institutional development of English studies.",
+      "section": "Literary Theory: An Introduction"
+    },
+    {
+      "id": 37,
+      "question": "Which group of approaches is treated in Literary Theory: An Introduction?",
+      "options": [
+        "Phenomenology, hermeneutics, structuralism, post-structuralism and psychoanalysis",
+        "Only classical rhetoric and prosody",
+        "Only New Criticism and formalism",
+        "Only postcolonial and ecocritical theory"
+      ],
+      "answer": "A",
+      "explanation": "The book surveys several major modern theoretical approaches, including these traditions.",
+      "section": "Literary Theory: An Introduction"
+    },
+    {
+      "id": 38,
+      "question": "Eagleton's discussion of literary value emphasises that judgements of value are:",
+      "options": [
+        "Entirely natural and unchanging",
+        "Historically and socially conditioned",
+        "Always determined by sales",
+        "Independent of institutions and ideology"
+      ],
+      "answer": "B",
+      "explanation": "Literary value is shaped by historical circumstances, institutions and social interests.",
+      "section": "Literary Theory: An Introduction"
+    },
+    {
+      "id": 39,
+      "question": "Which claim is most consistent with Eagleton's account of literature?",
+      "options": [
+        "Literature has a single timeless essence",
+        "The category of literature can change historically",
+        "Only fiction is literature",
+        "Literature is defined by authorial intention alone"
+      ],
+      "answer": "B",
+      "explanation": "Eagleton questions fixed definitions and examines how the category is historically produced.",
+      "section": "Literary Theory: An Introduction"
+    },
+    {
+      "id": 40,
+      "question": "The Ideology of the Aesthetic investigates:",
+      "options": [
+        "The ideological and philosophical history of aesthetic thought",
+        "Only the rules of poetic metre",
+        "The history of book publishing",
+        "The biography of Kant alone"
+      ],
+      "answer": "A",
+      "explanation": "The book traces aesthetics through philosophical and political history.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 41,
+      "question": "Which philosopher is a major figure in Eagleton's discussion of aesthetics?",
+      "options": [
+        "Immanuel Kant",
+        "John Locke alone",
+        "Thomas Hobbes",
+        "David Hume alone"
+      ],
+      "answer": "A",
+      "explanation": "Kant is a central figure in the philosophical history of aesthetics examined by Eagleton.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 42,
+      "question": "Eagleton's account of aesthetics connects aesthetic ideas with:",
+      "options": [
+        "Historical and political formations",
+        "A timeless realm outside society",
+        "Purely private taste",
+        "The rejection of philosophy"
+      ],
+      "answer": "A",
+      "explanation": "He analyses aesthetic thought in relation to its historical and ideological conditions.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 43,
+      "question": "The Illusions of Postmodernism is best characterised as:",
+      "options": [
+        "An unqualified celebration of postmodernism",
+        "A Marxist critique of postmodernism",
+        "A study of Renaissance humanism",
+        "A handbook of stylistics"
+      ],
+      "answer": "B",
+      "explanation": "Eagleton challenges postmodernism's treatment of history, politics and capitalism.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 44,
+      "question": "After Theory reflects on:",
+      "options": [
+        "The condition of cultural theory and its political and intellectual tasks",
+        "The end of all literary study",
+        "The replacement of criticism by linguistics",
+        "The history of Greek metre"
+      ],
+      "answer": "A",
+      "explanation": "After Theory assesses the state of theory and argues for renewed engagement with political and ethical questions.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 45,
+      "question": "Which method best describes Eagleton's critical practice?",
+      "options": [
+        "Historical materialism attentive to form and ideology",
+        "Pure formal autonomy",
+        "Biographical positivism",
+        "Impressionistic evaluation"
+      ],
+      "answer": "A",
+      "explanation": "His method combines historical materialism with close attention to literary form and ideological contradiction.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 46,
+      "question": "A materialist reading of a novel would most productively examine:",
+      "options": [
+        "How its forms negotiate historical contradictions",
+        "Only whether its author was politically active",
+        "Only its popularity at publication",
+        "Whether it follows timeless rules"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton's approach asks how literary form works upon and may expose contradictions in its historical materials.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 47,
+      "question": "Which statement about an author's political beliefs is most consistent with Eagleton's approach?",
+      "options": [
+        "They automatically determine a text's ideological effect",
+        "They are irrelevant in every case",
+        "They do not by themselves determine the text's formal and ideological effects",
+        "They provide the final interpretation"
+      ],
+      "answer": "C",
+      "explanation": "An author's declared views do not automatically determine a work's ideological effects; form and textual contradictions also matter.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 48,
+      "question": "In Eagleton's materialist criticism, a literary text may:",
+      "options": [
+        "Only reproduce dominant ideology",
+        "Reproduce, displace or expose tensions within ideology",
+        "Remain wholly outside ideology",
+        "Function only as direct political propaganda"
+      ],
+      "answer": "B",
+      "explanation": "Literary works can reproduce ideological assumptions but may also transform or reveal contradictions within them.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 49,
+      "question": "Which statement best distinguishes Eagleton from a crude reflection theorist?",
+      "options": [
+        "He treats literature as a mechanical copy of the economy",
+        "He studies mediation between history, ideology and literary form",
+        "He denies any relation between literature and society",
+        "He reduces interpretation to author biography"
+      ],
+      "answer": "B",
+      "explanation": "Eagleton studies mediation rather than a simple one-to-one reflection of economic conditions.",
+      "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 50,
+      "question": "Which of these is a sound exam summary of Eagleton's Marxist criticism?",
+      "options": [
+        "Literature is politically neutral",
+        "Literature is a passive mirror of class relations",
+        "Literary form transforms historically specific ideological materials",
+        "Meaning is fixed by the author's intention"
+      ],
+      "answer": "C",
+      "explanation": "This formulation captures Eagleton's emphasis on mediation, form and historical ideology.",
+      "section": "Aesthetics and later criticism"
+    }
+  ]
 }
