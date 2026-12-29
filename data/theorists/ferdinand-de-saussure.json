@@ -23,12 +23,12 @@
       "id": 2,
       "question": "Saussure's major posthumous work is:",
       "options": [
-        "Course in General Linguistics",
         "Language",
+        "Course in General Linguistics",
         "The Philosophy of Rhetoric",
         "Problems of Dostoevsky's Poetics"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Course in General Linguistics was compiled from students' lecture notes and published after his death.",
       "section": "Major works"
     },
@@ -36,12 +36,12 @@
       "id": 3,
       "question": "Course in General Linguistics was published in:",
       "options": [
-        "1916",
         "1906",
         "1926",
+        "1916",
         "1936"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The Cours de linguistique générale appeared in 1916.",
       "section": "Major works"
     },
@@ -49,12 +49,12 @@
       "id": 4,
       "question": "The Course in General Linguistics was edited by:",
       "options": [
-        "Charles Bally and Albert Sechehaye",
         "Roman Jakobson and Nikolai Trubetzkoy",
         "Claude Lévi-Strauss and Roland Barthes",
-        "Louis Hjelmslev and Émile Benveniste"
+        "Louis Hjelmslev and Émile Benveniste",
+        "Charles Bally and Albert Sechehaye"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Bally and Sechehaye, with Albert Riedlinger, prepared the posthumous text from lecture notes.",
       "section": "Publication"
     },
@@ -75,12 +75,12 @@
       "id": 6,
       "question": "Langue refers to:",
       "options": [
-        "The socially shared system of signs",
         "An individual utterance",
+        "The socially shared system of signs",
         "A private writing style",
         "The physical act of articulation"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Langue is the collective system that makes individual speech possible.",
       "section": "Key distinctions"
     },
@@ -88,12 +88,12 @@
       "id": 7,
       "question": "Parole refers to:",
       "options": [
-        "Individual acts of speaking",
         "The entire social language system",
         "A dictionary entry",
+        "Individual acts of speaking",
         "The history of a language family"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Parole is the concrete use of the language system by individuals.",
       "section": "Key distinctions"
     },
@@ -101,12 +101,12 @@
       "id": 8,
       "question": "Saussure's term langage refers broadly to:",
       "options": [
-        "The general human faculty and phenomenon of language",
         "Only written literature",
         "A single spoken sentence",
-        "A system of poetic metre"
+        "A system of poetic metre",
+        "The general human faculty and phenomenon of language"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Langage refers to the general phenomenon of language, encompassing langue and parole.",
       "section": "Key distinctions"
     },
@@ -127,12 +127,12 @@
       "id": 10,
       "question": "The signifier is:",
       "options": [
-        "The sound-image or form of the sign",
         "The concept",
+        "The sound-image or form of the sign",
         "The external object",
         "The speaker's intention"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The signifier is the form or sound-image associated with a concept.",
       "section": "The sign"
     },
@@ -140,12 +140,12 @@
       "id": 11,
       "question": "The signified is:",
       "options": [
-        "The concept associated with the signifier",
         "The physical sound wave",
         "The written alphabet",
+        "The concept associated with the signifier",
         "The object in the external world"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The signified is the conceptual component of the linguistic sign.",
       "section": "The sign"
     },
@@ -153,12 +153,12 @@
       "id": 12,
       "question": "The relationship between signifier and signified is described as:",
       "options": [
-        "Arbitrary",
         "Naturally necessary in every case",
         "Purely visual",
-        "Historically fixed by objects"
+        "Historically fixed by objects",
+        "Arbitrary"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "The linguistic sign is arbitrary: there is no natural necessity linking its two components.",
       "section": "The sign"
     },
@@ -179,12 +179,12 @@
       "id": 14,
       "question": "Saussure compares the linguistic sign to:",
       "options": [
-        "The two sides of a sheet of paper",
         "A mirror reflecting an object",
+        "The two sides of a sheet of paper",
         "A chain of causes",
         "A musical scale"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Signifier and signified are inseparable like the two sides of a sheet of paper.",
       "section": "The sign"
     },
@@ -192,12 +192,12 @@
       "id": 15,
       "question": "Meaning in Saussure's system arises primarily through:",
       "options": [
-        "Differences between signs",
         "Direct imitation of objects",
         "An author's private intention",
+        "Differences between signs",
         "The emotional tone of speech"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "A sign's value is relational and depends on its differences from other signs in the system.",
       "section": "Value and difference"
     },
@@ -205,12 +205,12 @@
       "id": 16,
       "question": "Saussure's famous principle is that in language there are:",
       "options": [
-        "Only differences without positive terms",
         "Only universal symbols",
         "No meaningful distinctions",
-        "Naturally fixed names"
+        "Naturally fixed names",
+        "Only differences without positive terms"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Linguistic units acquire value through differential relations within the system.",
       "section": "Value and difference"
     },
@@ -231,12 +231,12 @@
       "id": 18,
       "question": "Saussure distinguishes synchronic linguistics from:",
       "options": [
-        "Diachronic linguistics",
         "Pragmatics",
+        "Diachronic linguistics",
         "Stylistics",
         "Phonetics"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Synchronic study examines a language at a given moment; diachronic study examines historical change.",
       "section": "Methods"
     },
@@ -244,12 +244,12 @@
       "id": 19,
       "question": "Synchronic linguistics studies:",
       "options": [
-        "A language system at a particular point in time",
         "The history of sound change alone",
         "The biography of a speaker",
+        "A language system at a particular point in time",
         "The development of a literary genre"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "A synchronic analysis describes relations within a language state.",
       "section": "Methods"
     },
@@ -257,12 +257,12 @@
       "id": 20,
       "question": "Diachronic linguistics studies:",
       "options": [
-        "Historical change in language over time",
         "The structure of one language state only",
         "Individual speech errors",
-        "The psychology of reading"
+        "The psychology of reading",
+        "Historical change in language over time"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Diachronic analysis studies developments and changes across time.",
       "section": "Methods"
     },
@@ -283,12 +283,12 @@
       "id": 22,
       "question": "The syntagmatic relation concerns:",
       "options": [
-        "Combinations of linguistic units in sequence",
         "Associations between alternatives",
+        "Combinations of linguistic units in sequence",
         "Historical sound change",
         "The relation between a word and its referent"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Syntagmatic relations connect units that occur together in a sequence.",
       "section": "Relations"
     },
@@ -296,12 +296,12 @@
       "id": 23,
       "question": "The associative (later often called paradigmatic) relation concerns:",
       "options": [
-        "Possible alternatives that can occupy a position",
         "Only adjacent sounds",
         "The chronology of a text",
+        "Possible alternatives that can occupy a position",
         "The physical production of speech"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Associative relations link signs in memory through similarity or contrast and possible substitution.",
       "section": "Relations"
     },
@@ -309,12 +309,12 @@
       "id": 24,
       "question": "Which pair best illustrates a syntagmatic relation?",
       "options": [
-        "Words combined in a sentence",
         "Alternative words in a vocabulary set",
         "A word and its etymology",
-        "A sound and its acoustic spectrum"
+        "A sound and its acoustic spectrum",
+        "Words combined in a sentence"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Syntagmatic relations concern co-occurrence and combination in an utterance.",
       "section": "Relations"
     },
@@ -335,12 +335,12 @@
       "id": 26,
       "question": "Saussure's linguistic sign is primarily:",
       "options": [
-        "Psychological and relational",
         "A physical object",
+        "Psychological and relational",
         "A direct copy of nature",
         "A private mental image without social basis"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The sign is a psychological association within a socially shared system.",
       "section": "The sign"
     },
@@ -348,12 +348,12 @@
       "id": 27,
       "question": "Saussure uses the chess analogy to illustrate:",
       "options": [
-        "The relational nature of a system",
         "The biological origin of language",
         "The superiority of writing",
+        "The relational nature of a system",
         "The psychology of metaphor"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Chess pieces have value through their relations and rules, illustrating systemic value.",
       "section": "Value and difference"
     },
@@ -361,12 +361,12 @@
       "id": 28,
       "question": "Saussure distinguishes language from writing by treating writing as:",
       "options": [
-        "A representation of spoken language",
         "The natural origin of all language",
         "The only valid linguistic system",
-        "Identical with parole"
+        "Identical with parole",
+        "A representation of spoken language"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Saussure regards writing as a system that represents language and warns against confusing the two.",
       "section": "Writing"
     },
@@ -387,12 +387,12 @@
       "id": 30,
       "question": "Saussure's semiology later contributed to the development of:",
       "options": [
-        "Structuralism",
         "Romanticism",
+        "Structuralism",
         "Expressionism",
         "Practical criticism"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "His relational model of signs became a major foundation for structuralist approaches.",
       "section": "Influence"
     },
@@ -400,12 +400,12 @@
       "id": 31,
       "question": "Which anthropologist adapted structuralist methods influenced by Saussure?",
       "options": [
-        "Claude Lévi-Strauss",
         "Bronisław Malinowski",
         "E. B. Tylor",
+        "Claude Lévi-Strauss",
         "James Frazer"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Lévi-Strauss applied structural analysis to kinship, myth and culture.",
       "section": "Influence"
     },
@@ -413,12 +413,12 @@
       "id": 32,
       "question": "Which literary theorist applied structural linguistics to narrative and cultural analysis?",
       "options": [
-        "Roland Barthes",
         "John Ruskin",
         "Matthew Arnold",
-        "F. R. Leavis"
+        "F. R. Leavis",
+        "Roland Barthes"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Barthes drew on Saussurean semiology in his structuralist analyses of texts and culture.",
       "section": "Influence"
     },
@@ -439,12 +439,12 @@
       "id": 34,
       "question": "Saussure was born in which year?",
       "options": [
-        "1857",
         "1847",
+        "1857",
         "1867",
         "1877"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Saussure was born on 26 November 1857.",
       "section": "Biography"
     },
@@ -452,12 +452,12 @@
       "id": 35,
       "question": "Saussure died in:",
       "options": [
-        "1913",
         "1903",
         "1923",
+        "1913",
         "1933"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Saussure died in 1913.",
       "section": "Biography"
     },
@@ -465,12 +465,12 @@
       "id": 36,
       "question": "Saussure studied at the University of:",
       "options": [
-        "Leipzig",
         "Oxford",
         "Harvard",
-        "Madrid"
+        "Madrid",
+        "Leipzig"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "He studied in Leipzig, a major centre of historical-comparative linguistics.",
       "section": "Biography"
     },
@@ -491,12 +491,12 @@
       "id": 38,
       "question": "Saussure's Mémoire sur le système primitif des voyelles dans les langues indo-européennes appeared in:",
       "options": [
-        "1879",
         "1869",
+        "1879",
         "1889",
         "1899"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "The Mémoire was published in 1879 and made an important contribution to Indo-European linguistics.",
       "section": "Major works"
     },
@@ -504,12 +504,12 @@
       "id": 39,
       "question": "Saussure taught general linguistics at the University of:",
       "options": [
-        "Geneva",
         "Oxford",
         "Berlin",
+        "Geneva",
         "Prague"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "He delivered the lectures in Geneva that formed the basis of the Course in General Linguistics.",
       "section": "Biography"
     },
@@ -517,12 +517,12 @@
       "id": 40,
       "question": "Saussure's distinction between synchronic and diachronic study is a distinction between:",
       "options": [
-        "Systematic state and historical development",
         "Speech and writing",
         "Sound and meaning",
-        "Poetry and prose"
+        "Poetry and prose",
+        "Systematic state and historical development"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "The distinction separates the analysis of a language state from the study of its historical evolution.",
       "section": "Methods"
     },
@@ -543,12 +543,12 @@
       "id": 42,
       "question": "Saussure's approach shifts attention from isolated words to:",
       "options": [
-        "The system of relations among signs",
         "The author's biography",
+        "The system of relations among signs",
         "The moral value of literature",
         "The history of printing"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Structural linguistics examines the network of differences and relations that constitutes a language.",
       "section": "Structuralism"
     },
@@ -556,12 +556,12 @@
       "id": 43,
       "question": "The signifier/signified model should not be confused with:",
       "options": [
-        "A simple word-object equation",
         "A relation between form and concept",
         "A theory of linguistic signs",
+        "A simple word-object equation",
         "A structural account of meaning"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Saussure's sign joins a signifier and signified, not simply a word and external object.",
       "section": "The sign"
     },
@@ -569,12 +569,12 @@
       "id": 44,
       "question": "Which term is central to Saussure's account of linguistic value?",
       "options": [
-        "Difference",
         "Catharsis",
         "Hegemony",
-        "Defamiliarization"
+        "Defamiliarization",
+        "Difference"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Difference is fundamental to the relational production of value in language.",
       "section": "Value and difference"
     },
@@ -595,12 +595,12 @@
       "id": 46,
       "question": "Saussure's Course in General Linguistics was not written by him as a finished book because:",
       "options": [
-        "It was compiled from lecture notes after his death",
         "He rejected all publication",
+        "It was compiled from lecture notes after his death",
         "It was translated from Latin",
         "It was a novel published anonymously"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "Editors reconstructed the volume from students' notes and related materials after his death.",
       "section": "Publication"
     },
@@ -608,12 +608,12 @@
       "id": 47,
       "question": "The term 'semiology' in Saussure refers to a future science concerned with:",
       "options": [
-        "The life of signs within society",
         "The history of spelling",
         "The study of sound waves only",
+        "The life of signs within society",
         "The psychology of individual authors"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Semiology would investigate signs and their functioning within social life.",
       "section": "Semiology"
     },
@@ -621,12 +621,12 @@
       "id": 48,
       "question": "Saussure's concept of langue is social because:",
       "options": [
-        "It is shared by members of a linguistic community",
         "It belongs to one speaker alone",
         "It is identical with an author's style",
-        "It exists only in writing"
+        "It exists only in writing",
+        "It is shared by members of a linguistic community"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "Langue is a collective system internalised by members of a community.",
       "section": "Key distinctions"
     },
@@ -647,12 +647,12 @@
       "id": 50,
       "question": "Saussure's work is a major point of departure for:",
       "options": [
-        "Twentieth-century structural linguistics",
         "The metaphysical poets",
+        "Twentieth-century structural linguistics",
         "The New Criticism movement alone",
         "The Victorian sage tradition"
       ],
-      "answer": "A",
+      "answer": "B",
       "explanation": "His structural account of language helped shape twentieth-century linguistics and structuralist theory.",
       "section": "Influence"
     },
@@ -674,11 +674,11 @@
       "question": "Which pair constitutes the linguistic sign in Saussure’s model?",
       "options": [
         "Metaphor and metonymy",
-        "Signifier and signified",
         "Langue and parole",
-        "Synchrony and diachrony"
+        "Synchrony and diachrony",
+        "Signifier and signified"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The sign joins a sound-image (signifier) and a concept (signified).",
       "section": "The linguistic sign"
     },
@@ -700,11 +700,11 @@
       "question": "What is the signified?",
       "options": [
         "The acoustic substance alone",
+        "The concept associated with the signifier",
         "The written alphabet",
-        "The referent in the external world",
-        "The concept associated with the signifier"
+        "The referent in the external world"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "The signified is the concept, not the material object.",
       "section": "The linguistic sign"
     },
@@ -726,11 +726,11 @@
       "question": "What is langue?",
       "options": [
         "A literary genre",
-        "The shared social system of language",
         "An individual utterance",
-        "A historical sound change"
+        "A historical sound change",
+        "The shared social system of language"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Langue is the collective system that makes individual speech possible.",
       "section": "Langue and parole"
     },
@@ -752,11 +752,11 @@
       "question": "What does langage refer to?",
       "options": [
         "Only written language",
+        "The general human phenomenon or faculty of language",
         "A single utterance",
-        "A specific dialect",
-        "The general human phenomenon or faculty of language"
+        "A specific dialect"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Saussure distinguishes the broad phenomenon of language from langue and parole.",
       "section": "Langue and parole"
     },
@@ -778,11 +778,11 @@
       "question": "What is diachronic linguistics?",
       "options": [
         "The study of one speaker’s idiolect",
-        "The study of language change through time",
         "The study of a language at one moment",
-        "The study of speech organs only"
+        "The study of speech organs only",
+        "The study of language change through time"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Diachronic analysis investigates historical development and change.",
       "section": "Synchrony and diachrony"
     },
@@ -804,11 +804,11 @@
       "question": "Which relation links a unit with absent alternatives that could occupy the same position?",
       "options": [
         "Syntagmatic relation",
+        "Associative relation",
         "Phatic relation",
-        "Perlocutionary relation",
-        "Associative relation"
+        "Perlocutionary relation"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Saussure called these associative relations; later structuralists often use ‘paradigmatic’.",
       "section": "Relations"
     },
@@ -830,11 +830,11 @@
       "question": "Which statement best expresses Saussure’s structural view of language?",
       "options": [
         "Language is reducible to individual intention",
-        "Language is a system of interdependent values",
         "Words have meaning independently of other words",
-        "Grammar is only a list of labels"
+        "Grammar is only a list of labels",
+        "Language is a system of interdependent values"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The elements of language are defined by their relations within the system.",
       "section": "Structural linguistics"
     },
@@ -856,11 +856,11 @@
       "question": "Which linguistic unit is central to Saussure’s theory of the sign?",
       "options": [
         "The sentence only",
+        "The sign",
         "The phoneme only",
-        "The paragraph",
-        "The sign"
+        "The paragraph"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "The sign is the basic two-sided unit in his model.",
       "section": "The linguistic sign"
     },
@@ -882,11 +882,11 @@
       "question": "What does the principle of linearity concern?",
       "options": [
         "Words have fixed historical origins",
-        "The signifier unfolds in time as an ordered sequence",
         "The signified is always visual",
-        "All languages are written left to right"
+        "All languages are written left to right",
+        "The signifier unfolds in time as an ordered sequence"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The acoustic signifier is temporal and cannot present all its elements simultaneously.",
       "section": "Core principles"
     },
@@ -908,11 +908,11 @@
       "question": "Which term did Saussure use for the conceptual component of the sign?",
       "options": [
         "Signifiant",
+        "Signifié",
         "Langage",
-        "Synchronie",
-        "Signifié"
+        "Synchronie"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Signifié is the conceptual side of the linguistic sign.",
       "section": "Terminology"
     },
@@ -934,11 +934,11 @@
       "question": "Saussure’s Mémoire concerned which linguistic topic?",
       "options": [
         "The history of English metre",
-        "The primitive vowel system in Indo-European languages",
         "The origins of modern French prose",
-        "The syntax of classical Chinese"
+        "The syntax of classical Chinese",
+        "The primitive vowel system in Indo-European languages"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "His 1879 Mémoire was a major contribution to Indo-European comparative linguistics.",
       "section": "Major works"
     },
@@ -960,11 +960,11 @@
       "question": "Who edited the Course in General Linguistics from lecture notes?",
       "options": [
         "Roman Jakobson and Nikolai Trubetzkoy",
+        "Charles Bally and Albert Sechehaye, with Albert Riedlinger’s assistance",
         "Claude Lévi-Strauss and Roland Barthes",
-        "Émile Benveniste and André Martinet",
-        "Charles Bally and Albert Sechehaye, with Albert Riedlinger’s assistance"
+        "Émile Benveniste and André Martinet"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Bally and Sechehaye prepared the posthumous text with Riedlinger’s assistance.",
       "section": "Publication history"
     },
@@ -986,11 +986,11 @@
       "question": "Saussure was born in which year?",
       "options": [
         "1896",
-        "1857",
         "1848",
-        "1871"
+        "1871",
+        "1857"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Ferdinand de Saussure was born in Geneva in 1857.",
       "section": "Biography"
     },
@@ -1012,11 +1012,11 @@
       "question": "Which school of thought drew heavily on Saussure’s model of language as a system?",
       "options": [
         "New Criticism",
+        "Structuralism",
         "Romanticism",
-        "Practical criticism",
-        "Structuralism"
+        "Practical criticism"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Structuralists applied relational and systemic analysis beyond linguistics.",
       "section": "Influence"
     },
@@ -1038,11 +1038,11 @@
       "question": "What is the difference between a sign and its referent?",
       "options": [
         "The sign is the physical object",
-        "The sign is a linguistic unit; the referent is an external entity it may designate",
         "They are always identical",
-        "The referent is the signifier"
+        "The referent is the signifier",
+        "The sign is a linguistic unit; the referent is an external entity it may designate"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Saussure’s model distinguishes signifier/signified from the external referent.",
       "section": "The linguistic sign"
     },
@@ -1064,11 +1064,11 @@
       "question": "Why is the signifier/signified relation described as immutable and mutable?",
       "options": [
         "It is chosen freely by each speaker but never changes",
+        "It is socially inherited yet can change historically",
         "It is biological and universal",
-        "It changes every time a word is spoken",
-        "It is socially inherited yet can change historically"
+        "It changes every time a word is spoken"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "The individual cannot alter the system at will, but signs may change over time.",
       "section": "Core principles"
     },
@@ -1090,11 +1090,11 @@
       "question": "Which statement best describes the relation between langue and parole?",
       "options": [
         "Parole is older than language",
-        "Parole is individual use made possible by the social system of langue",
         "Langue is an individual utterance",
-        "They are unrelated phenomena"
+        "They are unrelated phenomena",
+        "Parole is individual use made possible by the social system of langue"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The social system enables and constrains individual speech acts.",
       "section": "Langue and parole"
     },
@@ -1116,11 +1116,11 @@
       "question": "Which of the following is a diachronic question?",
       "options": [
         "How do present-day French cases function?",
+        "How did the Latin case system develop into the French system?",
         "What are the oppositions in modern French phonology?",
-        "How are signs related in a current code?",
-        "How did the Latin case system develop into the French system?"
+        "How are signs related in a current code?"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "A diachronic question traces change across historical stages.",
       "section": "Synchrony and diachrony"
     },
@@ -1142,11 +1142,11 @@
       "question": "Which phrase best summarises Saussure’s account of meaning?",
       "options": [
         "Meaning is independent of linguistic relations",
-        "Meaning emerges through difference within a system",
         "Meaning is fixed by objects alone",
-        "Meaning is determined only by authorial intention"
+        "Meaning is determined only by authorial intention",
+        "Meaning emerges through difference within a system"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The relational nature of value is foundational to structural linguistics.",
       "section": "Value and difference"
     },
@@ -1168,11 +1168,11 @@
       "question": "Which pair is correctly matched?",
       "options": [
         "Parole — collective linguistic code",
+        "Langue — social system of language",
         "Signified — acoustic image",
-        "Synchrony — historical change",
-        "Langue — social system of language"
+        "Synchrony — historical change"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Langue is the socially shared system; the other pairings are incorrect.",
       "section": "Terminology"
     },
@@ -1194,11 +1194,11 @@
       "question": "Which pair is correctly matched?",
       "options": [
         "Parole — social system",
-        "Syntagmatic — sequential combination",
         "Associative — linear sequence",
-        "Signified — sound-image"
+        "Signified — sound-image",
+        "Syntagmatic — sequential combination"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Syntagmatic relations concern elements combined in a chain.",
       "section": "Terminology"
     },
@@ -1220,11 +1220,11 @@
       "question": "Which of the following best expresses the social character of langue?",
       "options": [
         "It is privately invented by each speaker",
+        "It exists as a shared convention among members of a linguistic community",
         "It exists only in writing",
-        "It is identical with one person’s speech",
-        "It exists as a shared convention among members of a linguistic community"
+        "It is identical with one person’s speech"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Langue is collective and social rather than an individual act.",
       "section": "Langue and parole"
     },
@@ -1246,11 +1246,11 @@
       "question": "Which theorist is associated with the later distinction between signifier and signified in structuralist theory?",
       "options": [
         "Elaine Showalter",
-        "Ferdinand de Saussure",
         "Vladimir Propp",
-        "J. L. Austin"
+        "J. L. Austin",
+        "Ferdinand de Saussure"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Saussure’s model became a foundation for structuralist semiotics.",
       "section": "Attribution"
     },
@@ -1272,11 +1272,11 @@
       "question": "Which statement about Saussure’s use of ‘semiology’ is correct?",
       "options": [
         "It is another word for phonetics",
+        "He envisaged it as a general science of signs within social life",
         "It studies only written alphabets",
-        "It refers only to literary symbolism",
-        "He envisaged it as a general science of signs within social life"
+        "It refers only to literary symbolism"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Semiology would investigate signs and their social functioning.",
       "section": "Semiology"
     },
@@ -1297,12 +1297,12 @@
       "id": 100,
       "question": "Which statement best summarises Saussure’s model of the linguistic sign?",
       "options": [
-        "The sign is a two-sided unity of signifier and signified",
         "Language is only a collection of individual sounds",
         "Literary meaning is determined only by author biography",
-        "A narrative is defined by 31 fixed functions"
+        "A narrative is defined by 31 fixed functions",
+        "The sign is a two-sided unity of signifier and signified"
       ],
-      "answer": "A",
+      "answer": "D",
       "explanation": "The sign is a two-sided unity of signifier and signified. This is a central principle in the theorist’s work.",
       "section": "Revision synthesis"
     }
