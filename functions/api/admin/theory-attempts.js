@@ -6,7 +6,8 @@ export async function onRequestGet({ request, env }) {
   const url = new URL(request.url);
   const email = (url.searchParams.get("email") || "").trim().toLowerCase();
   const theorist = (url.searchParams.get("theorist") || "").trim().toLowerCase();
-  const limit = Math.max(1, Math.min(500, Number(url.searchParams.get("limit") || 300)));
+  const requestedLimit = Number.parseInt(url.searchParams.get("limit") || "300", 10);
+  const limit = Number.isFinite(requestedLimit) ? Math.max(1, Math.min(500, requestedLimit)) : 300;
   let sql = `SELECT a.id,a.theorist_id,a.theorist_name,a.total_questions,a.answered_count,a.correct_count,
     a.score,a.max_score,a.percentage,a.duration_seconds,a.elapsed_seconds,a.submitted_at,
     u.name,u.email,u.mobile
