@@ -4,7 +4,7 @@
   "name": "Vladimir Propp",
   "status": "pending",
   "source": "literary-criticism/vladimir-propp.html",
-  "total_questions": 20,
+  "total_questions": 50,
   "questions": [
     {
       "id": 1,
@@ -264,6 +264,396 @@
       ],
       "answer": "B",
       "explanation": "Propp abstracts functions from individual characters. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Method"
+    },
+    {
+      "id": 21,
+      "question": "Which function follows the initial situation in Propp’s commonly presented sequence?",
+      "options": [
+        "Absentation",
+        "Villainy",
+        "Wedding",
+        "Recognition"
+      ],
+      "answer": "A",
+      "explanation": "The tale’s opening sequence often begins with a family member’s absence.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 22,
+      "question": "Which function involves the hero receiving a prohibition?",
+      "options": [
+        "Return",
+        "Transfiguration",
+        "Interdiction",
+        "Violation"
+      ],
+      "answer": "C",
+      "explanation": "Interdiction is a command or warning given to the hero.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 23,
+      "question": "What follows interdiction when the warning is broken?",
+      "options": [
+        "Violation",
+        "Wedding",
+        "Liquidation",
+        "Recognition"
+      ],
+      "answer": "A",
+      "explanation": "Violation occurs when the interdiction is transgressed.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 24,
+      "question": "Which function is associated with the villain gathering information about the victim?",
+      "options": [
+        "Return",
+        "Solution",
+        "Reconnaissance",
+        "Departure"
+      ],
+      "answer": "C",
+      "explanation": "Reconnaissance is the villain’s attempt to obtain information.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 25,
+      "question": "Which function involves the villain receiving information about the victim?",
+      "options": [
+        "Delivery",
+        "Struggle",
+        "Wedding",
+        "Transfiguration"
+      ],
+      "answer": "A",
+      "explanation": "Delivery follows reconnaissance in the functional sequence.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 26,
+      "question": "Which function marks the villain’s attempt to deceive the victim?",
+      "options": [
+        "Return",
+        "Recognition",
+        "Trickery",
+        "Guidance"
+      ],
+      "answer": "C",
+      "explanation": "Trickery involves the villain’s attempt to deceive the victim.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 27,
+      "question": "Which function describes the victim being deceived and helping the enemy?",
+      "options": [
+        "Complicity",
+        "Victory",
+        "Liquidation",
+        "Wedding"
+      ],
+      "answer": "A",
+      "explanation": "Complicity occurs when the victim is taken in by the villain’s deception.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 28,
+      "question": "Which function names the villain’s harmful action?",
+      "options": [
+        "Return",
+        "Transfiguration",
+        "Villainy",
+        "Departure"
+      ],
+      "answer": "C",
+      "explanation": "Villainy creates the central lack or misfortune that drives the tale.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 29,
+      "question": "Which function may replace villainy when a tale begins with a lack?",
+      "options": [
+        "Lack",
+        "Recognition",
+        "Pursuit",
+        "Wedding"
+      ],
+      "answer": "A",
+      "explanation": "Some tales begin with a need or deficiency rather than an act of villainy.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 30,
+      "question": "Which function introduces the hero’s departure from home?",
+      "options": [
+        "Exposure",
+        "Punishment",
+        "Departure",
+        "Wedding"
+      ],
+      "answer": "C",
+      "explanation": "Departure marks the hero’s movement into the quest.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 31,
+      "question": "Which function involves the hero being tested by the donor?",
+      "options": [
+        "First function of the donor",
+        "Return",
+        "Recognition",
+        "Wedding"
+      ],
+      "answer": "A",
+      "explanation": "The donor tests, interrogates or challenges the hero.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 32,
+      "question": "Which function describes the hero’s reaction to the donor’s test?",
+      "options": [
+        "Delivery",
+        "Pursuit",
+        "The hero’s reaction",
+        "Villainy"
+      ],
+      "answer": "C",
+      "explanation": "The hero responds to the donor’s test, successfully or unsuccessfully.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 33,
+      "question": "Which function involves the acquisition of a magical agent?",
+      "options": [
+        "Provision or receipt of a magical agent",
+        "Interdiction",
+        "Trickery",
+        "Exposure"
+      ],
+      "answer": "A",
+      "explanation": "The hero obtains a magical object or helper.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 34,
+      "question": "Which function transports the hero to the place of the sought-for object?",
+      "options": [
+        "Complicity",
+        "Wedding",
+        "Guidance",
+        "Villainy"
+      ],
+      "answer": "C",
+      "explanation": "Guidance or spatial transference takes the hero to the object of the quest.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 35,
+      "question": "Which function involves direct combat between hero and villain?",
+      "options": [
+        "Struggle",
+        "Reconnaissance",
+        "Absentation",
+        "Return"
+      ],
+      "answer": "A",
+      "explanation": "The hero and villain engage in direct conflict.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 36,
+      "question": "Which function marks the villain’s defeat?",
+      "options": [
+        "Interdiction",
+        "Trickery",
+        "Victory",
+        "Lack"
+      ],
+      "answer": "C",
+      "explanation": "Victory follows the struggle when the villain is defeated.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 37,
+      "question": "Which function removes the initial misfortune or lack?",
+      "options": [
+        "Liquidation",
+        "Reconnaissance",
+        "Complicity",
+        "Departure"
+      ],
+      "answer": "A",
+      "explanation": "Liquidation resolves the lack or harm that initiated the quest.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 38,
+      "question": "Which function involves the hero’s return?",
+      "options": [
+        "Trickery",
+        "Interdiction",
+        "Return",
+        "Villainy"
+      ],
+      "answer": "C",
+      "explanation": "Return is a recurring function after the hero’s task is completed.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 39,
+      "question": "Which function describes the hero being pursued?",
+      "options": [
+        "Pursuit",
+        "Donor test",
+        "Wedding",
+        "Reconnaissance"
+      ],
+      "answer": "A",
+      "explanation": "The hero may be chased after returning or completing the task.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 40,
+      "question": "Which function involves the hero’s rescue from pursuit?",
+      "options": [
+        "Villainy",
+        "Complicity",
+        "Rescue",
+        "Lack"
+      ],
+      "answer": "C",
+      "explanation": "Rescue ends or interrupts the pursuit.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 41,
+      "question": "Which function involves the hero arriving home unrecognised?",
+      "options": [
+        "Unrecognised arrival",
+        "Interdiction",
+        "Trickery",
+        "Reconnaissance"
+      ],
+      "answer": "A",
+      "explanation": "The returning hero may arrive without being recognised.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 42,
+      "question": "Which function involves a false hero making unfounded claims?",
+      "options": [
+        "Guidance",
+        "Victory",
+        "Unfounded claims",
+        "Liquidation"
+      ],
+      "answer": "C",
+      "explanation": "The false hero may claim the hero’s achievements.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 43,
+      "question": "Which function assigns the hero a difficult task?",
+      "options": [
+        "Difficult task",
+        "Absentation",
+        "Reconnaissance",
+        "Pursuit"
+      ],
+      "answer": "A",
+      "explanation": "The task tests the hero before final recognition or reward.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 44,
+      "question": "Which function describes the hero’s successful completion of the task?",
+      "options": [
+        "Interdiction",
+        "Complicity",
+        "Solution",
+        "Villainy"
+      ],
+      "answer": "C",
+      "explanation": "Solution follows the difficult task.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 45,
+      "question": "Which function involves the hero being recognised?",
+      "options": [
+        "Recognition",
+        "Delivery",
+        "Trickery",
+        "Pursuit"
+      ],
+      "answer": "A",
+      "explanation": "Recognition reveals the true hero’s identity or achievement.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 46,
+      "question": "Which function exposes the false hero or villain?",
+      "options": [
+        "Absentation",
+        "Lack",
+        "Exposure",
+        "Guidance"
+      ],
+      "answer": "C",
+      "explanation": "Exposure reveals the deception or false claim.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 47,
+      "question": "Which function involves the hero receiving a new appearance?",
+      "options": [
+        "Transfiguration",
+        "Reconnaissance",
+        "Interdiction",
+        "Complicity"
+      ],
+      "answer": "A",
+      "explanation": "Transfiguration gives the hero a new appearance or status.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 48,
+      "question": "Which function involves the villain being punished?",
+      "options": [
+        "Delivery",
+        "Donor test",
+        "Punishment",
+        "Departure"
+      ],
+      "answer": "C",
+      "explanation": "Punishment may follow the exposure or defeat of the villain.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 49,
+      "question": "Which function commonly concludes the tale with marriage or accession?",
+      "options": [
+        "Wedding",
+        "Villainy",
+        "Reconnaissance",
+        "Trickery"
+      ],
+      "answer": "A",
+      "explanation": "Wedding or accession to the throne often concludes the tale.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 50,
+      "question": "Why does Propp distinguish functions from characters?",
+      "options": [
+        "Functions are names of characters",
+        "Characters are irrelevant to all narratives",
+        "The same function can be performed by different characters and one character can perform several functions",
+        "Every character has one fixed function only"
+      ],
+      "answer": "C",
+      "explanation": "Functions are defined by their place in the action, not by character identity.",
       "section": "Method"
     }
   ]
