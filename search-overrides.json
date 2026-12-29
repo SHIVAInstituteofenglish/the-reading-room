@@ -1,0 +1,52 @@
+{
+  "literary-criticism/index.html": {
+    "keywords": [
+      "critics",
+      "theorists",
+      "schools",
+      "literary movements",
+      "ugc net english"
+    ]
+  },
+  "literary-criticism/master-revision-centre.html": {
+    "keywords": [
+      "barthes",
+      "eagleton",
+      "bhabha",
+      "kristeva",
+      "said",
+      "spivak",
+      "foucault",
+      "literary theory"
+    ]
+  },
+  "master-chronology.html": {
+    "keywords": [
+      "author chronology",
+      "works",
+      "dates",
+      "periods",
+      "movements",
+      "ugc net"
+    ]
+  },
+  "ugc-net-paper-one/index.html": {
+    "category": "Paper 1",
+    "keywords": [
+      "paper i",
+      "teaching aptitude",
+      "research aptitude",
+      "communication",
+      "mathematical reasoning",
+      "logical reasoning"
+    ]
+  },
+  "ugc-net-jrf-english/index.html": {
+    "category": "Paper 2",
+    "keywords": [
+      "paper ii",
+      "english literature",
+      "ugc net jrf"
+    ]
+  }
+}
