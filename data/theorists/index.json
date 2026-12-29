@@ -41,28 +41,28 @@
       "name": "Ferdinand de Saussure",
       "file": "ferdinand-de-saussure.json",
       "status": "pending",
-      "question_count": 99
+      "question_count": 100
     },
     {
       "id": "viktor-shklovsky",
       "name": "Viktor Shklovsky",
       "file": "viktor-shklovsky.json",
       "status": "pending",
-      "question_count": 50
+      "question_count": 100
     },
     {
       "id": "roman-jakobson",
       "name": "Roman Jakobson",
       "file": "roman-jakobson.json",
       "status": "pending",
-      "question_count": 50
+      "question_count": 100
     },
     {
       "id": "vladimir-propp",
       "name": "Vladimir Propp",
       "file": "vladimir-propp.json",
       "status": "pending",
-      "question_count": 50
+      "question_count": 100
     },
     {
       "id": "roland-barthes",
@@ -76,7 +76,7 @@
       "name": "Edward Said",
       "file": "edward-said.json",
       "status": "pending",
-      "question_count": 50
+      "question_count": 100
     },
     {
       "id": "homi-k-bhabha",
@@ -90,14 +90,14 @@
       "name": "Gayatri Spivak",
       "file": "gayatri-spivak.json",
       "status": "pending",
-      "question_count": 50
+      "question_count": 100
     },
     {
       "id": "antonio-gramsci",
       "name": "Antonio Gramsci",
       "file": "antonio-gramsci.json",
       "status": "pending",
-      "question_count": 50
+      "question_count": 100
     },
     {
       "id": "terry-eagleton",
