@@ -12,15 +12,15 @@
       "id": "john-ruskin",
       "name": "John Ruskin",
       "file": "john-ruskin.json",
-      "status": "pending",
-      "question_count": 0
+      "status": "ready",
+      "question_count": 100
     },
     {
       "id": "ia-richards",
       "name": "I. A. Richards",
       "file": "ia-richards.json",
-      "status": "pending",
-      "question_count": 0
+      "status": "ready",
+      "question_count": 100
     },
     {
       "id": "elaine-showalter",
