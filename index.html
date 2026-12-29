@@ -5132,7 +5132,7 @@ document.addEventListener("DOMContentLoaded", function () {
       const shelfMatch=numberNode&&numberNode.textContent.trim().match(/^SHELF\s+(\d+)$/i);
       if(!shelfMatch||!titleNode)return;
       const number=Number(shelfMatch[1]);
-      const paperOne=number>=10;
+      const paperOne=number>=10&&number<=19;
       const description=Array.from(card.querySelectorAll("p")).map(node=>node.textContent.trim()).filter(Boolean).join(" ");
       resources.push({
         title:"Shelf "+String(number).padStart(2,"0")+" — "+titleNode.textContent.trim(),
@@ -5143,6 +5143,7 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }
+  resources.push(...[["Homi K. Bhabha","literary-criticism/index.html","Postcolonial theory: hybridity, mimicry, third space","bhabha postcolonial hybridity mimicry third space"],["Julia Kristeva","literary-criticism/index.html","Psychoanalysis, abjection and intertextuality","kristeva powers of horror abjection intertextuality"],["Roland Barthes","literary-criticism/index.html","Structuralism, authorship and textual theory","barthes death author pleasure text semiology"],["Terry Eagleton","literary-criticism/index.html","Marxist criticism and literary theory","eagleton marxism literary theory ideology"],["Edward Said","literary-criticism/orientalism.html","Orientalism and postcolonial criticism","said orientalism othering postcolonial"],["Shakespeare and Literary History","master-chronology.html","Authors, works and literary chronology","shakespeare elizabethan jacobean drama plays"],["Nobel Prize in Literature","nobel-laureates.html","Literary laureates and their works","nobel literature prize laureates authors"]].map(([title,href,description,keywords])=>({title,href,category:"Literature",description,keywords})));
   let activeFilter="all";
   const filterLabels={all:"All","paper-1":"Paper 1","paper-2":"Paper 2",mock:"Mock Tests",pyq:"PYQs",theory:"Theory",gre:"GRE"};
   function matchesFilter(item,filter){
@@ -5160,8 +5161,9 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   function render(){
     const query=input.value.trim().toLocaleLowerCase();
+    const terms=query.normalize("NFD").replace(/[\u0300-\u036f]/g,"").split(/\s+/).filter(Boolean);
     results.replaceChildren();
-    const matches=resources.filter(item=>matchesFilter(item,activeFilter)&&(item.title+" "+item.category+" "+item.description+" "+item.keywords).toLocaleLowerCase().includes(query));
+    const matches=resources.filter(item=>{const text=(item.title+" "+item.category+" "+item.description+" "+item.keywords).toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");return matchesFilter(item,activeFilter)&&terms.every(term=>text.includes(term));});
     if(!query&&activeFilter==="all"){
       results.innerHTML='<div class="discovery-empty">Start typing or choose a quick filter to discover lessons, tests and study resources.</div>';
       hint.textContent="Search by author, literary period, subject, exam, resource type or keyword.";
@@ -5192,7 +5194,7 @@ document.addEventListener("DOMContentLoaded", function () {
     render();
   }));
   input.addEventListener("input",render);
-  clear.addEventListener("click",function(){input.value="";render();input.focus();});
+  clear.addEventListener("click",function(){input.value="";activeFilter="all";document.querySelectorAll("[data-search-filter]").forEach(button=>{const selected=button.getAttribute("data-search-filter")==="all";button.classList.toggle("is-active",selected);button.setAttribute("aria-pressed",selected?"true":"false");});render();input.focus();});
 })();
 </script>
 
