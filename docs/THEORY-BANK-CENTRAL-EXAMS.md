@@ -29,6 +29,6 @@ npx wrangler d1 execute reading-room-secure-db --remote --file=migrations/0004_t
 ## Current content scope and limitations
 
 - Only banks marked `ready` can be started. In the current registry, Roland Barthes is the only ready 100-question bank; other theorists remain pending and are not made exam-ready by this feature.
-- The server uses the published static bank as its answer-key source. This is a score-validation and central-record workflow, not a high-stakes proctored examination: the static question-bank JSON is publicly retrievable, and browser-side timers cannot prevent cheating or enforce elapsed time against a determined user.
+- The server currently bundles Roland Barthes's answer key and calculates scores server-side. The public JSON files still expose the same question answers, so this is a central-record workflow, not a high-stakes proctored examination. Browser-side timers cannot prevent cheating or enforce elapsed time against a determined user.
 - The central result is recorded only after successful sign-in and successful API submission. If the API request fails, the page explicitly reports that the result was not recorded.
 - This branch is prepared for review. It has not been merged, deployed, or run against the live D1 database.
