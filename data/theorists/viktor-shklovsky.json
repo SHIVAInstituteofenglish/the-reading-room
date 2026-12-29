@@ -4,7 +4,7 @@
   "name": "Viktor Shklovsky",
   "status": "pending",
   "source": "literary-criticism/viktor-shklovsky.html",
-  "total_questions": 20,
+  "total_questions": 50,
   "questions": [
     {
       "id": 1,
@@ -265,6 +265,396 @@
       "answer": "B",
       "explanation": "Perceptual renewal is a purpose of artistic technique. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Formalism"
+    },
+    {
+      "id": 21,
+      "question": "Which term names the Russian Formalist concept of making an object perceptually strange?",
+      "options": [
+        "Ostranenie",
+        "Mimesis",
+        "Diegesis",
+        "Catharsis"
+      ],
+      "answer": "A",
+      "explanation": "Ostranenie is usually translated as defamiliarisation or estrangement.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 22,
+      "question": "Which essay is frequently translated as ‘Art as Device’?",
+      "options": [
+        "The Newest Russian Poetry",
+        "The Structure of Fiction",
+        "Art as Technique",
+        "The Resurrection of the Word"
+      ],
+      "answer": "C",
+      "explanation": "Shklovsky’s 1917 essay is also rendered as ‘Art as Device’.",
+      "section": "Major essays"
+    },
+    {
+      "id": 23,
+      "question": "Which narrative category refers to the sequence of events as they are reconstructed chronologically?",
+      "options": [
+        "Fabula",
+        "Syuzhet",
+        "Motif",
+        "Dominant"
+      ],
+      "answer": "A",
+      "explanation": "Fabula is the story material in chronological order.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 24,
+      "question": "Which category refers to the order and manner in which events are presented?",
+      "options": [
+        "Langue",
+        "Parole",
+        "Syuzhet",
+        "Fabula"
+      ],
+      "answer": "C",
+      "explanation": "Syuzhet is the artistic arrangement or plot presentation.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 25,
+      "question": "Why does art make perception difficult, according to Shklovsky?",
+      "options": [
+        "To prolong perception and renew awareness",
+        "To prevent interpretation altogether",
+        "To remove form from the work",
+        "To make language purely referential"
+      ],
+      "answer": "A",
+      "explanation": "The difficulty of form counters habitual, automatic recognition.",
+      "section": "Aesthetic theory"
+    },
+    {
+      "id": 26,
+      "question": "Which novel is central to Shklovsky’s analysis of plot construction?",
+      "options": [
+        "Clarissa",
+        "Robinson Crusoe",
+        "Tristram Shandy",
+        "Tom Jones"
+      ],
+      "answer": "C",
+      "explanation": "Sterne’s novel is a key example in Shklovsky’s discussion of narrative devices.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 27,
+      "question": "Which writer authored Tristram Shandy?",
+      "options": [
+        "Laurence Sterne",
+        "Henry Fielding",
+        "Daniel Defoe",
+        "Samuel Richardson"
+      ],
+      "answer": "A",
+      "explanation": "Shklovsky analyses Sterne’s novel to illustrate plot and device.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 28,
+      "question": "Which Russian Formalist group was associated with Shklovsky in Petrograd?",
+      "options": [
+        "Prague Linguistic Circle",
+        "Bakhtin Circle",
+        "OPOYAZ",
+        "Moscow Linguistic Circle"
+      ],
+      "answer": "C",
+      "explanation": "OPOYAZ studied poetic language and literary devices.",
+      "section": "Institutions"
+    },
+    {
+      "id": 29,
+      "question": "What did Formalists seek to define through the concept of literariness?",
+      "options": [
+        "The specific features that make a work literary",
+        "The moral value of literature",
+        "The social class of the author",
+        "The popularity of a genre"
+      ],
+      "answer": "A",
+      "explanation": "Literariness was central to the Formalists’ attempt to define their object of study.",
+      "section": "Formalism"
+    },
+    {
+      "id": 30,
+      "question": "Which statement best distinguishes a device from a theme?",
+      "options": [
+        "They are identical terms",
+        "A device is the author’s biography",
+        "A device is a technique of construction; a theme is a subject or idea",
+        "A device is always historical; a theme is always formal"
+      ],
+      "answer": "C",
+      "explanation": "Formalists examine how devices organise and shape literary effects.",
+      "section": "Formalism"
+    },
+    {
+      "id": 31,
+      "question": "Which concept is most opposed to automatized perception?",
+      "options": [
+        "Defamiliarisation",
+        "Habitual recognition",
+        "Mechanical reproduction",
+        "Referential stability"
+      ],
+      "answer": "A",
+      "explanation": "Defamiliarisation interrupts automatic recognition.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 32,
+      "question": "What does Shklovsky’s famous example of describing an ordinary practice from an unfamiliar viewpoint demonstrate?",
+      "options": [
+        "The rejection of all narrative",
+        "The impossibility of representation",
+        "The renewal of perception through estrangement",
+        "The importance of author biography"
+      ],
+      "answer": "C",
+      "explanation": "An unfamiliar description can make a habitual action newly perceptible.",
+      "section": "Aesthetic theory"
+    },
+    {
+      "id": 33,
+      "question": "Which statement about fabula and syuzhet is correct?",
+      "options": [
+        "One fabula may be presented through different syuzhet arrangements",
+        "Every story has only one possible plot arrangement",
+        "Syuzhet is always chronological",
+        "Fabula is the author’s intention"
+      ],
+      "answer": "A",
+      "explanation": "The same event sequence can be organised in multiple narrative forms.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 34,
+      "question": "What is a ‘motivation’ of a device in Formalist analysis?",
+      "options": [
+        "A reader’s moral response",
+        "A publisher’s marketing plan",
+        "A reason or convention that makes a device appear justified within the work",
+        "The author’s childhood memory"
+      ],
+      "answer": "C",
+      "explanation": "Formalists considered how devices are motivated or naturalised within a text.",
+      "section": "Formalism"
+    },
+    {
+      "id": 35,
+      "question": "Which literary technique delays the reader’s recognition of an event?",
+      "options": [
+        "Retardation",
+        "Resolution",
+        "Paraphrase",
+        "Allusion"
+      ],
+      "answer": "A",
+      "explanation": "Retardation slows the narrative and can prolong perception.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 36,
+      "question": "Which publication made Shklovsky’s theoretical work available in English as a major collection?",
+      "options": [
+        "The Political Unconscious",
+        "The Anatomy of Criticism",
+        "Theory of Prose",
+        "The Dialogic Imagination"
+      ],
+      "answer": "C",
+      "explanation": "Theory of Prose collects influential essays on prose and narrative.",
+      "section": "Major works"
+    },
+    {
+      "id": 37,
+      "question": "Which year did the English translation of Theory of Prose appear?",
+      "options": [
+        "1990",
+        "1958",
+        "1965",
+        "2001"
+      ],
+      "answer": "A",
+      "explanation": "The English translation of Theory of Prose appeared in 1990.",
+      "section": "Chronology"
+    },
+    {
+      "id": 38,
+      "question": "What is the principal object of Formalist analysis in Shklovsky’s work?",
+      "options": [
+        "The reader’s social identity alone",
+        "The historical accuracy of every detail",
+        "The organisation and function of literary devices",
+        "The author’s moral character"
+      ],
+      "answer": "C",
+      "explanation": "His method foregrounds literary construction and technique.",
+      "section": "Method"
+    },
+    {
+      "id": 39,
+      "question": "Which of the following best illustrates defamiliarisation?",
+      "options": [
+        "Describing a familiar object as if encountered for the first time",
+        "Repeating a familiar phrase without change",
+        "Summarising the plot in chronological order",
+        "Giving an author's birth date"
+      ],
+      "answer": "A",
+      "explanation": "The technique renews perception by disrupting familiar naming.",
+      "section": "Application"
+    },
+    {
+      "id": 40,
+      "question": "Which statement about Shklovsky’s relation to Russian Futurism is accurate?",
+      "options": [
+        "He founded Imagism in England",
+        "He was a member of the Bloomsbury Group",
+        "Futurist experimentation helped shape the Formalist interest in verbal material",
+        "He rejected all linguistic experimentation"
+      ],
+      "answer": "C",
+      "explanation": "The avant-garde context encouraged attention to language as material.",
+      "section": "Intellectual context"
+    },
+    {
+      "id": 41,
+      "question": "What does Shklovsky’s theory imply about artistic form?",
+      "options": [
+        "Form actively shapes how content is perceived",
+        "Form is merely decorative",
+        "Form is irrelevant to meaning",
+        "Form is identical with biography"
+      ],
+      "answer": "A",
+      "explanation": "Form is an active procedure rather than a neutral container.",
+      "section": "Aesthetic theory"
+    },
+    {
+      "id": 42,
+      "question": "Which phrase best captures the Formalist idea of artistic evolution?",
+      "options": [
+        "Literature develops only through biography",
+        "All styles remain identical",
+        "Literary devices change as conventions become familiar and are renewed",
+        "Genres never change"
+      ],
+      "answer": "C",
+      "explanation": "Formalists studied changing devices and the renewal of literary forms.",
+      "section": "Formalism"
+    },
+    {
+      "id": 43,
+      "question": "What is the function of repetition in some Shklovskian readings?",
+      "options": [
+        "It can slow reading and make form perceptible",
+        "It always removes aesthetic effect",
+        "It makes every text realistic",
+        "It eliminates narrative structure"
+      ],
+      "answer": "A",
+      "explanation": "Repetition may foreground construction and disrupt automatic reading.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 44,
+      "question": "Which statement about Shklovsky’s approach is least compatible with his method?",
+      "options": [
+        "Studying plot arrangement",
+        "Analysing perceptual effects",
+        "Reducing a literary work to the author’s psychological biography",
+        "Examining devices"
+      ],
+      "answer": "C",
+      "explanation": "His Formalist method privileges the work’s construction over biographical reduction.",
+      "section": "Method"
+    },
+    {
+      "id": 45,
+      "question": "What is the relationship between art and habit in Shklovsky’s theory?",
+      "options": [
+        "Art resists the deadening effects of habit",
+        "Art depends on automatic recognition",
+        "Habit is the goal of poetic language",
+        "Art removes perception"
+      ],
+      "answer": "A",
+      "explanation": "Art makes familiar experience perceptible again.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 46,
+      "question": "Which term is often used for the Russian Formalist focus on literary technique?",
+      "options": [
+        "Hegemony",
+        "Interpellation",
+        "Device",
+        "Archetype"
+      ],
+      "answer": "C",
+      "explanation": "The device is a central unit in Formalist analysis.",
+      "section": "Terminology"
+    },
+    {
+      "id": 47,
+      "question": "Which year did Shklovsky publish ‘Art as Technique’?",
+      "options": [
+        "1917",
+        "1905",
+        "1928",
+        "1936"
+      ],
+      "answer": "A",
+      "explanation": "The essay appeared in 1917.",
+      "section": "Chronology"
+    },
+    {
+      "id": 48,
+      "question": "Which genre did Propp study that differs from Shklovsky’s primary focus on prose devices?",
+      "options": [
+        "The metaphysical lyric",
+        "The modernist novel",
+        "The wonder tale",
+        "The sonnet"
+      ],
+      "answer": "C",
+      "explanation": "Propp’s Morphology of the Folktale analyses Russian wonder tales.",
+      "section": "Comparative theory"
+    },
+    {
+      "id": 49,
+      "question": "Which statement about Shklovsky and Propp is accurate?",
+      "options": [
+        "Both contributed to Russian Formalist or formal-structural approaches, but studied different aspects of narrative",
+        "Both developed speech-act theory",
+        "Both founded gynocriticism",
+        "Both wrote Orientalism"
+      ],
+      "answer": "A",
+      "explanation": "Shklovsky foregrounded devices; Propp mapped recurring tale functions.",
+      "section": "Comparative theory"
+    },
+    {
+      "id": 50,
+      "question": "What is a central limitation sometimes noted in early Formalism?",
+      "options": [
+        "Its exclusive focus on author biography",
+        "Its rejection of language",
+        "Its tendency to bracket broader social and historical contexts",
+        "Its refusal to analyse form"
+      ],
+      "answer": "C",
+      "explanation": "Later critics argued for reconnecting formal analysis with history and ideology.",
+      "section": "Critical debates"
     }
   ]
 }
