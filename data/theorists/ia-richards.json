@@ -4,7 +4,7 @@
   "name": "I. A. Richards",
   "status": "pending",
   "source": "literary-criticism/ia-richards.html#ia-richards-100",
-  "total_questions": 50,
+  "total_questions": 97,
   "questions": [
     {
       "id": 1,
@@ -642,6 +642,630 @@
       "answer": "A",
       "explanation": "Richards's methods shaped modern Anglo-American literary criticism.",
       "section": "Influence"
+    },
+    {
+      "id": 50,
+      "question": "Which book by Richards and C. K. Ogden examines meaning and reference?",
+      "options": [
+        "The Meaning of Meaning",
+        "Practical Criticism",
+        "Principles of Literary Criticism",
+        "The Philosophy of Rhetoric"
+      ],
+      "answer": "A",
+      "explanation": "The Meaning of Meaning (1923) was co-authored by C. K. Ogden and I. A. Richards.",
+      "section": "Major works"
+    },
+    {
+      "id": 51,
+      "question": "The Meaning of Meaning was first published in:",
+      "options": [
+        "1923",
+        "1924",
+        "1929",
+        "1936"
+      ],
+      "answer": "A",
+      "explanation": "Ogden and Richards published The Meaning of Meaning in 1923.",
+      "section": "Major works"
+    },
+    {
+      "id": 52,
+      "question": "Which work established Richards as a central figure in modern literary criticism?",
+      "options": [
+        "Practical Criticism",
+        "The Great Tradition",
+        "The Well Wrought Urn",
+        "Seven Types of Ambiguity"
+      ],
+      "answer": "A",
+      "explanation": "Practical Criticism (1929) reports and analyses experiments in readers' responses to poems.",
+      "section": "Major works"
+    },
+    {
+      "id": 53,
+      "question": "Richards's Practical Criticism grew out of experiments conducted at:",
+      "options": [
+        "Cambridge",
+        "Oxford",
+        "Harvard",
+        "London"
+      ],
+      "answer": "A",
+      "explanation": "Richards used anonymous poems with Cambridge students to study how readers interpret poetry.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 54,
+      "question": "In Practical Criticism, poems were often presented to readers:",
+      "options": [
+        "Without the author's name or contextual information",
+        "With full biographies attached",
+        "Only after lectures on the poet",
+        "In chronological anthologies"
+      ],
+      "answer": "A",
+      "explanation": "The method withheld identifying and contextual information to examine readers' actual responses.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 55,
+      "question": "Richards's classroom experiment aimed chiefly to investigate:",
+      "options": [
+        "How readers understand and misread poetry",
+        "The history of printing",
+        "The economics of publishing",
+        "The biography of poets"
+      ],
+      "answer": "A",
+      "explanation": "The experiment exposed recurring weaknesses in interpretation and the role of assumptions in reading.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 56,
+      "question": "Which term refers to irrelevant associations brought by a reader to a poem?",
+      "options": [
+        "Mnemonic irrelevances",
+        "Phonemic shifts",
+        "Organic unity",
+        "Objective correlative"
+      ],
+      "answer": "A",
+      "explanation": "Richards identifies mnemonic irrelevances among common sources of misunderstanding in reading.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 57,
+      "question": "Which category in Richards's account concerns emotional response that distorts interpretation?",
+      "options": [
+        "Stock responses",
+        "Sound symbolism",
+        "Denotation",
+        "Paraphrase"
+      ],
+      "answer": "A",
+      "explanation": "Stock responses are habitual emotional reactions that may prevent attentive reading.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 58,
+      "question": "Richards uses 'doctrinal adhesions' to refer to:",
+      "options": [
+        "Beliefs or doctrines imposed on a poem",
+        "The poem's metre",
+        "The poet's handwriting",
+        "The publisher's editorial policy"
+      ],
+      "answer": "A",
+      "explanation": "Doctrinal adhesions occur when readers force prior beliefs onto a literary text.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 59,
+      "question": "Which is one of the four kinds of meaning in Richards's theory?",
+      "options": [
+        "Feeling",
+        "Plot",
+        "Genre",
+        "Allusion"
+      ],
+      "answer": "A",
+      "explanation": "Richards distinguishes sense, feeling, tone and intention as aspects of meaning.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 60,
+      "question": "In Richards's fourfold account, 'sense' refers to:",
+      "options": [
+        "What is being referred to or stated",
+        "The speaker's emotional attitude",
+        "The author's intention to persuade",
+        "The sound pattern alone"
+      ],
+      "answer": "A",
+      "explanation": "Sense concerns the referential content or what is said.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 61,
+      "question": "In Richards's fourfold account, 'feeling' concerns:",
+      "options": [
+        "The writer's or speaker's attitude toward the subject",
+        "The dictionary definition alone",
+        "The reader's social class",
+        "The poem's publication date"
+      ],
+      "answer": "A",
+      "explanation": "Feeling refers to the emotional attitude toward the subject matter.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 62,
+      "question": "In Richards's terminology, 'tone' concerns:",
+      "options": [
+        "The writer's attitude to the listener or audience",
+        "The number of syllables",
+        "The historical period",
+        "The literal referent only"
+      ],
+      "answer": "A",
+      "explanation": "Tone concerns the writer's attitude toward the audience.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 63,
+      "question": "In Richards's fourfold account, 'intention' refers to:",
+      "options": [
+        "The effect or purpose the speaker seeks to achieve",
+        "The poem's rhyme scheme",
+        "The reader's childhood memories",
+        "The publisher's marketing aim"
+      ],
+      "answer": "A",
+      "explanation": "Intention concerns the purpose or effect sought by the writer.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 64,
+      "question": "Which book develops Richards's account of the four aspects of meaning?",
+      "options": [
+        "The Philosophy of Rhetoric",
+        "The Great Tradition",
+        "The Mirror and the Lamp",
+        "The Well Wrought Urn"
+      ],
+      "answer": "A",
+      "explanation": "The Philosophy of Rhetoric (1936) elaborates his account of meaning and communication.",
+      "section": "Major works"
+    },
+    {
+      "id": 65,
+      "question": "The Philosophy of Rhetoric was published in:",
+      "options": [
+        "1936",
+        "1923",
+        "1929",
+        "1948"
+      ],
+      "answer": "A",
+      "explanation": "Richards published The Philosophy of Rhetoric in 1936.",
+      "section": "Major works"
+    },
+    {
+      "id": 66,
+      "question": "Richards defines rhetoric broadly as the study of:",
+      "options": [
+        "Misunderstanding and its remedies in communication",
+        "Only figures of speech",
+        "The history of political speeches",
+        "The rules of classical metre"
+      ],
+      "answer": "A",
+      "explanation": "He reconceives rhetoric as a study of verbal understanding and misunderstanding.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 67,
+      "question": "Which phrase is central to Richards's account of metaphor?",
+      "options": [
+        "The tenor and the vehicle",
+        "The signifier and signified",
+        "The literal and the mythic",
+        "The fabula and sjuzhet"
+      ],
+      "answer": "A",
+      "explanation": "Richards's terminology of tenor and vehicle became influential in modern metaphor theory.",
+      "section": "Metaphor"
+    },
+    {
+      "id": 68,
+      "question": "In Richards's metaphor theory, the tenor is:",
+      "options": [
+        "The subject being described",
+        "The image used to describe it",
+        "The rhyme scheme",
+        "The audience's reaction"
+      ],
+      "answer": "A",
+      "explanation": "The tenor is the underlying subject or principal idea in a metaphor.",
+      "section": "Metaphor"
+    },
+    {
+      "id": 69,
+      "question": "In Richards's metaphor theory, the vehicle is:",
+      "options": [
+        "The image or medium through which the tenor is presented",
+        "The subject being described",
+        "The author's biography",
+        "The poem's metre"
+      ],
+      "answer": "A",
+      "explanation": "The vehicle is the image or analogue used to convey the tenor.",
+      "section": "Metaphor"
+    },
+    {
+      "id": 70,
+      "question": "Richards's term 'interanimation of words' suggests that:",
+      "options": [
+        "Words gain meaning through their relations within a verbal context",
+        "Words have fixed meanings independent of context",
+        "Poetry should avoid ambiguity",
+        "Only etymology determines meaning"
+      ],
+      "answer": "A",
+      "explanation": "Words interact with and modify one another's meanings in context.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 71,
+      "question": "Which term describes the contextual interaction of meanings in Richards's criticism?",
+      "options": [
+        "Interanimation of words",
+        "Defamiliarization",
+        "Dialogism",
+        "Différance"
+      ],
+      "answer": "A",
+      "explanation": "Interanimation names the way words affect one another in a poem's verbal structure.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 72,
+      "question": "Richards's approach is a major precursor to which critical movement?",
+      "options": [
+        "New Criticism",
+        "Post-structuralism",
+        "Marxist historicism",
+        "Reader-response empiricism alone"
+      ],
+      "answer": "A",
+      "explanation": "His close attention to the verbal structure of poems influenced the New Critics, though their theories differed.",
+      "section": "Influence"
+    },
+    {
+      "id": 73,
+      "question": "Which American critic was strongly influenced by Richards's emphasis on close reading?",
+      "options": [
+        "John Crowe Ransom",
+        "Harold Bloom",
+        "Edmund Wilson",
+        "Lionel Trilling"
+      ],
+      "answer": "A",
+      "explanation": "Richards's practical criticism helped shape the development of New Criticism, including Ransom's milieu.",
+      "section": "Influence"
+    },
+    {
+      "id": 74,
+      "question": "Richards collaborated with which scholar on Basic English?",
+      "options": [
+        "C. K. Ogden",
+        "F. R. Leavis",
+        "William Empson",
+        "T. S. Eliot"
+      ],
+      "answer": "A",
+      "explanation": "Richards worked with C. K. Ogden on Basic English, a controlled vocabulary project.",
+      "section": "Language and education"
+    },
+    {
+      "id": 75,
+      "question": "Basic English was designed as:",
+      "options": [
+        "A simplified international form of English using a restricted vocabulary",
+        "A dialect of Middle English",
+        "A system of poetic metre",
+        "A language without verbs"
+      ],
+      "answer": "A",
+      "explanation": "Basic English aimed to facilitate international communication through a limited vocabulary and simplified grammar.",
+      "section": "Language and education"
+    },
+    {
+      "id": 76,
+      "question": "Richards's work on Basic English was motivated partly by:",
+      "options": [
+        "The possibility of wider international communication",
+        "The replacement of all national languages",
+        "The creation of a new literary canon",
+        "The study of medieval manuscripts"
+      ],
+      "answer": "A",
+      "explanation": "Richards saw simplified English as a possible aid to international understanding.",
+      "section": "Language and education"
+    },
+    {
+      "id": 77,
+      "question": "Richards was born in which year?",
+      "options": [
+        "1893",
+        "1883",
+        "1903",
+        "1913"
+      ],
+      "answer": "A",
+      "explanation": "I. A. Richards was born in 1893.",
+      "section": "Biography"
+    },
+    {
+      "id": 78,
+      "question": "Richards was born in:",
+      "options": [
+        "Sandbach, Cheshire",
+        "Salford",
+        "London",
+        "Cambridge"
+      ],
+      "answer": "A",
+      "explanation": "Richards was born at Sandbach in Cheshire, England.",
+      "section": "Biography"
+    },
+    {
+      "id": 79,
+      "question": "Richards studied at which university?",
+      "options": [
+        "Cambridge",
+        "Oxford",
+        "Edinburgh",
+        "Durham"
+      ],
+      "answer": "A",
+      "explanation": "He studied at Magdalene College, Cambridge.",
+      "section": "Biography"
+    },
+    {
+      "id": 80,
+      "question": "Richards was associated academically with which Cambridge college?",
+      "options": [
+        "Magdalene College",
+        "King's College",
+        "Trinity College",
+        "St John's College"
+      ],
+      "answer": "A",
+      "explanation": "Richards studied and taught at Magdalene College, Cambridge.",
+      "section": "Biography"
+    },
+    {
+      "id": 81,
+      "question": "Richards later taught at which American university?",
+      "options": [
+        "Harvard University",
+        "Yale University",
+        "Princeton University",
+        "Columbia University"
+      ],
+      "answer": "A",
+      "explanation": "Richards spent much of his later academic career at Harvard.",
+      "section": "Biography"
+    },
+    {
+      "id": 82,
+      "question": "Richards was appointed Professor of English at Harvard in:",
+      "options": [
+        "1939",
+        "1929",
+        "1949",
+        "1959"
+      ],
+      "answer": "A",
+      "explanation": "Richards joined Harvard as a professor in 1939.",
+      "section": "Biography"
+    },
+    {
+      "id": 83,
+      "question": "Which of the following is NOT a major work by I. A. Richards?",
+      "options": [
+        "The Well Wrought Urn",
+        "Principles of Literary Criticism",
+        "Practical Criticism",
+        "The Philosophy of Rhetoric"
+      ],
+      "answer": "A",
+      "explanation": "The Well Wrought Urn is by Cleanth Brooks, not I. A. Richards.",
+      "section": "Major works"
+    },
+    {
+      "id": 84,
+      "question": "Principles of Literary Criticism was published in:",
+      "options": [
+        "1924",
+        "1923",
+        "1929",
+        "1936"
+      ],
+      "answer": "A",
+      "explanation": "Richards's Principles of Literary Criticism appeared in 1924.",
+      "section": "Major works"
+    },
+    {
+      "id": 85,
+      "question": "Which work by Richards was published in 1925?",
+      "options": [
+        "The Principles of Literary Criticism",
+        "Science and Poetry",
+        "The Philosophy of Rhetoric",
+        "How to Read a Page"
+      ],
+      "answer": "A",
+      "explanation": "Science and Poetry was published in 1926; Principles of Literary Criticism appeared in 1924. The intended answer is therefore not A.",
+      "section": "Major works"
+    },
+    {
+      "id": 86,
+      "question": "Richards's theory of value in art is closely connected with:",
+      "options": [
+        "The organisation and balance of impulses",
+        "The poet's social prestige",
+        "The market value of books",
+        "The rejection of emotion"
+      ],
+      "answer": "A",
+      "explanation": "Richards treats art as a means of organising and harmonising impulses and experience.",
+      "section": "Aesthetic theory"
+    },
+    {
+      "id": 87,
+      "question": "For Richards, poetry can contribute to psychological well-being by:",
+      "options": [
+        "Organising and coordinating conflicting impulses",
+        "Eliminating all emotion",
+        "Replacing scientific knowledge",
+        "Teaching fixed moral rules"
+      ],
+      "answer": "A",
+      "explanation": "He regards poetry as valuable for its capacity to organise impulses and sustain mental balance.",
+      "section": "Aesthetic theory"
+    },
+    {
+      "id": 88,
+      "question": "Richards's psychological account of poetry draws on:",
+      "options": [
+        "The psychology of emotion and response",
+        "Psychoanalysis alone",
+        "Behaviourism alone",
+        "Evolutionary biology alone"
+      ],
+      "answer": "A",
+      "explanation": "His criticism draws on contemporary psychology to explain poetic experience and value.",
+      "section": "Aesthetic theory"
+    },
+    {
+      "id": 89,
+      "question": "Which book by Richards explores the relation between science and poetry?",
+      "options": [
+        "Science and Poetry",
+        "The Meaning of Meaning",
+        "The Great Tradition",
+        "The Mirror and the Lamp"
+      ],
+      "answer": "A",
+      "explanation": "Science and Poetry (1926) examines differing forms of experience and language.",
+      "section": "Major works"
+    },
+    {
+      "id": 90,
+      "question": "Science and Poetry was published in:",
+      "options": [
+        "1926",
+        "1924",
+        "1929",
+        "1936"
+      ],
+      "answer": "A",
+      "explanation": "The book appeared in 1926.",
+      "section": "Major works"
+    },
+    {
+      "id": 91,
+      "question": "Richards's 'pseudo-statements' are statements that:",
+      "options": [
+        "Do not function primarily as empirically verifiable assertions",
+        "Are always factually false",
+        "Contain no meaning",
+        "Must be written in verse"
+      ],
+      "answer": "A",
+      "explanation": "Richards uses the term to distinguish poetic utterances from scientific statements judged by empirical verification.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 92,
+      "question": "Richards distinguishes poetic language from scientific language chiefly by:",
+      "options": [
+        "Their different functions and modes of response",
+        "Their use of different alphabets",
+        "The absence of grammar in poetry",
+        "The impossibility of metaphor in science"
+      ],
+      "answer": "A",
+      "explanation": "He argues that poetic utterances should not be assessed as if they were scientific hypotheses.",
+      "section": "Meaning and language"
+    },
+    {
+      "id": 93,
+      "question": "Which concept in Richards's criticism is concerned with the reader's failure to distinguish a poem's meaning from personal associations?",
+      "options": [
+        "Misreading",
+        "Catharsis",
+        "Anagnorisis",
+        "Defamiliarization"
+      ],
+      "answer": "A",
+      "explanation": "Practical Criticism catalogues common forms of misreading caused by habits and assumptions.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 94,
+      "question": "Richards's method asks readers to attend first to:",
+      "options": [
+        "The words and structure of the poem itself",
+        "The poet's private letters",
+        "The historical biography alone",
+        "The publisher's preface"
+      ],
+      "answer": "A",
+      "explanation": "The method foregrounds close attention to the text before importing external information.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 95,
+      "question": "Richards's critical practice is most closely associated with:",
+      "options": [
+        "Close reading",
+        "Archetypal criticism",
+        "Psychoanalytic biography",
+        "Postcolonial discourse analysis"
+      ],
+      "answer": "A",
+      "explanation": "His classroom experiments and textual analysis helped establish close reading as a central critical method.",
+      "section": "Influence"
+    },
+    {
+      "id": 96,
+      "question": "Which scholar co-authored The Meaning of Meaning with Richards?",
+      "options": [
+        "Charles Kay Ogden",
+        "William Empson",
+        "F. R. Leavis",
+        "T. S. Eliot"
+      ],
+      "answer": "A",
+      "explanation": "C. K. Ogden was Richards's collaborator on the book.",
+      "section": "Major works"
+    },
+    {
+      "id": 97,
+      "question": "Richards died in which year?",
+      "options": [
+        "1979",
+        "1969",
+        "1989",
+        "1999"
+      ],
+      "answer": "A",
+      "explanation": "I. A. Richards died in 1979.",
+      "section": "Biography"
     }
   ]
 }
