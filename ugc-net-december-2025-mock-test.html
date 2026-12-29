@@ -22,7 +22,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 0}
 <main class="wrap">
 <div class="muted">UGC NET · December 2025 · 5 January 2026 · Shift 1 · Subject: English (030)</div>
 <h1>150-Question Mock Test</h1>
-<p class="muted">Full-length practice based on the response sheet’s displayed question order. The correct options are matched by Question ID with the NTA final answer key.</p>
+<p class="muted">Source-linked full-length practice: read the original question paper below and select the corresponding option number. This interface does not display question stems or answer-choice wording itself. Correct options are matched by Question ID with the NTA final answer key.</p>
 <section class="panel">
 <div class="stats"><div class="stat"><b>150</b>Questions</div><div class="stat"><b>300</b>Total marks</div><div class="stat"><b>180 min</b>Duration</div><div class="stat"><b>+2 / 0</b>Marking</div></div>
 <div class="notice"><b>How to attempt:</b> Open the original question paper below (or in another tab). For each question, match the Question ID shown here with the ID printed on the source paper, then select option 1–4. Question order follows the supplied candidate response sheet. The candidate’s “Chosen Option” is not used as the answer key. Scoring is checked against the NTA final answer key; dropped questions are excluded if any are encountered.</div>
@@ -32,7 +32,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 0}
 <div class="layout">
 <section>
 <div class="question" id="question"></div>
-<div class="toolbar"><button class="btn alt" id="prev">← Previous</button><button class="btn" id="next">Next →</button><button class="btn alt" id="mark">Mark for review</button><button class="btn" id="submit">Submit test</button></div>
+<div class="toolbar"><button class="btn alt" id="prev">← Previous</button><button class="btn" id="next">Next →</button><button class="btn alt" id="mark">Mark for review</button><button class="btn alt" id="clear">Clear response</button><button class="btn" id="submit">Submit test</button></div>
 <section class="panel score" id="score"></section>
 </section>
 <aside>
@@ -57,10 +57,10 @@ function palette(){const el=document.getElementById('palette');if(!el.dataset.re
 el.querySelectorAll('button').forEach(b=>{const n=+b.dataset.n;b.classList.toggle('current',n===current);b.classList.toggle('answered',selected[n]!==undefined&&!submitted);b.classList.toggle('marked',marked.has(n));if(submitted){b.classList.toggle('review-correct',selected[n]===byNumber.get(n).correct);b.classList.toggle('review-wrong',selected[n]!==undefined&&selected[n]!==byNumber.get(n).correct)}})}
 function render(){const q=byNumber.get(current);document.getElementById('sideId').textContent=q.id;const el=document.getElementById('question');let h='<div class="qhead"><span>QUESTION '+q.n+' / 150</span><span>'+q.section.toUpperCase()+'</span></div><p class="qtext">Use the original paper to read this question. Match the Question ID below before selecting your response.</p><div class="idbox">Question ID: '+q.id+'</div><p class="muted">Choose the option number shown in the original question paper.</p>';
 h+=[1,2,3,4].map(v=>'<label class="choice '+(selected[q.n]===v?'selected':'')+'"><input type="radio" name="answer" value="'+v+'" '+(selected[q.n]===v?'checked':'')+' '+(submitted?'disabled':'')+'><span><b>Option '+v+'</b></span></label>').join('');
-if(submitted){const own=selected[q.n];h+='<p class="'+(own===undefined?'':own===q.correct?'correct':'wrong')+'">'+(own===undefined?'Not attempted':own===q.correct?'Your answer matches the NTA final key':'Your answer does not match the NTA final key')+'</p><p class="muted">Correct option: '+q.correct+'</p>'}
+if(submitted){const own=selected[q.n];h+='<p class="'+(own===undefined?'':own===q.correct?'correct':'wrong')+'">'+(own===undefined?'Not attempted':own===q.correct?'Your answer matches the NTA final key':'Your answer does not match the NTA final key')+'</p><p class="muted">Correct option: '+q.correct+' · Your selection: '+(own===undefined?'Not attempted':own)+'</p>'}
 el.innerHTML=h;
 if(!submitted)el.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{selected[q.n]=Number(input.value);progress();palette();render()}));
-document.getElementById('prev').disabled=current===1;document.getElementById('next').disabled=current===150;document.getElementById('mark').textContent=marked.has(current)?'Unmark review':'Mark for review';palette()}
+document.getElementById('clear').disabled=submitted||selected[current]===undefined;document.getElementById('prev').disabled=current===1;document.getElementById('next').disabled=current===150;document.getElementById('mark').textContent=marked.has(current)?'Unmark review':'Mark for review';palette()}
 function pause(){if(tick){clearInterval(tick);tick=null}}
 function submit(){if(submitted)return;pause();submitted=true;const attempted=items.filter(q=>selected[q.n]!==undefined),correct=attempted.filter(q=>selected[q.n]===q.correct).length,wrong=attempted.length-correct,unattempted=150-attempted.length,score=correct*2,accuracy=attempted.length?Math.round(correct/attempted.length*100):0;
 const el=document.getElementById('score');el.classList.add('show');el.innerHTML='<h2 style="color:var(--wine);margin-top:0">Test submitted</h2><p><strong>'+score+' / 300</strong> marks</p><p>Correct: '+correct+' · Incorrect: '+wrong+' · Unattempted: '+unattempted+'</p><p>Accuracy among attempted: '+accuracy+'%</p><p class="muted">Scored at 2 marks per correct answer and zero penalty for incorrect answers, using the NTA final answer key matched by Question ID.</p><button class="btn alt" id="reviewAll">Review from Question 1</button>';
@@ -71,6 +71,7 @@ document.getElementById('reset').onclick=()=>{pause();seconds=10800;submitted=fa
 document.getElementById('prev').onclick=()=>{if(current>1){current--;render()}};
 document.getElementById('next').onclick=()=>{if(current<150){current++;render()}};
 document.getElementById('mark').onclick=()=>{if(marked.has(current))marked.delete(current);else marked.add(current);progress();render()};
+document.getElementById('clear').onclick=()=>{if(!submitted){delete selected[current];progress();render()}};
 document.getElementById('submit').onclick=submit;
 clock();progress();render();
 </script></body></html>
