@@ -983,7 +983,7 @@
     },
     {
       "id": 76,
-      "question": "Saussure was born in which year?",
+      "question": "Which year marks the birth of the Geneva linguist whose work later shaped structuralism?",
       "options": [
         "1896",
         "1848",
@@ -1165,7 +1165,7 @@
     },
     {
       "id": 90,
-      "question": "Which pair is correctly matched?",
+      "question": "Which option correctly identifies Saussure’s term for the socially shared system of language?",
       "options": [
         "Parole — collective linguistic code",
         "Langue — social system of language",
@@ -1178,7 +1178,7 @@
     },
     {
       "id": 91,
-      "question": "Which pair is correctly matched?",
+      "question": "Which pairing names the study of linguistic change through time?",
       "options": [
         "Syntagm — absent alternatives",
         "Signifier — concept",
@@ -1186,12 +1186,12 @@
         "Synchrony — historical change"
       ],
       "answer": "C",
-      "explanation": "Diachrony examines development through time.",
+      "explanation": "Diachrony examines the development of language through time.",
       "section": "Terminology"
     },
     {
       "id": 92,
-      "question": "Which pair is correctly matched?",
+      "question": "Which pairing accurately describes sequential combination in Saussurean linguistics?",
       "options": [
         "Parole — social system",
         "Associative — linear sequence",
@@ -1199,7 +1199,7 @@
         "Syntagmatic — sequential combination"
       ],
       "answer": "D",
-      "explanation": "Syntagmatic relations concern elements combined in a chain.",
+      "explanation": "Syntagmatic relations concern elements combined in a linear chain.",
       "section": "Terminology"
     },
     {
