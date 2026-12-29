@@ -4,7 +4,7 @@
   "name": "Ferdinand de Saussure",
   "status": "pending",
   "source": "literary-criticism/ferdinand-de-saussure.html",
-  "total_questions": 99,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -1292,6 +1292,19 @@
       "answer": "C",
       "explanation": "Saussure treats the sign as a two-sided unity.",
       "section": "The linguistic sign"
+    },
+    {
+      "id": 100,
+      "question": "Which statement best summarises Saussure’s model of the linguistic sign?",
+      "options": [
+        "The sign is a two-sided unity of signifier and signified",
+        "Language is only a collection of individual sounds",
+        "Literary meaning is determined only by author biography",
+        "A narrative is defined by 31 fixed functions"
+      ],
+      "answer": "A",
+      "explanation": "The sign is a two-sided unity of signifier and signified. This is a central principle in the theorist’s work.",
+      "section": "Revision synthesis"
     }
   ]
 }
