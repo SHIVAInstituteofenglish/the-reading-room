@@ -5091,6 +5091,27 @@ document.addEventListener("DOMContentLoaded", function () {
     {title:"UGC NET English — June 2013 Paper III",href:"ugc-net-english-june-2013-paper-iii.html",category:"UGC NET English",description:"75-question previous-year Paper III challenge with a 150-minute timer, automatic scoring and detailed explanations",keywords:"June 2013 Paper III UGC NET English PYQ timed challenge literary theory poetry drama Indian English literature"},
 
   ];
+  // Add the actual Study by Paper shelf cards to the searchable catalogue.
+  const shelfSection=document.getElementById("shelves");
+  if(shelfSection){
+    shelfSection.querySelectorAll("article.card").forEach(card=>{
+      const numberNode=card.querySelector(".num");
+      const titleNode=card.querySelector("h3");
+      const linkNode=card.querySelector("a[href]");
+      const shelfMatch=numberNode&&numberNode.textContent.trim().match(/^SHELF\s+(\d+)$/i);
+      if(!shelfMatch||!titleNode)return;
+      const number=Number(shelfMatch[1]);
+      const paperOne=number>=10;
+      const description=Array.from(card.querySelectorAll("p")).map(node=>node.textContent.trim()).filter(Boolean).join(" ");
+      resources.push({
+        title:"Shelf "+String(number).padStart(2,"0")+" — "+titleNode.textContent.trim(),
+        href:linkNode?linkNode.getAttribute("href"):"#shelves",
+        category:paperOne?"Paper I":"UGC NET English",
+        description:description,
+        keywords:"shelf "+number+" paper "+(paperOne?"one i":"two ii")+" "+titleNode.textContent.trim()+" "+description
+      });
+    });
+  }
   let activeFilter="all";
   const filterLabels={all:"All","paper-1":"Paper 1","paper-2":"Paper 2",mock:"Mock Tests",pyq:"PYQs",theory:"Theory",gre:"GRE"};
   function matchesFilter(item,filter){
