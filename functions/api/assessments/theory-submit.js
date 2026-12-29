@@ -11,11 +11,11 @@ export async function onRequestPost({ request, env }) {
   const theoristId = String(body.theorist_id || "");
   if (!validId(theoristId)) return json({ error: "Invalid theorist selection." }, 400);
   const responses = body.responses;
-  if (!Array.isArray(responses) || responses.length < 1 || responses.length > 100) {
+  if (!Array.isArray(responses) || ![25, 50, 100].includes(responses.length)) {
     return json({ error: "The submitted question list is invalid." }, 400);
   }
   const ids = responses.map(x => Number(x?.question_id));
-  if (ids.some(x => !Number.isInteger(x) || x < 1 || x > 100) || new Set(ids).size !== ids.length) {
+  if (ids.some((x, i) => !Number.isInteger(x) || x !== i + 1) || new Set(ids).size !== ids.length) {
     return json({ error: "Question identifiers are invalid or duplicated." }, 400);
   }
   const validLetters = new Set(["A","B","C","D"]);
