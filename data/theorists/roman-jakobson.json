@@ -4,7 +4,7 @@
   "name": "Roman Jakobson",
   "status": "pending",
   "source": "literary-criticism/roman-jakobson.html",
-  "total_questions": 50,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -24,11 +24,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Emotive function is oriented to the addresser",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Emotive function is oriented to the addresser"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Emotive function is oriented to the addresser. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Poetic function"
     },
@@ -50,11 +50,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Referential function is oriented to context",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Referential function is oriented to context"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Referential function is oriented to context. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Institutions"
     },
@@ -76,11 +76,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Metalingual function concerns the code",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Metalingual function concerns the code"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Metalingual function concerns the code. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Poetic function"
     },
@@ -102,11 +102,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Two Aspects of Language and Two Types of Aphasic Disturbances appeared in 1956",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Two Aspects of Language and Two Types of Aphasic Disturbances appeared in 1956"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Two Aspects of Language and Two Types of Aphasic Disturbances appeared in 1956. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Institutions"
     },
@@ -128,11 +128,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Metonymy is based on contiguity and combination",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Metonymy is based on contiguity and combination"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Metonymy is based on contiguity and combination. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Poetic function"
     },
@@ -154,11 +154,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Jakobson was associated with the Prague Linguistic Circle",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Jakobson was associated with the Prague Linguistic Circle"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Jakobson was associated with the Prague Linguistic Circle. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Institutions"
     },
@@ -180,11 +180,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is a concept developed by New Criticism",
+        "The poetic function foregrounds the message",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "The poetic function foregrounds the message"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "The poetic function foregrounds the message. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Poetic function"
     },
@@ -206,11 +206,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Jakobson died in 1982",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Jakobson died in 1982"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Jakobson died in 1982. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Institutions"
     },
@@ -232,11 +232,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is a concept developed by New Criticism",
+        "The dominant organises other elements in a work",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "The dominant organises other elements in a work"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "The dominant organises other elements in a work. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Poetic function"
     },
@@ -258,11 +258,11 @@
       "question": "Which statement is correctly associated with Roman Jakobson?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Projection of equivalence is key to the poetic function",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Projection of equivalence is key to the poetic function"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Projection of equivalence is key to the poetic function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Institutions"
     },
@@ -284,11 +284,11 @@
       "question": "Which factor is associated with the emotive function?",
       "options": [
         "Message",
-        "Code",
         "Addresser",
+        "Code",
         "Addressee"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "The emotive function foregrounds the speaker or addresser.",
       "section": "Six functions"
     },
@@ -296,12 +296,12 @@
       "id": 23,
       "question": "Which factor is associated with the conative function?",
       "options": [
-        "Addressee",
         "Contact",
         "Context",
+        "Addressee",
         "Message"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The conative function is directed towards the addressee.",
       "section": "Six functions"
     },
@@ -311,10 +311,10 @@
       "options": [
         "Context",
         "Message",
-        "Contact",
-        "Code"
+        "Code",
+        "Contact"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The phatic function opens, maintains or checks the communication channel.",
       "section": "Six functions"
     },
@@ -336,11 +336,11 @@
       "question": "Which factor is associated with the poetic function?",
       "options": [
         "Addressee",
-        "Contact",
         "Message",
+        "Contact",
         "Context"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "The poetic function foregrounds the message itself.",
       "section": "Six functions"
     },
@@ -348,12 +348,12 @@
       "id": 27,
       "question": "What is the poetic function’s role in ordinary language?",
       "options": [
-        "It can foreground the form of a message even outside poetry",
         "It occurs only in epic poems",
         "It eliminates reference",
+        "It can foreground the form of a message even outside poetry",
         "It prevents communication"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Jakobson argues that the poetic function is not confined to poetry.",
       "section": "Poetic function"
     },
@@ -363,10 +363,10 @@
       "options": [
         "Metaphor — contiguity",
         "Phatic — code",
-        "Metaphor — similarity",
-        "Metonymy — similarity"
+        "Metonymy — similarity",
+        "Metaphor — similarity"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Metaphor is based on similarity and selection.",
       "section": "Metaphor/metonymy"
     },
@@ -388,11 +388,11 @@
       "question": "Which linguistic operation is associated with selection?",
       "options": [
         "Phatic contact",
-        "Perlocution",
         "Paradigmatic choice",
+        "Perlocution",
         "Syntagmatic combination"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Selection involves choosing among possible linguistic units.",
       "section": "Language structure"
     },
@@ -400,12 +400,12 @@
       "id": 31,
       "question": "Which linguistic operation is associated with combination?",
       "options": [
-        "Syntagmatic arrangement",
         "Paradigmatic selection",
         "Emotive expression",
+        "Syntagmatic arrangement",
         "Metalingual definition"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Combination links units in a sequence.",
       "section": "Language structure"
     },
@@ -415,10 +415,10 @@
       "options": [
         "The Intentional Fallacy",
         "The Heresy of Paraphrase",
-        "Linguistics and Poetics",
-        "The Death of the Author"
+        "The Death of the Author",
+        "Linguistics and Poetics"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Jakobson’s essay argues for a linguistic approach to poetics.",
       "section": "Major essays"
     },
@@ -440,11 +440,11 @@
       "question": "Which scholar collaborated with Jakobson on Fundamentals of Language?",
       "options": [
         "Vladimir Propp",
-        "Tzvetan Todorov",
         "Morris Halle",
+        "Tzvetan Todorov",
         "Claude Lévi-Strauss"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Jakobson and Halle co-authored Fundamentals of Language.",
       "section": "Major works"
     },
@@ -452,12 +452,12 @@
       "id": 35,
       "question": "Which term describes the component that dominates and organises other elements in a poetic system?",
       "options": [
-        "Dominant",
         "Fabula",
         "Hegemony",
+        "Dominant",
         "Abjection"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Jakobson used the concept of the dominant to explain hierarchies within artistic systems.",
       "section": "Poetics"
     },
@@ -467,10 +467,10 @@
       "options": [
         "Historical semantics alone",
         "Stylistics alone",
-        "Phonology",
-        "Lexicography alone"
+        "Lexicography alone",
+        "Phonology"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Jakobson made major contributions to phonology and distinctive-feature theory.",
       "section": "Linguistics"
     },
@@ -492,11 +492,11 @@
       "question": "Which poet’s sonnet ‘Les Chats’ was analysed by Jakobson and Lévi-Strauss?",
       "options": [
         "Arthur Rimbaud",
-        "Stéphane Mallarmé",
         "Charles Baudelaire",
+        "Stéphane Mallarmé",
         "Paul Verlaine"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Their structural analysis of Baudelaire’s sonnet became a famous example of structural poetics.",
       "section": "Literary examples"
     },
@@ -504,12 +504,12 @@
       "id": 39,
       "question": "What is the central claim of Jakobson’s analysis of aphasia?",
       "options": [
-        "Language disorders can reveal disruptions in selection or combination",
         "Aphasia proves language has no structure",
         "All aphasia affects only writing",
+        "Language disorders can reveal disruptions in selection or combination",
         "Aphasia is a literary genre"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Jakobson relates language disorders to metaphorical and metonymic poles.",
       "section": "Major essays"
     },
@@ -519,10 +519,10 @@
       "options": [
         "Contact",
         "Reference",
-        "Selection",
-        "Combination"
+        "Combination",
+        "Selection"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The metaphorical pole involves selection among similar alternatives.",
       "section": "Metaphor/metonymy"
     },
@@ -544,11 +544,11 @@
       "question": "Which language function is most evident in the command ‘Please sit down’?",
       "options": [
         "Referential",
-        "Metalingual",
         "Conative",
+        "Metalingual",
         "Poetic"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "The utterance is directed at the addressee to prompt action.",
       "section": "Applications"
     },
@@ -556,12 +556,12 @@
       "id": 43,
       "question": "Which function is most evident in ‘Can you hear me?’ when testing a telephone line?",
       "options": [
-        "Phatic",
         "Emotive",
         "Poetic",
+        "Phatic",
         "Referential"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The utterance checks whether the communication channel is open.",
       "section": "Applications"
     },
@@ -571,10 +571,10 @@
       "options": [
         "Emotive",
         "Phatic",
-        "Metalingual",
-        "Conative"
+        "Conative",
+        "Metalingual"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The code is being explained through the code itself.",
       "section": "Applications"
     },
@@ -596,11 +596,11 @@
       "question": "Which function is foregrounded in a poem that draws attention to rhyme and parallelism?",
       "options": [
         "Conative",
-        "Referential",
         "Poetic",
+        "Referential",
         "Phatic"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "The message’s formal organisation is foregrounded.",
       "section": "Applications"
     },
@@ -608,12 +608,12 @@
       "id": 47,
       "question": "Which function is prominent in ‘What a wonderful day!’?",
       "options": [
-        "Emotive",
         "Metalingual",
         "Phatic",
+        "Emotive",
         "Referential"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The utterance expresses the addresser’s attitude.",
       "section": "Applications"
     },
@@ -623,10 +623,10 @@
       "options": [
         "Frankfurt School",
         "New Criticism",
-        "Prague Linguistic Circle",
-        "Geneva School of historiography"
+        "Geneva School of historiography",
+        "Prague Linguistic Circle"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Jakobson became a leading figure in the Prague Linguistic Circle.",
       "section": "Institutions"
     },
@@ -648,13 +648,650 @@
       "question": "What does Jakobson’s work demonstrate about linguistics and poetics?",
       "options": [
         "Linguistics cannot study style",
-        "Poetics is only biography",
         "Poetic structures can be analysed through linguistic principles",
+        "Poetics is only biography",
         "Poetry is outside language"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Jakobson treats poetics as a branch of linguistic inquiry.",
       "section": "Method"
+    },
+    {
+      "id": 51,
+      "question": "Which element is the focus of Jakobson’s poetic function?",
+      "options": [
+        "The context alone",
+        "The addresser’s biography",
+        "The message for its own sake",
+        "The physical channel alone"
+      ],
+      "answer": "C",
+      "explanation": "The poetic function foregrounds the message and its organisation.",
+      "section": "Functions of language"
+    },
+    {
+      "id": 52,
+      "question": "In Jakobson’s model, the emotive function is oriented towards:",
+      "options": [
+        "The addressee",
+        "The context",
+        "The code",
+        "The addresser"
+      ],
+      "answer": "D",
+      "explanation": "The emotive function expresses the speaker’s attitude or stance.",
+      "section": "Functions of language"
+    },
+    {
+      "id": 53,
+      "question": "The conative function is oriented towards:",
+      "options": [
+        "The addressee",
+        "The message",
+        "The code",
+        "The contact"
+      ],
+      "answer": "A",
+      "explanation": "The conative function seeks to influence or direct the addressee.",
+      "section": "Functions of language"
+    },
+    {
+      "id": 54,
+      "question": "The phatic function primarily concerns:",
+      "options": [
+        "Defining the code",
+        "Establishing, maintaining or checking contact",
+        "Expressing the speaker’s feelings",
+        "Describing the external context"
+      ],
+      "answer": "B",
+      "explanation": "Phatic communication attends to the channel or contact between participants.",
+      "section": "Functions of language"
+    },
+    {
+      "id": 55,
+      "question": "The metalingual function is used when language:",
+      "options": [
+        "Expresses emotion",
+        "Maintains social contact only",
+        "Talks about or clarifies the code itself",
+        "Commands the listener"
+      ],
+      "answer": "C",
+      "explanation": "Metalingual utterances clarify the code, as in defining a word.",
+      "section": "Functions of language"
+    },
+    {
+      "id": 56,
+      "question": "The referential function is oriented towards:",
+      "options": [
+        "The message’s sound pattern alone",
+        "The addresser’s feelings",
+        "The channel of communication",
+        "The context or referent"
+      ],
+      "answer": "D",
+      "explanation": "The referential function conveys information about context.",
+      "section": "Functions of language"
+    },
+    {
+      "id": 57,
+      "question": "Which set correctly lists Jakobson’s six factors of verbal communication?",
+      "options": [
+        "Addresser, addressee, message, context, code and contact",
+        "Author, text, reader, market, genre and canon",
+        "Signifier, signified, langue, parole, value and sign",
+        "Locution, illocution, perlocution, felicity, force and uptake"
+      ],
+      "answer": "A",
+      "explanation": "Jakobson’s communication model identifies six factors, each correlated with a function.",
+      "section": "Communication model"
+    },
+    {
+      "id": 58,
+      "question": "Which factor is correlated with the poetic function?",
+      "options": [
+        "Context",
+        "Message",
+        "Addresser",
+        "Contact"
+      ],
+      "answer": "B",
+      "explanation": "The message is foregrounded in the poetic function.",
+      "section": "Communication model"
+    },
+    {
+      "id": 59,
+      "question": "Which function is dominant in a direct command such as ‘Close the door’?",
+      "options": [
+        "Referential",
+        "Metalingual",
+        "Conative",
+        "Phatic"
+      ],
+      "answer": "C",
+      "explanation": "A command is directed towards the addressee and exemplifies the conative function.",
+      "section": "Applications"
+    },
+    {
+      "id": 60,
+      "question": "Which function is most evident in ‘Can you hear me?’ when used to test a connection?",
+      "options": [
+        "Poetic",
+        "Emotive",
+        "Referential",
+        "Phatic"
+      ],
+      "answer": "D",
+      "explanation": "The utterance checks whether contact is functioning.",
+      "section": "Applications"
+    },
+    {
+      "id": 61,
+      "question": "Which function is most evident in ‘The word “bank” has several meanings’?",
+      "options": [
+        "Metalingual",
+        "Conative",
+        "Emotive",
+        "Phatic"
+      ],
+      "answer": "A",
+      "explanation": "The statement comments on language and meaning, so it is metalingual.",
+      "section": "Applications"
+    },
+    {
+      "id": 62,
+      "question": "Which function is dominant in a weather report focused on conditions outside?",
+      "options": [
+        "Poetic",
+        "Referential",
+        "Phatic",
+        "Conative"
+      ],
+      "answer": "B",
+      "explanation": "The report primarily communicates information about its context.",
+      "section": "Applications"
+    },
+    {
+      "id": 63,
+      "question": "Which function is prominent in an exclamation such as ‘What a wonderful day!’ when it expresses the speaker’s feeling?",
+      "options": [
+        "Metalingual",
+        "Referential",
+        "Emotive",
+        "Phatic"
+      ],
+      "answer": "C",
+      "explanation": "The utterance foregrounds the addresser’s attitude.",
+      "section": "Applications"
+    },
+    {
+      "id": 64,
+      "question": "Jakobson’s essay ‘Linguistics and Poetics’ was delivered as a conference paper in which year?",
+      "options": [
+        "1916",
+        "1928",
+        "1971",
+        "1958"
+      ],
+      "answer": "D",
+      "explanation": "The influential paper was presented at the 1958 conference on style and later published in 1960.",
+      "section": "Chronology"
+    },
+    {
+      "id": 65,
+      "question": "‘Linguistics and Poetics’ was published in 1960 in a volume edited by:",
+      "options": [
+        "Thomas A. Sebeok",
+        "M. H. Abrams",
+        "Quintin Hoare",
+        "Cleanth Brooks"
+      ],
+      "answer": "A",
+      "explanation": "The essay appeared in Style in Language, edited by Thomas A. Sebeok.",
+      "section": "Major works"
+    },
+    {
+      "id": 66,
+      "question": "Jakobson’s account of metaphor and metonymy draws on which distinction?",
+      "options": [
+        "Langue and parole",
+        "Similarity and contiguity",
+        "Presence and absence",
+        "Locution and perlocution"
+      ],
+      "answer": "B",
+      "explanation": "Metaphor is associated with similarity; metonymy with contiguity.",
+      "section": "Poetics"
+    },
+    {
+      "id": 67,
+      "question": "In Jakobson’s account, metaphor is linked most closely with:",
+      "options": [
+        "Combination based only on physical contact",
+        "The maintenance of a communication channel",
+        "Selection on the basis of similarity",
+        "The expression of speaker emotion"
+      ],
+      "answer": "C",
+      "explanation": "Metaphoric operations select among alternatives through similarity.",
+      "section": "Poetics"
+    },
+    {
+      "id": 68,
+      "question": "In Jakobson’s account, metonymy is linked most closely with:",
+      "options": [
+        "Selection through resemblance alone",
+        "The addresser’s emotional stance",
+        "The clarification of a grammatical code",
+        "Combination through contiguity"
+      ],
+      "answer": "D",
+      "explanation": "Metonymic relations depend on contiguity and combination.",
+      "section": "Poetics"
+    },
+    {
+      "id": 69,
+      "question": "What does Jakobson mean by the projection of the principle of equivalence from the axis of selection onto the axis of combination?",
+      "options": [
+        "Similarity and patterning become organising principles in the sequence of the poetic message",
+        "The poem abandons all linguistic structure",
+        "The reader chooses a single authorial intention",
+        "The text becomes a purely referential report"
+      ],
+      "answer": "A",
+      "explanation": "Poetic language makes equivalences such as sound, rhythm and parallelism structurally significant.",
+      "section": "Poetics"
+    },
+    {
+      "id": 70,
+      "question": "Which feature is a common example of poetic parallelism?",
+      "options": [
+        "A footnote defining a technical term",
+        "A repeated syntactic pattern across successive lines",
+        "A command directed at the audience",
+        "A check that the microphone is working"
+      ],
+      "answer": "B",
+      "explanation": "Parallelism foregrounds patterned equivalence in the message.",
+      "section": "Poetics"
+    },
+    {
+      "id": 71,
+      "question": "Jakobson’s work on aphasia distinguishes disorders involving:",
+      "options": [
+        "Felicity and misfire",
+        "Hegemony and consent",
+        "Similarity and contiguity",
+        "Fabula and syuzhet"
+      ],
+      "answer": "C",
+      "explanation": "Jakobson relates two broad aphasic tendencies to metaphorical and metonymic poles.",
+      "section": "Linguistics"
+    },
+    {
+      "id": 72,
+      "question": "A patient who struggles to select words on the basis of similarity illustrates difficulty with which pole?",
+      "options": [
+        "The phatic pole",
+        "The referential pole",
+        "The historical pole",
+        "The metaphoric pole"
+      ],
+      "answer": "D",
+      "explanation": "Jakobson links selection disorders with the similarity or metaphoric axis.",
+      "section": "Linguistics"
+    },
+    {
+      "id": 73,
+      "question": "A patient who struggles to combine words in context illustrates difficulty with which pole?",
+      "options": [
+        "The metonymic pole",
+        "The emotive pole",
+        "The poetic pole",
+        "The ideological pole"
+      ],
+      "answer": "A",
+      "explanation": "Jakobson associates contiguity and combination with metonymic operations.",
+      "section": "Linguistics"
+    },
+    {
+      "id": 74,
+      "question": "Jakobson’s early linguistic work was strongly influenced by:",
+      "options": [
+        "The Chicago School",
+        "The Prague Linguistic Circle",
+        "The New York Intellectuals",
+        "The Cambridge Apostles"
+      ],
+      "answer": "B",
+      "explanation": "Jakobson was a major figure in the Prague Linguistic Circle after his Russian Formalist period.",
+      "section": "Historical context"
+    },
+    {
+      "id": 75,
+      "question": "Which other scholar was central to the Prague Linguistic Circle and structural phonology?",
+      "options": [
+        "I. A. Richards",
+        "F. R. Leavis",
+        "Nikolai Trubetzkoy",
+        "Edward Said"
+      ],
+      "answer": "C",
+      "explanation": "Trubetzkoy’s phonological work was closely associated with the Prague School.",
+      "section": "Comparative linguistics"
+    },
+    {
+      "id": 76,
+      "question": "The term ‘distinctive feature’ in phonology refers to:",
+      "options": [
+        "A stylistic ornament in a poem",
+        "A character function in a folktale",
+        "A historical fact about the author",
+        "A property that distinguishes one phoneme from another in a language system"
+      ],
+      "answer": "D",
+      "explanation": "Distinctive features are phonological properties used to differentiate sound units.",
+      "section": "Phonology"
+    },
+    {
+      "id": 77,
+      "question": "Jakobson’s phonological model treats phonemes as:",
+      "options": [
+        "Bundles or combinations of distinctive features",
+        "Indivisible units with no internal features",
+        "Written letters alone",
+        "Units defined only by spelling"
+      ],
+      "answer": "A",
+      "explanation": "Jakobson and colleagues developed feature-based analysis of phonological oppositions.",
+      "section": "Phonology"
+    },
+    {
+      "id": 78,
+      "question": "Which work did Jakobson co-author with Morris Halle?",
+      "options": [
+        "Course in General Linguistics",
+        "Fundamentals of Language",
+        "The Anxiety of Influence",
+        "The Political Unconscious"
+      ],
+      "answer": "B",
+      "explanation": "Fundamentals of Language (1956) was co-authored by Roman Jakobson and Morris Halle.",
+      "section": "Major works"
+    },
+    {
+      "id": 79,
+      "question": "Which title is associated with Jakobson’s collaboration with Claude Lévi-Strauss?",
+      "options": [
+        "‘The Intentional Fallacy’",
+        "‘The Death of the Author’",
+        "‘Les Chats’",
+        "‘The Function of Criticism’"
+      ],
+      "answer": "C",
+      "explanation": "Jakobson and Lévi-Strauss jointly analysed Baudelaire’s poem ‘Les Chats’.",
+      "section": "Major essays"
+    },
+    {
+      "id": 80,
+      "question": "Which poet wrote ‘Les Chats’, the poem analysed by Jakobson and Lévi-Strauss?",
+      "options": [
+        "Paul Verlaine",
+        "Stéphane Mallarmé",
+        "Arthur Rimbaud",
+        "Charles Baudelaire"
+      ],
+      "answer": "D",
+      "explanation": "The analysis concerns Baudelaire’s sonnet ‘Les Chats’.",
+      "section": "Literary applications"
+    },
+    {
+      "id": 81,
+      "question": "Jakobson’s early account of Russian Futurism connects linguistic experimentation with:",
+      "options": [
+        "The foregrounding of verbal material and poetic form",
+        "The rejection of sound patterning",
+        "A return to purely biographical interpretation",
+        "The elimination of linguistic analysis"
+      ],
+      "answer": "A",
+      "explanation": "His studies of avant-garde poetry examined how verbal form can become salient.",
+      "section": "Literary history"
+    },
+    {
+      "id": 82,
+      "question": "Which statement best describes Jakobson’s intellectual trajectory?",
+      "options": [
+        "He remained exclusively a Victorian moral critic",
+        "He worked across Russian Formalism, structural linguistics and poetics",
+        "He developed only feminist literary history",
+        "He founded the Birmingham Centre for Contemporary Cultural Studies"
+      ],
+      "answer": "B",
+      "explanation": "His career connected literary theory with linguistics and structural analysis.",
+      "section": "Biography"
+    },
+    {
+      "id": 83,
+      "question": "Which city is associated with Jakobson’s early participation in the Moscow Linguistic Circle?",
+      "options": [
+        "Paris",
+        "London",
+        "Moscow",
+        "New York"
+      ],
+      "answer": "C",
+      "explanation": "Jakobson was involved in the Moscow Linguistic Circle before his Prague period.",
+      "section": "Biography"
+    },
+    {
+      "id": 84,
+      "question": "Which city is closely associated with his work in the Prague Linguistic Circle?",
+      "options": [
+        "Dublin",
+        "Rome",
+        "Boston",
+        "Prague"
+      ],
+      "answer": "D",
+      "explanation": "Jakobson moved to Prague and became central to the Prague School.",
+      "section": "Biography"
+    },
+    {
+      "id": 85,
+      "question": "Which later institution was associated with Jakobson’s academic career in the United States?",
+      "options": [
+        "Harvard University",
+        "University of Oxford",
+        "University of Cape Town",
+        "University of Madras"
+      ],
+      "answer": "A",
+      "explanation": "Jakobson taught at Harvard University in the later phase of his career.",
+      "section": "Biography"
+    },
+    {
+      "id": 86,
+      "question": "Which statement distinguishes Jakobson’s poetic function from the idea that all poetry merely expresses emotion?",
+      "options": [
+        "It defines poetry as autobiographical confession",
+        "The poetic function foregrounds the message’s form and patterning",
+        "It reduces poetry to a speaker’s feelings",
+        "It excludes sound and syntax"
+      ],
+      "answer": "B",
+      "explanation": "The poetic function is not the same as the emotive function.",
+      "section": "Critical distinctions"
+    },
+    {
+      "id": 87,
+      "question": "Which example best illustrates the metalingual function?",
+      "options": [
+        "‘Run!’",
+        "‘I am delighted.’",
+        "‘In this sentence, “run” is being used as a verb.’",
+        "‘The sky is cloudy.’"
+      ],
+      "answer": "C",
+      "explanation": "The utterance comments on the code and grammatical category.",
+      "section": "Applications"
+    },
+    {
+      "id": 88,
+      "question": "Which example best illustrates the conative function?",
+      "options": [
+        "‘I feel anxious.’",
+        "‘The form has three pages.’",
+        "‘Can you still hear me?’",
+        "‘Please submit the form by Friday.’"
+      ],
+      "answer": "D",
+      "explanation": "The request attempts to influence the addressee.",
+      "section": "Applications"
+    },
+    {
+      "id": 89,
+      "question": "Which example best illustrates the phatic function?",
+      "options": [
+        "‘Hello, are you still there?’",
+        "‘The earth orbits the sun.’",
+        "‘The word is a noun.’",
+        "‘What a beautiful phrase!’"
+      ],
+      "answer": "A",
+      "explanation": "The question checks and maintains the channel of communication.",
+      "section": "Applications"
+    },
+    {
+      "id": 90,
+      "question": "Which of the following is not one of Jakobson’s six language functions?",
+      "options": [
+        "Referential",
+        "Narrative",
+        "Emotive",
+        "Metalingual"
+      ],
+      "answer": "B",
+      "explanation": "Narrative is not one of the six functions in Jakobson’s model.",
+      "section": "Functions of language"
+    },
+    {
+      "id": 91,
+      "question": "How should the six functions be understood in relation to actual utterances?",
+      "options": [
+        "Every utterance contains exactly one function",
+        "Functions occur only in poetry",
+        "Several functions may operate, although one may be dominant",
+        "Functions are mutually exclusive in all contexts"
+      ],
+      "answer": "C",
+      "explanation": "Jakobson’s model allows multiple functions to coexist with one becoming dominant.",
+      "section": "Communication model"
+    },
+    {
+      "id": 92,
+      "question": "Which statement about the poetic function is most accurate?",
+      "options": [
+        "It is restricted to canonical verse",
+        "It occurs only when rhyme is present",
+        "It excludes ordinary language",
+        "It can operate in slogans, advertisements and everyday speech as well as poems"
+      ],
+      "answer": "D",
+      "explanation": "The poetic function can be foregrounded in many forms of verbal communication.",
+      "section": "Applications"
+    },
+    {
+      "id": 93,
+      "question": "Which pair is correctly matched?",
+      "options": [
+        "Addresser — emotive function",
+        "Addressee — referential function",
+        "Code — phatic function",
+        "Contact — metalingual function"
+      ],
+      "answer": "A",
+      "explanation": "The emotive function is oriented towards the addresser.",
+      "section": "Communication model"
+    },
+    {
+      "id": 94,
+      "question": "Which pair is correctly matched?",
+      "options": [
+        "Message — conative function",
+        "Code — metalingual function",
+        "Context — phatic function",
+        "Addresser — poetic function"
+      ],
+      "answer": "B",
+      "explanation": "The metalingual function concerns the code shared by participants.",
+      "section": "Communication model"
+    },
+    {
+      "id": 95,
+      "question": "Which pair is correctly matched?",
+      "options": [
+        "Context — emotive function",
+        "Addressee — poetic function",
+        "Contact — phatic function",
+        "Message — referential function"
+      ],
+      "answer": "C",
+      "explanation": "The phatic function is oriented towards the contact or channel.",
+      "section": "Communication model"
+    },
+    {
+      "id": 96,
+      "question": "Which pair is correctly matched?",
+      "options": [
+        "Code — conative function",
+        "Contact — poetic function",
+        "Addresser — metalingual function",
+        "Context — referential function"
+      ],
+      "answer": "D",
+      "explanation": "The referential function focuses on the context or referent.",
+      "section": "Communication model"
+    },
+    {
+      "id": 97,
+      "question": "Which pair is correctly matched?",
+      "options": [
+        "Message — poetic function",
+        "Context — emotive function",
+        "Addresser — phatic function",
+        "Addressee — metalingual function"
+      ],
+      "answer": "A",
+      "explanation": "The poetic function foregrounds the message itself.",
+      "section": "Communication model"
+    },
+    {
+      "id": 98,
+      "question": "What does Jakobson’s model contribute to literary criticism?",
+      "options": [
+        "It replaces all literary interpretation with biography",
+        "It provides a linguistic framework for analysing how different communicative functions shape verbal texts",
+        "It denies that literary language is structured",
+        "It treats poetry as unrelated to communication"
+      ],
+      "answer": "B",
+      "explanation": "The model links poetics to a broader account of verbal communication.",
+      "section": "Legacy"
+    },
+    {
+      "id": 99,
+      "question": "Which critical caution is appropriate when applying the six-function model?",
+      "options": [
+        "Assume every question has only a poetic function",
+        "Ignore audience and context",
+        "Identify the dominant function in context rather than mechanically assigning one label to every sentence",
+        "Treat the model as a theory of plot alone"
+      ],
+      "answer": "C",
+      "explanation": "The model is an analytic framework whose application depends on communicative context.",
+      "section": "Exam application"
     }
   ]
 }
