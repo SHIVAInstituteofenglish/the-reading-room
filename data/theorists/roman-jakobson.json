@@ -3,6 +3,268 @@
   "id": "roman-jakobson",
   "name": "Roman Jakobson",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/roman-jakobson.html",
+  "total_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "Poetic function is oriented to the message",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Poetic function is oriented to the message. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Six functions"
+    },
+    {
+      "id": 2,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Emotive function is oriented to the addresser"
+      ],
+      "answer": "D",
+      "explanation": "Emotive function is oriented to the addresser. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Poetic function"
+    },
+    {
+      "id": 3,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Conative function is oriented to the addressee",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Conative function is oriented to the addressee. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Metaphor/metonymy"
+    },
+    {
+      "id": 4,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Referential function is oriented to context",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Referential function is oriented to context. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Institutions"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "Phatic function establishes or maintains contact",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Phatic function establishes or maintains contact. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Six functions"
+    },
+    {
+      "id": 6,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Metalingual function concerns the code"
+      ],
+      "answer": "D",
+      "explanation": "Metalingual function concerns the code. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Poetic function"
+    },
+    {
+      "id": 7,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Linguistics and Poetics was published in 1960",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Linguistics and Poetics was published in 1960. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Metaphor/metonymy"
+    },
+    {
+      "id": 8,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Two Aspects of Language and Two Types of Aphasic Disturbances appeared in 1956",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Two Aspects of Language and Two Types of Aphasic Disturbances appeared in 1956. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Institutions"
+    },
+    {
+      "id": 9,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "Metaphor is based on similarity and selection",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Metaphor is based on similarity and selection. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Six functions"
+    },
+    {
+      "id": 10,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Metonymy is based on contiguity and combination"
+      ],
+      "answer": "D",
+      "explanation": "Metonymy is based on contiguity and combination. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Poetic function"
+    },
+    {
+      "id": 11,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Jakobson helped found the Moscow Linguistic Circle",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Jakobson helped found the Moscow Linguistic Circle. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Metaphor/metonymy"
+    },
+    {
+      "id": 12,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Jakobson was associated with the Prague Linguistic Circle",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Jakobson was associated with the Prague Linguistic Circle. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Institutions"
+    },
+    {
+      "id": 13,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "Poetics studies the poetic function of verbal messages",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Poetics studies the poetic function of verbal messages. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Six functions"
+    },
+    {
+      "id": 14,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "The poetic function foregrounds the message"
+      ],
+      "answer": "D",
+      "explanation": "The poetic function foregrounds the message. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Poetic function"
+    },
+    {
+      "id": 15,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Jakobson was born in Moscow in 1896",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Jakobson was born in Moscow in 1896. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Metaphor/metonymy"
+    },
+    {
+      "id": 16,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Jakobson died in 1982",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Jakobson died in 1982. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Institutions"
+    },
+    {
+      "id": 17,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "The six functions correspond to six factors of communication",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "The six functions correspond to six factors of communication. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Six functions"
+    },
+    {
+      "id": 18,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "The dominant organises other elements in a work"
+      ],
+      "answer": "D",
+      "explanation": "The dominant organises other elements in a work. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Poetic function"
+    },
+    {
+      "id": 19,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Jakobson links linguistics and literary study",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Jakobson links linguistics and literary study. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Metaphor/metonymy"
+    },
+    {
+      "id": 20,
+      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Projection of equivalence is key to the poetic function",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Projection of equivalence is key to the poetic function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Institutions"
+    }
+  ]
 }
