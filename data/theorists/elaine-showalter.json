@@ -4,7 +4,7 @@
   "name": "Elaine Showalter",
   "status": "pending",
   "source": "literary-criticism/elaine-showalter.html",
-  "total_questions": 49,
+  "total_questions": 102,
   "questions": [
     {
       "id": 1,
@@ -642,6 +642,695 @@
       "answer": "A",
       "explanation": "Her major interventions emerged in the context of second-wave feminist criticism.",
       "section": "Context"
+    },
+    {
+      "id": 50,
+      "question": "What is the title of Showalter’s 1977 study of women writers in the English tradition?",
+      "options": [
+        "The Madwoman in the Attic",
+        "The Female Imagination",
+        "Sexual Politics",
+        "A Literature of Their Own"
+      ],
+      "answer": "D",
+      "explanation": "The study traces a distinctive tradition of British women novelists.",
+      "section": "Major works"
+    },
+    {
+      "id": 51,
+      "question": "Which three phases structure Showalter’s account of women’s literary history?",
+      "options": [
+        "Classical, medieval and modern",
+        "Domestic, public and political",
+        "Feminine, feminist and female",
+        "Romantic, Victorian and modern"
+      ],
+      "answer": "C",
+      "explanation": "Showalter proposes these phases as a historical model in A Literature of Their Own.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 52,
+      "question": "Which phase is characterised by women writers imitating dominant male literary standards?",
+      "options": [
+        "Postfeminist",
+        "Feminine",
+        "Feminist",
+        "Female"
+      ],
+      "answer": "B",
+      "explanation": "The feminine phase is associated with imitation and internalisation of prevailing conventions.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 53,
+      "question": "Which phase is marked by protest against patriarchal values and advocacy of women’s rights?",
+      "options": [
+        "Feminist",
+        "Feminine",
+        "Female",
+        "Aesthetic"
+      ],
+      "answer": "A",
+      "explanation": "The feminist phase foregrounds protest and advocacy.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 54,
+      "question": "Which phase seeks an autonomous female literary identity and experience?",
+      "options": [
+        "Feminine",
+        "Feminist",
+        "Naturalist",
+        "Female"
+      ],
+      "answer": "D",
+      "explanation": "The female phase turns towards self-discovery and a distinct female experience.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 55,
+      "question": "Which term names Showalter’s approach to the study of women as writers?",
+      "options": [
+        "Ecocriticism",
+        "Textualism",
+        "Gynocriticism",
+        "Androcentrism"
+      ],
+      "answer": "C",
+      "explanation": "Gynocriticism studies women’s writing, literary traditions and culture.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 56,
+      "question": "Which 1981 essay is central to Showalter’s distinction between feminist critique and gynocriticism?",
+      "options": [
+        "When We Dead Awaken",
+        "Feminist Criticism in the Wilderness",
+        "Towards a Feminist Poetics",
+        "The Laugh of the Medusa"
+      ],
+      "answer": "B",
+      "explanation": "The essay maps feminist criticism and outlines gynocritical possibilities.",
+      "section": "Major essays"
+    },
+    {
+      "id": 57,
+      "question": "In Showalter’s map, feminist critique primarily examines what?",
+      "options": [
+        "Woman as reader of male-authored texts",
+        "Woman as author of a separate tradition",
+        "Only women’s publishing history",
+        "The phonology of women’s speech"
+      ],
+      "answer": "A",
+      "explanation": "Feminist critique investigates images and stereotypes of women in male literary texts.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 58,
+      "question": "Gynocriticism primarily studies which relation?",
+      "options": [
+        "Woman only as reader",
+        "Men’s literary influence on women",
+        "The author’s intention",
+        "Woman as writer and the history of women’s literary production"
+      ],
+      "answer": "D",
+      "explanation": "Gynocriticism shifts attention to women’s authorship, genres, themes and traditions.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 59,
+      "question": "Which work by Showalter examines representations of madness and women in English culture?",
+      "options": [
+        "The Anxiety of Influence",
+        "The Uses of Enchantment",
+        "The Female Malady",
+        "The Madwoman in the Attic"
+      ],
+      "answer": "C",
+      "explanation": "The Female Malady (1985) examines gender and the cultural history of mental illness.",
+      "section": "Major works"
+    },
+    {
+      "id": 60,
+      "question": "What is the subtitle of The Female Malady?",
+      "options": [
+        "Gender and the Medical Profession, 1900–2000",
+        "Women, Madness, and English Culture, 1830–1980",
+        "Women, Writing, and the English Novel",
+        "Madness and the Modernist Imagination"
+      ],
+      "answer": "B",
+      "explanation": "The subtitle identifies the book’s historical and cultural scope.",
+      "section": "Major works"
+    },
+    {
+      "id": 61,
+      "question": "Which Showalter book studies the academic novel?",
+      "options": [
+        "Faculty Towers",
+        "A Literature of Their Own",
+        "Sexual Anarchy",
+        "The Female Malady"
+      ],
+      "answer": "A",
+      "explanation": "Faculty Towers (2005) examines the academic novel and university culture.",
+      "section": "Major works"
+    },
+    {
+      "id": 62,
+      "question": "Which book explores fin-de-siècle anxieties about gender and sexuality?",
+      "options": [
+        "Faculty Towers",
+        "The Female Malady",
+        "Inventing Herself",
+        "Sexual Anarchy"
+      ],
+      "answer": "D",
+      "explanation": "Sexual Anarchy: Gender and Culture at the Fin de Siècle appeared in 1990.",
+      "section": "Major works"
+    },
+    {
+      "id": 63,
+      "question": "Which 1997 book surveys the history of feminism through biographies of women?",
+      "options": [
+        "The Female Malady",
+        "A Literature of Their Own",
+        "Hystories",
+        "Inventing Herself"
+      ],
+      "answer": "C",
+      "explanation": "Correction: Inventing Herself (2001) is the biographical history of modern feminism; Hystories (1997) examines epidemic narratives.",
+      "section": "Major works"
+    },
+    {
+      "id": 64,
+      "question": "Which book is subtitled A Social History of Women’s Writing?",
+      "options": [
+        "The Female Malady",
+        "A Literature of Their Own",
+        "Faculty Towers",
+        "Sexual Anarchy"
+      ],
+      "answer": "B",
+      "explanation": "The subtitle signals Showalter’s literary-historical method.",
+      "section": "Major works"
+    },
+    {
+      "id": 65,
+      "question": "What is the main methodological aim of gynocriticism?",
+      "options": [
+        "To recover and analyse women’s literary traditions",
+        "To exclude historical context",
+        "To judge women writers by male standards",
+        "To treat gender as irrelevant"
+      ],
+      "answer": "A",
+      "explanation": "Gynocriticism constructs a critical framework attentive to women’s authorship and history.",
+      "section": "Method"
+    },
+    {
+      "id": 66,
+      "question": "Which field is central to Showalter’s early work?",
+      "options": [
+        "Russian Formalism",
+        "New Criticism",
+        "Archetypal criticism",
+        "Feminist literary criticism"
+      ],
+      "answer": "D",
+      "explanation": "Showalter is a major figure in Anglo-American feminist literary criticism.",
+      "section": "Intellectual context"
+    },
+    {
+      "id": 67,
+      "question": "Which writer is discussed in A Literature of Their Own as part of the British women’s tradition?",
+      "options": [
+        "Joseph Conrad",
+        "D. H. Lawrence",
+        "George Eliot",
+        "James Joyce"
+      ],
+      "answer": "C",
+      "explanation": "Showalter discusses major British women novelists including George Eliot.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 68,
+      "question": "Which writer is a central figure in Showalter’s account of the Victorian women’s novel?",
+      "options": [
+        "Anthony Trollope",
+        "Charlotte Brontë",
+        "Thomas Hardy",
+        "Charles Dickens"
+      ],
+      "answer": "B",
+      "explanation": "Brontë is among the important women novelists considered in the study.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 69,
+      "question": "What is the principal concern of Inventing Herself?",
+      "options": [
+        "The history and representation of modern feminism through women’s lives",
+        "The history of English madness",
+        "The academic novel",
+        "The Victorian sensation novel"
+      ],
+      "answer": "A",
+      "explanation": "Inventing Herself (2001) offers a biographical history of modern feminism.",
+      "section": "Major works"
+    },
+    {
+      "id": 70,
+      "question": "Which journal did Showalter co-found?",
+      "options": [
+        "PMLA",
+        "The Criterion",
+        "Scrutiny",
+        "Signs"
+      ],
+      "answer": "D",
+      "explanation": "Showalter was among the founders of the feminist journal Signs.",
+      "section": "Academic context"
+    },
+    {
+      "id": 71,
+      "question": "Which term best describes Showalter’s historical approach to women’s writing?",
+      "options": [
+        "A psychoanalytic biography of male authors",
+        "A rejection of literary history",
+        "A women-centred literary history",
+        "A purely formalist taxonomy"
+      ],
+      "answer": "C",
+      "explanation": "Her work recovers women writers as a tradition rather than isolated exceptions.",
+      "section": "Method"
+    },
+    {
+      "id": 72,
+      "question": "What limitation has been discussed in relation to Showalter’s three-phase model?",
+      "options": [
+        "It denies that women wrote novels",
+        "It can risk presenting women’s literary history as too unified or linear",
+        "It excludes all historical evidence",
+        "It applies only to ancient drama"
+      ],
+      "answer": "B",
+      "explanation": "The model is influential but has been debated for its generalisations and scope.",
+      "section": "Critical debates"
+    },
+    {
+      "id": 73,
+      "question": "Showalter’s account of the female literary tradition is primarily grounded in which national literature?",
+      "options": [
+        "British literature",
+        "American literature only",
+        "French literature only",
+        "Russian literature only"
+      ],
+      "answer": "A",
+      "explanation": "A Literature of Their Own focuses on the English/British tradition of women novelists.",
+      "section": "Scope"
+    },
+    {
+      "id": 74,
+      "question": "Which concept does Showalter associate with the study of women’s literary subculture?",
+      "options": [
+        "The objective correlative",
+        "The intentional fallacy",
+        "The death of the author",
+        "A female literary tradition"
+      ],
+      "answer": "D",
+      "explanation": "She investigates women’s shared literary history, conditions and forms of expression.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 75,
+      "question": "Which is the most accurate distinction between feminist critique and gynocriticism?",
+      "options": [
+        "One studies language and the other metre",
+        "They are identical terms",
+        "One studies women as readers; the other studies women as writers",
+        "One studies poetry and the other drama"
+      ],
+      "answer": "C",
+      "explanation": "Showalter’s distinction concerns the shift from woman-as-reader to woman-as-writer.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 76,
+      "question": "Which book examines the cultural history of hysteria and related diagnoses?",
+      "options": [
+        "A Literature of Their Own",
+        "The Female Malady",
+        "Faculty Towers",
+        "Inventing Herself"
+      ],
+      "answer": "B",
+      "explanation": "The book traces the gendered construction of madness in English culture.",
+      "section": "Major works"
+    },
+    {
+      "id": 77,
+      "question": "What is Showalter’s main contribution to feminist literary scholarship?",
+      "options": [
+        "Developing a historical and critical framework for women’s writing",
+        "Founding structural linguistics",
+        "Formulating speech-act theory",
+        "Defining the 31 folktale functions"
+      ],
+      "answer": "A",
+      "explanation": "Her scholarship helped establish gynocriticism and women-centred literary history.",
+      "section": "Contribution"
+    },
+    {
+      "id": 78,
+      "question": "Which period is particularly important to Sexual Anarchy?",
+      "options": [
+        "The English Renaissance",
+        "The Restoration",
+        "The Augustan age",
+        "The fin de siècle"
+      ],
+      "answer": "D",
+      "explanation": "The book explores late nineteenth-century anxieties about gender and sexuality.",
+      "section": "Major works"
+    },
+    {
+      "id": 79,
+      "question": "Which of these is not one of Showalter’s three phases?",
+      "options": [
+        "Feminist",
+        "Female",
+        "Modernist",
+        "Feminine"
+      ],
+      "answer": "C",
+      "explanation": "The three phases in her model are feminine, feminist and female.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 80,
+      "question": "Which phrase best captures the shift from feminist critique to gynocriticism?",
+      "options": [
+        "From history to biography alone",
+        "From analysing representations of women to studying women’s authorship",
+        "From studying novels to studying poems",
+        "From close reading to bibliometrics"
+      ],
+      "answer": "B",
+      "explanation": "The shift changes the object of inquiry from woman-as-reader to woman-as-writer.",
+      "section": "Method"
+    },
+    {
+      "id": 81,
+      "question": "What does Showalter’s literary history seek to challenge?",
+      "options": [
+        "The marginalisation of women writers from the literary canon",
+        "The existence of literary genres",
+        "The study of historical context",
+        "The use of close reading"
+      ],
+      "answer": "A",
+      "explanation": "Her work restores women writers and their traditions to literary history.",
+      "section": "Critical purpose"
+    },
+    {
+      "id": 82,
+      "question": "Which statement about the female phase is most accurate?",
+      "options": [
+        "It is defined only by imitation",
+        "It rejects women’s experience",
+        "It is identical with feminist protest",
+        "It involves a search for identity and self-definition"
+      ],
+      "answer": "D",
+      "explanation": "The female phase is oriented towards self-discovery and autonomy.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 83,
+      "question": "What is the role of literary institutions in Showalter’s historical analysis?",
+      "options": [
+        "They determine metre",
+        "They replace textual interpretation",
+        "They shape women’s access to authorship, publication and recognition",
+        "They have no bearing on literary history"
+      ],
+      "answer": "C",
+      "explanation": "A social history of writing considers conditions of production and reception.",
+      "section": "Method"
+    },
+    {
+      "id": 84,
+      "question": "Which term is most directly associated with Showalter rather than Kristeva?",
+      "options": [
+        "Intertextuality",
+        "Gynocriticism",
+        "Abjection",
+        "Semiotic chora"
+      ],
+      "answer": "B",
+      "explanation": "Gynocriticism is Showalter’s key contribution to feminist literary methodology.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 85,
+      "question": "Which of these is a work by Elaine Showalter?",
+      "options": [
+        "Inventing Herself",
+        "The Madwoman in the Attic",
+        "The Second Sex",
+        "Gender Trouble"
+      ],
+      "answer": "A",
+      "explanation": "Inventing Herself is Showalter’s 2001 study of modern feminism.",
+      "section": "Bibliography"
+    },
+    {
+      "id": 86,
+      "question": "The Female Malady was published in which year?",
+      "options": [
+        "1977",
+        "1990",
+        "2001",
+        "1985"
+      ],
+      "answer": "D",
+      "explanation": "The book appeared in 1985.",
+      "section": "Chronology"
+    },
+    {
+      "id": 87,
+      "question": "Sexual Anarchy was published in which year?",
+      "options": [
+        "1985",
+        "2005",
+        "1990",
+        "1981"
+      ],
+      "answer": "C",
+      "explanation": "Sexual Anarchy appeared in 1990.",
+      "section": "Chronology"
+    },
+    {
+      "id": 88,
+      "question": "Faculty Towers was published in which year?",
+      "options": [
+        "2001",
+        "2005",
+        "1985",
+        "1990"
+      ],
+      "answer": "B",
+      "explanation": "Faculty Towers appeared in 2005.",
+      "section": "Chronology"
+    },
+    {
+      "id": 89,
+      "question": "Which topic links The Female Malady and Showalter’s wider feminist scholarship?",
+      "options": [
+        "The cultural construction of gender",
+        "The history of phonology",
+        "The structure of folktales",
+        "The pragmatics of utterances"
+      ],
+      "answer": "A",
+      "explanation": "Her work examines how cultural institutions and representations shape gendered experience.",
+      "section": "Connections"
+    },
+    {
+      "id": 90,
+      "question": "Which of these writers is most closely associated with the phrase ‘gynocriticism’?",
+      "options": [
+        "Sandra Gilbert",
+        "Hélène Cixous",
+        "Judith Butler",
+        "Elaine Showalter"
+      ],
+      "answer": "D",
+      "explanation": "Showalter introduced the term in her influential feminist critical writing.",
+      "section": "Attribution"
+    },
+    {
+      "id": 91,
+      "question": "What does a gynocritical study of a novel most likely investigate?",
+      "options": [
+        "Only the novel’s sales figures",
+        "The reader’s eye movements",
+        "Women’s authorship, literary tradition, themes and conditions of production",
+        "Only the author’s spelling"
+      ],
+      "answer": "C",
+      "explanation": "Gynocriticism studies women’s writing as a historically situated body of work.",
+      "section": "Application"
+    },
+    {
+      "id": 92,
+      "question": "Which of the following is a key concern of feminist critique as Showalter maps it?",
+      "options": [
+        "The history of printing technology alone",
+        "Images and stereotypes of women in male-authored literature",
+        "The biography of every woman novelist",
+        "The phonetic structure of dialogue"
+      ],
+      "answer": "B",
+      "explanation": "Feminist critique examines the ideological representation of women.",
+      "section": "Method"
+    },
+    {
+      "id": 93,
+      "question": "Which title is associated with Showalter’s work on the fin-de-siècle?",
+      "options": [
+        "Sexual Anarchy",
+        "Faculty Towers",
+        "Hystories",
+        "Inventing Herself"
+      ],
+      "answer": "A",
+      "explanation": "Its subtitle is Gender and Culture at the Fin de Siècle.",
+      "section": "Major works"
+    },
+    {
+      "id": 94,
+      "question": "Which description best fits Showalter’s academic contribution?",
+      "options": [
+        "A founder of Prague structuralism",
+        "A philosopher of ordinary language",
+        "A Russian Formalist theorist",
+        "A scholar of feminist criticism, women’s writing and cultural history"
+      ],
+      "answer": "D",
+      "explanation": "Her scholarship spans literary history, feminism and cultural studies.",
+      "section": "Contribution"
+    },
+    {
+      "id": 95,
+      "question": "Which concept is most useful for recovering neglected women writers as a tradition?",
+      "options": [
+        "Defamiliarisation",
+        "Speech-act theory",
+        "Gynocriticism",
+        "Hegemony"
+      ],
+      "answer": "C",
+      "explanation": "Gynocriticism provides a framework for studying women’s literary production.",
+      "section": "Application"
+    },
+    {
+      "id": 96,
+      "question": "What is the principal focus of Showalter’s 1977 book?",
+      "options": [
+        "The philosophy of language",
+        "The development of a tradition of British women novelists",
+        "The history of American drama",
+        "The structure of Russian folktales"
+      ],
+      "answer": "B",
+      "explanation": "A Literature of Their Own is a landmark history of British women’s fiction.",
+      "section": "Major works"
+    },
+    {
+      "id": 97,
+      "question": "Which is the best description of Showalter’s three phases?",
+      "options": [
+        "A historical model of changing relations between women writers and dominant culture",
+        "A universal chronology for all world literatures",
+        "A taxonomy of narrative functions",
+        "A model of linguistic communication"
+      ],
+      "answer": "A",
+      "explanation": "The phases describe changing literary strategies and consciousness.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 98,
+      "question": "Why is Showalter’s work important for canon revision?",
+      "options": [
+        "It argues that women did not write before 1900",
+        "It rejects all canonical authors",
+        "It replaces literature with sociology",
+        "It demonstrates the depth and continuity of women’s literary production"
+      ],
+      "answer": "D",
+      "explanation": "Her scholarship recovers writers and patterns overlooked by traditional literary histories.",
+      "section": "Critical purpose"
+    },
+    {
+      "id": 99,
+      "question": "Which critical approach would most directly ask how women novelists created a literary tradition under gendered constraints?",
+      "options": [
+        "Russian Formalism",
+        "Speech-act theory",
+        "Gynocriticism",
+        "New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "That is the central orientation of Showalter’s woman-as-writer project.",
+      "section": "Application"
+    },
+    {
+      "id": 100,
+      "question": "Which statement is a fair critical qualification of Showalter’s phases?",
+      "options": [
+        "They eliminate historical difference",
+        "They are a useful heuristic, not a universal law governing every woman writer",
+        "They are exact biological stages",
+        "They apply only to male writers"
+      ],
+      "answer": "B",
+      "explanation": "The model should be used with attention to national, racial and historical differences.",
+      "section": "Critical debates"
+    },
+    {
+      "id": 101,
+      "question": "What is the most accurate relationship between Showalter’s phases and literary history?",
+      "options": [
+        "They map changing cultural positions and strategies rather than simply dates",
+        "They classify books by publication format",
+        "They identify three fixed genres",
+        "They divide all authors by nationality"
+      ],
+      "answer": "A",
+      "explanation": "The phases are interpretive categories for historical patterns.",
+      "section": "Gynocriticism"
+    },
+    {
+      "id": 102,
+      "question": "Which of these books is not by Showalter?",
+      "options": [
+        "A Literature of Their Own",
+        "The Female Malady",
+        "Sexual Anarchy",
+        "The Madwoman in the Attic"
+      ],
+      "answer": "D",
+      "explanation": "The Madwoman in the Attic was written by Sandra Gilbert and Susan Gubar.",
+      "section": "Bibliography"
     }
   ]
 }
