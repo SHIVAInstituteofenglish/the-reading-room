@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "theorists": [
+    {
+      "id": "julia-kristeva",
+      "name": "Julia Kristeva",
+      "file": "julia-kristeva.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "john-ruskin",
+      "name": "John Ruskin",
+      "file": "john-ruskin.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "ia-richards",
+      "name": "I. A. Richards",
+      "file": "ia-richards.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "elaine-showalter",
+      "name": "Elaine Showalter",
+      "file": "elaine-showalter.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "jl-austin",
+      "name": "J. L. Austin",
+      "file": "jl-austin.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "ferdinand-de-saussure",
+      "name": "Ferdinand de Saussure",
+      "file": "ferdinand-de-saussure.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "viktor-shklovsky",
+      "name": "Viktor Shklovsky",
+      "file": "viktor-shklovsky.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "roman-jakobson",
+      "name": "Roman Jakobson",
+      "file": "roman-jakobson.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "vladimir-propp",
+      "name": "Vladimir Propp",
+      "file": "vladimir-propp.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "roland-barthes",
+      "name": "Roland Barthes",
+      "file": "roland-barthes.json",
+      "status": "ready",
+      "question_count": 100
+    },
+    {
+      "id": "edward-said",
+      "name": "Edward Said",
+      "file": "edward-said.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "homi-k-bhabha",
+      "name": "Homi K. Bhabha",
+      "file": "homi-k-bhabha.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "gayatri-spivak",
+      "name": "Gayatri Spivak",
+      "file": "gayatri-spivak.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "antonio-gramsci",
+      "name": "Antonio Gramsci",
+      "file": "antonio-gramsci.json",
+      "status": "pending",
+      "question_count": 0
+    },
+    {
+      "id": "terry-eagleton",
+      "name": "Terry Eagleton",
+      "file": "terry-eagleton.json",
+      "status": "pending",
+      "question_count": 0
+    }
+  ]
+}
