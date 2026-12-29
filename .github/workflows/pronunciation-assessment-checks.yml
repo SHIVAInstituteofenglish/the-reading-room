@@ -1,0 +1,28 @@
+name: Pronunciation assessment checks
+on:
+  push:
+    branches: [feature/pronunciation-central-student-records]
+  pull_request:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          find functions -type f -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check assets/secure-access.js
+          node --check assets/secure-admin.js
+          node --check assets/secure-viewer.js
+          node --check assets/pronunciation-progress.js
+          node --check assets/pronunciation-assessment-admin.js
+          node --check english-pronunciation-for-all/assessment.js
+      - name: Validate D1 migrations and question bank
+        run: |
+          cat migrations/0001_secure_access.sql migrations/0002_pronunciation_assessments.sql | sqlite3 /tmp/reading-room-test.db
+          test "$(sqlite3 /tmp/reading-room-test.db 'SELECT COUNT(*) FROM assessment_questions;')" = "500"
+          test "$(sqlite3 /tmp/reading-room-test.db 'SELECT COUNT(*) FROM assessment_questions WHERE is_final=1;')" = "100"

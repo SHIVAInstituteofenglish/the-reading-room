@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Protected Resource | The Reading Room</title>
+<style>
+:root{--wine:#57283b;--gold:#b28a50;--ink:#25252b;--muted:#68707a}*{box-sizing:border-box}body{margin:0;background:#f7f6f2;color:var(--ink);font:14px/1.5 Arial,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 4%;background:#fff;border-bottom:1px solid #e7e1d9}header a{color:var(--wine);font-weight:700;text-decoration:none}
+main{width:min(1200px,96%);margin:18px auto}.notice{padding:12px 15px;background:#fff7e8;border:1px solid #e5c98f;border-left:4px solid #b28a50;border-radius:8px;color:#55452e;margin-bottom:14px}
+.notice strong{display:block;color:#8c4d21;margin-bottom:3px}.viewer{position:relative;height:78vh;min-height:480px;background:#e9e6e2;border:1px solid #d8d1ca;border-radius:10px;overflow:hidden}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:white}
+.watermark{position:absolute;inset:-20%;z-index:2;pointer-events:none;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(5,1fr);align-items:center;justify-items:center;transform:rotate(-27deg);opacity:.16}
+.watermark span{font-size:clamp(13px,1.5vw,19px);font-weight:700;letter-spacing:.04em;color:#8c2e49;white-space:nowrap;text-shadow:0 1px 1px #fff}
+.warning{display:none;position:fixed;inset:0;z-index:10;background:#24151ddd;align-items:center;justify-content:center;padding:20px}
+.warning.show{display:flex}.warning-card{max-width:480px;background:#fff;padding:28px;border-radius:14px;text-align:center;box-shadow:0 20px 60px #0005}.warning-card h2{color:#8b263e;margin-top:0}.warning-card button{background:var(--wine);color:#fff;border:0;border-radius:7px;padding:10px 18px;font-weight:700}
+@media(max-width:600px){header{align-items:flex-start;flex-direction:column}.viewer{height:75vh;min-height:420px}.watermark{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body>
+<header><a href="secure-access.html">← THE READING ROOM</a><strong>Protected learning resource</strong></header>
+<main>
+<div class="notice"><strong>CONTENT PROTECTION NOTICE</strong>Unauthorised screenshots, screen recording, copying, printing or redistribution are prohibited. This viewer displays an account-linked watermark. Browser and operating-system screenshot controls cannot be reliably disabled on every device.</div>
+<div class="viewer"><iframe id="documentFrame" title="Purchased learning resource" referrerpolicy="same-origin"></iframe><div class="watermark" id="watermark" aria-hidden="true"></div></div>
+</main>
+<div class="warning" id="warning" role="alertdialog" aria-modal="true" aria-labelledby="warningTitle"><div class="warning-card"><h2 id="warningTitle">Content protection notice</h2><p>Capturing, copying, printing or redistributing this protected material is prohibited. Your access is associated with your registered account.</p><button id="dismissWarning" type="button">I understand</button></div></div>
+<script src="assets/secure-viewer.js" defer></script></body></html>
