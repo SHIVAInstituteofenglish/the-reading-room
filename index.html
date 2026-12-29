@@ -1822,6 +1822,15 @@ body.shiva-welcome-open{overflow:hidden}
       <input id="home-resource-search" type="search" autocomplete="off" aria-label="Search Reading Room resources" placeholder="Search literature, critics, poetry, linguistics, UGC NET, GRE vocabulary…">
       <button id="home-search-clear" type="button">Clear search</button>
     </div>
+    <nav class="search-filter-chips" aria-label="Filter Reading Room resources">
+      <button type="button" data-search-filter="all" class="is-active" aria-pressed="true">All</button>
+      <button type="button" data-search-filter="paper-1" aria-pressed="false">Paper 1</button>
+      <button type="button" data-search-filter="paper-2" aria-pressed="false">Paper 2</button>
+      <button type="button" data-search-filter="mock" aria-pressed="false">Mock Tests</button>
+      <button type="button" data-search-filter="pyq" aria-pressed="false">PYQs</button>
+      <button type="button" data-search-filter="theory" aria-pressed="false">Theory</button>
+      <button type="button" data-search-filter="gre" aria-pressed="false">GRE</button>
+    </nav>
     <p class="discovery-hint" id="home-search-hint">Search by author, literary period, subject, exam, resource type or keyword.</p>
     <p class="home-pathfinder-cta"><a class="btn" href="#shiva-start-quiz">Start the 2-Minute Path Finder ↓</a></p>
     <div class="discovery-results" id="home-search-results" aria-live="polite" aria-relevant="additions text">
@@ -2015,7 +2024,7 @@ render();
       <p>Search the Reading Room directory, jump to a study resource, or browse the latest additions. The complete subject shelves are organised below under Study by Paper.</p>
     </div>
 
-    <p class="discovery-hint">Use the search bar above to find lessons, tests and study resources.</p>
+
 
 
     <div class="discovery-subhead">
@@ -4926,6 +4935,8 @@ footer#site-footer .footer-brand>div span{
     </address>
   </div>
 </footer>
+<button type="button" class="mobile-search-fab" id="mobile-search-fab" aria-label="Jump to resource search" title="Search resources">⌕</button>
+
 
 
 
@@ -5071,27 +5082,42 @@ document.addEventListener("DOMContentLoaded", function () {
     {title:"50 Advanced GRE Dictionary Skills Challenge",href:"50-advanced-gre-dictionary-skills-challenge.html",category:"Vocabulary",description:"50 timed questions on dictionary entries, IPA, etymology, usage labels, senses and alphabetical order",keywords:"GRE dictionary skills guide words headword pronunciation IPA etymology parts of speech usage labels alphabetical order"},
     {title:"Shelf 14 — Higher Education System",href:"higher-education-system.html",category:"Paper I",description:"Lessons and timed assessment on higher education",keywords:"ugc net paper one universities institutions policy education"},
     {title:"Shelf 15 — People, Society & Social Development",href:"people-society-social-development.html",category:"Paper I",description:"Lessons and assessment on people, society and development",keywords:"ugc net paper one social development society"},
-    {title:"Student Enquiry",href:"student-enquiry.html",category:"Connect",description:"Send an enquiry about courses and learning resources",keywords:"contact admission course help"}
-    {title:"UGC NET English — December 1994 Paper II",href:"ugc-net-english-december-1994-paper-ii.html",category:"UGC NET English",description:"50-question previous-year Paper II challenge with a 60-minute timer, automatic scoring and detailed explanations",keywords:"December 1994 Paper II previous year question PYQ UGC NET English 60 minute timed test Renaissance poetry drama fiction criticism"}
-    {title:"UGC NET English — December 2006 Paper II",href:"ugc-net-english-december-2006-paper-ii.html",category:"UGC NET English",description:"50-question previous-year Paper II challenge with a 60-minute timer, automatic scoring and detailed explanations",keywords:"December 2006 Paper II previous year question PYQ UGC NET English 60 minute timed test modern literature Indian writing criticism theory drama poetry prosody"}
+    {title:"Student Enquiry",href:"student-enquiry.html",category:"Connect",description:"Send an enquiry about courses and learning resources",keywords:"contact admission course help"},
+    {title:"UGC NET English — December 1994 Paper II",href:"ugc-net-english-december-1994-paper-ii.html",category:"UGC NET English",description:"50-question previous-year Paper II challenge with a 60-minute timer, automatic scoring and detailed explanations",keywords:"December 1994 Paper II previous year question PYQ UGC NET English 60 minute timed test Renaissance poetry drama fiction criticism"},
+    {title:"UGC NET English — December 2006 Paper II",href:"ugc-net-english-december-2006-paper-ii.html",category:"UGC NET English",description:"50-question previous-year Paper II challenge with a 60-minute timer, automatic scoring and detailed explanations",keywords:"December 2006 Paper II previous year question PYQ UGC NET English 60 minute timed test modern literature Indian writing criticism theory drama poetry prosody"},
     {title:"UGC NET English — December 2008 Paper II",href:"ugc-net-english-december-2008-paper-ii.html",category:"UGC NET English",description:"50-question previous-year Paper II challenge with a 30-minute timer, automatic scoring and detailed explanations",keywords:"December 2008 Paper II UGC NET English PYQ timed test Victorian Romantic poetry drama criticism prosody modern literature"},
     {title:"UGC NET English — December 2012 Paper II",href:"ugc-net-english-december-2012-paper-ii.html",category:"UGC NET English",description:"50-question previous-year Paper II challenge with a 30-minute timer, automatic scoring and detailed explanations",keywords:"December 2012 Paper II UGC NET English PYQ British literature Romantic Victorian modern poetry drama literary theory criticism"} ,
     {title:"UGC NET English — December 2009 Paper II",href:"ugc-net-english-december-2009-paper-ii.html",category:"UGC NET English",description:"50-question previous-year Paper II challenge with a 30-minute timer, automatic scoring and detailed explanations",keywords:"December 2009 Paper II UGC NET English PYQ timed challenge literary theory Indian English literature passage comprehension"},
     {title:"UGC NET English — June 2013 Paper III",href:"ugc-net-english-june-2013-paper-iii.html",category:"UGC NET English",description:"75-question previous-year Paper III challenge with a 150-minute timer, automatic scoring and detailed explanations",keywords:"June 2013 Paper III UGC NET English PYQ timed challenge literary theory poetry drama Indian English literature"},
 
   ];
+  let activeFilter="all";
+  const filterLabels={all:"All","paper-1":"Paper 1","paper-2":"Paper 2",mock:"Mock Tests",pyq:"PYQs",theory:"Theory",gre:"GRE"};
+  function matchesFilter(item,filter){
+    if(filter==="all")return true;
+    const title=item.title.toLocaleLowerCase();
+    const category=(item.category||"").toLocaleLowerCase();
+    const blob=(item.title+" "+item.category+" "+item.description+" "+item.keywords).toLocaleLowerCase();
+    if(filter==="paper-1")return category==="paper i"||/paper\s*i\b/.test(title)||/shelf\s+(1[0-9]|2[0-9]|3[0-3])\b/.test(title)||/ugc net paper one/.test(blob);
+    if(filter==="paper-2")return category==="ugc net english"||/paper\s*ii\b/.test(blob)||/english literature|literary criticism|literary history|poetry|drama|fiction|linguistics|world literature/.test(blob);
+    if(filter==="mock")return /mock|timed test|timed practice|challenge|master examination|online practice tests|assessment/.test(blob);
+    if(filter==="pyq")return /pyq|previous.year|solved papers|answer key|past paper/.test(blob);
+    if(filter==="theory")return /theory|theorist|criticism|critical approach|marxism|feminism|formalism|structuralism|postcolonial/.test(blob);
+    if(filter==="gre")return /\bgre\b/.test(blob);
+    return true;
+  }
   function render(){
     const query=input.value.trim().toLocaleLowerCase();
     results.replaceChildren();
-    if(!query){
-      results.innerHTML='<div class="discovery-empty">Start typing to discover matching lessons, tests and study resources.</div>';
+    const matches=resources.filter(item=>matchesFilter(item,activeFilter)&&(item.title+" "+item.category+" "+item.description+" "+item.keywords).toLocaleLowerCase().includes(query));
+    if(!query&&activeFilter==="all"){
+      results.innerHTML='<div class="discovery-empty">Start typing or choose a quick filter to discover lessons, tests and study resources.</div>';
       hint.textContent="Search by author, literary period, subject, exam, resource type or keyword.";
       return;
     }
-    const matches=resources.filter(item=>(item.title+" "+item.category+" "+item.description+" "+item.keywords).toLocaleLowerCase().includes(query));
-    const shown=matches.slice(0,8);
+    const shown=matches.slice(0,12);
     if(!shown.length){
-      results.innerHTML='<div class="discovery-empty">No exact match found. Try a broader term such as “poetry”, “chronology”, “Paper I” or “GRE”.</div>';
+      results.innerHTML='<div class="discovery-empty">No matching resources in this filter. Try another chip or a broader search term.</div>';
       hint.textContent="0 resources found";
       return;
     }
@@ -5106,8 +5132,13 @@ document.addEventListener("DOMContentLoaded", function () {
       link.append(title,detail);
       results.append(link);
     });
-    hint.textContent=matches.length+" resource"+(matches.length===1?"":"s")+" found"+(matches.length>8?" · showing the first 8":"")+".";
+    hint.textContent=matches.length+" resource"+(matches.length===1?"":"s")+" found"+(matches.length>12?" · showing the first 12":"")+".";
   }
+  document.querySelectorAll("[data-search-filter]").forEach(chip=>chip.addEventListener("click",function(){
+    activeFilter=chip.getAttribute("data-search-filter")||"all";
+    document.querySelectorAll("[data-search-filter]").forEach(button=>{const selected=button===chip;button.classList.toggle("is-active",selected);button.setAttribute("aria-pressed",selected?"true":"false")});
+    render();
+  }));
   input.addEventListener("input",render);
   clear.addEventListener("click",function(){input.value="";render();input.focus();});
 })();
@@ -5799,6 +5830,29 @@ document.addEventListener("DOMContentLoaded", function () {
     renderProgress();
   });
   renderProgress();
+})();
+</script>
+
+
+<style id="instant-search-filter-styles">
+.search-filter-chips{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0 8px}
+.search-filter-chips button{border:1px solid #d8cbb8;border-radius:999px;padding:7px 14px;background:#fff;color:#57283b;font:600 12px "DM Sans",Arial,sans-serif;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.search-filter-chips button:hover,.search-filter-chips button:focus-visible{border-color:#98713d;background:#f7f0e6;outline-offset:2px}
+.search-filter-chips button.is-active{background:#57283b;border-color:#57283b;color:#fff}
+.mobile-search-fab{display:none;position:fixed;right:18px;bottom:20px;z-index:1200;width:50px;height:50px;border:0;border-radius:50%;background:#57283b;color:#fff;box-shadow:0 5px 20px rgba(25,20,25,.25);font:32px/1 Georgia,serif;cursor:pointer}
+@media(max-width:700px){.mobile-search-fab{display:block}.search-filter-chips{gap:7px}.search-filter-chips button{padding:8px 12px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.search-filter-chips button{transition:none}}
+</style>
+<script id="mobile-search-shortcut">
+(function(){
+ const button=document.getElementById("mobile-search-fab");
+ const input=document.getElementById("home-resource-search");
+ if(!button||!input)return;
+ button.addEventListener("click",function(){
+  const target=document.querySelector(".home-top-search");
+  if(target)target.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});
+  window.setTimeout(function(){input.focus({preventScroll:true})},180);
+ });
 })();
 </script>
 
