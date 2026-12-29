@@ -4,7 +4,7 @@
   "name": "Vladimir Propp",
   "status": "pending",
   "source": "literary-criticism/vladimir-propp.html",
-  "total_questions": 50,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -24,11 +24,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Propp identifies 31 narrative functions",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Propp identifies 31 narrative functions"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Propp identifies 31 narrative functions. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Character roles"
     },
@@ -50,11 +50,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "The donor tests or equips the hero",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "The donor tests or equips the hero"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The donor tests or equips the hero. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Method"
     },
@@ -76,11 +76,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is a concept developed by New Criticism",
+        "The villain causes harm or opposition",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "The villain causes harm or opposition"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "The villain causes harm or opposition. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Character roles"
     },
@@ -102,11 +102,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "The false hero makes unfounded claims",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "The false hero makes unfounded claims"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The false hero makes unfounded claims. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Method"
     },
@@ -128,11 +128,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is a concept developed by New Criticism",
+        "A function is an action defined by its narrative significance",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "A function is an action defined by its narrative significance"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "A function is an action defined by its narrative significance. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Character roles"
     },
@@ -154,11 +154,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Not every tale contains every function",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Not every tale contains every function"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Not every tale contains every function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Method"
     },
@@ -180,11 +180,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Propp studies Russian wonder tales",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Propp studies Russian wonder tales"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Propp studies Russian wonder tales. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Character roles"
     },
@@ -206,11 +206,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "One character may perform multiple spheres of action",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "One character may perform multiple spheres of action"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "One character may perform multiple spheres of action. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Method"
     },
@@ -232,11 +232,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is a concept developed by New Criticism",
+        "The hero departs on a quest in a recurring function",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "The hero departs on a quest in a recurring function"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "The hero departs on a quest in a recurring function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Character roles"
     },
@@ -258,11 +258,11 @@
       "question": "Which statement is correctly associated with Vladimir Propp?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Propp abstracts functions from individual characters",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Propp abstracts functions from individual characters"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Propp abstracts functions from individual characters. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Method"
     },
@@ -284,11 +284,11 @@
       "question": "Which function involves the hero receiving a prohibition?",
       "options": [
         "Return",
-        "Transfiguration",
         "Interdiction",
+        "Transfiguration",
         "Violation"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Interdiction is a command or warning given to the hero.",
       "section": "Narrative functions"
     },
@@ -296,12 +296,12 @@
       "id": 23,
       "question": "What follows interdiction when the warning is broken?",
       "options": [
-        "Violation",
         "Wedding",
         "Liquidation",
+        "Violation",
         "Recognition"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Violation occurs when the interdiction is transgressed.",
       "section": "Narrative functions"
     },
@@ -311,10 +311,10 @@
       "options": [
         "Return",
         "Solution",
-        "Reconnaissance",
-        "Departure"
+        "Departure",
+        "Reconnaissance"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Reconnaissance is the villain’s attempt to obtain information.",
       "section": "Narrative functions"
     },
@@ -336,11 +336,11 @@
       "question": "Which function marks the villain’s attempt to deceive the victim?",
       "options": [
         "Return",
-        "Recognition",
         "Trickery",
+        "Recognition",
         "Guidance"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Trickery involves the villain’s attempt to deceive the victim.",
       "section": "Narrative functions"
     },
@@ -348,12 +348,12 @@
       "id": 27,
       "question": "Which function describes the victim being deceived and helping the enemy?",
       "options": [
-        "Complicity",
         "Victory",
         "Liquidation",
+        "Complicity",
         "Wedding"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Complicity occurs when the victim is taken in by the villain’s deception.",
       "section": "Narrative functions"
     },
@@ -363,10 +363,10 @@
       "options": [
         "Return",
         "Transfiguration",
-        "Villainy",
-        "Departure"
+        "Departure",
+        "Villainy"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Villainy creates the central lack or misfortune that drives the tale.",
       "section": "Narrative functions"
     },
@@ -388,11 +388,11 @@
       "question": "Which function introduces the hero’s departure from home?",
       "options": [
         "Exposure",
-        "Punishment",
         "Departure",
+        "Punishment",
         "Wedding"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Departure marks the hero’s movement into the quest.",
       "section": "Narrative functions"
     },
@@ -400,12 +400,12 @@
       "id": 31,
       "question": "Which function involves the hero being tested by the donor?",
       "options": [
-        "First function of the donor",
         "Return",
         "Recognition",
+        "First function of the donor",
         "Wedding"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The donor tests, interrogates or challenges the hero.",
       "section": "Narrative functions"
     },
@@ -415,10 +415,10 @@
       "options": [
         "Delivery",
         "Pursuit",
-        "The hero’s reaction",
-        "Villainy"
+        "Villainy",
+        "The hero’s reaction"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The hero responds to the donor’s test, successfully or unsuccessfully.",
       "section": "Narrative functions"
     },
@@ -440,11 +440,11 @@
       "question": "Which function transports the hero to the place of the sought-for object?",
       "options": [
         "Complicity",
-        "Wedding",
         "Guidance",
+        "Wedding",
         "Villainy"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Guidance or spatial transference takes the hero to the object of the quest.",
       "section": "Narrative functions"
     },
@@ -452,12 +452,12 @@
       "id": 35,
       "question": "Which function involves direct combat between hero and villain?",
       "options": [
-        "Struggle",
         "Reconnaissance",
         "Absentation",
+        "Struggle",
         "Return"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The hero and villain engage in direct conflict.",
       "section": "Narrative functions"
     },
@@ -467,10 +467,10 @@
       "options": [
         "Interdiction",
         "Trickery",
-        "Victory",
-        "Lack"
+        "Lack",
+        "Victory"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Victory follows the struggle when the villain is defeated.",
       "section": "Narrative functions"
     },
@@ -492,11 +492,11 @@
       "question": "Which function involves the hero’s return?",
       "options": [
         "Trickery",
-        "Interdiction",
         "Return",
+        "Interdiction",
         "Villainy"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Return is a recurring function after the hero’s task is completed.",
       "section": "Narrative functions"
     },
@@ -504,12 +504,12 @@
       "id": 39,
       "question": "Which function describes the hero being pursued?",
       "options": [
-        "Pursuit",
         "Donor test",
         "Wedding",
+        "Pursuit",
         "Reconnaissance"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The hero may be chased after returning or completing the task.",
       "section": "Narrative functions"
     },
@@ -519,10 +519,10 @@
       "options": [
         "Villainy",
         "Complicity",
-        "Rescue",
-        "Lack"
+        "Lack",
+        "Rescue"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Rescue ends or interrupts the pursuit.",
       "section": "Narrative functions"
     },
@@ -544,11 +544,11 @@
       "question": "Which function involves a false hero making unfounded claims?",
       "options": [
         "Guidance",
-        "Victory",
         "Unfounded claims",
+        "Victory",
         "Liquidation"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "The false hero may claim the hero’s achievements.",
       "section": "Narrative functions"
     },
@@ -556,12 +556,12 @@
       "id": 43,
       "question": "Which function assigns the hero a difficult task?",
       "options": [
-        "Difficult task",
         "Absentation",
         "Reconnaissance",
+        "Difficult task",
         "Pursuit"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The task tests the hero before final recognition or reward.",
       "section": "Narrative functions"
     },
@@ -571,10 +571,10 @@
       "options": [
         "Interdiction",
         "Complicity",
-        "Solution",
-        "Villainy"
+        "Villainy",
+        "Solution"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Solution follows the difficult task.",
       "section": "Narrative functions"
     },
@@ -596,11 +596,11 @@
       "question": "Which function exposes the false hero or villain?",
       "options": [
         "Absentation",
-        "Lack",
         "Exposure",
+        "Lack",
         "Guidance"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Exposure reveals the deception or false claim.",
       "section": "Narrative functions"
     },
@@ -608,12 +608,12 @@
       "id": 47,
       "question": "Which function involves the hero receiving a new appearance?",
       "options": [
-        "Transfiguration",
         "Reconnaissance",
         "Interdiction",
+        "Transfiguration",
         "Complicity"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Transfiguration gives the hero a new appearance or status.",
       "section": "Narrative functions"
     },
@@ -623,10 +623,10 @@
       "options": [
         "Delivery",
         "Donor test",
-        "Punishment",
-        "Departure"
+        "Departure",
+        "Punishment"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Punishment may follow the exposure or defeat of the villain.",
       "section": "Narrative functions"
     },
@@ -648,12 +648,714 @@
       "question": "Why does Propp distinguish functions from characters?",
       "options": [
         "Functions are names of characters",
-        "Characters are irrelevant to all narratives",
         "The same function can be performed by different characters and one character can perform several functions",
+        "Characters are irrelevant to all narratives",
         "Every character has one fixed function only"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Functions are defined by their place in the action, not by character identity.",
+      "section": "Method"
+    },
+    {
+      "id": 51,
+      "question": "What is the central object of analysis in Propp’s Morphology of the Folktale?",
+      "options": [
+        "The author’s unconscious motives",
+        "The history of every European novel",
+        "The recurring functions and sequence patterns of Russian wondertales",
+        "The metre of lyric poetry"
+      ],
+      "answer": "C",
+      "explanation": "Propp analyses recurring actions and their positions within wondertale structure.",
+      "section": "Method"
+    },
+    {
+      "id": 52,
+      "question": "In Propp’s terminology, a function is defined primarily by:",
+      "options": [
+        "The moral personality of the character performing it",
+        "The exact wording of the narrator",
+        "The length of the episode",
+        "Its significance for the course of the action"
+      ],
+      "answer": "D",
+      "explanation": "A function is an act considered in terms of its significance for the narrative sequence.",
+      "section": "Terminology"
+    },
+    {
+      "id": 53,
+      "question": "How many functions does Propp identify in his canonical scheme?",
+      "options": [
+        "Thirty-one",
+        "Seven",
+        "Twelve",
+        "Forty-two"
+      ],
+      "answer": "A",
+      "explanation": "Propp identifies 31 functions, though not every tale contains all of them.",
+      "section": "Structure"
+    },
+    {
+      "id": 54,
+      "question": "How many broad spheres of action or character roles are commonly identified in Propp’s model?",
+      "options": [
+        "Three",
+        "Seven",
+        "Five",
+        "Thirty-one"
+      ],
+      "answer": "B",
+      "explanation": "The 31 functions are distributed among seven broad spheres of action.",
+      "section": "Structure"
+    },
+    {
+      "id": 55,
+      "question": "Which statement best explains Propp’s distinction between character and function?",
+      "options": [
+        "Every character has one fixed function",
+        "A function is identical to a character’s name",
+        "Different characters may perform the same function, and one character may perform several functions",
+        "Characters are irrelevant to all narrative analysis"
+      ],
+      "answer": "C",
+      "explanation": "Propp’s model distinguishes the role an act plays from the identity of its performer.",
+      "section": "Method"
+    },
+    {
+      "id": 56,
+      "question": "Which function typically begins the sequence by establishing that a family member leaves home?",
+      "options": [
+        "Villainy",
+        "Recognition",
+        "Wedding",
+        "Absentation"
+      ],
+      "answer": "D",
+      "explanation": "Absentation is the departure or absence of a family member from the initial situation.",
+      "section": "Functions"
+    },
+    {
+      "id": 57,
+      "question": "Which function involves a prohibition or command addressed to the hero?",
+      "options": [
+        "Interdiction",
+        "Violation",
+        "Pursuit",
+        "Transfiguration"
+      ],
+      "answer": "A",
+      "explanation": "Interdiction establishes a rule or prohibition.",
+      "section": "Functions"
+    },
+    {
+      "id": 58,
+      "question": "Which function occurs when the interdiction is broken?",
+      "options": [
+        "Mediation",
+        "Violation",
+        "Guidance",
+        "Liquidation"
+      ],
+      "answer": "B",
+      "explanation": "Violation follows the prohibition and signals that the rule has been transgressed.",
+      "section": "Functions"
+    },
+    {
+      "id": 59,
+      "question": "Which function involves the villain seeking information about the victim?",
+      "options": [
+        "Recognition",
+        "Wedding",
+        "Reconnaissance",
+        "Return"
+      ],
+      "answer": "C",
+      "explanation": "Reconnaissance is the villain’s attempt to obtain information.",
+      "section": "Functions"
+    },
+    {
+      "id": 60,
+      "question": "Which function describes the villain receiving information about the victim?",
+      "options": [
+        "Struggle",
+        "Rescue",
+        "Transfiguration",
+        "Delivery"
+      ],
+      "answer": "D",
+      "explanation": "Delivery follows reconnaissance when the villain obtains information.",
+      "section": "Functions"
+    },
+    {
+      "id": 61,
+      "question": "Which function involves the villain’s attempt to deceive the victim?",
+      "options": [
+        "Trickery",
+        "Victory",
+        "Unrecognised arrival",
+        "Liquidation"
+      ],
+      "answer": "A",
+      "explanation": "Trickery is the villain’s use of disguise, deception or persuasion.",
+      "section": "Functions"
+    },
+    {
+      "id": 62,
+      "question": "Which function occurs when the victim is deceived and unintentionally helps the enemy?",
+      "options": [
+        "Difficult task",
+        "Complicity",
+        "Exposure",
+        "Return"
+      ],
+      "answer": "B",
+      "explanation": "Complicity is the victim’s unwitting response to the villain’s deception.",
+      "section": "Functions"
+    },
+    {
+      "id": 63,
+      "question": "Which function directly marks the villain’s harmful act or the lack that initiates the quest?",
+      "options": [
+        "Wedding or transfiguration",
+        "Pursuit or rescue",
+        "Villainy or lack",
+        "Recognition or exposure"
+      ],
+      "answer": "C",
+      "explanation": "Villainy and lack are alternative forms of the central complication in the tale.",
+      "section": "Functions"
+    },
+    {
+      "id": 64,
+      "question": "What does ‘mediation’ generally involve in Propp’s sequence?",
+      "options": [
+        "The false hero is exposed",
+        "The hero is rewarded with marriage",
+        "The villain is punished",
+        "The misfortune or lack becomes known and the hero is approached or dispatched"
+      ],
+      "answer": "D",
+      "explanation": "Mediation makes the initial lack known and sets the quest in motion.",
+      "section": "Functions"
+    },
+    {
+      "id": 65,
+      "question": "Which function describes the hero’s decision or departure in response to the task?",
+      "options": [
+        "Beginning counteraction",
+        "Delivery",
+        "Transfiguration",
+        "Wedding"
+      ],
+      "answer": "A",
+      "explanation": "Beginning counteraction marks the hero’s willingness to act against the lack or villainy.",
+      "section": "Functions"
+    },
+    {
+      "id": 66,
+      "question": "Which stage involves the hero being tested, interrogated or challenged by a donor?",
+      "options": [
+        "Recognition",
+        "The donor’s first function",
+        "Pursuit",
+        "Liquidation"
+      ],
+      "answer": "B",
+      "explanation": "The donor tests or challenges the hero before providing a magical agent.",
+      "section": "Functions"
+    },
+    {
+      "id": 67,
+      "question": "The hero’s reaction to the donor’s test is followed, in the usual sequence, by:",
+      "options": [
+        "The initial absentation",
+        "The exposure of the false hero",
+        "Provision or receipt of a magical agent",
+        "The final wedding"
+      ],
+      "answer": "C",
+      "explanation": "The donor sequence commonly proceeds from test to reaction to provision.",
+      "section": "Functions"
+    },
+    {
+      "id": 68,
+      "question": "What is the function of guidance in Propp’s model?",
+      "options": [
+        "The villain obtains information",
+        "The hero is falsely accused",
+        "The donor tests the villain",
+        "The hero is transferred, delivered or led to the place where the object of the quest is located"
+      ],
+      "answer": "D",
+      "explanation": "Guidance moves the hero towards the destination of the quest.",
+      "section": "Functions"
+    },
+    {
+      "id": 69,
+      "question": "Which function names the direct confrontation between hero and villain?",
+      "options": [
+        "Struggle",
+        "Reconnaissance",
+        "Mediation",
+        "Recognition"
+      ],
+      "answer": "A",
+      "explanation": "Struggle is the confrontation between the hero and villain.",
+      "section": "Functions"
+    },
+    {
+      "id": 70,
+      "question": "Which function marks the defeat of the villain?",
+      "options": [
+        "Complicity",
+        "Victory",
+        "Delivery",
+        "False claims"
+      ],
+      "answer": "B",
+      "explanation": "Victory follows the struggle when the villain is defeated.",
+      "section": "Functions"
+    },
+    {
+      "id": 71,
+      "question": "Which function removes the original misfortune or lack?",
+      "options": [
+        "Interdiction",
+        "Trickery",
+        "Liquidation",
+        "Pursuit"
+      ],
+      "answer": "C",
+      "explanation": "Liquidation resolves the initial lack or misfortune.",
+      "section": "Functions"
+    },
+    {
+      "id": 72,
+      "question": "What is ‘return’ in Propp’s sequence?",
+      "options": [
+        "The villain returns to reconnaissance",
+        "The donor refuses the hero",
+        "The false hero first appears",
+        "The hero begins the journey back"
+      ],
+      "answer": "D",
+      "explanation": "Return is the hero’s movement back from the quest.",
+      "section": "Functions"
+    },
+    {
+      "id": 73,
+      "question": "Which function involves a villain or hostile force pursuing the returning hero?",
+      "options": [
+        "Pursuit",
+        "Recognition",
+        "Provision",
+        "Wedding"
+      ],
+      "answer": "A",
+      "explanation": "Pursuit is the attempt to capture or harm the returning hero.",
+      "section": "Functions"
+    },
+    {
+      "id": 74,
+      "question": "Which function describes the hero being rescued from pursuit?",
+      "options": [
+        "Villainy",
+        "Rescue",
+        "Complicity",
+        "Difficult task"
+      ],
+      "answer": "B",
+      "explanation": "Rescue follows pursuit when the hero escapes or is saved.",
+      "section": "Functions"
+    },
+    {
+      "id": 75,
+      "question": "What happens in the function ‘unrecognised arrival’?",
+      "options": [
+        "The villain is publicly exposed",
+        "The hero receives the magical agent",
+        "The hero arrives home or elsewhere without being recognised",
+        "The initial prohibition is announced"
+      ],
+      "answer": "C",
+      "explanation": "The returned hero may be unrecognised on arrival.",
+      "section": "Functions"
+    },
+    {
+      "id": 76,
+      "question": "Which function involves a false hero making unfounded claims?",
+      "options": [
+        "Delivery",
+        "Liquidation",
+        "Guidance",
+        "Unfounded claims"
+      ],
+      "answer": "D",
+      "explanation": "The false hero may claim credit for the hero’s deeds.",
+      "section": "Functions"
+    },
+    {
+      "id": 77,
+      "question": "Which function introduces a difficult task that must be solved?",
+      "options": [
+        "Difficult task",
+        "Absentation",
+        "Reconnaissance",
+        "Return"
+      ],
+      "answer": "A",
+      "explanation": "A difficult task may be set as a test of the true hero.",
+      "section": "Functions"
+    },
+    {
+      "id": 78,
+      "question": "Which function follows the successful solution of the difficult task?",
+      "options": [
+        "Villainy",
+        "Solution",
+        "Pursuit",
+        "Trickery"
+      ],
+      "answer": "B",
+      "explanation": "The solution answers the task and prepares later recognition.",
+      "section": "Functions"
+    },
+    {
+      "id": 79,
+      "question": "Which function reveals the hero’s identity or establishes that the hero is the true one?",
+      "options": [
+        "Interdiction",
+        "Complicity",
+        "Recognition",
+        "Delivery"
+      ],
+      "answer": "C",
+      "explanation": "Recognition identifies the hero, often after a difficult task or public proof.",
+      "section": "Functions"
+    },
+    {
+      "id": 80,
+      "question": "Which function exposes the false hero or villain?",
+      "options": [
+        "Absentation",
+        "Guidance",
+        "Provision",
+        "Exposure"
+      ],
+      "answer": "D",
+      "explanation": "Exposure reveals deception or false claims.",
+      "section": "Functions"
+    },
+    {
+      "id": 81,
+      "question": "Which function changes the hero’s appearance?",
+      "options": [
+        "Transfiguration",
+        "Reconnaissance",
+        "Mediation",
+        "Violation"
+      ],
+      "answer": "A",
+      "explanation": "Transfiguration gives the hero a new appearance, often marking elevated status.",
+      "section": "Functions"
+    },
+    {
+      "id": 82,
+      "question": "Which function names the punishment of the villain?",
+      "options": [
+        "Return",
+        "Punishment",
+        "Trickery",
+        "Beginning counteraction"
+      ],
+      "answer": "B",
+      "explanation": "The villain may be punished after exposure or defeat.",
+      "section": "Functions"
+    },
+    {
+      "id": 83,
+      "question": "Which function often concludes the tale with the hero’s marriage or accession?",
+      "options": [
+        "Reconnaissance",
+        "Interdiction",
+        "Wedding",
+        "Pursuit"
+      ],
+      "answer": "C",
+      "explanation": "Wedding frequently closes the tale and may include accession to a throne.",
+      "section": "Functions"
+    },
+    {
+      "id": 84,
+      "question": "Which function is the best example of an initial situation rather than one of the numbered functions?",
+      "options": [
+        "The villain’s trickery",
+        "The hero’s recognition",
+        "The villain’s punishment",
+        "A brief presentation of the hero’s family and circumstances"
+      ],
+      "answer": "D",
+      "explanation": "The initial situation is designated separately from the 31 functions.",
+      "section": "Structure"
+    },
+    {
+      "id": 85,
+      "question": "Which statement about the order of functions is closest to Propp’s argument?",
+      "options": [
+        "When functions occur, their sequence is relatively stable in the corpus he studied",
+        "Every tale uses all 31 functions without exception",
+        "Functions can be placed in any order without consequence",
+        "The sequence is determined only by publication date"
+      ],
+      "answer": "A",
+      "explanation": "Propp observes a stable order in the functions that appear, while tales may omit some.",
+      "section": "Structure"
+    },
+    {
+      "id": 86,
+      "question": "What is the relation between Propp’s seven spheres of action and the 31 functions?",
+      "options": [
+        "Each sphere is one of the seven narrative functions",
+        "Spheres group functions according to broad character roles",
+        "The spheres are publication categories",
+        "They are unrelated parts of the model"
+      ],
+      "answer": "B",
+      "explanation": "The spheres describe role groupings; the functions describe actions in the narrative.",
+      "section": "Structure"
+    },
+    {
+      "id": 87,
+      "question": "Which role is typically associated with the test and provision of a magical agent?",
+      "options": [
+        "The false hero",
+        "The princess’s father only",
+        "The donor",
+        "The dispatcher"
+      ],
+      "answer": "C",
+      "explanation": "The donor tests the hero and may provide a magical agent.",
+      "section": "Spheres of action"
+    },
+    {
+      "id": 88,
+      "question": "Which role is associated with the pursuit of the hero and the initial villainy?",
+      "options": [
+        "The helper",
+        "The princess",
+        "The hero",
+        "The villain"
+      ],
+      "answer": "D",
+      "explanation": "The villain creates the lack or harm and may pursue or oppose the hero.",
+      "section": "Spheres of action"
+    },
+    {
+      "id": 89,
+      "question": "Which role may dispatch the hero on a quest after a lack is made known?",
+      "options": [
+        "The dispatcher",
+        "The false hero",
+        "The donor",
+        "The villain"
+      ],
+      "answer": "A",
+      "explanation": "The dispatcher sends the hero on the mission.",
+      "section": "Spheres of action"
+    },
+    {
+      "id": 90,
+      "question": "Which role provides assistance that helps the hero complete tasks or travel?",
+      "options": [
+        "The villain",
+        "The helper",
+        "The false hero",
+        "The princess"
+      ],
+      "answer": "B",
+      "explanation": "The helper aids the hero in the quest and may perform several related functions.",
+      "section": "Spheres of action"
+    },
+    {
+      "id": 91,
+      "question": "Which role is associated with the difficult task and recognition, and may be sought as a reward?",
+      "options": [
+        "The villain",
+        "The donor",
+        "The princess or sought-for person",
+        "The false hero"
+      ],
+      "answer": "C",
+      "explanation": "The princess or sought-for person is connected with the task and final recognition or reward.",
+      "section": "Spheres of action"
+    },
+    {
+      "id": 92,
+      "question": "Who may make claims to the hero’s achievements without having earned them?",
+      "options": [
+        "The donor",
+        "The dispatcher",
+        "The helper",
+        "The false hero"
+      ],
+      "answer": "D",
+      "explanation": "The false hero appropriates the true hero’s achievements or status.",
+      "section": "Spheres of action"
+    },
+    {
+      "id": 93,
+      "question": "Which role is central to the quest and performs the principal sequence of actions?",
+      "options": [
+        "The hero",
+        "The donor",
+        "The villain",
+        "The false hero"
+      ],
+      "answer": "A",
+      "explanation": "The hero undertakes the quest and responds to the lack or villainy.",
+      "section": "Spheres of action"
+    },
+    {
+      "id": 94,
+      "question": "Propp’s book was first published in Russian in which year?",
+      "options": [
+        "1917",
+        "1928",
+        "1949",
+        "1968"
+      ],
+      "answer": "B",
+      "explanation": "Morphology of the Folktale first appeared in Russian in 1928.",
+      "section": "Chronology"
+    },
+    {
+      "id": 95,
+      "question": "The influential English translation of Morphology of the Folktale by Laurence Scott appeared in:",
+      "options": [
+        "1931",
+        "1965",
+        "1958",
+        "1979"
+      ],
+      "answer": "C",
+      "explanation": "The first English translation by Laurence Scott was published in 1958.",
+      "section": "Chronology"
+    },
+    {
+      "id": 96,
+      "question": "Which later scholar is particularly associated with translating Propp’s Morphology of the Folktale into English in a revised edition?",
+      "options": [
+        "Morris Halle",
+        "Quintin Hoare",
+        "Tzvetan Todorov",
+        "Louis A. Wagner"
+      ],
+      "answer": "D",
+      "explanation": "Louis A. Wagner translated the second English edition, with an introduction by Alan Dundes.",
+      "section": "Bibliography"
+    },
+    {
+      "id": 97,
+      "question": "What is the original language of Propp’s Morphology of the Folktale?",
+      "options": [
+        "Russian",
+        "German",
+        "French",
+        "English"
+      ],
+      "answer": "A",
+      "explanation": "Propp’s monograph was originally published in Russian as Morfologiia skazki.",
+      "section": "Bibliography"
+    },
+    {
+      "id": 98,
+      "question": "Which school or intellectual context is most closely associated with Propp?",
+      "options": [
+        "New Historicism",
+        "Russian Formalism and structural analysis of narrative",
+        "Chicago Neo-Aristotelianism",
+        "Psychoanalytic feminism"
+      ],
+      "answer": "B",
+      "explanation": "Propp is often located within Russian Formalist and structuralist approaches to folktale.",
+      "section": "Historical context"
+    },
+    {
+      "id": 99,
+      "question": "Which statement is a careful qualification of Propp’s method?",
+      "options": [
+        "It is a universal law for every story in every culture",
+        "It applies only to modernist poetry",
+        "His model was developed from a defined corpus of Russian wondertales and should be adapted thoughtfully",
+        "It is a system for measuring verse"
+      ],
+      "answer": "C",
+      "explanation": "The corpus and genre matter; broader application requires argument rather than assumption.",
+      "section": "Critical debates"
+    },
+    {
+      "id": 100,
+      "question": "What does Propp’s morphology seek to identify?",
+      "options": [
+        "The author’s psychological development",
+        "The market value of printed editions",
+        "The metrical pattern of each line",
+        "The recurrent components and relations that organise a narrative type"
+      ],
+      "answer": "D",
+      "explanation": "Morphology examines the form and components of the folktale as a structured whole.",
+      "section": "Method"
+    },
+    {
+      "id": 101,
+      "question": "How does Propp’s method differ from a character-centred moral interpretation?",
+      "options": [
+        "It classifies actions by structural function rather than by moral personality alone",
+        "It treats every character as morally identical",
+        "It excludes actions from analysis",
+        "It interprets tales only through author biography"
+      ],
+      "answer": "A",
+      "explanation": "The same character type can perform different actions, and the same function can be performed by different characters.",
+      "section": "Method"
+    },
+    {
+      "id": 102,
+      "question": "Which concept from structural linguistics is often compared with Propp’s search for recurring narrative units?",
+      "options": [
+        "The theory of the intentional fallacy",
+        "The analysis of relations within a system",
+        "The concept of negative capability",
+        "The idea of the objective correlative"
+      ],
+      "answer": "B",
+      "explanation": "Propp’s model examines elements through their relations and positions within a structure.",
+      "section": "Comparative theory"
+    },
+    {
+      "id": 103,
+      "question": "Which later theorist is often associated with developing structural narratology after Propp?",
+      "options": [
+        "John Ruskin",
+        "Elaine Showalter",
+        "Tzvetan Todorov",
+        "J. L. Austin"
+      ],
+      "answer": "C",
+      "explanation": "Todorov helped develop structural approaches to narrative and drew attention to Propp’s model.",
+      "section": "Intellectual legacy"
+    },
+    {
+      "id": 104,
+      "question": "Which statement best distinguishes Propp’s functions from a list of plot episodes?",
+      "options": [
+        "Functions are just chapter titles",
+        "Functions are only character names",
+        "Functions are determined by the author’s intended audience",
+        "Functions are abstracted by their role in the narrative, not merely by their surface content"
+      ],
+      "answer": "D",
+      "explanation": "The same structural function can be realised through different concrete events.",
       "section": "Method"
     }
   ]
