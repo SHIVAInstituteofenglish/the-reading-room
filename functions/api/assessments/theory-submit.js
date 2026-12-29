@@ -1,3 +1,4 @@
+import barthesBank from "../../../data/theorists/roland-barthes.json";
 import { json, readJson, requireUser, sameOrigin } from "../../_lib/security.js";
 
 const validId = value => /^[a-z0-9-]{1,80}$/.test(String(value || ""));
@@ -25,16 +26,10 @@ export async function onRequestPost({ request, env }) {
     }
   }
 
-  // The answer key is read from the published bank on the server; the browser never supplies correct answers or marks.
-  let bank;
-  try {
-    const bankUrl = new URL("/data/theorists/" + encodeURIComponent(theoristId) + ".json", request.url);
-    const bankResponse = await fetch(bankUrl.toString(), { headers: { "accept": "application/json" } });
-    if (!bankResponse.ok) return json({ error: "The selected question bank is not available." }, 404);
-    bank = await bankResponse.json();
-  } catch {
-    return json({ error: "The question bank could not be verified. Please try again." }, 503);
-  }
+  // Keep the answer key in the server bundle; never accept correct answers or marks from the browser.
+  const serverBanks = { "roland-barthes": barthesBank };
+  const bank = serverBanks[theoristId];
+  if (!bank) return json({ error: "This theorist's answer key is not yet enabled for server-scored examinations." }, 409);
   if (bank.id !== theoristId || bank.status !== "ready" || !Array.isArray(bank.questions) || !bank.questions.length) {
     return json({ error: "This theorist's question bank is not yet published for examination." }, 409);
   }
