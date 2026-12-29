@@ -2,7 +2,1308 @@
   "schema_version": 1,
   "id": "homi-k-bhabha",
   "name": "Homi K. Bhabha",
-  "status": "pending",
-  "source": null,
-  "questions": []
+  "status": "ready",
+  "source": "literary-criticism/homi-k-bhabha.html#bhabha-100",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Homi K. Bhabha was born in which year?",
+      "options": [
+        "1939",
+        "1949",
+        "1959",
+        "1969"
+      ],
+      "answer": "B",
+      "explanation": "Bhabha was born in 1949 in Bombay, now Mumbai.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 2,
+      "question": "Bhabha completed his undergraduate degree at which institution?",
+      "options": [
+        "University of Calcutta",
+        "University of Delhi",
+        "University of Bombay",
+        "University of Madras"
+      ],
+      "answer": "C",
+      "explanation": "His B.A. was awarded by the University of Bombay in 1970.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 3,
+      "question": "Bhabha pursued postgraduate and doctoral studies at which institution?",
+      "options": [
+        "Christ Church, Oxford",
+        "Trinity College, Cambridge",
+        "University College London",
+        "King's College London"
+      ],
+      "answer": "A",
+      "explanation": "His M.Phil., M.A. and D.Phil. are associated with Christ Church, Oxford.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 4,
+      "question": "Which professorship does Bhabha hold at Harvard?",
+      "options": [
+        "Professor of Renaissance Literature",
+        "Professor of Linguistics",
+        "Professor of Medieval History",
+        "Anne F. Rothenberg Professor of the Humanities"
+      ],
+      "answer": "D",
+      "explanation": "He holds the Anne F. Rothenberg Professorship of the Humanities at Harvard.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 5,
+      "question": "Bhabha is most prominently associated with which critical field?",
+      "options": [
+        "New Criticism",
+        "Postcolonial theory",
+        "Russian Formalism",
+        "Classical philology"
+      ],
+      "answer": "B",
+      "explanation": "His work is central to postcolonial literary and cultural theory.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 6,
+      "question": "Which intellectual traditions significantly inform Bhabha's work?",
+      "options": [
+        "Psychoanalysis and poststructuralism",
+        "Neoclassical poetics alone",
+        "Philology alone",
+        "Behaviourism and positivism"
+      ],
+      "answer": "A",
+      "explanation": "He draws on psychoanalytic and poststructuralist thought to analyse colonial discourse and subject formation.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 7,
+      "question": "Which thinker is the focus of Bhabha's essay “Interrogating Identity”?",
+      "options": [
+        "Edward Said",
+        "Gayatri Spivak",
+        "Frantz Fanon",
+        "Raymond Williams"
+      ],
+      "answer": "C",
+      "explanation": "The essay's subtitle names Frantz Fanon and the postcolonial prerogative.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 8,
+      "question": "Bhabha's work especially examines colonial power and the production of what?",
+      "options": [
+        "Classical prosody",
+        "Formal unity of the novel",
+        "Medieval romance",
+        "Cultural identity and difference"
+      ],
+      "answer": "D",
+      "explanation": "He examines how colonial authority constructs identities and differences through discourse.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 9,
+      "question": "Before joining Harvard, Bhabha served at which university?",
+      "options": [
+        "University of Chicago",
+        "University of Edinburgh",
+        "University of Toronto",
+        "University of Delhi"
+      ],
+      "answer": "A",
+      "explanation": "He served at the University of Chicago before his Harvard career.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 10,
+      "question": "Bhabha's approach is best described as what?",
+      "options": [
+        "Purely formal analysis of metre",
+        "Interdisciplinary study of colonialism, culture, identity and power",
+        "Rejection of language studies",
+        "Return to artistic imitation"
+      ],
+      "answer": "B",
+      "explanation": "His work connects literary criticism with history, psychoanalysis, cultural theory and politics.",
+      "section": "Biography and intellectual formation"
+    },
+    {
+      "id": 11,
+      "question": "The Location of Culture was first published in which year?",
+      "options": [
+        "1984",
+        "1989",
+        "1994",
+        "2004"
+      ],
+      "answer": "C",
+      "explanation": "Routledge identifies 1994 as the book's first publication year.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 12,
+      "question": "Nation and Narration was published in which year?",
+      "options": [
+        "1990",
+        "1994",
+        "1998",
+        "2001"
+      ],
+      "answer": "A",
+      "explanation": "Routledge published the collection in 1990.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 13,
+      "question": "Bhabha's role in Nation and Narration is that of:",
+      "options": [
+        "Sole novelist",
+        "Translator",
+        "Co-author of every chapter",
+        "Editor"
+      ],
+      "answer": "D",
+      "explanation": "Nation and Narration is an edited collection, not a single-author monograph.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 14,
+      "question": "Which publisher is associated with both The Location of Culture and Nation and Narration?",
+      "options": [
+        "Penguin",
+        "Routledge",
+        "Faber and Faber",
+        "Macmillan"
+      ],
+      "answer": "B",
+      "explanation": "Both books were published by Routledge.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 15,
+      "question": "Which is a chapter in The Location of Culture?",
+      "options": [
+        "The Intentional Fallacy",
+        "Tradition and the Individual Talent",
+        "The Commitment to Theory",
+        "The Function of Criticism"
+      ],
+      "answer": "C",
+      "explanation": "“The Commitment to Theory” opens The Location of Culture.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 16,
+      "question": "“Of Mimicry and Man” appears in which book?",
+      "options": [
+        "The Location of Culture",
+        "Orientalism",
+        "The Empire Writes Back",
+        "Culture and Imperialism"
+      ],
+      "answer": "A",
+      "explanation": "It is one of the best-known chapters in The Location of Culture.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 17,
+      "question": "“The Other Question” carries which subtitle?",
+      "options": [
+        "The Politics of Representation",
+        "The Crisis of Modernity",
+        "The Language of Nationalism",
+        "Stereotype, Discrimination and the Discourse of Colonialism"
+      ],
+      "answer": "D",
+      "explanation": "This is the chapter's full subtitle in the book's contents listing.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 18,
+      "question": "What is the subtitle of “DissemiNation”?",
+      "options": [
+        "The Novel and the Nation",
+        "Time, Narrative and the Margins of the Modern Nation",
+        "Language, Power and the Colonial State",
+        "The Nation and Its Others"
+      ],
+      "answer": "B",
+      "explanation": "The chapter investigates nationhood through time, narrative and marginality.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 19,
+      "question": "“How Newness Enters the World” carries which subtitle?",
+      "options": [
+        "The Politics of Difference",
+        "The Making of the Modern Subject",
+        "Postmodern Space, Postcolonial Times and the Trials of Cultural Translation",
+        "The Nation and the Unconscious"
+      ],
+      "answer": "C",
+      "explanation": "The subtitle connects postmodern space, postcolonial time and cultural translation.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 20,
+      "question": "Which statement about The Location of Culture is correct?",
+      "options": [
+        "It develops arguments on hybridity, mimicry, cultural difference and colonial discourse",
+        "It is a collection of short stories",
+        "It is a history of British monarchs",
+        "It studies only Shakespearean tragedy"
+      ],
+      "answer": "A",
+      "explanation": "The book develops Bhabha's influential account of cultural production and colonial ambivalence.",
+      "section": "Major works and publication history"
+    },
+    {
+      "id": 21,
+      "question": "Hybridity primarily challenges the idea of:",
+      "options": [
+        "Literary chronology",
+        "Pure and fixed cultural identities",
+        "Narrative point of view",
+        "Prose and poetry distinction"
+      ],
+      "answer": "B",
+      "explanation": "Hybridity unsettles claims that cultures possess pure, self-contained origins.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 22,
+      "question": "Bhabha's hybridity is best understood as:",
+      "options": [
+        "Disappearance of cultural difference",
+        "Simple addition of unchanged cultures",
+        "Return to an uncontaminated origin",
+        "New meanings produced through interaction and negotiation"
+      ],
+      "answer": "D",
+      "explanation": "Hybridity describes cultural negotiation rather than a neat mixture of fixed entities.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 23,
+      "question": "Which concept is closely associated with Bhabha's analysis of hybridity?",
+      "options": [
+        "Cultural translation",
+        "Objective correlative",
+        "Negative capability",
+        "Defamiliarisation"
+      ],
+      "answer": "A",
+      "explanation": "Cultural translation explains how meaning is transformed across cultural boundaries.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 24,
+      "question": "Bhabha's cultural difference stresses:",
+      "options": [
+        "Entirely separate cultural worlds",
+        "Superiority of one national culture",
+        "How cultural meanings and identities are enunciated and contested",
+        "Elimination of social conflict"
+      ],
+      "answer": "C",
+      "explanation": "Cultural difference concerns the production and negotiation of meaning, not merely cultural variety.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 25,
+      "question": "Hybridity is closely connected with:",
+      "options": [
+        "Stability of inherited traditions",
+        "Ambivalence and instability of colonial authority",
+        "Exclusion of marginal voices",
+        "Complete assimilation"
+      ],
+      "answer": "B",
+      "explanation": "Hybridity exposes instability in claims to cultural and colonial authority.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 26,
+      "question": "Bhabha's view of cultural identity is that it is:",
+      "options": [
+        "Permanently fixed at birth",
+        "Determined entirely by geography",
+        "Independent of history",
+        "Produced through historical processes of difference and negotiation"
+      ],
+      "answer": "D",
+      "explanation": "Identity emerges through relations, representations and changing contexts.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 27,
+      "question": "“Interstitial” refers most closely to:",
+      "options": [
+        "In-between spaces where cultural meanings are negotiated",
+        "A literal state border only",
+        "A fixed literary genre",
+        "A chronological gap"
+      ],
+      "answer": "A",
+      "explanation": "Interstitial spaces are sites of negotiation and new meaning.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 28,
+      "question": "Why is hybridity not simply cultural fusion?",
+      "options": [
+        "It denies interaction",
+        "It makes every encounter harmonious",
+        "It retains conflict, difference and unequal power relations",
+        "It requires total absorption"
+      ],
+      "answer": "C",
+      "explanation": "Hybridity does not erase the power relations and tensions involved in cultural contact.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 29,
+      "question": "Cultural translation suggests cultural meanings are:",
+      "options": [
+        "Transferred unchanged",
+        "Reworked across contexts",
+        "Always lost",
+        "Independent of language"
+      ],
+      "answer": "B",
+      "explanation": "Translation involves transformation and negotiation rather than unchanged transfer.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 30,
+      "question": "Which example best illustrates hybridity?",
+      "options": [
+        "An untouched identity",
+        "A ban on exchange",
+        "Unaltered reproduction of one tradition",
+        "A diasporic writer reshaping inherited forms across cultural contexts"
+      ],
+      "answer": "D",
+      "explanation": "The example shows expression emerging through cultural negotiation.",
+      "section": "Hybridity and cultural difference"
+    },
+    {
+      "id": 31,
+      "question": "Bhabha's famous description of colonial mimicry is:",
+      "options": [
+        "Almost the same, but not quite",
+        "The mirror of the nation",
+        "The return to the real",
+        "The unity of the subject"
+      ],
+      "answer": "A",
+      "explanation": "The phrase captures mimicry's partial resemblance and constitutive difference.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 32,
+      "question": "Colonial mimicry encourages the colonised subject to:",
+      "options": [
+        "Reject every institution",
+        "Remain outside colonial influence",
+        "Resemble the coloniser without becoming identical",
+        "Become biologically identical"
+      ],
+      "answer": "C",
+      "explanation": "Colonial mimicry demands resemblance but preserves a difference that cannot be overcome.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 33,
+      "question": "Why is colonial mimicry ambivalent?",
+      "options": [
+        "It produces complete agreement",
+        "It reinforces and unsettles colonial authority simultaneously",
+        "It has no relation to power",
+        "It operates only in postcolonial literature"
+      ],
+      "answer": "B",
+      "explanation": "Mimicry reproduces colonial norms while revealing their instability.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 34,
+      "question": "Mimicry becomes potentially threatening because it:",
+      "options": [
+        "Makes authority invisible",
+        "Ends all difference",
+        "Guarantees control",
+        "Turns imitation into slippage and disturbance"
+      ],
+      "answer": "D",
+      "explanation": "Imperfect repetition exposes contradictions in colonial authority.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 35,
+      "question": "The colonial demand for mimicry is paradoxical because the colonised should be:",
+      "options": [
+        "Similar enough to be recognisable, yet different enough to remain subordinate",
+        "Entirely independent",
+        "Outside the colonial system",
+        "More powerful than the coloniser"
+      ],
+      "answer": "A",
+      "explanation": "Colonialism requires resemblance while maintaining hierarchy and distinction.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 36,
+      "question": "Which concept is linked to mimicry's disruptive potential?",
+      "options": [
+        "Catharsis",
+        "Organic unity",
+        "Menace",
+        "Sublime harmony"
+      ],
+      "answer": "C",
+      "explanation": "Mimicry can become menacing because its resemblance is never complete or controllable.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 37,
+      "question": "Mimicry challenges the assumption that colonial power is:",
+      "options": [
+        "Historically situated",
+        "Entirely coherent and secure",
+        "Dependent on representation",
+        "Connected with language"
+      ],
+      "answer": "B",
+      "explanation": "Mimicry reveals contradictions within apparently stable colonial authority.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 38,
+      "question": "The colonial subject of mimicry is trained to:",
+      "options": [
+        "Remain unaffected by colonial rule",
+        "Exist outside representation",
+        "Have no relation to colonial language",
+        "Adopt colonial norms but never be accepted as fully identical"
+      ],
+      "answer": "D",
+      "explanation": "The subject imitates colonial standards while remaining marked by difference.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 39,
+      "question": "Mimicry differs from straightforward imitation because it:",
+      "options": [
+        "Contains slippage and ambivalence that disturb the authority repeated",
+        "Reproduces an original perfectly",
+        "Has no political significance",
+        "Is limited to visual art"
+      ],
+      "answer": "A",
+      "explanation": "Its imperfect repetition makes mimicry politically ambivalent.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 40,
+      "question": "“Of Mimicry and Man” primarily concerns:",
+      "options": [
+        "Decline of pastoral",
+        "History of the British novel",
+        "Ambivalence of colonial discourse",
+        "Structure of the sonnet"
+      ],
+      "answer": "C",
+      "explanation": "The chapter examines mimicry and the ambivalence of colonial discourse.",
+      "section": "Mimicry and ambivalence"
+    },
+    {
+      "id": 41,
+      "question": "Bhabha's Third Space is best understood as:",
+      "options": [
+        "A third geographical territory",
+        "A site of enunciation where cultural meaning is negotiated",
+        "A literary genre",
+        "A post-independence institution"
+      ],
+      "answer": "B",
+      "explanation": "The Third Space is conceptual, not a literal location.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 42,
+      "question": "The Third Space challenges the idea that cultural meanings are:",
+      "options": [
+        "Historically produced",
+        "Subject to interpretation",
+        "Connected with language",
+        "Fixed, transparent and derived from pure origins"
+      ],
+      "answer": "D",
+      "explanation": "Meaning emerges through negotiation and is not simply given in advance.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 43,
+      "question": "In Bhabha's theory, enunciation refers to:",
+      "options": [
+        "Production of statements and cultural meanings in context",
+        "Memorising quotations",
+        "Classifying poetic metres",
+        "Chronological ordering"
+      ],
+      "answer": "A",
+      "explanation": "Enunciation highlights contextual production of meaning and identity.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 44,
+      "question": "The Third Space is important because it:",
+      "options": [
+        "Prevents interaction",
+        "Restores uncontested identity",
+        "Makes cultural authority and meaning negotiable",
+        "Replaces language with geography"
+      ],
+      "answer": "C",
+      "explanation": "It unsettles fixed cultural meaning and permits new articulation.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 45,
+      "question": "Which is least compatible with the Third Space?",
+      "options": [
+        "Cultural negotiation",
+        "A single pure and unchanging origin",
+        "Ambivalence",
+        "Production of new meanings"
+      ],
+      "answer": "B",
+      "explanation": "The Third Space questions pure and unchanging cultural origins.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 46,
+      "question": "The Third Space and hybridity both:",
+      "options": [
+        "Insist on separation",
+        "Treat identity as biological",
+        "Deny history",
+        "Emphasise meaning emerging through cultural negotiation"
+      ],
+      "answer": "D",
+      "explanation": "Both describe new meanings emerging in spaces of encounter and difference.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 47,
+      "question": "The Third Space can help analyse:",
+      "options": [
+        "A migrant writer negotiating multiple cultural languages and identities",
+        "A fixed rhyme scheme",
+        "Manuscript storage",
+        "Alphabetical arrangement"
+      ],
+      "answer": "A",
+      "explanation": "It helps examine cultural negotiation and identity formation.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 48,
+      "question": "Enunciation implies that cultural authority:",
+      "options": [
+        "Is independent of language",
+        "Is universally accepted",
+        "Must be examined as produced in specific contexts",
+        "Is secured permanently by tradition"
+      ],
+      "answer": "C",
+      "explanation": "Authority is articulated and negotiated rather than simply possessed.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 49,
+      "question": "Which term is associated with the space between established cultural positions?",
+      "options": [
+        "Closure",
+        "Interstice",
+        "Catharsis",
+        "Mimesis"
+      ],
+      "answer": "B",
+      "explanation": "The interstice is an in-between space where cultural difference emerges.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 50,
+      "question": "The Third Space disrupts binary oppositions such as:",
+      "options": [
+        "Past and present only",
+        "Comedy and tragedy",
+        "Metre and rhythm",
+        "Coloniser and colonised as wholly separate identities"
+      ],
+      "answer": "D",
+      "explanation": "Bhabha examines how colonial relations produce interdependent, unstable identities.",
+      "section": "Third Space and enunciation"
+    },
+    {
+      "id": 51,
+      "question": "Nation and Narration is centrally concerned with:",
+      "options": [
+        "National identity and narrative",
+        "English epic alone",
+        "Classical rhetoric",
+        "Dramatic unities"
+      ],
+      "answer": "A",
+      "explanation": "The collection investigates how nations are represented and constructed through narratives.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 52,
+      "question": "“DissemiNation” questions the nation as:",
+      "options": [
+        "A historical formation",
+        "A narrative construction",
+        "A homogeneous and unified cultural identity",
+        "A site of representation"
+      ],
+      "answer": "C",
+      "explanation": "Bhabha challenges the assumption that the nation is seamless and unified.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 53,
+      "question": "“DissemiNation” examines the relationship between:",
+      "options": [
+        "Prosody and performance",
+        "Time, narrative and the margins of the modern nation",
+        "Myth and tragedy",
+        "Biography and autobiography"
+      ],
+      "answer": "B",
+      "explanation": "Its subtitle explicitly identifies these concerns.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 54,
+      "question": "Pedagogical and performative dimensions of nationhood explain:",
+      "options": [
+        "Prose and poetry",
+        "Author and narrator",
+        "Tragic plot",
+        "Inherited national narratives and their continual enactment"
+      ],
+      "answer": "D",
+      "explanation": "The pedagogical invokes historical authority; the performative concerns ongoing production.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 55,
+      "question": "The pedagogical dimension of the nation is associated with:",
+      "options": [
+        "Accumulated historical and cultural narrative",
+        "Rejection of national history",
+        "Spontaneous invention of language",
+        "Disappearance of memory"
+      ],
+      "answer": "A",
+      "explanation": "It represents the nation as historical continuity transmitted through narratives.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 56,
+      "question": "The performative dimension emphasises:",
+      "options": [
+        "Impossibility of change",
+        "Fixed national essence",
+        "Repeated acts through which national identity is produced",
+        "Absence of participation"
+      ],
+      "answer": "C",
+      "explanation": "The nation is continually enacted rather than simply inherited as finished.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 57,
+      "question": "National identity is ambivalent because:",
+      "options": [
+        "It has no history",
+        "It is formed through competing narratives and heterogeneous experiences",
+        "It is always accepted",
+        "It exists without language"
+      ],
+      "answer": "B",
+      "explanation": "National identity contains tensions between official narratives and lived experiences.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 58,
+      "question": "Which literary form can play a significant role in narrating the nation?",
+      "options": [
+        "Only epic",
+        "Only sonnet",
+        "Only dramatic monologue",
+        "The novel"
+      ],
+      "answer": "D",
+      "explanation": "The novel can represent social experience, historical change and national belonging.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 59,
+      "question": "The margins in Bhabha's discussion draw attention to:",
+      "options": [
+        "Groups and experiences excluded by dominant national narratives",
+        "Printed page margins",
+        "Punctuation",
+        "Genre boundaries"
+      ],
+      "answer": "A",
+      "explanation": "Marginal positions expose exclusions within claims to national unity.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 60,
+      "question": "Bhabha understands nationhood as:",
+      "options": [
+        "Natural and untouched by language",
+        "Identical with one ethnic group",
+        "Continually narrated, contested and performed",
+        "Possessing one uncontested meaning"
+      ],
+      "answer": "C",
+      "explanation": "Nationhood is an ongoing narrative and political process.",
+      "section": "Nation and narration"
+    },
+    {
+      "id": 61,
+      "question": "“The Other Question” examines:",
+      "options": [
+        "Detective fiction",
+        "Stereotype, discrimination and colonial discourse",
+        "Romantic poetry",
+        "Modern drama"
+      ],
+      "answer": "B",
+      "explanation": "The chapter studies how colonial discourse constructs and maintains stereotypes.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 62,
+      "question": "The stereotype in Bhabha's analysis is characterised by:",
+      "options": [
+        "Openness to change",
+        "Freedom from repetition",
+        "Neutral description",
+        "Fixity and repetition despite its claim to stable knowledge"
+      ],
+      "answer": "D",
+      "explanation": "The stereotype repeatedly asserts a fixed image that must be reproduced.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 63,
+      "question": "Colonial stereotypes often function to:",
+      "options": [
+        "Represent the colonised as fixed, knowable and different",
+        "Abolish hierarchy",
+        "Eliminate authority",
+        "Guarantee equality"
+      ],
+      "answer": "A",
+      "explanation": "Stereotypes simplify identities and legitimise colonial distinction.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 64,
+      "question": "Why is the stereotype ambivalent?",
+      "options": [
+        "It is always accurate",
+        "It is independent of power",
+        "It combines desire for fixed knowledge with anxiety and repetition",
+        "It exists only in comedy"
+      ],
+      "answer": "C",
+      "explanation": "The stereotype seeks certainty, but compulsive repetition reveals instability.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 65,
+      "question": "Which concept helps explain how colonial discourse claims to know the colonised subject?",
+      "options": [
+        "Objective correlative",
+        "Stereotyping",
+        "Stream of consciousness",
+        "Negative capability"
+      ],
+      "answer": "B",
+      "explanation": "Stereotyping reduces complex identities to supposedly fixed characteristics.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 66,
+      "question": "“Signs Taken for Wonders” examines colonial authority in relation to:",
+      "options": [
+        "Classical manuscripts in Greece",
+        "English printing press",
+        "Modern university",
+        "The encounter with the English book and ambivalent authority"
+      ],
+      "answer": "D",
+      "explanation": "The essay explores the circulation and reception of the English book in a colonial setting.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 67,
+      "question": "The subtitle of “Signs Taken for Wonders” refers to:",
+      "options": [
+        "Questions of Ambivalence and Authority under a Tree Outside Delhi, May 1817",
+        "The Nation and the Modern Novel",
+        "Translation in Victorian England",
+        "Colonial Classroom History"
+      ],
+      "answer": "A",
+      "explanation": "This is the full subtitle listed in The Location of Culture.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 68,
+      "question": "“Sly Civility” is concerned with:",
+      "options": [
+        "Restoration etiquette",
+        "Eighteenth-century manners",
+        "Ambivalent forms of colonial resistance and authority",
+        "Neoclassical criticism"
+      ],
+      "answer": "C",
+      "explanation": "The essay considers unstable relations between colonial power and civility or resistance.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 69,
+      "question": "The stereotype depends on repetition because repetition:",
+      "options": [
+        "Proves truth",
+        "Attempts to secure fixed and authoritative knowledge",
+        "Removes politics",
+        "Makes difference irrelevant"
+      ],
+      "answer": "B",
+      "explanation": "Repetition seeks to stabilise the stereotype but signals insecurity.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 70,
+      "question": "Bhabha's approach to colonial discourse examines how representation:",
+      "options": [
+        "Is politically neutral",
+        "Is always accurate",
+        "Excludes identity",
+        "Produces knowledge, difference and power relations"
+      ],
+      "answer": "D",
+      "explanation": "Discourse actively produces colonial subjects and authority.",
+      "section": "Colonial discourse and stereotype"
+    },
+    {
+      "id": 71,
+      "question": "“The Commitment to Theory” argues for:",
+      "options": [
+        "Theoretical engagement with cultural and political practices",
+        "Rejecting theory",
+        "Analysis of metre only",
+        "Separating literature from history"
+      ],
+      "answer": "A",
+      "explanation": "Bhabha defends theory as a means of understanding and intervening in cultural politics.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 72,
+      "question": "“The Postcolonial and the Postmodern” carries which subtitle?",
+      "options": [
+        "Crisis of the Modern Novel",
+        "The Question of Agency",
+        "Problem of National Literature",
+        "Limits of Representation"
+      ],
+      "answer": "B",
+      "explanation": "The chapter's subtitle is “The Question of Agency.”",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 73,
+      "question": "“Articulating the Archaic” is subtitled:",
+      "options": [
+        "Nation and Its Others",
+        "Politics of Cultural Memory",
+        "Cultural Difference and Colonial Nonsense",
+        "Return of the Repressed"
+      ],
+      "answer": "C",
+      "explanation": "This is the chapter subtitle in The Location of Culture.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 74,
+      "question": "“By Bread Alone” carries which subtitle?",
+      "options": [
+        "Limits of National Identity",
+        "History of Colonial Education",
+        "Politics of the Everyday",
+        "Signs of Violence in the Mid-Nineteenth Century"
+      ],
+      "answer": "D",
+      "explanation": "The chapter connects signs and violence with a mid-nineteenth-century context.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 75,
+      "question": "“How Newness Enters the World” is concerned with:",
+      "options": [
+        "Cultural translation and production of newness",
+        "Classical epic rules",
+        "Medieval allegory",
+        "Pastoral decline"
+      ],
+      "answer": "A",
+      "explanation": "Bhabha explores cultural translation and postcolonial temporalities.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 76,
+      "question": "“The trials of cultural translation” appears in the subtitle of:",
+      "options": [
+        "Sly Civility",
+        "How Newness Enters the World",
+        "The Other Question",
+        "The Commitment to Theory"
+      ],
+      "answer": "B",
+      "explanation": "It appears in the subtitle of the chapter on postmodern space and postcolonial times.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 77,
+      "question": "Which chapter directly addresses Frantz Fanon?",
+      "options": [
+        "DissemiNation",
+        "By Bread Alone",
+        "Interrogating Identity: Frantz Fanon and the Postcolonial Prerogative",
+        "Signs Taken for Wonders"
+      ],
+      "answer": "C",
+      "explanation": "The chapter title explicitly names Fanon.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 78,
+      "question": "The conclusion to The Location of Culture is titled:",
+      "options": [
+        "The End of Colonialism",
+        "Politics of Globalisation",
+        "The New International",
+        "'Race', Time and the Revision of Modernity"
+      ],
+      "answer": "D",
+      "explanation": "This is the title of the book's concluding chapter.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 79,
+      "question": "“The World and the Home” is associated with:",
+      "options": [
+        "The unhomely and disturbance of private/public distinction",
+        "Domestic novel genre",
+        "Architecture history",
+        "Pastoral rural life"
+      ],
+      "answer": "A",
+      "explanation": "The essay explores how political forces enter domestic experience, producing the unhomely.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 80,
+      "question": "Bhabha's view of theoretical work is that theory:",
+      "options": [
+        "Should avoid politics",
+        "Can intervene in understanding cultural and political realities",
+        "Classifies genres only",
+        "Must preserve fixed identities"
+      ],
+      "answer": "B",
+      "explanation": "He treats theory as an active means of examining established forms of knowledge.",
+      "section": "Essays and key arguments"
+    },
+    {
+      "id": 81,
+      "question": "The “unhomely” refers to:",
+      "options": [
+        "Absence of architecture",
+        "Rural preference",
+        "Political and historical forces entering the private home",
+        "Gothic fiction only"
+      ],
+      "answer": "C",
+      "explanation": "The unhomely describes public history unsettling domestic space.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 82,
+      "question": "The unhomely challenges the strict division between:",
+      "options": [
+        "Poetry and prose",
+        "Past and future",
+        "Author and reader",
+        "Private and public"
+      ],
+      "answer": "D",
+      "explanation": "Public history and politics shape the supposedly private home.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 83,
+      "question": "Bhabha's discussion of agency concerns:",
+      "options": [
+        "How subjects negotiate within conditions shaped by power",
+        "Absence of historical constraints",
+        "Rejection of negotiation",
+        "Subjects as merely passive objects"
+      ],
+      "answer": "A",
+      "explanation": "Agency operates within complex and unequal structures, not outside them.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 84,
+      "question": "Who wrote Orientalism?",
+      "options": [
+        "Homi K. Bhabha",
+        "Edward W. Said",
+        "Frantz Fanon",
+        "Raymond Williams"
+      ],
+      "answer": "B",
+      "explanation": "Edward Said published Orientalism in 1978.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 85,
+      "question": "Who wrote Black Skin, White Masks?",
+      "options": [
+        "Stuart Hall",
+        "Edward Said",
+        "Frantz Fanon",
+        "Jacques Derrida"
+      ],
+      "answer": "C",
+      "explanation": "Fanon's 1952 work examines race, colonialism and subjectivity.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 86,
+      "question": "Who is associated with “Can the Subaltern Speak?”",
+      "options": [
+        "Homi K. Bhabha",
+        "Edward Said",
+        "bell hooks",
+        "Gayatri Chakravorty Spivak"
+      ],
+      "answer": "D",
+      "explanation": "Spivak's essay is a major intervention in postcolonial theory.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 87,
+      "question": "Bhabha's engagement with Fanon is important for analysing:",
+      "options": [
+        "Colonial identity, subjectivity and ambivalence",
+        "Pastoral poetry",
+        "Classical tragedy",
+        "Renaissance sonnets"
+      ],
+      "answer": "A",
+      "explanation": "Fanon informs Bhabha's examination of colonial subject formation.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 88,
+      "question": "Bhabha's account differs from a purely binary account because it stresses:",
+      "options": [
+        "Harmonious colonial relations",
+        "Ambivalent and negotiated identities",
+        "Authority independent of representation",
+        "No role for colonised subjects"
+      ],
+      "answer": "B",
+      "explanation": "He focuses on instability and negotiation within colonial relations.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 89,
+      "question": "Bhabha is relevant to migration and diaspora studies because he examines:",
+      "options": [
+        "One unchanged identity",
+        "Disappearance of all boundaries",
+        "In-between identities, translation and negotiation",
+        "Exclusion of language"
+      ],
+      "answer": "C",
+      "explanation": "His concepts illuminate identities formed across cultural locations.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 90,
+      "question": "Which concept captures instability produced by contradictory colonial demands and desires?",
+      "options": [
+        "Catharsis",
+        "Organic form",
+        "Objective correlative",
+        "Ambivalence"
+      ],
+      "answer": "D",
+      "explanation": "Ambivalence describes simultaneous attraction, anxiety, authority and instability.",
+      "section": "Unhomely, agency and comparative theory"
+    },
+    {
+      "id": 91,
+      "question": "A colonial administration teaches English but denies equal status to its students. Which concept best explains the contradiction?",
+      "options": [
+        "Mimicry",
+        "Catharsis",
+        "Organicism",
+        "Objective correlative"
+      ],
+      "answer": "A",
+      "explanation": "Mimicry requires resemblance while preserving difference and hierarchy.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 92,
+      "question": "A novelist reshapes English through local idioms and cultural memories. Which concepts best apply?",
+      "options": [
+        "Formalism",
+        "Cultural translation and hybridity",
+        "Neoclassicism",
+        "Intentional fallacy"
+      ],
+      "answer": "B",
+      "explanation": "The example shows meaning transformed through cultural encounter.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 93,
+      "question": "Minority narratives challenge a unified national history. Which idea is most relevant?",
+      "options": [
+        "Objective correlative",
+        "Sublime",
+        "Ambivalence of national narration",
+        "Pathetic fallacy"
+      ],
+      "answer": "C",
+      "explanation": "Bhabha highlights tensions between official national narratives and marginal experience.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 94,
+      "question": "A stereotype is repeated despite contradictory evidence. What does Bhabha's analysis suggest?",
+      "options": [
+        "It is historically accurate",
+        "It has no relation to authority",
+        "Repetition proves neutrality",
+        "Repetition seeks fixity but reveals anxiety"
+      ],
+      "answer": "D",
+      "explanation": "The compulsive repetition exposes instability in colonial knowledge.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 95,
+      "question": "Political violence in a homeland enters a migrant family's private life. Which concept applies?",
+      "options": [
+        "The unhomely",
+        "The pastoral",
+        "Objective correlative",
+        "Pathetic fallacy"
+      ],
+      "answer": "A",
+      "explanation": "The unhomely describes public history entering domestic experience.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 96,
+      "question": "An encounter creates an identity reducible to neither original culture. Which concept applies?",
+      "options": [
+        "Cultural isolation",
+        "Hybridity",
+        "Pure assimilation",
+        "Formal imitation"
+      ],
+      "answer": "B",
+      "explanation": "Hybridity describes new cultural forms emerging through negotiation.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 97,
+      "question": "National identity is repeatedly produced through ceremonies and everyday practices. Which distinction applies?",
+      "options": [
+        "Signifier and signified",
+        "Langue and parole",
+        "Pedagogical and performative",
+        "Metaphor and metonymy"
+      ],
+      "answer": "C",
+      "explanation": "The pedagogical and performative explain inherited narrative and ongoing enactment.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 98,
+      "question": "Why is the Third Space not simply a physical border?",
+      "options": [
+        "It is a legal territory",
+        "It is a fixed region",
+        "It excludes language",
+        "It is a conceptual space where cultural meanings are negotiated"
+      ],
+      "answer": "D",
+      "explanation": "The Third Space concerns enunciation and production of meaning, not geography.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 99,
+      "question": "Cultural difference differs from a catalogue of diversity because it examines:",
+      "options": [
+        "How identities and meanings are produced, articulated and contested",
+        "Uniformity within every culture",
+        "Biologically fixed identities",
+        "Culture without power"
+      ],
+      "answer": "A",
+      "explanation": "It focuses on processes of enunciation and negotiation.",
+      "section": "Advanced synthesis and application"
+    },
+    {
+      "id": 100,
+      "question": "Which statement best summarises Bhabha's contribution?",
+      "options": [
+        "Colonial discourse produces stable identities",
+        "Hybridity, mimicry, ambivalence and Third Space unsettle fixed identity and colonial authority",
+        "Identity is understood without history",
+        "Criticism is only formal analysis"
+      ],
+      "answer": "B",
+      "explanation": "His work examines instability and negotiation in colonial and postcolonial cultural relations.",
+      "section": "Advanced synthesis and application"
+    }
+  ]
 }
