@@ -2,7 +2,659 @@
   "schema_version": 1,
   "id": "john-ruskin",
   "name": "John Ruskin",
-  "status": "pending",
-  "source": null,
-  "questions": []
+  "status": "ready",
+  "source": "literary-criticism/john-ruskin.html#john-ruskin-100",
+  "total_questions": 50,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Ruskin's birth year?",
+      "options": [
+        "1819",
+        "1809",
+        "1829",
+        "1839"
+      ],
+      "answer": "A",
+      "explanation": "John Ruskin was born in London in 1819.",
+      "section": "Biography"
+    },
+    {
+      "id": 2,
+      "question": "Ruskin's birthplace?",
+      "options": [
+        "Manchester",
+        "London",
+        "Oxford",
+        "Edinburgh"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin was born in London.",
+      "section": "Biography"
+    },
+    {
+      "id": 3,
+      "question": "Which university appointed Ruskin Slade Professor of Fine Art?",
+      "options": [
+        "London",
+        "Edinburgh",
+        "Oxford",
+        "Cambridge"
+      ],
+      "answer": "C",
+      "explanation": "Ruskin held the Slade Professorship at Oxford.",
+      "section": "Biography"
+    },
+    {
+      "id": 4,
+      "question": "In which year did Ruskin first become Slade Professor?",
+      "options": [
+        "1859",
+        "1879",
+        "1889",
+        "1869"
+      ],
+      "answer": "D",
+      "explanation": "His first tenure began in 1869.",
+      "section": "Biography"
+    },
+    {
+      "id": 5,
+      "question": "Which painter did Ruskin defend in Modern Painters?",
+      "options": [
+        "J. M. W. Turner",
+        "William Blake",
+        "John Constable",
+        "Dante Gabriel Rossetti"
+      ],
+      "answer": "A",
+      "explanation": "Modern Painters famously defended Turner's art.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 6,
+      "question": "How many volumes comprise Modern Painters?",
+      "options": [
+        "Seven",
+        "Five",
+        "Two",
+        "Three"
+      ],
+      "answer": "B",
+      "explanation": "Modern Painters appeared in five volumes.",
+      "section": "Major works"
+    },
+    {
+      "id": 7,
+      "question": "When was the first volume of Modern Painters published?",
+      "options": [
+        "1853",
+        "1863",
+        "1843",
+        "1833"
+      ],
+      "answer": "C",
+      "explanation": "The first volume appeared in 1843.",
+      "section": "Major works"
+    },
+    {
+      "id": 8,
+      "question": "Which work studies Venetian architecture?",
+      "options": [
+        "The Seven Lamps of Architecture",
+        "Unto This Last",
+        "Praeterita",
+        "The Stones of Venice"
+      ],
+      "answer": "D",
+      "explanation": "The Stones of Venice examines Venetian architecture and society.",
+      "section": "Architecture"
+    },
+    {
+      "id": 9,
+      "question": "When were the volumes of The Stones of Venice published?",
+      "options": [
+        "1851–1853",
+        "1841–1843",
+        "1861–1863",
+        "1871–1873"
+      ],
+      "answer": "A",
+      "explanation": "The three volumes appeared from 1851 to 1853.",
+      "section": "Major works"
+    },
+    {
+      "id": 10,
+      "question": "Where does 'The Nature of Gothic' appear?",
+      "options": [
+        "Unto This Last",
+        "The Stones of Venice, Volume II",
+        "Modern Painters, Volume I",
+        "The Seven Lamps of Architecture"
+      ],
+      "answer": "B",
+      "explanation": "'The Nature of Gothic' appears in Volume II.",
+      "section": "Architecture"
+    },
+    {
+      "id": 11,
+      "question": "Which book sets out principles or 'lamps' of architecture?",
+      "options": [
+        "The Queen of the Air",
+        "Praeterita",
+        "The Seven Lamps of Architecture",
+        "The Stones of Venice"
+      ],
+      "answer": "C",
+      "explanation": "The Seven Lamps of Architecture presents seven guiding principles.",
+      "section": "Architecture"
+    },
+    {
+      "id": 12,
+      "question": "How many lamps are discussed in The Seven Lamps of Architecture?",
+      "options": [
+        "Five",
+        "Six",
+        "Eight",
+        "Seven"
+      ],
+      "answer": "D",
+      "explanation": "The seven are Sacrifice, Truth, Power, Beauty, Life, Memory and Obedience.",
+      "section": "Architecture"
+    },
+    {
+      "id": 13,
+      "question": "Which is not one of Ruskin's seven lamps?",
+      "options": [
+        "Harmony",
+        "Sacrifice",
+        "Truth",
+        "Memory"
+      ],
+      "answer": "A",
+      "explanation": "Harmony is not among the seven lamps.",
+      "section": "Architecture"
+    },
+    {
+      "id": 14,
+      "question": "Which lamp concerns honesty in materials and construction?",
+      "options": [
+        "Obedience",
+        "Truth",
+        "Memory",
+        "Power"
+      ],
+      "answer": "B",
+      "explanation": "The Lamp of Truth condemns deceptive construction.",
+      "section": "Architecture"
+    },
+    {
+      "id": 15,
+      "question": "Which lamp values historical continuity?",
+      "options": [
+        "Life",
+        "Beauty",
+        "Memory",
+        "Sacrifice"
+      ],
+      "answer": "C",
+      "explanation": "The Lamp of Memory values inherited forms and historical continuity.",
+      "section": "Architecture"
+    },
+    {
+      "id": 16,
+      "question": "Which book is central to Ruskin's critique of political economy?",
+      "options": [
+        "Fors Clavigera",
+        "Sesame and Lilies",
+        "The Elements of Drawing",
+        "Unto This Last"
+      ],
+      "answer": "D",
+      "explanation": "Unto This Last challenges orthodox political economy.",
+      "section": "Social thought"
+    },
+    {
+      "id": 17,
+      "question": "In which year was Unto This Last first published?",
+      "options": [
+        "1860",
+        "1840",
+        "1850",
+        "1870"
+      ],
+      "answer": "A",
+      "explanation": "The essays appeared in the Cornhill Magazine in 1860.",
+      "section": "Major works"
+    },
+    {
+      "id": 18,
+      "question": "Which thinker acknowledged the formative influence of Unto This Last?",
+      "options": [
+        "B. R. Ambedkar",
+        "M. K. Gandhi",
+        "Jawaharlal Nehru",
+        "Rabindranath Tagore"
+      ],
+      "answer": "B",
+      "explanation": "Gandhi regarded Unto This Last as a formative influence.",
+      "section": "Reception"
+    },
+    {
+      "id": 19,
+      "question": "What is the title of Ruskin's autobiography?",
+      "options": [
+        "Ariadne Florentina",
+        "The Eagle's Nest",
+        "Praeterita",
+        "Fors Clavigera"
+      ],
+      "answer": "C",
+      "explanation": "Praeterita is Ruskin's autobiography.",
+      "section": "Major works"
+    },
+    {
+      "id": 20,
+      "question": "When did Praeterita appear in parts?",
+      "options": [
+        "1845–1849",
+        "1865–1869",
+        "1900–1905",
+        "1885–1889"
+      ],
+      "answer": "D",
+      "explanation": "Praeterita was published in parts from 1885 to 1889.",
+      "section": "Major works"
+    },
+    {
+      "id": 21,
+      "question": "Which work gathers lectures on reading and education?",
+      "options": [
+        "Sesame and Lilies",
+        "The Stones of Venice",
+        "Modern Painters",
+        "The Political Economy of Art"
+      ],
+      "answer": "A",
+      "explanation": "Sesame and Lilies grew from lectures on reading and education.",
+      "section": "Major works"
+    },
+    {
+      "id": 22,
+      "question": "Which Sesame and Lilies lecture addresses women's education?",
+      "options": [
+        "'The Mystery of Life'",
+        "'Of Queens' Gardens'",
+        "'Of Kings' Treasuries'",
+        "'Traffic'"
+      ],
+      "answer": "B",
+      "explanation": "'Of Queens' Gardens' is the second lecture.",
+      "section": "Major works"
+    },
+    {
+      "id": 23,
+      "question": "Which Sesame and Lilies lecture discusses books and reading?",
+      "options": [
+        "'The Work of Iron'",
+        "'The Crown of Wild Olive'",
+        "'Of Kings' Treasuries'",
+        "'Of Queens' Gardens'"
+      ],
+      "answer": "C",
+      "explanation": "'Of Kings' Treasuries' discusses books and reading.",
+      "section": "Major works"
+    },
+    {
+      "id": 24,
+      "question": "Which book collects lectures on work, war and social duty?",
+      "options": [
+        "The King of the Golden River",
+        "The Elements of Drawing",
+        "The Poetry of Architecture",
+        "The Crown of Wild Olive"
+      ],
+      "answer": "D",
+      "explanation": "The Crown of Wild Olive gathers lectures on social duty.",
+      "section": "Social thought"
+    },
+    {
+      "id": 25,
+      "question": "Which series consists of letters addressed to working people?",
+      "options": [
+        "Fors Clavigera",
+        "The Athenaeum",
+        "The Spectator",
+        "The Rambler"
+      ],
+      "answer": "A",
+      "explanation": "Fors Clavigera was a series of letters addressed to British workmen.",
+      "section": "Social thought"
+    },
+    {
+      "id": 26,
+      "question": "What does Ruskin mean by 'pathetic fallacy'?",
+      "options": [
+        "Unreliable narration",
+        "Projecting human emotion onto nature or inanimate things",
+        "A flaw in syllogistic logic",
+        "A defect in dramatic structure"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin uses the term for emotional distortion in descriptions of nature.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 27,
+      "question": "In which work did Ruskin introduce 'pathetic fallacy'?",
+      "options": [
+        "Unto This Last",
+        "Praeterita",
+        "Modern Painters, Volume III",
+        "The Seven Lamps of Architecture"
+      ],
+      "answer": "C",
+      "explanation": "The term appears in Volume III of Modern Painters.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 28,
+      "question": "What tends to produce the pathetic fallacy?",
+      "options": [
+        "Historical research",
+        "Formal symmetry",
+        "Scientific measurement",
+        "Strong emotion"
+      ],
+      "answer": "D",
+      "explanation": "Intense feeling can colour perception and descriptions of nature.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 29,
+      "question": "What does Ruskin admire in Gothic craftsmanship?",
+      "options": [
+        "The worker's freedom and visible individuality",
+        "Uniform machine production",
+        "The rejection of ornament",
+        "Art detached from labour"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin values the freedom and individuality of Gothic workers.",
+      "section": "Architecture"
+    },
+    {
+      "id": 30,
+      "question": "Which architectural style did Ruskin particularly champion?",
+      "options": [
+        "Brutalism",
+        "Gothic",
+        "Neo-classical",
+        "International Style"
+      ],
+      "answer": "B",
+      "explanation": "Gothic architecture is central to The Stones of Venice.",
+      "section": "Architecture"
+    },
+    {
+      "id": 31,
+      "question": "Which artistic group did Ruskin defend?",
+      "options": [
+        "The Camden Town Group",
+        "The Vorticists",
+        "The Pre-Raphaelites",
+        "The Bloomsbury Group"
+      ],
+      "answer": "C",
+      "explanation": "Ruskin defended the Pre-Raphaelites against hostile criticism.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 32,
+      "question": "Who painted Christ in the House of His Parents?",
+      "options": [
+        "Dante Gabriel Rossetti",
+        "William Holman Hunt",
+        "Edward Burne-Jones",
+        "John Everett Millais"
+      ],
+      "answer": "D",
+      "explanation": "The painting was made by John Everett Millais.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 33,
+      "question": "Which painting prompted Ruskin's public defence in 1851?",
+      "options": [
+        "Christ in the House of His Parents",
+        "Ophelia",
+        "The Hay Wain",
+        "The Fighting Temeraire"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin defended Millais's painting in letters to The Times.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 34,
+      "question": "Which book is a practical manual for drawing?",
+      "options": [
+        "Fors Clavigera",
+        "The Elements of Drawing",
+        "The Stones of Venice",
+        "Unto This Last"
+      ],
+      "answer": "B",
+      "explanation": "The Elements of Drawing offers practical instruction.",
+      "section": "Major works"
+    },
+    {
+      "id": 35,
+      "question": "Which work examines the relation between art and political economy?",
+      "options": [
+        "Praeterita",
+        "The Eagle's Nest",
+        "The Political Economy of Art",
+        "The Queen of the Air"
+      ],
+      "answer": "C",
+      "explanation": "The Political Economy of Art argues for the social value of art.",
+      "section": "Social thought"
+    },
+    {
+      "id": 36,
+      "question": "Which mythological figure is central to The Queen of the Air?",
+      "options": [
+        "Aphrodite",
+        "Demeter",
+        "Persephone",
+        "Athena"
+      ],
+      "answer": "D",
+      "explanation": "The Queen of the Air interprets Athena in Greek myth and art.",
+      "section": "Major works"
+    },
+    {
+      "id": 37,
+      "question": "In which year was The Queen of the Air published?",
+      "options": [
+        "1869",
+        "1849",
+        "1859",
+        "1879"
+      ],
+      "answer": "A",
+      "explanation": "The Queen of the Air appeared in 1869.",
+      "section": "Major works"
+    },
+    {
+      "id": 38,
+      "question": "Which school did Ruskin help establish in Oxford?",
+      "options": [
+        "The Bodleian Library",
+        "The Ruskin School of Drawing",
+        "The Ashmolean Museum",
+        "The Oxford Union"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin established a drawing school in Oxford.",
+      "section": "Biography"
+    },
+    {
+      "id": 39,
+      "question": "Which guild did Ruskin found in 1871?",
+      "options": [
+        "The Pre-Raphaelite Brotherhood",
+        "The Arts and Crafts Exhibition Society",
+        "The Guild of St George",
+        "The Fabian Society"
+      ],
+      "answer": "C",
+      "explanation": "The Guild of St George was founded as a practical reform project.",
+      "section": "Social thought"
+    },
+    {
+      "id": 40,
+      "question": "Which movement inherited Ruskin's ideas about craft and humane labour?",
+      "options": [
+        "Futurism",
+        "Dada",
+        "Surrealism",
+        "The Arts and Crafts Movement"
+      ],
+      "answer": "D",
+      "explanation": "Ruskin influenced the Arts and Crafts Movement.",
+      "section": "Influence"
+    },
+    {
+      "id": 41,
+      "question": "Which designer and socialist developed Ruskinian ideas?",
+      "options": [
+        "William Morris",
+        "Walter Gropius",
+        "Le Corbusier",
+        "Andy Warhol"
+      ],
+      "answer": "A",
+      "explanation": "William Morris developed Ruskin's ideas about craft and labour.",
+      "section": "Influence"
+    },
+    {
+      "id": 42,
+      "question": "Which Ruskin book contains lectures on Renaissance engraving?",
+      "options": [
+        "Sesame and Lilies",
+        "Ariadne Florentina",
+        "The Nature of Gothic",
+        "Unto This Last"
+      ],
+      "answer": "B",
+      "explanation": "Ariadne Florentina collects lectures on engraving and art.",
+      "section": "Major works"
+    },
+    {
+      "id": 43,
+      "question": "What does Ruskin's 'truth to nature' demand?",
+      "options": [
+        "Mechanical photographic imitation",
+        "Abandonment of visual detail",
+        "Careful observation of the natural world",
+        "Idealisation by classical rules"
+      ],
+      "answer": "C",
+      "explanation": "Ruskin advocates close observation and fidelity to nature.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 44,
+      "question": "Which best describes Ruskin's intellectual range?",
+      "options": [
+        "Only a novelist",
+        "Only a professional architect",
+        "Only a political economist",
+        "Art critic, architectural writer, social thinker and educator"
+      ],
+      "answer": "D",
+      "explanation": "Ruskin wrote across art, architecture, education and social thought.",
+      "section": "Biography"
+    },
+    {
+      "id": 45,
+      "question": "Which publication helped Ruskin defend the Pre-Raphaelites in 1851?",
+      "options": [
+        "The Times",
+        "The Guardian",
+        "The Daily News",
+        "The Morning Post"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin's letters defending the Pre-Raphaelites appeared in The Times.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 46,
+      "question": "What is the central concern of The Stones of Venice?",
+      "options": [
+        "The origins of modern linguistics",
+        "The relation between architecture, society and civic life",
+        "The history of English drama",
+        "The principles of lyric poetry"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin connects Venetian architecture to social and civic conditions.",
+      "section": "Architecture"
+    },
+    {
+      "id": 47,
+      "question": "Which concept links Ruskin's art criticism to ethical judgement?",
+      "options": [
+        "Intentional fallacy",
+        "Objective correlative",
+        "Moral truth",
+        "Textual autonomy"
+      ],
+      "answer": "C",
+      "explanation": "Ruskin evaluates art in relation to truth and moral conditions.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 48,
+      "question": "What does Ruskin argue about labour and artistic production?",
+      "options": [
+        "Labour should be wholly mechanised",
+        "Art should be separated from work",
+        "Workers should have no creative choice",
+        "Work should allow human creativity and dignity"
+      ],
+      "answer": "D",
+      "explanation": "Ruskin criticises systems that degrade workers and suppress creativity.",
+      "section": "Social thought"
+    },
+    {
+      "id": 49,
+      "question": "Which text contains Ruskin's discussion of the 'lamps' of architecture?",
+      "options": [
+        "The Seven Lamps of Architecture",
+        "Modern Painters",
+        "Praeterita",
+        "Unto This Last"
+      ],
+      "answer": "A",
+      "explanation": "The Seven Lamps is organised around seven architectural principles.",
+      "section": "Architecture"
+    },
+    {
+      "id": 50,
+      "question": "Which of these is the best summary of Ruskin's view of art and society?",
+      "options": [
+        "Art is measured only by price",
+        "Art reveals the moral and social conditions of its age",
+        "Art is independent of all history",
+        "Art is only private emotion"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin sees art and architecture as expressions of social life.",
+      "section": "Critical concepts"
+    }
+  ]
 }
