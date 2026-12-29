@@ -4,7 +4,7 @@
   "name": "Antonio Gramsci",
   "status": "pending",
   "source": "literary-criticism/antonio-gramsci.html",
-  "total_questions": 20,
+  "total_questions": 50,
   "questions": [
     {
       "id": 1,
@@ -265,6 +265,396 @@
       "answer": "B",
       "explanation": "Consent and coercion are both important to rule. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
       "section": "Major works"
+    },
+    {
+      "id": 21,
+      "question": "Which island was Gramsci born on?",
+      "options": [
+        "Sardinia",
+        "Sicily",
+        "Corsica",
+        "Crete"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci was born in Ales, Sardinia, in 1891.",
+      "section": "Biography"
+    },
+    {
+      "id": 22,
+      "question": "Which Italian city became the centre of Gramsci’s early political activity?",
+      "options": [
+        "Florence",
+        "Naples",
+        "Turin",
+        "Rome"
+      ],
+      "answer": "C",
+      "explanation": "Gramsci was active in Turin’s industrial and socialist movements.",
+      "section": "Biography"
+    },
+    {
+      "id": 23,
+      "question": "Which political party did Gramsci help found in 1921?",
+      "options": [
+        "Italian Communist Party",
+        "Italian Liberal Party",
+        "Christian Democracy",
+        "Italian Socialist Republic"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci was among the founders of the Partito Comunista d’Italia.",
+      "section": "Biography"
+    },
+    {
+      "id": 24,
+      "question": "Who led the Fascist regime that imprisoned Gramsci?",
+      "options": [
+        "Giovanni Giolitti",
+        "Pietro Badoglio",
+        "Benito Mussolini",
+        "Victor Emmanuel III"
+      ],
+      "answer": "C",
+      "explanation": "Gramsci was imprisoned by Mussolini’s Fascist regime in 1926.",
+      "section": "Biography"
+    },
+    {
+      "id": 25,
+      "question": "What is the integral state in Gramscian analysis?",
+      "options": [
+        "The unity of political society and civil society",
+        "The monarchy alone",
+        "The market alone",
+        "The army alone"
+      ],
+      "answer": "A",
+      "explanation": "The integral state includes coercive and hegemonic dimensions.",
+      "section": "Political theory"
+    },
+    {
+      "id": 26,
+      "question": "What is a historical bloc?",
+      "options": [
+        "A military alliance only",
+        "A collection of unrelated traditions",
+        "A unity of material forces, institutions and ideologies",
+        "A group of novels from one period"
+      ],
+      "answer": "C",
+      "explanation": "The concept links economic structure and superstructural relations.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 27,
+      "question": "What is transformism?",
+      "options": [
+        "The gradual absorption of oppositional leaders into the ruling bloc",
+        "A sudden popular revolution",
+        "A method of literary translation",
+        "A theory of poetic metre"
+      ],
+      "answer": "A",
+      "explanation": "Transformism describes the incorporation of potential opposition into dominant politics.",
+      "section": "Political theory"
+    },
+    {
+      "id": 28,
+      "question": "What is passive revolution?",
+      "options": [
+        "A spontaneous uprising from below",
+        "A literary movement",
+        "Transformation from above that limits or absorbs popular initiative",
+        "A complete absence of historical change"
+      ],
+      "answer": "C",
+      "explanation": "The concept describes change without radical popular mobilisation.",
+      "section": "Political theory"
+    },
+    {
+      "id": 29,
+      "question": "What role do intellectuals play in organising consent?",
+      "options": [
+        "They help articulate and organise a social group’s worldview",
+        "They exist outside social relations",
+        "They only produce entertainment",
+        "They are always state officials"
+      ],
+      "answer": "A",
+      "explanation": "Intellectuals help organise cultural and political leadership.",
+      "section": "Intellectuals"
+    },
+    {
+      "id": 30,
+      "question": "What is the role of schools in Gramsci’s account of civil society?",
+      "options": [
+        "They exist only to train soldiers",
+        "They have no ideological function",
+        "They help form and reproduce intellectual and cultural leadership",
+        "They are outside social relations"
+      ],
+      "answer": "C",
+      "explanation": "Educational institutions contribute to the organisation of consent.",
+      "section": "Civil society"
+    },
+    {
+      "id": 31,
+      "question": "Which institution is often discussed as part of civil society?",
+      "options": [
+        "The church",
+        "The army alone",
+        "The police alone",
+        "The judiciary alone"
+      ],
+      "answer": "A",
+      "explanation": "Churches, schools, associations and media can help organise consent.",
+      "section": "Civil society"
+    },
+    {
+      "id": 32,
+      "question": "What is the relationship between hegemony and coercion?",
+      "options": [
+        "Coercion and consent are unrelated",
+        "Hegemony means military rule only",
+        "Hegemony relies on consent but is backed by coercive power",
+        "Hegemony eliminates all coercion"
+      ],
+      "answer": "C",
+      "explanation": "Gramsci analyses a combination of consent and force.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 33,
+      "question": "What is a national-popular culture?",
+      "options": [
+        "A culture connecting intellectual production with people’s lived experience",
+        "A culture restricted to elites",
+        "A culture without language",
+        "A purely commercial culture"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci sought cultural forms capable of articulating popular life.",
+      "section": "Culture"
+    },
+    {
+      "id": 34,
+      "question": "Which term describes a class’s ability to lead allied groups beyond its immediate economic interests?",
+      "options": [
+        "Alienation",
+        "Defamiliarisation",
+        "Hegemony",
+        "Isolation"
+      ],
+      "answer": "C",
+      "explanation": "A hegemonic group organises a wider social alliance and worldview.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 35,
+      "question": "What is the Modern Prince in Gramsci’s political writings?",
+      "options": [
+        "The revolutionary political party as organiser of collective will",
+        "A constitutional monarch",
+        "A literary hero",
+        "A newspaper editor"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci reworks Machiavelli’s Prince as a metaphor for the modern party.",
+      "section": "Political theory"
+    },
+    {
+      "id": 36,
+      "question": "Which thinker’s The Prince informs Gramsci’s Modern Prince?",
+      "options": [
+        "Giovanni Boccaccio",
+        "Petrarch",
+        "Niccolò Machiavelli",
+        "Dante Alighieri"
+      ],
+      "answer": "C",
+      "explanation": "Gramsci uses Machiavelli to think about political organisation and leadership.",
+      "section": "Intellectual influences"
+    },
+    {
+      "id": 37,
+      "question": "What is the role of folklore in Gramsci’s cultural analysis?",
+      "options": [
+        "It reveals popular conceptions of the world and uneven cultural formations",
+        "It is irrelevant to ideology",
+        "It is only entertainment",
+        "It is identical with elite philosophy"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci treats folklore as a site of popular thought and contradiction.",
+      "section": "Culture"
+    },
+    {
+      "id": 38,
+      "question": "What does Gramsci mean by common sense being fragmented?",
+      "options": [
+        "It is identical with scientific knowledge",
+        "It is biologically fixed",
+        "It contains diverse, inherited and sometimes contradictory beliefs",
+        "It is a single consistent philosophy"
+      ],
+      "answer": "C",
+      "explanation": "Common sense is historically sedimented and internally uneven.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 39,
+      "question": "What is the interregnum?",
+      "options": [
+        "A crisis in which the old order declines and a new one struggles to emerge",
+        "A period without any social change",
+        "A form of literary metre",
+        "A military rank"
+      ],
+      "answer": "A",
+      "explanation": "The interregnum describes a crisis of authority and transition.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 40,
+      "question": "Which idea explains why a ruling class may remain dominant without constantly using force?",
+      "options": [
+        "Aporia",
+        "Felicity",
+        "Hegemony",
+        "Defamiliarisation"
+      ],
+      "answer": "C",
+      "explanation": "Consent and cultural leadership help stabilise ruling power.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 41,
+      "question": "How do organic intellectuals differ from traditional intellectuals?",
+      "options": [
+        "Organic intellectuals articulate a social group’s emerging functions; traditional intellectuals inherit older institutional roles",
+        "Organic intellectuals are always scientists",
+        "Traditional intellectuals have no social history",
+        "The terms refer to literary genres"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci historicises intellectual roles and their relation to social groups.",
+      "section": "Intellectuals"
+    },
+    {
+      "id": 42,
+      "question": "What is intellectual and moral reform?",
+      "options": [
+        "A purely legal reform",
+        "The replacement of all education",
+        "Transformation of culture and common sense alongside political and economic change",
+        "A change in spelling conventions"
+      ],
+      "answer": "C",
+      "explanation": "Political transformation requires a new cultural and ethical outlook.",
+      "section": "Culture"
+    },
+    {
+      "id": 43,
+      "question": "What is the Southern Question?",
+      "options": [
+        "The unequal relationship between industrial North and agrarian South in Italy",
+        "The conflict between Italy and Greece",
+        "The history of southern English literature",
+        "The division of the Roman Empire"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci analyses regional inequality and a possible worker-peasant alliance.",
+      "section": "Historical context"
+    },
+    {
+      "id": 44,
+      "question": "Which group did Gramsci see as essential to an alliance challenging northern industrial elites?",
+      "options": [
+        "Foreign investors",
+        "The monarchy",
+        "Southern peasants",
+        "The aristocracy alone"
+      ],
+      "answer": "C",
+      "explanation": "He argued for an alliance between northern workers and southern peasants.",
+      "section": "Historical context"
+    },
+    {
+      "id": 45,
+      "question": "What is a war of position in a society with developed civil society?",
+      "options": [
+        "A prolonged struggle to build hegemony across institutions and culture",
+        "A sudden coup",
+        "A direct battlefield attack only",
+        "A struggle over poetic form"
+      ],
+      "answer": "A",
+      "explanation": "War of position recognises the resilience of civil society.",
+      "section": "Political strategy"
+    },
+    {
+      "id": 46,
+      "question": "How does a war of manoeuvre differ from a war of position?",
+      "options": [
+        "It is identical with passive revolution",
+        "It is a purely economic policy",
+        "It is a direct frontal confrontation rather than a prolonged hegemonic struggle",
+        "It is a form of literary criticism"
+      ],
+      "answer": "C",
+      "explanation": "The two metaphors describe different strategic conditions.",
+      "section": "Political strategy"
+    },
+    {
+      "id": 47,
+      "question": "Which English-language selection of the Prison Notebooks appeared in 1971?",
+      "options": [
+        "Selections from the Prison Notebooks",
+        "The German Ideology",
+        "The Eighteenth Brumaire",
+        "The Society of the Spectacle"
+      ],
+      "answer": "A",
+      "explanation": "The influential English selection was published in 1971.",
+      "section": "Publication history"
+    },
+    {
+      "id": 48,
+      "question": "Who edited the influential English-language Selections from the Prison Notebooks?",
+      "options": [
+        "Edward Said and Homi Bhabha",
+        "Louis Althusser and Étienne Balibar",
+        "Quintin Hoare and Geoffrey Nowell Smith",
+        "Raymond Williams and Stuart Hall"
+      ],
+      "answer": "C",
+      "explanation": "Hoare and Nowell Smith edited the 1971 English selection.",
+      "section": "Publication history"
+    },
+    {
+      "id": 49,
+      "question": "Why is Gramsci important to cultural studies?",
+      "options": [
+        "He explains how culture and institutions organise consent and social power",
+        "He developed the signifier/signified model",
+        "He invented the three-act speech theory",
+        "He mapped 31 folktale functions"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci’s account of hegemony shaped cultural and political analysis.",
+      "section": "Influence"
+    },
+    {
+      "id": 50,
+      "question": "Which concept helps explain the absorption of opposition into dominant political leadership?",
+      "options": [
+        "Langue",
+        "Illocution",
+        "Transformism",
+        "Ostranenie"
+      ],
+      "answer": "C",
+      "explanation": "Transformism describes the incorporation of oppositional elements into the ruling bloc.",
+      "section": "Political theory"
     }
   ]
 }
