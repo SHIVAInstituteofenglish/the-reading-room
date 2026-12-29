@@ -8,263 +8,263 @@
   "questions": [
     {
       "id": 1,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Propp’s Morphology of the Folktale was first published in which year?",
       "options": [
-        "Morphology of the Folktale was published in Russian in 1928",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "1928",
+        "1917",
+        "1958",
+        "1968"
       ],
       "answer": "A",
-      "explanation": "Morphology of the Folktale was published in Russian in 1928. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Narrative functions"
+      "explanation": "The Russian original of Morfologiia skazki appeared in 1928.",
+      "section": "Chronology"
     },
     {
       "id": 2,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "How many narrative functions does Propp identify in his canonical model?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Propp identifies 31 narrative functions",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Seven",
+        "Thirty-one",
+        "Twelve",
+        "Twenty-four"
       ],
       "answer": "B",
-      "explanation": "Propp identifies 31 narrative functions. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Character roles"
+      "explanation": "Propp identifies 31 functions, although any individual tale may omit some.",
+      "section": "Structure"
     },
     {
       "id": 3,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "How many spheres of action are commonly distinguished in Propp’s model?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Propp distinguishes seven spheres of action",
-        "It is a concept developed by New Criticism"
+        "Three",
+        "Five",
+        "Seven",
+        "Thirty-one"
       ],
       "answer": "C",
-      "explanation": "Propp distinguishes seven spheres of action. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Major works"
+      "explanation": "The 31 functions are grouped among seven broad spheres of action.",
+      "section": "Structure"
     },
     {
       "id": 4,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "What is the defining feature of a function in Propp’s method?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "The donor tests or equips the hero"
+        "The moral character of the person performing it",
+        "The exact wording of the episode",
+        "The number of pages it occupies",
+        "Its significance for the course of the action"
       ],
       "answer": "D",
-      "explanation": "The donor tests or equips the hero. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Method"
+      "explanation": "A function is an act defined by its role in the narrative sequence.",
+      "section": "Terminology"
     },
     {
       "id": 5,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "What does Propp call the opening presentation of a hero’s family and circumstances?",
       "options": [
-        "The helper assists the hero",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "The initial situation",
+        "Villainy",
+        "Recognition",
+        "Transfiguration"
       ],
       "answer": "A",
-      "explanation": "The helper assists the hero. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Narrative functions"
+      "explanation": "The initial situation establishes the characters and circumstances before the numbered functions.",
+      "section": "Structure"
     },
     {
       "id": 6,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which character sphere is associated with testing the hero and providing a magical agent?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "The villain causes harm or opposition",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "The villain",
+        "The donor",
+        "The false hero",
+        "The dispatcher"
       ],
       "answer": "B",
-      "explanation": "The villain causes harm or opposition. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Character roles"
+      "explanation": "The donor tests or challenges the hero and may provide a magical agent.",
+      "section": "Spheres of action"
     },
     {
       "id": 7,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which character sphere is associated with creating the initial harm or lack?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "The dispatcher sends the hero on a quest",
-        "It is a concept developed by New Criticism"
+        "The helper",
+        "The hero",
+        "The villain",
+        "The princess"
       ],
       "answer": "C",
-      "explanation": "The dispatcher sends the hero on a quest. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Major works"
+      "explanation": "The villain performs villainy and may oppose or pursue the hero.",
+      "section": "Spheres of action"
     },
     {
       "id": 8,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which character sphere is associated with sending the hero on a mission?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "The false hero makes unfounded claims"
+        "The donor",
+        "The false hero",
+        "The villain",
+        "The dispatcher"
       ],
       "answer": "D",
-      "explanation": "The false hero makes unfounded claims. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Method"
+      "explanation": "The dispatcher sends the hero on the quest after the lack becomes known.",
+      "section": "Spheres of action"
     },
     {
       "id": 9,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which character sphere assists the hero during the quest?",
       "options": [
-        "The princess and her father form one sphere of action",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "The helper",
+        "The villain",
+        "The false hero",
+        "The dispatcher"
       ],
       "answer": "A",
-      "explanation": "The princess and her father form one sphere of action. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Narrative functions"
+      "explanation": "The helper aids the hero and may perform several functions.",
+      "section": "Spheres of action"
     },
     {
       "id": 10,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which character sphere may be the object of the quest and is associated with the difficult task?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "A function is an action defined by its narrative significance",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "The donor",
+        "The princess or sought-for person",
+        "The villain",
+        "The false hero"
       ],
       "answer": "B",
-      "explanation": "A function is an action defined by its narrative significance. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Character roles"
+      "explanation": "The sought-for person may be connected with the difficult task and final reward.",
+      "section": "Spheres of action"
     },
     {
       "id": 11,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which sphere is occupied by a character who claims credit for the hero’s achievements?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Functions tend to occur in a stable sequence",
-        "It is a concept developed by New Criticism"
+        "The donor",
+        "The helper",
+        "The false hero",
+        "The dispatcher"
       ],
       "answer": "C",
-      "explanation": "Functions tend to occur in a stable sequence. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Major works"
+      "explanation": "The false hero makes unfounded claims and may be exposed near the end.",
+      "section": "Spheres of action"
     },
     {
       "id": 12,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which sequence is associated with the donor’s role?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Not every tale contains every function"
+        "Villainy, pursuit and rescue",
+        "Absentation, interdiction and violation",
+        "Recognition, exposure and punishment",
+        "Test, the hero’s reaction, and provision of a magical agent"
       ],
       "answer": "D",
-      "explanation": "Not every tale contains every function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Method"
+      "explanation": "The donor sequence commonly moves from test to reaction to the provision of aid.",
+      "section": "Functions"
     },
     {
       "id": 13,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "What is the function of ‘guidance’ in the tale?",
       "options": [
-        "The English translation appeared in 1958",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "The hero is transferred or led to the place where the object of the quest is found",
+        "The villain learns the victim’s identity",
+        "The false hero is exposed",
+        "The hero is rewarded with a wedding"
       ],
       "answer": "A",
-      "explanation": "The English translation appeared in 1958. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Narrative functions"
+      "explanation": "Guidance moves the hero to the destination of the quest.",
+      "section": "Functions"
     },
     {
       "id": 14,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which function follows struggle when the villain is defeated?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Propp studies Russian wonder tales",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Trickery",
+        "Victory",
+        "Complicity",
+        "Reconnaissance"
       ],
       "answer": "B",
-      "explanation": "Propp studies Russian wonder tales. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Character roles"
+      "explanation": "Victory marks the defeat of the villain after the struggle.",
+      "section": "Functions"
     },
     {
       "id": 15,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which function removes the initial misfortune or lack?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Morphology means study of structural forms",
-        "It is a concept developed by New Criticism"
+        "Absentation",
+        "Delivery",
+        "Liquidation",
+        "Interdiction"
       ],
       "answer": "C",
-      "explanation": "Morphology means study of structural forms. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Major works"
+      "explanation": "Liquidation resolves the lack or misfortune that initiated the quest.",
+      "section": "Functions"
     },
     {
       "id": 16,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which function describes the hero being pursued on the return journey?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "One character may perform multiple spheres of action"
+        "Mediation",
+        "Provision",
+        "Recognition",
+        "Pursuit"
       ],
       "answer": "D",
-      "explanation": "One character may perform multiple spheres of action. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Method"
+      "explanation": "Pursuit is a hostile attempt to capture or harm the returning hero.",
+      "section": "Functions"
     },
     {
       "id": 17,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which function describes the hero being saved from pursuit?",
       "options": [
-        "Propp influenced structuralist narratology",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Rescue",
+        "Villainy",
+        "Trickery",
+        "Complicity"
       ],
       "answer": "A",
-      "explanation": "Propp influenced structuralist narratology. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Narrative functions"
+      "explanation": "Rescue follows pursuit when the hero escapes or is saved.",
+      "section": "Functions"
     },
     {
       "id": 18,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "What is the difference between a function and a sphere of action?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "The hero departs on a quest in a recurring function",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "They are two names for the same item",
+        "A function is a narrative act; a sphere groups the roles associated with a character",
+        "A sphere is a plot event and a function is a character",
+        "A function records publication history"
       ],
       "answer": "B",
-      "explanation": "The hero departs on a quest in a recurring function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Character roles"
+      "explanation": "Propp distinguishes the sequence of acts from broad character-role groupings.",
+      "section": "Terminology"
     },
     {
       "id": 19,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which English translation of Morphology of the Folktale is associated with Laurence Scott?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "The tale is analysed through recurrent actions",
-        "It is a concept developed by New Criticism"
+        "The 1931 translation",
+        "The 1971 translation",
+        "The 1958 translation",
+        "The 1999 translation"
       ],
       "answer": "C",
-      "explanation": "The tale is analysed through recurrent actions. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Major works"
+      "explanation": "Laurence Scott’s English translation appeared in 1958.",
+      "section": "Bibliography"
     },
     {
       "id": 20,
-      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "question": "Which statement is a sound limitation when applying Propp beyond his original corpus?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Propp abstracts functions from individual characters"
+        "Every narrative in every culture must contain all 31 functions",
+        "The model applies only to lyric poems",
+        "The model excludes sequence",
+        "His model was developed from Russian wondertales and requires adaptation for other narrative forms"
       ],
       "answer": "D",
-      "explanation": "Propp abstracts functions from individual characters. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Method"
+      "explanation": "Propp’s corpus and genre matter; wider application should be justified rather than assumed.",
+      "section": "Critical debates"
     },
     {
       "id": 21,
