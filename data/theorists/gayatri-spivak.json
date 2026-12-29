@@ -1,8 +1,270 @@
 {
   "schema_version": 1,
   "id": "gayatri-spivak",
-  "name": "Gayatri Spivak",
+  "name": "Gayatri Chakravorty Spivak",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/gayatri-spivak.html",
+  "total_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "Can the Subaltern Speak? is Spivak’s influential essay",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Can the Subaltern Speak? is Spivak’s influential essay. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major essays"
+    },
+    {
+      "id": 2,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Spivak translated Derrida’s Of Grammatology"
+      ],
+      "answer": "D",
+      "explanation": "Spivak translated Derrida’s Of Grammatology. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 3,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Spivak’s work engages deconstruction",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Spivak’s work engages deconstruction. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 4,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Subaltern refers to structurally marginalised groups",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Subaltern refers to structurally marginalised groups. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial feminism"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "Spivak critiques colonial rescue narratives about sati",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Spivak critiques colonial rescue narratives about sati. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major essays"
+    },
+    {
+      "id": 6,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Strategic essentialism names a provisional political tactic"
+      ],
+      "answer": "D",
+      "explanation": "Strategic essentialism names a provisional political tactic. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 7,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "In Other Worlds appeared in 1987",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "In Other Worlds appeared in 1987. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 8,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "A Critique of Postcolonial Reason appeared in 1999",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "A Critique of Postcolonial Reason appeared in 1999. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial feminism"
+    },
+    {
+      "id": 9,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "Outside in the Teaching Machine appeared in 1993",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Outside in the Teaching Machine appeared in 1993. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major essays"
+    },
+    {
+      "id": 10,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Spivak reads Jane Eyre through imperialism"
+      ],
+      "answer": "D",
+      "explanation": "Spivak reads Jane Eyre through imperialism. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 11,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Three Women’s Texts and a Critique of Imperialism discusses Jane Eyre, Frankenstein and Wide Sargasso Sea",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Three Women’s Texts and a Critique of Imperialism discusses Jane Eyre, Frankenstein and Wide Sargasso Sea. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 12,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Spivak analyses gender and colonial power",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Spivak analyses gender and colonial power. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial feminism"
+    },
+    {
+      "id": 13,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "Representation is a central problem in Can the Subaltern Speak?",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Representation is a central problem in Can the Subaltern Speak?. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major essays"
+    },
+    {
+      "id": 14,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Spivak engages Marxism, feminism and deconstruction"
+      ],
+      "answer": "D",
+      "explanation": "Spivak engages Marxism, feminism and deconstruction. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 15,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "The translation of Of Grammatology appeared in 1976",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "The translation of Of Grammatology appeared in 1976. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 16,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Sati is central to Spivak’s discussion of colonial representation",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Sati is central to Spivak’s discussion of colonial representation. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial feminism"
+    },
+    {
+      "id": 17,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "Spivak cautions against uncritical strategic essentialism",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Spivak cautions against uncritical strategic essentialism. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major essays"
+    },
+    {
+      "id": 18,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Spivak is a major postcolonial feminist critic"
+      ],
+      "answer": "D",
+      "explanation": "Spivak is a major postcolonial feminist critic. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 19,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Intellectuals must examine their own implication in power",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Intellectuals must examine their own implication in power. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 20,
+      "question": "Which statement is correctly associated with Gayatri Chakravorty Spivak?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Subaltern speech is mediated by institutions and discourse",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Subaltern speech is mediated by institutions and discourse. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial feminism"
+    }
+  ]
 }
