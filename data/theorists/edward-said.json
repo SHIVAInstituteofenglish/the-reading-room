@@ -4,7 +4,7 @@
   "name": "Edward Said",
   "status": "pending",
   "source": "literary-criticism/edward-said.html",
-  "total_questions": 20,
+  "total_questions": 50,
   "questions": [
     {
       "id": 1,
@@ -265,6 +265,396 @@
       "answer": "B",
       "explanation": "Imperial culture may normalise colonial relations. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Postcolonial theory"
+    },
+    {
+      "id": 21,
+      "question": "What is the subtitle of Orientalism?",
+      "options": [
+        "Western Conceptions of the Orient",
+        "Culture and Imperialism",
+        "A Study of Discourse and Power",
+        "The Politics of Representation"
+      ],
+      "answer": "A",
+      "explanation": "The subtitle is Western Conceptions of the Orient.",
+      "section": "Major works"
+    },
+    {
+      "id": 22,
+      "question": "Which three senses of Orientalism does Said discuss?",
+      "options": [
+        "Language, speech and writing",
+        "Myth, ritual and archetype",
+        "Academic field, style of thought, and corporate institution for dealing with the Orient",
+        "Genre, metre and rhetoric"
+      ],
+      "answer": "C",
+      "explanation": "Said analyses Orientalism as scholarship, conceptual distinction and institutional practice.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 23,
+      "question": "Which European powers are especially important to Said’s history of Orientalism?",
+      "options": [
+        "Britain and France, later joined by the United States",
+        "Spain and Portugal only",
+        "Russia and Japan only",
+        "Greece and Rome only"
+      ],
+      "answer": "A",
+      "explanation": "Said traces British and French dominance and later American involvement.",
+      "section": "Historical context"
+    },
+    {
+      "id": 24,
+      "question": "What is latent Orientalism?",
+      "options": [
+        "A form of oral poetry",
+        "A neutral linguistic classification",
+        "Underlying assumptions and deep structures of thought about the Orient",
+        "A public policy statement"
+      ],
+      "answer": "C",
+      "explanation": "Latent Orientalism refers to persistent underlying assumptions.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 25,
+      "question": "What is manifest Orientalism?",
+      "options": [
+        "Explicit statements and representations about the Orient",
+        "Unconscious assumptions only",
+        "A system of phonological rules",
+        "A genre of drama"
+      ],
+      "answer": "A",
+      "explanation": "Manifest Orientalism is the visible body of statements and knowledge.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 26,
+      "question": "Which Jane Austen novel does Said analyse in Culture and Imperialism?",
+      "options": [
+        "Persuasion",
+        "Pride and Prejudice",
+        "Mansfield Park",
+        "Emma"
+      ],
+      "answer": "C",
+      "explanation": "Said relates Mansfield Park’s estate economy to the colonial plantation system.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 27,
+      "question": "Which Conrad novel is central to discussions of imperial representation?",
+      "options": [
+        "Heart of Darkness",
+        "Lord Jim",
+        "Nostromo",
+        "The Secret Agent"
+      ],
+      "answer": "A",
+      "explanation": "Heart of Darkness is central to Said’s discussion of imperial narrative.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 28,
+      "question": "Which book by Said appeared in 1975?",
+      "options": [
+        "Culture and Imperialism",
+        "The Question of Palestine",
+        "Beginnings: Intention and Method",
+        "Orientalism"
+      ],
+      "answer": "C",
+      "explanation": "Beginnings: Intention and Method was published in 1975.",
+      "section": "Major works"
+    },
+    {
+      "id": 29,
+      "question": "Which book by Said examines the Palestinian question?",
+      "options": [
+        "The Question of Palestine",
+        "Beginnings",
+        "Musical Elaborations",
+        "Humanism and Democratic Criticism"
+      ],
+      "answer": "A",
+      "explanation": "The Question of Palestine appeared in 1979.",
+      "section": "Major works"
+    },
+    {
+      "id": 30,
+      "question": "Which collection includes Said’s reflections on exile and identity?",
+      "options": [
+        "The Female Malady",
+        "Theory of Prose",
+        "Reflections on Exile",
+        "Faculty Towers"
+      ],
+      "answer": "C",
+      "explanation": "Reflections on Exile and Other Essays appeared in 2000.",
+      "section": "Major works"
+    },
+    {
+      "id": 31,
+      "question": "Which book is a study of late style in music and culture?",
+      "options": [
+        "On Late Style",
+        "The World, the Text, and the Critic",
+        "Orientalism",
+        "Covering Islam"
+      ],
+      "answer": "A",
+      "explanation": "On Late Style was published posthumously in 2006.",
+      "section": "Major works"
+    },
+    {
+      "id": 32,
+      "question": "What is the central argument of Culture and Imperialism?",
+      "options": [
+        "All novels explicitly endorse colonialism",
+        "Culture has no relation to power",
+        "Modern cultural forms are deeply entangled with imperial histories",
+        "Literature is independent of empire"
+      ],
+      "answer": "C",
+      "explanation": "Said examines the cultural presence and contestation of empire.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 33,
+      "question": "Which book originated in Said’s Reith Lectures?",
+      "options": [
+        "Representations of the Intellectual",
+        "The Sacred Wood",
+        "The Great Tradition",
+        "Theory of Prose"
+      ],
+      "answer": "A",
+      "explanation": "Representations of the Intellectual derives from the BBC Reith Lectures.",
+      "section": "Major works"
+    },
+    {
+      "id": 34,
+      "question": "What does worldliness resist?",
+      "options": [
+        "Considering historical contexts",
+        "Analysing narrative form",
+        "Treating literary texts as isolated from history and institutions",
+        "Reading texts closely"
+      ],
+      "answer": "C",
+      "explanation": "Worldliness reconnects texts to material and institutional contexts.",
+      "section": "Method"
+    },
+    {
+      "id": 35,
+      "question": "Which academic field was Said associated with at Columbia University?",
+      "options": [
+        "Comparative literature",
+        "Phonetics",
+        "Classical archaeology",
+        "Experimental psychology"
+      ],
+      "answer": "A",
+      "explanation": "Said taught in Columbia’s Department of English and Comparative Literature.",
+      "section": "Biography"
+    },
+    {
+      "id": 36,
+      "question": "Which essay collection discusses criticism and secular intellectual practice?",
+      "options": [
+        "Morphology of the Folktale",
+        "How to Do Things with Words",
+        "The World, the Text, and the Critic",
+        "The Female Malady"
+      ],
+      "answer": "C",
+      "explanation": "The collection explores criticism’s worldly and institutional dimensions.",
+      "section": "Major works"
+    },
+    {
+      "id": 37,
+      "question": "What is the importance of the Orient as a category in Said’s analysis?",
+      "options": [
+        "It is constructed through Western discourse rather than simply given as a neutral fact",
+        "It is a single homogeneous civilisation",
+        "It is a purely geographical term without politics",
+        "It refers only to a literary genre"
+      ],
+      "answer": "A",
+      "explanation": "Said shows how representations produce an imagined East.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 38,
+      "question": "Which phrase best describes contrapuntal reading?",
+      "options": [
+        "Ignoring colonial history",
+        "Treating texts as self-contained structures",
+        "Attending to multiple, intertwined histories within the same cultural text",
+        "Reading only for authorial intention"
+      ],
+      "answer": "C",
+      "explanation": "Contrapuntal reading brings metropolitan and colonised histories into view together.",
+      "section": "Method"
+    },
+    {
+      "id": 39,
+      "question": "Which critique has been made of Orientalism?",
+      "options": [
+        "Its broad account can understate differences among European traditions and forms of knowledge",
+        "It ignores representation entirely",
+        "It rejects historical analysis",
+        "It is a theory of poetic metre"
+      ],
+      "answer": "A",
+      "explanation": "Critics have debated its scope and treatment of particular intellectual traditions.",
+      "section": "Critical debates"
+    },
+    {
+      "id": 40,
+      "question": "Which thinker’s work is often paired with Said’s in postcolonial theory?",
+      "options": [
+        "I. A. Richards",
+        "Viktor Shklovsky",
+        "Frantz Fanon",
+        "Cleanth Brooks"
+      ],
+      "answer": "C",
+      "explanation": "Fanon influenced postcolonial thought; Said’s approach also engages Foucault and Gramsci.",
+      "section": "Comparative theory"
+    },
+    {
+      "id": 41,
+      "question": "Which book studies Islam’s representation in Western media and scholarship?",
+      "options": [
+        "Covering Islam",
+        "The Question of Palestine",
+        "Beginnings",
+        "On Late Style"
+      ],
+      "answer": "A",
+      "explanation": "Covering Islam was published in 1981.",
+      "section": "Major works"
+    },
+    {
+      "id": 42,
+      "question": "Which year did Culture and Imperialism appear?",
+      "options": [
+        "1981",
+        "2000",
+        "1993",
+        "1978"
+      ],
+      "answer": "C",
+      "explanation": "The book was published in 1993.",
+      "section": "Chronology"
+    },
+    {
+      "id": 43,
+      "question": "Which year did The World, the Text, and the Critic appear?",
+      "options": [
+        "1983",
+        "1975",
+        "1978",
+        "1993"
+      ],
+      "answer": "A",
+      "explanation": "The collection appeared in 1983.",
+      "section": "Chronology"
+    },
+    {
+      "id": 44,
+      "question": "Which year did Covering Islam appear?",
+      "options": [
+        "1983",
+        "1993",
+        "1981",
+        "1975"
+      ],
+      "answer": "C",
+      "explanation": "Covering Islam appeared in 1981.",
+      "section": "Chronology"
+    },
+    {
+      "id": 45,
+      "question": "What is Said’s position on scholarship and power?",
+      "options": [
+        "Knowledge about cultures can be shaped by institutional and political power",
+        "Scholarship is always politically neutral",
+        "Power has no effect on knowledge",
+        "Only fiction can express ideology"
+      ],
+      "answer": "A",
+      "explanation": "Orientalism demonstrates the relationship between knowledge production and power.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 46,
+      "question": "Which term describes Said’s critique of Western culture’s supposed autonomy from empire?",
+      "options": [
+        "Aesthetic distance",
+        "Textual autonomy",
+        "Imperial culture",
+        "Pure formalism"
+      ],
+      "answer": "C",
+      "explanation": "Said traces imperial relations in canonical cultural works.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 47,
+      "question": "What is the most accurate account of Said’s critical method?",
+      "options": [
+        "Close textual reading combined with historical, political and institutional analysis",
+        "Purely formal scansion",
+        "Author biography alone",
+        "Statistical analysis without interpretation"
+      ],
+      "answer": "A",
+      "explanation": "His method brings literary form into relation with imperial history and discourse.",
+      "section": "Method"
+    },
+    {
+      "id": 48,
+      "question": "Which 1994 book discusses the intellectual’s public role and representation?",
+      "options": [
+        "Culture and Imperialism",
+        "Beginnings",
+        "Representations of the Intellectual",
+        "Orientalism"
+      ],
+      "answer": "C",
+      "explanation": "The book appeared in 1994 after the Reith Lectures.",
+      "section": "Major works"
+    },
+    {
+      "id": 49,
+      "question": "Which term is central to Said’s analysis of cultural authority?",
+      "options": [
+        "Discourse",
+        "Fabula",
+        "Felicity",
+        "Ostranenie"
+      ],
+      "answer": "A",
+      "explanation": "Said draws on discourse analysis to examine the production of authoritative knowledge.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 50,
+      "question": "Which region’s colonial history is central to the political context of Said’s life and work?",
+      "options": [
+        "South Africa",
+        "Algeria",
+        "Palestine",
+        "Ireland"
+      ],
+      "answer": "C",
+      "explanation": "Said’s Palestinian background and advocacy inform important parts of his public writing.",
+      "section": "Biography"
     }
   ]
 }
