@@ -1230,7 +1230,7 @@
     },
     {
       "id": 95,
-      "question": "Austin was born in which year?",
+      "question": "Which year marks Austin’s birth, before the First World War began?",
       "options": [
         "1905",
         "1920",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": 96,
-      "question": "Austin died in which year?",
+      "question": "In which year did Austin die, two years before the posthumous publication of Sense and Sensibilia?",
       "options": [
         "1975",
         "1945",
@@ -1251,7 +1251,7 @@
         "1960"
       ],
       "answer": "D",
-      "explanation": "Austin died in 1960, before the posthumous publication of his major books.",
+      "explanation": "Austin died in 1960; Sense and Sensibilia was published posthumously in 1962.",
       "section": "Biography"
     },
     {
