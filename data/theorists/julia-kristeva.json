@@ -2,7 +2,1313 @@
   "schema_version": 1,
   "id": "julia-kristeva",
   "name": "Julia Kristeva",
-  "status": "pending",
-  "source": null,
-  "questions": []
+  "status": "ready",
+  "source": "literary-criticism/julia-kristeva.html#julia-kristeva-100",
+  "total_questions": 100,
+  "duration_minutes": 60,
+  "marks_per_question": 2,
+  "total_marks": 200,
+  "negative_marking": false,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which term is defined as the relation of a text to other texts?",
+      "options": [
+        "Kristeva develops the term through a reworking of Bakhtinian dialogism",
+        "intentional fallacy",
+        "objective correlative",
+        "pathetic fallacy"
+      ],
+      "answer": "A",
+      "explanation": "Kristeva develops the term through a reworking of Bakhtinian dialogism. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 2,
+      "question": "Which term is defined as the analysis of signifying processes as productive and heterogeneous?",
+      "options": [
+        "bibliography",
+        "It foregrounds signification as process rather than a fixed product",
+        "phonology",
+        "narratology"
+      ],
+      "answer": "B",
+      "explanation": "It foregrounds signification as process rather than a fixed product. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 3,
+      "question": "Which term is defined as the pre-Oedipal, rhythmic and bodily dimension of signification?",
+      "options": [
+        "symbolic order alone",
+        "implied author",
+        "It is associated with drives, rhythms and the chora",
+        "law of genre"
+      ],
+      "answer": "C",
+      "explanation": "It is associated with drives, rhythms and the chora. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 4,
+      "question": "Which term is defined as the dimension of signification governed by syntax, law and social order?",
+      "options": [
+        "pure rhythm",
+        "the abject",
+        "the carnivalesque",
+        "It is associated with thetic positioning and grammatical structure"
+      ],
+      "answer": "D",
+      "explanation": "It is associated with thetic positioning and grammatical structure. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 5,
+      "question": "Which term is defined as a mobile, pre-symbolic receptacle or rhythmic space?",
+      "options": [
+        "Kristeva adapts Plato's term in describing the semiotic disposition",
+        "fixed signified",
+        "narrative point of view",
+        "metrical foot"
+      ],
+      "answer": "A",
+      "explanation": "Kristeva adapts Plato's term in describing the semiotic disposition. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 6,
+      "question": "Which term is defined as the process by which the subject expels what threatens boundaries?",
+      "options": [
+        "anagnorisis",
+        "It unsettles the distinction between self and other",
+        "catharsis",
+        "defamiliarisation"
+      ],
+      "answer": "B",
+      "explanation": "It unsettles the distinction between self and other. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 7,
+      "question": "Which term is defined as Kristeva's study of abjection?",
+      "options": [
+        "Revolution in Poetic Language",
+        "Black Sun",
+        "The book examines horror, disgust, and the fragile borders of subjectivity",
+        "Desire in Language"
+      ],
+      "answer": "C",
+      "explanation": "The book examines horror, disgust, and the fragile borders of subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 8,
+      "question": "Which term is defined as Kristeva's study of depression and melancholia?",
+      "options": [
+        "Powers of Horror",
+        "Strangers to Ourselves",
+        "About Chinese Women",
+        "The book explores melancholia through language, loss and the image of the sun"
+      ],
+      "answer": "D",
+      "explanation": "The book explores melancholia through language, loss and the image of the sun. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 9,
+      "question": "Which term is defined as Kristeva's exploration of foreignness and otherness?",
+      "options": [
+        "The book traces the foreigner and the stranger within the self",
+        "The Newly Born Woman",
+        "Black Sun",
+        "The Sense and Non-Sense of Revolt"
+      ],
+      "answer": "A",
+      "explanation": "The book traces the foreigner and the stranger within the self. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 10,
+      "question": "Which term is defined as Kristeva's major study of poetic language and signifying practice?",
+      "options": [
+        "Order of Things",
+        "It develops the relation between semiotic and symbolic processes",
+        "Political Unconscious",
+        "Anxiety of Influence"
+      ],
+      "answer": "B",
+      "explanation": "It develops the relation between semiotic and symbolic processes. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 11,
+      "question": "Which term is defined as the theorist whose dialogism informs Kristeva's account of intertextuality?",
+      "options": [
+        "I. A. Richards",
+        "Cleanth Brooks",
+        "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory",
+        "Saussure"
+      ],
+      "answer": "C",
+      "explanation": "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 12,
+      "question": "Which term is defined as the interaction of voices and social languages within discourse?",
+      "options": [
+        "monologism",
+        "phonocentrism",
+        "intentionalism",
+        "Bakhtin's account of the novel is a key source for Kristeva"
+      ],
+      "answer": "D",
+      "explanation": "Bakhtin's account of the novel is a key source for Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 13,
+      "question": "Which term is defined as the coexistence of relatively independent voices?",
+      "options": [
+        "The concept is associated especially with Bakhtin's reading of Dostoevsky",
+        "univocal narration",
+        "free indirect discourse",
+        "objective narration"
+      ],
+      "answer": "A",
+      "explanation": "The concept is associated especially with Bakhtin's reading of Dostoevsky. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 14,
+      "question": "Which term is defined as the novelist central to Bakhtin's account of polyphony?",
+      "options": [
+        "Balzac",
+        "Bakhtin's study of this novelist informs the dialogic background to Kristeva",
+        "Tolstoy",
+        "Flaubert"
+      ],
+      "answer": "B",
+      "explanation": "Bakhtin's study of this novelist informs the dialogic background to Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 15,
+      "question": "Which term is defined as the moment of positionality that establishes subject and object?",
+      "options": [
+        "sublime",
+        "grotesque",
+        "Kristeva links it to entry into the symbolic order",
+        "uncanny"
+      ],
+      "answer": "C",
+      "explanation": "Kristeva links it to entry into the symbolic order. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 16,
+      "question": "Which term is defined as a subject understood as continually constituted and unsettled in signification?",
+      "options": [
+        "stable ego",
+        "implied reader",
+        "autonomous author",
+        "Kristeva rejects the idea of a fully unified, stable subject"
+      ],
+      "answer": "D",
+      "explanation": "Kristeva rejects the idea of a fully unified, stable subject. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 17,
+      "question": "Which term is defined as that which disturbs identity, system and order?",
+      "options": [
+        "Examples include bodily waste and the corpse",
+        "beautiful",
+        "sublime",
+        "heteroglossia"
+      ],
+      "answer": "A",
+      "explanation": "Examples include bodily waste and the corpse. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 18,
+      "question": "Which term is defined as a powerful figure of abjection?",
+      "options": [
+        "archetype",
+        "It confronts the subject with the collapse of the boundary between life and death",
+        "objective correlative",
+        "chronotope"
+      ],
+      "answer": "B",
+      "explanation": "It confronts the subject with the collapse of the boundary between life and death. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 19,
+      "question": "Which term is defined as a key dimension in Kristeva's account of the semiotic and subject formation?",
+      "options": [
+        "pastoral",
+        "picaresque",
+        "Her account examines the maternal relation in theories of subject formation",
+        "pathetic"
+      ],
+      "answer": "C",
+      "explanation": "Her account examines the maternal relation in theories of subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 20,
+      "question": "Which term is defined as the disciplinary framework central to Kristeva's accounts of subjectivity?",
+      "options": [
+        "New Criticism",
+        "Russian Formalism alone",
+        "empirical stylistics",
+        "Her work draws particularly on Freud and Lacan while revising their concepts"
+      ],
+      "answer": "D",
+      "explanation": "Her work draws particularly on Freud and Lacan while revising their concepts. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 21,
+      "question": "Which term is defined as the thinker whose concepts of mourning and melancholia inform Kristeva?",
+      "options": [
+        "Kristeva reworks psychoanalytic accounts of loss and subject formation",
+        "T. S. Eliot",
+        "Northrop Frye",
+        "Roman Jakobson"
+      ],
+      "answer": "A",
+      "explanation": "Kristeva reworks psychoanalytic accounts of loss and subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 22,
+      "question": "Which term is defined as the psychoanalytic thinker associated with the symbolic order?",
+      "options": [
+        "John Crowe Ransom",
+        "Kristeva engages with and revises Lacanian accounts of language and subjectivity",
+        "Raymond Williams",
+        "Mikhail Bakhtin"
+      ],
+      "answer": "B",
+      "explanation": "Kristeva engages with and revises Lacanian accounts of language and subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 23,
+      "question": "Which term is defined as a collection of Kristeva's essays in semiotics, literature and art?",
+      "options": [
+        "Mirror and the Lamp",
+        "Well Wrought Urn",
+        "The collection brings together influential essays on signification and textuality",
+        "Ideology of the Aesthetic"
+      ],
+      "answer": "C",
+      "explanation": "The collection brings together influential essays on signification and textuality. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 24,
+      "question": "Which term is defined as Kristeva's essay examining women's relation to temporality and history?",
+      "options": [
+        "Anxiety of Influence",
+        "Intentional Fallacy",
+        "Death of the Author",
+        "It distinguishes cyclical, monumental and linear conceptions of time"
+      ],
+      "answer": "D",
+      "explanation": "It distinguishes cyclical, monumental and linear conceptions of time. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 25,
+      "question": "Which term is defined as a temporality associated with repetition and biological rhythms in 'Women's Time'?",
+      "options": [
+        "Kristeva discusses it in relation to maternity and women's experience",
+        "linear historical time only",
+        "chronological plot",
+        "dramatic unity"
+      ],
+      "answer": "A",
+      "explanation": "Kristeva discusses it in relation to maternity and women's experience. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Intertextuality and Dialogism"
+    },
+    {
+      "id": 26,
+      "question": "In Kristeva's theoretical vocabulary, the relation of a text to other texts is associated with which concept or work?",
+      "options": [
+        "pathetic fallacy",
+        "Kristeva develops the term through a reworking of Bakhtinian dialogism",
+        "intentional fallacy",
+        "objective correlative"
+      ],
+      "answer": "B",
+      "explanation": "Kristeva develops the term through a reworking of Bakhtinian dialogism. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 27,
+      "question": "In Kristeva's theoretical vocabulary, the analysis of signifying processes as productive and heterogeneous is associated with which concept or work?",
+      "options": [
+        "narratology",
+        "bibliography",
+        "It foregrounds signification as process rather than a fixed product",
+        "phonology"
+      ],
+      "answer": "C",
+      "explanation": "It foregrounds signification as process rather than a fixed product. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 28,
+      "question": "In Kristeva's theoretical vocabulary, the pre-Oedipal, rhythmic and bodily dimension of signification is associated with which concept or work?",
+      "options": [
+        "law of genre",
+        "symbolic order alone",
+        "implied author",
+        "It is associated with drives, rhythms and the chora"
+      ],
+      "answer": "D",
+      "explanation": "It is associated with drives, rhythms and the chora. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 29,
+      "question": "In Kristeva's theoretical vocabulary, the dimension of signification governed by syntax, law and social order is associated with which concept or work?",
+      "options": [
+        "It is associated with thetic positioning and grammatical structure",
+        "pure rhythm",
+        "the abject",
+        "the carnivalesque"
+      ],
+      "answer": "A",
+      "explanation": "It is associated with thetic positioning and grammatical structure. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 30,
+      "question": "In Kristeva's theoretical vocabulary, a mobile, pre-symbolic receptacle or rhythmic space is associated with which concept or work?",
+      "options": [
+        "metrical foot",
+        "Kristeva adapts Plato's term in describing the semiotic disposition",
+        "fixed signified",
+        "narrative point of view"
+      ],
+      "answer": "B",
+      "explanation": "Kristeva adapts Plato's term in describing the semiotic disposition. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 31,
+      "question": "In Kristeva's theoretical vocabulary, the process by which the subject expels what threatens boundaries is associated with which concept or work?",
+      "options": [
+        "defamiliarisation",
+        "anagnorisis",
+        "It unsettles the distinction between self and other",
+        "catharsis"
+      ],
+      "answer": "C",
+      "explanation": "It unsettles the distinction between self and other. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 32,
+      "question": "In Kristeva's theoretical vocabulary, Kristeva's study of abjection is associated with which concept or work?",
+      "options": [
+        "Desire in Language",
+        "Revolution in Poetic Language",
+        "Black Sun",
+        "The book examines horror, disgust, and the fragile borders of subjectivity"
+      ],
+      "answer": "D",
+      "explanation": "The book examines horror, disgust, and the fragile borders of subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 33,
+      "question": "In Kristeva's theoretical vocabulary, Kristeva's study of depression and melancholia is associated with which concept or work?",
+      "options": [
+        "The book explores melancholia through language, loss and the image of the sun",
+        "Powers of Horror",
+        "Strangers to Ourselves",
+        "About Chinese Women"
+      ],
+      "answer": "A",
+      "explanation": "The book explores melancholia through language, loss and the image of the sun. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 34,
+      "question": "In Kristeva's theoretical vocabulary, Kristeva's exploration of foreignness and otherness is associated with which concept or work?",
+      "options": [
+        "The Sense and Non-Sense of Revolt",
+        "The book traces the foreigner and the stranger within the self",
+        "The Newly Born Woman",
+        "Black Sun"
+      ],
+      "answer": "B",
+      "explanation": "The book traces the foreigner and the stranger within the self. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 35,
+      "question": "In Kristeva's theoretical vocabulary, Kristeva's major study of poetic language and signifying practice is associated with which concept or work?",
+      "options": [
+        "Anxiety of Influence",
+        "Order of Things",
+        "It develops the relation between semiotic and symbolic processes",
+        "Political Unconscious"
+      ],
+      "answer": "C",
+      "explanation": "It develops the relation between semiotic and symbolic processes. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 36,
+      "question": "In Kristeva's theoretical vocabulary, the theorist whose dialogism informs Kristeva's account of intertextuality is associated with which concept or work?",
+      "options": [
+        "Saussure",
+        "I. A. Richards",
+        "Cleanth Brooks",
+        "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory"
+      ],
+      "answer": "D",
+      "explanation": "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 37,
+      "question": "In Kristeva's theoretical vocabulary, the interaction of voices and social languages within discourse is associated with which concept or work?",
+      "options": [
+        "Bakhtin's account of the novel is a key source for Kristeva",
+        "monologism",
+        "phonocentrism",
+        "intentionalism"
+      ],
+      "answer": "A",
+      "explanation": "Bakhtin's account of the novel is a key source for Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 38,
+      "question": "In Kristeva's theoretical vocabulary, the coexistence of relatively independent voices is associated with which concept or work?",
+      "options": [
+        "objective narration",
+        "The concept is associated especially with Bakhtin's reading of Dostoevsky",
+        "univocal narration",
+        "free indirect discourse"
+      ],
+      "answer": "B",
+      "explanation": "The concept is associated especially with Bakhtin's reading of Dostoevsky. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 39,
+      "question": "In Kristeva's theoretical vocabulary, the novelist central to Bakhtin's account of polyphony is associated with which concept or work?",
+      "options": [
+        "Flaubert",
+        "Balzac",
+        "Bakhtin's study of this novelist informs the dialogic background to Kristeva",
+        "Tolstoy"
+      ],
+      "answer": "C",
+      "explanation": "Bakhtin's study of this novelist informs the dialogic background to Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 40,
+      "question": "In Kristeva's theoretical vocabulary, the moment of positionality that establishes subject and object is associated with which concept or work?",
+      "options": [
+        "uncanny",
+        "sublime",
+        "grotesque",
+        "Kristeva links it to entry into the symbolic order"
+      ],
+      "answer": "D",
+      "explanation": "Kristeva links it to entry into the symbolic order. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 41,
+      "question": "In Kristeva's theoretical vocabulary, a subject understood as continually constituted and unsettled in signification is associated with which concept or work?",
+      "options": [
+        "Kristeva rejects the idea of a fully unified, stable subject",
+        "stable ego",
+        "implied reader",
+        "autonomous author"
+      ],
+      "answer": "A",
+      "explanation": "Kristeva rejects the idea of a fully unified, stable subject. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 42,
+      "question": "In Kristeva's theoretical vocabulary, that which disturbs identity, system and order is associated with which concept or work?",
+      "options": [
+        "heteroglossia",
+        "Examples include bodily waste and the corpse",
+        "beautiful",
+        "sublime"
+      ],
+      "answer": "B",
+      "explanation": "Examples include bodily waste and the corpse. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 43,
+      "question": "In Kristeva's theoretical vocabulary, a powerful figure of abjection is associated with which concept or work?",
+      "options": [
+        "chronotope",
+        "archetype",
+        "It confronts the subject with the collapse of the boundary between life and death",
+        "objective correlative"
+      ],
+      "answer": "C",
+      "explanation": "It confronts the subject with the collapse of the boundary between life and death. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 44,
+      "question": "In Kristeva's theoretical vocabulary, a key dimension in Kristeva's account of the semiotic and subject formation is associated with which concept or work?",
+      "options": [
+        "pathetic",
+        "pastoral",
+        "picaresque",
+        "Her account examines the maternal relation in theories of subject formation"
+      ],
+      "answer": "D",
+      "explanation": "Her account examines the maternal relation in theories of subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 45,
+      "question": "In Kristeva's theoretical vocabulary, the disciplinary framework central to Kristeva's accounts of subjectivity is associated with which concept or work?",
+      "options": [
+        "Her work draws particularly on Freud and Lacan while revising their concepts",
+        "New Criticism",
+        "Russian Formalism alone",
+        "empirical stylistics"
+      ],
+      "answer": "A",
+      "explanation": "Her work draws particularly on Freud and Lacan while revising their concepts. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 46,
+      "question": "In Kristeva's theoretical vocabulary, the thinker whose concepts of mourning and melancholia inform Kristeva is associated with which concept or work?",
+      "options": [
+        "Roman Jakobson",
+        "Kristeva reworks psychoanalytic accounts of loss and subject formation",
+        "T. S. Eliot",
+        "Northrop Frye"
+      ],
+      "answer": "B",
+      "explanation": "Kristeva reworks psychoanalytic accounts of loss and subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 47,
+      "question": "In Kristeva's theoretical vocabulary, the psychoanalytic thinker associated with the symbolic order is associated with which concept or work?",
+      "options": [
+        "Mikhail Bakhtin",
+        "John Crowe Ransom",
+        "Kristeva engages with and revises Lacanian accounts of language and subjectivity",
+        "Raymond Williams"
+      ],
+      "answer": "C",
+      "explanation": "Kristeva engages with and revises Lacanian accounts of language and subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 48,
+      "question": "In Kristeva's theoretical vocabulary, a collection of Kristeva's essays in semiotics, literature and art is associated with which concept or work?",
+      "options": [
+        "Ideology of the Aesthetic",
+        "Mirror and the Lamp",
+        "Well Wrought Urn",
+        "The collection brings together influential essays on signification and textuality"
+      ],
+      "answer": "D",
+      "explanation": "The collection brings together influential essays on signification and textuality. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 49,
+      "question": "In Kristeva's theoretical vocabulary, Kristeva's essay examining women's relation to temporality and history is associated with which concept or work?",
+      "options": [
+        "It distinguishes cyclical, monumental and linear conceptions of time",
+        "Anxiety of Influence",
+        "Intentional Fallacy",
+        "Death of the Author"
+      ],
+      "answer": "A",
+      "explanation": "It distinguishes cyclical, monumental and linear conceptions of time. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 50,
+      "question": "In Kristeva's theoretical vocabulary, a temporality associated with repetition and biological rhythms in 'Women's Time' is associated with which concept or work?",
+      "options": [
+        "dramatic unity",
+        "Kristeva discusses it in relation to maternity and women's experience",
+        "linear historical time only",
+        "chronological plot"
+      ],
+      "answer": "B",
+      "explanation": "Kristeva discusses it in relation to maternity and women's experience. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Semiotic and Symbolic"
+    },
+    {
+      "id": 51,
+      "question": "Which statement most accurately identifies intertextuality in Kristeva's work?",
+      "options": [
+        "objective correlative",
+        "pathetic fallacy",
+        "Kristeva develops the term through a reworking of Bakhtinian dialogism",
+        "intentional fallacy"
+      ],
+      "answer": "C",
+      "explanation": "Kristeva develops the term through a reworking of Bakhtinian dialogism. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 52,
+      "question": "Which statement most accurately identifies semanalysis in Kristeva's work?",
+      "options": [
+        "phonology",
+        "narratology",
+        "bibliography",
+        "It foregrounds signification as process rather than a fixed product"
+      ],
+      "answer": "D",
+      "explanation": "It foregrounds signification as process rather than a fixed product. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 53,
+      "question": "Which statement most accurately identifies the semiotic in Kristeva's work?",
+      "options": [
+        "It is associated with drives, rhythms and the chora",
+        "law of genre",
+        "symbolic order alone",
+        "implied author"
+      ],
+      "answer": "A",
+      "explanation": "It is associated with drives, rhythms and the chora. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 54,
+      "question": "Which statement most accurately identifies the symbolic in Kristeva's work?",
+      "options": [
+        "the carnivalesque",
+        "It is associated with thetic positioning and grammatical structure",
+        "pure rhythm",
+        "the abject"
+      ],
+      "answer": "B",
+      "explanation": "It is associated with thetic positioning and grammatical structure. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 55,
+      "question": "Which statement most accurately identifies chora in Kristeva's work?",
+      "options": [
+        "narrative point of view",
+        "metrical foot",
+        "Kristeva adapts Plato's term in describing the semiotic disposition",
+        "fixed signified"
+      ],
+      "answer": "C",
+      "explanation": "Kristeva adapts Plato's term in describing the semiotic disposition. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 56,
+      "question": "Which statement most accurately identifies abjection in Kristeva's work?",
+      "options": [
+        "catharsis",
+        "defamiliarisation",
+        "anagnorisis",
+        "It unsettles the distinction between self and other"
+      ],
+      "answer": "D",
+      "explanation": "It unsettles the distinction between self and other. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 57,
+      "question": "Which statement most accurately identifies Powers of Horror in Kristeva's work?",
+      "options": [
+        "The book examines horror, disgust, and the fragile borders of subjectivity",
+        "Desire in Language",
+        "Revolution in Poetic Language",
+        "Black Sun"
+      ],
+      "answer": "A",
+      "explanation": "The book examines horror, disgust, and the fragile borders of subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 58,
+      "question": "Which statement most accurately identifies Black Sun in Kristeva's work?",
+      "options": [
+        "About Chinese Women",
+        "The book explores melancholia through language, loss and the image of the sun",
+        "Powers of Horror",
+        "Strangers to Ourselves"
+      ],
+      "answer": "B",
+      "explanation": "The book explores melancholia through language, loss and the image of the sun. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 59,
+      "question": "Which statement most accurately identifies Strangers to Ourselves in Kristeva's work?",
+      "options": [
+        "Black Sun",
+        "The Sense and Non-Sense of Revolt",
+        "The book traces the foreigner and the stranger within the self",
+        "The Newly Born Woman"
+      ],
+      "answer": "C",
+      "explanation": "The book traces the foreigner and the stranger within the self. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 60,
+      "question": "Which statement most accurately identifies Revolution in Poetic Language in Kristeva's work?",
+      "options": [
+        "Political Unconscious",
+        "Anxiety of Influence",
+        "Order of Things",
+        "It develops the relation between semiotic and symbolic processes"
+      ],
+      "answer": "D",
+      "explanation": "It develops the relation between semiotic and symbolic processes. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 61,
+      "question": "Which statement most accurately identifies Mikhail Bakhtin in Kristeva's work?",
+      "options": [
+        "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory",
+        "Saussure",
+        "I. A. Richards",
+        "Cleanth Brooks"
+      ],
+      "answer": "A",
+      "explanation": "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 62,
+      "question": "Which statement most accurately identifies dialogism in Kristeva's work?",
+      "options": [
+        "intentionalism",
+        "Bakhtin's account of the novel is a key source for Kristeva",
+        "monologism",
+        "phonocentrism"
+      ],
+      "answer": "B",
+      "explanation": "Bakhtin's account of the novel is a key source for Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 63,
+      "question": "Which statement most accurately identifies polyphony in Kristeva's work?",
+      "options": [
+        "free indirect discourse",
+        "objective narration",
+        "The concept is associated especially with Bakhtin's reading of Dostoevsky",
+        "univocal narration"
+      ],
+      "answer": "C",
+      "explanation": "The concept is associated especially with Bakhtin's reading of Dostoevsky. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 64,
+      "question": "Which statement most accurately identifies Dostoevsky in Kristeva's work?",
+      "options": [
+        "Tolstoy",
+        "Flaubert",
+        "Balzac",
+        "Bakhtin's study of this novelist informs the dialogic background to Kristeva"
+      ],
+      "answer": "D",
+      "explanation": "Bakhtin's study of this novelist informs the dialogic background to Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 65,
+      "question": "Which statement most accurately identifies thetic phase in Kristeva's work?",
+      "options": [
+        "Kristeva links it to entry into the symbolic order",
+        "uncanny",
+        "sublime",
+        "grotesque"
+      ],
+      "answer": "A",
+      "explanation": "Kristeva links it to entry into the symbolic order. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 66,
+      "question": "Which statement most accurately identifies subject-in-process in Kristeva's work?",
+      "options": [
+        "autonomous author",
+        "Kristeva rejects the idea of a fully unified, stable subject",
+        "stable ego",
+        "implied reader"
+      ],
+      "answer": "B",
+      "explanation": "Kristeva rejects the idea of a fully unified, stable subject. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 67,
+      "question": "Which statement most accurately identifies the abject in Kristeva's work?",
+      "options": [
+        "sublime",
+        "heteroglossia",
+        "Examples include bodily waste and the corpse",
+        "beautiful"
+      ],
+      "answer": "C",
+      "explanation": "Examples include bodily waste and the corpse. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 68,
+      "question": "Which statement most accurately identifies corpse in Kristeva's work?",
+      "options": [
+        "objective correlative",
+        "chronotope",
+        "archetype",
+        "It confronts the subject with the collapse of the boundary between life and death"
+      ],
+      "answer": "D",
+      "explanation": "It confronts the subject with the collapse of the boundary between life and death. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 69,
+      "question": "Which statement most accurately identifies maternal in Kristeva's work?",
+      "options": [
+        "Her account examines the maternal relation in theories of subject formation",
+        "pathetic",
+        "pastoral",
+        "picaresque"
+      ],
+      "answer": "A",
+      "explanation": "Her account examines the maternal relation in theories of subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 70,
+      "question": "Which statement most accurately identifies psychoanalysis in Kristeva's work?",
+      "options": [
+        "empirical stylistics",
+        "Her work draws particularly on Freud and Lacan while revising their concepts",
+        "New Criticism",
+        "Russian Formalism alone"
+      ],
+      "answer": "B",
+      "explanation": "Her work draws particularly on Freud and Lacan while revising their concepts. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 71,
+      "question": "Which statement most accurately identifies Sigmund Freud in Kristeva's work?",
+      "options": [
+        "Northrop Frye",
+        "Roman Jakobson",
+        "Kristeva reworks psychoanalytic accounts of loss and subject formation",
+        "T. S. Eliot"
+      ],
+      "answer": "C",
+      "explanation": "Kristeva reworks psychoanalytic accounts of loss and subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 72,
+      "question": "Which statement most accurately identifies Jacques Lacan in Kristeva's work?",
+      "options": [
+        "Raymond Williams",
+        "Mikhail Bakhtin",
+        "John Crowe Ransom",
+        "Kristeva engages with and revises Lacanian accounts of language and subjectivity"
+      ],
+      "answer": "D",
+      "explanation": "Kristeva engages with and revises Lacanian accounts of language and subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 73,
+      "question": "Which statement most accurately identifies Desire in Language in Kristeva's work?",
+      "options": [
+        "The collection brings together influential essays on signification and textuality",
+        "Ideology of the Aesthetic",
+        "Mirror and the Lamp",
+        "Well Wrought Urn"
+      ],
+      "answer": "A",
+      "explanation": "The collection brings together influential essays on signification and textuality. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 74,
+      "question": "Which statement most accurately identifies Women's Time in Kristeva's work?",
+      "options": [
+        "Death of the Author",
+        "It distinguishes cyclical, monumental and linear conceptions of time",
+        "Anxiety of Influence",
+        "Intentional Fallacy"
+      ],
+      "answer": "B",
+      "explanation": "It distinguishes cyclical, monumental and linear conceptions of time. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 75,
+      "question": "Which statement most accurately identifies cyclical time in Kristeva's work?",
+      "options": [
+        "chronological plot",
+        "dramatic unity",
+        "Kristeva discusses it in relation to maternity and women's experience",
+        "linear historical time only"
+      ],
+      "answer": "C",
+      "explanation": "Kristeva discusses it in relation to maternity and women's experience. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Chora and Subjectivity"
+    },
+    {
+      "id": 76,
+      "question": "A question about the relation of a text to other texts should be answered by identifying which of the following?",
+      "options": [
+        "intentional fallacy",
+        "objective correlative",
+        "pathetic fallacy",
+        "Kristeva develops the term through a reworking of Bakhtinian dialogism"
+      ],
+      "answer": "D",
+      "explanation": "Kristeva develops the term through a reworking of Bakhtinian dialogism. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 77,
+      "question": "A question about the analysis of signifying processes as productive and heterogeneous should be answered by identifying which of the following?",
+      "options": [
+        "It foregrounds signification as process rather than a fixed product",
+        "phonology",
+        "narratology",
+        "bibliography"
+      ],
+      "answer": "A",
+      "explanation": "It foregrounds signification as process rather than a fixed product. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 78,
+      "question": "A question about the pre-Oedipal, rhythmic and bodily dimension of signification should be answered by identifying which of the following?",
+      "options": [
+        "implied author",
+        "It is associated with drives, rhythms and the chora",
+        "law of genre",
+        "symbolic order alone"
+      ],
+      "answer": "B",
+      "explanation": "It is associated with drives, rhythms and the chora. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 79,
+      "question": "A question about the dimension of signification governed by syntax, law and social order should be answered by identifying which of the following?",
+      "options": [
+        "the abject",
+        "the carnivalesque",
+        "It is associated with thetic positioning and grammatical structure",
+        "pure rhythm"
+      ],
+      "answer": "C",
+      "explanation": "It is associated with thetic positioning and grammatical structure. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 80,
+      "question": "A question about a mobile, pre-symbolic receptacle or rhythmic space should be answered by identifying which of the following?",
+      "options": [
+        "fixed signified",
+        "narrative point of view",
+        "metrical foot",
+        "Kristeva adapts Plato's term in describing the semiotic disposition"
+      ],
+      "answer": "D",
+      "explanation": "Kristeva adapts Plato's term in describing the semiotic disposition. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 81,
+      "question": "A question about the process by which the subject expels what threatens boundaries should be answered by identifying which of the following?",
+      "options": [
+        "It unsettles the distinction between self and other",
+        "catharsis",
+        "defamiliarisation",
+        "anagnorisis"
+      ],
+      "answer": "A",
+      "explanation": "It unsettles the distinction between self and other. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 82,
+      "question": "A question about Kristeva's study of abjection should be answered by identifying which of the following?",
+      "options": [
+        "Black Sun",
+        "The book examines horror, disgust, and the fragile borders of subjectivity",
+        "Desire in Language",
+        "Revolution in Poetic Language"
+      ],
+      "answer": "B",
+      "explanation": "The book examines horror, disgust, and the fragile borders of subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 83,
+      "question": "A question about Kristeva's study of depression and melancholia should be answered by identifying which of the following?",
+      "options": [
+        "Strangers to Ourselves",
+        "About Chinese Women",
+        "The book explores melancholia through language, loss and the image of the sun",
+        "Powers of Horror"
+      ],
+      "answer": "C",
+      "explanation": "The book explores melancholia through language, loss and the image of the sun. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 84,
+      "question": "A question about Kristeva's exploration of foreignness and otherness should be answered by identifying which of the following?",
+      "options": [
+        "The Newly Born Woman",
+        "Black Sun",
+        "The Sense and Non-Sense of Revolt",
+        "The book traces the foreigner and the stranger within the self"
+      ],
+      "answer": "D",
+      "explanation": "The book traces the foreigner and the stranger within the self. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 85,
+      "question": "A question about Kristeva's major study of poetic language and signifying practice should be answered by identifying which of the following?",
+      "options": [
+        "It develops the relation between semiotic and symbolic processes",
+        "Political Unconscious",
+        "Anxiety of Influence",
+        "Order of Things"
+      ],
+      "answer": "A",
+      "explanation": "It develops the relation between semiotic and symbolic processes. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 86,
+      "question": "A question about the theorist whose dialogism informs Kristeva's account of intertextuality should be answered by identifying which of the following?",
+      "options": [
+        "Cleanth Brooks",
+        "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory",
+        "Saussure",
+        "I. A. Richards"
+      ],
+      "answer": "B",
+      "explanation": "Her essay on word, dialogue and novel introduces Bakhtinian ideas to French theory. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 87,
+      "question": "A question about the interaction of voices and social languages within discourse should be answered by identifying which of the following?",
+      "options": [
+        "phonocentrism",
+        "intentionalism",
+        "Bakhtin's account of the novel is a key source for Kristeva",
+        "monologism"
+      ],
+      "answer": "C",
+      "explanation": "Bakhtin's account of the novel is a key source for Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 88,
+      "question": "A question about the coexistence of relatively independent voices should be answered by identifying which of the following?",
+      "options": [
+        "univocal narration",
+        "free indirect discourse",
+        "objective narration",
+        "The concept is associated especially with Bakhtin's reading of Dostoevsky"
+      ],
+      "answer": "D",
+      "explanation": "The concept is associated especially with Bakhtin's reading of Dostoevsky. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 89,
+      "question": "A question about the novelist central to Bakhtin's account of polyphony should be answered by identifying which of the following?",
+      "options": [
+        "Bakhtin's study of this novelist informs the dialogic background to Kristeva",
+        "Tolstoy",
+        "Flaubert",
+        "Balzac"
+      ],
+      "answer": "A",
+      "explanation": "Bakhtin's study of this novelist informs the dialogic background to Kristeva. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 90,
+      "question": "A question about the moment of positionality that establishes subject and object should be answered by identifying which of the following?",
+      "options": [
+        "grotesque",
+        "Kristeva links it to entry into the symbolic order",
+        "uncanny",
+        "sublime"
+      ],
+      "answer": "B",
+      "explanation": "Kristeva links it to entry into the symbolic order. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 91,
+      "question": "A question about a subject understood as continually constituted and unsettled in signification should be answered by identifying which of the following?",
+      "options": [
+        "implied reader",
+        "autonomous author",
+        "Kristeva rejects the idea of a fully unified, stable subject",
+        "stable ego"
+      ],
+      "answer": "C",
+      "explanation": "Kristeva rejects the idea of a fully unified, stable subject. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 92,
+      "question": "A question about that which disturbs identity, system and order should be answered by identifying which of the following?",
+      "options": [
+        "beautiful",
+        "sublime",
+        "heteroglossia",
+        "Examples include bodily waste and the corpse"
+      ],
+      "answer": "D",
+      "explanation": "Examples include bodily waste and the corpse. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 93,
+      "question": "A question about a powerful figure of abjection should be answered by identifying which of the following?",
+      "options": [
+        "It confronts the subject with the collapse of the boundary between life and death",
+        "objective correlative",
+        "chronotope",
+        "archetype"
+      ],
+      "answer": "A",
+      "explanation": "It confronts the subject with the collapse of the boundary between life and death. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 94,
+      "question": "A question about a key dimension in Kristeva's account of the semiotic and subject formation should be answered by identifying which of the following?",
+      "options": [
+        "picaresque",
+        "Her account examines the maternal relation in theories of subject formation",
+        "pathetic",
+        "pastoral"
+      ],
+      "answer": "B",
+      "explanation": "Her account examines the maternal relation in theories of subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 95,
+      "question": "A question about the disciplinary framework central to Kristeva's accounts of subjectivity should be answered by identifying which of the following?",
+      "options": [
+        "Russian Formalism alone",
+        "empirical stylistics",
+        "Her work draws particularly on Freud and Lacan while revising their concepts",
+        "New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Her work draws particularly on Freud and Lacan while revising their concepts. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 96,
+      "question": "A question about the thinker whose concepts of mourning and melancholia inform Kristeva should be answered by identifying which of the following?",
+      "options": [
+        "T. S. Eliot",
+        "Northrop Frye",
+        "Roman Jakobson",
+        "Kristeva reworks psychoanalytic accounts of loss and subject formation"
+      ],
+      "answer": "D",
+      "explanation": "Kristeva reworks psychoanalytic accounts of loss and subject formation. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 97,
+      "question": "A question about the psychoanalytic thinker associated with the symbolic order should be answered by identifying which of the following?",
+      "options": [
+        "Kristeva engages with and revises Lacanian accounts of language and subjectivity",
+        "Raymond Williams",
+        "Mikhail Bakhtin",
+        "John Crowe Ransom"
+      ],
+      "answer": "A",
+      "explanation": "Kristeva engages with and revises Lacanian accounts of language and subjectivity. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 98,
+      "question": "A question about a collection of Kristeva's essays in semiotics, literature and art should be answered by identifying which of the following?",
+      "options": [
+        "Well Wrought Urn",
+        "The collection brings together influential essays on signification and textuality",
+        "Ideology of the Aesthetic",
+        "Mirror and the Lamp"
+      ],
+      "answer": "B",
+      "explanation": "The collection brings together influential essays on signification and textuality. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 99,
+      "question": "A question about Kristeva's essay examining women's relation to temporality and history should be answered by identifying which of the following?",
+      "options": [
+        "Intentional Fallacy",
+        "Death of the Author",
+        "It distinguishes cyclical, monumental and linear conceptions of time",
+        "Anxiety of Influence"
+      ],
+      "answer": "C",
+      "explanation": "It distinguishes cyclical, monumental and linear conceptions of time. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    },
+    {
+      "id": 100,
+      "question": "A question about a temporality associated with repetition and biological rhythms in 'Women's Time' should be answered by identifying which of the following?",
+      "options": [
+        "linear historical time only",
+        "chronological plot",
+        "dramatic unity",
+        "Kristeva discusses it in relation to maternity and women's experience"
+      ],
+      "answer": "D",
+      "explanation": "Kristeva discusses it in relation to maternity and women's experience. This concept is important to Kristeva's account of signification, subjectivity and textuality.",
+      "section": "Abjection and Powers of Horror"
+    }
+  ]
 }
