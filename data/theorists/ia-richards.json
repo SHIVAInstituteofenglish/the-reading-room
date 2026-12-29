@@ -2,9 +2,9 @@
   "schema_version": 1,
   "id": "ia-richards",
   "name": "I. A. Richards",
-  "status": "pending",
+  "status": "ready",
   "source": "literary-criticism/ia-richards.html#ia-richards-100",
-  "total_questions": 97,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -1112,19 +1112,6 @@
       "section": "Major works"
     },
     {
-      "id": 86,
-      "question": "Richards's theory of value in art is closely connected with:",
-      "options": [
-        "The organisation and balance of impulses",
-        "The poet's social prestige",
-        "The market value of books",
-        "The rejection of emotion"
-      ],
-      "answer": "A",
-      "explanation": "Richards treats art as a means of organising and harmonising impulses and experience.",
-      "section": "Aesthetic theory"
-    },
-    {
       "id": 87,
       "question": "For Richards, poetry can contribute to psychological well-being by:",
       "options": [
@@ -1266,6 +1253,45 @@
       "answer": "A",
       "explanation": "I. A. Richards died in 1979.",
       "section": "Biography"
+    },
+    {
+      "id": 98,
+      "question": "Which year saw the publication of Richards's Coleridge on Imagination?",
+      "options": [
+        "1934",
+        "1924",
+        "1944",
+        "1954"
+      ],
+      "answer": "A",
+      "explanation": "Coleridge on Imagination appeared in 1934 and develops Richards's engagement with Coleridge's theory of imagination.",
+      "section": "Major works"
+    },
+    {
+      "id": 99,
+      "question": "Which work by Richards examines the process of reading a page closely?",
+      "options": [
+        "How to Read a Page",
+        "The Great Tradition",
+        "The Mirror and the Lamp",
+        "The Sacred Wood"
+      ],
+      "answer": "A",
+      "explanation": "How to Read a Page (1959) offers a practical demonstration of close reading.",
+      "section": "Practical criticism"
+    },
+    {
+      "id": 100,
+      "question": "Which term does Richards use for an utterance whose value is not its empirical truth but its capacity to organise attitudes?",
+      "options": [
+        "Pseudo-statement",
+        "Objective correlative",
+        "Intentional fallacy",
+        "Pathetic fallacy"
+      ],
+      "answer": "A",
+      "explanation": "Richards calls poetic utterances pseudo-statements to distinguish their function from empirically verifiable scientific statements.",
+      "section": "Meaning and language"
     }
   ]
 }
