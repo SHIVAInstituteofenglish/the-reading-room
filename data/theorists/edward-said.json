@@ -3,6 +3,268 @@
   "id": "edward-said",
   "name": "Edward Said",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/edward-said.html",
+  "total_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "Orientalism was published in 1978",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Orientalism was published in 1978. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 2,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Orientalism analyses Western representations of the Orient"
+      ],
+      "answer": "D",
+      "explanation": "Orientalism analyses Western representations of the Orient. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 3,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Said draws on Michel Foucault’s discourse theory",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Said draws on Michel Foucault’s discourse theory. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Critical method"
+    },
+    {
+      "id": 4,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Culture and Imperialism appeared in 1993",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Culture and Imperialism appeared in 1993. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial theory"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "Contrapuntal reading places imperial and colonised histories together",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Contrapuntal reading places imperial and colonised histories together. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 6,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Mansfield Park is read in relation to imperial economy"
+      ],
+      "answer": "D",
+      "explanation": "Mansfield Park is read in relation to imperial economy. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 7,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Heart of Darkness is discussed in Said’s imperial critique",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Heart of Darkness is discussed in Said’s imperial critique. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Critical method"
+    },
+    {
+      "id": 8,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "The World, the Text, and the Critic appeared in 1983",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "The World, the Text, and the Critic appeared in 1983. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial theory"
+    },
+    {
+      "id": 9,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "Worldliness stresses texts’ historical and material embeddedness",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Worldliness stresses texts’ historical and material embeddedness. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 10,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Exile is a recurring concern in Said’s writing"
+      ],
+      "answer": "D",
+      "explanation": "Exile is a recurring concern in Said’s writing. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 11,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Representations of the Intellectual derives from the Reith Lectures",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Representations of the Intellectual derives from the Reith Lectures. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Critical method"
+    },
+    {
+      "id": 12,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Orientalism links knowledge and power",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Orientalism links knowledge and power. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial theory"
+    },
+    {
+      "id": 13,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "Orient and Occident are constructed in relation",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Orient and Occident are constructed in relation. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 14,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Said helped shape postcolonial studies"
+      ],
+      "answer": "D",
+      "explanation": "Said helped shape postcolonial studies. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 15,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Culture and Imperialism studies cultural forms and empire",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Culture and Imperialism studies cultural forms and empire. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Critical method"
+    },
+    {
+      "id": 16,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Said was born in Jerusalem in 1935",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Said was born in Jerusalem in 1935. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial theory"
+    },
+    {
+      "id": 17,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "Said died in 2003",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Said died in 2003. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 18,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Contrapuntal method reads metropolitan and colonial histories"
+      ],
+      "answer": "D",
+      "explanation": "Contrapuntal method reads metropolitan and colonial histories. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 19,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Said was a literary critic and public intellectual",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Said was a literary critic and public intellectual. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Critical method"
+    },
+    {
+      "id": 20,
+      "question": "Which statement is correctly associated with Edward Said?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Imperial culture may normalise colonial relations",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Imperial culture may normalise colonial relations. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Postcolonial theory"
+    }
+  ]
 }
