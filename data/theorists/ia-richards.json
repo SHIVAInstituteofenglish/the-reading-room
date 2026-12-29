@@ -1112,7 +1112,7 @@
       "section": "Major works"
     },
     {
-      "id": 87,
+      "id": 86,
       "question": "For Richards, poetry can contribute to psychological well-being by:",
       "options": [
         "Organising and coordinating conflicting impulses",
@@ -1125,7 +1125,7 @@
       "section": "Aesthetic theory"
     },
     {
-      "id": 88,
+      "id": 87,
       "question": "Richards's psychological account of poetry draws on:",
       "options": [
         "The psychology of emotion and response",
@@ -1138,7 +1138,7 @@
       "section": "Aesthetic theory"
     },
     {
-      "id": 89,
+      "id": 88,
       "question": "Which book by Richards explores the relation between science and poetry?",
       "options": [
         "Science and Poetry",
@@ -1151,7 +1151,7 @@
       "section": "Major works"
     },
     {
-      "id": 90,
+      "id": 89,
       "question": "Science and Poetry was published in:",
       "options": [
         "1926",
@@ -1164,7 +1164,7 @@
       "section": "Major works"
     },
     {
-      "id": 91,
+      "id": 90,
       "question": "Richards's 'pseudo-statements' are statements that:",
       "options": [
         "Do not function primarily as empirically verifiable assertions",
@@ -1177,7 +1177,7 @@
       "section": "Meaning and language"
     },
     {
-      "id": 92,
+      "id": 91,
       "question": "Richards distinguishes poetic language from scientific language chiefly by:",
       "options": [
         "Their different functions and modes of response",
@@ -1190,7 +1190,7 @@
       "section": "Meaning and language"
     },
     {
-      "id": 93,
+      "id": 92,
       "question": "Which concept in Richards's criticism is concerned with the reader's failure to distinguish a poem's meaning from personal associations?",
       "options": [
         "Misreading",
@@ -1203,7 +1203,7 @@
       "section": "Practical criticism"
     },
     {
-      "id": 94,
+      "id": 93,
       "question": "Richards's method asks readers to attend first to:",
       "options": [
         "The words and structure of the poem itself",
@@ -1216,7 +1216,7 @@
       "section": "Practical criticism"
     },
     {
-      "id": 95,
+      "id": 94,
       "question": "Richards's critical practice is most closely associated with:",
       "options": [
         "Close reading",
@@ -1229,7 +1229,7 @@
       "section": "Influence"
     },
     {
-      "id": 96,
+      "id": 95,
       "question": "Which scholar co-authored The Meaning of Meaning with Richards?",
       "options": [
         "Charles Kay Ogden",
@@ -1242,7 +1242,7 @@
       "section": "Major works"
     },
     {
-      "id": 97,
+      "id": 96,
       "question": "Richards died in which year?",
       "options": [
         "1979",
@@ -1255,7 +1255,7 @@
       "section": "Biography"
     },
     {
-      "id": 98,
+      "id": 97,
       "question": "Which year saw the publication of Richards's Coleridge on Imagination?",
       "options": [
         "1934",
@@ -1268,7 +1268,7 @@
       "section": "Major works"
     },
     {
-      "id": 99,
+      "id": 98,
       "question": "Which work by Richards examines the process of reading a page closely?",
       "options": [
         "How to Read a Page",
@@ -1281,7 +1281,7 @@
       "section": "Practical criticism"
     },
     {
-      "id": 100,
+      "id": 99,
       "question": "Which term does Richards use for an utterance whose value is not its empirical truth but its capacity to organise attitudes?",
       "options": [
         "Pseudo-statement",
@@ -1292,6 +1292,19 @@
       "answer": "A",
       "explanation": "Richards calls poetic utterances pseudo-statements to distinguish their function from empirically verifiable scientific statements.",
       "section": "Meaning and language"
+    },
+    {
+      "id": 100,
+      "question": "Which of Richards's works appeared in 1926?",
+      "options": [
+        "Science and Poetry",
+        "Practical Criticism",
+        "The Philosophy of Rhetoric",
+        "How to Read a Page"
+      ],
+      "answer": "A",
+      "explanation": "Science and Poetry was published in 1926, between Principles of Literary Criticism (1924) and Practical Criticism (1929).",
+      "section": "Major works"
     }
   ]
 }
