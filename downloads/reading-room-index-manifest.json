@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-29T16:21:07.125577+00:00",
-  "commit": "c1be4ca5ef8b7575d771656b6b1c788d2761d68d",
-  "html_pages_scanned": 1290,
+  "generated_utc": "2026-12-29T19:18:44.602926+00:00",
+  "commit": "d2738731d41094de01e1b9b5db6e5c51cc9a9808",
+  "html_pages_scanned": 1292,
   "question_blocks_extracted": 1312,
   "pages": [
     {
@@ -2855,6 +2855,15 @@
       ]
     },
     {
+      "path": "literary-criticism/homi-k-bhabha.html",
+      "title": "Homi K. Bhabha — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Homi K. Bhabha"
+      ]
+    },
+    {
       "path": "literary-criticism/horace.html",
       "title": "Horace | Literary Criticism & Theory | SHIVA Institute of English",
       "period": "Criticism, Theory & Linguistics",
@@ -3829,6 +3838,15 @@
         "2. Which is NOT one of the five sources of sublimity?",
         "3. The effect most associated with the sublime is:",
         "8. Quick revision"
+      ]
+    },
+    {
+      "path": "theory-bank.html",
+      "title": "Theory Bank | SHIVA Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "THEORY BANK"
       ]
     },
     {
