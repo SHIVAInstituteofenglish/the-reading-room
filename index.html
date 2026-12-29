@@ -1892,16 +1892,57 @@ document.getElementById('shiva-q-back').onclick=()=>{step--;render()};
 document.getElementById('shiva-q-next').onclick=()=>{if(answers[step]!==null){step++;render()}};
 }
 function result(){
-const a=answers;let route;
-if(a[0]===1)route=routes[6];
+const a=answers;
+let route;
+if(a[0]===1||a[0]===5)route=routes[6];
 else if([2,3,6].includes(a[0]))route=routes[7];
 else route=routes[a[2]];
+
+let routeTitle=route[0];
+let routeDescription=route[4];
+let shelfUrl=route[1];
+let lessonUrl=route[2];
+let testUrl=route[3];
+
+if(a[0]===1){
+  shelfUrl='ugc-net-paper-one/index.html';
+  lessonUrl='ugc-net-paper-one/revision-quick-reference.html';
+  testUrl=([0,1].includes(a[1])||a[6]===0||[0,1].includes(a[7]))
+    ?'ugc-net-paper-one/case-based-application-challenge.html'
+    :'ugc-net-paper-one/grand-mock-examination.html';
+}
+if(a[0]===0){
+  testUrl=([0,1].includes(a[1])||a[6]===0||[0,1].includes(a[7]))
+    ?route[3]
+    :'ugc-net-grand-mock-test/index.html';
+}
+if(a[0]===2){
+  routeTitle='CAT / XAT Verbal Reasoning';
+  routeDescription='Strengthen reading comprehension and verbal precision, then use the available XAT analogy sets for focused practice.';
+  shelfUrl='cat-varc.html';
+  lessonUrl='xat-analogy-practice-set-01.html';
+  testUrl='xat-analogy-practice-set-02.html';
+}
+if(a[0]===3){
+  routeTitle='GRE Vocabulary & Verbal Reasoning';
+  routeDescription='Build advanced vocabulary through roots, contextual meaning and analogy practice.';
+  shelfUrl='gre-vocabulary.html';
+  lessonUrl='gre-root-words-to-head-words.html';
+  testUrl='gre-analogy-challenge.html';
+}
+if(a[0]===6){
+  routeTitle='General Competitive English';
+  routeDescription='Begin with shared vocabulary and verbal-reasoning resources. These are general English practice materials, not exam-specific mock papers.';
+  shelfUrl='ipm-clat-vocabulary.html';
+  lessonUrl='50-advanced-appropriate-usage-challenge.html';
+  testUrl='50-advanced-vocabulary-sentence-completion-challenge.html';
+}
+
 const foundation=[0,1].includes(a[1])||a[6]===0||[0,1].includes(a[7]);
-const test=a[0]===1?(foundation?'ugc-net-paper-one/case-based-application-challenge.html':'ugc-net-paper-one/grand-mock-examination.html'):a[0]===2?'xat-analogy-practice-set-02.html':a[0]===3?'xat-analogy-practice-set-01.html':a[0]===0?(foundation?route[3]:'ugc-net-grand-mock-test/index.html'):route[3];
 const mins=[25,45,90,150,210][a[8]];
 const focus=a[3]===4?'Include a timed practice session after your lesson.':a[3]===0?'Read the concept explanation before attempting questions.':a[3]===1?'Make a short recall list and revisit it tomorrow.':'Review explanations and note the reason for each error.';
 const link=(url,label)=>'<a href="'+esc(url)+'">'+esc(label)+' →</a>';
-app.innerHTML='<p style="color:#6d2638;font-weight:bold">YOUR RECOMMENDED STARTING POINT</p><h3>'+esc(route[0])+'</h3><p>'+esc(route[4])+'</p><p><strong>Suggested stage:</strong> '+(foundation?'Foundation first':a[9]===5?'Advanced revision':'Focused revision and practice')+'</p><div class="shiva-q-links"><p><strong>1. Your shelf</strong></p>'+link(route[1],'Open your study shelf')+'<p><strong>2. Your lesson or revision centre</strong></p>'+link(route[2],'Begin the guided lesson')+'<p><strong>3. Your practice destination</strong></p>'+link(test,'Open recommended practice')+'</div><p>'+esc(focus)+'</p><p><strong>Daily study budget:</strong> approximately '+mins+' minutes. '+(foundation?'Spend about half on learning, then practise and review.':'Divide time between revision, practice and error review.')+'</p><p><strong>Teacher’s guidance:</strong> Start with one manageable lesson. Do not rush to the hardest test until you can explain the underlying concept.</p>'+(a[9]===6?link('student-enquiry.html','Request personal academic guidance'):'')+'<p><button class="shiva-q-button" id="shiva-q-restart">Retake assessment</button></p><p style="font-size:13px">This is a study recommendation based on your answers, not a formal proficiency score. Some broad routes open a subject hub where you can choose a lesson.</p>';
+app.innerHTML='<p style="color:#6d2638;font-weight:bold">YOUR RECOMMENDED STARTING POINT</p><h3>'+esc(routeTitle)+'</h3><p>'+esc(routeDescription)+'</p><p><strong>Suggested stage:</strong> '+(foundation?'Foundation first':a[9]===5?'Advanced revision':'Focused revision and practice')+'</p><div class="shiva-q-links"><p><strong>1. Your study shelf</strong></p>'+link(shelfUrl,'Open your study shelf')+'<p><strong>2. Your lesson or revision centre</strong></p>'+link(lessonUrl,'Begin the guided lesson')+'<p><strong>3. Your practice destination</strong></p>'+link(testUrl,'Open recommended practice')+'</div><p>'+esc(focus)+'</p><p><strong>Daily study budget:</strong> approximately '+mins+' minutes. '+(foundation?'Spend about half on learning, then practise and review.':'Divide time between revision, practice and error review.')+'</p><p><strong>Teacher’s guidance:</strong> Start with one manageable lesson. Do not rush to the hardest test until you can explain the underlying concept.</p>'+(a[9]===6?link('student-enquiry.html','Request personal academic guidance'):'')+'<p><button class="shiva-q-button" id="shiva-q-restart">Retake assessment</button></p><p style="font-size:13px">This is a study recommendation based on your answers, not a formal proficiency score. Some broad routes open a subject hub where you can choose a lesson.</p>';
 document.getElementById('shiva-q-restart').onclick=()=>{answers.fill(null);step=-1;render()};
 }
 render();
@@ -2533,7 +2574,7 @@ render();
           <h3>MAT</h3>
           <p>Management Aptitude Test preparation and practice.</p>
         </div>
-        <a class="btn" href="#mat">Explore MAT →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about MAT preparation →</a>
       </article>
 
       <article class="test-card">
@@ -2542,7 +2583,7 @@ render();
           <h3>XAT</h3>
           <p>Verbal Ability, Reading Comprehension, Decision Making and other sections.</p>
         </div>
-        <a class="btn" href="#xat">Explore XAT →</a>
+        <a class="btn" href="xat-analogy-practice-set-01.html">Try XAT Analogy Practice →</a>
       </article>
 
       <article class="test-card">
@@ -2569,7 +2610,7 @@ render();
           <h3>SNAP</h3>
           <p>Symbiosis National Aptitude Test preparation.</p>
         </div>
-        <a class="btn" href="#snap">Explore SNAP →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about SNAP preparation →</a>
       </article>
 
       <article class="test-card">
@@ -2578,7 +2619,7 @@ render();
           <h3>NMAT</h3>
           <p>NMAT by GMAC – language skills, reasoning and quantitative skills.</p>
         </div>
-        <a class="btn" href="#nmat">Explore NMAT →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about NMAT preparation →</a>
       </article>
 
       <article class="test-card">
@@ -2587,7 +2628,7 @@ render();
           <h3>CLAT</h3>
           <p>Common Law Admission Test preparation.</p>
         </div>
-        <a class="btn" href="#clat">Explore CLAT →</a>
+        <a class="btn" href="ipm-clat-vocabulary.html">Open IPM–CLAT Vocabulary →</a>
       </article>
 
       <article class="test-card">
@@ -2596,7 +2637,7 @@ render();
           <h3>IPM</h3>
           <p>Integrated Programme in Management entrance preparation.</p>
         </div>
-        <a class="btn" href="#ipm">Explore IPM →</a>
+        <a class="btn" href="ipm-clat-vocabulary.html">Open IPM–CLAT Vocabulary →</a>
       </article>
 
       <article class="test-card">
@@ -2605,7 +2646,7 @@ render();
           <h3>BANK PO</h3>
           <p>Bank Probationary Officer examinations – English, reasoning and aptitude.</p>
         </div>
-        <a class="btn" href="#bank-po">Explore BANK PO →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about BANK PO preparation →</a>
       </article>
 
       <article class="test-card">
@@ -2614,7 +2655,7 @@ render();
           <h3>CUET</h3>
           <p>Common University Entrance Test preparation.</p>
         </div>
-        <a class="btn" href="#cuet">Explore CUET →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about CUET preparation →</a>
       </article>
 
       <article class="test-card">
@@ -2623,7 +2664,7 @@ render();
           <h3>CGSL</h3>
           <p>Dedicated preparation resources and practice.</p>
         </div>
-        <a class="btn" href="#cgsl">Explore CGSL →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about this examination →</a>
       </article>
 
       <article class="test-card">
@@ -2632,7 +2673,7 @@ render();
           <h3>OAVT</h3>
           <p>Odisha Adarsha Vidyalaya Entrance Test preparation.</p>
         </div>
-        <a class="btn" href="#oavt">Explore OAVT →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about OAVT preparation →</a>
       </article>
 
       <article class="test-card">
@@ -2641,7 +2682,7 @@ render();
           <h3>PGT</h3>
           <p>Post Graduate Teacher recruitment examination preparation.</p>
         </div>
-        <a class="btn" href="#pgt">Explore PGT →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about PGT preparation →</a>
       </article>
 
       <article class="test-card">
@@ -2650,7 +2691,7 @@ render();
           <h3>STATE BOARD TEST</h3>
           <p>School-level examination preparation and practice.</p>
         </div>
-        <a class="btn" href="#state-board">Explore State Board →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about State Board support →</a>
       </article>
 
       <article class="test-card">
@@ -2659,16 +2700,15 @@ render();
           <h3>CLASS X FOUNDATION PROGRAMME</h3>
           <p>Foundation learning, English language skills and examination readiness.</p>
         </div>
-        <a class="btn" href="#class-x">Explore Foundation →</a>
+        <a class="btn" href="student-enquiry.html">Enquire about the Foundation Programme →</a>
       </article>
 
     </div>
 
     <div class="test-note">
       <strong>For Students:</strong>
-      Select your examination to explore its dedicated learning
-      resources. Practice materials and test links will be added
-      to the respective examination pages.
+      CAT, XAT, GRE, GMAT and IPM–CLAT currently link to available English or verbal-practice resources.
+      For examinations without a dedicated course page, use <a href="student-enquiry.html">Student Enquiry</a> to ask about current support.
     </div>
   </div>
 </section>
@@ -5799,9 +5839,12 @@ document.addEventListener("DOMContentLoaded", function () {
     return {card:card,id:id,paper:paper,number:number};
   }).filter(Boolean);
   const completed=new Set();
+  const validIds=new Set(cards.map(function(item){return item.id}));
   try{
     const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');
-    if(Array.isArray(saved))saved.forEach(function(id){if(typeof id==='string')completed.add(id)});
+    if(Array.isArray(saved))saved.forEach(function(id){
+      if(typeof id==='string'&&validIds.has(id))completed.add(id);
+    });
   }catch(error){}
   function renderProgress(){
     [1,2].forEach(function(paper){
