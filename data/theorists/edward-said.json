@@ -4,7 +4,7 @@
   "name": "Edward Said",
   "status": "pending",
   "source": "literary-criticism/edward-said.html",
-  "total_questions": 50,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -24,11 +24,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Orientalism analyses Western representations of the Orient",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Orientalism analyses Western representations of the Orient"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Orientalism analyses Western representations of the Orient. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Core concepts"
     },
@@ -50,11 +50,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Culture and Imperialism appeared in 1993",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Culture and Imperialism appeared in 1993"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Culture and Imperialism appeared in 1993. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Postcolonial theory"
     },
@@ -76,11 +76,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Mansfield Park is read in relation to imperial economy",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Mansfield Park is read in relation to imperial economy"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Mansfield Park is read in relation to imperial economy. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Core concepts"
     },
@@ -102,11 +102,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "The World, the Text, and the Critic appeared in 1983",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "The World, the Text, and the Critic appeared in 1983"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "The World, the Text, and the Critic appeared in 1983. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Postcolonial theory"
     },
@@ -128,11 +128,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Exile is a recurring concern in Said’s writing",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Exile is a recurring concern in Said’s writing"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Exile is a recurring concern in Said’s writing. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Core concepts"
     },
@@ -154,11 +154,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Orientalism links knowledge and power",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Orientalism links knowledge and power"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Orientalism links knowledge and power. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Postcolonial theory"
     },
@@ -180,11 +180,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Said helped shape postcolonial studies",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Said helped shape postcolonial studies"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Said helped shape postcolonial studies. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Core concepts"
     },
@@ -206,11 +206,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Said was born in Jerusalem in 1935",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Said was born in Jerusalem in 1935"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Said was born in Jerusalem in 1935. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Postcolonial theory"
     },
@@ -232,11 +232,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is a concept developed by New Criticism",
+        "Contrapuntal method reads metropolitan and colonial histories",
         "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Contrapuntal method reads metropolitan and colonial histories"
+        "It is unrelated to literary or cultural analysis"
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": "Contrapuntal method reads metropolitan and colonial histories. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Core concepts"
     },
@@ -258,11 +258,11 @@
       "question": "Which statement is correctly associated with Edward Said?",
       "options": [
         "It is unrelated to literary or cultural analysis",
-        "Imperial culture may normalise colonial relations",
         "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention"
+        "It describes only the author’s private intention",
+        "Imperial culture may normalise colonial relations"
       ],
-      "answer": "B",
+      "answer": "D",
       "explanation": "Imperial culture may normalise colonial relations. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Postcolonial theory"
     },
@@ -284,11 +284,11 @@
       "question": "Which three senses of Orientalism does Said discuss?",
       "options": [
         "Language, speech and writing",
-        "Myth, ritual and archetype",
         "Academic field, style of thought, and corporate institution for dealing with the Orient",
+        "Myth, ritual and archetype",
         "Genre, metre and rhetoric"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Said analyses Orientalism as scholarship, conceptual distinction and institutional practice.",
       "section": "Core concepts"
     },
@@ -296,12 +296,12 @@
       "id": 23,
       "question": "Which European powers are especially important to Said’s history of Orientalism?",
       "options": [
-        "Britain and France, later joined by the United States",
         "Spain and Portugal only",
         "Russia and Japan only",
+        "Britain and France, later joined by the United States",
         "Greece and Rome only"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Said traces British and French dominance and later American involvement.",
       "section": "Historical context"
     },
@@ -311,10 +311,10 @@
       "options": [
         "A form of oral poetry",
         "A neutral linguistic classification",
-        "Underlying assumptions and deep structures of thought about the Orient",
-        "A public policy statement"
+        "A public policy statement",
+        "Underlying assumptions and deep structures of thought about the Orient"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Latent Orientalism refers to persistent underlying assumptions.",
       "section": "Core concepts"
     },
@@ -336,11 +336,11 @@
       "question": "Which Jane Austen novel does Said analyse in Culture and Imperialism?",
       "options": [
         "Persuasion",
-        "Pride and Prejudice",
         "Mansfield Park",
+        "Pride and Prejudice",
         "Emma"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Said relates Mansfield Park’s estate economy to the colonial plantation system.",
       "section": "Literary examples"
     },
@@ -348,12 +348,12 @@
       "id": 27,
       "question": "Which Conrad novel is central to discussions of imperial representation?",
       "options": [
-        "Heart of Darkness",
         "Lord Jim",
         "Nostromo",
+        "Heart of Darkness",
         "The Secret Agent"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Heart of Darkness is central to Said’s discussion of imperial narrative.",
       "section": "Literary examples"
     },
@@ -363,10 +363,10 @@
       "options": [
         "Culture and Imperialism",
         "The Question of Palestine",
-        "Beginnings: Intention and Method",
-        "Orientalism"
+        "Orientalism",
+        "Beginnings: Intention and Method"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Beginnings: Intention and Method was published in 1975.",
       "section": "Major works"
     },
@@ -388,11 +388,11 @@
       "question": "Which collection includes Said’s reflections on exile and identity?",
       "options": [
         "The Female Malady",
-        "Theory of Prose",
         "Reflections on Exile",
+        "Theory of Prose",
         "Faculty Towers"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Reflections on Exile and Other Essays appeared in 2000.",
       "section": "Major works"
     },
@@ -400,12 +400,12 @@
       "id": 31,
       "question": "Which book is a study of late style in music and culture?",
       "options": [
-        "On Late Style",
         "The World, the Text, and the Critic",
         "Orientalism",
+        "On Late Style",
         "Covering Islam"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "On Late Style was published posthumously in 2006.",
       "section": "Major works"
     },
@@ -415,10 +415,10 @@
       "options": [
         "All novels explicitly endorse colonialism",
         "Culture has no relation to power",
-        "Modern cultural forms are deeply entangled with imperial histories",
-        "Literature is independent of empire"
+        "Literature is independent of empire",
+        "Modern cultural forms are deeply entangled with imperial histories"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Said examines the cultural presence and contestation of empire.",
       "section": "Core concepts"
     },
@@ -440,11 +440,11 @@
       "question": "What does worldliness resist?",
       "options": [
         "Considering historical contexts",
-        "Analysing narrative form",
         "Treating literary texts as isolated from history and institutions",
+        "Analysing narrative form",
         "Reading texts closely"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Worldliness reconnects texts to material and institutional contexts.",
       "section": "Method"
     },
@@ -452,12 +452,12 @@
       "id": 35,
       "question": "Which academic field was Said associated with at Columbia University?",
       "options": [
-        "Comparative literature",
         "Phonetics",
         "Classical archaeology",
+        "Comparative literature",
         "Experimental psychology"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Said taught in Columbia’s Department of English and Comparative Literature.",
       "section": "Biography"
     },
@@ -467,10 +467,10 @@
       "options": [
         "Morphology of the Folktale",
         "How to Do Things with Words",
-        "The World, the Text, and the Critic",
-        "The Female Malady"
+        "The Female Malady",
+        "The World, the Text, and the Critic"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The collection explores criticism’s worldly and institutional dimensions.",
       "section": "Major works"
     },
@@ -492,11 +492,11 @@
       "question": "Which phrase best describes contrapuntal reading?",
       "options": [
         "Ignoring colonial history",
-        "Treating texts as self-contained structures",
         "Attending to multiple, intertwined histories within the same cultural text",
+        "Treating texts as self-contained structures",
         "Reading only for authorial intention"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Contrapuntal reading brings metropolitan and colonised histories into view together.",
       "section": "Method"
     },
@@ -504,12 +504,12 @@
       "id": 39,
       "question": "Which critique has been made of Orientalism?",
       "options": [
-        "Its broad account can understate differences among European traditions and forms of knowledge",
         "It ignores representation entirely",
         "It rejects historical analysis",
+        "Its broad account can understate differences among European traditions and forms of knowledge",
         "It is a theory of poetic metre"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "Critics have debated its scope and treatment of particular intellectual traditions.",
       "section": "Critical debates"
     },
@@ -519,10 +519,10 @@
       "options": [
         "I. A. Richards",
         "Viktor Shklovsky",
-        "Frantz Fanon",
-        "Cleanth Brooks"
+        "Cleanth Brooks",
+        "Frantz Fanon"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Fanon influenced postcolonial thought; Said’s approach also engages Foucault and Gramsci.",
       "section": "Comparative theory"
     },
@@ -544,11 +544,11 @@
       "question": "Which year did Culture and Imperialism appear?",
       "options": [
         "1981",
-        "2000",
         "1993",
+        "2000",
         "1978"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "The book was published in 1993.",
       "section": "Chronology"
     },
@@ -556,12 +556,12 @@
       "id": 43,
       "question": "Which year did The World, the Text, and the Critic appear?",
       "options": [
-        "1983",
         "1975",
         "1978",
+        "1983",
         "1993"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "The collection appeared in 1983.",
       "section": "Chronology"
     },
@@ -571,10 +571,10 @@
       "options": [
         "1983",
         "1993",
-        "1981",
-        "1975"
+        "1975",
+        "1981"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "Covering Islam appeared in 1981.",
       "section": "Chronology"
     },
@@ -596,11 +596,11 @@
       "question": "Which term describes Said’s critique of Western culture’s supposed autonomy from empire?",
       "options": [
         "Aesthetic distance",
-        "Textual autonomy",
         "Imperial culture",
+        "Textual autonomy",
         "Pure formalism"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Said traces imperial relations in canonical cultural works.",
       "section": "Core concepts"
     },
@@ -608,12 +608,12 @@
       "id": 47,
       "question": "What is the most accurate account of Said’s critical method?",
       "options": [
-        "Close textual reading combined with historical, political and institutional analysis",
         "Purely formal scansion",
         "Author biography alone",
+        "Close textual reading combined with historical, political and institutional analysis",
         "Statistical analysis without interpretation"
       ],
-      "answer": "A",
+      "answer": "C",
       "explanation": "His method brings literary form into relation with imperial history and discourse.",
       "section": "Method"
     },
@@ -623,10 +623,10 @@
       "options": [
         "Culture and Imperialism",
         "Beginnings",
-        "Representations of the Intellectual",
-        "Orientalism"
+        "Orientalism",
+        "Representations of the Intellectual"
       ],
-      "answer": "C",
+      "answer": "D",
       "explanation": "The book appeared in 1994 after the Reith Lectures.",
       "section": "Major works"
     },
@@ -648,13 +648,663 @@
       "question": "Which region’s colonial history is central to the political context of Said’s life and work?",
       "options": [
         "South Africa",
-        "Algeria",
         "Palestine",
+        "Algeria",
         "Ireland"
       ],
-      "answer": "C",
+      "answer": "B",
       "explanation": "Said’s Palestinian background and advocacy inform important parts of his public writing.",
       "section": "Biography"
+    },
+    {
+      "id": 51,
+      "question": "What is the full subtitle of the first edition of Orientalism (1978)?",
+      "options": [
+        "The Making of the Modern Middle East",
+        "Culture and the Imperial Encounter",
+        "Western Conceptions of the Orient",
+        "The Politics of Representation"
+      ],
+      "answer": "C",
+      "explanation": "The first edition carries the subtitle Western Conceptions of the Orient.",
+      "section": "Bibliography"
+    },
+    {
+      "id": 52,
+      "question": "Which scholar’s work on discourse and power is especially important to Said’s analysis of Orientalism?",
+      "options": [
+        "Jacques Derrida",
+        "Mikhail Bakhtin",
+        "Northrop Frye",
+        "Michel Foucault"
+      ],
+      "answer": "D",
+      "explanation": "Said draws on Foucault’s account of discourse and the relation between knowledge and power.",
+      "section": "Intellectual context"
+    },
+    {
+      "id": 53,
+      "question": "Which formulation best describes Orientalism in Said’s argument?",
+      "options": [
+        "A Western discourse that produces authoritative knowledge about the Orient and is tied to power",
+        "A neutral inventory of Eastern languages",
+        "A movement founded by Eastern writers to reject translation",
+        "A synonym for all travel writing"
+      ],
+      "answer": "A",
+      "explanation": "Orientalism is analysed as a system of representation and institutional knowledge linked to imperial relations.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 54,
+      "question": "What distinction does Said make between latent and manifest Orientalism?",
+      "options": [
+        "Latent concerns only poetry; manifest concerns only drama",
+        "Latent refers to durable underlying assumptions; manifest to explicit statements and representations",
+        "Latent is written by colonised people; manifest by historians",
+        "The terms distinguish two translation methods"
+      ],
+      "answer": "B",
+      "explanation": "Said uses the distinction to analyse persistent assumptions and their more explicit historical expressions.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 55,
+      "question": "Which countries receive particular attention in Said’s account of modern Orientalism?",
+      "options": [
+        "Spain and Portugal alone",
+        "Japan and China alone",
+        "Britain and France, with the United States becoming increasingly important",
+        "Norway and Sweden"
+      ],
+      "answer": "C",
+      "explanation": "Said traces British and French traditions and later American forms of Orientalism.",
+      "section": "Historical context"
+    },
+    {
+      "id": 56,
+      "question": "In the opening argument of Orientalism, the Orient is described as:",
+      "options": [
+        "A wholly imaginary place with no real geography",
+        "A region defined only by climate",
+        "A neutral category independent of history",
+        "A European construction that is also a place of European cultural and imperial engagement"
+      ],
+      "answer": "D",
+      "explanation": "Said insists on both the material geography and the representational construction of the Orient.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 57,
+      "question": "Which work extends Said’s analysis from Orientalism to the cultural formation of imperialism more broadly?",
+      "options": [
+        "Culture and Imperialism",
+        "Beginnings",
+        "The World, the Text, and the Critic",
+        "The Question of Palestine"
+      ],
+      "answer": "A",
+      "explanation": "Culture and Imperialism (1993) examines imperial relations in canonical cultural forms and narratives.",
+      "section": "Major works"
+    },
+    {
+      "id": 58,
+      "question": "In Culture and Imperialism, ‘contrapuntal reading’ asks critics to:",
+      "options": [
+        "Ignore historical context in favour of metre",
+        "Read metropolitan narratives alongside the colonial histories and voices they often marginalise",
+        "Read only the author’s letters",
+        "Replace literary analysis with plot summaries"
+      ],
+      "answer": "B",
+      "explanation": "Contrapuntal reading attends to overlapping histories and perspectives within cultural texts.",
+      "section": "Method"
+    },
+    {
+      "id": 59,
+      "question": "Which novel is discussed by Said in relation to the imperial geography of the British novel?",
+      "options": [
+        "Middlemarch",
+        "The Mill on the Floss",
+        "Mansfield Park",
+        "North and South"
+      ],
+      "answer": "C",
+      "explanation": "Said reads Austen’s Mansfield Park in relation to colonial wealth and the plantation economy.",
+      "section": "Literary applications"
+    },
+    {
+      "id": 60,
+      "question": "Which author’s Heart of Darkness is discussed in Culture and Imperialism?",
+      "options": [
+        "E. M. Forster",
+        "Rudyard Kipling",
+        "D. H. Lawrence",
+        "Joseph Conrad"
+      ],
+      "answer": "D",
+      "explanation": "Conrad’s novella is central to Said’s discussion of narrative, empire and representation.",
+      "section": "Literary applications"
+    },
+    {
+      "id": 61,
+      "question": "Which book by Said appeared in 1975 and examines the novel’s beginnings and narrative form?",
+      "options": [
+        "Beginnings: Intention and Method",
+        "The World, the Text, and the Critic",
+        "Covering Islam",
+        "Orientalism"
+      ],
+      "answer": "A",
+      "explanation": "Beginnings: Intention and Method was published in 1975.",
+      "section": "Major works"
+    },
+    {
+      "id": 62,
+      "question": "Which Said book is centrally concerned with the representation of Palestine and its political history?",
+      "options": [
+        "On Late Style",
+        "The Question of Palestine",
+        "Musical Elaborations",
+        "Beginnings"
+      ],
+      "answer": "B",
+      "explanation": "The Question of Palestine was published in 1979.",
+      "section": "Major works"
+    },
+    {
+      "id": 63,
+      "question": "Which volume collects essays on exile, identity and intellectual life?",
+      "options": [
+        "The Political Unconscious",
+        "The Anxiety of Influence",
+        "Reflections on Exile and Other Essays",
+        "The Location of Culture"
+      ],
+      "answer": "C",
+      "explanation": "Reflections on Exile and Other Essays gathers Said’s writing on exile and related themes.",
+      "section": "Major works"
+    },
+    {
+      "id": 64,
+      "question": "Which 1994 volume developed from Said’s Reith Lectures?",
+      "options": [
+        "Culture and Imperialism",
+        "Covering Islam",
+        "The Question of Palestine",
+        "Representations of the Intellectual"
+      ],
+      "answer": "D",
+      "explanation": "Representations of the Intellectual was published in 1994 and developed from the Reith Lectures.",
+      "section": "Major works"
+    },
+    {
+      "id": 65,
+      "question": "Which work studies the relationship between Western media representations and the political realities of Islam?",
+      "options": [
+        "Covering Islam",
+        "The World, the Text, and the Critic",
+        "Musical Elaborations",
+        "Beginnings"
+      ],
+      "answer": "A",
+      "explanation": "Covering Islam examines how Islam is represented in Western media and public discourse.",
+      "section": "Major works"
+    },
+    {
+      "id": 66,
+      "question": "Which 2006 posthumous book explores late style in music and culture?",
+      "options": [
+        "Orientalism",
+        "On Late Style",
+        "The Question of Palestine",
+        "Culture and Imperialism"
+      ],
+      "answer": "B",
+      "explanation": "On Late Style was published posthumously in 2006.",
+      "section": "Major works"
+    },
+    {
+      "id": 67,
+      "question": "What is the principal concern of ‘secular criticism’ in Said’s work?",
+      "options": [
+        "The rejection of all historical inquiry",
+        "A purely theological method",
+        "The critic’s worldly location and responsibility to question orthodoxies and authority",
+        "The separation of literature from institutions"
+      ],
+      "answer": "C",
+      "explanation": "Said’s secular criticism insists on worldly contexts and critical independence.",
+      "section": "Critical method"
+    },
+    {
+      "id": 68,
+      "question": "What does ‘worldliness’ emphasise in Said’s account of texts?",
+      "options": [
+        "Texts exist outside history",
+        "Only author intention matters",
+        "Literary works are independent of social relations",
+        "Texts are produced and circulate in material, historical and institutional worlds"
+      ],
+      "answer": "D",
+      "explanation": "Worldliness resists treating literary works as self-contained objects detached from history.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 69,
+      "question": "Which statement best describes Said’s relation to humanism?",
+      "options": [
+        "He defends a critical, historically aware humanism rather than a complacent universalism",
+        "He rejects every form of humanistic inquiry",
+        "He treats humanism as identical with imperialism",
+        "He argues that literature should avoid political questions"
+      ],
+      "answer": "A",
+      "explanation": "Said’s later work renews humanism as a practice of critical questioning and interpretation.",
+      "section": "Critical method"
+    },
+    {
+      "id": 70,
+      "question": "Which phrase is associated with Said’s critique of how knowledge is connected to authority?",
+      "options": [
+        "The objective correlative",
+        "Knowledge and power",
+        "Negative capability",
+        "The intentional fallacy"
+      ],
+      "answer": "B",
+      "explanation": "Said adapts discourse analysis to show how knowledge about the Orient is implicated in power.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 71,
+      "question": "The term ‘Orient’ in Said’s study primarily names:",
+      "options": [
+        "A fixed linguistic family",
+        "A single sovereign state",
+        "A representational category formed in relation to Europe’s historical self-definition",
+        "A genre of European drama"
+      ],
+      "answer": "C",
+      "explanation": "The Orient operates as an other against which Europe has constructed aspects of its identity.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 72,
+      "question": "Which discipline is included among the institutional sites through which Orientalism is produced?",
+      "options": [
+        "Only astrophysics",
+        "Only marine engineering",
+        "Only experimental psychology",
+        "Philology"
+      ],
+      "answer": "D",
+      "explanation": "Said discusses philology, scholarship, literature and other institutions in the production of Orientalist knowledge.",
+      "section": "Institutions"
+    },
+    {
+      "id": 73,
+      "question": "Which statement about Orientalism and individual prejudice is most accurate?",
+      "options": [
+        "Said analyses institutional and discursive systems, not merely personal stereotypes",
+        "Orientalism is only a list of offensive personal opinions",
+        "Orientalism has no relation to universities",
+        "Orientalism is a synonym for individual travel experience"
+      ],
+      "answer": "A",
+      "explanation": "The argument concerns durable structures of knowledge and representation as well as individual texts.",
+      "section": "Critical distinctions"
+    },
+    {
+      "id": 74,
+      "question": "Which work by Said is a collection of essays on literature and criticism published in 1983?",
+      "options": [
+        "Culture and Imperialism",
+        "The World, the Text, and the Critic",
+        "Orientalism",
+        "On Late Style"
+      ],
+      "answer": "B",
+      "explanation": "The World, the Text, and the Critic appeared in 1983.",
+      "section": "Major works"
+    },
+    {
+      "id": 75,
+      "question": "What does Said’s use of ‘discourse’ permit the critic to analyse?",
+      "options": [
+        "Only the dictionary definition of a word",
+        "Only a poem’s rhyme scheme",
+        "How statements, institutions and practices form an authorised field of knowledge",
+        "Only a character’s spoken dialogue"
+      ],
+      "answer": "C",
+      "explanation": "Discourse analysis links representation to systems that authorise and circulate knowledge.",
+      "section": "Method"
+    },
+    {
+      "id": 76,
+      "question": "Which historical relation is central to Said’s account of Orientalist scholarship?",
+      "options": [
+        "The relationship between Romanticism and industrial design alone",
+        "The history of Scandinavian folklore",
+        "The rise of American television after 1950",
+        "The relationship between European imperial expansion and the production of knowledge about the Orient"
+      ],
+      "answer": "D",
+      "explanation": "Said situates scholarly and cultural representations within the history of empire.",
+      "section": "Historical context"
+    },
+    {
+      "id": 77,
+      "question": "How does Said approach canonical European literature?",
+      "options": [
+        "He reads its aesthetic achievements together with the imperial histories that inform it",
+        "He dismisses every canonical work as propaganda",
+        "He excludes novels from political analysis",
+        "He interprets texts only through author biography"
+      ],
+      "answer": "A",
+      "explanation": "His method neither ignores literary form nor isolates it from imperial context.",
+      "section": "Method"
+    },
+    {
+      "id": 78,
+      "question": "Which novel by Austen is the focus of Said’s discussion of Antigua and the Bertram estate?",
+      "options": [
+        "Emma",
+        "Mansfield Park",
+        "Persuasion",
+        "Northanger Abbey"
+      ],
+      "answer": "B",
+      "explanation": "Said connects the novel’s estate economy with the colonial plantation system in Antigua.",
+      "section": "Literary applications"
+    },
+    {
+      "id": 79,
+      "question": "Which phrase best captures the aim of contrapuntal reading?",
+      "options": [
+        "To read a text without reference to any other history",
+        "To identify one universal allegory",
+        "To hear metropolitan and colonised histories together without collapsing their differences",
+        "To reduce a novel to a single political slogan"
+      ],
+      "answer": "C",
+      "explanation": "The method reads overlapping but unequal histories in relation to one another.",
+      "section": "Method"
+    },
+    {
+      "id": 80,
+      "question": "Which public role did Said repeatedly defend for the intellectual?",
+      "options": [
+        "Serving unquestioningly as an official spokesperson",
+        "Avoiding public issues entirely",
+        "Promoting only private aesthetic taste",
+        "Speaking truth to power and maintaining critical independence"
+      ],
+      "answer": "D",
+      "explanation": "Said’s lectures on intellectuals emphasise independence, criticism and public responsibility.",
+      "section": "Intellectual role"
+    },
+    {
+      "id": 81,
+      "question": "Which broadcaster delivered the Reith Lectures later published as Representations of the Intellectual?",
+      "options": [
+        "The BBC",
+        "Radio France",
+        "PBS",
+        "Deutsche Welle"
+      ],
+      "answer": "A",
+      "explanation": "Said delivered the 1993 BBC Reith Lectures.",
+      "section": "Chronology"
+    },
+    {
+      "id": 82,
+      "question": "Which concept describes the critic’s refusal to treat cultural authority as beyond question?",
+      "options": [
+        "Automatization",
+        "Secular criticism",
+        "Felicity",
+        "Gynocriticism"
+      ],
+      "answer": "B",
+      "explanation": "Secular criticism maintains scepticism towards orthodoxies and authoritative systems.",
+      "section": "Terminology"
+    },
+    {
+      "id": 83,
+      "question": "Which statement about Said’s Palestinian identity and public work is accurate?",
+      "options": [
+        "His scholarship avoids all political questions",
+        "His biography is unrelated to his public criticism",
+        "His writing includes sustained political engagement with Palestine and exile",
+        "He wrote only on medieval European theatre"
+      ],
+      "answer": "C",
+      "explanation": "Said’s Palestinian background and political commitments are important contexts for several works.",
+      "section": "Biography"
+    },
+    {
+      "id": 84,
+      "question": "Which term is most closely associated with Said’s analysis of the cultural effects of empire?",
+      "options": [
+        "Defamiliarisation",
+        "Speech act",
+        "Objective correlative",
+        "Imperial culture"
+      ],
+      "answer": "D",
+      "explanation": "Said explores how imperial relations shape cultural production and metropolitan narratives.",
+      "section": "Terminology"
+    },
+    {
+      "id": 85,
+      "question": "Which critical approach is not a defining feature of Said’s method?",
+      "options": [
+        "A strict formalism that excludes all historical and institutional context",
+        "Historical interpretation",
+        "Discourse analysis",
+        "Attention to narrative form"
+      ],
+      "answer": "A",
+      "explanation": "Said brings formal literary reading into relation with social and imperial histories.",
+      "section": "Method"
+    },
+    {
+      "id": 86,
+      "question": "How does Said distinguish his analysis from the claim that Orientalism is simply false information?",
+      "options": [
+        "He says every statement about the East is necessarily false",
+        "He argues that even apparently scholarly knowledge is shaped by institutions, authority and power",
+        "He treats Orientalism as merely a translation error",
+        "He argues that knowledge has no social conditions"
+      ],
+      "answer": "B",
+      "explanation": "The analysis concerns the conditions under which representations become authoritative.",
+      "section": "Critical distinctions"
+    },
+    {
+      "id": 87,
+      "question": "Which statement about Orientalism’s scope is most accurate?",
+      "options": [
+        "It studies only one British novel",
+        "It is limited to military history",
+        "It studies representations of the Orient across scholarship, literature, art and institutions",
+        "It is a handbook of Eastern languages"
+      ],
+      "answer": "C",
+      "explanation": "Said’s study is interdisciplinary and examines a wide range of cultural and scholarly materials.",
+      "section": "Scope"
+    },
+    {
+      "id": 88,
+      "question": "Which writer is associated with the phrase ‘the empire writes back’ rather than with Said’s own title?",
+      "options": [
+        "Said, Spivak and Bhabha as co-authors",
+        "Jakobson and Trubetzkoy",
+        "Propp and Shklovsky",
+        "Bill Ashcroft, Gareth Griffiths and Helen Tiffin"
+      ],
+      "answer": "D",
+      "explanation": "The Empire Writes Back is by Ashcroft, Griffiths and Tiffin; it should not be attributed to Said.",
+      "section": "Comparative bibliography"
+    },
+    {
+      "id": 89,
+      "question": "Which scholar’s work on colonial discourse is frequently read alongside Said’s Orientalism?",
+      "options": [
+        "Homi K. Bhabha",
+        "I. A. Richards",
+        "John Ruskin",
+        "J. L. Austin"
+      ],
+      "answer": "A",
+      "explanation": "Bhabha develops influential critiques of colonial discourse, stereotyping and ambivalence.",
+      "section": "Comparative theory"
+    },
+    {
+      "id": 90,
+      "question": "Which phrase best describes Said’s method in Culture and Imperialism?",
+      "options": [
+        "A purely stylistic study of metre",
+        "A contrapuntal reading of metropolitan culture and imperial history",
+        "A taxonomy of folktale functions",
+        "A philosophical analysis of ordinary language"
+      ],
+      "answer": "B",
+      "explanation": "The book connects canonical culture with histories of imperial expansion and resistance.",
+      "section": "Method"
+    },
+    {
+      "id": 91,
+      "question": "What is the role of resistance in Said’s account of imperial culture?",
+      "options": [
+        "Resistance is excluded from cultural history",
+        "Resistance is identical to metropolitan nostalgia",
+        "Imperial narratives must be read alongside the histories and voices of resistance they obscure",
+        "Resistance appears only as a formal rhyme scheme"
+      ],
+      "answer": "C",
+      "explanation": "Said’s contrapuntal method seeks to restore attention to resistant histories and perspectives.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 92,
+      "question": "Which literary critic and novelist is a key reference in Said’s account of the intellectual?",
+      "options": [
+        "Viktor Shklovsky",
+        "John Crowe Ransom",
+        "William Empson",
+        "Antonio Gramsci"
+      ],
+      "answer": "D",
+      "explanation": "Said draws on Gramsci’s distinctions among intellectuals and on his account of civil and political society.",
+      "section": "Intellectual context"
+    },
+    {
+      "id": 93,
+      "question": "Which distinction from Gramsci is relevant to Said’s analysis of civil society and political society?",
+      "options": [
+        "Hegemony and coercion",
+        "Fabula and syuzhet",
+        "Langue and parole",
+        "Locution and illocution"
+      ],
+      "answer": "A",
+      "explanation": "Said draws on Gramscian ideas to analyse institutions, consent and power.",
+      "section": "Comparative theory"
+    },
+    {
+      "id": 94,
+      "question": "Which title is associated with Said’s 1996 study of music and musical interpretation?",
+      "options": [
+        "The Music of the Spheres",
+        "Musical Elaborations",
+        "The Poetics of Music",
+        "The World, the Text, and the Critic"
+      ],
+      "answer": "B",
+      "explanation": "Musical Elaborations appeared in 1991, a collection based on the 1980 Reith Lectures; the 1996 option would be inaccurate.",
+      "section": "Bibliography"
+    },
+    {
+      "id": 95,
+      "question": "What is the most accurate statement about the publication date of Musical Elaborations?",
+      "options": [
+        "It was first published in 1978",
+        "It appeared in 2003",
+        "It was published in 1991",
+        "It was published in 2010"
+      ],
+      "answer": "C",
+      "explanation": "Musical Elaborations was published in 1991; bibliographic dates should be checked against the edition.",
+      "section": "Chronology"
+    },
+    {
+      "id": 96,
+      "question": "Which term is most relevant to Said’s analysis of how the Orient is made available as an object of study?",
+      "options": [
+        "Spondee",
+        "Anagnorisis",
+        "Objective correlative",
+        "Representation"
+      ],
+      "answer": "D",
+      "explanation": "Representation is central to how the Orient becomes intelligible within Orientalist discourse.",
+      "section": "Terminology"
+    },
+    {
+      "id": 97,
+      "question": "Which criticism is most often raised about Orientalism in scholarly debate?",
+      "options": [
+        "That its broad account can risk flattening differences among European traditions and historical settings",
+        "That it ignores the relation between knowledge and power",
+        "That it analyses too many individual authors",
+        "That it is a manual of phonetic transcription"
+      ],
+      "answer": "A",
+      "explanation": "Debates include the scope and internal differentiation of the category Orientalism.",
+      "section": "Critical debates"
+    },
+    {
+      "id": 98,
+      "question": "Which response best reflects Said’s own method when reading a text with imperial references?",
+      "options": [
+        "Assume the text has one fixed political meaning",
+        "Examine form, narrative authority, historical setting and the political relations implied or obscured",
+        "Ignore the text’s language",
+        "Replace reading with a biographical timeline"
+      ],
+      "answer": "B",
+      "explanation": "Said’s method integrates close reading with historical and institutional inquiry.",
+      "section": "Exam application"
+    },
+    {
+      "id": 99,
+      "question": "Which statement distinguishes ‘worldliness’ from a self-contained view of literature?",
+      "options": [
+        "Worldliness means a text has no formal features",
+        "Worldliness limits criticism to tourism writing",
+        "Worldliness places texts in the material circumstances of production, circulation and reception",
+        "Worldliness rejects history"
+      ],
+      "answer": "C",
+      "explanation": "The concept insists on the worldly existence and effects of texts.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 100,
+      "question": "What does Said’s concept of exile illuminate in his criticism?",
+      "options": [
+        "The claim that exile always guarantees objectivity",
+        "A purely geographical map of literary centres",
+        "A theory of poetic metre",
+        "The dislocations and critical possibilities associated with distance, belonging and identity"
+      ],
+      "answer": "D",
+      "explanation": "Said explores exile as a lived condition and a perspective on identity and intellectual life.",
+      "section": "Core concepts"
     }
   ]
 }
