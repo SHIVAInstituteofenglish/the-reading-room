@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A daily reading ritual from SHIVA Institute of English: one literary passage, one advanced word and one thoughtful question in a shareable card.">
+<title>Daily Reading Ritual | The Reading Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#17283d;--navy2:#263e56;--gold:#c5a66b;--paper:#f7f1e6;--ink:#292521;--muted:#6d625b;--line:#dfd2bd;--wine:#6d2638}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "DM Sans",Arial,sans-serif}.wrap{width:min(960px,92%);margin:auto}
+header{padding:17px 0;background:#fbf7ef;border-bottom:1px solid var(--line)}header a{color:var(--wine);text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.hero{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:48px 0}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}.hero h1{font:500 clamp(36px,6vw,56px)/1.1 "Playfair Display",Georgia,serif;margin:8px 0}.hero p{max-width:690px;color:#e2e8ef;margin:0}
+main{padding:36px 0 60px}.date-line{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 14px}
+.share-card{position:relative;overflow:hidden;background:#fffdf8;border:1px solid #d8c7a8;border-radius:16px;box-shadow:0 15px 38px rgba(42,34,26,.11);padding:clamp(22px,5vw,44px);max-width:760px;margin:auto}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:15px}.brand{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--wine);font-weight:700}.issue{font-size:11px;color:#90764b}
+.part{padding:22px 0 18px;border-bottom:1px solid #eadfce}.part:last-of-type{border:0;padding-bottom:8px}.label{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#987644;font-weight:700}
+.passage{font:500 clamp(22px,3.4vw,30px)/1.45 "Playfair Display",Georgia,serif;color:var(--navy);margin:10px 0}.attribution{font-size:12px;color:var(--muted)}
+.word{font:600 27px "Playfair Display",Georgia,serif;color:var(--wine);margin:7px 0 2px}.definition{margin:0;color:#51483f}.example{font-size:13px;color:var(--muted);font-style:italic;margin:7px 0 0}
+.question{font:500 20px/1.45 "Playfair Display",Georgia,serif;margin:9px 0 2px;color:var(--ink)}
+.card-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px;margin-top:16px;color:#7a6b5b;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px auto 0}.btn{border:0;border-radius:6px;padding:12px 18px;background:var(--wine);color:#fff;font:600 13px "DM Sans",Arial,sans-serif;cursor:pointer;text-decoration:none}.btn.secondary{background:#fffdf8;color:var(--wine);border:1px solid var(--line)}.hint{text-align:center;color:var(--muted);font-size:12px;margin:12px auto;max-width:650px}
+.prompt{max-width:760px;margin:30px auto 0;padding:18px 20px;background:#eee5d8;border-left:4px solid var(--gold);color:#51483f;border-radius:0 8px 8px 0}
+footer{background:#302725;color:#f7f1e6;text-align:center;padding:24px 0;font-size:12px}
+@media(max-width:560px){.card-top{align-items:flex-start;flex-direction:column}.card-footer{font-size:10px}}
+</style></head>
+<body>
+<header><div class="wrap"><a href="index.html">SHIVA Institute of English · The Reading Room</a></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">Read · Reflect · Respond</div><h1>The Daily Reading Ritual</h1><p>One passage. One word. One question. Take a few quiet minutes to read closely, grow your vocabulary and think beyond the page.</p></div></section>
+<main class="wrap">
+<div class="date-line"><span id="today-label">TODAY'S READING</span><span> A small daily habit for thoughtful readers</span></div>
+<article class="share-card" id="daily-card" aria-live="polite">
+<div class="card-top"><div class="brand">The Reading Room · SHIVA Institute of English</div><div class="issue" id="day-number">DAILY READING</div></div>
+<section class="part"><div class="label">01 · The passage</div><blockquote class="passage" id="passage"></blockquote><div class="attribution" id="attribution"></div></section>
+<section class="part"><div class="label">02 · The word</div><div class="word" id="word"></div><p class="definition" id="definition"></p><p class="example" id="example"></p></section>
+<section class="part"><div class="label">03 · The question</div><p class="question" id="question"></p></section>
+<div class="card-footer"><span>Read closely · Think deeply</span><span>Read · Reflect · Research · Excel</span></div>
+</article>
+<div class="actions"><button class="btn" id="share-button" type="button">Share today's card ↗</button><button class="btn secondary" id="copy-button" type="button">Copy reading text</button><button class="btn secondary" id="next-button" type="button">Preview another day</button></div>
+<p class="hint" id="share-status" role="status">Share the card with a classmate or reading group. The daily selection changes automatically.</p>
+<div class="prompt"><strong>A three-minute ritual:</strong> Read the passage twice. Use the word in an original sentence. Write a two- or three-line response to the question.</div>
+</main>
+<footer><div class="wrap">The Reading Room · SHIVA Institute of English</div></footer>
+<script>
+(function(){
+const readings=[
+{passage:"“I declare after all there is no enjoyment like reading!”",author:"Jane Austen, Pride and Prejudice (1813), Chapter 11",word:"discernment",definition:"The ability to judge well; perceptive understanding.",example:"Example: Literary discernment helps us notice irony beneath praise.",question:"When does reading become more than enjoyment and turn into a way of understanding people?"},
+{passage:"“There is nothing either good or bad, but thinking makes it so.”",author:"William Shakespeare, Hamlet, Act 2, Scene 2",word:"equivocal",definition:"Open to more than one interpretation; deliberately ambiguous.",example:"Example: His equivocal reply left the central question unresolved.",question:"Does our interpretation of an event reveal more about the event or about the interpreter?"},
+{passage:"“Our doubts are traitors, and make us lose the good we oft might win, by fearing to attempt.”",author:"William Shakespeare, Measure for Measure, Act 1, Scene 4",word:"temerity",definition:"Reckless boldness; daring that may ignore risk or good judgement.",example:"Example: Her temerity challenged the rules but unsettled her allies.",question:"Where is the boundary between courageous action and reckless temerity?"},
+{passage:"“The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.”",author:"Jane Austen, Northanger Abbey (1817), Chapter 14",word:"aesthetic",definition:"Concerned with beauty, artistic form or the experience of art.",example:"Example: The novel's aesthetic choices shape its moral atmosphere.",question:"Can a work of art be aesthetically powerful while expressing uncomfortable ideas?"},
+{passage:"“I am no bird; and no net ensnares me: I am a free human being with an independent will.”",author:"Charlotte Brontë, Jane Eyre (1847), Chapter 23",word:"autonomy",definition:"The capacity or right to govern oneself; independence of thought or action.",example:"Example: Jane insists on emotional autonomy as well as personal dignity.",question:"What conditions make genuine personal autonomy possible?"},
+{passage:"“The woods are lovely, dark and deep, / But I have promises to keep.”",author:"Robert Frost, “Stopping by Woods on a Snowy Evening” (1923)",word:"obligation",definition:"A duty or commitment that one is morally or legally bound to fulfil.",example:"Example: The speaker weighs the attraction of rest against obligation.",question:"Can fulfilling an obligation also be an act of freedom?"},
+{passage:"“Hope is the thing with feathers — / That perches in the soul —”",author:"Emily Dickinson, Poem 314 (often titled “Hope is the thing with feathers”)",word:"resilience",definition:"The ability to recover, adapt or continue under difficulty.",example:"Example: The image presents hope as a resilient inner presence.",question:"Is resilience simply endurance, or does it also involve imagination and change?"}
+];
+const day=Math.floor(Date.now()/86400000), todayIndex=((day%readings.length)+readings.length)%readings.length;
+let current=todayIndex;
+const el=id=>document.getElementById(id);
+function render(index){current=(index+readings.length)%readings.length;const r=readings[current];el("passage").textContent=r.passage;el("attribution").textContent="— "+r.author;el("word").textContent=r.word;el("definition").textContent=r.definition;el("example").textContent=r.example;el("question").textContent=r.question;el("day-number").textContent="READING "+String(current+1).padStart(2,"0")+" / 07";el("today-label").textContent=current===todayIndex?"TODAY'S READING":"DAILY READING PREVIEW";el("share-status").textContent=current===todayIndex?"Today's selection is ready to share.":"Preview mode: the live daily selection remains unchanged."; }
+function shareText(){const r=readings[current];return "THE DAILY READING RITUAL · SHIVA INSTITUTE OF ENGLISH\n\nPASSAGE\n"+r.passage+"\n"+r.author+"\n\nWORD · "+r.word+"\n"+r.definition+"\n"+r.example+"\n\nQUESTION\n"+r.question+"\n\nThe Reading Room · Read · Reflect · Research · Excel\n"+location.href;}
+el("share-button").addEventListener("click",async function(){const data={title:"The Daily Reading Ritual · The Reading Room",text:shareText(),url:location.href};try{if(navigator.share){await navigator.share(data);el("share-status").textContent="Share sheet opened."; }else{await navigator.clipboard.writeText(shareText());el("share-status").textContent="Reading card text copied. Paste it into your class group or social post.";}}catch(e){if(e.name!=="AbortError")el("share-status").textContent="Sharing is unavailable here. Use Copy reading text instead."; }});
+el("copy-button").addEventListener("click",async function(){try{await navigator.clipboard.writeText(shareText());el("share-status").textContent="Reading card text copied to clipboard.";}catch(e){el("share-status").textContent="Clipboard access is unavailable in this browser. You can select and copy the card text."; }});
+el("next-button").addEventListener("click",function(){render(current+1);});
+render(todayIndex);
+})();
+</script>
+</body></html>

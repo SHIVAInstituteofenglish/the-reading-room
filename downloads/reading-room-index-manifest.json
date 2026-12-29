@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-24T14:19:55.759161+00:00",
-  "commit": "c779128806ccc62ae021f3bc974de3290622c304",
-  "html_pages_scanned": 1260,
-  "question_blocks_extracted": 1262,
+  "generated_utc": "2026-12-29T07:35:36.510749+00:00",
+  "commit": "8986d75b8073a856d0a34e1c9ae9368074a1efd1",
+  "html_pages_scanned": 1290,
+  "question_blocks_extracted": 1312,
   "pages": [
     {
       "path": "writers-works-encyclopedia/american-writers-visual-index.html",
@@ -3479,6 +3479,36 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/units/unit-08-literary-criticism.html",
+      "title": "Paper 2 Unit 8: Literary Criticism | SHIVA Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Literary Criticism",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-09-literary-theory.html",
+      "title": "Paper 2 Unit 9: Literary Theory | SHIVA Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Literary Theory",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
       "path": "literary-criticism/paul-de-man.html",
       "title": "Paul de Man | Literary Criticism & Theory | SHIVA Institute of English",
       "period": "Criticism, Theory & Linguistics",
@@ -3872,6 +3902,26 @@
         "1.4 A quick chronology",
         "Test Your Knowledge: 100 MCQs",
         "1.5 Examination strategy"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-08-literary-criticism-50-question-test.html",
+      "title": "Unit 8 Literary Criticism · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Literary Criticism",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-09-literary-theory-50-question-test.html",
+      "title": "Unit 9 Literary Theory · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Literary Theory",
+        "Your result"
       ]
     },
     {
@@ -7822,7 +7872,7 @@
       "publication_year": 2005,
       "headings": [
         "December 2005 — Paper II",
-        "50 questions · 75 minutes · 98 scored marks",
+        "50 questions · 75 minutes · 100 paper marks (98 scoreable after Q27 is withdrawn)",
         "Results"
       ]
     },
@@ -7838,6 +7888,20 @@
         "Q38 · Question wording defective",
         "50 questions · 75 minutes · 98 scored marks",
         "Results"
+      ]
+    },
+    {
+      "path": "ugc-net-english-december-2005-paper-ii-solved.html",
+      "title": "UGC NET/JRF English December 2005 Paper II — Solved | SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 2005,
+      "headings": [
+        "UGC NET/JRF English Paper II · December 2005",
+        "Solved questions",
+        "Question navigator",
+        "Question types",
+        "Answer marks",
+        "Exam format"
       ]
     },
     {
@@ -8257,6 +8321,15 @@
         "Part I · General Paper (Paper I)",
         "Part II · UGC NET English (Paper II)",
         "Answer-key and source notes"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/day1-50-important-mcqs.html",
+      "title": "50 Important UGC NET English MCQs | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET English: 50 Important MCQs"
       ]
     },
     {
@@ -12124,6 +12197,15 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/master-mock-test-100-questions.html",
+      "title": "UGC NET English Master Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET English — Master Mock Test"
+      ]
+    },
+    {
       "path": "literary-history/examinations/index.html",
       "title": "UGC NET English Test Centre",
       "period": "Outside identified UGC NET English syllabus — exclude",
@@ -12132,6 +12214,76 @@
         "Chronology Test Centre",
         "Choose your test",
         "Practice rules"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/full-grand-mock-test-150-questions.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Full Grand Mock Examination"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-02.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 2"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-03.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 3"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-04.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 4"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-05.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 5"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-test-06.html",
+      "title": "UGC NET Full Grand Mock Test · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Examination 6"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/grand-mock-series.html",
+      "title": "UGC NET Grand Mock Series · SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET · Grand Mock Series",
+        "Full Grand Mock Examination",
+        "Drama and Poetry Focus",
+        "Fiction and Non-Fictional Prose",
+        "Language and English in India",
+        "Cultural Studies and Literary Criticism",
+        "Literary Theory and Research Methods",
+        "Advanced Integrated Mock"
       ]
     },
     {
@@ -12228,6 +12380,42 @@
         "June 2012",
         "2004 to 2011",
         "December 2011"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/index.html",
+      "title": "UGC NET/JRF English · Master Contents | SHIVA Reading Room",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "UGC NET/JRF English",
+        "Master contents · Study in this order",
+        "50 Important UGC NET English MCQs",
+        "UGC NET English Literature",
+        "Paper II syllabus units · in sequence",
+        "Authors from British Literature",
+        "British literature · Genre-wise directory",
+        "Non-British Authors of English Literature",
+        "Non-British English literature · Genre-wise directory",
+        "Indian English Authors",
+        "Indian English literature · Genre-wise directory",
+        "Linguistics",
+        "UGC NET Paper I · All 10 Topics",
+        "English Grammar · Detailed Topic Sequence",
+        "Mock Examination Lists",
+        "Paper II · Ten unit-wise mock tests",
+        "Full-length and combined examinations",
+        "UGC NET/JRF Previous-Year Questions · Year-wise",
+        "Return to the Reading Room"
+      ]
+    },
+    {
+      "path": "ugc-net-paper-2-course/modules/index.html",
+      "title": "UGC NET/JRF English · Paper 2 Revision Notes | SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": null,
+      "headings": [
+        "Revision Notes"
       ]
     },
     {
@@ -20959,6 +21147,66 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/units/unit-01-drama.html",
+      "title": "Paper 2 Unit 1: Drama | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Drama",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-02-poetry.html",
+      "title": "Paper 2 Unit 2: Poetry | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Poetry",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-03-fiction-short-story.html",
+      "title": "Paper 2 Unit 3: Fiction and Short Story | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Fiction and Short Story",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-04-non-fictional-prose.html",
+      "title": "Paper 2 Unit 4: Non-Fictional Prose | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Non-Fictional Prose",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
       "path": "prose-reading-room/jane-austen/persuasion-chapter-guide.html",
       "title": "Persuasion — Chapter-by-Chapter Guide | SHIVA Reading Room",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
@@ -21737,6 +21985,46 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/units/unit-01-drama-50-question-test.html",
+      "title": "Unit 1 Drama · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Drama and Theatre",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-02-poetry-50-question-test.html",
+      "title": "Unit 2 Poetry · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Poetry and Prosody",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-03-fiction-short-story-50-question-test.html",
+      "title": "Unit 3 Fiction and Short Story · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Fiction and Short Story",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-04-non-fictional-prose-50-question-test.html",
+      "title": "Unit 4 Non-Fictional Prose · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
+      "publication_year": null,
+      "headings": [
+        "Non-Fictional Prose",
+        "Your result"
+      ]
+    },
+    {
       "path": "teachers/phrasal-verbs-game-play/index.html",
       "title": "Up, Off or Out? | SHIVA Institute of English",
       "period": "UGC NET English Syllabus — Drama, Poetry, Fiction, Short Story & Non-Fictional Prose",
@@ -22318,6 +22606,51 @@
       ]
     },
     {
+      "path": "ugc-net-jrf-english/units/unit-10-research-methods.html",
+      "title": "Paper 2 Unit 10: Research Methods | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "Research Methods",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-06-english-in-india.html",
+      "title": "Paper 2 Unit 6: English in India | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "English in India",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-07-cultural-studies.html",
+      "title": "Paper 2 Unit 7: Cultural Studies | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "Cultural Studies",
+        "1. Unit learning pathway",
+        "2. Illustrated chronology and topic map",
+        "3. Detailed notes and chapter library",
+        "4. Core syllabus checklist",
+        "5. Practice questions and mock assessments",
+        "6. Previous-year questions and trend analysis"
+      ]
+    },
+    {
       "path": "research-methodology-topic-15.html",
       "title": "Research and Publication Ethics | Research Methodology | SHIVA Institute of English",
       "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
@@ -22596,6 +22929,36 @@
         "MLA (Modern Language Association)",
         "APA (American Psychological Association)",
         "Chicago"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-10-research-methods-50-question-test.html",
+      "title": "Unit 10 Research Methods · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "Research Methods",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-06-english-in-india-50-question-test.html",
+      "title": "Unit 6 English in India · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "English in India",
+        "Your result"
+      ]
+    },
+    {
+      "path": "ugc-net-jrf-english/units/unit-07-cultural-studies-50-question-test.html",
+      "title": "Unit 7 Cultural Studies · 50-Question Practice Test | SHIVA Reading Room",
+      "period": "UGC NET English Syllabus — Language, English in India, Cultural Studies, Criticism, Theory & Research",
+      "publication_year": null,
+      "headings": [
+        "Cultural Studies",
+        "Your result"
       ]
     },
     {

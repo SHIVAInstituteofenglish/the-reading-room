@@ -1,0 +1,1651 @@
+[
+  {
+    "id": 1,
+    "date": "19 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Choose the combination",
+    "stem": "Identify the disadvantages of open ended questions in survey research.",
+    "statements": [
+      "A. The questions do not suggest certain kinds of answer to respondents.",
+      "B. They are time consuming for interviewers to administer.",
+      "C. They require greater effort from respondents."
+    ],
+    "options": [
+      "A. (A) and (B) Only",
+      "B. (B) and (C) Only",
+      "C. (A) and (C) Only",
+      "D. (A), (B) and (C)"
+    ],
+    "answer": "B",
+    "explanation": "Statements B and C are disadvantages: open responses take longer to administer, record and analyse, and respondents must formulate answers themselves. A is an advantage because open-ended questions do not constrain respondents to predetermined answers."
+  },
+  {
+    "id": 2,
+    "date": "19 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Choose the combination",
+    "stem": "In a reference written in APA style, arrange the information pertaining to the reference in correct order.",
+    "statements": [
+      "A. DOI number",
+      "B. Volume number",
+      "C. Name of author",
+      "D. Title of the article"
+    ],
+    "options": [
+      "A. (A), (B), (C), (D)",
+      "B. (B), (A), (C), (D)",
+      "C. (D), (C), (B), (A)",
+      "D. (C), (D), (B), (A)"
+    ],
+    "answer": "D",
+    "explanation": "The journal-article reference sequence is author, year, article title, journal title, volume(issue), page range, and DOI (when available). Among the listed elements, author → article title → volume → DOI is the correct relative order."
+  },
+  {
+    "id": 3,
+    "date": "19 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Single answer",
+    "stem": "A research study is said to have heuristic value if:",
+    "statements": [
+      "A. It leads to no further research",
+      "B. It generates more research",
+      "C. Its results lack consistency",
+      "D. Its results lack validity"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Heuristic value means that a study stimulates further inquiry: it opens up new questions, hypotheses, methods or lines of investigation."
+  },
+  {
+    "id": 4,
+    "date": "19 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "An entrance examination awards 1 mark for each correct answer and deducts 0.25 marks for each incorrect answer. The number of marks scored by candidates is an example of:",
+    "statements": [
+      "A. Nominal variable",
+      "B. Discrete variable",
+      "C. Ordinal variable",
+      "D. Continuous variable"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "The score is obtained from a countable set of possible values determined by the scoring increments (multiples of 0.25). It is therefore discrete, even though it is numerical."
+  },
+  {
+    "id": 5,
+    "date": "19 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Two statements",
+    "stem": "Statement I: Medical research usually involves pain or distress in animals. Statement II: Psychological research is usually benign and may involve little, if any, discomfort for the animals. Is each statement true?",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "The item contrasts potentially invasive medical procedures with many behavioural/psychological studies that may involve little discomfort. This is a broad generalisation, not a guarantee: all animal research must undergo ethical review and minimise pain and distress."
+  },
+  {
+    "id": 6,
+    "date": "14 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Choose the combination",
+    "stem": "Identify the software used for detecting plagiarism.",
+    "statements": [
+      "A. Mendeley",
+      "B. Turnitin",
+      "C. Compiler",
+      "D. iThenticate"
+    ],
+    "options": [
+      "A. (A) and (B) Only",
+      "B. (A), (B) and (C) Only",
+      "C. (A), (B) and (D) Only",
+      "D. (B) and (D) Only"
+    ],
+    "answer": "D",
+    "explanation": "Turnitin and iThenticate compare submitted text against databases and sources to identify textual similarity. Mendeley is a reference manager; a compiler translates source code."
+  },
+  {
+    "id": 7,
+    "date": "14 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "Which approach to the analysis of content is based on the study of signs?",
+    "statements": [
+      "A. Semiotics",
+      "B. Ethnography",
+      "C. Content Analysis",
+      "D. Quantitative Research"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "Semiotics studies signs, sign systems and the processes through which signs produce meaning. It can be applied to words, images, gestures, media and cultural texts."
+  },
+  {
+    "id": 8,
+    "date": "14 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Choose the combination",
+    "stem": "Arrange the following in the correct sequence according to APA style of referencing: A. Title of the research article; B. Year of publication; C. Name of journal; D. Name of author.",
+    "statements": [
+      "A. (A), (B), (C), (D)",
+      "B. (A), (C), (D), (B)",
+      "C. (D), (A), (C), (B)",
+      "D. (D), (B), (A), (C)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "APA journal-article references begin with author, followed by year in parentheses, article title, and journal title. Volume, issue, pages and DOI follow."
+  },
+  {
+    "id": 9,
+    "date": "14 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "If you wish to test whether a population mean is lower than some hypothesized value, you would apply:",
+    "statements": [
+      "A. One-tailed test",
+      "B. Two-tailed test",
+      "C. Half-tailed test",
+      "D. Three-tailed test"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "The alternative hypothesis is directional (μ < μ₀), so the rejection region lies in the lower tail. This is a one-tailed, specifically left-tailed, test."
+  },
+  {
+    "id": 10,
+    "date": "14 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Single answer",
+    "stem": "Which of the following correctly represents the meaning of the abbreviation “ante” used in academic writing?",
+    "statements": [
+      "A. Anonymous",
+      "B. Before",
+      "C. After",
+      "D. And others"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Ante is Latin for “before.” In academic and legal contexts it can direct the reader to an earlier passage or reference."
+  },
+  {
+    "id": 11,
+    "date": "14 December 2023",
+    "shift": "Shift 1",
+    "number": 11,
+    "type": "Choose the combination",
+    "stem": "Identify the software useful for statistical analysis of data generated in a research study.",
+    "statements": [
+      "A. SPSS",
+      "B. iThenticate",
+      "C. MINITAB",
+      "D. R"
+    ],
+    "options": [
+      "A. (A), (B) and (C) Only",
+      "B. (B), (C) and (D) Only",
+      "C. (A), (C) and (D) Only",
+      "D. (A), (B) and (D) Only"
+    ],
+    "answer": "C",
+    "explanation": "SPSS, MINITAB and R are statistical-analysis environments. iThenticate is a text-similarity checking service, not statistical-analysis software."
+  },
+  {
+    "id": 12,
+    "date": "14 December 2023",
+    "shift": "Shift 1",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "Statement I: Quantitative content analysis in social-science research is a very transparent research method. Statement II: Quantitative content analysis is often referred to as an obtrusive method. Choose the correct answer.",
+    "statements": [
+      "A. Both Statement I and Statement II are true",
+      "B. Both Statement I and Statement II are false",
+      "C. Statement I is true but Statement II is false",
+      "D. Statement I is false but Statement II is true"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Content analysis can be transparent because coding rules and procedures can be made explicit and replicable. It is commonly described as unobtrusive because researchers analyse existing communications without directly intervening in the setting."
+  },
+  {
+    "id": 13,
+    "date": "14 December 2023",
+    "shift": "Shift 1",
+    "number": 13,
+    "type": "Single answer",
+    "stem": "In the context of a published research article, DOI stands for:",
+    "statements": [
+      "A. Data Object Integration",
+      "B. Digital Object Identifier",
+      "C. Data Object Interface",
+      "D. Digital Object Interface"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "DOI means Digital Object Identifier: a persistent identifier that provides a stable way to identify and locate a digital scholarly object."
+  },
+  {
+    "id": 14,
+    "date": "14 December 2023",
+    "shift": "Shift 1",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "Which measure is useful for commenting upon the degree of asymmetry in a statistical distribution?",
+    "statements": [
+      "A. Central tendency",
+      "B. Dispersion",
+      "C. Kurtosis",
+      "D. Skewness"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Skewness measures the asymmetry of a distribution. Kurtosis concerns tail weight/peakedness; central tendency and dispersion describe other distributional properties."
+  },
+  {
+    "id": 15,
+    "date": "14 December 2023",
+    "shift": "Shift 1",
+    "number": 15,
+    "type": "Single answer",
+    "stem": "Which of the following correctly represents the meaning of the abbreviation “vide” used in academic writing?",
+    "statements": [
+      "A. Against",
+      "B. Width",
+      "C. Refer to / see",
+      "D. Namely"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Vide is Latin for “see.” It directs readers to another source or passage for further information."
+  },
+  {
+    "id": 16,
+    "date": "13 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Two statements",
+    "stem": "Statement I: In cross-sectional research, a researcher studies the same population over time. Statement II: In a retrospective study, a researcher relies on people's memories and recollections of the past.",
+    "statements": [
+      "A. Both Statement I and Statement II are true",
+      "B. Both Statement I and Statement II are false",
+      "C. Statement I is true but Statement II is false",
+      "D. Statement I is false but Statement II is true"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Cross-sectional research examines a population or sample at one point/period, rather than following it over time. Retrospective studies look back at past events, often using records or participants' recall."
+  },
+  {
+    "id": 17,
+    "date": "13 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "In naturalistic observation, recording dichotomously whether a behaviour occurs or does not occur constitutes:",
+    "statements": [
+      "A. Cluster sampling",
+      "B. Time-interval sampling",
+      "C. One/zero sampling",
+      "D. Continuous real-time sampling"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "One/zero sampling records the presence of a behaviour as 1 and its absence as 0 during the specified observation unit."
+  },
+  {
+    "id": 18,
+    "date": "13 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Two statements",
+    "stem": "Statement I: Under UGC Regulations 2018 on plagiarism, higher-education authorities cannot take suo motu notice of plagiarism. Statement II: Plagiarism is taking another person's work or idea and passing it off as one's own.",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "The regulation provides for an HEI to take suo motu notice or act on a complaint, so Statement I is false. Statement II gives the standard meaning of plagiarism and is true."
+  },
+  {
+    "id": 19,
+    "date": "13 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Choose the combination",
+    "stem": "For a perfect normal distribution, the median would be equal to which measures? A. Second quartile; B. Mean; C. 50th percentile; D. Mode; E. Fifth decile.",
+    "statements": [
+      "A. (A), (B) and (C) only",
+      "B. (A), (B) and (D) only",
+      "C. (A), (B), (C) and (D)",
+      "D. (A), (B), (C), (D) and (E)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "In a perfectly normal distribution, mean = median = mode. The median is also the second quartile, 50th percentile and fifth decile; therefore all five descriptions apply."
+  },
+  {
+    "id": 20,
+    "date": "13 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Choose the combination",
+    "stem": "For which p-values is a null hypothesis likely to be rejected at the 5% significance level? The supplied option A reads “0.38 or 2%”; B is 38%; C is 2%; D is 0.46.",
+    "statements": [
+      "A. (A) and (B) only",
+      "B. (A) and (C) only",
+      "C. (B) and (C) only",
+      "D. (B) and (D) only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "A p-value below 0.05 is statistically significant at the 5% level. The 2% value qualifies; 38% and 0.46 do not. The source transcription of item A (“0.38 or 2%”) is ambiguous, so the intended combination should be checked against the original paper. If A indeed contains 2%, A and C are the significant entries."
+  },
+  {
+    "id": 21,
+    "date": "13 December 2023",
+    "shift": "Shift 1",
+    "number": 11,
+    "type": "Choose the combination",
+    "stem": "Identify the advantages of close-ended questions in survey research: A. They allow unusual responses to be derived. B. It is easy to process their answers. C. They reduce variability in recording answers.",
+    "statements": [
+      "A. (A) and (B) Only",
+      "B. (B) and (C) Only",
+      "C. (A) and (C) Only",
+      "D. (A), (B) and (C)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Closed-ended questions make responses easier to code, compare and process, and standardise recording. They generally restrict rather than elicit unusual or unanticipated responses, so A is not an advantage."
+  },
+  {
+    "id": 22,
+    "date": "13 December 2023",
+    "shift": "Shift 1",
+    "number": 12,
+    "type": "Choose the combination",
+    "stem": "A researcher offers these survey response options. Identify those that suffer from ambiguity: A. Very often; B. Quite often; C. Not very often; D. Not at all.",
+    "statements": [
+      "A. (A), (B) and (C) Only",
+      "B. (B), (C) and (D) Only",
+      "C. (A), (C) and (D) Only",
+      "D. (A), (B), (C) and (D)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "All four expressions are subjective frequency categories unless anchored to a defined period or numerical range. Different respondents may interpret “very” or “quite” differently."
+  },
+  {
+    "id": 23,
+    "date": "13 December 2023",
+    "shift": "Shift 1",
+    "number": 13,
+    "type": "Choose the combination",
+    "stem": "Identify the advantages of content analysis: A. It is a very transparent research method. B. It is often favourably referred to as an unobtrusive method. C. It is a highly flexible method.",
+    "statements": [
+      "A. (A) and (B) Only",
+      "B. (B) and (C) Only",
+      "C. (A) and (C) Only",
+      "D. (A), (B) and (C)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Content analysis can be transparent when coding procedures are explicit, unobtrusive because it can examine existing material without affecting its production, and flexible across many forms of communication and research questions."
+  },
+  {
+    "id": 24,
+    "date": "13 December 2023",
+    "shift": "Shift 1",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "When two variables are related so that when one increases, the other also increases, you can conclude that:",
+    "statements": [
+      "A. There is no problem with directionality",
+      "B. The two variables are positively associated",
+      "C. No latent variables affect the relationship",
+      "D. A third variable is responsible for causation"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "When two variables tend to increase together, they show a positive association or positive correlation. This alone does not establish causation or rule out confounding variables."
+  },
+  {
+    "id": 25,
+    "date": "13 December 2023",
+    "shift": "Shift 1",
+    "number": 15,
+    "type": "Choose the combination",
+    "stem": "Identify the measures of dispersion: A. Range; B. Quartile deviation; C. Sum of deviations about the mean; D. Standard deviation.",
+    "statements": [
+      "A. (A), (B) and (C) Only",
+      "B. (B), (C) and (D) Only",
+      "C. (A), (B) and (D) Only",
+      "D. (A), (C) and (D) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Range, quartile deviation and standard deviation are measures of dispersion. The algebraic sum of deviations from the arithmetic mean is zero, so it is not a useful measure of spread."
+  },
+  {
+    "id": 26,
+    "date": "12 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Choose the combination",
+    "stem": "Identify the types of longitudinal studies: A. Trend studies; B. Cross-sectional studies; C. Panel studies; D. Prospective studies.",
+    "statements": [
+      "A. (A) and (D) only",
+      "B. (A), (B) and (C) only",
+      "C. (B), (C) and (D) only",
+      "D. (A), (C) and (D) only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Trend studies examine changes in a population over time, panel studies repeatedly study the same participants, and prospective studies follow participants forward. A cross-sectional study is a snapshot, not longitudinal."
+  },
+  {
+    "id": 27,
+    "date": "12 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "In survey research, the tendency of a respondent to answer in predictable ways, independent of question content, refers to:",
+    "statements": [
+      "A. Experimenter bias",
+      "B. Measurement bias",
+      "C. Response bias",
+      "D. Psychosocial effect"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Response bias is a systematic tendency in how respondents answer, such as acquiescence, social-desirability responding or habitual response patterns, regardless of the substantive question."
+  },
+  {
+    "id": 28,
+    "date": "12 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Single answer",
+    "stem": "Under UGC Regulations 2018 on plagiarism, a faculty member incurs denial of one annual increment for plagiarism at which level?",
+    "statements": [
+      "A. Level 0",
+      "B. Level 1",
+      "C. Level 2",
+      "D. Level 3"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Under the 2018 UGC framework, Level 2 plagiarism in a faculty member's research publication attracts denial of one annual increment. Level thresholds and penalties should be read from the applicable regulation."
+  },
+  {
+    "id": 29,
+    "date": "12 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Choose the combination",
+    "stem": "A student's t-test would be useful in: A. testing the significance of difference between two sample means; B. testing stationarity of a time series; C. testing significance of a correlation coefficient; D. testing significance of a regression coefficient; E. testing goodness of fit of a model.",
+    "statements": [
+      "A. (A), (B) and (C) only",
+      "B. (B), (C) and (D) only",
+      "C. (A), (C) and (D) only",
+      "D. (A), (B), (D) and (E) only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "The t statistic is used for testing means and, under appropriate assumptions, the significance of correlation and regression coefficients. Time-series stationarity and general model goodness-of-fit require other procedures."
+  },
+  {
+    "id": 30,
+    "date": "12 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Two statements",
+    "stem": "Statement I: A dependent variable can be dichotomous. Statement II: An independent variable can never be dichotomous.",
+    "statements": [
+      "A. Both Statement I and Statement II are true",
+      "B. Both Statement I and Statement II are false",
+      "C. Statement I is true but Statement II is false",
+      "D. Statement I is false but Statement II is true"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "A dependent variable may be binary (for example, pass/fail). An independent variable can also be dichotomous (for example, treatment/control or yes/no), so Statement II is false."
+  },
+  {
+    "id": 31,
+    "date": "12 December 2023",
+    "shift": "Shift 1",
+    "number": 11,
+    "type": "Choose the combination",
+    "stem": "Identify the correct sequence of steps involved in conducting a literature review: A. Locate literature; B. Organise literature; C. Identify key search terms; D. Write the review; E. Critically evaluate and select relevant literature.",
+    "statements": [
+      "A. (A), (B), (C), (E), (D)",
+      "B. (A), (C), (B), (E), (D)",
+      "C. (C), (A), (E), (B), (D)",
+      "D. (C), (E), (A), (B), (D)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "First identify search terms, then locate sources, critically screen and evaluate them, organise the selected literature into a coherent structure, and write the review."
+  },
+  {
+    "id": 32,
+    "date": "12 December 2023",
+    "shift": "Shift 1",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "Systematic elimination of extraneous variables other than those of interest can be done in which type of research?",
+    "statements": [
+      "A. Qualitative research",
+      "B. Longitudinal research",
+      "C. Experimental research",
+      "D. Correlational research"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Experimental designs use control, random assignment, standardisation and related procedures to minimise alternative explanations and isolate the effect of an independent variable."
+  },
+  {
+    "id": 33,
+    "date": "12 December 2023",
+    "shift": "Shift 1",
+    "number": 13,
+    "type": "Single answer",
+    "stem": "When the researcher's age affects the behaviour of a participant in a study, it refers to:",
+    "statements": [
+      "A. Sociological effect",
+      "B. Biosocial effect",
+      "C. Psychological effect",
+      "D. Psychosocial effect"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "The term biosocial effect is used in this research-methods context for the influence of a researcher's biological/social characteristics, such as age, on participant behaviour. Terminology may vary across texts."
+  },
+  {
+    "id": 34,
+    "date": "12 December 2023",
+    "shift": "Shift 1",
+    "number": 14,
+    "type": "Choose the combination",
+    "stem": "In a negatively skewed distribution, which statements are true? A. Mean > Mode; B. Mean < Median; C. Median < Mode; D. Mode > Mean.",
+    "statements": [
+      "A. (A) and (B) Only",
+      "B. (B) and (C) Only",
+      "C. (B) and (D) Only",
+      "D. (A) and (C) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "A negatively skewed distribution has a longer tail to the left. Typically, mean < median < mode; therefore B and D are true."
+  },
+  {
+    "id": 35,
+    "date": "12 December 2023",
+    "shift": "Shift 1",
+    "number": 15,
+    "type": "Choose the combination",
+    "stem": "Which p-values indicate significance at the 5% level? A. 0.5; B. 0.04; C. 0.95; D. 0.002; E. 0.995.",
+    "statements": [
+      "A. (A) and (E) Only",
+      "B. (B) and (D) Only",
+      "C. (C) and (E) Only",
+      "D. (A), (C) and (E) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "A p-value must be below 0.05 to be significant at the 5% level. The values 0.04 and 0.002 meet that criterion."
+  },
+  {
+    "id": 36,
+    "date": "11 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Single answer",
+    "stem": "If you want to understand the theoretical reasons that led researchers to conduct a study, which section of the article would you read?",
+    "statements": [
+      "A. Abstract",
+      "B. Introduction",
+      "C. Discussion",
+      "D. Methodology"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "The introduction establishes the background, problem, research gap, rationale and often the theoretical framework that motivates the study."
+  },
+  {
+    "id": 37,
+    "date": "11 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "The tendency of researchers subtly and inadvertently to affect participants' behaviour, obscuring the true effect of the independent variable, refers to:",
+    "statements": [
+      "A. Hawthorne effect",
+      "B. Biosocial effect",
+      "C. Experimental bias",
+      "D. Participant bias"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Experimental or experimenter bias occurs when researchers' expectations or behaviour unintentionally influence participants or the conduct/interpretation of an experiment. The Hawthorne effect concerns participants changing behaviour because they know they are being observed."
+  },
+  {
+    "id": 38,
+    "date": "11 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Single answer",
+    "stem": "A research design in which either the investigator or the participant is unaware of the treatment a participant is receiving is called:",
+    "statements": [
+      "A. Single-blind study",
+      "B. Half-blind study",
+      "C. Double-blind study",
+      "D. Longitudinal study"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "In a single-blind design, one party (commonly the participant) is unaware of the allocation. In a double-blind design, both participants and relevant researchers/assessors are unaware."
+  },
+  {
+    "id": 39,
+    "date": "11 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Choose the combination",
+    "stem": "In a positively skewed distribution, which statements are true? A. Mean > Mode; B. Mode > Median; C. Mean > Median; D. Mode > Mean; E. Median > Mean.",
+    "statements": [
+      "A. (B) and (D) Only",
+      "B. (A) and (C) Only",
+      "C. (A) and (B) Only",
+      "D. (D) and (E) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "A positively skewed distribution has a longer right tail. Typically, mode < median < mean; hence mean > mode and mean > median."
+  },
+  {
+    "id": 40,
+    "date": "11 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Single answer",
+    "stem": "A researcher obtains p-values 0.97, 0.95, 0.10 and 0.03 for correlation coefficients r₁, r₂, r₃ and r₄ respectively. Which is significant at the 5% level?",
+    "statements": [
+      "A. r₁",
+      "B. r₂",
+      "C. r₃",
+      "D. r₄"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Only p = 0.03 is below 0.05, so only r₄ is statistically significant at the 5% level. The magnitude of r alone does not determine significance."
+  },
+  {
+    "id": 41,
+    "date": "11 December 2023",
+    "shift": "Shift 1",
+    "number": 11,
+    "type": "Choose the combination",
+    "stem": "Identify the characteristics of open-ended questions in survey research: A. The questions suggest certain kinds of answers to respondents. B. They are useful for exploring new areas. C. They are time-consuming for interviewers to administer.",
+    "statements": [
+      "A. (A) and (B) only",
+      "B. (B) and (C) only",
+      "C. (A) and (C) only",
+      "D. (A), (B) and (C)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Open-ended questions allow respondents to answer in their own words, making them useful for exploratory research. They take more time to administer and analyse. They do not normally suggest predetermined answers."
+  },
+  {
+    "id": 42,
+    "date": "11 December 2023",
+    "shift": "Shift 1",
+    "number": 12,
+    "type": "Two statements",
+    "stem": "Statement I: In APA references, the first name of an author is written first. Statement II: In APA references, the year of publication is written after the page number.",
+    "statements": [
+      "A. Both Statement I and Statement II are true",
+      "B. Both Statement I and Statement II are false",
+      "C. Statement I is true but Statement II is false",
+      "D. Statement I is false but Statement II is true"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "APA uses the author's surname followed by initials, not the full first name first. The year appears immediately after the author, not after the page number."
+  },
+  {
+    "id": 43,
+    "date": "11 December 2023",
+    "shift": "Shift 1",
+    "number": 13,
+    "type": "Match the lists",
+    "stem": "Match the research type with its description: A. Basic Research; B. Correlational Research; C. Case Study; D. Longitudinal Study. I. Investigations meant to discover whether variables covary. II. In-depth study of one or a few individuals. III. A group of participants is observed and measured over time. IV. Research that tests or expands theory.",
+    "statements": [
+      "A. A–II, B–IV, C–I, D–III",
+      "B. A–IV, B–I, C–II, D–III",
+      "C. A–III, B–I, C–II, D–IV",
+      "D. A–III, B–IV, C–I, D–II"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Basic research advances or tests theory (IV); correlational research examines covariation (I); a case study investigates one/few bounded cases in depth (II); longitudinal research follows participants or phenomena over time (III)."
+  },
+  {
+    "id": 44,
+    "date": "11 December 2023",
+    "shift": "Shift 1",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "Which type of variable cannot be rank-ordered?",
+    "statements": [
+      "A. Nominal",
+      "B. Ordinal",
+      "C. Interval",
+      "D. Ratio"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "Nominal variables classify observations into categories without an inherent order (for example, language or blood group). Ordinal, interval and ratio data can be ordered."
+  },
+  {
+    "id": 45,
+    "date": "11 December 2023",
+    "shift": "Shift 1",
+    "number": 15,
+    "type": "Single answer",
+    "stem": "According to UGC Regulations 2018 on plagiarism, Level 3 plagiarism refers to similarities:",
+    "statements": [
+      "A. Above 60%",
+      "B. Below 10%",
+      "C. Above 10% to 30%",
+      "D. Above 40% to 60%"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "The UGC 2018 framework defines Level 3 as similarity above 60%. The regulation's thresholds distinguish Level 0 (up to 10%), Level 1 (above 10% to 40%), Level 2 (above 40% to 60%) and Level 3 (above 60%)."
+  },
+  {
+    "id": 46,
+    "date": "8 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Single answer",
+    "stem": "The purpose of theory is to generate hypotheses that can be tested and thereby allow explanations of laws to be assessed. This refers to the principle of:",
+    "statements": [
+      "A. Objectivism",
+      "B. Constructionism",
+      "C. Inductivism",
+      "D. Deductivism"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Deductivism begins with theory and derives hypotheses that can be tested against observations. It moves from general propositions towards specific testable expectations."
+  },
+  {
+    "id": 47,
+    "date": "8 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "The degree to which a measure of a concept truly reflects that concept refers to:",
+    "statements": [
+      "A. Ecological fallacy",
+      "B. Measurement validity",
+      "C. Ecological validity",
+      "D. External validity"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Measurement validity concerns whether an operational measure adequately represents the concept it is intended to measure. Ecological validity concerns realism or applicability to everyday settings."
+  },
+  {
+    "id": 48,
+    "date": "8 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Choose the combination",
+    "stem": "Correlation coefficients and p-values: A. r = 0.77, p = 0.25; B. r = −0.61, p = 0.01; C. r = 0.41, p = 0.59; D. r = −0.37, p = 0.03. Identify the two statistically significant coefficients.",
+    "statements": [
+      "A. A and B only",
+      "B. A and C only",
+      "C. B and D only",
+      "D. C and D only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Statistical significance is assessed using the p-value, not simply the size of r. Both p = 0.01 and p = 0.03 are below 0.05, so B and D are significant."
+  },
+  {
+    "id": 49,
+    "date": "8 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "Which test statistic is useful for conducting Analysis of Variance (ANOVA)?",
+    "statements": [
+      "A. F",
+      "B. t",
+      "C. Chi-square",
+      "D. Z"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "ANOVA compares between-group and within-group variability using an F statistic (the ratio of mean squares)."
+  },
+  {
+    "id": 50,
+    "date": "8 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Choose the combination",
+    "stem": "Under UGC Regulations 2018 for Prevention of Plagiarism, which similarities constitute Level 3 plagiarism? A. 38%; B. 45%; C. 54%; D. 63%; E. 71%.",
+    "statements": [
+      "A. A and B only",
+      "B. B, C and D only",
+      "C. D and E only",
+      "D. E only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Level 3 is similarity above 60%. Thus 63% and 71% qualify; 38%, 45% and 54% fall in lower bands."
+  },
+  {
+    "id": 51,
+    "date": "8 December 2023",
+    "shift": "Shift 1",
+    "number": 11,
+    "type": "Single answer",
+    "stem": "Knowledge is arrived at through the gathering of facts that provide the basis for laws. This refers to the principle of:",
+    "statements": [
+      "A. Phenomenalism",
+      "B. Inductivism",
+      "C. Deductivism",
+      "D. Constructionism"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Inductivism moves from observations and accumulated evidence towards broader generalisations, patterns or laws."
+  },
+  {
+    "id": 52,
+    "date": "8 December 2023",
+    "shift": "Shift 1",
+    "number": 12,
+    "type": "Single answer",
+    "stem": "Which concept concerns whether social-scientific findings are applicable to people's everyday natural social setting?",
+    "statements": [
+      "A. Ecological validity",
+      "B. External validity",
+      "C. Measurement validity",
+      "D. Face validity"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "Ecological validity concerns the extent to which research conditions, measures or findings reflect real-life contexts and everyday social settings."
+  },
+  {
+    "id": 53,
+    "date": "8 December 2023",
+    "shift": "Shift 1",
+    "number": 13,
+    "type": "Two statements",
+    "stem": "Statement I: Spearman's rho is generally used to measure the strength and direction of the relationship between two ordinal variables. Statement II: Pearson's r is very useful when the relationship between two variables is curvilinear.",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Spearman's rank correlation is appropriate for ordinal/ranked data and monotonic associations. Pearson's r measures linear association; it can miss or misrepresent a curvilinear relationship."
+  },
+  {
+    "id": 54,
+    "date": "8 December 2023",
+    "shift": "Shift 1",
+    "number": 14,
+    "type": "Choose the combination",
+    "stem": "Identify the non-probability samples: A. Simple random sample; B. Quota sample; C. Systematic sample; D. Snowball sample.",
+    "statements": [
+      "A. (B), (C) and (D) Only",
+      "B. (C) and (D) Only",
+      "C. (A), (B) and (C) Only",
+      "D. (B) and (D) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Quota and snowball sampling are non-probability methods. Simple random and systematic sampling are probability methods when implemented with a random start/selection procedure."
+  },
+  {
+    "id": 55,
+    "date": "8 December 2023",
+    "shift": "Shift 1",
+    "number": 15,
+    "type": "Choose the combination",
+    "stem": "Which sections/materials are excluded from similarity checks under the UGC plagiarism framework? A. Abstract; B. Generic terms and laws; C. Observations; D. Conclusions; E. Bibliography.",
+    "statements": [
+      "A. (A), (B), (C) and (D) Only",
+      "B. (B) and (E) Only",
+      "C. (E) Only",
+      "D. (C), (D) and (E) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "The UGC framework excludes specified generic terms, laws and bibliography/references from similarity assessment. Abstract, observations and conclusions are not automatically excluded merely because of their section labels."
+  },
+  {
+    "id": 56,
+    "date": "7 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Two statements",
+    "stem": "Statement I: Deduction involves drawing generalisable inferences out of observations. Statement II: Positivism advocates applying natural-science methods to the study of social reality.",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Drawing generalisations from observations is inductive reasoning, not deduction. Statement II accurately describes the methodological orientation commonly associated with positivism."
+  },
+  {
+    "id": 57,
+    "date": "7 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Choose the combination",
+    "stem": "Identify threats to the internal validity of an investigation: A. History; B. Instrumentation; C. Maturation.",
+    "statements": [
+      "A. (A) and (B) Only",
+      "B. (B) and (C) Only",
+      "C. (A) and (C) Only",
+      "D. (A), (B) and (C)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "History (external events), maturation (changes within participants over time) and instrumentation (changes in measurement tools/procedures) can all threaten internal validity."
+  },
+  {
+    "id": 58,
+    "date": "7 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Two statements",
+    "stem": "Statement I: Pearson's r is a useful measure of strength and direction between two nominal variables. Statement II: Pearson's r always lies between 0 and 1.",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Pearson's r is designed for quantitative variables and linear association, not nominal variables. Its range is −1 to +1, so it can be negative."
+  },
+  {
+    "id": 59,
+    "date": "7 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "Which sampling method allows an initially selected core group of participants to recruit or recommend other potential participants?",
+    "statements": [
+      "A. Simple random sampling",
+      "B. Snowball sampling",
+      "C. Quota sampling",
+      "D. Stratified random sampling"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "In snowball sampling, existing participants refer or recruit others. It is useful for reaching populations that are difficult to identify through conventional sampling frames."
+  },
+  {
+    "id": 60,
+    "date": "7 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Two statements",
+    "stem": "Statement I: A student must submit an undertaking that a thesis is original and free from plagiarism. Statement II: The research supervisor is not required to certify that the researcher's work is plagiarism-free.",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "The regulation requires an undertaking by the student and certification by the supervisor. Statement I is true; Statement II is false."
+  },
+  {
+    "id": 61,
+    "date": "7 December 2023",
+    "shift": "Shift 1",
+    "number": 11,
+    "type": "Single answer",
+    "stem": "Quantitative research can be construed as a research strategy that usually:",
+    "statements": [
+      "A. Entails a deductive approach to the relationship between theory and research",
+      "B. Emphasises an inductive approach to the relationship between theory and research",
+      "C. Rejects the practices and norms of the natural-scientific model and positivism",
+      "D. Views social reality as a constantly shifting emergent property of individuals' creation"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "Quantitative research commonly follows a deductive logic: theory informs hypotheses, which are operationalised and tested using data. This is a tendency, not an absolute rule."
+  },
+  {
+    "id": 62,
+    "date": "7 December 2023",
+    "shift": "Shift 1",
+    "number": 12,
+    "type": "Two statements",
+    "stem": "Statement I: Qualitative research lays emphasis on contextual understanding. Statement II: Quantitative research is typically highly unstructured.",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Qualitative research commonly seeks contextual and interpretive understanding. Quantitative research generally uses more structured instruments and procedures, so Statement II is false."
+  },
+  {
+    "id": 63,
+    "date": "7 December 2023",
+    "shift": "Shift 1",
+    "number": 13,
+    "type": "Single answer",
+    "stem": "In academic writing, the abbreviation “fn.” is used to represent:",
+    "statements": [
+      "A. Forenoon",
+      "B. Footnote",
+      "C. Forward page number",
+      "D. Following page number"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "“Fn.” is a conventional abbreviation for footnote."
+  },
+  {
+    "id": 64,
+    "date": "7 December 2023",
+    "shift": "Shift 1",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "The mean and standard deviation of 75 observations are 45 and 10. If 2 is added to each observation, the new mean and standard deviation are:",
+    "statements": [
+      "A. 47, 12",
+      "B. 47, 14",
+      "C. 47, 10",
+      "D. 46, 12"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "Adding a constant to every observation increases the mean by that constant but leaves standard deviation unchanged. New mean = 45 + 2 = 47; SD = 10."
+  },
+  {
+    "id": 65,
+    "date": "7 December 2023",
+    "shift": "Shift 1",
+    "number": 15,
+    "type": "Single answer",
+    "stem": "A variable that has a causal impact on another variable is called:",
+    "statements": [
+      "A. Dependent variable",
+      "B. Independent variable",
+      "C. Confounding variable",
+      "D. Extraneous variable"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "The independent variable is the explanatory or causal factor hypothesised to influence the dependent variable (the outcome)."
+  },
+  {
+    "id": 66,
+    "date": "6 December 2023",
+    "shift": "Shift 2",
+    "number": 11,
+    "type": "Single answer",
+    "stem": "An ontological position asserting that social phenomena and their meanings are continually accomplished by social actors refers to:",
+    "statements": [
+      "A. Objectivism",
+      "B. Constructionism",
+      "C. Interpretivism",
+      "D. Positivism"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Constructionism holds that social phenomena and their meanings are produced and continually reconstructed through social interaction and practice."
+  },
+  {
+    "id": 67,
+    "date": "6 December 2023",
+    "shift": "Shift 2",
+    "number": 12,
+    "type": "Choose the combination",
+    "stem": "The main preoccupations of quantitative researchers are: A. Measurement; B. Causality; C. Generalisation; D. Replication.",
+    "statements": [
+      "A. A and B only",
+      "B. B, C and D only",
+      "C. A, C and D only",
+      "D. A, B, C and D"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Measurement, causal explanation, generalisation and replication are all prominent concerns in quantitative research."
+  },
+  {
+    "id": 68,
+    "date": "6 December 2023",
+    "shift": "Shift 2",
+    "number": 13,
+    "type": "Choose the combination",
+    "stem": "Identify the bibliographic/reference-management software: A. Turnitin; B. EndNote; C. Reference Manager; D. Mendeley.",
+    "statements": [
+      "A. A, B and C only",
+      "B. B, C and D only",
+      "C. A, B and D only",
+      "D. A, C and D only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "EndNote, Reference Manager and Mendeley organise references and bibliographies. Turnitin is primarily a text-similarity checking platform."
+  },
+  {
+    "id": 69,
+    "date": "6 December 2023",
+    "shift": "Shift 2",
+    "number": 14,
+    "type": "Single answer",
+    "stem": "The mean and standard deviation of 70 observations are 47 and 9. If 3 is subtracted from each observation, the new mean and standard deviation are:",
+    "statements": [
+      "A. 44, 6",
+      "B. 44, 9",
+      "C. 47, 6",
+      "D. 44, 3"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "Subtracting a constant reduces the mean by that constant but does not change standard deviation. New mean = 47 − 3 = 44; SD remains 9."
+  },
+  {
+    "id": 70,
+    "date": "6 December 2023",
+    "shift": "Shift 2",
+    "number": 15,
+    "type": "Two statements",
+    "stem": "Statement I: SPSS is open-source software for data analysis. Statement II: Turnitin is useful software for statistical data analysis.",
+    "statements": [
+      "A. Both Statement I and Statement II are correct",
+      "B. Both Statement I and Statement II are incorrect",
+      "C. Statement I is correct but Statement II is incorrect",
+      "D. Statement I is incorrect but Statement II is correct"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "B",
+    "explanation": "SPSS is proprietary/commercial software, not open-source. Turnitin is used for text similarity and academic integrity workflows, not statistical data analysis."
+  },
+  {
+    "id": 71,
+    "date": "6 December 2023",
+    "shift": "Shift 1",
+    "number": 11,
+    "type": "Single answer",
+    "stem": "An epistemological position advocating the application of natural-science methods to the study of social reality refers to:",
+    "statements": [
+      "A. Positivism",
+      "B. Interpretivism",
+      "C. Objectivism",
+      "D. Constructionism"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "A",
+    "explanation": "Positivism advocates systematic observation, measurement and explanatory methods associated with the natural sciences for studying social phenomena."
+  },
+  {
+    "id": 72,
+    "date": "6 December 2023",
+    "shift": "Shift 1",
+    "number": 12,
+    "type": "Choose the combination",
+    "stem": "Identify similarities between quantitative and qualitative research: A. Both are concerned with data reduction. B. Both are concerned with variation in data. C. Both emphasise contextual understanding. D. Both emphasise generalisation. E. Both are concerned with answering research questions.",
+    "statements": [
+      "A. (A) and (D) Only",
+      "B. (A), (B), (D) and (E) Only",
+      "C. (B), (D) and (E) Only",
+      "D. (A), (B) and (E) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Both approaches reduce/organise data, attend to variation or differences in evidence, and address research questions. Contextual understanding is especially foregrounded in qualitative work, while broad statistical generalisation is more characteristic of many quantitative designs."
+  },
+  {
+    "id": 73,
+    "date": "6 December 2023",
+    "shift": "Shift 1",
+    "number": 13,
+    "type": "Choose the combination",
+    "stem": "Identify valid reasons for writing a literature review: A. Know what is already known in the research area; B. Develop an analytic framework; C. Help interpret findings; D. Suggest further research questions.",
+    "statements": [
+      "A. (A) and (B) Only",
+      "B. (B), (C) and (D) Only",
+      "C. (A), (C) and (D) Only",
+      "D. (A), (B), (C) and (D)"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "A literature review establishes existing knowledge, supports a conceptual/analytical framework, provides a basis for interpreting results and helps identify further questions."
+  },
+  {
+    "id": 74,
+    "date": "6 December 2023",
+    "shift": "Shift 1",
+    "number": 14,
+    "type": "Choose the combination",
+    "stem": "Identify sampling issues that are problematic in online surveys: A. Many people use more than one internet service provider. B. Every person has only one unique email address. C. A household may have one computer but several users. D. Internet users are a biased sample of the population.",
+    "statements": [
+      "A. (A), (B) and (C) Only",
+      "B. (B), (C) and (D) Only",
+      "C. (A), (B) and (D) Only",
+      "D. (A), (C) and (D) Only"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "D",
+    "explanation": "Multiple internet-service accounts can create duplicate coverage; shared household devices complicate identifying unique respondents; and internet users may not represent the whole population. Statement B is not a reliable universal assumption, but the intended keyed combination in this item is A, C and D; verify the original wording/key."
+  },
+  {
+    "id": 75,
+    "date": "6 December 2023",
+    "shift": "Shift 1",
+    "number": 15,
+    "type": "Single answer",
+    "stem": "Which of the following is open-source software for data analysis?",
+    "statements": [
+      "A. SPSS",
+      "B. MATLAB",
+      "C. R",
+      "D. MINITAB"
+    ],
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "C",
+    "explanation": "R is a free, open-source programming language and environment for statistical computing and graphics. SPSS, MATLAB and MINITAB are proprietary products."
+  }
+]

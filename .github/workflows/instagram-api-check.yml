@@ -1,0 +1,40 @@
+name: Instagram API connection check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check required Instagram secrets
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          test -n "$INSTAGRAM_ACCESS_TOKEN" || { echo "::error::Missing INSTAGRAM_ACCESS_TOKEN"; exit 1; }
+          test -n "$INSTAGRAM_ACCOUNT_ID" || { echo "::error::Missing INSTAGRAM_ACCOUNT_ID"; exit 1; }
+          echo "Required Instagram secrets are present."
+
+      - name: Verify access to the connected Instagram account
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          response="$(curl --fail-with-body --silent --show-error --get \
+            "https://graph.facebook.com/v27.0/${INSTAGRAM_ACCOUNT_ID}" \
+            --data-urlencode "fields=id,username" \
+            --data-urlencode "access_token=${INSTAGRAM_ACCESS_TOKEN}")" || {
+              echo "::error::Meta rejected the token or account lookup. Review the API error in this run; the token is not printed."
+              exit 1
+            }
+          echo "$response" | jq -e '.id and .username' >/dev/null
+          username="$(echo "$response" | jq -r '.username')"
+          account_id="$(echo "$response" | jq -r '.id')"
+          echo "Instagram API access verified for @${username} (account ID ${account_id})."
