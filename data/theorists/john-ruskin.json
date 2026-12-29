@@ -4,7 +4,7 @@
   "name": "John Ruskin",
   "status": "ready",
   "source": "literary-criticism/john-ruskin.html#john-ruskin-100",
-  "total_questions": 50,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -655,6 +655,656 @@
       "answer": "B",
       "explanation": "Ruskin sees art and architecture as expressions of social life.",
       "section": "Critical concepts"
+    },
+    {
+      "id": 51,
+      "question": "Which Ruskin work examines the social consequences of political economy?",
+      "options": [
+        "Unto This Last",
+        "The Seven Lamps of Architecture",
+        "The Queen of the Air",
+        "Praeterita"
+      ],
+      "answer": "A",
+      "explanation": "Unto This Last challenges orthodox political economy and argues for an ethical basis of economic life.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 52,
+      "question": "The title Unto This Last is drawn from which source?",
+      "options": [
+        "The Iliad",
+        "The Bible",
+        "The Divine Comedy",
+        "Paradise Lost"
+      ],
+      "answer": "B",
+      "explanation": "The title alludes to the biblical parable of the labourers in the vineyard in Matthew 20.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 53,
+      "question": "Which later movement was strongly influenced by Ruskin's social thought?",
+      "options": [
+        "Aestheticism only",
+        "Futurism",
+        "Arts and Crafts movement",
+        "Surrealism"
+      ],
+      "answer": "C",
+      "explanation": "Ruskin's writings on craftsmanship, labour and design influenced the Arts and Crafts movement.",
+      "section": "Influence"
+    },
+    {
+      "id": 54,
+      "question": "Who was a leading figure in the Arts and Crafts movement influenced by Ruskin?",
+      "options": [
+        "William Morris",
+        "Walter Pater",
+        "John Keats",
+        "Aubrey Beardsley"
+      ],
+      "answer": "A",
+      "explanation": "William Morris developed artistic and social ideas indebted to Ruskin.",
+      "section": "Influence"
+    },
+    {
+      "id": 55,
+      "question": "Which book contains Ruskin's famous discussion of the seven moral principles of architecture?",
+      "options": [
+        "Modern Painters",
+        "The Stones of Venice",
+        "The Seven Lamps of Architecture",
+        "The Crown of Wild Olive"
+      ],
+      "answer": "C",
+      "explanation": "The Seven Lamps of Architecture (1849) develops seven principles, including sacrifice, truth and power.",
+      "section": "Architecture"
+    },
+    {
+      "id": 56,
+      "question": "Which is NOT one of Ruskin's seven lamps?",
+      "options": [
+        "Truth",
+        "Memory",
+        "Obedience",
+        "Beauty"
+      ],
+      "answer": "D",
+      "explanation": "The seven lamps are Sacrifice, Truth, Power, Beauty, Life, Memory and Obedience; beauty is included, so this distractor is not correct.",
+      "section": "Architecture"
+    },
+    {
+      "id": 57,
+      "question": "Ruskin's 'lamp of truth' is primarily concerned with what?",
+      "options": [
+        "Moral and material honesty in construction",
+        "The use of gold leaf",
+        "Architectural symmetry alone",
+        "The imitation of classical columns"
+      ],
+      "answer": "A",
+      "explanation": "The lamp of Truth condemns deceptive construction and ornament that misrepresents materials or workmanship.",
+      "section": "Architecture"
+    },
+    {
+      "id": 58,
+      "question": "The Stones of Venice is chiefly a study of:",
+      "options": [
+        "Greek drama",
+        "Venetian art, architecture and society",
+        "English constitutional law",
+        "Renaissance music"
+      ],
+      "answer": "B",
+      "explanation": "The three-volume work combines architectural history with social and moral interpretation of Venice.",
+      "section": "Architecture"
+    },
+    {
+      "id": 59,
+      "question": "Which volume of The Stones of Venice includes 'The Nature of Gothic'?",
+      "options": [
+        "Volume I",
+        "Volume II",
+        "Volume III",
+        "A separate fourth volume"
+      ],
+      "answer": "B",
+      "explanation": "'The Nature of Gothic' appears in volume II, The Sea-Stories.",
+      "section": "Architecture"
+    },
+    {
+      "id": 60,
+      "question": "Ruskin's account of Gothic architecture values the:",
+      "options": [
+        "Mechanical uniformity of every detail",
+        "Freedom and vitality of the craftsman's work",
+        "Complete absence of ornament",
+        "Exclusive use of marble"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin praises the expressive irregularity and creative freedom of the medieval craftsman.",
+      "section": "Architecture"
+    },
+    {
+      "id": 61,
+      "question": "Which essay by Ruskin is especially associated with the defence of Gothic architecture?",
+      "options": [
+        "The Nature of Gothic",
+        "The Function of Criticism",
+        "Tradition and the Individual Talent",
+        "The Metaphysical Poets"
+      ],
+      "answer": "A",
+      "explanation": "'The Nature of Gothic' became a key statement of Ruskin's architectural and social philosophy.",
+      "section": "Architecture"
+    },
+    {
+      "id": 62,
+      "question": "Ruskin's major multi-volume work on painting is:",
+      "options": [
+        "Modern Painters",
+        "The Renaissance",
+        "The Principles of Psychology",
+        "The Sacred Wood"
+      ],
+      "answer": "A",
+      "explanation": "Modern Painters (1843–1860) is his extended defence of modern landscape painting, especially Turner.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 63,
+      "question": "Modern Painters was originally published to defend the art of:",
+      "options": [
+        "William Hogarth",
+        "J. M. W. Turner",
+        "Joshua Reynolds",
+        "Thomas Gainsborough"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin began Modern Painters in defence of Turner's landscape art.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 64,
+      "question": "Ruskin's famous definition of the pathetic fallacy concerns:",
+      "options": [
+        "A logical error in syllogisms",
+        "Attributing human feeling to inanimate nature",
+        "A failure to observe perspective",
+        "A mistaken theory of colour"
+      ],
+      "answer": "B",
+      "explanation": "The pathetic fallacy names the projection of human emotion onto the natural world, especially under intense feeling.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 65,
+      "question": "The term 'pathetic fallacy' appears in which Ruskin work?",
+      "options": [
+        "Modern Painters, volume III",
+        "The Seven Lamps of Architecture",
+        "Sesame and Lilies",
+        "The Bible of Amiens"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin discusses the pathetic fallacy in volume III of Modern Painters.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 66,
+      "question": "Ruskin's approach to art criticism places particular emphasis on:",
+      "options": [
+        "Technical virtuosity detached from ethics",
+        "Moral perception and truthful observation",
+        "The artist's market price",
+        "Abstract rules alone"
+      ],
+      "answer": "B",
+      "explanation": "For Ruskin, artistic value is connected to moral vision, truthfulness and attentive observation of nature.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 67,
+      "question": "Which painter's watercolours did Ruskin particularly admire?",
+      "options": [
+        "J. M. W. Turner",
+        "Salvador Dalí",
+        "Pablo Picasso",
+        "Francis Bacon"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin became one of Turner's most influential defenders and interpreters.",
+      "section": "Art criticism"
+    },
+    {
+      "id": 68,
+      "question": "Which Ruskin book discusses the relation between art, labour and political economy through lectures?",
+      "options": [
+        "The Crown of Wild Olive",
+        "The Defence of Poesy",
+        "The Well Wrought Urn",
+        "The Sacred Wood"
+      ],
+      "answer": "A",
+      "explanation": "The Crown of Wild Olive collects lectures on work, traffic and war, addressing social and economic questions.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 69,
+      "question": "'There is no wealth but life' is associated with which work?",
+      "options": [
+        "Unto This Last",
+        "The Stones of Venice",
+        "Modern Painters",
+        "The Eagle's Nest"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin's famous proposition appears in Unto This Last and expresses his human-centred critique of wealth.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 70,
+      "question": "Which work is a collection of letters on education and culture?",
+      "options": [
+        "Fors Clavigera",
+        "Sesame and Lilies",
+        "The Seven Lamps",
+        "The Elements of Drawing"
+      ],
+      "answer": "B",
+      "explanation": "Sesame and Lilies (1865) includes lectures on books, women and education.",
+      "section": "Education"
+    },
+    {
+      "id": 71,
+      "question": "Sesame and Lilies includes which lecture on books and reading?",
+      "options": [
+        "Of Kings' Treasuries",
+        "The Study of Poetry",
+        "The Function of Criticism",
+        "The Art of Fiction"
+      ],
+      "answer": "A",
+      "explanation": "'Of Kings' Treasuries' is the first lecture in Sesame and Lilies.",
+      "section": "Education"
+    },
+    {
+      "id": 72,
+      "question": "Which lecture forms the second part of Sesame and Lilies?",
+      "options": [
+        "Of Kings' Treasuries",
+        "The Mystery of Life",
+        "Of Queens' Gardens",
+        "The Relation of Art to Morals"
+      ],
+      "answer": "C",
+      "explanation": "'Of Queens' Gardens' is the second lecture, addressing women's education and roles in Victorian society.",
+      "section": "Education"
+    },
+    {
+      "id": 73,
+      "question": "The title Fors Clavigera refers to:",
+      "options": [
+        "A series of letters to working people",
+        "A treatise on Greek sculpture",
+        "A travel diary in Italy",
+        "A handbook of painting"
+      ],
+      "answer": "A",
+      "explanation": "Fors Clavigera was a series of letters addressed to the workmen and labourers of Great Britain.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 74,
+      "question": "Ruskin founded which experimental community and guild?",
+      "options": [
+        "The Pre-Raphaelite Brotherhood",
+        "The Guild of St George",
+        "The Fabian Society",
+        "The Bloomsbury Group"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin established the Guild of St George as a practical experiment in social reform and communal life.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 75,
+      "question": "Which autobiographical work did Ruskin write late in life?",
+      "options": [
+        "Praeterita",
+        "Confessions",
+        "Apologia Pro Vita Sua",
+        "The Prelude"
+      ],
+      "answer": "A",
+      "explanation": "Praeterita is Ruskin's unfinished autobiography, written in later life.",
+      "section": "Biography"
+    },
+    {
+      "id": 76,
+      "question": "Ruskin's first major book, published in 1843, was:",
+      "options": [
+        "Modern Painters, volume I",
+        "The Stones of Venice",
+        "The Crown of Wild Olive",
+        "The Bible of Amiens"
+      ],
+      "answer": "A",
+      "explanation": "The first volume of Modern Painters appeared in 1843.",
+      "section": "Major works"
+    },
+    {
+      "id": 77,
+      "question": "Ruskin's work The Elements of Drawing was published in:",
+      "options": [
+        "1857",
+        "1847",
+        "1867",
+        "1877"
+      ],
+      "answer": "A",
+      "explanation": "The Elements of Drawing appeared in 1857 as a practical guide to drawing and observation.",
+      "section": "Major works"
+    },
+    {
+      "id": 78,
+      "question": "The Ethics of the Dust is presented as:",
+      "options": [
+        "A series of lectures on geology and education in dialogue form",
+        "A verse epic",
+        "A political manifesto",
+        "A catalogue of paintings"
+      ],
+      "answer": "A",
+      "explanation": "The Ethics of the Dust (1866) uses conversations with young girls to discuss crystals and moral education.",
+      "section": "Major works"
+    },
+    {
+      "id": 79,
+      "question": "The Queen of the Air is primarily a study of:",
+      "options": [
+        "Greek myths and their symbolic meanings",
+        "Modern economic policy",
+        "Gothic cathedrals",
+        "Shakespearean comedy"
+      ],
+      "answer": "A",
+      "explanation": "The Queen of the Air (1869) interprets Greek myth, especially Athena, symbolically.",
+      "section": "Major works"
+    },
+    {
+      "id": 80,
+      "question": "The Bible of Amiens belongs to Ruskin's later studies of:",
+      "options": [
+        "French Gothic architecture",
+        "American transcendentalism",
+        "Italian opera",
+        "English Romantic poetry"
+      ],
+      "answer": "A",
+      "explanation": "The Bible of Amiens is part of Ruskin's later architectural and historical writing on French Gothic art.",
+      "section": "Major works"
+    },
+    {
+      "id": 81,
+      "question": "Ruskin's work on architecture and society often treats buildings as:",
+      "options": [
+        "Neutral technical objects",
+        "Expressions of social values and collective life",
+        "Purely private possessions",
+        "Products of engineering alone"
+      ],
+      "answer": "B",
+      "explanation": "Ruskin reads architecture as evidence of the moral, social and spiritual condition of a society.",
+      "section": "Critical ideas"
+    },
+    {
+      "id": 82,
+      "question": "Which Victorian movement did Ruskin support through his defence of the Pre-Raphaelites?",
+      "options": [
+        "The Pre-Raphaelite Brotherhood",
+        "The Decadent movement",
+        "The Lake Poets",
+        "The Oxford Movement"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin publicly defended the Pre-Raphaelites against hostile criticism, notably in letters to The Times.",
+      "section": "Influence"
+    },
+    {
+      "id": 83,
+      "question": "Ruskin's famous defence of the Pre-Raphaelites appeared in letters to:",
+      "options": [
+        "The Times",
+        "The Spectator",
+        "The Athenaeum",
+        "The Examiner"
+      ],
+      "answer": "A",
+      "explanation": "His letters to The Times in 1851 defended the young Pre-Raphaelite painters.",
+      "section": "Influence"
+    },
+    {
+      "id": 84,
+      "question": "Which artist was among the leading Pre-Raphaelites defended by Ruskin?",
+      "options": [
+        "John Everett Millais",
+        "Claude Monet",
+        "William Turner",
+        "Thomas Lawrence"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin defended Millais and other members of the Pre-Raphaelite Brotherhood.",
+      "section": "Influence"
+    },
+    {
+      "id": 85,
+      "question": "Ruskin's criticism of industrial capitalism is grounded chiefly in concern for:",
+      "options": [
+        "Human dignity, labour and moral purpose",
+        "The expansion of luxury markets",
+        "The abolition of all artistic work",
+        "The replacement of craft by machinery"
+      ],
+      "answer": "A",
+      "explanation": "He criticises economic systems that subordinate human welfare and meaningful labour to profit.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 86,
+      "question": "Ruskin's social thought most directly anticipates debates about:",
+      "options": [
+        "The social value of work and craftsmanship",
+        "Quantum physics",
+        "Psychoanalytic dream theory",
+        "Linguistic arbitrariness"
+      ],
+      "answer": "A",
+      "explanation": "His writings helped shape later reformist and Arts and Crafts discussions of labour and production.",
+      "section": "Influence"
+    },
+    {
+      "id": 87,
+      "question": "Which author wrote a major study titled John Ruskin: The Later Years?",
+      "options": [
+        "E. T. Cook",
+        "Walter Pater",
+        "William Morris",
+        "Kenneth Clark"
+      ],
+      "answer": "A",
+      "explanation": "E. T. Cook was among Ruskin's major biographers and editors.",
+      "section": "Reception"
+    },
+    {
+      "id": 88,
+      "question": "Ruskin's father was particularly associated with the trade in:",
+      "options": [
+        "Sherry wine",
+        "Cotton textiles",
+        "Bookselling",
+        "Railway engineering"
+      ],
+      "answer": "A",
+      "explanation": "John James Ruskin was a successful sherry importer and supported his son's education and travels.",
+      "section": "Biography"
+    },
+    {
+      "id": 89,
+      "question": "Ruskin's mother was:",
+      "options": [
+        "Margaret Cox",
+        "Effie Gray",
+        "Euphemia Chalmers",
+        "Mary Richardson"
+      ],
+      "answer": "A",
+      "explanation": "Margaret Cox Ruskin was a strong religious influence during his childhood.",
+      "section": "Biography"
+    },
+    {
+      "id": 90,
+      "question": "Ruskin married Effie Gray in:",
+      "options": [
+        "1848",
+        "1838",
+        "1858",
+        "1868"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin married Euphemia ('Effie') Gray in 1848; the marriage was later annulled.",
+      "section": "Biography"
+    },
+    {
+      "id": 91,
+      "question": "Ruskin's marriage to Effie Gray was annulled in:",
+      "options": [
+        "1854",
+        "1849",
+        "1860",
+        "1865"
+      ],
+      "answer": "A",
+      "explanation": "The marriage was annulled in 1854.",
+      "section": "Biography"
+    },
+    {
+      "id": 92,
+      "question": "Ruskin's professorship at Oxford was the Slade Professorship of:",
+      "options": [
+        "Fine Art",
+        "Moral Philosophy",
+        "Classical Literature",
+        "Political Economy"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin was appointed the first Slade Professor of Fine Art at Oxford in 1869.",
+      "section": "Biography"
+    },
+    {
+      "id": 93,
+      "question": "Ruskin's inaugural Slade lectures were delivered at:",
+      "options": [
+        "Oxford",
+        "Cambridge",
+        "London",
+        "Edinburgh"
+      ],
+      "answer": "A",
+      "explanation": "His appointment was at the University of Oxford.",
+      "section": "Biography"
+    },
+    {
+      "id": 94,
+      "question": "Which periodical did Ruskin use for the serial letters Fors Clavigera?",
+      "options": [
+        "Letters published from 1871 onward",
+        "A daily newspaper in 1840",
+        "A monthly art catalogue",
+        "A university journal in 1900"
+      ],
+      "answer": "A",
+      "explanation": "Fors Clavigera began appearing as a series of letters in 1871.",
+      "section": "Major works"
+    },
+    {
+      "id": 95,
+      "question": "Ruskin's political economy lectures 'Traffic' and 'Work' were collected in:",
+      "options": [
+        "The Crown of Wild Olive",
+        "The Seven Lamps",
+        "Modern Painters",
+        "Praeterita"
+      ],
+      "answer": "A",
+      "explanation": "The Crown of Wild Olive (1866) collects lectures including 'Work' and 'Traffic'.",
+      "section": "Social criticism"
+    },
+    {
+      "id": 96,
+      "question": "Which Ruskin work is subtitled 'Studies in the History of the Renaissance'?",
+      "options": [
+        "The Stones of Venice",
+        "The Seven Lamps of Architecture",
+        "The Elements of Drawing",
+        "The Queen of the Air"
+      ],
+      "answer": "A",
+      "explanation": "The Stones of Venice is subtitled Studies in the History of the Venetian Renaissance.",
+      "section": "Major works"
+    },
+    {
+      "id": 97,
+      "question": "Ruskin's 'lamp of memory' argues that architecture should:",
+      "options": [
+        "Respect historical continuity and preserve inherited buildings",
+        "Reject all historical styles",
+        "Use only temporary materials",
+        "Avoid ornament in every case"
+      ],
+      "answer": "A",
+      "explanation": "The lamp of Memory stresses the value of historic buildings and continuity across generations.",
+      "section": "Architecture"
+    },
+    {
+      "id": 98,
+      "question": "The 'lamp of sacrifice' in Ruskin's architectural theory stresses:",
+      "options": [
+        "The devotion and effort embodied in artistic labour",
+        "The cheapest possible construction",
+        "The rejection of religious symbolism",
+        "The elimination of skilled labour"
+      ],
+      "answer": "A",
+      "explanation": "Sacrifice concerns the offering of labour, care and resources in meaningful artistic creation.",
+      "section": "Architecture"
+    },
+    {
+      "id": 99,
+      "question": "Which concept best captures Ruskin's view of the relation between beauty and morality?",
+      "options": [
+        "Beauty can express moral and spiritual values",
+        "Beauty is entirely unrelated to life",
+        "Beauty is determined only by price",
+        "Beauty is merely mathematical symmetry"
+      ],
+      "answer": "A",
+      "explanation": "Ruskin repeatedly connects aesthetic judgment with moral perception and the quality of human life.",
+      "section": "Critical ideas"
+    },
+    {
+      "id": 100,
+      "question": "Ruskin died in which year?",
+      "options": [
+        "1900",
+        "1890",
+        "1910",
+        "1880"
+      ],
+      "answer": "A",
+      "explanation": "John Ruskin died in 1900 at Brantwood in the Lake District.",
+      "section": "Biography"
     }
   ]
 }
