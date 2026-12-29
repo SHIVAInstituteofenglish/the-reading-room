@@ -1292,6 +1292,19 @@
       "answer": "C",
       "explanation": "The model is an analytic framework whose application depends on communicative context.",
       "section": "Exam application"
+    },
+    {
+      "id": 100,
+      "question": "Which statement best describes Jakobson’s contribution to literary study?",
+      "options": [
+        "He reduces poetry to author biography",
+        "He treats language as unrelated to social interaction",
+        "He replaces linguistic analysis with moral criticism",
+        "He connects the analysis of poetic language with a general model of verbal communication"
+      ],
+      "answer": "D",
+      "explanation": "Jakobson’s poetics links verbal form to the factors and functions of communication.",
+      "section": "Legacy"
     }
   ]
 }
