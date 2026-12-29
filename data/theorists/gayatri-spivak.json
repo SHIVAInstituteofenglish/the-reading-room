@@ -4,7 +4,7 @@
   "name": "Gayatri Chakravorty Spivak",
   "status": "pending",
   "source": "literary-criticism/gayatri-spivak.html",
-  "total_questions": 20,
+  "total_questions": 50,
   "questions": [
     {
       "id": 1,
@@ -265,6 +265,396 @@
       "answer": "B",
       "explanation": "Subaltern speech is mediated by institutions and discourse. This is a key point for revising the theorist’s concepts, works and intellectual context.",
       "section": "Postcolonial feminism"
+    },
+    {
+      "id": 21,
+      "question": "Which title is Spivak’s 1976 translation of Derrida?",
+      "options": [
+        "Of Grammatology",
+        "Writing and Difference",
+        "Speech and Phenomena",
+        "Dissemination"
+      ],
+      "answer": "A",
+      "explanation": "Spivak translated Derrida’s De la grammatologie into English.",
+      "section": "Translation"
+    },
+    {
+      "id": 22,
+      "question": "What is the subtitle of A Critique of Postcolonial Reason?",
+      "options": [
+        "The Politics of Translation",
+        "Scenes of Subjection",
+        "Toward a History of the Vanishing Present",
+        "Essays in Cultural Politics"
+      ],
+      "answer": "C",
+      "explanation": "The subtitle is Toward a History of the Vanishing Present.",
+      "section": "Major works"
+    },
+    {
+      "id": 23,
+      "question": "Which philosophers are central to the book’s engagement with the European philosophical archive?",
+      "options": [
+        "Kant, Hegel and Marx",
+        "Plato, Aristotle and Augustine",
+        "Freud, Lacan and Jung",
+        "Saussure, Jakobson and Barthes"
+      ],
+      "answer": "A",
+      "explanation": "The book examines philosophical and literary archives through postcolonial critique.",
+      "section": "Major works"
+    },
+    {
+      "id": 24,
+      "question": "Which novel by Mary Shelley appears in Spivak’s essay on women’s texts and imperialism?",
+      "options": [
+        "Mathilda",
+        "Valperga",
+        "Frankenstein",
+        "The Last Man"
+      ],
+      "answer": "C",
+      "explanation": "Spivak reads Frankenstein alongside Jane Eyre and Wide Sargasso Sea.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 25,
+      "question": "Which novel by Jean Rhys is central to Spivak’s reading of imperialism?",
+      "options": [
+        "Wide Sargasso Sea",
+        "Voyage in the Dark",
+        "Good Morning, Midnight",
+        "After Leaving Mr Mackenzie"
+      ],
+      "answer": "A",
+      "explanation": "Rhys’s novel reworks Jane Eyre and foregrounds colonial and racial histories.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 26,
+      "question": "Which Brontë novel does Spivak analyse in relation to imperialism?",
+      "options": [
+        "Villette",
+        "Shirley",
+        "Jane Eyre",
+        "Wuthering Heights"
+      ],
+      "answer": "C",
+      "explanation": "Spivak reads Jane Eyre within imperial and gendered structures.",
+      "section": "Literary examples"
+    },
+    {
+      "id": 27,
+      "question": "What is the difference between political representation and aesthetic re-presentation in Spivak’s discussion?",
+      "options": [
+        "Political proxy representation versus depiction or portrayal",
+        "Speech versus writing",
+        "Metaphor versus metonymy",
+        "Langue versus parole"
+      ],
+      "answer": "A",
+      "explanation": "Spivak draws on Marx’s distinction between vertreten and darstellen.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 28,
+      "question": "Which Marx text supplies the discussion of representation in ‘Can the Subaltern Speak?’",
+      "options": [
+        "The Communist Manifesto",
+        "The German Ideology",
+        "The Eighteenth Brumaire of Louis Bonaparte",
+        "Capital"
+      ],
+      "answer": "C",
+      "explanation": "Spivak draws on Marx’s distinction between political representation and portrayal.",
+      "section": "Intellectual influences"
+    },
+    {
+      "id": 29,
+      "question": "Which practice is discussed in Spivak’s analysis of colonial and patriarchal discourse?",
+      "options": [
+        "Sati",
+        "Foot binding",
+        "The enclosure movement",
+        "The Corn Laws"
+      ],
+      "answer": "A",
+      "explanation": "The debate over sati reveals competing colonial and patriarchal claims to represent women.",
+      "section": "Historical context"
+    },
+    {
+      "id": 30,
+      "question": "What does Spivak argue about the subaltern woman in dominant accounts?",
+      "options": [
+        "She is outside history",
+        "She has unrestricted access to institutions",
+        "Her voice is displaced by colonial and patriarchal structures",
+        "She is always represented accurately"
+      ],
+      "answer": "C",
+      "explanation": "Spivak examines how gender and colonial power compound exclusion.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 31,
+      "question": "In which year was ‘Can the Subaltern Speak?’ first published?",
+      "options": [
+        "1988",
+        "1976",
+        "1987",
+        "1999"
+      ],
+      "answer": "A",
+      "explanation": "The influential essay appeared in 1988 in Marxism and the Interpretation of Culture.",
+      "section": "Chronology"
+    },
+    {
+      "id": 32,
+      "question": "Which concept is central to Spivak’s engagement with Derrida?",
+      "options": [
+        "Defamiliarisation",
+        "The poetic function",
+        "Deconstruction",
+        "Hegemony"
+      ],
+      "answer": "C",
+      "explanation": "Spivak uses deconstruction to read the limits and contradictions of texts and institutions.",
+      "section": "Intellectual influences"
+    },
+    {
+      "id": 33,
+      "question": "Why did Spivak later express reservations about strategic essentialism?",
+      "options": [
+        "It was often simplified and used as a routine identity formula",
+        "It had no political use at all",
+        "It was a term coined by Saussure",
+        "It referred only to grammar"
+      ],
+      "answer": "A",
+      "explanation": "Spivak cautioned against turning a strategic tactic into a fixed prescription.",
+      "section": "Critical debates"
+    },
+    {
+      "id": 34,
+      "question": "Which book is a collection of Spivak’s interviews and conversations?",
+      "options": [
+        "Orientalism",
+        "Faculty Towers",
+        "The Post-Colonial Critic",
+        "The Location of Culture"
+      ],
+      "answer": "C",
+      "explanation": "The Post-Colonial Critic: Interviews, Strategies, Dialogues appeared in 1990.",
+      "section": "Major works"
+    },
+    {
+      "id": 35,
+      "question": "What does Spivak’s later work examine in relation to globalisation?",
+      "options": [
+        "Transnational capital and the unequal global division of labour",
+        "Only national literary canons",
+        "The history of the sonnet",
+        "The phonology of English"
+      ],
+      "answer": "A",
+      "explanation": "Her later writing addresses global capital, development and subaltern lives.",
+      "section": "Later work"
+    },
+    {
+      "id": 36,
+      "question": "What does ‘planetarity’ offer as an alternative to?",
+      "options": [
+        "The history of feminism",
+        "The theory of speech acts",
+        "The homogenising logic of globalisation",
+        "The study of translation"
+      ],
+      "answer": "C",
+      "explanation": "Planetarity imagines relation beyond global managerial categories.",
+      "section": "Later work"
+    },
+    {
+      "id": 37,
+      "question": "Which educational work has Spivak supported in rural India?",
+      "options": [
+        "Schooling initiatives in rural West Bengal",
+        "A national university in Delhi",
+        "A literary prize for English poetry",
+        "A translation institute in London"
+      ],
+      "answer": "A",
+      "explanation": "Spivak’s activism includes sustained work in rural education in West Bengal.",
+      "section": "Activism"
+    },
+    {
+      "id": 38,
+      "question": "Which region is particularly associated with Spivak’s educational activism?",
+      "options": [
+        "Kerala",
+        "Rajasthan",
+        "West Bengal",
+        "Punjab"
+      ],
+      "answer": "C",
+      "explanation": "Her work with rural communities and schools has been concentrated in West Bengal.",
+      "section": "Activism"
+    },
+    {
+      "id": 39,
+      "question": "Which intellectual tradition is combined with feminism in Spivak’s critique?",
+      "options": [
+        "Marxism",
+        "New Criticism",
+        "Russian Formalism",
+        "Practical criticism"
+      ],
+      "answer": "A",
+      "explanation": "Her work combines Marxist, feminist and deconstructive approaches.",
+      "section": "Method"
+    },
+    {
+      "id": 40,
+      "question": "What is Spivak’s caution about intellectual benevolence?",
+      "options": [
+        "The oppressed have no agency",
+        "All representation is impossible",
+        "The critic must not assume transparent access to the voice of the oppressed",
+        "The critic should speak in place of all others"
+      ],
+      "answer": "C",
+      "explanation": "Her argument concerns structures that mediate representation, not a denial of agency.",
+      "section": "Critical debates"
+    },
+    {
+      "id": 41,
+      "question": "Which essay reads canonical women’s texts through imperialism?",
+      "options": [
+        "Three Women’s Texts and a Critique of Imperialism",
+        "The Death of the Author",
+        "Art as Technique",
+        "A Plea for Excuses"
+      ],
+      "answer": "A",
+      "explanation": "The essay discusses imperial inscription in canonical and postcolonial fiction.",
+      "section": "Major essays"
+    },
+    {
+      "id": 42,
+      "question": "Which book by Spivak appeared in 1993?",
+      "options": [
+        "A Critique of Postcolonial Reason",
+        "Death of a Discipline",
+        "Outside in the Teaching Machine",
+        "In Other Worlds"
+      ],
+      "answer": "C",
+      "explanation": "Outside in the Teaching Machine was published in 1993.",
+      "section": "Chronology"
+    },
+    {
+      "id": 43,
+      "question": "Which book by Spivak appeared in 2003?",
+      "options": [
+        "Death of a Discipline",
+        "In Other Worlds",
+        "Outside in the Teaching Machine",
+        "A Critique of Postcolonial Reason"
+      ],
+      "answer": "A",
+      "explanation": "Death of a Discipline argues for rethinking comparative literature.",
+      "section": "Major works"
+    },
+    {
+      "id": 44,
+      "question": "What discipline does Death of a Discipline seek to rethink?",
+      "options": [
+        "Classical archaeology",
+        "Experimental psychology",
+        "Comparative literature",
+        "Phonetics"
+      ],
+      "answer": "C",
+      "explanation": "Spivak advocates a transformed comparative literature attentive to languages and global relations.",
+      "section": "Major works"
+    },
+    {
+      "id": 45,
+      "question": "What is the role of translation in Spivak’s critical practice?",
+      "options": [
+        "It requires attention to rhetoric, language and cultural difference",
+        "It is mechanical word substitution",
+        "It removes cultural context",
+        "It makes all languages identical"
+      ],
+      "answer": "A",
+      "explanation": "Spivak treats translation as a demanding interpretive and ethical practice.",
+      "section": "Translation"
+    },
+    {
+      "id": 46,
+      "question": "Which concept describes the unequal conditions under which marginalised groups become legible to dominant institutions?",
+      "options": [
+        "Defamiliarisation",
+        "The dominant",
+        "Subalternity",
+        "Phaticity"
+      ],
+      "answer": "C",
+      "explanation": "Subalternity concerns structural exclusion from hegemonic representation.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 47,
+      "question": "Which book by Spivak appeared in 1987?",
+      "options": [
+        "In Other Worlds: Essays in Cultural Politics",
+        "Death of a Discipline",
+        "Outside in the Teaching Machine",
+        "A Critique of Postcolonial Reason"
+      ],
+      "answer": "A",
+      "explanation": "In Other Worlds was published in 1987.",
+      "section": "Chronology"
+    },
+    {
+      "id": 48,
+      "question": "What does Spivak’s reading of the subaltern challenge?",
+      "options": [
+        "The importance of history",
+        "The possibility of translation",
+        "The assumption that oppressed subjects can be transparently represented by intellectuals",
+        "The existence of political agency"
+      ],
+      "answer": "C",
+      "explanation": "Her work interrogates the mediation and limits of representation.",
+      "section": "Method"
+    },
+    {
+      "id": 49,
+      "question": "Which description best captures Spivak’s critical method?",
+      "options": [
+        "Deconstructive, Marxist and feminist reading attentive to colonial power",
+        "Purely formal scansion",
+        "A rejection of historical context",
+        "A biological theory of language"
+      ],
+      "answer": "A",
+      "explanation": "Her work brings these approaches together to analyse power and representation.",
+      "section": "Method"
+    },
+    {
+      "id": 50,
+      "question": "Which term is most closely associated with Spivak’s discussion of the ethical relation to alterity?",
+      "options": [
+        "Interdiction",
+        "Phatic contact",
+        "Othering",
+        "Fabula"
+      ],
+      "answer": "C",
+      "explanation": "Her work examines how the other is constructed and mediated in dominant discourse.",
+      "section": "Core concepts"
     }
   ]
 }
