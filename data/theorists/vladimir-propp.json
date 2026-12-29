@@ -1305,58 +1305,6 @@
       "answer": "D",
       "explanation": "Morphology examines the form and components of the folktale as a structured whole.",
       "section": "Method"
-    },
-    {
-      "id": 101,
-      "question": "How does Propp’s method differ from a character-centred moral interpretation?",
-      "options": [
-        "It classifies actions by structural function rather than by moral personality alone",
-        "It treats every character as morally identical",
-        "It excludes actions from analysis",
-        "It interprets tales only through author biography"
-      ],
-      "answer": "A",
-      "explanation": "The same character type can perform different actions, and the same function can be performed by different characters.",
-      "section": "Method"
-    },
-    {
-      "id": 102,
-      "question": "Which concept from structural linguistics is often compared with Propp’s search for recurring narrative units?",
-      "options": [
-        "The theory of the intentional fallacy",
-        "The analysis of relations within a system",
-        "The concept of negative capability",
-        "The idea of the objective correlative"
-      ],
-      "answer": "B",
-      "explanation": "Propp’s model examines elements through their relations and positions within a structure.",
-      "section": "Comparative theory"
-    },
-    {
-      "id": 103,
-      "question": "Which later theorist is often associated with developing structural narratology after Propp?",
-      "options": [
-        "John Ruskin",
-        "Elaine Showalter",
-        "Tzvetan Todorov",
-        "J. L. Austin"
-      ],
-      "answer": "C",
-      "explanation": "Todorov helped develop structural approaches to narrative and drew attention to Propp’s model.",
-      "section": "Intellectual legacy"
-    },
-    {
-      "id": 104,
-      "question": "Which statement best distinguishes Propp’s functions from a list of plot episodes?",
-      "options": [
-        "Functions are just chapter titles",
-        "Functions are only character names",
-        "Functions are determined by the author’s intended audience",
-        "Functions are abstracted by their role in the narrative, not merely by their surface content"
-      ],
-      "answer": "D",
-      "explanation": "The same structural function can be realised through different concrete events.",
-      "section": "Method"
     }
   ]
 }
