@@ -3,6 +3,268 @@
   "id": "antonio-gramsci",
   "name": "Antonio Gramsci",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/antonio-gramsci.html",
+  "total_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "Hegemony is Gramsci’s central concept",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Hegemony is Gramsci’s central concept. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 2,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Prison Notebooks were written during imprisonment"
+      ],
+      "answer": "D",
+      "explanation": "Prison Notebooks were written during imprisonment. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Intellectuals"
+    },
+    {
+      "id": 3,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Hegemony secures consent as well as relying on coercion",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Hegemony secures consent as well as relying on coercion. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Political theory"
+    },
+    {
+      "id": 4,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Organic intellectuals emerge from and articulate a social group",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Organic intellectuals emerge from and articulate a social group. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "Traditional intellectuals appear autonomous but are historically situated",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Traditional intellectuals appear autonomous but are historically situated. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 6,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Civil society organises consent through institutions"
+      ],
+      "answer": "D",
+      "explanation": "Civil society organises consent through institutions. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Intellectuals"
+    },
+    {
+      "id": 7,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Political society is associated with state coercion",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Political society is associated with state coercion. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Political theory"
+    },
+    {
+      "id": 8,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "War of position is a prolonged struggle in civil society",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "War of position is a prolonged struggle in civil society. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 9,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "War of manoeuvre is a direct frontal struggle",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "War of manoeuvre is a direct frontal struggle. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 10,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Interregnum describes a crisis between old and new orders"
+      ],
+      "answer": "D",
+      "explanation": "Interregnum describes a crisis between old and new orders. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Intellectuals"
+    },
+    {
+      "id": 11,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Common sense is historically layered and contradictory",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Common sense is historically layered and contradictory. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Political theory"
+    },
+    {
+      "id": 12,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Good sense is the critical element within common sense",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Good sense is the critical element within common sense. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 13,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "Subaltern groups are subordinated groups",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Subaltern groups are subordinated groups. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 14,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Gramsci was an Italian Marxist thinker"
+      ],
+      "answer": "D",
+      "explanation": "Gramsci was an Italian Marxist thinker. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Intellectuals"
+    },
+    {
+      "id": 15,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "L’Ordine Nuovo was founded in 1919",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "L’Ordine Nuovo was founded in 1919. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Political theory"
+    },
+    {
+      "id": 16,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Gramsci was born in 1891",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Gramsci was born in 1891. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 17,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "Gramsci died in 1937",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Gramsci died in 1937. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 18,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Prison Notebooks were published posthumously"
+      ],
+      "answer": "D",
+      "explanation": "Prison Notebooks were published posthumously. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Intellectuals"
+    },
+    {
+      "id": 19,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Hegemony connects culture, politics and class power",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Hegemony connects culture, politics and class power. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Political theory"
+    },
+    {
+      "id": 20,
+      "question": "Which statement is correctly associated with Antonio Gramsci?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Consent and coercion are both important to rule",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Consent and coercion are both important to rule. This is a key point for revising Gramsci’s concepts, works and intellectual context.",
+      "section": "Major works"
+    }
+  ]
 }
