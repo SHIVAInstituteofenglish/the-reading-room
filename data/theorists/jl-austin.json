@@ -3,6 +3,632 @@
   "id": "jl-austin",
   "name": "J. L. Austin",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/jl-austin.html",
+  "total_questions": 48,
+  "questions": [
+    {
+      "id": 1,
+      "question": "J. L. Austin is primarily associated with which philosophical movement?",
+      "options": [
+        "Ordinary language philosophy",
+        "Logical positivism alone",
+        "German idealism",
+        "Existential psychoanalysis"
+      ],
+      "answer": "A",
+      "explanation": "Austin was a leading figure in ordinary language philosophy at Oxford.",
+      "section": "Context"
+    },
+    {
+      "id": 2,
+      "question": "Austin's most influential work on speech acts is:",
+      "options": [
+        "How to Do Things with Words",
+        "Philosophical Investigations",
+        "Tractatus Logico-Philosophicus",
+        "The Meaning of Meaning"
+      ],
+      "answer": "A",
+      "explanation": "How to Do Things with Words develops Austin's theory of performative utterances and speech acts.",
+      "section": "Major works"
+    },
+    {
+      "id": 3,
+      "question": "How to Do Things with Words was published posthumously in:",
+      "options": [
+        "1962",
+        "1952",
+        "1972",
+        "1982"
+      ],
+      "answer": "A",
+      "explanation": "The book was published in 1962 after Austin's death.",
+      "section": "Major works"
+    },
+    {
+      "id": 4,
+      "question": "Austin delivered the lectures that became How to Do Things with Words at:",
+      "options": [
+        "Harvard University",
+        "Oxford University",
+        "Cambridge University",
+        "Yale University"
+      ],
+      "answer": "A",
+      "explanation": "The William James Lectures at Harvard in 1955 formed the basis of the book.",
+      "section": "Major works"
+    },
+    {
+      "id": 5,
+      "question": "Austin's William James Lectures were delivered in:",
+      "options": [
+        "1955",
+        "1945",
+        "1965",
+        "1975"
+      ],
+      "answer": "A",
+      "explanation": "Austin delivered the lectures at Harvard in 1955.",
+      "section": "Major works"
+    },
+    {
+      "id": 6,
+      "question": "A performative utterance is one that:",
+      "options": [
+        "Performs an action in being uttered",
+        "Merely reports a fact",
+        "Must be written rather than spoken",
+        "Has no social context"
+      ],
+      "answer": "A",
+      "explanation": "A performative utterance does something, such as promising, naming or apologising, rather than simply describing.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 7,
+      "question": "Which is a classic example of a performative utterance?",
+      "options": [
+        "I hereby name this ship...",
+        "It is raining outside",
+        "The book is on the table",
+        "Two plus two equals four"
+      ],
+      "answer": "A",
+      "explanation": "The naming formula performs the act of naming when uttered under appropriate conditions.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 8,
+      "question": "Austin initially contrasts performative utterances with:",
+      "options": [
+        "Constative utterances",
+        "Metaphorical utterances",
+        "Interrogative clauses",
+        "Phatic expressions"
+      ],
+      "answer": "A",
+      "explanation": "His early distinction is between performatives that do things and constatives that state facts.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 9,
+      "question": "A constative utterance is traditionally understood as one that:",
+      "options": [
+        "States or describes something",
+        "Performs a conventional act",
+        "Always issues a command",
+        "Creates a legal institution"
+      ],
+      "answer": "A",
+      "explanation": "Constatives are initially treated as statements capable of being true or false.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 10,
+      "question": "Austin ultimately argues that the performative/constative distinction is:",
+      "options": [
+        "Not an absolute division of all utterances",
+        "A universal grammatical law",
+        "A distinction between prose and poetry",
+        "A distinction between written and spoken language"
+      ],
+      "answer": "A",
+      "explanation": "Austin moves beyond the strict dichotomy and analyses utterances as acts.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 11,
+      "question": "Austin distinguishes which three dimensions of a speech act?",
+      "options": [
+        "Locutionary, illocutionary and perlocutionary",
+        "Semantic, syntactic and phonological",
+        "Signifier, signified and referent",
+        "Ethos, pathos and logos"
+      ],
+      "answer": "A",
+      "explanation": "The three dimensions are locutionary, illocutionary and perlocutionary acts.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 12,
+      "question": "A locutionary act involves:",
+      "options": [
+        "Producing a meaningful linguistic utterance",
+        "Achieving an effect on a hearer",
+        "Performing a conventional act such as promising",
+        "Breaking a social convention"
+      ],
+      "answer": "A",
+      "explanation": "A locutionary act is the act of saying something meaningful.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 13,
+      "question": "An illocutionary act is:",
+      "options": [
+        "The act performed in saying something",
+        "The physical production of sounds alone",
+        "The unintended psychological effect",
+        "The written form of a sentence"
+      ],
+      "answer": "A",
+      "explanation": "Illocution concerns what one does in saying something, such as asserting, warning or promising.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 14,
+      "question": "A perlocutionary act concerns:",
+      "options": [
+        "The effects achieved by saying something",
+        "The grammatical structure of an utterance",
+        "The conventional force alone",
+        "The dictionary meaning of a word"
+      ],
+      "answer": "A",
+      "explanation": "Perlocutionary acts involve consequences such as persuading, frightening or reassuring a hearer.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 15,
+      "question": "Which example best illustrates an illocutionary act?",
+      "options": [
+        "I promise to return the book",
+        "The hearer feels relieved",
+        "The speaker produces a sound",
+        "The sentence contains a verb"
+      ],
+      "answer": "A",
+      "explanation": "Promising is an illocutionary act performed through an utterance.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 16,
+      "question": "Which example best illustrates a perlocutionary effect?",
+      "options": [
+        "The warning frightens the listener",
+        "The speaker utters a warning",
+        "The sentence is grammatically complete",
+        "The warning has a dictionary definition"
+      ],
+      "answer": "A",
+      "explanation": "Frightening the listener is an effect brought about by the utterance.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 17,
+      "question": "Austin's 'felicity conditions' concern:",
+      "options": [
+        "The conditions required for a performative to succeed",
+        "The truth value of every metaphor",
+        "The emotional pleasure of poetry",
+        "The grammatical correctness of all sentences"
+      ],
+      "answer": "A",
+      "explanation": "Felicity conditions are the conventions and circumstances needed for a speech act to work successfully.",
+      "section": "Felicity"
+    },
+    {
+      "id": 18,
+      "question": "An infelicitous performative is one that:",
+      "options": [
+        "Misfires or is abused under unsuitable conditions",
+        "Is always grammatically incorrect",
+        "Is necessarily a lie",
+        "Has no verb"
+      ],
+      "answer": "A",
+      "explanation": "A performative can fail when the procedure, authority or circumstances are inappropriate.",
+      "section": "Felicity"
+    },
+    {
+      "id": 19,
+      "question": "Which condition is necessary for a successful conventional performative?",
+      "options": [
+        "An appropriate conventional procedure and circumstances",
+        "A poetic metaphor",
+        "A rhyming sentence",
+        "A written signature in every case"
+      ],
+      "answer": "A",
+      "explanation": "Austin emphasises accepted procedures and suitable persons and circumstances.",
+      "section": "Felicity"
+    },
+    {
+      "id": 20,
+      "question": "A performative may be infelicitous if the speaker:",
+      "options": [
+        "Lacks the required authority",
+        "Uses the first person",
+        "Speaks in the present tense",
+        "Addresses another person"
+      ],
+      "answer": "A",
+      "explanation": "Some acts require an authorised speaker or institution; without authority the act may misfire.",
+      "section": "Felicity"
+    },
+    {
+      "id": 21,
+      "question": "Austin's distinction between misfires and abuses belongs to his analysis of:",
+      "options": [
+        "Unhappy performatives",
+        "Phonemes",
+        "Narrative functions",
+        "Literary genres"
+      ],
+      "answer": "A",
+      "explanation": "Misfires and abuses are categories of infelicity in performative acts.",
+      "section": "Felicity"
+    },
+    {
+      "id": 22,
+      "question": "A 'misfire' occurs when:",
+      "options": [
+        "The attempted procedure fails to take effect",
+        "The speaker secretly intends something else",
+        "The hearer misunderstands a metaphor",
+        "The utterance is spoken loudly"
+      ],
+      "answer": "A",
+      "explanation": "A misfire occurs when the act is not successfully executed, for example because the procedure is defective.",
+      "section": "Felicity"
+    },
+    {
+      "id": 23,
+      "question": "An 'abuse' of a performative occurs when:",
+      "options": [
+        "The act is performed but sincerity or intention is defective",
+        "No conventional procedure exists",
+        "The speaker uses a past tense",
+        "The utterance is not audible"
+      ],
+      "answer": "A",
+      "explanation": "An abuse involves an insincerity or breach of commitment despite the act being performed.",
+      "section": "Felicity"
+    },
+    {
+      "id": 24,
+      "question": "Austin's later account treats which kind of utterance as central to language use?",
+      "options": [
+        "Speech acts",
+        "Only descriptive statements",
+        "Only questions",
+        "Only poetic language"
+      ],
+      "answer": "A",
+      "explanation": "Austin's framework shows that language is used to perform a wide range of actions.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 25,
+      "question": "Which philosopher developed speech-act theory further in Speech Acts?",
+      "options": [
+        "John Searle",
+        "H. P. Grice",
+        "Ludwig Wittgenstein",
+        "Bertrand Russell"
+      ],
+      "answer": "A",
+      "explanation": "John Searle systematised and extended Austin's speech-act theory.",
+      "section": "Influence"
+    },
+    {
+      "id": 26,
+      "question": "Austin's work is important to pragmatics because it studies:",
+      "options": [
+        "Language in use and the actions performed through utterances",
+        "Only the historical origins of words",
+        "Only sentence diagramming",
+        "The phonetic inventory of English"
+      ],
+      "answer": "A",
+      "explanation": "Speech-act theory is foundational to pragmatics and the study of language as action.",
+      "section": "Influence"
+    },
+    {
+      "id": 27,
+      "question": "Austin's philosophical method is associated with close attention to:",
+      "options": [
+        "Ordinary uses of language",
+        "Formal mathematical proof alone",
+        "Mythological archetypes",
+        "Unconscious symbolism"
+      ],
+      "answer": "A",
+      "explanation": "Austin examines ordinary linguistic distinctions to clarify philosophical problems.",
+      "section": "Method"
+    },
+    {
+      "id": 28,
+      "question": "Which university was Austin associated with for most of his academic career?",
+      "options": [
+        "Oxford",
+        "Harvard",
+        "Edinburgh",
+        "Princeton"
+      ],
+      "answer": "A",
+      "explanation": "Austin taught at Oxford and was a central figure in its mid-century philosophical life.",
+      "section": "Biography"
+    },
+    {
+      "id": 29,
+      "question": "Austin was born in which year?",
+      "options": [
+        "1911",
+        "1901",
+        "1921",
+        "1931"
+      ],
+      "answer": "A",
+      "explanation": "J. L. Austin was born in 1911.",
+      "section": "Biography"
+    },
+    {
+      "id": 30,
+      "question": "Austin died in which year?",
+      "options": [
+        "1960",
+        "1950",
+        "1970",
+        "1980"
+      ],
+      "answer": "A",
+      "explanation": "Austin died in 1960.",
+      "section": "Biography"
+    },
+    {
+      "id": 31,
+      "question": "Austin's full name was:",
+      "options": [
+        "John Langshaw Austin",
+        "John Lionel Austin",
+        "James Langford Austin",
+        "Joseph Lawrence Austin"
+      ],
+      "answer": "A",
+      "explanation": "His full name was John Langshaw Austin.",
+      "section": "Biography"
+    },
+    {
+      "id": 32,
+      "question": "Which essay by Austin is associated with the idea of performative utterances?",
+      "options": [
+        "Performative Utterances",
+        "The Death of the Author",
+        "The Intentional Fallacy",
+        "The Function of Criticism"
+      ],
+      "answer": "A",
+      "explanation": "'Performative Utterances' develops the distinction that leads into his speech-act theory.",
+      "section": "Major essays"
+    },
+    {
+      "id": 33,
+      "question": "Austin's essay 'A Plea for Excuses' is concerned with:",
+      "options": [
+        "The language of excuses and the distinctions it reveals",
+        "The structure of tragic drama",
+        "The history of the English novel",
+        "The meaning of metaphor in poetry"
+      ],
+      "answer": "A",
+      "explanation": "The essay analyses ordinary language about excuses as a way of clarifying philosophical distinctions.",
+      "section": "Major essays"
+    },
+    {
+      "id": 34,
+      "question": "A Plea for Excuses was delivered as a lecture in:",
+      "options": [
+        "1956",
+        "1946",
+        "1966",
+        "1976"
+      ],
+      "answer": "A",
+      "explanation": "Austin delivered the lecture in 1956; it was later published in Philosophical Papers.",
+      "section": "Major essays"
+    },
+    {
+      "id": 35,
+      "question": "Austin's work challenges the assumption that language is used only to:",
+      "options": [
+        "Describe facts",
+        "Perform actions",
+        "Make promises",
+        "Issue warnings"
+      ],
+      "answer": "A",
+      "explanation": "Austin shows that utterances do more than describe states of affairs.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 36,
+      "question": "Which speech act category includes asserting, questioning and informing?",
+      "options": [
+        "Illocutionary acts",
+        "Perlocutionary effects only",
+        "Locutionary sounds only",
+        "Phonological acts"
+      ],
+      "answer": "A",
+      "explanation": "Asserting, questioning and informing are examples of illocutionary acts.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 37,
+      "question": "The phrase 'I apologise' is best analysed as:",
+      "options": [
+        "A performative utterance",
+        "A constative report",
+        "A perlocutionary effect",
+        "A phonetic transcription"
+      ],
+      "answer": "A",
+      "explanation": "In suitable circumstances, saying 'I apologise' performs the act of apologising.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 38,
+      "question": "The phrase 'I bet you sixpence' is an example of:",
+      "options": [
+        "A performative",
+        "A descriptive constative only",
+        "A metaphor",
+        "A phoneme"
+      ],
+      "answer": "A",
+      "explanation": "The utterance performs the act of placing a bet when the relevant conventions apply.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 39,
+      "question": "Austin's theory distinguishes the act of saying something from:",
+      "options": [
+        "The act performed in saying it and the effects produced by saying it",
+        "The spelling of its words",
+        "Its number of syllables",
+        "The author's biography"
+      ],
+      "answer": "A",
+      "explanation": "The locutionary, illocutionary and perlocutionary dimensions distinguish these aspects.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 40,
+      "question": "Which field has been especially shaped by Austin's speech-act theory?",
+      "options": [
+        "Linguistics and communication studies",
+        "Palaeography alone",
+        "Historical phonology alone",
+        "Textual bibliography alone"
+      ],
+      "answer": "A",
+      "explanation": "Speech-act theory informs pragmatics, linguistics, philosophy and communication studies.",
+      "section": "Influence"
+    },
+    {
+      "id": 41,
+      "question": "Austin's term 'uptake' is most closely associated with:",
+      "options": [
+        "Recognition of the force of an illocutionary act",
+        "The physical sound of a word",
+        "The truth of a proposition",
+        "The speaker's biography"
+      ],
+      "answer": "A",
+      "explanation": "Uptake concerns the hearer's understanding of the force of an illocutionary act.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 42,
+      "question": "A warning that successfully frightens someone illustrates:",
+      "options": [
+        "A perlocutionary effect",
+        "A locutionary act only",
+        "A felicity condition",
+        "A constative proposition"
+      ],
+      "answer": "A",
+      "explanation": "The fear produced in the hearer is a perlocutionary consequence.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 43,
+      "question": "Which statement about performatives is most accurate in Austin's mature theory?",
+      "options": [
+        "Their success depends on conventions and context",
+        "They are always true or false",
+        "They can only occur in legal settings",
+        "They must always contain the word hereby"
+      ],
+      "answer": "A",
+      "explanation": "Performatives work through socially recognised conventions and contextual conditions.",
+      "section": "Felicity"
+    },
+    {
+      "id": 44,
+      "question": "Austin's lectures were published after his death by:",
+      "options": [
+        "J. O. Urmson",
+        "John Searle",
+        "Gilbert Ryle",
+        "P. F. Strawson"
+      ],
+      "answer": "A",
+      "explanation": "J. O. Urmson edited How to Do Things with Words from Austin's lecture materials.",
+      "section": "Publication"
+    },
+    {
+      "id": 45,
+      "question": "Austin's Philosophical Papers was first published in:",
+      "options": [
+        "1961",
+        "1951",
+        "1971",
+        "1981"
+      ],
+      "answer": "A",
+      "explanation": "Philosophical Papers was published posthumously in 1961, edited by J. O. Urmson and G. J. Warnock.",
+      "section": "Major works"
+    },
+    {
+      "id": 46,
+      "question": "Austin's approach is often described as:",
+      "options": [
+        "Analytic philosophy attentive to ordinary language",
+        "Continental phenomenology",
+        "Marxist aesthetics",
+        "Psychoanalytic criticism"
+      ],
+      "answer": "A",
+      "explanation": "Austin belongs to the analytic tradition and the Oxford ordinary-language movement.",
+      "section": "Context"
+    },
+    {
+      "id": 47,
+      "question": "Which of the following is not one of Austin's three speech-act dimensions?",
+      "options": [
+        "Perlocutionary",
+        "Locutionary",
+        "Illocutionary",
+        "Intertextual"
+      ],
+      "answer": "D",
+      "explanation": "The three dimensions are locutionary, illocutionary and perlocutionary; intertextuality is not one of them.",
+      "section": "Speech acts"
+    },
+    {
+      "id": 48,
+      "question": "Austin's theory is relevant to literary studies because it helps analyse:",
+      "options": [
+        "How utterances and texts perform actions",
+        "Only the metre of a poem",
+        "The author's childhood",
+        "The history of bookbinding"
+      ],
+      "answer": "A",
+      "explanation": "Speech-act approaches can examine promises, commands, declarations and other acts represented or enacted in texts.",
+      "section": "Literary applications"
+    }
+  ]
 }
