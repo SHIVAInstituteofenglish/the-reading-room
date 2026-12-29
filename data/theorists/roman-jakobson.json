@@ -8,263 +8,263 @@
   "questions": [
     {
       "id": 1,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Jakobson’s account of the six functions of language is organised around how many factors of verbal communication?",
       "options": [
-        "Poetic function is oriented to the message",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Six",
+        "Three",
+        "Four",
+        "Eight"
       ],
       "answer": "A",
-      "explanation": "Poetic function is oriented to the message. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Six functions"
+      "explanation": "The model correlates six communicative factors with six language functions.",
+      "section": "Communication model"
     },
     {
       "id": 2,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which factor is correlated with the referential function?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Emotive function is oriented to the addresser",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Addresser",
+        "Context",
+        "Contact",
+        "Message"
       ],
       "answer": "B",
-      "explanation": "Emotive function is oriented to the addresser. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Poetic function"
+      "explanation": "The referential function is oriented towards the context or referent.",
+      "section": "Functions of language"
     },
     {
       "id": 3,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which function is correlated with the addresser?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Conative function is oriented to the addressee",
-        "It is a concept developed by New Criticism"
+        "Conative",
+        "Phatic",
+        "Emotive",
+        "Metalingual"
       ],
       "answer": "C",
-      "explanation": "Conative function is oriented to the addressee. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Metaphor/metonymy"
+      "explanation": "The emotive function foregrounds the speaker’s attitude or emotional stance.",
+      "section": "Functions of language"
     },
     {
       "id": 4,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which function is correlated with the addressee?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Referential function is oriented to context"
+        "Poetic",
+        "Referential",
+        "Metalingual",
+        "Conative"
       ],
       "answer": "D",
-      "explanation": "Referential function is oriented to context. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Institutions"
+      "explanation": "The conative function is directed towards influencing the addressee.",
+      "section": "Functions of language"
     },
     {
       "id": 5,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which function is correlated with the contact or channel?",
       "options": [
-        "Phatic function establishes or maintains contact",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Phatic",
+        "Emotive",
+        "Poetic",
+        "Referential"
       ],
       "answer": "A",
-      "explanation": "Phatic function establishes or maintains contact. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Six functions"
+      "explanation": "The phatic function establishes, maintains or checks communication contact.",
+      "section": "Functions of language"
     },
     {
       "id": 6,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which function is correlated with the code shared by speakers?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Metalingual function concerns the code",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Referential",
+        "Metalingual",
+        "Conative",
+        "Emotive"
       ],
       "answer": "B",
-      "explanation": "Metalingual function concerns the code. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Poetic function"
+      "explanation": "The metalingual function clarifies or comments on the code itself.",
+      "section": "Functions of language"
     },
     {
       "id": 7,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which function foregrounds the message for its own sake?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Linguistics and Poetics was published in 1960",
-        "It is a concept developed by New Criticism"
+        "Phatic",
+        "Emotive",
+        "Poetic",
+        "Conative"
       ],
       "answer": "C",
-      "explanation": "Linguistics and Poetics was published in 1960. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Metaphor/metonymy"
+      "explanation": "The poetic function focuses attention on the form and organisation of the message.",
+      "section": "Functions of language"
     },
     {
       "id": 8,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which essay by Jakobson is a landmark in modern literary linguistics?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Two Aspects of Language and Two Types of Aphasic Disturbances appeared in 1956"
+        "‘The Death of the Author’",
+        "‘The Intentional Fallacy’",
+        "‘What Is an Author?’",
+        "‘Linguistics and Poetics’"
       ],
       "answer": "D",
-      "explanation": "Two Aspects of Language and Two Types of Aphasic Disturbances appeared in 1956. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Institutions"
+      "explanation": "‘Linguistics and Poetics’ explains the relation between linguistic analysis and literary study.",
+      "section": "Major works"
     },
     {
       "id": 9,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "In which year was ‘Linguistics and Poetics’ published in Style in Language?",
       "options": [
-        "Metaphor is based on similarity and selection",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "1960",
+        "1917",
+        "1928",
+        "1971"
       ],
       "answer": "A",
-      "explanation": "Metaphor is based on similarity and selection. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Six functions"
+      "explanation": "The essay appeared in the 1960 collection edited by Thomas A. Sebeok.",
+      "section": "Chronology"
     },
     {
       "id": 10,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which concept is associated with Jakobson’s analysis of the poetic function?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Metonymy is based on contiguity and combination",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "The unity of the three unities",
+        "The projection of equivalence from the axis of selection onto the axis of combination",
+        "The objective correlative",
+        "The intentional fallacy"
       ],
       "answer": "B",
-      "explanation": "Metonymy is based on contiguity and combination. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Poetic function"
+      "explanation": "This formulation explains how parallelism and patterning become central to poetic language.",
+      "section": "Poetics"
     },
     {
       "id": 11,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Jakobson’s distinction between metaphor and metonymy is based chiefly on:",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Jakobson helped found the Moscow Linguistic Circle",
-        "It is a concept developed by New Criticism"
+        "Langue and parole",
+        "Signifier and signified",
+        "Similarity and contiguity",
+        "Felicity and misfire"
       ],
       "answer": "C",
-      "explanation": "Jakobson helped found the Moscow Linguistic Circle. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Metaphor/metonymy"
+      "explanation": "Metaphor relates to similarity, while metonymy is associated with contiguity.",
+      "section": "Poetics"
     },
     {
       "id": 12,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which linguist collaborated with Jakobson on Fundamentals of Language?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Jakobson was associated with the Prague Linguistic Circle"
+        "Ferdinand de Saussure",
+        "Noam Chomsky",
+        "Leonard Bloomfield",
+        "Morris Halle"
       ],
       "answer": "D",
-      "explanation": "Jakobson was associated with the Prague Linguistic Circle. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Institutions"
+      "explanation": "Fundamentals of Language (1956) was co-authored by Jakobson and Morris Halle.",
+      "section": "Major works"
     },
     {
       "id": 13,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which scholar collaborated with Jakobson on the analysis of Baudelaire’s ‘Les Chats’?",
       "options": [
-        "Poetics studies the poetic function of verbal messages",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Claude Lévi-Strauss",
+        "Roland Barthes",
+        "Tzvetan Todorov",
+        "Gérard Genette"
       ],
       "answer": "A",
-      "explanation": "Poetics studies the poetic function of verbal messages. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Six functions"
+      "explanation": "Jakobson and Lévi-Strauss jointly analysed Baudelaire’s sonnet ‘Les Chats’.",
+      "section": "Literary applications"
     },
     {
       "id": 14,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Who wrote the poem ‘Les Chats’?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "The poetic function foregrounds the message",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Paul Verlaine",
+        "Charles Baudelaire",
+        "Arthur Rimbaud",
+        "Stéphane Mallarmé"
       ],
       "answer": "B",
-      "explanation": "The poetic function foregrounds the message. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Poetic function"
+      "explanation": "‘Les Chats’ is a sonnet by Baudelaire analysed by Jakobson and Lévi-Strauss.",
+      "section": "Literary context"
     },
     {
       "id": 15,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Jakobson’s early Russian work was associated with which organisation in Moscow?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Jakobson was born in Moscow in 1896",
-        "It is a concept developed by New Criticism"
+        "OPOYAZ alone",
+        "The Frankfurt School",
+        "The Moscow Linguistic Circle",
+        "The Chicago School"
       ],
       "answer": "C",
-      "explanation": "Jakobson was born in Moscow in 1896. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Metaphor/metonymy"
+      "explanation": "Jakobson participated in the Moscow Linguistic Circle before his Prague period.",
+      "section": "Historical context"
     },
     {
       "id": 16,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which linguistic group is associated with Jakobson’s Prague period?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Jakobson died in 1982"
+        "The Geneva School of psychoanalysis",
+        "The New Critics",
+        "The Birmingham School",
+        "The Prague Linguistic Circle"
       ],
       "answer": "D",
-      "explanation": "Jakobson died in 1982. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Institutions"
+      "explanation": "Jakobson became a central figure in the Prague Linguistic Circle.",
+      "section": "Historical context"
     },
     {
       "id": 17,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which phonological concept is central to Jakobson’s structural analysis of sound?",
       "options": [
-        "The six functions correspond to six factors of communication",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Distinctive features",
+        "Felicity conditions",
+        "Narrative functions",
+        "Gynocriticism"
       ],
       "answer": "A",
-      "explanation": "The six functions correspond to six factors of communication. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Six functions"
+      "explanation": "Distinctive features identify properties that distinguish phonological units.",
+      "section": "Phonology"
     },
     {
       "id": 18,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Jakobson’s work on aphasia connects language disorders with which two poles?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "The dominant organises other elements in a work",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Consent and coercion",
+        "Similarity and contiguity",
+        "Fabula and syuzhet",
+        "Locution and perlocution"
       ],
       "answer": "B",
-      "explanation": "The dominant organises other elements in a work. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Poetic function"
+      "explanation": "He relates disorders of selection and combination to the metaphorical and metonymic poles.",
+      "section": "Linguistics"
     },
     {
       "id": 19,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which university was associated with Jakobson’s later academic career in the United States?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Jakobson links linguistics and literary study",
-        "It is a concept developed by New Criticism"
+        "University of Oxford",
+        "University of Toronto",
+        "Harvard University",
+        "University of Edinburgh"
       ],
       "answer": "C",
-      "explanation": "Jakobson links linguistics and literary study. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Metaphor/metonymy"
+      "explanation": "Jakobson taught at Harvard during the later phase of his career.",
+      "section": "Biography"
     },
     {
       "id": 20,
-      "question": "Which statement is correctly associated with Roman Jakobson?",
+      "question": "Which statement best captures Jakobson’s contribution to literary studies?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Projection of equivalence is key to the poetic function"
+        "He reduced poetry to author biography",
+        "He treated language as unrelated to social interaction",
+        "He replaced linguistic analysis with moral criticism",
+        "He connected the analysis of poetic language with a general model of verbal communication"
       ],
       "answer": "D",
-      "explanation": "Projection of equivalence is key to the poetic function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Institutions"
+      "explanation": "Jakobson’s poetics links verbal form to the factors and functions of communication.",
+      "section": "Legacy"
     },
     {
       "id": 21,
