@@ -4,7 +4,7 @@
   "name": "Elaine Showalter",
   "status": "pending",
   "source": "literary-criticism/elaine-showalter.html",
-  "total_questions": 102,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -1305,32 +1305,6 @@
       "answer": "B",
       "explanation": "The model should be used with attention to national, racial and historical differences.",
       "section": "Critical debates"
-    },
-    {
-      "id": 101,
-      "question": "What is the most accurate relationship between Showalter’s phases and literary history?",
-      "options": [
-        "They map changing cultural positions and strategies rather than simply dates",
-        "They classify books by publication format",
-        "They identify three fixed genres",
-        "They divide all authors by nationality"
-      ],
-      "answer": "A",
-      "explanation": "The phases are interpretive categories for historical patterns.",
-      "section": "Gynocriticism"
-    },
-    {
-      "id": 102,
-      "question": "Which of these books is not by Showalter?",
-      "options": [
-        "A Literature of Their Own",
-        "The Female Malady",
-        "Sexual Anarchy",
-        "The Madwoman in the Attic"
-      ],
-      "answer": "D",
-      "explanation": "The Madwoman in the Attic was written by Sandra Gilbert and Susan Gubar.",
-      "section": "Bibliography"
     }
   ]
 }
