@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-29T19:18:44.602926+00:00",
-  "commit": "d2738731d41094de01e1b9b5db6e5c51cc9a9808",
-  "html_pages_scanned": 1292,
+  "generated_utc": "2026-12-29T20:30:55.182790+00:00",
+  "commit": "4a2ea8a5ebced0ba5981b246ef15b1cf00712ea3",
+  "html_pages_scanned": 1299,
   "question_blocks_extracted": 1312,
   "pages": [
     {
@@ -1213,6 +1213,49 @@
       ]
     },
     {
+      "path": "literary-criticism/vladimir-propp.html",
+      "title": "Vladimir Propp | Morphology of the Folktale | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": 1916,
+      "headings": [
+        "Vladimir Propp",
+        "1. Life and intellectual background",
+        "2. Major works and publication chronology",
+        "3. What does “morphology” mean?",
+        "4. The 31 narrative functions: complete sequence",
+        "5. How to understand the sequence: a simplified example",
+        "6. The seven spheres of action (dramatis personae)",
+        "7. Functions versus characters: the central methodological distinction",
+        "8. The initial situation, lack and the movement of the tale",
+        "9. Morphology and the Russian Formalists",
+        "10. Propp and Structuralism: influence and debate",
+        "11. Historical Roots of the Wondertale (1946)",
+        "12. Strengths, limitations and critical evaluation",
+        "Strengths",
+        "Limitations",
+        "13. High-frequency UGC NET revision facts",
+        "14. UGC NET / JRF practice questions",
+        "1. Vladimir Propp is primarily associated with:",
+        "2. The original Russian edition of Morphology of the Folktale appeared in:",
+        "3. The first English translation of Morphology of the Folktale appeared in:",
+        "4. Propp identifies how many narrative functions?",
+        "5. How many spheres of action does Propp distinguish?",
+        "6. In Propp's terminology, a “function” is:",
+        "7. Which statement about the 31 functions is correct?",
+        "8. Which of the following is NOT counted among the 31 functions?",
+        "9. Function VIII is:",
+        "10. The function “Interdiction” is followed by:",
+        "11. “The villain seeks information about the victim” describes:",
+        "12. The hero's agreement to act or decision to counteract belongs to:",
+        "13. The donor tests or prepares the hero in which function?",
+        "14. Which function is represented by the symbol F?",
+        "15. “Liquidation” refers to:",
+        "16. Which is the correct order?",
+        "17. Which function is numbered XXXI?",
+        "18. The sphere of action of the donor is most closely associated with:"
+      ]
+    },
+    {
       "path": "literary-criticism/defamiliarisation.html",
       "title": "Defamiliarisation (Ostranenie) — Literary Criticism & Theory | The Reading Room",
       "period": "Criticism, Theory & Linguistics",
@@ -1625,49 +1668,6 @@
       ]
     },
     {
-      "path": "literary-criticism/vladimir-propp.html",
-      "title": "Vladimir Propp | Morphology of the Folktale | SHIVA Institute of English",
-      "period": "Criticism, Theory & Linguistics",
-      "publication_year": 1958,
-      "headings": [
-        "Vladimir Propp (1895–1970)",
-        "1. Life and intellectual background",
-        "2. Major works and publication chronology",
-        "3. What does “morphology” mean?",
-        "4. The 31 narrative functions: complete sequence",
-        "5. How to understand the sequence: a simplified example",
-        "6. The seven spheres of action (dramatis personae)",
-        "7. Functions versus characters: the central methodological distinction",
-        "8. The initial situation, lack and the movement of the tale",
-        "9. Morphology and the Russian Formalists",
-        "10. Propp and Structuralism: influence and debate",
-        "11. Historical Roots of the Wondertale (1946)",
-        "12. Strengths, limitations and critical evaluation",
-        "Strengths",
-        "Limitations",
-        "13. High-frequency UGC NET revision facts",
-        "14. UGC NET / JRF practice questions",
-        "1. Vladimir Propp is primarily associated with:",
-        "2. The original Russian edition of Morphology of the Folktale appeared in:",
-        "3. The first English translation of Morphology of the Folktale appeared in:",
-        "4. Propp identifies how many narrative functions?",
-        "5. How many spheres of action does Propp distinguish?",
-        "6. In Propp's terminology, a “function” is:",
-        "7. Which statement about the 31 functions is correct?",
-        "8. Which of the following is NOT counted among the 31 functions?",
-        "9. Function VIII is:",
-        "10. The function “Interdiction” is followed by:",
-        "11. “The villain seeks information about the victim” describes:",
-        "12. The hero's agreement to act or decision to counteract belongs to:",
-        "13. The donor tests or prepares the hero in which function?",
-        "14. Which function is represented by the symbol F?",
-        "15. “Liquidation” refers to:",
-        "16. Which is the correct order?",
-        "17. Which function is numbered XXXI?",
-        "18. The sphere of action of the donor is most closely associated with:"
-      ]
-    },
-    {
       "path": "literary-criticism/carnivalesque.html",
       "title": "Carnivalesque — Literary Criticism & Theory | The Reading Room",
       "period": "Criticism, Theory & Linguistics",
@@ -1748,72 +1748,6 @@
         "13. Other major collaborative works",
         "14. Gilbert and Gubar compared with Elaine Showalter",
         "15. Critical debates and limitations",
-        "16. UGC NET quick revision",
-        "17. UGC NET-style practice: 25 MCQs with explanations",
-        "18. Primary texts and further reading"
-      ]
-    },
-    {
-      "path": "literary-criticism/julia-kristeva.html",
-      "title": "Julia Kristeva (born 1941) | Intertextuality, Abjection & Semiotics | The Reading Room",
-      "period": "Criticism, Theory & Linguistics",
-      "publication_year": 1967,
-      "headings": [
-        "Julia Kristeva (born 1941)",
-        "1. Life and intellectual background",
-        "2. Major works and chronology",
-        "3. Intertextuality",
-        "Important distinctions",
-        "4. Bakhtin, dialogism and Kristeva",
-        "5. The semiotic and the symbolic",
-        "6. The semiotic chora",
-        "7. Subject-in-process / subject-on-trial",
-        "8. Revolution in Poetic Language",
-        "Key terms to associate with this work",
-        "9. Abjection and the abject",
-        "Examples of the abject",
-        "10. Powers of Horror : examples and analysis",
-        "Literature and abjection",
-        "Religion, purity and defilement",
-        "Abjection and the maternal",
-        "11. Feminism, gender and “Women’s Time”",
-        "“Stabat Mater”",
-        "12. Psychoanalysis, melancholia and later work",
-        "Tales of Love (1983)",
-        "Black Sun: Depression and Melancholia (1987)",
-        "Strangers to Ourselves (1988)",
-        "Later intellectual history",
-        "13. Comparisons with other theorists",
-        "14. Contributions and critical debates",
-        "Major contributions",
-        "Critical debates and limitations",
-        "15. UGC NET quick revision",
-        "16. Practice: 25 UGC NET-style MCQs",
-        "17. Further reading and sources"
-      ]
-    },
-    {
-      "path": "literary-criticism/elaine-showalter.html",
-      "title": "Elaine Showalter: Gynocriticism & Feminist Poetics | SHIVA Institute of English",
-      "period": "Criticism, Theory & Linguistics",
-      "publication_year": 1969,
-      "headings": [
-        "Elaine Showalter (born 1941)",
-        "1. Life and intellectual context",
-        "2. Major works and chronology",
-        "3. “Towards a Feminist Poetics” (1979)",
-        "4. Feminist critique: woman as reader",
-        "5. Gynocriticism: woman as writer",
-        "6. Female literary subculture",
-        "7. Three phases of women’s writing",
-        "8. The Feminine phase (c. 1840–1880): imitation",
-        "9. The Feminist phase (c. 1880–1920): protest",
-        "10. The Female phase (1920 onwards): self-discovery",
-        "11. “Feminist Criticism in the Wilderness” (1981)",
-        "12. Four models of gender difference",
-        "13. The Female Malady (1985)",
-        "14. Comparative perspectives",
-        "15. Limitations and critical debates",
         "16. UGC NET quick revision",
         "17. UGC NET-style practice: 25 MCQs with explanations",
         "18. Primary texts and further reading"
@@ -2447,7 +2381,7 @@
       "period": "Criticism, Theory & Linguistics",
       "publication_year": null,
       "headings": [
-        "Antonio Gramsci (1891–1937)",
+        "Antonio Gramsci",
         "1. Life and political development",
         "2. Major works and publication chronology",
         "3. Hegemony: the central concept",
@@ -2701,6 +2635,15 @@
       ]
     },
     {
+      "path": "literary-criticism/elaine-showalter.html",
+      "title": "Elaine Showalter — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Elaine Showalter"
+      ]
+    },
+    {
       "path": "literary-history/works/arnold-1.html",
       "title": "Essays in Criticism | The Reading Room",
       "period": "Criticism, Theory & Linguistics",
@@ -2744,6 +2687,15 @@
       "headings": [
         "Feminist Literary Criticism 50-question Practice Challenge",
         "Challenge result"
+      ]
+    },
+    {
+      "path": "literary-criticism/ferdinand-de-saussure.html",
+      "title": "Ferdinand de Saussure — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Ferdinand de Saussure"
       ]
     },
     {
@@ -2917,6 +2869,15 @@
       ]
     },
     {
+      "path": "literary-criticism/ia-richards.html",
+      "title": "I. A. Richards — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "I. A. Richards"
+      ]
+    },
+    {
       "path": "literary-criticism/implied-reader.html",
       "title": "Implied Reader — Literary Criticism & Theory | The Reading Room",
       "period": "Criticism, Theory & Linguistics",
@@ -2984,6 +2945,15 @@
       ]
     },
     {
+      "path": "literary-criticism/jl-austin.html",
+      "title": "J. L. Austin — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "J. L. Austin"
+      ]
+    },
+    {
       "path": "literary-criticism/jacques-derrida.html",
       "title": "Jacques Derrida | Literary Criticism & Theory | SHIVA Institute of English",
       "period": "Criticism, Theory & Linguistics",
@@ -3008,6 +2978,24 @@
         "Key concepts and terminology",
         "UGC NET/JRF examination focus",
         "Further reading in this school"
+      ]
+    },
+    {
+      "path": "literary-criticism/john-ruskin.html",
+      "title": "John Ruskin — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "John Ruskin"
+      ]
+    },
+    {
+      "path": "literary-criticism/julia-kristeva.html",
+      "title": "Julia Kristeva — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Julia Kristeva"
       ]
     },
     {
@@ -3062,6 +3050,7 @@
       "period": "Criticism, Theory & Linguistics",
       "publication_year": null,
       "headings": [
+        "Theory & Criticism Reading Shelf",
         "Literary Criticism & Theory",
         "Ten connected areas of study",
         "Classical Criticism",
@@ -3095,8 +3084,7 @@
         "Sublime",
         "Objective correlative",
         "Intentional fallacy",
-        "Affective fallacy",
-        "Heresy of paraphrase"
+        "Affective fallacy"
       ]
     },
     {
@@ -3804,6 +3792,15 @@
       ]
     },
     {
+      "path": "literary-criticism/terry-eagleton-practice.html",
+      "title": "Terry Eagleton — 100 MCQs | SHIVA Institute of English",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "Terry Eagleton"
+      ]
+    },
+    {
       "path": "blog/literary-devices-and-theory-handbook.html",
       "title": "The Literary Devices and Theory Handbook | The SHIVA Blog",
       "period": "Criticism, Theory & Linguistics",
@@ -3838,6 +3835,28 @@
         "2. Which is NOT one of the five sources of sublimity?",
         "3. The effect most associated with the sublime is:",
         "8. Quick revision"
+      ]
+    },
+    {
+      "path": "literary-criticism/theory-criticism-reading-shelf.html",
+      "title": "Theory & Criticism Reading Shelf 06–18 | The Reading Room",
+      "period": "Criticism, Theory & Linguistics",
+      "publication_year": null,
+      "headings": [
+        "The Theory & Criticism Reading Shelf",
+        "Powers of Horror: An Essay on Abjection",
+        "Unto This Last",
+        "Principles of Literary Criticism",
+        "Twenty Years On: A Literature of Their Own Revisited",
+        "How to Do Things with Words",
+        "Course in General Linguistics",
+        "Art as Technique",
+        "Linguistics and Poetics",
+        "Morphology of the Folktale",
+        "Orientalism",
+        "Can the Subaltern Speak?",
+        "Selections from the Prison Notebooks",
+        "Literary Theory: An Introduction"
       ]
     },
     {
@@ -7508,6 +7527,49 @@
         "Further reading and verification",
         "Study facts",
         "Revision method"
+      ]
+    },
+    {
+      "path": "index.html",
+      "title": "The Reading Room | SHIVA Institute of English",
+      "period": "Outside identified UGC NET English syllabus — exclude",
+      "publication_year": 1609,
+      "headings": [
+        "“We are such stuff as dreams are made on, and our little life is rounded with a sleep.”",
+        "Where should I start?",
+        "Explore the Reading Room",
+        "01 · UGC NET English",
+        "03 · Games & Activities",
+        "04 · Mock Tests & PYQs",
+        "The Reading Room Review",
+        "Nobel Laureates in English Literature",
+        "Anne Carson",
+        "Toni Morrison",
+        "Rabindranath Tagore",
+        "W. B. Yeats",
+        "One topic. One learning trail.",
+        "Blood Knot",
+        "Orientalism",
+        "Explore all learning trails",
+        "Find & Search Resources",
+        "Recently updated resources",
+        "Literary Criticism & Critical Theory — Advanced Revision",
+        "Shelf 21 — Advanced Environment & Sustainable Development Case Studies",
+        "Shelf 20 — Advanced ICT Applications & Digital Learning",
+        "Shelf 19 — Data Interpretation & Quantitative Analysis",
+        "Quick access",
+        "Study by Paper",
+        "UGC NET Paper 1 — General & Non-Literature Studies",
+        "Research Aptitude & Research Methodology",
+        "Teaching Aptitude",
+        "Communication, ICT & Digital Learning",
+        "People, Development & Environment",
+        "Higher Education System",
+        "People, Society & Social Development",
+        "Governance, Constitution & Political System",
+        "Logical Reasoning & Analytical Reasoning",
+        "Mathematical Reasoning & Aptitude",
+        "Data Interpretation & Quantitative Analysis"
       ]
     },
     {
