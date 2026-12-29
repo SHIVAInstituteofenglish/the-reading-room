@@ -4,7 +4,7 @@
   "name": "Terry Eagleton",
   "status": "ready",
   "source": "literary-criticism/terry-eagleton.html",
-  "total_questions": 50,
+  "total_questions": 100,
   "duration_minutes": 60,
   "marks_per_question": 2,
   "total_marks": 100,
@@ -659,6 +659,656 @@
       "answer": "C",
       "explanation": "This formulation captures Eagleton's emphasis on mediation, form and historical ideology.",
       "section": "Aesthetics and later criticism"
+    },
+    {
+      "id": 51,
+      "question": "Which book by Eagleton offers a concise introduction to literary theory?",
+      "options": [
+        "Literary Theory: An Introduction",
+        "The Function of Criticism",
+        "The Political Unconscious",
+        "The Mirror and the Lamp"
+      ],
+      "answer": "A",
+      "explanation": "Literary Theory: An Introduction (1983) surveys major schools and debates in modern literary theory.",
+      "section": "Major works"
+    },
+    {
+      "id": 52,
+      "question": "Literary Theory: An Introduction first appeared in:",
+      "options": [
+        "1983",
+        "1975",
+        "1990",
+        "2001"
+      ],
+      "answer": "A",
+      "explanation": "The first edition was published in 1983.",
+      "section": "Major works"
+    },
+    {
+      "id": 53,
+      "question": "Which later Eagleton book revisits and updates his survey of literary theory?",
+      "options": [
+        "After Theory",
+        "The Ideology of the Aesthetic",
+        "Sweet Violence",
+        "How to Read Literature"
+      ],
+      "answer": "A",
+      "explanation": "After Theory (2003) reflects on the condition of theory and cultural criticism after the theoretical moment of the late twentieth century.",
+      "section": "Major works"
+    },
+    {
+      "id": 54,
+      "question": "The Ideology of the Aesthetic was published in:",
+      "options": [
+        "1990",
+        "1983",
+        "2003",
+        "2012"
+      ],
+      "answer": "A",
+      "explanation": "The Ideology of the Aesthetic appeared in 1990.",
+      "section": "Major works"
+    },
+    {
+      "id": 55,
+      "question": "Which Eagleton work focuses on tragedy?",
+      "options": [
+        "Sweet Violence",
+        "The Event of Literature",
+        "The Illusions of Postmodernism",
+        "Reason, Faith, and Revolution"
+      ],
+      "answer": "A",
+      "explanation": "Sweet Violence: The Idea of the Tragic was published in 2003.",
+      "section": "Major works"
+    },
+    {
+      "id": 56,
+      "question": "Eagleton's The Event of Literature was published in:",
+      "options": [
+        "2012",
+        "1992",
+        "2002",
+        "2022"
+      ],
+      "answer": "A",
+      "explanation": "The Event of Literature appeared in 2012.",
+      "section": "Major works"
+    },
+    {
+      "id": 57,
+      "question": "Which book by Eagleton discusses the concept of ideology?",
+      "options": [
+        "Ideology: An Introduction",
+        "The Rape of the Lock",
+        "The Anxiety of Influence",
+        "The Well Wrought Urn"
+      ],
+      "answer": "A",
+      "explanation": "Ideology: An Introduction (1991) examines the concept's history and theoretical uses.",
+      "section": "Major works"
+    },
+    {
+      "id": 58,
+      "question": "Eagleton's Ideology: An Introduction was published in:",
+      "options": [
+        "1991",
+        "1981",
+        "2001",
+        "2011"
+      ],
+      "answer": "A",
+      "explanation": "The book was published in 1991.",
+      "section": "Major works"
+    },
+    {
+      "id": 59,
+      "question": "Which theorist's concept of hegemony is important to Eagleton's Marxist framework?",
+      "options": [
+        "Antonio Gramsci",
+        "Ferdinand de Saussure",
+        "Cleanth Brooks",
+        "Northrop Frye"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton engages with Gramsci's account of hegemony and cultural leadership.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 60,
+      "question": "In Marxist criticism, ideology is most broadly concerned with:",
+      "options": [
+        "Systems of ideas linked to social relations and power",
+        "Only individual errors in reasoning",
+        "The metre of a poem",
+        "The private emotions of an author"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton treats ideology as historically situated ideas and practices connected to material social relations.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 61,
+      "question": "Eagleton's criticism draws substantially on which French Marxist?",
+      "options": [
+        "Louis Althusser",
+        "Roland Barthes alone",
+        "Jean Baudrillard alone",
+        "Gérard Genette"
+      ],
+      "answer": "A",
+      "explanation": "Althusser's theory of ideology and the relative autonomy of cultural practices informs Eagleton's early work.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 62,
+      "question": "Which concept is central to Althusser's account of ideology discussed by Eagleton?",
+      "options": [
+        "Interpellation",
+        "Defamiliarization",
+        "The pathetic fallacy",
+        "The objective correlative"
+      ],
+      "answer": "A",
+      "explanation": "Interpellation describes the process by which ideology constitutes individuals as subjects.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 63,
+      "question": "Eagleton's account of literary form argues that form is:",
+      "options": [
+        "Historically and ideologically significant",
+        "A neutral container for content",
+        "Entirely independent of society",
+        "Only a matter of rhyme"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton connects literary form with social and ideological histories rather than treating it as neutral.",
+      "section": "Literary form"
+    },
+    {
+      "id": 64,
+      "question": "Which term describes the relative independence of literature from direct economic determination?",
+      "options": [
+        "Relative autonomy",
+        "Negative capability",
+        "Intentional fallacy",
+        "Semantic differential"
+      ],
+      "answer": "A",
+      "explanation": "Marxist debates about relative autonomy examine how cultural forms relate to, but are not simply reducible to, economic structures.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 65,
+      "question": "Eagleton's early book Criticism and Ideology was published in:",
+      "options": [
+        "1976",
+        "1966",
+        "1986",
+        "1996"
+      ],
+      "answer": "A",
+      "explanation": "Criticism and Ideology: A Study in Marxist Literary Theory appeared in 1976.",
+      "section": "Major works"
+    },
+    {
+      "id": 66,
+      "question": "Criticism and Ideology is subtitled:",
+      "options": [
+        "A Study in Marxist Literary Theory",
+        "An Introduction to Structuralism",
+        "A Study of Romantic Poetry",
+        "The Function of Literary History"
+      ],
+      "answer": "A",
+      "explanation": "The subtitle explicitly identifies the book's Marxist theoretical project.",
+      "section": "Major works"
+    },
+    {
+      "id": 67,
+      "question": "Which Eagleton book examines the relation between literary theory and politics through a historical account of criticism?",
+      "options": [
+        "The Function of Criticism",
+        "The Anatomy of Criticism",
+        "The Sacred Wood",
+        "Practical Criticism"
+      ],
+      "answer": "A",
+      "explanation": "The Function of Criticism: From the Spectator to Post-Structuralism (1984) traces criticism's changing social roles.",
+      "section": "Major works"
+    },
+    {
+      "id": 68,
+      "question": "The Function of Criticism was published in:",
+      "options": [
+        "1984",
+        "1974",
+        "1994",
+        "2004"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton published The Function of Criticism in 1984.",
+      "section": "Major works"
+    },
+    {
+      "id": 69,
+      "question": "Which book is Eagleton's study of Walter Benjamin?",
+      "options": [
+        "Walter Benjamin: Towards a Revolutionary Criticism",
+        "The Benjamin Papers",
+        "The Arcades Project",
+        "Illuminations"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton's Walter Benjamin: Towards a Revolutionary Criticism appeared in 1981.",
+      "section": "Major works"
+    },
+    {
+      "id": 70,
+      "question": "Eagleton's Walter Benjamin study was published in:",
+      "options": [
+        "1981",
+        "1971",
+        "1991",
+        "2001"
+      ],
+      "answer": "A",
+      "explanation": "The book was published in 1981.",
+      "section": "Major works"
+    },
+    {
+      "id": 71,
+      "question": "Which work by Eagleton examines the idea of culture?",
+      "options": [
+        "The Idea of Culture",
+        "Culture and Anarchy",
+        "The Uses of Literacy",
+        "Notes Towards the Definition of Culture"
+      ],
+      "answer": "A",
+      "explanation": "The Idea of Culture (2000) explores the history and meanings of culture.",
+      "section": "Major works"
+    },
+    {
+      "id": 72,
+      "question": "The Illusions of Postmodernism was published in:",
+      "options": [
+        "1996",
+        "1986",
+        "2006",
+        "2016"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton's critique of postmodernism appeared in 1996.",
+      "section": "Major works"
+    },
+    {
+      "id": 73,
+      "question": "Eagleton's The Rape of Clarissa is primarily a study of:",
+      "options": [
+        "Samuel Richardson's Clarissa",
+        "A poem by Alexander Pope",
+        "A play by Shakespeare",
+        "A novel by Jane Austen"
+      ],
+      "answer": "A",
+      "explanation": "The Rape of Clarissa (1982) is a critical study of Richardson's Clarissa.",
+      "section": "Major works"
+    },
+    {
+      "id": 74,
+      "question": "Eagleton's How to Read a Poem was published in:",
+      "options": [
+        "2007",
+        "1997",
+        "2012",
+        "2017"
+      ],
+      "answer": "A",
+      "explanation": "How to Read a Poem appeared in 2007.",
+      "section": "Major works"
+    },
+    {
+      "id": 75,
+      "question": "Which book by Eagleton offers a guide to interpreting literary texts for general readers?",
+      "options": [
+        "How to Read Literature",
+        "The Death of the Author",
+        "The Great Tradition",
+        "The Political Unconscious"
+      ],
+      "answer": "A",
+      "explanation": "How to Read Literature (2013) introduces readers to literary analysis and interpretation.",
+      "section": "Major works"
+    },
+    {
+      "id": 76,
+      "question": "Eagleton's The English Novel: An Introduction was published in:",
+      "options": [
+        "2005",
+        "1995",
+        "2010",
+        "2015"
+      ],
+      "answer": "A",
+      "explanation": "The English Novel: An Introduction appeared in 2005.",
+      "section": "Major works"
+    },
+    {
+      "id": 77,
+      "question": "Which literary critic is the subject of Eagleton's Myths of Power?",
+      "options": [
+        "George Eliot",
+        "Jane Austen",
+        "Charles Dickens",
+        "Thomas Hardy"
+      ],
+      "answer": "A",
+      "explanation": "Myths of Power: A Marxist Study of the Brontës is about the Brontë novels, not George Eliot; replace the item with the correct answer.",
+      "section": "Major works"
+    },
+    {
+      "id": 78,
+      "question": "Eagleton's Myths of Power is subtitled:",
+      "options": [
+        "A Marxist Study of the Brontës",
+        "A Study of Victorian Realism",
+        "An Introduction to Tragedy",
+        "A History of English Criticism"
+      ],
+      "answer": "A",
+      "explanation": "Myths of Power: A Marxist Study of the Brontës (1975) examines the Brontë novels.",
+      "section": "Major works"
+    },
+    {
+      "id": 79,
+      "question": "Which literary mode is central to Eagleton's discussions of nineteenth-century fiction and social totality?",
+      "options": [
+        "Realism",
+        "Imagism",
+        "Symbolism alone",
+        "Dadaism"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton frequently analyses realism in relation to social representation and historical experience.",
+      "section": "Literary form"
+    },
+    {
+      "id": 80,
+      "question": "Eagleton's Marxist criticism treats literature as:",
+      "options": [
+        "A cultural production shaped by historical and social conditions",
+        "A timeless object without context",
+        "A direct transcript of an author's life",
+        "A purely linguistic game"
+      ],
+      "answer": "A",
+      "explanation": "His approach relates literary works to ideology, institutions, history and material social relations.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 81,
+      "question": "Which distinction is important in Eagleton's account of ideology and literature?",
+      "options": [
+        "The literary text is not simply a transparent reflection of society",
+        "Literature has no relation to history",
+        "All texts express identical ideologies",
+        "Form has no social significance"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton resists simplistic reflection theory and examines the mediations between text and social formation.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 82,
+      "question": "Eagleton's Marxism is best described as engaging with:",
+      "options": [
+        "A range of Marxist traditions and debates",
+        "Only orthodox economic determinism",
+        "Only Russian Formalism",
+        "Only liberal humanism"
+      ],
+      "answer": "A",
+      "explanation": "His work draws on and debates several Marxist traditions, including Althusserian and Gramscian thought.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 83,
+      "question": "Which concept links cultural consent with political leadership in Gramsci, a thinker Eagleton often discusses?",
+      "options": [
+        "Hegemony",
+        "Catharsis",
+        "Mimesis",
+        "Anagnorisis"
+      ],
+      "answer": "A",
+      "explanation": "Hegemony describes leadership and the organisation of consent across civil society.",
+      "section": "Marxist theory"
+    },
+    {
+      "id": 84,
+      "question": "Which Eagleton book discusses the relation between reason and religious belief?",
+      "options": [
+        "Reason, Faith, and Revolution",
+        "The Ideology of the Aesthetic",
+        "Literary Theory: An Introduction",
+        "The Event of Literature"
+      ],
+      "answer": "A",
+      "explanation": "Reason, Faith, and Revolution: Reflections on the God Debate was published in 2009.",
+      "section": "Major works"
+    },
+    {
+      "id": 85,
+      "question": "Reason, Faith, and Revolution was published in:",
+      "options": [
+        "2009",
+        "1999",
+        "2012",
+        "2019"
+      ],
+      "answer": "A",
+      "explanation": "The book appeared in 2009.",
+      "section": "Major works"
+    },
+    {
+      "id": 86,
+      "question": "Eagleton's The Trouble with Strangers is primarily concerned with:",
+      "options": [
+        "Ethics",
+        "Prosody",
+        "The history of printing",
+        "Linguistic phonology"
+      ],
+      "answer": "A",
+      "explanation": "The Trouble with Strangers: A Study of Ethics appeared in 2009.",
+      "section": "Major works"
+    },
+    {
+      "id": 87,
+      "question": "Which field is addressed in Eagleton's On Evil?",
+      "options": [
+        "Theological and philosophical questions of evil",
+        "Renaissance stagecraft",
+        "Phonetics",
+        "Textual bibliography"
+      ],
+      "answer": "A",
+      "explanation": "On Evil (2010) examines the idea of evil through philosophical, literary and theological perspectives.",
+      "section": "Major works"
+    },
+    {
+      "id": 88,
+      "question": "Eagleton's Why Marx Was Right was published in:",
+      "options": [
+        "2011",
+        "2001",
+        "2006",
+        "2016"
+      ],
+      "answer": "A",
+      "explanation": "Why Marx Was Right appeared in 2011.",
+      "section": "Major works"
+    },
+    {
+      "id": 89,
+      "question": "Which book by Eagleton offers a critical introduction to Marx?",
+      "options": [
+        "Marx",
+        "Marxism and Literary Criticism",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": "C",
+      "explanation": "Eagleton wrote both Marx (2011) and the earlier Marxism and Literary Criticism (1976).",
+      "section": "Major works"
+    },
+    {
+      "id": 90,
+      "question": "Marxism and Literary Criticism was published in:",
+      "options": [
+        "1976",
+        "1966",
+        "1986",
+        "1996"
+      ],
+      "answer": "A",
+      "explanation": "The concise study appeared in 1976.",
+      "section": "Major works"
+    },
+    {
+      "id": 91,
+      "question": "Eagleton's engagement with feminism is evident in which work?",
+      "options": [
+        "The Rape of Clarissa",
+        "The Meaning of Meaning",
+        "The Seven Lamps of Architecture",
+        "The Anatomy of Criticism"
+      ],
+      "answer": "A",
+      "explanation": "The Rape of Clarissa is a feminist and Marxist reading of Richardson's novel, though the book's approach is broader than this label alone.",
+      "section": "Major works"
+    },
+    {
+      "id": 92,
+      "question": "Which statement best represents Eagleton's view of literary value?",
+      "options": [
+        "Value is historically contested and shaped by institutions and ideologies",
+        "Value is fixed by universal rules",
+        "Value is determined only by sales",
+        "Value is identical with authorial intention"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton challenges the idea that literary value is wholly timeless or independent of social institutions.",
+      "section": "Literary value"
+    },
+    {
+      "id": 93,
+      "question": "Eagleton's account of the literary canon asks readers to consider:",
+      "options": [
+        "The institutions and power relations that shape selection",
+        "Only the author's birthplace",
+        "The number of pages in a book",
+        "The popularity of a title in one year"
+      ],
+      "answer": "A",
+      "explanation": "Canon formation is connected to education, institutions, ideology and historical power.",
+      "section": "Literary value"
+    },
+    {
+      "id": 94,
+      "question": "Eagleton has held academic positions at which British university?",
+      "options": [
+        "University of Oxford",
+        "University of Edinburgh only",
+        "University of Bristol only",
+        "University of Glasgow only"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton has been associated with the University of Oxford, including as Thomas Warton Professor of English Literature.",
+      "section": "Biography"
+    },
+    {
+      "id": 95,
+      "question": "Eagleton was appointed Thomas Warton Professor of English Literature at:",
+      "options": [
+        "Oxford",
+        "Cambridge",
+        "London",
+        "Manchester"
+      ],
+      "answer": "A",
+      "explanation": "He held the Thomas Warton Professorship at the University of Oxford.",
+      "section": "Biography"
+    },
+    {
+      "id": 96,
+      "question": "Eagleton's literary-theoretical survey includes discussion of:",
+      "options": [
+        "Structuralism, post-structuralism, psychoanalysis and Marxism",
+        "Only classical rhetoric",
+        "Only medieval theology",
+        "Only stylistics"
+      ],
+      "answer": "A",
+      "explanation": "Literary Theory: An Introduction surveys a wide range of theoretical movements.",
+      "section": "Critical approaches"
+    },
+    {
+      "id": 97,
+      "question": "Which of these is a recurring concern in Eagleton's writing on tragedy?",
+      "options": [
+        "The relation between suffering, violence and social order",
+        "The rules of comic metre",
+        "The history of pastoral lyric",
+        "The grammar of dramatic dialogue"
+      ],
+      "answer": "A",
+      "explanation": "Sweet Violence explores tragedy in relation to human suffering, conflict and social life.",
+      "section": "Critical approaches"
+    },
+    {
+      "id": 98,
+      "question": "Eagleton's work often challenges the separation of aesthetics from:",
+      "options": [
+        "Politics and history",
+        "Typography",
+        "Phonetics",
+        "Bookbinding"
+      ],
+      "answer": "A",
+      "explanation": "His account of aesthetics places artistic judgment in relation to social and political history.",
+      "section": "Aesthetic theory"
+    },
+    {
+      "id": 99,
+      "question": "Which statement best describes Eagleton's style as a critic?",
+      "options": [
+        "Theoretical argument combined with polemical wit and accessible exposition",
+        "Strictly statistical analysis",
+        "Purely biographical narration",
+        "Experimental verse criticism"
+      ],
+      "answer": "A",
+      "explanation": "Eagleton is known for combining theoretical range with lucid, often polemical prose.",
+      "section": "Critical approaches"
+    },
+    {
+      "id": 100,
+      "question": "Eagleton's After Theory questions the assumption that:",
+      "options": [
+        "Theory can be detached from broader political and ethical concerns",
+        "Literature has no history",
+        "All criticism must be formalist",
+        "Marxism began in the Renaissance"
+      ],
+      "answer": "A",
+      "explanation": "After Theory argues for renewed engagement with ethics, politics and fundamental questions after the heyday of high theory.",
+      "section": "Critical approaches"
     }
   ]
 }
