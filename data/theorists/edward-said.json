@@ -8,263 +8,263 @@
   "questions": [
     {
       "id": 1,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "In which city was Edward Said born in 1935?",
       "options": [
-        "Orientalism was published in 1978",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Jerusalem",
+        "Cairo",
+        "Beirut",
+        "Alexandria"
       ],
       "answer": "A",
-      "explanation": "Orientalism was published in 1978. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Major works"
+      "explanation": "Said was born in Jerusalem in 1935.",
+      "section": "Biography"
     },
     {
       "id": 2,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which university was central to Said’s long teaching career?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Orientalism analyses Western representations of the Orient",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "University of Oxford",
+        "Columbia University",
+        "University of Edinburgh",
+        "University of Toronto"
       ],
       "answer": "B",
-      "explanation": "Orientalism analyses Western representations of the Orient. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Core concepts"
+      "explanation": "Said taught at Columbia University from 1963 and became a major figure in comparative literature.",
+      "section": "Biography"
     },
     {
       "id": 3,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "At which university did Said complete his doctorate?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Said draws on Michel Foucault’s discourse theory",
-        "It is a concept developed by New Criticism"
+        "Princeton University",
+        "Yale University",
+        "Harvard University",
+        "University of Chicago"
       ],
       "answer": "C",
-      "explanation": "Said draws on Michel Foucault’s discourse theory. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Critical method"
+      "explanation": "Said received his doctorate from Harvard in 1964.",
+      "section": "Biography"
     },
     {
       "id": 4,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which field did Said teach at Columbia alongside English?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Culture and Imperialism appeared in 1993"
+        "Classical Archaeology",
+        "Experimental Psychology",
+        "Political Economy",
+        "Comparative Literature"
       ],
       "answer": "D",
-      "explanation": "Culture and Imperialism appeared in 1993. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Postcolonial theory"
+      "explanation": "Said was a professor of English and Comparative Literature at Columbia.",
+      "section": "Biography"
     },
     {
       "id": 5,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which of Said’s books appeared in 1975, before Orientalism?",
       "options": [
-        "Contrapuntal reading places imperial and colonised histories together",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Beginnings: Intention and Method",
+        "Culture and Imperialism",
+        "The Question of Palestine",
+        "On Late Style"
       ],
       "answer": "A",
-      "explanation": "Contrapuntal reading places imperial and colonised histories together. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "explanation": "Beginnings: Intention and Method was published in 1975.",
       "section": "Major works"
     },
     {
       "id": 6,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which year marks the first publication of Orientalism?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Mansfield Park is read in relation to imperial economy",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "1975",
+        "1978",
+        "1983",
+        "1993"
       ],
       "answer": "B",
-      "explanation": "Mansfield Park is read in relation to imperial economy. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Core concepts"
+      "explanation": "Orientalism was published in 1978.",
+      "section": "Chronology"
     },
     {
       "id": 7,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which year did The Question of Palestine appear?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Heart of Darkness is discussed in Said’s imperial critique",
-        "It is a concept developed by New Criticism"
+        "1975",
+        "1988",
+        "1979",
+        "1994"
       ],
       "answer": "C",
-      "explanation": "Heart of Darkness is discussed in Said’s imperial critique. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Critical method"
+      "explanation": "The Question of Palestine was published in 1979.",
+      "section": "Chronology"
     },
     {
       "id": 8,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which essay collection by Said appeared in 1983?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "The World, the Text, and the Critic appeared in 1983"
+        "Culture and Imperialism",
+        "On Late Style",
+        "Representations of the Intellectual",
+        "The World, the Text, and the Critic"
       ],
       "answer": "D",
-      "explanation": "The World, the Text, and the Critic appeared in 1983. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Postcolonial theory"
+      "explanation": "The World, the Text, and the Critic was published in 1983.",
+      "section": "Major works"
     },
     {
       "id": 9,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which book appeared in 1993 and develops contrapuntal analysis of imperial culture?",
       "options": [
-        "Worldliness stresses texts’ historical and material embeddedness",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Culture and Imperialism",
+        "Orientalism",
+        "Beginnings",
+        "Covering Islam"
       ],
       "answer": "A",
-      "explanation": "Worldliness stresses texts’ historical and material embeddedness. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "explanation": "Culture and Imperialism was published in 1993.",
       "section": "Major works"
     },
     {
       "id": 10,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which volume was based on Said’s BBC Reith Lectures?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Exile is a recurring concern in Said’s writing",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "The Question of Palestine",
+        "Representations of the Intellectual",
+        "Beginnings",
+        "Musical Elaborations"
       ],
       "answer": "B",
-      "explanation": "Exile is a recurring concern in Said’s writing. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Core concepts"
-    },
-    {
-      "id": 11,
-      "question": "Which statement is correctly associated with Edward Said?",
-      "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Representations of the Intellectual derives from the Reith Lectures",
-        "It is a concept developed by New Criticism"
-      ],
-      "answer": "C",
-      "explanation": "Representations of the Intellectual derives from the Reith Lectures. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Critical method"
-    },
-    {
-      "id": 12,
-      "question": "Which statement is correctly associated with Edward Said?",
-      "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Orientalism links knowledge and power"
-      ],
-      "answer": "D",
-      "explanation": "Orientalism links knowledge and power. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Postcolonial theory"
-    },
-    {
-      "id": 13,
-      "question": "Which statement is correctly associated with Edward Said?",
-      "options": [
-        "Orient and Occident are constructed in relation",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
-      ],
-      "answer": "A",
-      "explanation": "Orient and Occident are constructed in relation. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "explanation": "Said delivered the 1993 Reith Lectures, published as Representations of the Intellectual in 1994.",
       "section": "Major works"
     },
     {
-      "id": 14,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "id": 11,
+      "question": "Which memoir by Said appeared in 1999?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Said helped shape postcolonial studies",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Reflections on Exile",
+        "On Late Style",
+        "Out of Place",
+        "The World, the Text, and the Critic"
+      ],
+      "answer": "C",
+      "explanation": "Out of Place is Said’s memoir, published in 1999.",
+      "section": "Major works"
+    },
+    {
+      "id": 12,
+      "question": "Which intellectual tradition informs Said’s account of discourse in Orientalism?",
+      "options": [
+        "Russian Formalism",
+        "Practical Criticism",
+        "Speech-act philosophy",
+        "Michel Foucault’s discourse analysis"
+      ],
+      "answer": "D",
+      "explanation": "Said draws on Foucault’s work on discourse, knowledge and power.",
+      "section": "Intellectual context"
+    },
+    {
+      "id": 13,
+      "question": "Which pair is most directly associated with the subtitle of Orientalism?",
+      "options": [
+        "Western Conceptions of the Orient",
+        "Eastern Perspectives on Europe",
+        "The History of the Middle East",
+        "Culture and the Modern State"
+      ],
+      "answer": "A",
+      "explanation": "The subtitle of the 1978 book is Western Conceptions of the Orient.",
+      "section": "Bibliography"
+    },
+    {
+      "id": 14,
+      "question": "What is the main difference between Said’s analysis and a simple study of stereotypes?",
+      "options": [
+        "He studies only individual personal insults",
+        "He examines the institutions and discourses that make representations authoritative",
+        "He treats Orientalism as a dictionary of foreign words",
+        "He excludes scholarship from analysis"
       ],
       "answer": "B",
-      "explanation": "Said helped shape postcolonial studies. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "explanation": "Orientalism is a system of knowledge and representation connected to institutions and power.",
       "section": "Core concepts"
     },
     {
       "id": 15,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "What does contrapuntal reading add to a reading of a canonical European novel?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Culture and Imperialism studies cultural forms and empire",
-        "It is a concept developed by New Criticism"
+        "It ignores the text’s historical setting",
+        "It focuses exclusively on rhyme",
+        "It reads imperial histories and marginalised perspectives alongside the metropolitan narrative",
+        "It replaces analysis with the author’s biography"
       ],
       "answer": "C",
-      "explanation": "Culture and Imperialism studies cultural forms and empire. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Critical method"
+      "explanation": "Contrapuntal reading brings overlapping and unequal histories into the same interpretive frame.",
+      "section": "Method"
     },
     {
       "id": 16,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which Jane Austen novel does Said discuss in relation to the Antigua plantation economy?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Said was born in Jerusalem in 1935"
+        "Emma",
+        "Persuasion",
+        "Northanger Abbey",
+        "Mansfield Park"
       ],
       "answer": "D",
-      "explanation": "Said was born in Jerusalem in 1935. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Postcolonial theory"
+      "explanation": "Said relates Mansfield Park’s estate world to the colonial plantation in Antigua.",
+      "section": "Literary applications"
     },
     {
       "id": 17,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which Conrad novella is central to Said’s discussion of imperial representation?",
       "options": [
-        "Said died in 2003",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Heart of Darkness",
+        "The Secret Agent",
+        "Lord Jim",
+        "Nostromo"
       ],
       "answer": "A",
-      "explanation": "Said died in 2003. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Major works"
+      "explanation": "Said reads Conrad’s Heart of Darkness in relation to imperial culture and narrative authority.",
+      "section": "Literary applications"
     },
     {
       "id": 18,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "What does ‘worldliness’ mean in Said’s criticism?",
       "options": [
-        "It is a concept developed by New Criticism",
-        "Contrapuntal method reads metropolitan and colonial histories",
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis"
+        "Texts are detached from society",
+        "Texts exist within material, historical and institutional worlds",
+        "Only the author’s intention matters",
+        "Literature has no relation to politics"
       ],
       "answer": "B",
-      "explanation": "Contrapuntal method reads metropolitan and colonial histories. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "explanation": "Worldliness resists the idea of the text as an entirely self-contained object.",
       "section": "Core concepts"
     },
     {
       "id": 19,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which term names Said’s critical commitment to challenging orthodoxies and authority?",
       "options": [
-        "It describes only the author’s private intention",
-        "It is unrelated to literary or cultural analysis",
-        "Said was a literary critic and public intellectual",
-        "It is a concept developed by New Criticism"
+        "Automatization",
+        "Gynocriticism",
+        "Secular criticism",
+        "Felicity"
       ],
       "answer": "C",
-      "explanation": "Said was a literary critic and public intellectual. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Critical method"
+      "explanation": "Said’s secular criticism insists on worldly, historically situated critical inquiry.",
+      "section": "Terminology"
     },
     {
       "id": 20,
-      "question": "Which statement is correctly associated with Edward Said?",
+      "question": "Which public position did Said advocate for intellectuals?",
       "options": [
-        "It is unrelated to literary or cultural analysis",
-        "It is a concept developed by New Criticism",
-        "It describes only the author’s private intention",
-        "Imperial culture may normalise colonial relations"
+        "Unquestioning service to official authority",
+        "Withdrawal from social questions",
+        "Exclusive attention to private aesthetic taste",
+        "Independent public criticism that speaks truth to power"
       ],
       "answer": "D",
-      "explanation": "Imperial culture may normalise colonial relations. This is a key point for revising the theorist’s concepts, works and intellectual context.",
-      "section": "Postcolonial theory"
+      "explanation": "Said’s lectures emphasise independence, public responsibility and criticism of authority.",
+      "section": "Intellectual role"
     },
     {
       "id": 21,
