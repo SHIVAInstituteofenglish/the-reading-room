@@ -103,8 +103,8 @@
       "id": "terry-eagleton",
       "name": "Terry Eagleton",
       "file": "terry-eagleton.json",
-      "status": "pending",
-      "question_count": 0
+      "status": "ready",
+      "question_count": 50
     }
   ]
 }
