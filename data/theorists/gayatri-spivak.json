@@ -554,7 +554,7 @@
     },
     {
       "id": 43,
-      "question": "Which book by Spivak appeared in 2003?",
+      "question": "Which 2003 publication advances Spivak’s proposal for rethinking comparative literature?",
       "options": [
         "In Other Worlds",
         "Outside in the Teaching Machine",
@@ -562,7 +562,7 @@
         "A Critique of Postcolonial Reason"
       ],
       "answer": "C",
-      "explanation": "Death of a Discipline argues for rethinking comparative literature.",
+      "explanation": "Death of a Discipline (2003) argues for rethinking comparative literature.",
       "section": "Major works"
     },
     {
