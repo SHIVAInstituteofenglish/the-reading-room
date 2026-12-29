@@ -3,6 +3,268 @@
   "id": "viktor-shklovsky",
   "name": "Viktor Shklovsky",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/viktor-shklovsky.html",
+  "total_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "Ostranenie means making the familiar strange",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Ostranenie means making the familiar strange. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 2,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Art as Technique (1917) introduces defamiliarisation"
+      ],
+      "answer": "D",
+      "explanation": "Art as Technique (1917) introduces defamiliarisation. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 3,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Theory of Prose appeared in 1925",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Theory of Prose appeared in 1925. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 4,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "OPOYAZ was the Society for the Study of Poetic Language",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "OPOYAZ was the Society for the Study of Poetic Language. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Formalism"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "Fabula is the chronological sequence of events",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Fabula is the chronological sequence of events. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 6,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Syuzhet is the artistic arrangement of events"
+      ],
+      "answer": "D",
+      "explanation": "Syuzhet is the artistic arrangement of events. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 7,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Shklovsky analyses Tristram Shandy by Laurence Sterne",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Shklovsky analyses Tristram Shandy by Laurence Sterne. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 8,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Habit makes perception automatic",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Habit makes perception automatic. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Formalism"
+    },
+    {
+      "id": 9,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "Art renews perception by slowing recognition",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Art renews perception by slowing recognition. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 10,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Russian Futurism influenced early Formalism"
+      ],
+      "answer": "D",
+      "explanation": "Russian Futurism influenced early Formalism. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 11,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Literariness concerns what makes language literary",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Literariness concerns what makes language literary. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 12,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Device is a central Formalist analytical term",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Device is a central Formalist analytical term. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Formalism"
+    },
+    {
+      "id": 13,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "Estrangement is another translation of ostranenie",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Estrangement is another translation of ostranenie. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 14,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Formalists foreground construction rather than biography"
+      ],
+      "answer": "D",
+      "explanation": "Formalists foreground construction rather than biography. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 15,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Plot can delay or reorder events",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Plot can delay or reorder events. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 16,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Art as Technique is also translated as Art as Device",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Art as Technique is also translated as Art as Device. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Formalism"
+    },
+    {
+      "id": 17,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "Shklovsky was born in 1893",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Shklovsky was born in 1893. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 18,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Shklovsky died in 1984"
+      ],
+      "answer": "D",
+      "explanation": "Shklovsky died in 1984. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 19,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Theory of Prose examines narrative construction",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Theory of Prose examines narrative construction. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative theory"
+    },
+    {
+      "id": 20,
+      "question": "Which statement is correctly associated with Viktor Shklovsky?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Perceptual renewal is a purpose of artistic technique",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Perceptual renewal is a purpose of artistic technique. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Formalism"
+    }
+  ]
 }
