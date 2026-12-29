@@ -22,14 +22,15 @@ jobs:
         uses: actions/checkout@v4
       - name: Build search index
         run: python3 build_search_index.py --root . --out search-index.js --overrides search-overrides.json
+      - name: Stage generated index
+        run: git add search-index.js
       - name: Commit generated index when changed
         run: |
-          if git diff --quiet -- search-index.js; then
+          if git diff --cached --quiet -- search-index.js; then
             echo "Search index is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add search-index.js
           git commit -m "Build Reading Room search index"
           git push
