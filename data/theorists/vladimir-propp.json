@@ -3,6 +3,268 @@
   "id": "vladimir-propp",
   "name": "Vladimir Propp",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/vladimir-propp.html",
+  "total_questions": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "Morphology of the Folktale was published in Russian in 1928",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Morphology of the Folktale was published in Russian in 1928. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 2,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Propp identifies 31 narrative functions"
+      ],
+      "answer": "D",
+      "explanation": "Propp identifies 31 narrative functions. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Character roles"
+    },
+    {
+      "id": 3,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Propp distinguishes seven spheres of action",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Propp distinguishes seven spheres of action. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 4,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "The donor tests or equips the hero",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "The donor tests or equips the hero. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Method"
+    },
+    {
+      "id": 5,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "The helper assists the hero",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "The helper assists the hero. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 6,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "The villain causes harm or opposition"
+      ],
+      "answer": "D",
+      "explanation": "The villain causes harm or opposition. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Character roles"
+    },
+    {
+      "id": 7,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "The dispatcher sends the hero on a quest",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "The dispatcher sends the hero on a quest. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 8,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "The false hero makes unfounded claims",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "The false hero makes unfounded claims. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Method"
+    },
+    {
+      "id": 9,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "The princess and her father form one sphere of action",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "The princess and her father form one sphere of action. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 10,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "A function is an action defined by its narrative significance"
+      ],
+      "answer": "D",
+      "explanation": "A function is an action defined by its narrative significance. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Character roles"
+    },
+    {
+      "id": 11,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Functions tend to occur in a stable sequence",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Functions tend to occur in a stable sequence. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 12,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Not every tale contains every function",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Not every tale contains every function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Method"
+    },
+    {
+      "id": 13,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "The English translation appeared in 1958",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "The English translation appeared in 1958. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 14,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Propp studies Russian wonder tales"
+      ],
+      "answer": "D",
+      "explanation": "Propp studies Russian wonder tales. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Character roles"
+    },
+    {
+      "id": 15,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "Morphology means study of structural forms",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Morphology means study of structural forms. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 16,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "One character may perform multiple spheres of action",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "One character may perform multiple spheres of action. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Method"
+    },
+    {
+      "id": 17,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "Propp influenced structuralist narratology",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis"
+      ],
+      "answer": "A",
+      "explanation": "Propp influenced structuralist narratology. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Narrative functions"
+    },
+    {
+      "id": 18,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "The hero departs on a quest in a recurring function"
+      ],
+      "answer": "D",
+      "explanation": "The hero departs on a quest in a recurring function. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Character roles"
+    },
+    {
+      "id": 19,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It describes only the author’s private intention",
+        "It is unrelated to literary or cultural analysis",
+        "The tale is analysed through recurrent actions",
+        "It is a concept developed by New Criticism"
+      ],
+      "answer": "C",
+      "explanation": "The tale is analysed through recurrent actions. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Major works"
+    },
+    {
+      "id": 20,
+      "question": "Which statement is correctly associated with Vladimir Propp?",
+      "options": [
+        "It is unrelated to literary or cultural analysis",
+        "Propp abstracts functions from individual characters",
+        "It is a concept developed by New Criticism",
+        "It describes only the author’s private intention"
+      ],
+      "answer": "B",
+      "explanation": "Propp abstracts functions from individual characters. This is a key point for revising the theorist’s concepts, works and intellectual context.",
+      "section": "Method"
+    }
+  ]
 }
