@@ -4,7 +4,7 @@
   "name": "J. L. Austin",
   "status": "pending",
   "source": "literary-criticism/jl-austin.html",
-  "total_questions": 48,
+  "total_questions": 100,
   "questions": [
     {
       "id": 1,
@@ -629,6 +629,682 @@
       "answer": "A",
       "explanation": "Speech-act approaches can examine promises, commands, declarations and other acts represented or enacted in texts.",
       "section": "Literary applications"
+    },
+    {
+      "id": 49,
+      "question": "Which book collects Austin’s William James Lectures?",
+      "options": [
+        "How to Do Things with Words",
+        "Sense and Sensibilia",
+        "Philosophical Investigations",
+        "The Concept of Mind"
+      ],
+      "answer": "A",
+      "explanation": "The lectures were published posthumously in 1962 as How to Do Things with Words.",
+      "section": "Major works"
+    },
+    {
+      "id": 50,
+      "question": "What is a performative utterance?",
+      "options": [
+        "A sentence that only describes a fact",
+        "A sentence without a verb",
+        "A statement that must be false",
+        "An utterance that performs an action in being spoken"
+      ],
+      "answer": "D",
+      "explanation": "Performative utterances do not merely report actions; under suitable conditions they accomplish them.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 51,
+      "question": "Which utterance is a classic performative example?",
+      "options": [
+        "The book is red",
+        "Two plus two equals four",
+        "I apologise",
+        "It is raining"
+      ],
+      "answer": "C",
+      "explanation": "Saying ‘I apologise’ can itself perform the act of apologising.",
+      "section": "Examples"
+    },
+    {
+      "id": 52,
+      "question": "What does Austin call the conditions required for a performative to work?",
+      "options": [
+        "Rhyme conditions",
+        "Felicity conditions",
+        "Truth conditions only",
+        "Grammatical conditions"
+      ],
+      "answer": "B",
+      "explanation": "A performative succeeds only when appropriate conventional and contextual conditions obtain.",
+      "section": "Felicity"
+    },
+    {
+      "id": 53,
+      "question": "What is a misfire in Austin’s terminology?",
+      "options": [
+        "A performative that fails because the procedure is not properly executed or applicable",
+        "A successful promise",
+        "A false descriptive sentence",
+        "A metaphor"
+      ],
+      "answer": "A",
+      "explanation": "Misfires are failures of the conventional procedure or its circumstances.",
+      "section": "Felicity"
+    },
+    {
+      "id": 54,
+      "question": "What is an abuse in Austin’s terminology?",
+      "options": [
+        "A sentence with no subject",
+        "A successful naming ceremony",
+        "A purely descriptive statement",
+        "A performative that is carried out but is defective through insincerity or related misuse"
+      ],
+      "answer": "D",
+      "explanation": "An insincere promise is an abuse rather than a misfire.",
+      "section": "Felicity"
+    },
+    {
+      "id": 55,
+      "question": "What is the locutionary act?",
+      "options": [
+        "The act performed in saying it",
+        "The social institution authorising it",
+        "The act of saying something with a determinate sense and reference",
+        "The effect on the hearer"
+      ],
+      "answer": "C",
+      "explanation": "Locution concerns producing a meaningful linguistic expression.",
+      "section": "Three acts"
+    },
+    {
+      "id": 56,
+      "question": "What is the illocutionary act?",
+      "options": [
+        "The sentence’s printed form",
+        "The act performed in saying something, such as warning or promising",
+        "The physical production of sounds only",
+        "The effect actually caused in a hearer"
+      ],
+      "answer": "B",
+      "explanation": "Illocution concerns the conventional force of an utterance.",
+      "section": "Three acts"
+    },
+    {
+      "id": 57,
+      "question": "What is the perlocutionary act?",
+      "options": [
+        "The effects brought about by saying something",
+        "The meaning of the words alone",
+        "The conventional force alone",
+        "The grammatical structure"
+      ],
+      "answer": "A",
+      "explanation": "Perlocution concerns consequences such as persuading, frightening or reassuring.",
+      "section": "Three acts"
+    },
+    {
+      "id": 58,
+      "question": "Which is an example of an illocutionary act?",
+      "options": [
+        "Causing someone to panic",
+        "Producing a sequence of sounds",
+        "Being misunderstood",
+        "Promising"
+      ],
+      "answer": "D",
+      "explanation": "Promising is an act performed in uttering the relevant words.",
+      "section": "Three acts"
+    },
+    {
+      "id": 59,
+      "question": "Which is an example of a perlocutionary effect?",
+      "options": [
+        "Naming a ship",
+        "Pronouncing a sentence",
+        "Persuading an audience",
+        "Making a promise"
+      ],
+      "answer": "C",
+      "explanation": "Persuasion is an effect achieved through an utterance.",
+      "section": "Three acts"
+    },
+    {
+      "id": 60,
+      "question": "Which lecture series formed the basis of How to Do Things with Words?",
+      "options": [
+        "Romanes Lectures at Oxford",
+        "William James Lectures at Harvard",
+        "Gifford Lectures at Edinburgh",
+        "Clark Lectures at Cambridge"
+      ],
+      "answer": "B",
+      "explanation": "Austin delivered the William James Lectures in 1955.",
+      "section": "Biography"
+    },
+    {
+      "id": 61,
+      "question": "In what year were How to Do Things with Words published?",
+      "options": [
+        "1962",
+        "1946",
+        "1955",
+        "1975"
+      ],
+      "answer": "A",
+      "explanation": "The book was published posthumously in 1962.",
+      "section": "Chronology"
+    },
+    {
+      "id": 62,
+      "question": "Which Oxford philosophical movement is Austin associated with?",
+      "options": [
+        "Logical positivism alone",
+        "Existentialism",
+        "Phenomenology alone",
+        "Ordinary language philosophy"
+      ],
+      "answer": "D",
+      "explanation": "Austin examined how ordinary language works in practical contexts.",
+      "section": "Intellectual context"
+    },
+    {
+      "id": 63,
+      "question": "Which work records Austin’s critique of sense-data theories?",
+      "options": [
+        "The Province of Jurisprudence Determined",
+        "Language, Truth and Logic",
+        "Sense and Sensibilia",
+        "How to Do Things with Words"
+      ],
+      "answer": "C",
+      "explanation": "Sense and Sensibilia was published posthumously in 1962.",
+      "section": "Major works"
+    },
+    {
+      "id": 64,
+      "question": "What is the main distinction between constatives and performatives in Austin’s early framework?",
+      "options": [
+        "Constatives are poetic; performatives are prosaic",
+        "Constatives state or describe; performatives do something in being uttered",
+        "Constatives are written; performatives are spoken",
+        "Constatives are questions; performatives are answers"
+      ],
+      "answer": "B",
+      "explanation": "Austin initially contrasts statements with action-performing utterances, then complicates the distinction.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 65,
+      "question": "Why does Austin later question a strict constative/performative division?",
+      "options": [
+        "Many utterances have both descriptive and action-performing dimensions",
+        "All sentences are meaningless",
+        "Only written language can act",
+        "Performative verbs do not exist"
+      ],
+      "answer": "A",
+      "explanation": "His lectures move towards a general theory of speech acts.",
+      "section": "Development of theory"
+    },
+    {
+      "id": 66,
+      "question": "What is an explicit performative?",
+      "options": [
+        "A statement without a verb",
+        "A sentence in reported speech",
+        "A sentence with no audience",
+        "An utterance that names the act it performs, often with a performative verb"
+      ],
+      "answer": "D",
+      "explanation": "‘I promise’ and ‘I apologise’ explicitly name their illocutionary acts.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 67,
+      "question": "Which verb is a common performative verb?",
+      "options": [
+        "I observe",
+        "I remember",
+        "I promise",
+        "I calculate"
+      ],
+      "answer": "C",
+      "explanation": "‘Promise’ is a canonical performative verb in Austin’s examples.",
+      "section": "Examples"
+    },
+    {
+      "id": 68,
+      "question": "Which condition concerns the existence of an accepted conventional procedure?",
+      "options": [
+        "The hearer must agree with the proposition",
+        "An appropriate conventional procedure must exist",
+        "The speaker must use metaphor",
+        "The sentence must rhyme"
+      ],
+      "answer": "B",
+      "explanation": "Felicity requires a recognised procedure with conventional effect.",
+      "section": "Felicity"
+    },
+    {
+      "id": 69,
+      "question": "What is the role of circumstances and persons in felicity?",
+      "options": [
+        "They must be appropriate to the procedure",
+        "They are irrelevant",
+        "They must be fictional",
+        "They must be identical in every culture"
+      ],
+      "answer": "A",
+      "explanation": "A naming or marriage procedure requires appropriate participants and circumstances.",
+      "section": "Felicity"
+    },
+    {
+      "id": 70,
+      "question": "Which example best illustrates a misfire?",
+      "options": [
+        "A sincere promise is kept",
+        "A warning frightens someone",
+        "A speaker persuades a listener",
+        "An unauthorised person attempts to pronounce a ship officially named"
+      ],
+      "answer": "D",
+      "explanation": "The procedure fails because the person lacks the relevant authority.",
+      "section": "Examples"
+    },
+    {
+      "id": 71,
+      "question": "Which example best illustrates an abuse?",
+      "options": [
+        "A sentence is grammatically incomplete",
+        "A listener fails to hear a statement",
+        "A person makes a promise without intending to keep it",
+        "A ceremony is performed by an unauthorised person"
+      ],
+      "answer": "C",
+      "explanation": "The promise is made but is insincere.",
+      "section": "Examples"
+    },
+    {
+      "id": 72,
+      "question": "What is the relation between illocutionary force and context?",
+      "options": [
+        "Force is determined only by punctuation",
+        "Context helps determine what act an utterance performs",
+        "Context is always irrelevant",
+        "Force depends only on dictionary meaning"
+      ],
+      "answer": "B",
+      "explanation": "The same words may function as a warning, request or joke in different contexts.",
+      "section": "Pragmatics"
+    },
+    {
+      "id": 73,
+      "question": "Which scholar developed speech-act theory further in relation to indirect speech acts?",
+      "options": [
+        "John Searle",
+        "Roman Jakobson",
+        "Viktor Shklovsky",
+        "Vladimir Propp"
+      ],
+      "answer": "A",
+      "explanation": "Searle developed and systematised important aspects of Austin’s theory.",
+      "section": "Influence"
+    },
+    {
+      "id": 74,
+      "question": "Which philosopher’s work is a major influence on Austin’s approach to ordinary language?",
+      "options": [
+        "Ferdinand de Saussure",
+        "Jacques Derrida",
+        "Claude Lévi-Strauss",
+        "G. E. Moore"
+      ],
+      "answer": "D",
+      "explanation": "Austin belongs to the Oxford tradition of ordinary language philosophy, in dialogue with Moore and others.",
+      "section": "Intellectual context"
+    },
+    {
+      "id": 75,
+      "question": "What is a verdictive?",
+      "options": [
+        "An act of promising",
+        "An act of expressing emotion",
+        "An illocutionary act that gives a finding or judgement",
+        "An act of naming"
+      ],
+      "answer": "C",
+      "explanation": "Verdictives include judging, assessing or finding.",
+      "section": "Classification"
+    },
+    {
+      "id": 76,
+      "question": "What is an exercitive?",
+      "options": [
+        "An act of telling a story",
+        "An act of exercising power, rights or influence",
+        "An act of describing weather",
+        "An act of expressing regret"
+      ],
+      "answer": "B",
+      "explanation": "Exercitives include appointing, ordering and dismissing.",
+      "section": "Classification"
+    },
+    {
+      "id": 77,
+      "question": "What is a commissive?",
+      "options": [
+        "An act that commits the speaker to future conduct",
+        "An act of stating a fact",
+        "An act of naming a place",
+        "An act of asking a question"
+      ],
+      "answer": "A",
+      "explanation": "Promises and undertakings are commissives.",
+      "section": "Classification"
+    },
+    {
+      "id": 78,
+      "question": "What is a behabitive?",
+      "options": [
+        "An act of issuing a verdict",
+        "An act of exercising authority",
+        "An act of describing an object",
+        "An act expressing an attitude or social response"
+      ],
+      "answer": "D",
+      "explanation": "Apologising, thanking and congratulating are examples in Austin’s taxonomy.",
+      "section": "Classification"
+    },
+    {
+      "id": 79,
+      "question": "What is an expositive?",
+      "options": [
+        "An act of making a promise",
+        "An act of frightening a listener",
+        "An act used in exposition or in clarifying how an utterance fits an argument",
+        "An act of naming a ship"
+      ],
+      "answer": "C",
+      "explanation": "Expositives clarify argument, discourse and exposition.",
+      "section": "Classification"
+    },
+    {
+      "id": 80,
+      "question": "Which Austin work is based on lectures delivered at Berkeley?",
+      "options": [
+        "Other Minds",
+        "Sense and Sensibilia",
+        "How to Do Things with Words",
+        "A Plea for Excuses"
+      ],
+      "answer": "B",
+      "explanation": "The book developed from lectures delivered at the University of California, Berkeley.",
+      "section": "Major works"
+    },
+    {
+      "id": 81,
+      "question": "‘A Plea for Excuses’ is primarily concerned with what?",
+      "options": [
+        "The use of ordinary language in analysing action and responsibility",
+        "The structure of the sonnet",
+        "The history of English drama",
+        "The origin of Indo-European languages"
+      ],
+      "answer": "A",
+      "explanation": "The essay examines how ordinary language differentiates kinds of action and excuse.",
+      "section": "Major essays"
+    },
+    {
+      "id": 82,
+      "question": "Which year is associated with Austin’s essay ‘A Plea for Excuses’?",
+      "options": [
+        "1936",
+        "1962",
+        "1978",
+        "1956"
+      ],
+      "answer": "D",
+      "explanation": "The essay was published in the Proceedings of the Aristotelian Society in 1956.",
+      "section": "Chronology"
+    },
+    {
+      "id": 83,
+      "question": "What does Austin’s method suggest about philosophical problems?",
+      "options": [
+        "Dictionary definitions settle every dispute",
+        "Ordinary language should be ignored",
+        "Careful attention to ordinary language can clarify conceptual confusions",
+        "All philosophical problems are grammatical errors"
+      ],
+      "answer": "C",
+      "explanation": "Austin uses distinctions in ordinary usage as a resource for philosophical analysis.",
+      "section": "Method"
+    },
+    {
+      "id": 84,
+      "question": "Which statement best captures Austin’s contribution to pragmatics?",
+      "options": [
+        "He developed narrative morphology",
+        "He showed that utterances can perform actions within social conventions",
+        "He reduced language to sound patterns",
+        "He proposed the signifier/signified distinction"
+      ],
+      "answer": "B",
+      "explanation": "Speech-act theory made the action dimension of language central.",
+      "section": "Contribution"
+    },
+    {
+      "id": 85,
+      "question": "What does the term ‘uptake’ generally refer to in speech-act discussions?",
+      "options": [
+        "The hearer’s recognition of the force of an utterance",
+        "The speaker’s accent",
+        "The sentence’s written punctuation",
+        "The historical origin of a word"
+      ],
+      "answer": "A",
+      "explanation": "Uptake concerns recognition of the illocutionary force, especially in later speech-act accounts.",
+      "section": "Pragmatics"
+    },
+    {
+      "id": 86,
+      "question": "Which is most likely to be analysed as a directive speech act in later taxonomies?",
+      "options": [
+        "I promise to return",
+        "I apologise",
+        "The door is blue",
+        "Close the door, please"
+      ],
+      "answer": "D",
+      "explanation": "A directive attempts to get the hearer to perform an action.",
+      "section": "Applications"
+    },
+    {
+      "id": 87,
+      "question": "Which is most likely to be analysed as a commissive?",
+      "options": [
+        "Please finish the report",
+        "The report is difficult",
+        "I undertake to finish the report",
+        "The report is on the table"
+      ],
+      "answer": "C",
+      "explanation": "The speaker commits to a future course of action.",
+      "section": "Applications"
+    },
+    {
+      "id": 88,
+      "question": "Which is most likely to be analysed as an expressive?",
+      "options": [
+        "Open the window",
+        "Thank you for your help",
+        "I hereby appoint you",
+        "I predict rain"
+      ],
+      "answer": "B",
+      "explanation": "An expressive conveys an attitude or psychological state.",
+      "section": "Applications"
+    },
+    {
+      "id": 89,
+      "question": "Which statement about performatives is most accurate?",
+      "options": [
+        "Their success depends on conventions and circumstances, not truth value alone",
+        "They are simply false statements",
+        "They can never fail",
+        "They are always questions"
+      ],
+      "answer": "A",
+      "explanation": "Austin shows that performative success is assessed through felicity rather than truth alone.",
+      "section": "Core concepts"
+    },
+    {
+      "id": 90,
+      "question": "Why is Austin important to literary studies?",
+      "options": [
+        "He created the theory of the sublime",
+        "He founded gynocriticism",
+        "He developed the theory of defamiliarisation",
+        "His theory helps analyse dialogue, narration, promises, commands and performative language"
+      ],
+      "answer": "D",
+      "explanation": "Speech-act theory illuminates how literary utterances enact social relations and identities.",
+      "section": "Literary applications"
+    },
+    {
+      "id": 91,
+      "question": "Which term refers to what a speaker does in producing a meaningful utterance?",
+      "options": [
+        "Illocutionary act",
+        "Exercitive",
+        "Locutionary act",
+        "Perlocutionary act"
+      ],
+      "answer": "C",
+      "explanation": "Locution is the production of a meaningful linguistic expression.",
+      "section": "Three acts"
+    },
+    {
+      "id": 92,
+      "question": "Which term refers to what a speaker does in saying something, such as warning?",
+      "options": [
+        "Verdictive",
+        "Illocutionary act",
+        "Locutionary act",
+        "Perlocutionary act"
+      ],
+      "answer": "B",
+      "explanation": "Illocutionary force is the act performed in uttering words.",
+      "section": "Three acts"
+    },
+    {
+      "id": 93,
+      "question": "Which term refers to what a speaker brings about by saying something, such as frightening?",
+      "options": [
+        "Perlocutionary act",
+        "Locutionary act",
+        "Illocutionary act",
+        "Commissive"
+      ],
+      "answer": "A",
+      "explanation": "Perlocutionary effects are consequences of an utterance.",
+      "section": "Three acts"
+    },
+    {
+      "id": 94,
+      "question": "Which of these is not one of Austin’s five broad classes of illocutionary acts?",
+      "options": [
+        "Verdictives",
+        "Exercitives",
+        "Commissives",
+        "Interrogatives"
+      ],
+      "answer": "D",
+      "explanation": "Austin’s five classes are verdictives, exercitives, commissives, behabitives and expositives.",
+      "section": "Classification"
+    },
+    {
+      "id": 95,
+      "question": "Austin was born in which year?",
+      "options": [
+        "1905",
+        "1920",
+        "1911",
+        "1895"
+      ],
+      "answer": "C",
+      "explanation": "J. L. Austin was born in 1911.",
+      "section": "Biography"
+    },
+    {
+      "id": 96,
+      "question": "Austin died in which year?",
+      "options": [
+        "1975",
+        "1960",
+        "1945",
+        "1955"
+      ],
+      "answer": "B",
+      "explanation": "Austin died in 1960, before the posthumous publication of his major books.",
+      "section": "Biography"
+    },
+    {
+      "id": 97,
+      "question": "Which university was central to Austin’s academic career?",
+      "options": [
+        "University of Oxford",
+        "University of Cambridge",
+        "Harvard University",
+        "University of Edinburgh"
+      ],
+      "answer": "A",
+      "explanation": "Austin was a prominent Oxford philosopher.",
+      "section": "Biography"
+    },
+    {
+      "id": 98,
+      "question": "Which title is not a book by Austin?",
+      "options": [
+        "Sense and Sensibilia",
+        "How to Do Things with Words",
+        "A Plea for Excuses",
+        "Philosophical Investigations"
+      ],
+      "answer": "D",
+      "explanation": "Philosophical Investigations is by Ludwig Wittgenstein.",
+      "section": "Bibliography"
+    },
+    {
+      "id": 99,
+      "question": "Which concept best explains why ‘I name this ship…’ can accomplish a naming?",
+      "options": [
+        "A metaphorical assertion",
+        "A constative report",
+        "A felicitous performative",
+        "A perlocutionary effect only"
+      ],
+      "answer": "C",
+      "explanation": "The utterance performs the naming if the recognised procedure and circumstances are appropriate.",
+      "section": "Applications"
+    },
+    {
+      "id": 100,
+      "question": "What is the broad shift in Austin’s lectures?",
+      "options": [
+        "From semantics to literary biography",
+        "From a narrow performative/constative contrast to a general theory of speech acts",
+        "From linguistics to phonetics",
+        "From poetry to prose"
+      ],
+      "answer": "B",
+      "explanation": "The lectures progressively generalise the analysis of utterances as actions.",
+      "section": "Development of theory"
     }
   ]
 }
