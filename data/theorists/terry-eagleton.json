@@ -1000,15 +1000,15 @@
     },
     {
       "id": 77,
-      "question": "Which literary critic is the subject of Eagleton's Myths of Power?",
+      "question": "Myths of Power: A Marxist Study of the Brontës examines the novels of which writers?",
       "options": [
-        "George Eliot",
-        "Jane Austen",
-        "Charles Dickens",
-        "Thomas Hardy"
+        "The Brontë sisters",
+        "George Eliot and Elizabeth Gaskell",
+        "Jane Austen and Mary Shelley",
+        "Virginia Woolf and Katherine Mansfield"
       ],
       "answer": "A",
-      "explanation": "Myths of Power: A Marxist Study of the Brontës is about the Brontë novels, not George Eliot; replace the item with the correct answer.",
+      "explanation": "The study examines the novels of Charlotte, Emily and Anne Brontë.",
       "section": "Major works"
     },
     {
