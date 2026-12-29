@@ -9,6 +9,10 @@ export async function onRequestPost({ request, env }) {
   if (!user) return json({ error: "Sign in to your SHIVA student account before submitting an examination." }, 401);
 
   const body = await readJson(request);
+  const attemptId = String(body.attempt_id || "");
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(attemptId)) {
+    return json({ error: "Invalid attempt identifier. Please restart the examination." }, 400);
+  }
   const theoristId = String(body.theorist_id || "");
   if (!validId(theoristId)) return json({ error: "Invalid theorist selection." }, 400);
   const responses = body.responses;
@@ -51,15 +55,22 @@ export async function onRequestPost({ request, env }) {
   const elapsed = Math.max(0, Math.min(duration, Number.isInteger(body.elapsed_seconds) ? body.elapsed_seconds : 0));
   const total = responses.length, score = correct * 2, maxScore = total * 2;
   const percentage = Math.round(correct / total * 10000) / 100;
-  const attemptId = crypto.randomUUID();
-
+  // A stable client-generated UUID makes a retry idempotent if the first response was lost.
+  // INSERT OR IGNORE plus read-back ensures the same attempt is never counted twice.
   await env.SECURE_DB.prepare(
-    `INSERT INTO theory_exam_attempts
+    `INSERT OR IGNORE INTO theory_exam_attempts
     (id,user_id,theorist_id,theorist_name,total_questions,answered_count,correct_count,score,max_score,percentage,duration_seconds,elapsed_seconds,responses_json)
     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)`
   ).bind(attemptId,user.id,theoristId,String(bank.name || theoristId).slice(0,120),total,answered,correct,score,maxScore,percentage,duration,elapsed,JSON.stringify(stored)).run();
 
-  return json({ saved: true, attempt_id: attemptId, theorist: bank.name, total_questions: total,
-    answered_count: answered, correct_count: correct, score, max_score: maxScore, percentage,
-    duration_seconds: duration, elapsed_seconds: elapsed });
+  const saved = await env.SECURE_DB.prepare(
+    `SELECT id,theorist_name,total_questions,answered_count,correct_count,score,max_score,percentage,duration_seconds,elapsed_seconds
+     FROM theory_exam_attempts WHERE id=? AND user_id=? LIMIT 1`
+  ).bind(attemptId,user.id).first();
+  if (!saved) return json({ error: "This attempt identifier is already in use. Please contact the institute." }, 409);
+
+  return json({ saved: true, attempt_id: saved.id, theorist: saved.theorist_name, total_questions: saved.total_questions,
+    answered_count: saved.answered_count, correct_count: saved.correct_count, score: saved.score,
+    max_score: saved.max_score, percentage: saved.percentage, duration_seconds: saved.duration_seconds,
+    elapsed_seconds: saved.elapsed_seconds });
 }
