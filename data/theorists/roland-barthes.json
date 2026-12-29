@@ -1,0 +1,1309 @@
+{
+  "schema_version": 1,
+  "id": "roland-barthes",
+  "name": "Roland Barthes",
+  "status": "ready",
+  "source": "literary-criticism/roland-barthes.html#barthes-100",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Roland Barthes was born in:",
+      "options": [
+        "1905",
+        "1910",
+        "1915",
+        "1920"
+      ],
+      "answer": "C",
+      "explanation": "Born 1915.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 2,
+      "question": "Barthes belonged to:",
+      "options": [
+        "Germany",
+        "France",
+        "England",
+        "Italy"
+      ],
+      "answer": "B",
+      "explanation": "French theorist.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 3,
+      "question": "Earliest major book?",
+      "options": [
+        "Mythologies",
+        "Writing Degree Zero",
+        "S/Z",
+        "On Racine"
+      ],
+      "answer": "B",
+      "explanation": "1953.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 4,
+      "question": "Writing Degree Zero appeared in:",
+      "options": [
+        "1948",
+        "1953",
+        "1957",
+        "1963"
+      ],
+      "answer": "B",
+      "explanation": "Original French year.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 5,
+      "question": "Correct chronology?",
+      "options": [
+        "Mythologies, S/Z, Writing Degree Zero",
+        "Writing Degree Zero, Mythologies, S/Z, Pleasure of the Text",
+        "S/Z, Mythologies, Pleasure",
+        "Pleasure, S/Z, Mythologies"
+      ],
+      "answer": "B",
+      "explanation": "1953, 1957, 1970, 1973.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 6,
+      "question": "Michelet par lui-même concerns:",
+      "options": [
+        "Balzac",
+        "Jules Michelet",
+        "Sartre",
+        "Saussure"
+      ],
+      "answer": "B",
+      "explanation": "Historian.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 7,
+      "question": "1957 publication?",
+      "options": [
+        "Fashion System",
+        "Mythologies",
+        "Camera Lucida",
+        "S/Z"
+      ],
+      "answer": "B",
+      "explanation": "French edition.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 8,
+      "question": "Sur Racine means:",
+      "options": [
+        "On Racine",
+        "Critical Essays",
+        "Mythologies",
+        "Empire of Signs"
+      ],
+      "answer": "A",
+      "explanation": "French title.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 9,
+      "question": "Essais critiques means:",
+      "options": [
+        "S/Z",
+        "Critical Essays",
+        "Pleasure of the Text",
+        "Camera Lucida"
+      ],
+      "answer": "B",
+      "explanation": "1964.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 10,
+      "question": "Correct chronology?",
+      "options": [
+        "Criticism and Truth, Semiology, Fashion, Racine",
+        "Racine, Semiology, Criticism and Truth, Fashion",
+        "Fashion, Racine, Semiology, Criticism",
+        "Semiology, Fashion, Racine, Criticism"
+      ],
+      "answer": "B",
+      "explanation": "1963–67; essay and volume dates may differ.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 11,
+      "question": "Système de la mode means:",
+      "options": [
+        "Camera Lucida",
+        "Fashion System",
+        "Mythologies",
+        "S/Z"
+      ],
+      "answer": "B",
+      "explanation": "1967.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 12,
+      "question": "Two 1970 books?",
+      "options": [
+        "S/Z and Empire of Signs",
+        "Mythologies and S/Z",
+        "Camera Lucida and S/Z",
+        "Pleasure and Mythologies"
+      ],
+      "answer": "A",
+      "explanation": "Both published 1970.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 13,
+      "question": "Sade, Fourier, Loyola appeared in:",
+      "options": [
+        "1957",
+        "1964",
+        "1971",
+        "1980"
+      ],
+      "answer": "C",
+      "explanation": "Three distinctive systems of discourse.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 14,
+      "question": "Pleasure of the Text appeared in:",
+      "options": [
+        "1966",
+        "1970",
+        "1973",
+        "1977"
+      ],
+      "answer": "C",
+      "explanation": "Original French year.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 15,
+      "question": "Autobiographical work?",
+      "options": [
+        "Roland Barthes by Roland Barthes",
+        "S/Z",
+        "Mythologies",
+        "Fashion System"
+      ],
+      "answer": "A",
+      "explanation": "1975.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 16,
+      "question": "Fragments d’un discours amoureux means:",
+      "options": [
+        "Empire of Signs",
+        "A Lover’s Discourse",
+        "Pleasure of Text",
+        "Rustle of Language"
+      ],
+      "answer": "B",
+      "explanation": "1977.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 17,
+      "question": "Camera Lucida appeared in:",
+      "options": [
+        "1973",
+        "1975",
+        "1977",
+        "1980"
+      ],
+      "answer": "D",
+      "explanation": "Photography.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 18,
+      "question": "La Chambre claire means:",
+      "options": [
+        "Camera Lucida",
+        "Writing Degree Zero",
+        "Death of Author",
+        "Empire of Signs"
+      ],
+      "answer": "A",
+      "explanation": "French title.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 19,
+      "question": "Posthumous collection?",
+      "options": [
+        "Mythologies",
+        "S/Z",
+        "Rustle of Language",
+        "Pleasure"
+      ],
+      "answer": "C",
+      "explanation": "1984 French collection.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 20,
+      "question": "Correct chronology?",
+      "options": [
+        "Lover’s Discourse, Camera Lucida, Pleasure",
+        "Pleasure, Roland Barthes by Roland Barthes, Lover’s Discourse, Camera Lucida",
+        "Camera, Pleasure, Lover",
+        "Lover, Pleasure, Camera"
+      ],
+      "answer": "B",
+      "explanation": "1973, 1975, 1977, 1980.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 21,
+      "question": "Empire of Signs explores:",
+      "options": [
+        "Greek tragedy",
+        "Japanese culture and signification",
+        "Victorian industry",
+        "Medieval religion"
+      ],
+      "answer": "B",
+      "explanation": "1970.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 22,
+      "question": "Correct match?",
+      "options": [
+        "1957 Camera Lucida",
+        "1967 Fashion System",
+        "1973 Mythologies",
+        "1980 S/Z"
+      ],
+      "answer": "B",
+      "explanation": "Original years.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 23,
+      "question": "Correct sequence?",
+      "options": [
+        "S/Z, Mythologies, Writing Degree Zero",
+        "Writing Degree Zero, Mythologies, S/Z",
+        "Mythologies, Writing Degree Zero, S/Z",
+        "S/Z, Writing Degree Zero, Mythologies"
+      ],
+      "answer": "B",
+      "explanation": "1953, 1957, 1970.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 24,
+      "question": "Semiotic Adventure is:",
+      "options": [
+        "Early novel",
+        "Posthumous collection",
+        "Play",
+        "Study of Balzac only"
+      ],
+      "answer": "B",
+      "explanation": "Collected semiological writings.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 25,
+      "question": "Barthes is associated with:",
+      "options": [
+        "Romanticism only",
+        "Structuralism, semiotics, post-structuralism",
+        "Victorian moralism",
+        "Formalism only"
+      ],
+      "answer": "B",
+      "explanation": "Changing intellectual trajectory.",
+      "section": "Biography and chronology"
+    },
+    {
+      "id": 26,
+      "question": "Death of the Author was written by:",
+      "options": [
+        "Derrida",
+        "Foucault",
+        "Barthes",
+        "Lacan"
+      ],
+      "answer": "C",
+      "explanation": "1967 English appearance.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 27,
+      "question": "French title?",
+      "options": [
+        "La Mort de l’auteur",
+        "La Chambre claire",
+        "Le Neutre",
+        "Critique et vérité"
+      ],
+      "answer": "A",
+      "explanation": "Original title.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 28,
+      "question": "First English appearance?",
+      "options": [
+        "1957",
+        "1967",
+        "1973",
+        "1980"
+      ],
+      "answer": "B",
+      "explanation": "Aspen.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 29,
+      "question": "First English publication venue?",
+      "options": [
+        "Criterion",
+        "Aspen",
+        "Dial",
+        "Manteia"
+      ],
+      "answer": "B",
+      "explanation": "American magazine.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 30,
+      "question": "French publication venue?",
+      "options": [
+        "Manteia",
+        "Le Monde",
+        "Tel Quel",
+        "Criterion"
+      ],
+      "answer": "A",
+      "explanation": "1968.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 31,
+      "question": "Stephen Heath translation collected in:",
+      "options": [
+        "Image, Music, Text",
+        "Writing Degree Zero",
+        "Mythologies",
+        "Camera Lucida"
+      ],
+      "answer": "A",
+      "explanation": "1977 English collection.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 32,
+      "question": "Translator in that collection?",
+      "options": [
+        "Richard Howard",
+        "Stephen Heath",
+        "Annette Lavers",
+        "Genette"
+      ],
+      "answer": "B",
+      "explanation": "Stephen Heath.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 33,
+      "question": "English collection year?",
+      "options": [
+        "1967",
+        "1970",
+        "1977",
+        "1985"
+      ],
+      "answer": "C",
+      "explanation": "Image, Music, Text.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 34,
+      "question": "Central argument?",
+      "options": [
+        "Anonymous authorship",
+        "No final authority of authorial intention",
+        "End of writing",
+        "Recover biography"
+      ],
+      "answer": "B",
+      "explanation": "Meaning not exhausted by intention.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 35,
+      "question": "Birth of reader costs death of:",
+      "options": [
+        "Critic",
+        "Text",
+        "Author",
+        "Publisher"
+      ],
+      "answer": "C",
+      "explanation": "Famous conclusion.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 36,
+      "question": "Text is a tissue of:",
+      "options": [
+        "Facts",
+        "Quotations",
+        "Rules",
+        "Dates"
+      ],
+      "answer": "B",
+      "explanation": "Cultural discourses.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 37,
+      "question": "Unity lies in destination, meaning:",
+      "options": [
+        "Publisher",
+        "Reader",
+        "Birthplace",
+        "Archive"
+      ],
+      "answer": "B",
+      "explanation": "Reader gathers plurality.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 38,
+      "question": "Essay challenges:",
+      "options": [
+        "Author-centred interpretation",
+        "Readers",
+        "Language",
+        "Criticism"
+      ],
+      "answer": "A",
+      "explanation": "Decentring.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 39,
+      "question": "Writing draws upon:",
+      "options": [
+        "Private intention only",
+        "Cultural codes",
+        "Biology",
+        "Handwriting"
+      ],
+      "answer": "B",
+      "explanation": "Intertextual signification.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 40,
+      "question": "Term for modern writer?",
+      "options": [
+        "Scriptor",
+        "Narratee",
+        "Actant",
+        "Signified"
+      ],
+      "answer": "A",
+      "explanation": "Born with text.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 41,
+      "question": "Scriptor is:",
+      "options": [
+        "Parent of text",
+        "Born simultaneously with text",
+        "Biographical author",
+        "Final authority"
+      ],
+      "answer": "B",
+      "explanation": "Act of writing.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 42,
+      "question": "What Is an Author? belongs to:",
+      "options": [
+        "Jakobson",
+        "Foucault",
+        "Lévi-Strauss",
+        "Genette"
+      ],
+      "answer": "B",
+      "explanation": "1969.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 43,
+      "question": "Foucault delivered it in:",
+      "options": [
+        "1953",
+        "1969",
+        "1977",
+        "1980"
+      ],
+      "answer": "B",
+      "explanation": "Author-function.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 44,
+      "question": "Opening example uses:",
+      "options": [
+        "Madame Bovary",
+        "Sarrasine",
+        "Ulysses",
+        "Germinal"
+      ],
+      "answer": "B",
+      "explanation": "Balzac.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 45,
+      "question": "Most directly challenged approach?",
+      "options": [
+        "Biographical criticism privileging intention",
+        "Semiotics",
+        "Reader-oriented criticism",
+        "Post-structuralism"
+      ],
+      "answer": "A",
+      "explanation": "Authorial authority.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 46,
+      "question": "Ignoring Shakespeare’s biography as final key illustrates:",
+      "options": [
+        "Barthes",
+        "Biographical criticism",
+        "Positivism",
+        "Historical reconstruction only"
+      ],
+      "answer": "A",
+      "explanation": "Reader and text.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 47,
+      "question": "I literal death; II questions authority; III foregrounds reader. Correct?",
+      "options": [
+        "I and II",
+        "II and III",
+        "I and III",
+        "All"
+      ],
+      "answer": "B",
+      "explanation": "Metaphorical death.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 48,
+      "question": "Death means:",
+      "options": [
+        "Biological event",
+        "End of history",
+        "Displacement of authority",
+        "Denial of authors"
+      ],
+      "answer": "C",
+      "explanation": "Theoretical decentring.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 49,
+      "question": "Post-structuralist connection?",
+      "options": [
+        "Stable meaning",
+        "Plurality of meaning",
+        "Rejection of language",
+        "Authorial sovereignty"
+      ],
+      "answer": "B",
+      "explanation": "Open signification.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 50,
+      "question": "Inconsistent statement?",
+      "options": [
+        "Cultural discourse",
+        "Meaning exceeds intention",
+        "Biography guarantees meaning",
+        "Reading activates possibilities"
+      ],
+      "answer": "C",
+      "explanation": "Rejects guarantee.",
+      "section": "Death of the Author"
+    },
+    {
+      "id": 51,
+      "question": "French title of Writing Degree Zero?",
+      "options": [
+        "Le Degré zéro de l’écriture",
+        "Le Bruissement",
+        "Le Grain de la voix",
+        "Le Neutre"
+      ],
+      "answer": "A",
+      "explanation": "1953.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 52,
+      "question": "Writing Degree Zero distinguishes:",
+      "options": [
+        "Myth, ritual, religion",
+        "Language, style, writing",
+        "Author, narrator, character",
+        "Signifier, reader, critic"
+      ],
+      "answer": "B",
+      "explanation": "Historical writing.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 53,
+      "question": "Writing means:",
+      "options": [
+        "Historical mode of expression",
+        "Biology",
+        "Handwriting",
+        "Universal technique"
+      ],
+      "answer": "A",
+      "explanation": "Socially situated.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 54,
+      "question": "Degree zero suggests:",
+      "options": [
+        "Ornament",
+        "Neutral writing",
+        "Romantic intensity",
+        "Myth"
+      ],
+      "answer": "B",
+      "explanation": "Apparently unmarked language.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 55,
+      "question": "Neutral writing example?",
+      "options": [
+        "Flaubert",
+        "Camus",
+        "Hugo",
+        "Baudelaire"
+      ],
+      "answer": "B",
+      "explanation": "Camus.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 56,
+      "question": "Mythologies studies:",
+      "options": [
+        "Ancient myths only",
+        "Modern culture and ideology",
+        "Medieval religion",
+        "Shakespeare"
+      ],
+      "answer": "B",
+      "explanation": "Everyday signs.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 57,
+      "question": "Concluding theoretical essay?",
+      "options": [
+        "From Work to Text",
+        "Grain of Voice",
+        "Myth Today",
+        "Reality Effect"
+      ],
+      "answer": "C",
+      "explanation": "Second-order system.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 58,
+      "question": "Myth is:",
+      "options": [
+        "Second-order semiological system",
+        "False stories only",
+        "Instinct",
+        "Private psychology"
+      ],
+      "answer": "A",
+      "explanation": "First sign becomes form.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 59,
+      "question": "Myth transforms:",
+      "options": [
+        "Nature into history",
+        "History into nature",
+        "Poetry into drama",
+        "Language into maths"
+      ],
+      "answer": "B",
+      "explanation": "Naturalisation.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 60,
+      "question": "Myth is a type of:",
+      "options": [
+        "Speech",
+        "Poetry",
+        "Autobiography",
+        "Non-sign"
+      ],
+      "answer": "A",
+      "explanation": "Mode of signification.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 61,
+      "question": "First-order sign becomes second-order:",
+      "options": [
+        "Signified",
+        "Signifier",
+        "Referent",
+        "Reader"
+      ],
+      "answer": "B",
+      "explanation": "Mythic form.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 62,
+      "question": "Examples in Mythologies?",
+      "options": [
+        "Wrestling",
+        "Detergents",
+        "Striptease",
+        "All"
+      ],
+      "answer": "D",
+      "explanation": "Popular culture.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 63,
+      "question": "Saluting soldier image illustrates:",
+      "options": [
+        "French grammar",
+        "Imperial ideology",
+        "Painting history",
+        "Training"
+      ],
+      "answer": "B",
+      "explanation": "Naturalisation.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 64,
+      "question": "Depoliticized speech relates to:",
+      "options": [
+        "Myth",
+        "Lexia",
+        "Punctum",
+        "Writerly text"
+      ],
+      "answer": "A",
+      "explanation": "History obscured.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 65,
+      "question": "Semiology draws on:",
+      "options": [
+        "Chomsky",
+        "Saussure",
+        "Austin",
+        "Sapir"
+      ],
+      "answer": "B",
+      "explanation": "Structural linguistics.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 66,
+      "question": "Not a principal pair?",
+      "options": [
+        "Language and speech",
+        "Signifier and signified",
+        "Syntagm and system",
+        "Id and superego"
+      ],
+      "answer": "D",
+      "explanation": "Freud.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 67,
+      "question": "Denotation is:",
+      "options": [
+        "Second-order meaning",
+        "First-order signification",
+        "Emotional wound",
+        "Sequence"
+      ],
+      "answer": "B",
+      "explanation": "Primary level.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 68,
+      "question": "Connotation is:",
+      "options": [
+        "Secondary cultural meaning",
+        "Book production",
+        "No interpretation",
+        "Grammar error"
+      ],
+      "answer": "A",
+      "explanation": "Associations.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 69,
+      "question": "Fashion semiology?",
+      "options": [
+        "Fashion System",
+        "Camera Lucida",
+        "On Racine",
+        "S/Z"
+      ],
+      "answer": "A",
+      "explanation": "1967.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 70,
+      "question": "I everyday signs; II myth naturalises; III only spoken language. Correct?",
+      "options": [
+        "I",
+        "I and II",
+        "II and III",
+        "All"
+      ],
+      "answer": "B",
+      "explanation": "Semiology extends beyond speech.",
+      "section": "Writing, myth and semiology"
+    },
+    {
+      "id": 71,
+      "question": "S/Z analyses:",
+      "options": [
+        "Sarrasine",
+        "Madame Bovary",
+        "Germinal",
+        "Red and Black"
+      ],
+      "answer": "A",
+      "explanation": "Balzac.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 72,
+      "question": "Author of Sarrasine?",
+      "options": [
+        "Proust",
+        "Balzac",
+        "Flaubert",
+        "Zola"
+      ],
+      "answer": "B",
+      "explanation": "French realist.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 73,
+      "question": "S/Z year?",
+      "options": [
+        "1964",
+        "1967",
+        "1970",
+        "1973"
+      ],
+      "answer": "C",
+      "explanation": "Original French.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 74,
+      "question": "Units called:",
+      "options": [
+        "Phonemes",
+        "Lexias",
+        "Morphemes",
+        "Mimes"
+      ],
+      "answer": "B",
+      "explanation": "561.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 75,
+      "question": "Number of lexias?",
+      "options": [
+        "100",
+        "365",
+        "561",
+        "1001"
+      ],
+      "answer": "C",
+      "explanation": "Textual units.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 76,
+      "question": "Number of codes?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": "C",
+      "explanation": "Five.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 77,
+      "question": "Hermeneutic code?",
+      "options": [
+        "Action",
+        "Enigma",
+        "Knowledge",
+        "Description only"
+      ],
+      "answer": "B",
+      "explanation": "Questions and answers.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 78,
+      "question": "Proairetic code?",
+      "options": [
+        "Action",
+        "Myth",
+        "Photography",
+        "Neutrality"
+      ],
+      "answer": "A",
+      "explanation": "Sequence.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 79,
+      "question": "Semic code?",
+      "options": [
+        "Traits",
+        "Publication history",
+        "Biography",
+        "Grammar"
+      ],
+      "answer": "A",
+      "explanation": "Connotative attributes.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 80,
+      "question": "Symbolic code?",
+      "options": [
+        "Oppositions",
+        "Dates",
+        "Age",
+        "Chronology"
+      ],
+      "answer": "A",
+      "explanation": "Deeper patterns.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 81,
+      "question": "Cultural code?",
+      "options": [
+        "Shared knowledge",
+        "Book size",
+        "Private feelings",
+        "Typography"
+      ],
+      "answer": "A",
+      "explanation": "Reference.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 82,
+      "question": "Match hermeneutic, proairetic, symbolic, cultural:",
+      "options": [
+        "Enigma, action, opposition, knowledge",
+        "Action, enigma, knowledge, opposition",
+        "Opposition, knowledge, enigma, action",
+        "Knowledge, opposition, action, enigma"
+      ],
+      "answer": "A",
+      "explanation": "Correct matching.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 83,
+      "question": "Who murdered merchant? dominant code?",
+      "options": [
+        "Cultural",
+        "Semic",
+        "Hermeneutic",
+        "Symbolic"
+      ],
+      "answer": "C",
+      "explanation": "Enigma.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 84,
+      "question": "Key, door, entry?",
+      "options": [
+        "Proairetic",
+        "Hermeneutic",
+        "Semic",
+        "Cultural"
+      ],
+      "answer": "A",
+      "explanation": "Action.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 85,
+      "question": "Coldness and cruelty traits?",
+      "options": [
+        "Cultural",
+        "Semic",
+        "Proairetic",
+        "Hermeneutic"
+      ],
+      "answer": "B",
+      "explanation": "Connotation.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 86,
+      "question": "Masculinity/femininity opposition?",
+      "options": [
+        "Symbolic",
+        "Proairetic",
+        "Cultural only",
+        "Bibliographical"
+      ],
+      "answer": "A",
+      "explanation": "Binary pattern.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 87,
+      "question": "Medical knowledge reference?",
+      "options": [
+        "Hermeneutic",
+        "Symbolic",
+        "Cultural",
+        "Proairetic"
+      ],
+      "answer": "C",
+      "explanation": "Shared knowledge.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 88,
+      "question": "Readerly text?",
+      "options": [
+        "Scriptible",
+        "Lisible",
+        "Punctum",
+        "Écriture blanche"
+      ],
+      "answer": "B",
+      "explanation": "Consumption.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 89,
+      "question": "Writerly reader:",
+      "options": [
+        "Passive consumer",
+        "Recover intention only",
+        "Produces meaning",
+        "Ignores language"
+      ],
+      "answer": "C",
+      "explanation": "Active reading.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 90,
+      "question": "Readerly/writerly contrast?",
+      "options": [
+        "Poetry/prose",
+        "Consumption/production",
+        "Ancient/modern",
+        "Fiction/nonfiction"
+      ],
+      "answer": "B",
+      "explanation": "S/Z.",
+      "section": "S/Z and narrative codes"
+    },
+    {
+      "id": 91,
+      "question": "French title of Pleasure of Text?",
+      "options": [
+        "Le Plaisir du texte",
+        "Le Neutre",
+        "Le Grain de la voix",
+        "La Chambre claire"
+      ],
+      "answer": "A",
+      "explanation": "1973.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 92,
+      "question": "Plaisir and jouissance concern:",
+      "options": [
+        "History",
+        "Pleasure and disruptive bliss",
+        "Author and publisher",
+        "Grammar"
+      ],
+      "answer": "B",
+      "explanation": "Textual experience.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 93,
+      "question": "Text is a fetish object occurs in:",
+      "options": [
+        "Mythologies",
+        "Camera Lucida",
+        "Pleasure of Text",
+        "Writing Degree Zero"
+      ],
+      "answer": "C",
+      "explanation": "Textual desire.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 94,
+      "question": "Language is a skin occurs in:",
+      "options": [
+        "Lover’s Discourse",
+        "S/Z",
+        "Fashion System",
+        "On Racine"
+      ],
+      "answer": "A",
+      "explanation": "Language and desire.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 95,
+      "question": "Studium and punctum occur in:",
+      "options": [
+        "Mythologies",
+        "Camera Lucida",
+        "Criticism and Truth",
+        "Elements of Semiology"
+      ],
+      "answer": "B",
+      "explanation": "1980.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 96,
+      "question": "Studium means:",
+      "options": [
+        "Piercing detail",
+        "General cultural interest",
+        "Chemical process",
+        "Biography"
+      ],
+      "answer": "B",
+      "explanation": "Photographic engagement.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 97,
+      "question": "Punctum means:",
+      "options": [
+        "Piercing personal detail",
+        "Publication date",
+        "General history",
+        "Title"
+      ],
+      "answer": "A",
+      "explanation": "Affective detail.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 98,
+      "question": "Correct match?",
+      "options": [
+        "Mythologies—lexias",
+        "S/Z—punctum",
+        "Camera Lucida—studium/punctum",
+        "Writing Degree Zero—five codes"
+      ],
+      "answer": "C",
+      "explanation": "Photography.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 99,
+      "question": "A authorial authority rejected; R cultural plurality explains it.",
+      "options": [
+        "Both true, R explains A",
+        "Both true, R not explanation",
+        "A true R false",
+        "A false R true"
+      ],
+      "answer": "A",
+      "explanation": "Decentring.",
+      "section": "Pleasure and photography"
+    },
+    {
+      "id": 100,
+      "question": "A myth naturalises history; R myth is second-order system.",
+      "options": [
+        "Both true, R explains A",
+        "Both true, R not explanation",
+        "A true R false",
+        "A false R true"
+      ],
+      "answer": "A",
+      "explanation": "Second-order signification.",
+      "section": "Pleasure and photography"
+    }
+  ]
+}
