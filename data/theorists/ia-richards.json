@@ -3,6 +3,645 @@
   "id": "ia-richards",
   "name": "I. A. Richards",
   "status": "pending",
-  "source": null,
-  "questions": []
+  "source": "literary-criticism/ia-richards.html#ia-richards-100",
+  "total_questions": 50,
+  "questions": [
+    {
+      "id": 1,
+      "question": "I. A. Richards was born in which year?",
+      "options": [
+        "1893",
+        "1883",
+        "1903",
+        "1913"
+      ],
+      "answer": "A",
+      "explanation": "Richards was born in 1893.",
+      "section": "Biography"
+    },
+    {
+      "id": 2,
+      "question": "Richards was born in which English city?",
+      "options": [
+        "London",
+        "Sandbach",
+        "Cambridge",
+        "Oxford"
+      ],
+      "answer": "B",
+      "explanation": "Richards was born in Sandbach, Cheshire.",
+      "section": "Biography"
+    },
+    {
+      "id": 3,
+      "question": "At which university did Richards study and teach?",
+      "options": [
+        "London",
+        "Manchester",
+        "Cambridge",
+        "Oxford"
+      ],
+      "answer": "C",
+      "explanation": "Richards was associated with Cambridge University.",
+      "section": "Biography"
+    },
+    {
+      "id": 4,
+      "question": "Which critic collaborated with Richards on The Meaning of Meaning?",
+      "options": [
+        "William Empson",
+        "F. R. Leavis",
+        "T. S. Eliot",
+        "C. K. Ogden"
+      ],
+      "answer": "D",
+      "explanation": "The Meaning of Meaning was co-authored with C. K. Ogden.",
+      "section": "Major works"
+    },
+    {
+      "id": 5,
+      "question": "The Meaning of Meaning was published in which year?",
+      "options": [
+        "1923",
+        "1913",
+        "1933",
+        "1943"
+      ],
+      "answer": "A",
+      "explanation": "The Meaning of Meaning appeared in 1923.",
+      "section": "Major works"
+    },
+    {
+      "id": 6,
+      "question": "Which book is central to Richards's method of close reading?",
+      "options": [
+        "Seven Types of Ambiguity",
+        "Practical Criticism",
+        "The Great Tradition",
+        "The Well Wrought Urn"
+      ],
+      "answer": "B",
+      "explanation": "Practical Criticism develops an empirical method of reading poems.",
+      "section": "Major works"
+    },
+    {
+      "id": 7,
+      "question": "Practical Criticism was published in which year?",
+      "options": [
+        "1939",
+        "1949",
+        "1929",
+        "1919"
+      ],
+      "answer": "C",
+      "explanation": "Practical Criticism appeared in 1929.",
+      "section": "Major works"
+    },
+    {
+      "id": 8,
+      "question": "Which book did Richards publish in 1924?",
+      "options": [
+        "Practical Criticism",
+        "The Philosophy of Rhetoric",
+        "Coleridge on Imagination",
+        "Principles of Literary Criticism"
+      ],
+      "answer": "D",
+      "explanation": "Principles of Literary Criticism was published in 1924.",
+      "section": "Major works"
+    },
+    {
+      "id": 9,
+      "question": "Which work is associated with Richards's theory of metaphor?",
+      "options": [
+        "The Philosophy of Rhetoric",
+        "The Meaning of Meaning",
+        "Science and Poetry",
+        "How to Read a Page"
+      ],
+      "answer": "A",
+      "explanation": "The Philosophy of Rhetoric develops his account of metaphor.",
+      "section": "Major works"
+    },
+    {
+      "id": 10,
+      "question": "The Philosophy of Rhetoric appeared in which year?",
+      "options": [
+        "1956",
+        "1936",
+        "1926",
+        "1946"
+      ],
+      "answer": "B",
+      "explanation": "The Philosophy of Rhetoric was published in 1936.",
+      "section": "Major works"
+    },
+    {
+      "id": 11,
+      "question": "What is the central method in Practical Criticism?",
+      "options": [
+        "Historical source study",
+        "Psychoanalytic diagnosis",
+        "Close analysis of poems without supplied authorial or contextual information",
+        "Biographical criticism"
+      ],
+      "answer": "C",
+      "explanation": "Richards tested readers by presenting poems without contextual guidance.",
+      "section": "Practical Criticism"
+    },
+    {
+      "id": 12,
+      "question": "What did Richards use in his Practical Criticism experiment?",
+      "options": [
+        "Unpublished novels",
+        "Recorded theatrical performances",
+        "Readers' private diaries",
+        "Anonymous poems given to student readers"
+      ],
+      "answer": "D",
+      "explanation": "Students responded to poems without knowing authorship or context.",
+      "section": "Practical Criticism"
+    },
+    {
+      "id": 13,
+      "question": "What is the purpose of Richards's experiments in reading?",
+      "options": [
+        "To investigate how readers actually interpret poetry",
+        "To rank poets by popularity",
+        "To reconstruct authors' biographies",
+        "To establish a fixed canon"
+      ],
+      "answer": "A",
+      "explanation": "The experiments investigate reading responses and common interpretive errors.",
+      "section": "Practical Criticism"
+    },
+    {
+      "id": 14,
+      "question": "Which term refers to the emotional attitude expressed by a speaker?",
+      "options": [
+        "Genre",
+        "Tone",
+        "Plot",
+        "Setting"
+      ],
+      "answer": "B",
+      "explanation": "Tone concerns the speaker's or utterance's attitude.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 15,
+      "question": "Which term refers to the writer's attitude toward the subject and audience?",
+      "options": [
+        "Metre",
+        "Syntax",
+        "Tone",
+        "Rhyme"
+      ],
+      "answer": "C",
+      "explanation": "Richards treats tone as an important dimension of meaning.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 16,
+      "question": "Which term describes the feeling or emotional colouring of a word?",
+      "options": [
+        "Sense",
+        "Intention",
+        "Tone",
+        "Feeling"
+      ],
+      "answer": "D",
+      "explanation": "Richards distinguishes feeling from sense, tone and intention.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 17,
+      "question": "In Richards's fourfold account, which is the propositional content?",
+      "options": [
+        "Sense",
+        "Feeling",
+        "Tone",
+        "Intention"
+      ],
+      "answer": "A",
+      "explanation": "Sense is what is being said or referred to.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 18,
+      "question": "Which of Richards's categories concerns the writer's purpose?",
+      "options": [
+        "Tone",
+        "Intention",
+        "Sense",
+        "Feeling"
+      ],
+      "answer": "B",
+      "explanation": "Intention concerns the purpose of the utterance.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 19,
+      "question": "Which of the following is NOT one of Richards's four kinds of meaning?",
+      "options": [
+        "Feeling",
+        "Tone",
+        "Plot",
+        "Sense"
+      ],
+      "answer": "C",
+      "explanation": "The four categories are sense, feeling, tone and intention.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 20,
+      "question": "What does Richards mean by 'pseudo-statement'?",
+      "options": [
+        "A grammatically incorrect sentence",
+        "A statement with no imagery",
+        "A quotation without attribution",
+        "A statement valued for its emotive or imaginative function rather than literal truth"
+      ],
+      "answer": "D",
+      "explanation": "A pseudo-statement is not primarily assessed by scientific truth conditions.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 21,
+      "question": "Which book develops the distinction between scientific and emotive language?",
+      "options": [
+        "Science and Poetry",
+        "The Great Tradition",
+        "Practical Criticism",
+        "The Mirror and the Lamp"
+      ],
+      "answer": "A",
+      "explanation": "Science and Poetry explores different uses of language.",
+      "section": "Major works"
+    },
+    {
+      "id": 22,
+      "question": "Science and Poetry was published in which year?",
+      "options": [
+        "1946",
+        "1926",
+        "1916",
+        "1936"
+      ],
+      "answer": "B",
+      "explanation": "Science and Poetry appeared in 1926.",
+      "section": "Major works"
+    },
+    {
+      "id": 23,
+      "question": "Which book did Richards write with C. K. Ogden?",
+      "options": [
+        "The Philosophy of Rhetoric",
+        "Principles of Literary Criticism",
+        "The Meaning of Meaning",
+        "Practical Criticism"
+      ],
+      "answer": "C",
+      "explanation": "Ogden and Richards jointly authored The Meaning of Meaning.",
+      "section": "Major works"
+    },
+    {
+      "id": 24,
+      "question": "What is the subtitle of The Meaning of Meaning?",
+      "options": [
+        "An Experiment in Literary Reading",
+        "A Study of Poetic Form",
+        "A Grammar of Modern English",
+        "A Study of the Influence of Language upon Thought and of the Science of Symbolism"
+      ],
+      "answer": "D",
+      "explanation": "The subtitle specifies the book's concern with language, thought and symbolism.",
+      "section": "Major works"
+    },
+    {
+      "id": 25,
+      "question": "Which concept describes a word's referential content?",
+      "options": [
+        "Referential meaning",
+        "Emotive meaning",
+        "Musical meaning",
+        "Decorative meaning"
+      ],
+      "answer": "A",
+      "explanation": "Richards and Ogden distinguish referential and emotive functions.",
+      "section": "Semantics"
+    },
+    {
+      "id": 26,
+      "question": "Which concept concerns the emotional effects of language?",
+      "options": [
+        "Syntactic function",
+        "Emotive meaning",
+        "Referential meaning",
+        "Denotation alone"
+      ],
+      "answer": "B",
+      "explanation": "Emotive meaning concerns the feelings language evokes or expresses.",
+      "section": "Semantics"
+    },
+    {
+      "id": 27,
+      "question": "Which diagram is associated with Ogden and Richards's semantic theory?",
+      "options": [
+        "The actantial model",
+        "The linguistic square",
+        "The semiotic triangle",
+        "The communication circuit"
+      ],
+      "answer": "C",
+      "explanation": "The triangle relates symbol, thought/reference and referent.",
+      "section": "Semantics"
+    },
+    {
+      "id": 28,
+      "question": "In the semantic triangle, what connects a symbol to a referent?",
+      "options": [
+        "A direct natural bond",
+        "Rhyme",
+        "Metre",
+        "Thought or reference"
+      ],
+      "answer": "D",
+      "explanation": "The relation between symbol and referent is mediated by thought or reference.",
+      "section": "Semantics"
+    },
+    {
+      "id": 29,
+      "question": "Which term describes the relation between a sign and what it stands for?",
+      "options": [
+        "Symbolisation",
+        "Defamiliarisation",
+        "Catharsis",
+        "Anagnorisis"
+      ],
+      "answer": "A",
+      "explanation": "The theory analyses how symbols mediate reference.",
+      "section": "Semantics"
+    },
+    {
+      "id": 30,
+      "question": "Which literary movement is Richards often associated with as a precursor?",
+      "options": [
+        "Expressionism",
+        "New Criticism",
+        "Surrealism",
+        "Futurism"
+      ],
+      "answer": "B",
+      "explanation": "Richards's close-reading methods influenced New Criticism.",
+      "section": "Influence"
+    },
+    {
+      "id": 31,
+      "question": "Which American critic was strongly influenced by Richards?",
+      "options": [
+        "Edward Said",
+        "Northrop Frye",
+        "John Crowe Ransom",
+        "Harold Bloom"
+      ],
+      "answer": "C",
+      "explanation": "Ransom and other New Critics developed close-reading practices in dialogue with Richards.",
+      "section": "Influence"
+    },
+    {
+      "id": 32,
+      "question": "Which critic wrote Seven Types of Ambiguity after studying with Richards?",
+      "options": [
+        "Cleanth Brooks",
+        "Allen Tate",
+        "F. R. Leavis",
+        "William Empson"
+      ],
+      "answer": "D",
+      "explanation": "Empson was Richards's student at Cambridge.",
+      "section": "Influence"
+    },
+    {
+      "id": 33,
+      "question": "Which book is William Empson's major early work?",
+      "options": [
+        "Seven Types of Ambiguity",
+        "Practical Criticism",
+        "The Great Tradition",
+        "The Verbal Icon"
+      ],
+      "answer": "A",
+      "explanation": "Empson's book develops an influential taxonomy of ambiguity.",
+      "section": "Influence"
+    },
+    {
+      "id": 34,
+      "question": "Which educational project did Richards help develop in the United States?",
+      "options": [
+        "Newspeak",
+        "Basic English",
+        "Esperanto",
+        "Old English"
+      ],
+      "answer": "B",
+      "explanation": "Richards worked with Ogden on Basic English.",
+      "section": "Language and education"
+    },
+    {
+      "id": 35,
+      "question": "How many words were in the core vocabulary of Basic English?",
+      "options": [
+        "1,000",
+        "2,000",
+        "850",
+        "500"
+      ],
+      "answer": "C",
+      "explanation": "Basic English was designed around a core vocabulary of 850 words.",
+      "section": "Language and education"
+    },
+    {
+      "id": 36,
+      "question": "What was the principal aim of Basic English?",
+      "options": [
+        "To replace all national languages",
+        "To teach only literary English",
+        "To standardise poetic metre",
+        "To provide a simplified international auxiliary form of English"
+      ],
+      "answer": "D",
+      "explanation": "Basic English aimed at accessible international communication.",
+      "section": "Language and education"
+    },
+    {
+      "id": 37,
+      "question": "Which work by Richards offers practical guidance for reading?",
+      "options": [
+        "How to Read a Page",
+        "The Great Tradition",
+        "The Sacred Wood",
+        "The Political Unconscious"
+      ],
+      "answer": "A",
+      "explanation": "How to Read a Page presents practical reading exercises.",
+      "section": "Major works"
+    },
+    {
+      "id": 38,
+      "question": "Richards's critical approach emphasises which activity?",
+      "options": [
+        "Historical chronology alone",
+        "Detailed verbal analysis",
+        "Author worship",
+        "Biographical speculation"
+      ],
+      "answer": "B",
+      "explanation": "His criticism centres on precise analysis of language and response.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 39,
+      "question": "What is the 'stock response' in Richards's terminology?",
+      "options": [
+        "A reader's original insight",
+        "A metrical pattern",
+        "A habitual, conventional reaction that replaces attentive reading",
+        "An author's final draft"
+      ],
+      "answer": "C",
+      "explanation": "Stock responses are ready-made reactions that obstruct fresh understanding.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 40,
+      "question": "What is a 'mnemonic irrelevance'?",
+      "options": [
+        "A necessary contextual fact",
+        "A formal rhyme scheme",
+        "A narrative flashback",
+        "An irrelevant association triggered by a word or phrase"
+      ],
+      "answer": "D",
+      "explanation": "Mnemonic irrelevances are personal associations that distract from the poem.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 41,
+      "question": "Which problem does Richards identify when readers impose preconceived beliefs?",
+      "options": [
+        "Doctrinal adhesions",
+        "Objective correlative",
+        "Negative capability",
+        "Defamiliarisation"
+      ],
+      "answer": "A",
+      "explanation": "Doctrinal adhesions occur when readers attach prior beliefs to a poem.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 42,
+      "question": "Which category concerns the writer's attitude to the listener or reader?",
+      "options": [
+        "Intention",
+        "Tone",
+        "Sense",
+        "Feeling"
+      ],
+      "answer": "B",
+      "explanation": "Tone concerns the relation of speaker to audience.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 43,
+      "question": "What does Richards's practical criticism challenge?",
+      "options": [
+        "The possibility of interpretation",
+        "The study of metaphor",
+        "Unexamined assumptions about literary response",
+        "The existence of poetic language"
+      ],
+      "answer": "C",
+      "explanation": "His method exposes the complexity and fallibility of readers' responses.",
+      "section": "Practical Criticism"
+    },
+    {
+      "id": 44,
+      "question": "Which tradition treats the poem as a self-contained verbal object?",
+      "options": [
+        "Marxist criticism",
+        "Psychoanalytic criticism",
+        "Postcolonial criticism",
+        "New Criticism"
+      ],
+      "answer": "D",
+      "explanation": "New Criticism emphasised close reading of the verbal text.",
+      "section": "Influence"
+    },
+    {
+      "id": 45,
+      "question": "Which poet's work did Richards examine in his study of Coleridge?",
+      "options": [
+        "Samuel Taylor Coleridge",
+        "William Wordsworth",
+        "John Keats",
+        "Percy Bysshe Shelley"
+      ],
+      "answer": "A",
+      "explanation": "Richards wrote extensively on Coleridge's theory of imagination.",
+      "section": "Major works"
+    },
+    {
+      "id": 46,
+      "question": "Which book is Richards's study of Coleridge?",
+      "options": [
+        "The Road to Xanadu",
+        "Coleridge on Imagination",
+        "The Romantic Agony",
+        "The Mirror and the Lamp"
+      ],
+      "answer": "B",
+      "explanation": "Coleridge on Imagination examines Coleridge's critical thought.",
+      "section": "Major works"
+    },
+    {
+      "id": 47,
+      "question": "Which distinction is important in Richards's account of language?",
+      "options": [
+        "Old and Middle English",
+        "Tragic and comic forms",
+        "Scientific and emotive uses",
+        "Epic and lyric uses only"
+      ],
+      "answer": "C",
+      "explanation": "Richards differentiates referential/scientific from emotive uses of language.",
+      "section": "Semantics"
+    },
+    {
+      "id": 48,
+      "question": "What is the main value of ambiguity for Richards's method?",
+      "options": [
+        "It proves a poem is meaningless",
+        "It should always be removed",
+        "It is identical to error",
+        "It requires careful attention to multiple possible meanings"
+      ],
+      "answer": "D",
+      "explanation": "Ambiguity calls for close analysis of how language works.",
+      "section": "Critical concepts"
+    },
+    {
+      "id": 49,
+      "question": "Which statement best characterises Richards's legacy?",
+      "options": [
+        "He helped establish close reading and modern practical criticism",
+        "He founded Russian Formalism",
+        "He developed archetypal criticism",
+        "He originated deconstruction"
+      ],
+      "answer": "A",
+      "explanation": "Richards's methods shaped modern Anglo-American literary criticism.",
+      "section": "Influence"
+    }
+  ]
 }
