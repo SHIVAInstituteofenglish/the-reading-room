@@ -294,7 +294,7 @@
     },
     {
       "id": 23,
-      "question": "Which political party did Gramsci help found in 1921?",
+      "question": "Which organisation did Gramsci help establish at the Livorno split in 1921?",
       "options": [
         "Italian Liberal Party",
         "Christian Democracy",
@@ -302,7 +302,7 @@
         "Italian Socialist Republic"
       ],
       "answer": "C",
-      "explanation": "Gramsci was among the founders of the Partito Comunista d’Italia.",
+      "explanation": "Gramsci was among the founders of the Partito Comunista d’Italia in 1921.",
       "section": "Biography"
     },
     {
@@ -554,7 +554,7 @@
     },
     {
       "id": 43,
-      "question": "What is the Southern Question?",
+      "question": "Which regional inequality did Gramsci analyse as a key political problem in Italy?",
       "options": [
         "The conflict between Italy and Greece",
         "The history of southern English literature",
@@ -562,7 +562,7 @@
         "The division of the Roman Empire"
       ],
       "answer": "C",
-      "explanation": "Gramsci analyses regional inequality and a possible worker-peasant alliance.",
+      "explanation": "Gramsci analyses regional inequality and the possibility of a worker-peasant alliance.",
       "section": "Historical context"
     },
     {
