@@ -11,9 +11,32 @@ import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 SKIP_DIRS = {".git", ".github", "node_modules", "__pycache__", "drafts", "templates"}
+STALE_UI_EXACT = {
+    "no results", "no results found", "nothing found", "empty state",
+    "search results", "clear search", "loading", "loading...",
+}
+STALE_COUNT_PATTERNS = (
+    re.compile(r"^\\d[\\d,]*(?:\\+)?\\s+pages?(?:\\s+indexed)?$", re.I),
+    re.compile(r"^\\d[\\d,]*\\s+pages?\\s+and\\s+subpages\\s+listed$", re.I),
+)
+STALE_COPY_PATTERNS = (
+    re.compile(r"\\b2,900\\+\\s+pages?\\b", re.I),
+    re.compile(r"\\b3,236\\s+pages?(?:\\s+indexed)?\\b", re.I),
+)
+
+def is_stale_ui(value: str) -> bool:
+    value = clean_text(value)
+    lowered = value.casefold()
+    return lowered in STALE_UI_EXACT or any(pattern.fullmatch(value) for pattern in STALE_COUNT_PATTERNS)
+
+def remove_stale_ui_copy(value: str) -> str:
+    for pattern in STALE_COPY_PATTERNS:
+        value = pattern.sub("", value)
+    return clean_text(value)
+
 STOPWORDS = {
     "the", "and", "for", "with", "from", "into", "your", "this", "that",
     "are", "was", "were", "will", "have", "has", "how", "what", "when",
@@ -116,9 +139,19 @@ def build_index(root: Path, overrides_path: Path | None = None) -> list[dict]:
             if not isinstance(override, dict):
                 override = {}
             title = clean_text(override.get("title", title))
+            if is_stale_ui(title):
+                title = next((h for h in parser.headings if not is_stale_ui(h)), "")
+            if not title or is_stale_ui(title):
+                print(f"Info: skipped UI-only page metadata: {rel}")
+                continue
             category = clean_text(override.get("category", infer_category(rel, title)))
-            description = clean_text(override.get("summary", override.get("description", parser.description or " ".join(parser.headings[:2]))))
-            keywords = extract_keywords(rel, title, parser.headings)
+            description = remove_stale_ui_copy(clean_text(override.get("summary", override.get("description", parser.description or " ".join(parser.headings[:2])))))
+            if is_stale_ui(description):
+                description = ""
+            if not description:
+                description = remove_stale_ui_copy(" ".join(h for h in parser.headings[:3] if not is_stale_ui(h)))
+            headings = [h for h in parser.headings if not is_stale_ui(h)]
+            keywords = extract_keywords(rel, title, headings)
             extra = override.get("keywords", [])
             if isinstance(extra, str):
                 extra = re.split(r"[,;]", extra)
@@ -135,6 +168,25 @@ def build_index(root: Path, overrides_path: Path | None = None) -> list[dict]:
             })
         except (OSError, UnicodeError) as exc:
             print(f"Warning: skipped {rel}: {exc}")
+    # De-duplicate by canonical site-relative URL before validating destinations.
+    unique: dict[str, dict] = {}
+    for record in records:
+        unique.setdefault(record["url"], record)
+    records = list(unique.values())
+
+    # Fail the build rather than publishing a broken or unsafe local destination.
+    for record in records:
+        decoded = unquote(record["url"])
+        target = Path(decoded)
+        if target.is_absolute() or ".." in target.parts or target.suffix.lower() not in {".html", ".htm"}:
+            raise ValueError(f"Unsafe or unsupported search URL: {record['url']}")
+        if not (root / target).is_file():
+            raise FileNotFoundError(f"Search index target does not exist: {record['url']}")
+        if is_stale_ui(record["title"]):
+            raise ValueError(f"UI placeholder must not be indexed as a title: {record['url']}")
+        if any(pattern.search(record["summary"]) for pattern in STALE_COPY_PATTERNS):
+            raise ValueError(f"Stale page-count copy remains in summary: {record['url']}")
+
     records.sort(key=lambda item: (item["category"].casefold(), item["title"].casefold(), item["url"]))
     return records
 
