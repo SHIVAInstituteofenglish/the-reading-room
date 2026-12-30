@@ -24,6 +24,7 @@
       ".shiva-watermark-fullscreen-host:-webkit-full-screen{position:relative;}",
       ".shiva-watermark-fullscreen-host>:not(.shiva-watermark){position:relative;z-index:1;}",
       ".shiva-watermark[data-fullscreen-host=\"true\"]{position:absolute;inset:0;z-index:0;}",
+      ".shiva-watermark-translucent-surface:not(.correct):not(.wrong):not(.good):not(.bad){background-color:var(--shiva-watermark-surface-bg);}",
       "@media(max-width:600px){.shiva-watermark__inner{gap:clamp(8px,1.5vh,14px);opacity:.09}.shiva-watermark__logo{width:clamp(150px,42vw,230px)}.shiva-watermark__title{font-size:clamp(24px,7vw,34px)}.shiva-watermark__subtitle{font-size:clamp(9px,2.5vw,12px);letter-spacing:.16em}}",
       "@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.shiva-watermark{position:fixed}.shiva-watermark__inner{opacity:.14}.shiva-watermark__logo{width:clamp(150px,25vw,230px)}}"
     ].join("\n");
@@ -82,6 +83,40 @@
           node.classList.remove("shiva-watermark-fullscreen-host");
         });
       }
+    }
+
+    // Soften only near-white quiz surfaces, leaving coloured answer feedback intact.
+    // This makes the watermark faintly visible through test sheets without changing
+    // the site's general cards, typography, or non-white status colours.
+    function softenQuizSurfaces() {
+      var selectors = [
+        ".quiz-card", ".question-box", ".option-item", ".quiz-container",
+        ".question", ".panel", ".timed-question", ".practice-questions > li",
+        ".practice-choice", ".choice", ".tile", ".result"
+      ];
+      selectors.forEach(function (selector) {
+        document.querySelectorAll(selector).forEach(function (node) {
+          if (node.classList.contains("correct") || node.classList.contains("wrong") ||
+              node.classList.contains("good") || node.classList.contains("bad")) return;
+          var color = window.getComputedStyle(node).backgroundColor;
+          var match = color.match(/^rgba?\\(\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)$/i);
+          if (!match) return;
+          var red = Number(match[1]), green = Number(match[2]), blue = Number(match[3]);
+          var alpha = match[4] === undefined ? 1 : Number(match[4]);
+          if (alpha < 0.98 || red < 235 || green < 235 || blue < 235) return;
+          node.style.setProperty("--shiva-watermark-surface-bg",
+            "rgba(" + red + "," + green + "," + blue + ",0.86)");
+          node.classList.add("shiva-watermark-translucent-surface");
+        });
+      });
+    }
+
+    softenQuizSurfaces();
+    if (window.MutationObserver && document.body) {
+      var surfaceObserver = new MutationObserver(function () {
+        softenQuizSurfaces();
+      });
+      surfaceObserver.observe(document.body, { childList: true, subtree: true });
     }
 
     document.addEventListener("fullscreenchange", syncFullscreenWatermark);
