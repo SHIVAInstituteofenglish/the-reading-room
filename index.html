@@ -1721,13 +1721,43 @@ footer{background:var(--rr-teal-deep)!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 
+
+<style id="shiva-homepage-layout-fix">
+/* Scoped homepage refinements; existing content and external themes retained. */
+.skip-link{position:fixed;top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));z-index:2147483647;transform:translateY(calc(-100% - 30px));background:#fff;color:#14213d;border:2px solid #b89445}
+.skip-link:focus{transform:translateY(0)}
+.shiva-header .top nav.colour-nav>a:not(.rr-search-control){display:inline-flex;align-items:center;gap:6px}
+.shiva-header .top nav.colour-nav>a.directory-nav-link::before{content:"▤";aria-hidden:true}
+.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"]::before{content:"▤"}
+.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"]::after,.shiva-header .top nav.colour-nav>a.directory-nav-link::after{content:"→";margin-left:5px}
+.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"],.shiva-header .top nav.colour-nav>a.directory-nav-link{border:1px solid rgba(255,255,255,.55);border-radius:6px;padding:9px 12px;text-decoration:none}
+.hero.shiva-editorial-hero{background:#faf6ee!important;color:#14213d;padding:24px 0!important;border:0}
+.hero.shiva-editorial-hero .shiva-hero-inner{position:relative;isolation:isolate;border:1px solid #c8a85f;border-radius:12px;padding:clamp(24px,5vw,60px);box-sizing:border-box;background:#faf6ee}
+.hero.shiva-editorial-hero .shiva-hero-inner::before{content:"";position:absolute;inset:8px;border:1px solid #d9c18b;border-radius:7px;pointer-events:none;z-index:-1}
+.hero.shiva-editorial-hero .shiva-hero-pattern{display:none}
+.hero.shiva-editorial-hero h1,.hero.shiva-editorial-hero .shiva-hero-quote,.hero.shiva-editorial-hero .shiva-hero-lead{color:#14213d!important}
+.hero.shiva-editorial-hero .shiva-eyebrow{color:#8b6926!important}
+.hero.shiva-editorial-hero .shiva-primary-cta{background:#14213d!important;color:#fff!important}
+.hero.shiva-editorial-hero .shiva-secondary-cta{border-color:#b89445!important;color:#14213d!important}
+.home-discovery .featured-shelves{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.home-discovery .featured-shelf{border-color:#dfc99a!important;background:#fffaf1!important;padding:20px}
+.home-discovery .featured-shelf strong{color:#14213d!important}
+.home-discovery .featured-shelf:hover{border-color:#b89445!important}
+#shiva-mascot-launcher{right:max(16px,env(safe-area-inset-right))!important;bottom:max(16px,env(safe-area-inset-bottom))!important;width:82px!important;height:82px!important;min-width:82px;min-height:82px}
+#shiva-mascot-label{right:max(16px,env(safe-area-inset-right))!important;bottom:max(104px,calc(env(safe-area-inset-bottom) + 96px))!important;background:#14213d}
+body{padding-bottom:calc(105px + env(safe-area-inset-bottom))}
+@media(max-width:760px){.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"],.shiva-header .top nav.colour-nav>a.directory-nav-link{padding:7px 8px;font-size:11px}.hero.shiva-editorial-hero{padding:14px 0!important}.home-discovery .featured-shelves{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.home-discovery .featured-shelves{grid-template-columns:1fr}#shiva-mascot-launcher{right:max(12px,env(safe-area-inset-right))!important;bottom:max(12px,env(safe-area-inset-bottom))!important;width:64px!important;height:64px!important;min-width:64px;min-height:64px}#shiva-mascot-label{right:max(12px,env(safe-area-inset-right))!important;bottom:max(82px,calc(env(safe-area-inset-bottom) + 76px))!important;font-size:10px}}
+</style>
+
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Reading Room connected learning navigation -->
 <div style="background:#14283f;color:#fff;border-bottom:3px solid #b58b4b;padding:9px 4%;font:12px/1.5 Arial,sans-serif;display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;justify-content:center"><strong style="color:#e0c58f;letter-spacing:.08em">STUDY PATHWAY</strong><a style="color:#fff;text-decoration:none" href="how-the-reading-room-works.html">How the Reading Room works · Mind map</a><a style="color:#fff;text-decoration:none" href="university-english-notes/index.html">University programme directory</a><a style="color:#fff;text-decoration:none" href="epg-pathshala-english-literature.html">e-PG 16-paper catalogue</a><a style="color:#fff;text-decoration:none" href="university-english-notes/tnou/ma-english/megn-11-william-shakespeare/index.html">TNOU MEGN-11</a><a style="color:#fff;text-decoration:none" href="research-methodology-for-research-scholars.html">Research scholars</a><a style="color:#fff;text-decoration:none" href="research-aptitude.html">UGC NET Research Aptitude</a><a style="color:#fff;text-decoration:none" href="advanced-research-methodology-ethics-academic-writing-scholarly-publishing.html">Advanced Research Shelf · 30</a></div>
 
-<a class="skip-link" href="#main-content">Skip to main content</a>
+
 
 <header class="shiva-header">
   <div class="top wrap">
