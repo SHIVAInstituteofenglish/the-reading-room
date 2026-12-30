@@ -250,3 +250,148 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 th{background:var(--folio-sage);color:var(--folio-teal);font-weight:700}
 .word:hover,.vocab-entry:hover{background:var(--folio-paper)}
 ::selection{background:color-mix(in srgb,var(--folio-accent) 25%,#fff);color:var(--folio-teal-dark)}
+
+
+/* SHIVA HEADER & CIRCULAR BRAND MARKS · homepage identity refresh */
+.shiva-header{
+  position:sticky!important;
+  top:0;
+  z-index:1000;
+  background:var(--folio-teal-dark,#132c20)!important;
+  color:#fff;
+  box-shadow:0 2px 10px rgba(0,0,0,.16);
+}
+.shiva-header .top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:10px 0;
+}
+.shiva-header .brand-area{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-width:0;
+  flex-shrink:0;
+}
+.shiva-header .brand{
+  color:#fff!important;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:18px;
+  line-height:1.2;
+  letter-spacing:.025em;
+}
+.shiva-header .brand small{
+  display:block;
+  margin-top:4px;
+  color:#f3f1ea!important;
+  opacity:.88;
+  font:600 9px/1.4 "DM Sans",Arial,sans-serif;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+.shiva-logo-badge,
+.brand-logo-wrap,
+.hero-logo-wrap{
+  width:96px;
+  height:96px;
+  aspect-ratio:1/1;
+  border-radius:50%;
+  background:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto 16px;
+  padding:6px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,.18);
+}
+.shiva-logo-badge img,
+.brand-logo-wrap img,
+.hero-logo-wrap img,
+.shiva-logo-img{
+  width:100%;
+  height:100%;
+  aspect-ratio:1/1;
+  border-radius:50%;
+  object-fit:contain;
+  object-position:center;
+  display:block;
+  margin:0;
+}
+.shiva-header .header-logo-badge{
+  width:54px;
+  height:54px;
+  min-width:54px;
+  margin:0;
+  padding:4px;
+  box-shadow:0 2px 9px rgba(0,0,0,.18);
+}
+.shiva-header .header-logo-badge img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  transform:translateX(-18%) scale(1.25);
+  transform-origin:center;
+}
+.shiva-header .rr-search-control{
+  flex:0 0 38px;
+  color:#fff!important;
+  border-color:rgba(255,255,255,.5);
+  background:rgba(255,255,255,.08);
+}
+.shiva-header .rr-search-control:hover,
+.shiva-header .rr-search-control:focus-visible{
+  color:var(--folio-teal-dark)!important;
+  background:#fff;
+}
+.shiva-header nav.colour-nav{
+  align-items:center;
+  gap:7px;
+}
+.shiva-header .nav-menu>summary{
+  color:#fff;
+  border-color:rgba(255,255,255,.35);
+  background:rgba(255,255,255,.08);
+}
+.shiva-header .nav-menu>summary:hover,
+.shiva-header .nav-menu[open]>summary,
+.shiva-header .nav-menu>summary:focus-visible{
+  color:var(--folio-teal-dark);
+  background:#fff;
+}
+.hero-logo-wrap{
+  width:108px;
+  height:108px;
+  margin:0 auto 20px;
+  padding:7px;
+  box-shadow:0 7px 22px rgba(19,44,32,.16);
+}
+.hero-logo-wrap img{
+  object-fit:contain;
+  transform:none;
+}
+@media(max-width:760px){
+  .shiva-header .top{
+    flex-direction:row;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:9px 12px;
+  }
+  .shiva-header .brand{font-size:15px}
+  .shiva-header .header-logo-badge{width:48px;height:48px;min-width:48px}
+  .shiva-header .rr-search-control{margin-left:auto}
+  .shiva-header nav.colour-nav{
+    width:100%;
+    justify-content:flex-end;
+    margin:0;
+    gap:5px;
+  }
+}
+@media(max-width:520px){
+  .shiva-header .top{padding:8px 0}
+  .shiva-header .brand{font-size:14px}
+  .shiva-header .brand small{font-size:8px;letter-spacing:.1em}
+  .hero-logo-wrap{width:96px;height:96px}
+}
