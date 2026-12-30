@@ -91,3 +91,26 @@ body{background:var(--folio-sage);color:var(--folio-ink)}
 @media(max-width:380px){
   #directory.folio-toc .links{grid-template-columns:1fr}
 }
+
+
+/* INLINE FOLIO QUIZ · compact, accessible, independent practice */
+.folio-quiz-wrap{padding:26px 0 30px;background:var(--folio-ivory);border-bottom:1px solid var(--folio-line)}
+.folio-quiz{max-width:850px;margin:0 auto;padding:24px 26px;background:#fff;border:1px solid var(--folio-line);border-radius:12px;box-shadow:0 8px 24px rgba(34,65,67,.06)}
+.folio-quiz-heading{text-align:center;margin-bottom:18px}
+.folio-quiz-kicker{font:700 10px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.15em;color:var(--folio-gold)}
+.folio-quiz-heading h2{margin:5px 0;color:var(--folio-teal);font:600 clamp(23px,3vw,30px)/1.2 "Playfair Display",Georgia,serif}
+.folio-quiz-heading p{margin:6px 0 0;color:var(--folio-muted);font:14px/1.5 "DM Sans",Arial,sans-serif}
+.folio-quiz-question{margin:0 0 15px;color:var(--folio-ink);font:600 17px/1.6 Georgia,serif}
+.folio-quiz-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.folio-quiz-option{display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 13px;border:1px solid var(--folio-line);border-radius:7px;background:#fff;color:var(--folio-ink);text-align:left;font:500 14px/1.4 "DM Sans",Arial,sans-serif;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s}
+.folio-quiz-option:hover{border-color:var(--folio-teal);background:var(--folio-ivory)}
+.folio-quiz-option[aria-pressed="true"]{border-color:var(--folio-teal);background:#eaf2ef;box-shadow:inset 0 0 0 1px var(--folio-teal)}
+.folio-quiz-option-letter{display:grid;place-items:center;flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:#edf1ee;color:var(--folio-teal);font-weight:700}
+.folio-quiz-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:16px}
+.folio-quiz-answer-toggle{padding:10px 15px;border:0;border-radius:6px;background:var(--folio-teal);color:#fff;font:700 13px "DM Sans",Arial,sans-serif;cursor:pointer}
+.folio-quiz-answer-toggle:hover{filter:brightness(1.08)}
+.folio-quiz-feedback{color:var(--folio-muted);font:13px/1.5 "DM Sans",Arial,sans-serif}
+.folio-quiz-answer{margin-top:14px;padding:13px 15px;border-left:3px solid var(--folio-gold);background:var(--folio-ivory);color:var(--folio-ink);font:14px/1.65 "DM Sans",Arial,sans-serif}
+.folio-quiz-answer strong{color:var(--folio-teal)}
+@media(max-width:520px){.folio-quiz{padding:20px 16px}.folio-quiz-options{grid-template-columns:1fr}.folio-quiz-question{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.folio-quiz-option{transition:none}}
