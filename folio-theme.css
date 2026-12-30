@@ -233,3 +233,20 @@ body{background:var(--folio-sage);color:var(--folio-ink)}
 body{background:var(--folio-sage)!important;color:var(--folio-ink)!important}
 header nav.colour-nav a{border-color:var(--folio-line)!important;background:var(--folio-paper)!important;color:var(--folio-teal)!important;box-shadow:0 3px 9px rgba(19,44,32,.08)!important}
 header nav.colour-nav a:hover,header nav.colour-nav a:focus-visible{border-color:var(--folio-accent)!important;background:var(--folio-sage)!important;color:var(--folio-teal-dark)!important;box-shadow:0 6px 15px rgba(19,44,32,.14)!important}
+
+/* HOMEPAGE EDITORIAL OVERRIDES · prevent legacy blue defaults from leaking through. */
+h1,h2,h3,h4,h5,h6{
+  color:var(--folio-teal);
+  font-family:"Playfair Display",Georgia,serif;
+  letter-spacing:normal;
+  font-weight:600;
+}
+a{color:var(--folio-teal);text-underline-offset:3px}
+a:hover{color:var(--folio-teal-dark)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid color-mix(in srgb,var(--folio-accent) 48%,transparent);
+  outline-offset:3px;
+}
+th{background:var(--folio-sage);color:var(--folio-teal);font-weight:700}
+.word:hover,.vocab-entry:hover{background:var(--folio-paper)}
+::selection{background:color-mix(in srgb,var(--folio-accent) 25%,#fff);color:var(--folio-teal-dark)}
