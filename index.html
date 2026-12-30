@@ -1866,6 +1866,39 @@ footer{background:var(--rr-teal-deep)!important}
   </div>
 </section>
 
+<!-- INLINE FOLIO QUIZ · independent from all exam/test banks -->
+<section class="folio-quiz-wrap" aria-labelledby="folio-quiz-title">
+  <div class="wrap">
+    <section class="folio-quiz" id="folio-try-one-question" aria-describedby="folio-quiz-intro">
+      <div class="folio-quiz-heading">
+        <span class="folio-quiz-kicker">A TWO-MINUTE LANGUAGE CHECK</span>
+        <h2 id="folio-quiz-title">Try One Question</h2>
+        <p id="folio-quiz-intro">A quick check on a verb that often causes confusion.</p>
+      </div>
+      <div class="folio-quiz-question" id="folio-quiz-question"></div>
+      <div class="folio-quiz-options" id="folio-quiz-options" role="group" aria-label="Choose one answer"></div>
+      <div class="folio-quiz-actions">
+        <button class="folio-quiz-answer-toggle" id="folio-quiz-answer-toggle" type="button" aria-expanded="false" aria-controls="folio-quiz-answer">Show the answer</button>
+        <span class="folio-quiz-feedback" id="folio-quiz-feedback" aria-live="polite"></span>
+      </div>
+      <div class="folio-quiz-answer" id="folio-quiz-answer" hidden></div>
+      <script type="application/json" id="folio-quiz-data">
+        {
+          "question": "By the time we arrived, the books had _____ on the table for hours.",
+          "options": [
+            {"id":"A","text":"laid"},
+            {"id":"B","text":"lain"},
+            {"id":"C","text":"lay"},
+            {"id":"D","text":"lied"}
+          ],
+          "answer": "B",
+          "explanation": "The correct form is “lain”. Here, lie means “to recline” or “to be situated” and is intransitive: lie – lay – lain. “Laid” is the past participle of lay, which takes an object (lay – laid – laid). “Lied” belongs to the verb meaning “to tell an untruth”."
+        }
+      <\/script>
+    </section>
+  </div>
+</section>
+
 <!-- QUICK RESOURCE SEARCH · positioned directly below the hero -->
 <div class="wrap home-top-search">    <div class="discovery-search" role="search">
       <input id="home-resource-search" type="search" autocomplete="off" aria-label="Search Reading Room resources" placeholder="Search literature, critics, poetry, linguistics, UGC NET, GRE vocabulary…">
@@ -4931,6 +4964,8 @@ document.addEventListener("DOMContentLoaded", function () {
  });
 })();
 </script>
+
+<script src="./folio-quiz.js" defer><\/script>
 
 </body>
 </html>
