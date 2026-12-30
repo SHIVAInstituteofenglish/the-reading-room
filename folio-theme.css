@@ -1,17 +1,15 @@
 /* SHIVA Reading Room · Folio additive theme
    Loaded after the site's base styles. This file does not alter document URLs. */
 :root {
-  --folio-teal: #5e1d27;       /* header, primary buttons, top accents */
-  --folio-teal-dark: #41121a;  /* hover / active states */
-  --folio-sage: #f4efe6;       /* page background (warm parchment) */
-  --folio-paper: #faf7f2;      /* quiz & callout surface */
+  --folio-teal: #182b49;       /* header, primary buttons, top accents */
+  --folio-teal-dark: #0f1c30;  /* hover / active states */
+  --folio-sage: #f2f4f8;       /* page background (cool off-white) */
+  --folio-paper: #f8f9fc;      /* quiz & callout surface */
   --folio-card: #ffffff;       /* cards & TOC box */
-  --folio-ink: #221b18;        /* main text */
-  --folio-muted: #665851;      /* subtitles, counts, meta */
-  --folio-line: #dfd5c8;       /* card borders & dotted leaders */
-  --folio-accent: #8c5a2b;     /* italic "new" tags & subtle highlights */
-
-  /* Backward-compatible aliases used by existing Folio rules. */
+  --folio-ink: #161d26;        /* main text */
+  --folio-muted: #526071;      /* subtitles, counts, meta */
+  --folio-line: #d3dbe6;       /* card borders & dotted leaders */
+  --folio-accent: #9a7426;     /* italic "new" tags & subtle highlights */
   --folio-teal-deep: var(--folio-teal-dark);
   --folio-ivory: var(--folio-card);
   --folio-gold: var(--folio-accent);
