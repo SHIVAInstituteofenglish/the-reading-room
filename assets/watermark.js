@@ -9,14 +9,14 @@
       ? script.src
       : new URL("assets/watermark.js", document.baseURI).href;
     // Reuse the verified SHIVA logo already present in the repository.
-    var logoUrl = new URL("../assets/shiva-logo-watermark.svg", scriptUrl).href;
+    var logoUrl = new URL("../SHIVA.png", scriptUrl).href;
 
     var style = document.createElement("style");
     style.id = "shiva-watermark-style";
     style.textContent = [
       ".shiva-watermark{position:fixed;inset:0;z-index:0;pointer-events:none;user-select:none;-webkit-user-select:none;display:grid;place-items:center;overflow:hidden;}",
       ".shiva-watermark__inner{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2vh,22px);opacity:.12;transform:translateY(-2vh);text-align:center;max-width:94vw;}",
-      ".shiva-watermark__logo{display:block;width:clamp(180px,36vw,390px);height:auto;aspect-ratio:1/1;object-fit:contain;filter:saturate(55%) contrast(92%);}",
+      ".shiva-watermark__logo{display:block;width:clamp(180px,36vw,390px);height:auto;aspect-ratio:1/1;object-fit:contain;filter:grayscale(1) sepia(.12) hue-rotate(210deg) saturate(.65) contrast(92%);}",
       ".shiva-watermark__title{font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,5vw,56px);font-weight:700;letter-spacing:.18em;color:#1e4231;line-height:1.05;margin:0;}",
       ".shiva-watermark__subtitle{font-family:system-ui,-apple-system,sans-serif;font-size:clamp(11px,1.6vw,18px);font-weight:600;letter-spacing:.22em;color:#1e4231;text-transform:uppercase;margin:0;}",
       "body>:not(.shiva-watermark){position:relative;z-index:1;}",
