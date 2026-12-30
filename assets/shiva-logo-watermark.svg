@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 284 160" role="img" aria-labelledby="title desc">
+  <title id="title">SHIVA Institute of English watermark emblem</title>
+  <desc id="desc">The existing SHIVA Institute of English logo rendered in soft lavender with a transparent background.</desc>
+  <defs>
+    <filter id="lavender" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 0.72 0 0 0 0 0.68 0 0 0 0 0.88 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <image x="0" y="0" width="284" height="160" href="../SHIVA.png" xlink:href="../SHIVA.png" preserveAspectRatio="xMidYMid meet" filter="url(#lavender)"/>
+</svg>
