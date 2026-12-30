@@ -1,15 +1,16 @@
 /* SHIVA Reading Room · Folio additive theme
    Loaded after the site's base styles. This file does not alter document URLs. */
 :root{
-  --folio-teal:#1f4d57;
-  --folio-teal-deep:#183e47;
-  --folio-sage:#eef2ec;
-  --folio-ivory:#f6f8f4;
-  --folio-paper:#fff;
-  --folio-ink:#263538;
-  --folio-muted:#667477;
-  --folio-line:#d8e1da;
-  --folio-gold:#b18b51;
+  /* Oxford Burgundy & Warm Parchment · classic literary journal */
+  --folio-teal:#6b263d;
+  --folio-teal-deep:#451827;
+  --folio-sage:#f1e7d8;
+  --folio-ivory:#f8f1e6;
+  --folio-paper:#fffcf5;
+  --folio-ink:#30232a;
+  --folio-muted:#76656a;
+  --folio-line:#ddc9b9;
+  --folio-gold:#a77a3d;
 }
 body{background:var(--folio-sage);color:var(--folio-ink)}
 .folio-grid{
