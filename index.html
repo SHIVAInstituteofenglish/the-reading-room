@@ -1750,6 +1750,139 @@ body{padding-bottom:calc(105px + env(safe-area-inset-bottom))}
 @media(max-width:520px){.home-discovery .featured-shelves{grid-template-columns:1fr}#shiva-mascot-launcher{right:max(12px,env(safe-area-inset-right))!important;bottom:max(12px,env(safe-area-inset-bottom))!important;width:64px!important;height:64px!important;min-width:64px;min-height:64px}#shiva-mascot-label{right:max(12px,env(safe-area-inset-right))!important;bottom:max(82px,calc(env(safe-area-inset-bottom) + 76px))!important;font-size:10px}}
 </style>
 
+
+<style id="shiva-homepage-final-polish">
+/* Directory links: compact chips, not full-width bars. */
+.shiva-header .top{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+}
+.shiva-header .top nav.colour-nav{
+  display:flex!important;
+  flex:1 1 620px!important;
+  width:auto!important;
+  max-width:100%!important;
+  grid-template-columns:none!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-end!important;
+  align-items:center!important;
+  gap:7px!important;
+}
+.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"],
+.shiva-header .top nav.colour-nav>a.directory-nav-link{
+  display:inline-flex!important;
+  flex:0 0 auto!important;
+  width:auto!important;
+  max-width:none!important;
+  min-width:0!important;
+  min-height:38px!important;
+  margin:0!important;
+  padding:8px 12px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  border:1px solid rgba(202,169,100,.85)!important;
+  border-radius:8px!important;
+  background:rgba(255,255,255,.045)!important;
+  color:#f1dba8!important;
+  box-shadow:none!important;
+  font:600 12px/1.2 "DM Sans",Arial,sans-serif!important;
+  white-space:nowrap!important;
+  text-decoration:none!important;
+}
+.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"]:hover,
+.shiva-header .top nav.colour-nav>a.directory-nav-link:hover{
+  background:rgba(202,169,100,.16)!important;
+  border-color:#e0c58f!important;
+  color:#fff!important;
+}
+.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"]::before,
+.shiva-header .top nav.colour-nav>a.directory-nav-link::before{
+  content:"▤";
+  margin-right:7px;
+}
+.shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"]::after,
+.shiva-header .top nav.colour-nav>a.directory-nav-link::after{
+  content:"→";
+  margin-left:7px;
+}
+
+/* Skip link stays out of sight until keyboard users focus it. */
+body>a.skip-link:not(:focus-visible){
+  position:fixed!important;
+  top:8px!important;
+  left:8px!important;
+  transform:translateY(calc(-100% - 24px))!important;
+  opacity:0!important;
+  visibility:hidden!important;
+  pointer-events:none!important;
+}
+body>a.skip-link:focus-visible{
+  position:fixed!important;
+  top:8px!important;
+  left:8px!important;
+  z-index:2147483647!important;
+  transform:translateY(0)!important;
+  opacity:1!important;
+  visibility:visible!important;
+  pointer-events:auto!important;
+  outline:3px solid #c5a15c!important;
+  outline-offset:3px!important;
+}
+
+/* Restore the intended ivory-and-gold editorial frame. */
+.hero.shiva-editorial-hero{
+  background:#f7f3ea!important;
+  background-image:none!important;
+  padding:28px 0 38px!important;
+}
+.hero.shiva-editorial-hero .shiva-hero-pattern{
+  display:none!important;
+  visibility:hidden!important;
+  background:none!important;
+}
+.hero.shiva-editorial-hero .shiva-hero-inner{
+  position:relative!important;
+  isolation:isolate!important;
+  box-sizing:border-box!important;
+  border:3px double #b89445!important;
+  border-radius:12px!important;
+  background:#faf6ee!important;
+  padding:clamp(28px,4.5vw,56px)!important;
+  box-shadow:0 10px 28px rgba(20,33,61,.07)!important;
+}
+.hero.shiva-editorial-hero .shiva-hero-inner::before{
+  content:none!important;
+  display:none!important;
+}
+
+/* Keep one floating entry point while avoiding competing assistants.
+   SHIVA's branded Botpress launcher remains visible; the SREE panel script
+   is retained, but its second floating launcher is suppressed. */
+#sree-launcher{
+  display:none!important;
+}
+#sree-panel{
+  z-index:2147483500!important;
+}
+
+@media(max-width:760px){
+  .shiva-header .top nav.colour-nav{
+    flex:1 1 100%!important;
+    width:100%!important;
+    justify-content:flex-start!important;
+  }
+  .shiva-header .top nav.colour-nav>a[href="#academic-resource-directory"],
+  .shiva-header .top nav.colour-nav>a.directory-nav-link{
+    min-height:36px!important;
+    padding:7px 9px!important;
+    font-size:11px!important;
+  }
+  .hero.shiva-editorial-hero{padding:18px 0 28px!important}
+  .hero.shiva-editorial-hero .shiva-hero-inner{padding:24px 18px!important}
+}
+</style>
+
 </head>
 
 <body>
