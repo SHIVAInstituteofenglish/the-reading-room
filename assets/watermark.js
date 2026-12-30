@@ -20,6 +20,10 @@
       ".shiva-watermark__title{font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,5vw,56px);font-weight:700;letter-spacing:.18em;color:#1e4231;line-height:1.05;margin:0;}",
       ".shiva-watermark__subtitle{font-family:system-ui,-apple-system,sans-serif;font-size:clamp(11px,1.6vw,18px);font-weight:600;letter-spacing:.22em;color:#1e4231;text-transform:uppercase;margin:0;}",
       "body>:not(.shiva-watermark){position:relative;z-index:1;}",
+      ".shiva-watermark-fullscreen-host:fullscreen{position:relative;}",
+      ".shiva-watermark-fullscreen-host:-webkit-full-screen{position:relative;}",
+      ".shiva-watermark-fullscreen-host>:not(.shiva-watermark){position:relative;z-index:1;}",
+      ".shiva-watermark[data-fullscreen-host=\"true\"]{position:absolute;inset:0;z-index:0;}",
       "@media(max-width:600px){.shiva-watermark__inner{gap:clamp(8px,1.5vh,14px);opacity:.09}.shiva-watermark__logo{width:clamp(150px,42vw,230px)}.shiva-watermark__title{font-size:clamp(24px,7vw,34px)}.shiva-watermark__subtitle{font-size:clamp(9px,2.5vw,12px);letter-spacing:.16em}}",
       "@media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.shiva-watermark{position:fixed}.shiva-watermark__inner{opacity:.14}.shiva-watermark__logo{width:clamp(150px,25vw,230px)}}"
     ].join("\n");
@@ -51,6 +55,40 @@
     inner.appendChild(subtitle);
     wrap.appendChild(inner);
     document.body.insertBefore(wrap, document.body.firstChild);
+
+    // Keep the watermark visible when a CBT/test interface enters fullscreen.
+    // The fullscreen element must contain the watermark because browsers only
+    // render that element and its descendants in fullscreen mode.
+    function syncFullscreenWatermark() {
+      var fullscreenHost = document.fullscreenElement ||
+        document.webkitFullscreenElement ||
+        document.mozFullScreenElement ||
+        document.msFullscreenElement;
+
+      if (fullscreenHost && fullscreenHost !== document.documentElement) {
+        if (!fullscreenHost.classList.contains("shiva-watermark-fullscreen-host")) {
+          fullscreenHost.classList.add("shiva-watermark-fullscreen-host");
+        }
+        if (wrap.parentNode !== fullscreenHost) {
+          fullscreenHost.insertBefore(wrap, fullscreenHost.firstChild);
+        }
+        wrap.setAttribute("data-fullscreen-host", "true");
+      } else {
+        if (wrap.parentNode !== document.body) {
+          document.body.insertBefore(wrap, document.body.firstChild);
+        }
+        wrap.removeAttribute("data-fullscreen-host");
+        document.querySelectorAll(".shiva-watermark-fullscreen-host").forEach(function (node) {
+          node.classList.remove("shiva-watermark-fullscreen-host");
+        });
+      }
+    }
+
+    document.addEventListener("fullscreenchange", syncFullscreenWatermark);
+    document.addEventListener("webkitfullscreenchange", syncFullscreenWatermark);
+    document.addEventListener("mozfullscreenchange", syncFullscreenWatermark);
+    document.addEventListener("MSFullscreenChange", syncFullscreenWatermark);
+    syncFullscreenWatermark();
   }
 
   if (document.body) {
