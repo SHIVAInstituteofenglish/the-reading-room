@@ -1,15 +1,15 @@
 /* SHIVA Reading Room · Folio additive theme
    Loaded after the site's base styles. This file does not alter document URLs. */
 :root {
-  --folio-teal: #182b49;       /* header, primary buttons, top accents */
-  --folio-teal-dark: #0f1c30;  /* hover / active states */
-  --folio-sage: #f2f4f8;       /* page background (cool off-white) */
-  --folio-paper: #f8f9fc;      /* quiz & callout surface */
+  --folio-teal: #1e4231;       /* header, primary buttons, top accents */
+  --folio-teal-dark: #132c20;  /* hover / active states */
+  --folio-sage: #f3f1ea;       /* page background (soft cream) */
+  --folio-paper: #f9f8f4;      /* quiz & callout surface */
   --folio-card: #ffffff;       /* cards & TOC box */
-  --folio-ink: #161d26;        /* main text */
-  --folio-muted: #526071;      /* subtitles, counts, meta */
-  --folio-line: #d3dbe6;       /* card borders & dotted leaders */
-  --folio-accent: #9a7426;     /* italic "new" tags & subtle highlights */
+  --folio-ink: #1c241f;        /* main text */
+  --folio-muted: #55635a;      /* subtitles, counts, meta */
+  --folio-line: #d5d9ce;       /* card borders & dotted leaders */
+  --folio-accent: #9c6b30;     /* italic "new" tags & subtle highlights */
   --folio-teal-deep: var(--folio-teal-dark);
   --folio-ivory: var(--folio-card);
   --folio-gold: var(--folio-accent);
