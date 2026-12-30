@@ -1,16 +1,20 @@
 /* SHIVA Reading Room · Folio additive theme
    Loaded after the site's base styles. This file does not alter document URLs. */
-:root{
-  /* Oxford Burgundy & Warm Parchment · classic literary journal */
-  --folio-teal:#6b263d;
-  --folio-teal-deep:#451827;
-  --folio-sage:#f1e7d8;
-  --folio-ivory:#f8f1e6;
-  --folio-paper:#fffcf5;
-  --folio-ink:#30232a;
-  --folio-muted:#76656a;
-  --folio-line:#ddc9b9;
-  --folio-gold:#a77a3d;
+:root {
+  --folio-teal: #5e1d27;       /* header, primary buttons, top accents */
+  --folio-teal-dark: #41121a;  /* hover / active states */
+  --folio-sage: #f4efe6;       /* page background (warm parchment) */
+  --folio-paper: #faf7f2;      /* quiz & callout surface */
+  --folio-card: #ffffff;       /* cards & TOC box */
+  --folio-ink: #221b18;        /* main text */
+  --folio-muted: #665851;      /* subtitles, counts, meta */
+  --folio-line: #dfd5c8;       /* card borders & dotted leaders */
+  --folio-accent: #8c5a2b;     /* italic "new" tags & subtle highlights */
+
+  /* Backward-compatible aliases used by existing Folio rules. */
+  --folio-teal-deep: var(--folio-teal-dark);
+  --folio-ivory: var(--folio-card);
+  --folio-gold: var(--folio-accent);
 }
 body{background:var(--folio-sage);color:var(--folio-ink)}
 .folio-grid{
