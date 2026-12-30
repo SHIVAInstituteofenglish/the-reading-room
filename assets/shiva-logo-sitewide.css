@@ -1,0 +1,77 @@
+/* SHIVA Institute of English — consistent transparent logo treatment.
+   Applied only to the institute's logo artwork, not author/product imagery. */
+img[src*="SHIVA.png" i],
+img[src*="shiva-logo.png" i]{
+  display:inline-block;
+  width:72px!important;
+  height:72px!important;
+  max-width:none!important;
+  padding:0!important;
+  margin:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+  vertical-align:middle;
+}
+.brand:has(> img[src*="SHIVA.png" i]),
+.brand:has(> img[src*="shiva-logo.png" i]),
+.brand-area:has(img[src*="SHIVA.png" i]),
+.brand-area:has(img[src*="shiva-logo.png" i]){
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.shiva-logo-badge,
+.brand-logo-wrap,
+.hero-logo-wrap{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.hero-logo-wrap,
+.shiva-editorial-hero .hero-logo-wrap{
+  width:132px!important;
+  height:132px!important;
+  min-width:132px!important;
+  min-height:132px!important;
+}
+.hero-logo-wrap img,
+.shiva-editorial-hero .hero-logo-wrap img,
+.shiva-editorial-hero .shiva-logo-img{
+  width:132px!important;
+  height:132px!important;
+}
+img.footer-inline-logo[src*="SHIVA.png" i]{
+  width:42px!important;
+  height:42px!important;
+}
+@media(max-width:760px){
+  img[src*="SHIVA.png" i],
+  img[src*="shiva-logo.png" i]{
+    width:60px!important;
+    height:60px!important;
+  }
+  .hero-logo-wrap,
+  .shiva-editorial-hero .hero-logo-wrap{
+    width:112px!important;
+    height:112px!important;
+    min-width:112px!important;
+    min-height:112px!important;
+  }
+  .hero-logo-wrap img,
+  .shiva-editorial-hero .hero-logo-wrap img,
+  .shiva-editorial-hero .shiva-logo-img{
+    width:112px!important;
+    height:112px!important;
+  }
+  img.footer-inline-logo[src*="SHIVA.png" i]{
+    width:38px!important;
+    height:38px!important;
+  }
+}
