@@ -1,0 +1,2070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CAT preparation resources from SHIVA Institute of English: study materials, CAT 2026 slot-wise score analysis and 25 CAT VARC solved-paper video lessons.">
+<title>CAT Preparation &amp; VARC Solved Papers — SHIVA Institute of English</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:#272321;
+  --muted:#6d625b;
+  --paper:#f7f1e6;
+  --card:#fffdf8;
+  --wine:#6d2638;
+  --gold:#b38a45;
+  --line:#dfd2bd;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Georgia,"Times New Roman",serif;
+  line-height:1.65;
+}
+a {color:var(--wine)}
+.wrap {width:min(1120px,92%);margin:auto}
+
+/* HEADER */
+header {
+  border-bottom:1px solid var(--line);
+  background:#fbf7ef;
+}
+.top {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  padding:17px 0;
+}
+.brand {
+  font-size:17px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--wine);
+  font-weight:bold;
+}
+  .brand-logo {
+  width:65px;
+  height:65px;
+  object-fit:contain;
+  display:block;
+}
+
+.brand-area {
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+  .footer-brand {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  gap:12px;
+}
+
+.footer-logo {
+  width:75px;
+  height:auto;
+  display:block;
+  margin:0 auto;
+}
+
+.footer-institute {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  margin-top:8px;
+}
+
+.footer-inline-logo {
+  width:28px;
+  height:auto;
+}
+
+/* Logo before institute name in section headings */
+.eyebrow-brand {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.eyebrow-logo {
+  width:24px;
+  height:24px;
+  object-fit:contain;
+}
+
+.connect-brand {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  text-align:center;
+}
+
+.connect-logo {
+  width:65px;
+  height:auto;
+  object-fit:contain;
+}
+
+.connect-footer-brand {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.connect-footer-brand img {
+  width:30px;
+  height:auto;
+  object-fit:contain;
+}
+  .brand small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:.16em;
+  font-weight:normal;
+}
+nav {
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+  font:13px Arial,sans-serif;
+}
+nav a {text-decoration:none;color:var(--ink)}
+nav a:hover {color:var(--wine);text-decoration:underline}
+.colour-nav {
+  display:grid;
+  grid-template-columns:repeat(2, max-content);
+  gap:10px;
+  justify-content:end;
+  align-items:center;
+  margin-left:auto;
+}
+
+.colour-nav a {
+  display:inline-block;
+  padding:10px 14px;
+  border-radius:9px;
+  color:#fff;
+  font-weight:bold;
+  font-size:13px;
+  text-decoration:none;
+  text-align:center;
+  transition:transform .2s ease, opacity .2s ease;
+}
+
+.colour-nav a:hover {
+  color:#fff;
+  text-decoration:none;
+  transform:translateY(-2px);
+  opacity:.9;
+}
+
+.colour-nav .nav-shelves {background:#7B3548;}
+.colour-nav .nav-tests {background:#285A83;}
+.colour-nav .nav-exams {background:#28745C;}
+.colour-nav .nav-videos {background:#7651A0;}
+.colour-nav .nav-papers {background:#A65B2A;}
+  .colour-nav .nav-cat {background:#8A6730;}
+.colour-nav .nav-spreadsheet {background:#397B82;}
+.colour-nav .nav-method {background:#8A6730;}
+.colour-nav .nav-connect {background:#A04468;}
+.colour-nav .nav-shiva {background:#424B63;}
+
+/* HERO */
+.hero {
+  padding:76px 0 66px;
+  background:linear-gradient(115deg,#f5ecdc,#fbf8f1 60%,#eee1ce);
+  border-bottom:1px solid var(--line);
+}
+.eyebrow {
+  font:11px Arial,sans-serif;
+  letter-spacing:.19em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:bold;
+}
+h1 {
+  font-size:clamp(42px,7vw,76px);
+  line-height:1.02;
+  max-width:780px;
+  margin:15px 0;
+  color:var(--wine);
+  font-weight:normal;
+}
+.lead {font-size:19px;color:var(--muted);max-width:720px}
+.hero-actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn {
+  display:inline-block;
+  padding:11px 17px;
+  background:var(--wine);
+  color:white;
+  text-decoration:none;
+  font:13px Arial,sans-serif;
+  border:1px solid var(--wine);
+  border-radius:5px;
+  transition:.2s;
+}
+.btn:hover {background:#4d1928}
+.btn.secondary {background:transparent;color:var(--wine)}
+
+/* GENERAL SECTIONS */
+section {padding:54px 0}
+.section-head {margin-bottom:25px}
+.section-head h2 {
+  font-size:34px;
+  font-weight:normal;
+  color:var(--wine);
+  margin:5px 0;
+}
+.section-head p {color:var(--muted);max-width:760px;margin:0}
+
+/* STUDY SHELVES */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+.card {
+  background:var(--card);
+  border:1px solid var(--line);
+  padding:22px;
+  min-height:175px;
+  border-radius:7px;
+}
+.num {font:11px Arial,sans-serif;letter-spacing:.15em;color:var(--gold)}
+.card h3 {font-size:21px;font-weight:normal;color:var(--wine);margin:8px 0}
+.card p {font-size:15px;color:var(--muted);margin:0}
+
+/* RESOURCE PANELS */
+.note {
+  background:#efe5d4;
+  border-left:3px solid var(--gold);
+  padding:17px 20px;
+  margin-top:22px;
+  color:#51463e;
+}
+.paper {
+  background:var(--card);
+  border:1px solid var(--line);
+  padding:22px;
+  border-radius:8px;
+  margin-bottom:22px;
+}
+.paper-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.paper h3 {font-size:23px;font-weight:normal;color:var(--wine);margin:0}
+.paper iframe {
+  display:block;
+  width:100%;
+  height:500px;
+  border:1px solid var(--line);
+  margin-top:18px;
+  background:white;
+  border-radius:5px;
+}
+#papers .paper iframe {height:680px}
+/* SIDE-BY-SIDE EXAM SECTIONS */
+.exam-columns {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px;
+  width:min(1120px,92%);
+  margin:0 auto;
+  align-items:start;
+}
+
+.exam-columns > section {
+  padding:40px 0;
+}
+
+.exam-columns .wrap {
+  width:100%;
+}
+
+.exam-columns .test-grid {
+  grid-template-columns:1fr;
+}
+
+@media(max-width:800px) {
+  .exam-columns {
+    grid-template-columns:1fr;
+  }
+}
+/* ONLINE TESTS */
+.test-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+.test-card {
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  min-height:205px;
+  transition:transform .2s,box-shadow .2s;
+}
+.test-card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 9px 22px rgba(60,35,35,.09);
+}
+.test-number {
+  font:11px Arial,sans-serif;
+  letter-spacing:.14em;
+  color:var(--gold);
+  font-weight:bold;
+}
+.test-card h3 {
+  font-size:20px;
+  line-height:1.4;
+  font-weight:normal;
+  color:var(--wine);
+  margin:9px 0;
+}
+.test-card p {font-size:14px;color:var(--muted);margin:0 0 17px}
+.test-card .btn {align-self:flex-start}
+.test-note {
+  margin-top:24px;
+  padding:18px 20px;
+  background:#efe5d4;
+  border-left:3px solid var(--gold);
+  color:#51463e;
+}
+
+/* STUDY METHOD */
+.practice {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+.practice article {
+  padding:22px;
+  border:1px solid var(--line);
+  background:var(--card);
+  border-radius:7px;
+}
+.practice h3 {
+  margin:0 0 8px;
+  color:var(--wine);
+  font-weight:normal;
+  font-size:22px;
+}
+
+/* CONNECT */
+.connect-section {padding:65px 0;background:#f8f3eb}
+.connect-section .section-head {text-align:center;margin-bottom:35px}
+.connect-section .section-head h2 {color:#542638;font-size:clamp(28px,4vw,38px);margin:10px 0}
+.connect-section .section-head p {
+  color:#766a67;max-width:650px;margin:0 auto;line-height:1.7;
+}
+.connect-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+}
+.connect-card {
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:20px;
+  background:white;
+  border:1px solid #eadfda;
+  border-radius:12px;
+  text-decoration:none;
+  color:#49343a;
+  box-shadow:0 5px 18px rgba(65,35,45,.05);
+  transition:transform .25s,box-shadow .25s;
+}
+.connect-card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 12px 25px rgba(65,35,45,.12);
+}
+.connect-icon {
+  width:50px;height:50px;min-width:50px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:12px;color:white;font-size:22px;font-weight:bold;
+}
+.facebook {background:#1877f2}
+.instagram {background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.linkedin {background:#0a66c2}
+.x-twitter {background:#111}
+.academia {background:#414141}
+.email {background:#8a4058}
+.whatsapp {background:#25d366}
+.telegram {background:#229ED9}
+.connect-info h3 {font-size:17px;margin:0 0 4px;color:#542638}
+.connect-info p {font:13px Arial,sans-serif;margin:0;color:#827477;overflow-wrap:anywhere}
+.connect-footer {text-align:center;margin-top:30px;color:#827477;font-size:14px}
+
+/* FOOTER */
+footer {
+  background:#302725;
+  color:#f7f1e6;
+  padding:25px 0;
+  font-size:14px;
+  text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:800px) {
+  .top {align-items:flex-start;flex-direction:column}
+  .grid,.connect-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px) {
+  .grid,.practice,.test-grid,.connect-grid {grid-template-columns:1fr}
+  .hero {padding:55px 0}
+  .lead {font-size:17px}
+  .section-head h2 {font-size:29px}
+  .paper {padding:15px}
+  .paper iframe,#papers .paper iframe {height:350px}
+  nav {gap:12px}
+}
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero-text {
+  min-width: 0;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 280px;
+  justify-self: end;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 14px;
+  border: 4px solid #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+@media (max-width: 650px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .hero-image {
+    justify-self: center;
+    max-width: 220px;
+  }
+
+  .hero-image img {
+    height: 270px;
+  }
+}
+  .hero-image img {
+    height: 270px;
+  }
+}
+
+/* Faculty Profile Link below Hero Image */
+.faculty-profile {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.faculty-profile:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Academic & Professional Gallery — bottom scrolling carousels */
+.academic-gallery{padding:60px 0;border-top:1px solid var(--line);background:#f3eadb}
+.academic-gallery h2{text-align:center;margin-bottom:8px}
+.section-subtitle{text-align:center;color:#555;margin-bottom:40px}
+.gallery-category{margin:30px 0 14px;font-size:1.25rem;border-bottom:2px solid #e5e7eb;padding-bottom:8px}
+.gallery-carousel{width:100%;overflow:hidden;padding:10px 0 20px}
+.gallery-track{display:flex;width:max-content;animation:galleryRolling 30s linear infinite}
+.gallery-carousel:hover .gallery-track{animation-play-state:paused}
+.gallery-category + .gallery-carousel .gallery-track{animation-duration:34s}
+.gallery-card{flex:0 0 280px;width:280px;margin:0;background:#fff;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);display:flex;flex-direction:column}
+.gallery-grid{display:flex;flex-shrink:0;gap:22px;padding-right:22px}
+.gallery-card img{width:100%;height:210px;object-fit:cover;display:block;background:#f8fafc}
+.gallery-card img[src^="cert-"],.gallery-card img[src*="banner"]{object-fit:contain;padding:8px}
+.gallery-card figcaption{padding:14px 16px;font-size:.92rem;line-height:1.45;color:#333}
+@keyframes galleryRolling{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:600px){.gallery-card{flex-basis:250px;width:250px}}
+@media(prefers-reduced-motion:reduce){.gallery-track{animation:none}}
+.big-screen-stage {
+  width: min(1120px, 92%);
+  margin: 24px auto;
+}
+
+.big-screen-card {
+  background: linear-gradient(135deg, #0f1c2e 0%, #1b2f4a 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: clamp(24px, 4vw, 48px) clamp(20px, 5vw, 56px);
+  text-align: center;
+  box-shadow: 0 16px 40px rgba(15, 28, 46, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.big-screen-card.is-flashing-in {
+  opacity: 0;
+  transform: scale(0.97);
+}
+
+.big-screen-card.is-vanishing {
+  opacity: 0;
+  transform: scale(1.02);
+}
+
+.big-screen-card.is-gone {
+  display: none;
+}
+
+.big-screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.big-screen-tag {
+  background: rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.big-screen-countdown {
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.big-screen-quote {
+  margin: 0 auto 18px;
+  max-width: 26ch;
+  font-size: clamp(1.45rem, 3.2vw, 2.5rem);
+  line-height: 1.35;
+  font-style: italic;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.big-screen-author {
+  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+/* CAT 2026 performance analysis */
+.cat26-panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin-top:28px}
+.cat26-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+.cat26-tabs button{border:1px solid var(--wine);background:transparent;color:var(--wine);padding:9px 15px;border-radius:5px;cursor:pointer;font:13px Arial,sans-serif}
+.cat26-tabs button[aria-selected="true"]{background:var(--wine);color:#fff}
+.cat26-table-wrap{overflow-x:auto}
+.cat26-table{width:100%;border-collapse:collapse;background:#fffdf8;font:14px Arial,sans-serif}
+.cat26-table th,.cat26-table td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.cat26-table th{background:#efe5d4;color:var(--wine)}
+.cat26-status{display:inline-block;padding:4px 9px;border-radius:99px;background:#f4ead5;color:#77541e;font:11px Arial,sans-serif;font-weight:bold}
+.cat26-note{font-size:14px;color:var(--muted)}
+.cat26-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.cat26-grid article{background:#fffdf8;border:1px solid var(--line);border-radius:7px;padding:17px}
+.cat26-grid h4{margin:0 0 8px;color:var(--wine);font-weight:normal;font-size:19px}
+@media(max-width:600px){.cat26-grid{grid-template-columns:1fr}.cat26-panel{padding:15px}}
+
+
+/* AUDIO LIBRARY */
+.audio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.audio-card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:19px;min-width:0}
+.audio-card h3{font-size:18px;line-height:1.4;font-weight:normal;color:var(--wine);margin:8px 0 14px;overflow-wrap:anywhere}
+.audio-card audio{display:block;width:100%;max-width:100%;margin:0 0 10px}
+.audio-card>a{font:13px Arial,sans-serif;text-decoration:none}
+.audio-card>a:hover{text-decoration:underline}
+@media(max-width:600px){.audio-grid{grid-template-columns:1fr}}
+
+
+/* RETRIEVE FROM MEMORY GUIDE */
+.retrieve-guide{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.retrieve-guide>summary{cursor:pointer;color:var(--wine);font-weight:600}
+.retrieve-content{padding:12px 2px 2px;line-height:1.7}
+.retrieve-content h4{margin:22px 0 8px;color:var(--wine);font-size:1.02rem}
+.retrieve-content details{margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px}
+.retrieve-content details>summary{cursor:pointer;font-weight:600}
+.retrieve-content li{margin:7px 0}
+
+
+
+
+/* PRACTICE TOPIC BOXES — gentle blinking highlight */
+.practice-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 22px}
+.practice-topic-card{display:flex;flex-direction:column;gap:6px;min-height:116px;padding:17px 19px;background:#fffaf0;border:2px solid #c7a66b;border-radius:10px;text-decoration:none;color:var(--ink);box-shadow:0 3px 10px rgba(70,42,35,.07);animation:topicGlow 2.2s ease-in-out infinite;transition:transform .2s,box-shadow .2s}
+.practice-topic-card:hover,.practice-topic-card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 20px rgba(109,38,56,.16);outline:2px solid var(--wine);outline-offset:2px}
+.practice-topic-card strong{font-size:18px;line-height:1.35;color:var(--wine);font-weight:normal}
+.practice-topic-card>span:last-child{font:12px Arial,sans-serif;color:var(--muted)}
+.practice-topic-number{font:10px Arial,sans-serif;letter-spacing:.15em;font-weight:bold;color:#98723a}
+@keyframes topicGlow{0%,100%{border-color:#c7a66b;box-shadow:0 3px 10px rgba(70,42,35,.06)}50%{border-color:#8b344b;box-shadow:0 0 0 3px rgba(139,52,75,.12),0 5px 16px rgba(109,38,56,.12)}}
+@media(max-width:600px){.practice-topic-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.practice-topic-card{animation:none}}
+
+
+/* QUICK SEARCH + COLLAPSIBLE LONG COLLECTIONS */
+.home-top-search{position:relative;z-index:5;margin:22px auto 8px}
+.home-top-search .discovery-search{display:flex;gap:10px;align-items:center}
+.home-top-search input{flex:1;min-width:0;padding:15px 17px;border:1px solid #cdbb9e;border-radius:9px;background:#fff;font:16px "DM Sans",Arial,sans-serif;box-shadow:0 5px 18px rgba(39,31,35,.06)}
+.home-top-search button{padding:13px 16px;border:1px solid #57283b;border-radius:8px;background:#57283b;color:#fff;font:600 13px "DM Sans",Arial,sans-serif;cursor:pointer}
+.home-top-search .discovery-hint{margin:7px 2px 0;color:#68707a;font-size:12px}
+.collection-fold{margin:20px 0 26px;border:1px solid #e1d5c5;border-radius:12px;background:#fff;overflow:hidden}
+.collection-fold>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 20px;background:#f5efe6;color:#57283b;font-weight:700;cursor:pointer;list-style:none}
+.collection-fold>summary::-webkit-details-marker{display:none}
+.collection-fold>summary:after{content:"＋";font:22px Arial,sans-serif;color:#98713d}
+.collection-fold[open]>summary:after{content:"−"}
+.collection-fold .gre-vocab-grid,.collection-fold .resource-card{margin-top:0}
+.collection-fold .gre-vocab-grid{padding:20px}
+.collection-fold .collection-fold-note{padding:0 20px 16px;color:#68707a;font-size:13px}
+@media(max-width:600px){.home-top-search .discovery-search{align-items:stretch;flex-direction:column}.home-top-search button{width:100%}}
+
+/* =========================================================
+   READING ROOM — EDITORIAL REDESIGN
+   Clear hierarchy, refined typography and responsive rhythm
+   ========================================================= */
+:root{
+  --ink:#24252b;
+  --muted:#68707a;
+  --paper:#f7f6f2;
+  --card:#ffffff;
+  --wine:#57283b;
+  --gold:#b28a50;
+  --line:#e7e1d9;
+  --accent-blue:#315d73;
+  --shadow:0 12px 34px rgba(39,31,35,.07);
+}
+html{scroll-behavior:smooth;scroll-padding-top:125px}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"DM Sans",Arial,sans-serif;
+  font-size:16px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:min(1180px,91%);margin-inline:auto}
+header{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid rgba(87,40,59,.12);
+  box-shadow:0 5px 22px rgba(34,28,31,.045);
+  backdrop-filter:blur(14px);
+}
+.top{gap:24px;padding:12px 0;align-items:center}
+.brand-area{gap:12px;flex-shrink:0}
+.brand-logo{width:54px;height:54px}
+.brand{
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:19px;letter-spacing:.035em;line-height:1.2;color:var(--wine)
+}
+.brand small{
+  margin-top:5px;font-family:"DM Sans",Arial,sans-serif;
+  font-size:10px;letter-spacing:.13em;text-transform:uppercase
+}
+.colour-nav{
+  display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;
+  margin-left:auto;max-width:850px
+}
+.colour-nav a{
+  padding:8px 10px;border-radius:7px;
+  background:transparent!important;color:#4b4650!important;
+  font:600 11px/1.2 "DM Sans",Arial,sans-serif;
+  letter-spacing:.015em;border:1px solid transparent;
+  transition:background .2s,border-color .2s,color .2s
+}
+.colour-nav a:hover{
+  background:#f5edf0!important;border-color:#eadce2;color:var(--wine)!important;
+  transform:none;opacity:1
+}
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(58px,8vw,104px) 0;
+  background:
+   radial-gradient(ellipse at 85% 20%,rgba(178,138,80,.16),transparent 34%),
+   linear-gradient(125deg,#f4eee8 0%,#fbfaf7 58%,#eee7e1 100%);
+  border-bottom:1px solid var(--line)
+}
+.hero-layout{grid-template-columns:minmax(0,1fr) 250px;gap:clamp(28px,5vw,70px)}
+.hero .eyebrow,.section-head .eyebrow{
+  color:#98713d;font:700 10px/1.5 "DM Sans",Arial,sans-serif;
+  letter-spacing:.17em;text-transform:uppercase
+}
+h1{
+  max-width:820px;margin:16px 0 20px;
+  color:var(--wine);
+  font:600 clamp(42px,6vw,72px)/1.08 "Playfair Display",Georgia,serif;
+  letter-spacing:-.035em
+}
+.lead{max-width:720px;color:#62636b;font-size:clamp(16px,1.5vw,19px);line-height:1.8}
+.reading-room-motto{max-width:760px;margin:28px 0 0;padding:22px 25px;border-left:4px solid #b28a50;border-radius:0 12px 12px 0;background:linear-gradient(110deg,#172b45,#233c59);color:#fff;box-shadow:0 10px 26px rgba(23,43,69,.13)}
+.reading-room-motto p{margin:0 0 10px;color:#f8edda;font:italic 600 clamp(19px,2.3vw,27px)/1.45 "Playfair Display",Georgia,serif}
+.reading-room-motto cite{display:block;color:#e0c58f;font:600 12px "DM Sans",Arial,sans-serif;font-style:normal;letter-spacing:.04em}
+.reading-room-motto>span{display:block;margin-top:13px;color:#fff;font:700 10px "DM Sans",Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+@media(max-width:650px){.reading-room-motto{padding:18px;margin-top:22px}.reading-room-motto p{font-size:20px}}
+.hero-actions{gap:10px;margin-top:30px}
+.btn{
+  padding:12px 18px;border-radius:7px;
+  background:var(--wine);border-color:var(--wine);
+  font:600 12px "DM Sans",Arial,sans-serif;letter-spacing:.01em
+}
+.btn:hover{background:#3f1b2a}
+.btn.secondary{background:rgba(255,255,255,.55);border-color:#d8c9cd;color:var(--wine)}
+.hero-image img{border:5px solid white;border-radius:16px;box-shadow:var(--shadow)}
+.faculty-profile{font-family:"DM Sans",Arial,sans-serif;color:var(--wine)}
+main>section:not(.hero){padding:clamp(42px,5.5vw,72px) 0}
+main>section:nth-of-type(even):not(.hero){background:#fff}
+.section-head{margin-bottom:30px}
+.section-head h2{
+  margin:7px 0 10px;color:var(--wine);
+  font:600 clamp(27px,3.2vw,38px)/1.2 "Playfair Display",Georgia,serif;
+  letter-spacing:-.02em
+}
+.section-head p{max-width:790px;color:var(--muted);font-size:15px;line-height:1.75}
+.card,.test-card,.paper,.audio-card,.practice article{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:12px;box-shadow:0 3px 14px rgba(39,31,35,.025)
+}
+.card{padding:24px;min-height:190px;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.test-card:hover{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9c7ce
+}
+.num,.test-number{font:700 10px "DM Sans",Arial,sans-serif;letter-spacing:.13em;color:#a17a45}
+.card h3,.test-card h3,.paper h3,.practice h3,.audio-card h3{
+  color:var(--wine);font-family:"Playfair Display",Georgia,serif;
+  font-weight:600;line-height:1.35
+}
+.card h3{font-size:20px}
+.card p,.test-card p{font-size:14px;line-height:1.7;color:var(--muted)}
+.grid{gap:18px}
+.test-grid{gap:18px}
+.test-card{padding:24px;min-height:215px}
+.test-card h3{font-size:20px}
+.paper{padding:clamp(16px,2.5vw,26px);margin-bottom:22px}
+.paper h3{font-size:21px}
+.note,.test-note{
+  background:#f5f0e8;border-left:3px solid var(--gold);
+  border-radius:0 9px 9px 0;color:#554b45
+}
+.connect-section{background:#f1ece7;padding:68px 0}
+.connect-card{border-radius:12px;box-shadow:0 4px 18px rgba(65,35,45,.045)}
+.connect-card:hover{transform:translateY(-4px)}
+.connect-info h3{font-family:"DM Sans",Arial,sans-serif;font-weight:700}
+.connect-info p{font-family:"DM Sans",Arial,sans-serif}
+.academic-gallery{background:#f7f4ef}
+.big-screen-stage{margin:36px auto}
+.big-screen-card{border-radius:18px}
+footer{background:#29252a}
+:focus-visible{outline:3px solid #b28a50;outline-offset:3px}
+@media(max-width:900px){
+  .top{align-items:flex-start;flex-direction:column;gap:12px}
+  .colour-nav{justify-content:flex-start;max-width:none;margin:0}
+  header{position:relative}
+}
+@media(max-width:650px){
+  body{font-size:15px}
+  .wrap{width:min(100% - 30px,1180px)}
+  .top{padding:12px 0}
+  .brand-logo{width:46px;height:46px}
+  .brand{font-size:17px}
+  .colour-nav{display:flex;gap:5px}
+  .colour-nav a{padding:7px 9px;font-size:10px}
+  .hero{padding:48px 0}
+  .hero-layout{grid-template-columns:1fr;gap:25px}
+  .hero-image{justify-self:start;max-width:180px}
+  .hero-image img{height:220px}
+  .hero-actions .btn{width:100%;text-align:center}
+  main>section:not(.hero){padding:42px 0}
+  .grid,.practice,.test-grid,.connect-grid,.audio-grid{grid-template-columns:1fr}
+  .card{min-height:0;padding:20px}
+  .section-head{margin-bottom:22px}
+  .section-head h2{font-size:29px}
+  .paper iframe,#papers .paper iframe{height:390px}
+  .big-screen-header{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+
+/* Permanent paired hourly learning panels */
+.hourly-learning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.hourly-learning-grid>.big-screen-card,.hourly-learning-grid>.word-hour-card{min-width:0;height:100%}
+.word-hour-card{background:linear-gradient(145deg,#f7f0e4,#fffdf8);color:#292321;border:1px solid #b38a45;border-radius:16px;padding:clamp(22px,3vw,38px);box-shadow:0 14px 34px rgba(39,28,22,.13);display:flex;flex-direction:column;justify-content:space-between}
+.word-hour-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid #dfd2bd;padding-bottom:14px}
+.word-hour-kicker{font:700 .72rem/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.12em;color:#742b43}
+.word-hour-clock{font:600 .75rem "DM Sans",Arial,sans-serif;color:#766b60;font-variant-numeric:tabular-nums}
+.word-hour-body{padding:20px 0 0}
+.word-hour-index{font:600 .72rem "DM Sans",Arial,sans-serif;letter-spacing:.1em;color:#9b7b49}
+.word-hour-card h2{font:600 clamp(1.8rem,3vw,2.55rem)/1.15 "Playfair Display",Georgia,serif;color:#742b43;overflow-wrap:anywhere;margin:10px 0}
+.word-hour-meaning{font:1.04rem/1.65 Georgia,serif;color:#38302b}
+.word-hour-prompt{font:italic .9rem Georgia,serif;color:#77695c}
+.word-hour-link{display:inline-block;margin-top:12px;color:#742b43;font:700 .84rem "DM Sans",Arial,sans-serif;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.hourly-learning-grid{grid-template-columns:1fr}.hourly-learning-grid>.big-screen-card,.hourly-learning-grid>.word-hour-card{height:auto}}
+
+
+/* TWO-PART UGC NET SUBJECT LIBRARY */
+.paper-part-heading{
+  margin:30px 0 18px;
+  padding:22px 24px;
+  border:1px solid var(--line);
+  border-left:5px solid var(--gold);
+  border-radius:8px;
+  background:linear-gradient(110deg,#fffdf8,#f1e7d8);
+}
+.paper-part-heading h3{
+  margin:5px 0 6px;
+  color:var(--wine);
+  font-size:clamp(22px,3vw,29px);
+  font-weight:normal;
+}
+.paper-part-heading p{margin:0;color:var(--muted);max-width:850px}
+.paper-part-label{
+  font:700 11px Arial,sans-serif;
+  letter-spacing:.16em;
+  color:var(--gold);
+}
+.paper-one-heading{border-left-color:#285A83}
+.paper-two-heading{border-left-color:#7B3548}
+
+
+/* Highlighted vocabulary challenge catalogue */
+.vocab-highlight{
+  position:relative;
+  isolation:isolate;
+  border:2px solid #b88936!important;
+  border-radius:14px!important;
+  padding:22px!important;
+  margin:18px 0!important;
+  background:linear-gradient(125deg,#fff6cc 0%,#fffdf2 48%,#fce8b8 100%)!important;
+  box-shadow:0 8px 22px rgba(139,95,22,.16),inset 0 0 0 1px rgba(255,255,255,.8);
+  animation:vocabGlow 1.8s ease-in-out infinite;
+}
+.vocab-highlight h3,.vocab-highlight strong{
+  color:#713b08!important;
+  font-weight:900!important;
+  text-shadow:0 1px 0 #fff;
+}
+.vocab-highlight p{font-weight:650!important;color:#47351d!important}
+.vocab-highlight a{
+  display:inline-block;
+  font-weight:900!important;
+  color:#76213b!important;
+  text-decoration:underline!important;
+  text-decoration-thickness:2px!important;
+  text-underline-offset:3px;
+}
+@keyframes vocabGlow{
+  0%,100%{box-shadow:0 5px 14px rgba(139,95,22,.13),0 0 0 0 rgba(205,151,44,.18);filter:saturate(1)}
+  50%{box-shadow:0 10px 28px rgba(139,95,22,.3),0 0 0 5px rgba(205,151,44,.16);filter:saturate(1.16)}
+}
+@media(prefers-reduced-motion:reduce){.vocab-highlight{animation:none}}
+
+/* HOMEPAGE PATHWAYS — editorial entry points */
+.home-pathways{padding:66px 0 70px;background:#fff;border-bottom:1px solid var(--line)}
+.pathways-heading{max-width:760px;margin:0 auto 30px;text-align:center}
+.pathways-heading h2{font:500 clamp(29px,4vw,42px)/1.2 "Playfair Display",Georgia,serif;color:var(--wine);margin:10px 0}
+.pathways-heading p{max-width:650px;margin:0 auto;color:var(--muted)}
+.pathways-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.pathway-card{display:flex;flex-direction:column;min-height:245px;padding:23px 21px;background:#fbfaf7;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:9px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s,border-color .2s}
+.pathway-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-top-color:var(--wine)}
+.pathway-kicker{font:700 10px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.12em;color:var(--gold)}
+.pathway-card h3{font:500 22px/1.25 "Playfair Display",Georgia,serif;color:var(--wine);margin:17px 0 10px}
+.pathway-card p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 18px}
+.pathway-link{margin-top:auto;font:600 12px "DM Sans",Arial,sans-serif;color:var(--wine)}
+.pathways-note{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px;padding:15px 18px;background:#f4efe6;border-radius:8px;color:#5c5149;font-size:13px}
+.pathways-note a{font-weight:700;text-decoration:none}
+.pathways-note a:hover{text-decoration:underline}
+@media(max-width:900px){.pathways-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.home-pathways{padding:48px 0}.pathways-grid{grid-template-columns:1fr}.pathway-card{min-height:205px}.pathways-note{align-items:flex-start;flex-direction:column}}
+/* NOBEL LITERARY SPOTLIGHT */
+.nobel-spotlight{padding:48px 0;background:#f1e7d8;border-bottom:1px solid var(--line)}
+.nobel-spotlight-inner{display:grid;grid-template-columns:minmax(210px,.72fr) minmax(0,1.5fr);gap:34px;align-items:center}
+.nobel-portrait img{display:block;width:100%;height:300px;object-fit:cover;object-position:center 30%;border:5px solid #fff;border-radius:10px;box-shadow:0 8px 25px rgba(45,30,25,.12)}
+.nobel-portrait span,.nobel-source{display:block;margin-top:8px;font:11px/1.5 "DM Sans",Arial,sans-serif;color:var(--muted)}
+.nobel-copy h2{font:500 clamp(29px,4vw,43px)/1.15 "Playfair Display",Georgia,serif;color:var(--wine);margin:9px 0 12px}
+.nobel-copy>p{max-width:720px;color:#5f554d;margin:0 0 12px}
+.nobel-copy blockquote{margin:15px 0 2px;padding-left:17px;border-left:3px solid var(--gold);font:italic 22px/1.4 "Playfair Display",Georgia,serif;color:#5a2c3b}
+.nobel-credit{font:12px Georgia,serif!important;color:var(--muted)!important}
+.nobel-link{display:inline-block;margin-top:10px;padding:11px 16px;background:var(--wine);border:1px solid var(--wine);border-radius:5px;color:#fff;text-decoration:none;font:600 13px "DM Sans",Arial,sans-serif}
+.nobel-link:hover{background:#4d1928}
+@media(max-width:650px){.nobel-spotlight{padding:36px 0}.nobel-spotlight-inner{grid-template-columns:1fr;gap:22px}.nobel-portrait img{height:270px;max-width:360px;margin:auto}.nobel-portrait span{text-align:center}}
+
+/* THE READING ROOM REVIEW — institute-owned publication */
+.rr-review{padding:52px 0;background:#07383b;color:#f7f1e6;border-top:1px solid #b28a50;border-bottom:1px solid #b28a50}
+.rr-review-inner{display:grid;grid-template-columns:minmax(170px,220px) minmax(0,1fr);gap:clamp(26px,5vw,50px);align-items:center;max-width:1040px}
+.rr-review-cover{display:block;width:100%;max-width:220px;justify-self:center;border:1px solid #c9a66a;box-shadow:0 12px 30px #0005}
+.rr-review-copy .eyebrow{color:#e2c17e}.rr-review-copy h2{font:600 clamp(28px,4vw,40px)/1.15 "Playfair Display",Georgia,serif;color:#fff;margin:10px 0}
+.rr-review-copy p{max-width:700px;color:#e1e8e5}.rr-review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.rr-review-actions a{display:inline-block;padding:11px 17px;border:1px solid #f7f1e6;border-radius:4px;background:#fff;color:#07383b;text-decoration:none;font:700 13px Arial,sans-serif}
+.rr-review-actions a.secondary{background:transparent;color:#fff}.rr-review-actions a:hover{background:#e2c17e;color:#07383b;border-color:#e2c17e}
+@media(max-width:650px){.rr-review{padding:36px 0}.rr-review-inner{grid-template-columns:1fr;text-align:center}.rr-review-cover{max-width:175px}.rr-review-actions{justify-content:center}}
+
+
+/* ADVANCED VOCABULARY CENTRE — two-column thumbnail cards */
+.gre-vocab-hub{max-width:1120px;margin:42px auto;padding:clamp(18px,3vw,34px);background:#f7f4ec;border:1px solid #dfd4bf;border-radius:18px}
+.gre-vocab-heading{text-align:center;max-width:760px;margin:0 auto 28px}
+.gre-vocab-heading h2{font:600 clamp(27px,3.5vw,39px)/1.2 Georgia,serif;color:#172943;margin:10px 0}
+.gre-vocab-heading>p{color:#5b5b56;line-height:1.65;margin:0 auto 15px}
+.gre-vocab-count{display:inline-block;padding:8px 13px;border:1px solid #c8a65e;border-radius:30px;color:#76571e;font-size:11px;font-weight:800;letter-spacing:.09em}
+.gre-vocab-count span{padding:0 5px;color:#b28a3d}
+.gre-vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.gre-vocab-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;background:#fff;border:1px solid #e3dacb;border-radius:13px;box-shadow:0 5px 16px rgba(31,39,48,.07);transition:transform .2s ease,box-shadow .2s ease}
+.gre-vocab-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,39,48,.13)}
+.gre-vocab-thumb{height:112px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;text-decoration:none!important;color:#f8e7b5!important;background:linear-gradient(120deg,#14253d,#294567)}
+.gre-vocab-thumb:before,.gre-vocab-thumb:after{content:"";position:absolute;border:1px solid rgba(230,194,119,.3);border-radius:50%;width:155px;height:155px;right:-24px;top:-88px}
+.gre-vocab-thumb:after{width:105px;height:105px;right:48px;top:56px}
+.gre-vocab-thumb-number{position:absolute;left:14px;top:12px;font-size:12px;font-weight:800;letter-spacing:.12em;color:#e8c779}
+.gre-vocab-glyph{font:500 45px/1 Georgia,serif;color:#f2d58e;text-shadow:0 2px 12px rgba(0,0,0,.2)}
+.gre-vocab-thumb-label{position:absolute;right:13px;bottom:11px;font-size:9px;font-weight:800;letter-spacing:.16em;color:rgba(255,245,220,.8)}
+.gre-thumb-multiple,.gre-thumb-gre-multiple,.gre-thumb-dictionary{background:linear-gradient(125deg,#263c56,#637b8b)}
+.gre-thumb-usage,.gre-thumb-synonyms,.gre-thumb-precision{background:linear-gradient(125deg,#49344b,#916b76)}
+.gre-thumb-error,.gre-thumb-connotation{background:linear-gradient(125deg,#56352f,#a36a50)}
+.gre-thumb-single,.gre-thumb-double,.gre-thumb-gre-double{background:linear-gradient(125deg,#173b43,#397b78)}
+.gre-thumb-analogies,.gre-thumb-context{background:linear-gradient(125deg,#27385b,#687eaa)}
+.gre-thumb-homonyms,.gre-thumb-idioms{background:linear-gradient(125deg,#4a3b27,#9b7942)}
+.gre-thumb-foreign,.gre-thumb-terms,.gre-thumb-literary{background:linear-gradient(125deg,#34334f,#77739b)}
+.gre-vocab-card-body{padding:15px 17px 17px;display:flex;flex-direction:column;flex:1}
+.gre-vocab-meta{display:flex;justify-content:space-between;gap:10px;color:#8b6b32;font-size:10px;font-weight:800;letter-spacing:.08em}
+.gre-vocab-card h3{font:700 18px/1.3 Georgia,serif;color:#172943;margin:10px 0 8px}
+.gre-vocab-card p{color:#55534e;font-size:13px;line-height:1.55;margin:0 0 15px;flex:1}
+.gre-vocab-link{align-self:flex-start;display:inline-flex;gap:9px;align-items:center;padding:9px 13px;background:#172943;color:#f3d58e!important;border:1px solid #b38b43;border-radius:6px;font-size:12px;font-weight:800;text-decoration:none!important}
+.gre-vocab-link:hover{background:#263e5e;color:#fff!important}
+@media(max-width:620px){.gre-vocab-hub{margin:26px 10px;padding:16px;border-radius:13px}.gre-vocab-grid{grid-template-columns:1fr;gap:14px}.gre-vocab-thumb{height:104px}}
+@media(prefers-reduced-motion:reduce){.gre-vocab-card{transition:none}.gre-vocab-card:hover{transform:none}}
+
+/* SHIVA Academic Challenge Vault — distinctive thumbnail gallery */
+#literature-theory-practice-centre{
+  margin-top:34px;
+  padding:clamp(20px,3.2vw,38px);
+  background:
+    radial-gradient(ellipse at 8% 0%,rgba(196,160,91,.13),transparent 34%),
+    linear-gradient(145deg,#f8f5ed 0%,#f0ebdf 100%);
+  border:1px solid #c9b88f;
+  box-shadow:0 16px 38px rgba(23,41,67,.09);
+}
+#literature-theory-practice-centre .gre-vocab-heading{margin-bottom:32px}
+#literature-theory-practice-centre .gre-vocab-heading .eyebrow{
+  color:#9a742e;font-size:10px;font-weight:900;letter-spacing:.2em
+}
+#literature-theory-practice-centre .gre-vocab-heading h2{
+  font-size:clamp(30px,4vw,44px);letter-spacing:-.025em
+}
+#literature-theory-practice-centre .gre-vocab-count{
+  background:#172943;color:#f4d895;border-color:#b38b43;
+  box-shadow:0 4px 12px rgba(23,41,67,.13)
+}
+#literature-theory-practice-centre .gre-vocab-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:20px
+}
+#literature-theory-practice-centre .gre-vocab-card{
+  position:relative;border:1px solid #d9c9a8;border-radius:15px;
+  box-shadow:0 7px 20px rgba(25,39,57,.09);
+  transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease
+}
+#literature-theory-practice-centre .gre-vocab-card:before{
+  content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:3px;
+  background:linear-gradient(90deg,#9a742e,#e6ca82,#9a742e)
+}
+#literature-theory-practice-centre .gre-vocab-card:hover{
+  transform:translateY(-6px);border-color:#b38b43;
+  box-shadow:0 16px 30px rgba(25,39,57,.16)
+}
+#literature-theory-practice-centre .gre-vocab-thumb{
+  height:164px;isolation:isolate;justify-content:flex-start;
+  background-color:#172943;background-image:
+    radial-gradient(circle at 78% 28%,rgba(235,204,139,.24) 0 2px,transparent 3px),
+    radial-gradient(circle at 78% 28%,transparent 0 42px,rgba(235,204,139,.22) 43px 44px,transparent 45px),
+    linear-gradient(135deg,#14253d,#34516d);
+}
+#literature-theory-practice-centre .gre-vocab-thumb:before{
+  width:190px;height:190px;right:-48px;top:-90px;
+  border:1px solid rgba(244,216,149,.45);box-shadow:0 0 0 14px rgba(244,216,149,.035),0 0 0 30px rgba(244,216,149,.025)
+}
+#literature-theory-practice-centre .gre-vocab-thumb:after{
+  width:115px;height:115px;right:20px;top:62px;
+  border:1px solid rgba(244,216,149,.36)
+}
+#literature-theory-practice-centre .gre-vocab-thumb-number{
+  left:17px;top:16px;padding:6px 9px;border:1px solid rgba(244,216,149,.48);
+  border-radius:4px;background:rgba(10,22,38,.28);font-size:11px
+}
+#literature-theory-practice-centre .gre-vocab-glyph{
+  position:absolute;right:27px;top:39px;font-size:66px;opacity:.9;
+  text-shadow:0 4px 22px rgba(0,0,0,.28)
+}
+#literature-theory-practice-centre .gre-vocab-thumb-label{
+  left:17px;right:auto;bottom:15px;padding:6px 9px;
+  border-left:2px solid #e7c77d;background:rgba(10,22,38,.35);
+  font-size:9px;letter-spacing:.18em
+}
+#literature-theory-practice-centre .gre-vocab-card-body{padding:17px 18px 19px}
+#literature-theory-practice-centre .gre-vocab-meta{
+  color:#96702c;font-size:9px;letter-spacing:.11em
+}
+#literature-theory-practice-centre .gre-vocab-card h3{
+  min-height:2.55em;font-size:19px;line-height:1.28
+}
+#literature-theory-practice-centre .gre-vocab-card p{
+  font-size:12.5px;line-height:1.62;color:#5a5b5c
+}
+#literature-theory-practice-centre .gre-vocab-actions{
+  display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:auto
+}
+#literature-theory-practice-centre .gre-vocab-link{
+  align-self:stretch;justify-content:space-between;padding:10px 12px;
+  border-radius:5px;font-size:10.5px;line-height:1.35
+}
+#literature-theory-practice-centre .gre-thumb-01{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#1c344d,#637f9b)}
+#literature-theory-practice-centre .gre-thumb-02{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#283b58,#85749a)}
+#literature-theory-practice-centre .gre-thumb-03{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#463047,#9b7182)}
+#literature-theory-practice-centre .gre-thumb-04{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#252b4b,#6f719c)}
+#literature-theory-practice-centre .gre-thumb-05{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#473b2a,#a58a55)}
+#literature-theory-practice-centre .gre-thumb-06{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#3d3024,#a17a42)}
+#literature-theory-practice-centre .gre-thumb-07{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#143d43,#418b82)}
+#literature-theory-practice-centre .gre-thumb-08{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#18394b,#527e91)}
+#literature-theory-practice-centre .gre-thumb-09{background-image:radial-gradient(circle at 78% 28%,rgba(235,204,139,.25) 0 2px,transparent 3px),linear-gradient(135deg,#253b32,#6f9471)}
+@media(max-width:900px){
+  #literature-theory-practice-centre .gre-vocab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+  #literature-theory-practice-centre .gre-vocab-grid{grid-template-columns:1fr}
+  #literature-theory-practice-centre .gre-vocab-thumb{height:145px}
+  #literature-theory-practice-centre .gre-vocab-card h3{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){
+  #literature-theory-practice-centre .gre-vocab-card{transition:none}
+  #literature-theory-practice-centre .gre-vocab-card:hover{transform:none}
+}
+
+/* Literature, criticism and GRE collection cards */
+#literature-theory-practice-centre{margin-top:28px}
+#literature-theory-practice-centre .gre-vocab-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+#literature-theory-practice-centre .gre-vocab-link{font-size:11px}
+#literature-theory-practice-centre .gre-thumb-01,#literature-theory-practice-centre .gre-thumb-02{background:linear-gradient(125deg,#263d56,#687f9a)}
+#literature-theory-practice-centre .gre-thumb-03,#literature-theory-practice-centre .gre-thumb-04,#literature-theory-practice-centre .gre-thumb-05{background:linear-gradient(125deg,#43354e,#817096)}
+#literature-theory-practice-centre .gre-thumb-06{background:linear-gradient(125deg,#4a3b27,#9b7942)}
+#literature-theory-practice-centre .gre-thumb-07,#literature-theory-practice-centre .gre-thumb-08,#literature-theory-practice-centre .gre-thumb-09{background:linear-gradient(125deg,#173b43,#397b78)}
+</style>
+</head>
+<body>
+<header>
+  <div class="top wrap">
+    <div class="brand-area"><a href="index.html" aria-label="Return to The Reading Room"><img src="SHIVA.png" alt="SHIVA Institute of English logo" class="brand-logo"></a><div class="brand">The Reading Room<small>SHIVA Institute of English</small></div></div>
+    <nav aria-label="Page navigation" class="colour-nav"><a href="index.html">Reading Room Home</a><a href="cat.html#cat-2026-analysis">CAT 2026 Tracker</a><a href="cat.html#cat-varc">25 VARC Solved Papers</a><a href="student-enquiry.html">Student Enquiry</a></nav>
+  </div>
+</header>
+<section class="hero"><div class="wrap"><div class="eyebrow">SHIVA Institute of English · Management Entrance Preparation</div><h1>CAT Preparation Centre</h1><p class="lead">Study materials, the CAT 2026 score and percentile tracker, and 25 CAT VARC solved-paper video lessons—now organised on one dedicated page.</p><div class="hero-actions"><a class="btn" href="#cat-2026-analysis">CAT 2026 Score Tracker ↓</a><a class="btn secondary" href="#cat-varc">VARC Solved Papers ↓</a></div></div></section>
+<!-- CAT STUDY RESOURCES -->
+<section id="cat">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Management Entrance Preparation</div>
+      <h2>CAT Study Resources</h2>
+      <p>
+        Common Admission Test – VARC, DILR and Quantitative Aptitude.
+        Access study materials, presentations, practice tests and resources.
+      </p>
+    </div>
+
+    <div class="cat-resource-list">
+      <article class="cat-resource-item">
+        <h3>CAT Study Material 1</h3>
+        <p>Study notes and learning resources.</p>
+        <p><a href="https://docs.google.com/document/d/1aDiXHnDkkzoO5Ws9wS8FIFkWVgxho5yJJCwB1-kNeu8/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Document</strong> ↗</a></p>
+      </article>
+
+      <article class="cat-resource-item">
+        <h3>CAT Presentation</h3>
+        <p>Presentation for CAT preparation.</p>
+        <p><a href="https://docs.google.com/presentation/d/1t1MAy__lO1sbagSeYeqz2j5kVOoxhUBeaSX10bqg0Z0/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Presentation</strong> ↗</a></p>
+      </article>
+
+      <article class="cat-resource-item">
+        <h3>CAT Study Material 2</h3>
+        <p>Additional study notes and resources.</p>
+        <p><a href="https://docs.google.com/document/d/19Z9W-9y3dbiloyCJadj6N7F8lX_qhcYvFKUG6dKuehY/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Document</strong> ↗</a></p>
+      </article>
+
+      <article class="cat-resource-item">
+        <h3>CAT Online Practice Test</h3>
+        <p>Attempt the online practice test.</p>
+        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdhjhidP1sPnm6oLAyOUQLPPaYz3QOsf33w0lhgW4o_ISRGrg/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener"><span class="format-tag google-form-tag">Google Form</span> <strong>Take Test</strong> ↗</a></p>
+      </article>
+
+      <article class="cat-resource-item">
+        <h3>CAT Study Material 3</h3>
+        <p>Further CAT preparation material.</p>
+        <p><a href="https://docs.google.com/document/d/1nvY7HG1MTZ9xoLwQkXxdxpx745hGAlyY4l06-5EPaEM/edit?usp=sharing" target="_blank" rel="noopener"><strong>Open Document</strong> ↗</a></p>
+      </article>
+
+      <article class="cat-resource-item">
+        <h3>CAT Resource Library</h3>
+        <p>Explore the complete collection of CAT resources.</p>
+        <p><a href="https://drive.google.com/drive/folders/1-thrkOOL-qrqcMdp76a5dYfoL3W516qJ?usp=sharing" target="_blank" rel="noopener"><strong>Open Resource Folder</strong> ↗</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* CAT resources: editorial, sequential reading layout */
+  #cat .cat-resource-list {
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  #cat .cat-resource-item {
+    display: block;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(115, 35, 55, 0.18);
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  #cat .cat-resource-item:first-child {
+    border-top: 1px solid rgba(115, 35, 55, 0.18);
+  }
+  #cat .cat-resource-item h3 {
+    margin: 0 0 7px;
+    color: var(--wine, #74243a);
+  }
+  #cat .cat-resource-item p {
+    margin: 5px 0;
+  }
+  #cat .cat-resource-item a {
+    color: var(--wine, #74243a);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  #cat .cat-resource-item a:hover {
+    color: var(--gold, #a78343);
+  }
+</style>
+
+<!-- CAT 2026 SLOT-WISE PERFORMANCE ANALYSIS -->
+<section id="cat-2026-analysis">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">CAT 2026 · Score &amp; Percentile Tracker</div>
+      <h2>CAT 2026: Slot-wise Performance Analysis</h2>
+      <p>Compare the currently available expected score ranges for Slot 1 and Slot 2. Slot 3 exam analysis is now available, including section-wise difficulty and good attempts. Percentile estimates will be added when supplied.</p>
+    </div>
+    <div class="cat26-panel">
+      <span class="cat26-status">PROVISIONAL ESTIMATES · NOT OFFICIAL</span>
+      <div class="cat26-tabs" role="tablist" aria-label="CAT 2026 analysis views">
+        <button type="button" role="tab" aria-selected="true" data-cat26="overall">Overall</button>
+        <button type="button" role="tab" aria-selected="false" data-cat26="slot1">Slot 1</button>
+        <button type="button" role="tab" aria-selected="false" data-cat26="slot2">Slot 2</button>
+        <button type="button" role="tab" aria-selected="false" data-cat26="slot3">Slot 3</button>
+      </div>
+      <div id="cat26-content" aria-live="polite">
+        <h3 style="color:var(--wine);font-weight:normal">Overall expected score comparison</h3>
+        <div class="cat26-table-wrap">
+          <table class="cat26-table">
+            <thead><tr><th>Percentile</th><th>Slot 1 score</th><th>Slot 2 score</th><th>Slot 3 score</th></tr></thead>
+            <tbody>
+              <tr><td>99.5</td><td>95–98</td><td>93–95</td><td>Awaiting data</td></tr>
+              <tr><td>99</td><td>86–88</td><td>84–86</td><td>Awaiting data</td></tr>
+              <tr><td>95</td><td>64–66</td><td>61–63</td><td>Awaiting data</td></tr>
+              <tr><td>90</td><td>54</td><td>51–53</td><td>Awaiting data</td></tr>
+              <tr><td>85</td><td>46</td><td>45</td><td>Awaiting data</td></tr>
+              <tr><td>80</td><td>42</td><td>41</td><td>Awaiting data</td></tr>
+              <tr><td>70</td><td>30</td><td>29</td><td>Awaiting data</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cat26-note">Scores are expected raw-score estimates supplied for this Reading Room analysis; they are not official CAT/IIM percentile conversions.</p>
+      </div>
+    </div>
+    <div class="cat26-grid">
+      <article><h4>Sectional analysis</h4><p class="cat26-note">Slot 2 sectional estimates are available for VARC, DILR and QA. Slot 1 and Slot 3 sectional estimates will be shown after source verification.</p></article>
+      <article><h4>Normalisation &amp; scaled scores</h4><p class="cat26-note">Slot-wise difficulty can affect normalisation. Official scaled-score details should be added only after the examination authority releases them.</p></article>
+      <article><h4>Expected IIM cut-offs</h4><p class="cat26-note">Institute-wise shortlisting depends on the official admission policy, category, section-wise thresholds and other selection components. Verified cut-off data is pending.</p></article>
+      <article><h4>How to read these estimates</h4><p class="cat26-note">Treat score bands as indicative predictions, not guaranteed outcomes. Actual percentiles depend on the complete candidate response distribution and official normalisation.</p></article>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  const root=document.getElementById("cat-2026-analysis");
+  if(!root || root.dataset.ready==="true") return;
+  root.dataset.ready="true";
+  const content=root.querySelector("#cat26-content");
+  const buttons=Array.from(root.querySelectorAll("[data-cat26]"));
+  const views={
+    overall: '<h3 style="color:var(--wine);font-weight:normal">Overall expected score comparison</h3><div class="cat26-table-wrap"><table class="cat26-table"><thead><tr><th>Percentile</th><th>Slot 1</th><th>Slot 2</th><th>Slot 3</th></tr></thead><tbody><tr><td>99.5</td><td>95–98</td><td>93–95</td><td>Awaiting data</td></tr><tr><td>99</td><td>86–88</td><td>84–86</td><td>Awaiting data</td></tr><tr><td>95</td><td>64–66</td><td>61–63</td><td>Awaiting data</td></tr><tr><td>90</td><td>54</td><td>51–53</td><td>Awaiting data</td></tr><tr><td>85</td><td>46</td><td>45</td><td>Awaiting data</td></tr><tr><td>80</td><td>42</td><td>41</td><td>Awaiting data</td></tr><tr><td>70</td><td>30</td><td>29</td><td>Awaiting data</td></tr></tbody></table></div><p class="cat26-note">Indicative expected raw-score bands, not official percentile conversions.</p>',
+    slot1: '<h3 style="color:var(--wine);font-weight:normal">Slot 1 · Overall expected score</h3><div class="cat26-table-wrap"><table class="cat26-table"><thead><tr><th>Percentile</th><th>Expected score</th></tr></thead><tbody><tr><td>99.5</td><td>95–98</td></tr><tr><td>99</td><td>86–88</td></tr><tr><td>95</td><td>64–66</td></tr><tr><td>90</td><td>54</td></tr><tr><td>85</td><td>46</td></tr><tr><td>80</td><td>42</td></tr><tr><td>70</td><td>30</td></tr></tbody></table></div><p class="cat26-note">Section-wise Slot 1 estimates, good attempts and source details have not yet been supplied.</p>',
+    slot2: '<h3 style="color:var(--wine);font-weight:normal">Slot 2 · Expected score by percentile</h3><div class="cat26-table-wrap"><table class="cat26-table"><thead><tr><th>Percentile</th><th>Overall</th><th>VARC</th><th>DILR</th><th>QA</th></tr></thead><tbody><tr><td>99.5</td><td>93–95</td><td>38–40</td><td>30–31</td><td>36–37</td></tr><tr><td>99</td><td>84–86</td><td>35–36</td><td>25–26</td><td>34</td></tr><tr><td>95</td><td>61–63</td><td>25–27</td><td>21–22</td><td>23</td></tr><tr><td>90</td><td>51–53</td><td>21</td><td>17–18</td><td>18</td></tr><tr><td>85</td><td>45</td><td>18</td><td>14</td><td>15</td></tr><tr><td>80</td><td>41</td><td>15</td><td>12–13</td><td>14</td></tr><tr><td>70</td><td>29</td><td>—</td><td>11</td><td>10</td></tr></tbody></table></div><p class="cat26-note">Slot 2 bands are reproduced from the estimate set supplied for this page. A dash means no sectional figure was supplied for that percentile.</p>',
+    slot3: "\n<h3 style=\"color:var(--wine);font-weight:normal\">CAT 2026 Slot 3 · Detailed Exam Analysis</h3>\n<p><strong>Exam session:</strong> 29 November 2026, 4:30 PM–6:30 PM · <strong>Conducting IIM:</strong> IIM Indore</p>\n<h4 style=\"color:var(--wine)\">Overall highlights</h4>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><thead><tr><th>Section</th><th>Questions</th><th>Good attempts</th><th>Difficulty</th></tr></thead><tbody>\n<tr><td>VARC</td><td>24</td><td>15–17</td><td>Moderate (tricky)</td></tr>\n<tr><td>DILR</td><td>22</td><td>10–12</td><td>Moderate</td></tr>\n<tr><td>QA</td><td>22</td><td>16–18</td><td>Easy–Moderate</td></tr>\n<tr><td><strong>Total</strong></td><td><strong>68</strong></td><td><strong>41–47</strong></td><td><strong>Moderate*</strong></td></tr>\n</tbody></table></div>\n<h4 style=\"color:var(--wine)\">VARC · 24 questions</h4>\n<p>The section contained 16 Reading Comprehension questions and 8 Verbal Ability questions. The supplied analysis identifies four RC passages, described as covering History, Liberation and Philosophy.</p>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><tbody>\n<tr><th>Parameter</th><th>Slot 3 details</th></tr>\n<tr><td>Reading Comprehension</td><td>16 questions; 4 passages</td></tr>\n<tr><td>Verbal Ability</td><td>8 questions</td></tr>\n<tr><td>Para Summary</td><td>2–3</td></tr>\n<tr><td>Para Jumbles</td><td>2–3</td></tr>\n<tr><td>Para Completion</td><td>Not given</td></tr>\n<tr><td>Odd Sentence Out</td><td>Not given; new vocabulary cloze questions reported</td></tr>\n<tr><td>TITA</td><td>To be updated</td></tr>\n<tr><td>Good attempts</td><td>15–17</td></tr>\n<tr><td>Difficulty</td><td>Moderate but tricky</td></tr>\n</tbody></table></div>\n<p class=\"cat26-note\">The supplied passage says four RC passages and lists three broad subject labels; it does not identify the subject of the fourth passage.</p>\n<h4 style=\"color:var(--wine)\">DILR · 22 questions across 5 sets</h4>\n<p>The section tested data interpretation, organisation of information and logical deductions. The source describes approximately 2–3 sets as solvable.</p>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><tbody>\n<tr><th>Parameter</th><th>Slot 3 details</th></tr>\n<tr><td>Total sets</td><td>5</td></tr>\n<tr><td>Solvable sets</td><td>2–3 (as reported)</td></tr>\n<tr><td>Set descriptions</td><td>1 chart; number of photos of places and animals; people-based missing values; rejection of papers</td></tr>\n<tr><td>Sets with 4 questions</td><td>To be updated</td></tr>\n<tr><td>Sets with 5 questions</td><td>To be updated</td></tr>\n<tr><td>TITA</td><td>To be updated</td></tr>\n<tr><td>Good attempts</td><td>10–12</td></tr>\n<tr><td>Difficulty</td><td>Moderate (narrative also describes it as moderate to difficult)</td></tr>\n</tbody></table></div>\n<h4 style=\"color:var(--wine)\">Quantitative Aptitude · 22 questions</h4>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><tbody>\n<tr><th>Topic</th><th>Question estimate</th></tr>\n<tr><td>Arithmetic</td><td>7–8</td></tr>\n<tr><td>Algebra</td><td>6–7</td></tr>\n<tr><td>Geometry</td><td>2–3</td></tr>\n<tr><td>Number System</td><td>2–3</td></tr>\n<tr><td>Modern Mathematics</td><td>1</td></tr>\n<tr><td>TITA</td><td>To be updated</td></tr>\n<tr><td>Good attempts</td><td>16–18</td></tr>\n<tr><td>Difficulty</td><td>Easy–Moderate</td></tr>\n</tbody></table></div>\n<h4 style=\"color:var(--wine)\">Difficulty level summary</h4>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><thead><tr><th>Section</th><th>Reported difficulty</th></tr></thead><tbody><tr><td>VARC</td><td>Moderate</td></tr><tr><td>DILR</td><td>Moderate</td></tr><tr><td>Quant</td><td>Easy–Moderate</td></tr><tr><td>Overall</td><td>Moderate</td></tr></tbody></table></div>\n<p class=\"cat26-note\">*The supplied conclusion separately calls the overall paper “Difficult”, which conflicts with the summary table's “Moderate” rating. Both descriptions are retained here as a source inconsistency rather than choosing one.</p>\n<h4 style=\"color:var(--wine)\">Good attempts · CAT 2025 vs CAT 2026 Slot 3</h4>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><thead><tr><th>Section</th><th>CAT 2025 Slot 3</th><th>CAT 2026 Slot 3</th></tr></thead><tbody>\n<tr><td>VARC</td><td>17–18</td><td>15–17</td></tr><tr><td>DILR</td><td>9–10</td><td>10–12</td></tr><tr><td>Quant</td><td>11–12</td><td>16–18</td></tr><tr><td><strong>Overall</strong></td><td><strong>37–40</strong></td><td><strong>41–47</strong></td></tr>\n</tbody></table></div>\n<p>Good attempts are indicative benchmarks, not guaranteed percentile requirements. Accuracy matters: correct answers carry +3, incorrect MCQs −1, and incorrect TITA responses carry no negative marking.</p>\n<h4 style=\"color:var(--wine)\">CAT 2025 vs CAT 2026 Slot 3 · Paper comparison</h4>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><thead><tr><th>Parameter</th><th>CAT 2025 Slot 3</th><th>CAT 2026 Slot 3</th></tr></thead><tbody>\n<tr><td>Total questions</td><td>68</td><td>68</td></tr><tr><td>VARC / DILR / Quant</td><td>24 / 22 / 22</td><td>24 / 22 / 22</td></tr><tr><td>RC passages</td><td>4</td><td>4</td></tr><tr><td>DILR sets</td><td>5</td><td>5</td></tr><tr><td>Total duration</td><td>120 minutes</td><td>120 minutes</td></tr><tr><td>VARC difficulty</td><td>Easy–Moderate</td><td>Moderate</td></tr><tr><td>DILR difficulty</td><td>Moderate–Difficult</td><td>Moderate</td></tr><tr><td>Quant difficulty</td><td>Moderate–Difficult</td><td>Easy–Moderate</td></tr><tr><td>Overall difficulty</td><td>Moderate–Difficult</td><td>Moderate*</td></tr>\n</tbody></table></div>\n<h4 style=\"color:var(--wine)\">CAT 2026 score vs percentile · Expected</h4>\n<div class=\"cat26-table-wrap\"><table class=\"cat26-table\"><thead><tr><th>Percentile</th><th>CAT 2025 scaled score</th><th>Expected CAT 2026 score</th></tr></thead><tbody>\n<tr><td>99.99</td><td>132.79</td><td>130–135</td></tr><tr><td>99.95</td><td>118.37</td><td>115–120</td></tr><tr><td>99.9</td><td>111.48</td><td>108–113</td></tr><tr><td>99.5</td><td>93</td><td>90–95</td></tr><tr><td>99</td><td>84.8</td><td>82–87</td></tr><tr><td>98</td><td>76</td><td>73–78</td></tr><tr><td>97</td><td>70</td><td>68–72</td></tr><tr><td>95</td><td>62.3</td><td>60–65</td></tr><tr><td>90</td><td>51.5</td><td>49–54</td></tr>\n</tbody></table></div>\n<p class=\"cat26-note\">The 2025 reference scores are attributed in the supplied material to Cracku. The 2026 figures are expected estimates, not official percentile conversions. Final percentiles use scaled scores after normalisation; estimates may change when response-sheet and candidate-performance data become available.</p>\n<p>CAT is conducted in multiple sessions, and normalisation is used to account for differences in score distributions across slots. Candidates should also check sectional cut-offs and individual institute admission policies.</p>\n<p><strong>Conclusion:</strong> Slot 3 completed the CAT 2026 examination. Use this section-wise review and the provisional score bands as an initial performance guide, then verify scores against the official response sheet and keep track of MBA application deadlines.</p>\n<p class=\"cat26-note\">Source: analysis text supplied to SHIVA Institute of English. TITA counts, detailed set-wise question counts and some topic-level details remain “to be updated” because the source did not provide them.</p>\n"
+  };
+  buttons.forEach(button=>button.addEventListener("click",()=>{
+    buttons.forEach(item=>item.setAttribute("aria-selected",String(item===button)));
+    content.innerHTML=views[button.dataset.cat26];
+  }));
+})();
+</script>
+
+<!-- SOLVED PAPERS -->
+<section id="papers">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Digital paper library</div>
+      <h2>UGC NET English Solved Papers</h2>
+      <p><a class="btn" href="ugc-net-english-previous-year-papers.html">Open the complete 64-paper catalogue · solved-paper resources and mock tests →</a> &nbsp; <a href="ugc-net-paper-2-pyq-analysis.html">Topic-wise PYQ analysis →</a></p>
+      <p>
+        The supplied collection is titled
+        <em>Question Bank: The Depth Unlimited – UGC NET English Literature</em>.
+        Its opening pages describe solved papers with answer keys for 1994–2014.
+      </p>
+    </div>
+
+    <div class="paper">
+      <div class="paper-head">
+        <h3>Solved Papers, 1994–2014</h3>
+        <a class="btn"
+           href="assets/ugc-net-english-solved-papers-1994-2014.pdf"
+           target="_blank" rel="noopener noreferrer">Open / Download PDF →</a>
+      </div>
+      <iframe
+        src="assets/ugc-net-english-solved-papers-1994-2014.pdf"
+        title="UGC NET English solved papers PDF">
+      </iframe>
+      <p style="color:var(--muted);font-size:14px">
+        If the preview does not appear on your device, use the
+        Open / Download PDF link. Verify question wording and
+        answer keys before using them in formal study material.
+      </p>
+    </div>
+
+    <div class="note">
+      <strong>Resource note:</strong>
+      This is a historical practice collection, not a substitute
+      for the current  UGC NET syllabus or examination pattern.
+      Ensure you have permission to redistribute the PDF publicly.
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE SPREADSHEET -->
+
+<style>
+.resource-bank-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.resource-bank-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;box-shadow:var(--shadow,0 8px 24px rgba(39,31,35,.05))}
+.resource-bank-card h3{margin:0 0 12px;color:var(--wine);font:600 20px/1.35 "Playfair Display",Georgia,serif}
+.resource-bank-card ul{margin:0;padding-left:20px}
+.resource-bank-card li{padding:5px 0;color:var(--muted);line-height:1.55}
+.resource-bank-card a{color:var(--accent-blue,var(--wine));text-decoration:none;font-weight:600}
+.resource-bank-card a:hover{text-decoration:underline;color:var(--wine)}
+.resource-bank-note{margin-top:20px;padding:14px 17px;background:#f1ece5;border-left:3px solid var(--gold);color:var(--muted);font-size:13px}
+@media(max-width:700px){.resource-bank-grid{grid-template-columns:1fr}.resource-bank-card{padding:18px}}
+</style>
+
+
+<!-- UGC NET ENGLISH RESOURCE BANK -->
+<section id="ugc-resource-bank">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">UGC NET English · Papers, quizzes & revision</div>
+      <h2>UGC NET English Resource Bank</h2>
+      <p>A curated collection of previous-year papers, author-based chronology challenges, literary-topic MCQs and full practice sets. Select a resource to open it in a new tab.</p>
+    </div>
+
+    <div class="resource-bank-grid">
+      <article class="resource-bank-card">
+        <h3>Previous-Year Papers</h3>
+        <ul>
+          <li><a href="https://drive.google.com/open?id=1BKoPvUKojZXA_JCGvXC67ZPXsJAsuuyEvNnyc4guW5w" target="_blank" rel="noopener noreferrer">December 2004 · UGC NET Paper II</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScS0G2jscZik7p7Ex9d60f7EBHcHPE3BURlbUJ84RgxG7AZjA/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> December 2006 · Paper II Practice</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSc7Kg8vUoGm8BlbxV5aSWRu3GWUv12c4gr1yKAhVSI_b2jkCA/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> UGC NET English Literature · Paper II</a></li>
+          <li><a href="https://forms.gle/2LfMaUsKBhzqLxbu8" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> General Paper · NET Exam Paper Set 1 (1 January 2025)</a></li>
+        </ul>
+      </article>
+
+      <article class="resource-bank-card">
+        <h3>Author-Based Chronology Challenges</h3>
+        <ul>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeHP3DV0N1IVzoYVofyC-qf35sWz7yxdxnnZSfIdvzxTC8cZw/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Raja Rao · Chronology Trap MCQs</a></li>
+          <li><a href="https://forms.gle/aLPAoUSHXZjq2x8v7" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Girish Karnad · Chronology Trap MCQs</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeFjozNbvqOzcIQviP0YA336gtdOMx5LKqUAtkBFdKjsJBrCg/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Nissim Ezekiel · Chronology Trap MCQs</a></li>
+          <li><a href="https://forms.gle/MYT52kmmE3VVhZxb7" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Amitav Ghosh · Chronology Trap MCQs</a></li>
+          <li><a href="https://forms.gle/nwLUFGPaKw4K7owr8" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Kamala Markandaya · Chronology Trap MCQs</a></li>
+          <li><a href="https://forms.gle/EtBd7TWkwUiCn8c69" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Manohar Malgonkar · Chronology Trap MCQs</a></li>
+          <li><a href="https://forms.gle/skXetgSPibn5SMiE9" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Khushwant Singh · Chronology Trap MCQs</a></li>
+          <li><a href="https://forms.gle/DQYquKzgP8UV86HP6" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Mulk Raj Anand · Chronology Trap MCQs</a></li>
+          <li><a href="https://forms.gle/kK243kqr8qaWngjMA" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> R. K. Narayan · Chronology Trap MCQs</a></li>
+        </ul>
+      </article>
+
+      <article class="resource-bank-card">
+        <h3>Literary Topics & Specialised MCQs</h3>
+        <ul>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLUHLbmcgKwzpb_7s1MWA7rxxlKk64x3PSita7T4N4vr8AWw/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> The Faerie Queene</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSenXhi-YIKxU9lFVeQp1plhRxdLOWuTOatg_v9UFHSwLjLqYQ/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Maya Angelou · UGC NET MCQs</a></li>
+          <li><a href="https://forms.gle/23cySPTgP7gKMgoA9" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Diasporic Literature · NET-Level MCQs</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdN_c3qpuisNeuUQTciOJoTFr65gtKOhZ5OqryrEdSlzfhHBw/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Diasporic Writers</a></li>
+          <li><a href="https://forms.gle/u1gJpfUEZaYku7YB6" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> The Touchstone Method</a></li>
+          <li><a href="https://forms.gle/1zfXsg45o7SqjK5K8" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Vorticism</a></li>
+          <li><a href="https://forms.gle/C4qc57DVKxcJUUbk8" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> She Stoops to Conquer · UGC NET MCQs</a></li>
+          <li><a href="https://forms.gle/FcR31V1MbrV5krGX6" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Concise Study Notes for Writers</a></li>
+          <li><a href="https://forms.gle/QrZx7sKsHDTsrnvP8" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Bible Translations · MCQs 1–50</a></li>
+          <li><a href="https://forms.gle/uNhYQENMW5gRCjat6" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Romanticism · Wordsworth and S. T. Coleridge</a></li>
+        </ul>
+      </article>
+
+      <article class="resource-bank-card">
+        <h3>Chronology, Literary History & Comprehensive Practice</h3>
+        <ul>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScspOZIBVyf0bfzHN0tbOfw9GdqjZZwriZFU4EAvi8mrRBBxQ/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Complete Chronology of Works (1935–2015)</a></li>
+          <li><a href="https://forms.gle/2xHW1NMRLkef9fHB6" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> British Literature · 100 MCQs (PYQ Pattern)</a></li>
+          <li><a href="https://forms.gle/srUbR3gmbS6cfjSg8" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> British Literature · Chronology MCQs</a></li>
+          <li><a href="https://forms.gle/YZwJPMVjN2H3cmDQA" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Match the Literary Period with the Year</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScP7JRm7w5igZvvjGPyotGmTimdU-9Omz4t8jtJYzCcsEK7EA/viewform?usp=sharing&amp;ouid=113617869607316237540" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> UGC NET 2026 · Goal Practice</a></li>
+          <li><a href="https://forms.gle/RGv1FdfeJ1bKUDFs9" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> English NET 2026</a></li>
+          <li><a href="https://forms.gle/jSiZ15RxJJ9V8tWJ9" target="_blank" rel="noopener noreferrer"><span class="format-tag google-form-tag">Google Form</span> Additional Literary Practice Quiz</a></li>
+        </ul>
+      </article>
+    </div>
+    <p class="resource-bank-note">These links open external Google Drive or Google Forms resources. Availability and access permissions are controlled by their respective owners.</p>
+  </div>
+</section>
+
+<section id="spreadsheet">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Additional study resource</div>
+      <h2>UGC NET English Study Spreadsheet</h2>
+      <p>Access this supplementary Google Sheets resource for your preparation.</p>
+    </div>
+
+    <div class="paper">
+      <div class="paper-head">
+        <h3>Study and Revision Spreadsheet</h3>
+        <a class="btn"
+           href="https://docs.google.com/spreadsheets/d/1psn5DBQQBodxdk6WLIdfqxmb8zzZLj3lO3p2z4GJpwE/edit?gid=1231975242#gid=1231975242"
+           target="_blank" rel="noopener noreferrer">Open Google Spreadsheet ↗</a>
+      </div>
+      <p style="color:var(--muted);font-size:14px;margin-top:15px">
+        Access depends on the Google Sheet's sharing permissions.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- VIDEO CLASSROOM -->
+
+<section id="videos">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow eyebrow-brand">
+        <img src="SHIVA.png" alt="SHIVA logo" class="eyebrow-logo">
+        <span>SHIVA Institute of English</span>
+      </div>
+
+      <h2>English Literature Video Classroom</h2>
+      <p>
+        Explore video lectures, literary explanations and discussions
+        on poetry, prose, drama and literary criticism.
+      </p>
+    </div>
+
+    <style>
+      #videos .video-carousel {
+        width: 100%;
+        overflow: hidden;
+        padding: 10px 0 20px;
+      }
+
+      #videos .video-track {
+        display: flex;
+        width: max-content;
+        animation: videoRolling 35s linear infinite;
+      }
+
+      #videos .video-carousel:hover .video-track {
+        animation-play-state: paused;
+      }
+
+      #videos .video-grid {
+        display: flex;
+        flex-shrink: 0;
+        gap: 22px;
+        padding-right: 22px;
+      }
+
+      #videos .video-card {
+        flex: 0 0 320px;
+        width: 320px;
+        background: #fff;
+        border: 1px solid #e8dfd2;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 3px 12px rgba(0,0,0,.06);
+      }
+
+      #videos .video-thumb {
+        display: block;
+        position: relative;
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+        background: #3c2430;
+      }
+
+      #videos .video-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform .3s ease;
+      }
+
+      #videos .video-thumb:hover img {
+        transform: scale(1.05);
+      }
+
+      #videos .play-icon {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 54px;
+        height: 38px;
+        border-radius: 10px;
+        background: #c62828;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+      }
+
+      #videos .video-placeholder {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        background: linear-gradient(135deg, #482536, #9b6b43);
+      }
+
+      #videos .video-placeholder span {
+        font-size: 38px;
+        margin-bottom: 8px;
+      }
+
+      #videos .video-info {
+        padding: 16px;
+      }
+
+      #videos .video-info h3 {
+        margin: 0 0 8px;
+        font-size: 18px;
+      }
+
+      #videos .video-info p {
+        margin: 0 0 14px;
+        font-size: 14px;
+      }
+
+      #videos .video-info .btn {
+        display: inline-block;
+      }
+
+      @keyframes videoRolling {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+
+      @media (max-width: 550px) {
+        #videos .video-card {
+          flex-basis: 270px;
+          width: 270px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #videos .video-track {
+          animation: none;
+        }
+      }
+    </style>
+
+    <div class="video-carousel" role="group" tabindex="0" aria-label="English literature videos; scroll horizontally">
+      <div class="video-track">
+
+        <!-- UNIQUE LITERATURE VIDEO CARDS -->
+
+        <div class="video-grid">
+
+          <article class="video-card">
+            <a class="video-thumb"
+               href="video-classroom.html"
+               aria-label="Open featured video in the SHIVA Video Classroom">
+              <img src="https://img.youtube.com/vi/24xTuh5dYV4/hqdefault.jpg"
+                   alt="Featured SHIVA Institute of English YouTube lesson" width="480" height="360" loading="lazy">
+              <span class="play-icon">▶</span>
+            </a>
+            <div class="video-info">
+              <h3>Featured Lesson · Video Classroom</h3>
+              <p>Open the selected existing YouTube video in the Reading Room player.</p>
+              <a class="btn" href="video-classroom.html">Watch in Video Classroom →</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <a class="video-thumb"
+               href="https://www.youtube.com/watch?v=zGGJOO9zNsA"
+               target="_blank" rel="noopener noreferrer">
+              <img src="https://img.youtube.com/vi/zGGJOO9zNsA/hqdefault.jpg"
+                   alt="Abisara The Tryst by Rabindranath Tagore" width="480" height="360" loading="lazy">
+              <span class="play-icon">▶</span>
+            </a>
+            <div class="video-info">
+              <h3>01. Abisara (The Tryst)</h3>
+              <p><strong>Rabindranath Tagore</strong><br>
+              Detailed Explanation &amp; Discussion</p>
+              <a class="btn" href="https://www.youtube.com/watch?v=zGGJOO9zNsA"
+                 target="_blank" rel="noopener noreferrer">Watch Video ↗</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <a class="video-thumb"
+               href="https://www.youtube.com/watch?v=b_McfKICOyY"
+               target="_blank" rel="noopener noreferrer">
+              <img src="https://img.youtube.com/vi/b_McfKICOyY/hqdefault.jpg"
+                   alt="Blood Knot by Athol Fugard" width="480" height="360" loading="lazy">
+              <span class="play-icon">▶</span>
+            </a>
+            <div class="video-info">
+              <h3>02. Blood Knot</h3>
+              <p><strong>Athol Fugard</strong><br>
+              Discussion of the Play</p>
+              <a class="btn" href="https://www.youtube.com/watch?v=b_McfKICOyY"
+                 target="_blank" rel="noopener noreferrer">Watch Video ↗</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <a class="video-thumb"
+               href="https://www.youtube.com/playlist?list=PLfdgd6Oj2EWHHkZeytT2VPT9wIyLiko7y"
+               target="_blank" rel="noopener noreferrer">
+              <div class="video-placeholder">
+                <span>▶</span>
+                <strong>BLOOD KNOT</strong>
+                <small>Complete Video Series</small>
+              </div>
+              <span class="play-icon">▶</span>
+            </a>
+            <div class="video-info">
+              <h3>03. Blood Knot – Complete Series</h3>
+              <p>Watch the complete video series and select individual episodes.</p>
+              <a class="btn"
+                 href="https://www.youtube.com/playlist?list=PLfdgd6Oj2EWHHkZeytT2VPT9wIyLiko7y"
+                 target="_blank" rel="noopener noreferrer">Open Playlist ↗</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <a class="video-thumb"
+               href="https://www.youtube.com/@TheSibabrata"
+               target="_blank" rel="noopener noreferrer">
+              <div class="video-placeholder">
+                <span>▶</span>
+                <strong>THE SIBABRATA</strong>
+                <small>YouTube Video Library</small>
+              </div>
+              <span class="play-icon">▶</span>
+            </a>
+            <div class="video-info">
+              <h3>04. The Sibabrata – Video Library</h3>
+              <p>Explore more lectures from the Teach &amp; Thrive channel.</p>
+              <a class="btn" href="https://www.youtube.com/@TheSibabrata"
+                 target="_blank" rel="noopener noreferrer">Visit Channel ↗</a>
+            </div>
+          </article>
+
+        </div>
+
+              </div>
+    </div>
+
+    <div class="note">
+      <strong>Learning suggestion:</strong>
+      Watch each lecture carefully, make notes on literary concepts
+      and characters, and revise the important points before
+      attempting UGC NET questions.
+    </div>
+
+  </div>
+</section>
+
+
+<style>
+/* Accessible, non-looping video galleries: each lesson exists exactly once. */
+#videos .video-carousel,#cat-varc .video-row{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#b38a45 #f4eee4;scroll-padding-inline:12px}
+#videos .video-track,#cat-varc .video-track,#cat-varc .video-track.reverse{display:flex;width:max-content;gap:20px;animation:none;transform:none}
+#videos .video-grid,#cat-varc .video-group{display:flex;width:max-content;flex-shrink:0;gap:20px}
+#videos .video-carousel:focus-visible,#cat-varc .video-row:focus-visible{outline:2px solid #b38a45;outline-offset:3px}
+#cat-varc .video-row{padding:6px 2px 12px}
+#cat-varc .video-row:hover .video-track{animation:none}
+</style>
+<!-- CAT VARC SOLVED PAPERS -->
+<section id="cat-varc">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">CAT 2026 Preparation | VARC</div>
+      <h2>CAT VARC English Solved Papers</h2>
+      <p>
+        Watch video solutions, understand reading comprehension,
+        verbal ability and English language questions.
+        Practise with solved CAT questions and explanations.
+      </p>
+    </div>
+     
+<style>
+  #cat-varc .cat-video-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+    overflow: hidden;
+    padding: 10px 0 20px;
+  }
+
+  #cat-varc .video-row {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  #cat-varc .video-track {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    animation: catVideoLeft 45s linear infinite;
+  }
+
+  #cat-varc .video-track.reverse {
+    animation-name: catVideoRight;
+  }
+
+  #cat-varc .video-group {
+    display: flex;
+    flex-shrink: 0;
+    gap: 20px;
+    width: max-content;
+  }
+
+  #cat-varc .video-card {
+    flex: 0 0 280px;
+    width: 280px;
+    background: #fff;
+    border: 1px solid #e8dfd2;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,.06);
+  }
+
+  #cat-varc .video-thumb {
+    display: block;
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #482536;
+  }
+
+  #cat-varc .video-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .3s ease;
+  }
+
+  #cat-varc .video-thumb:hover img {
+    transform: scale(1.05);
+  }
+
+  #cat-varc .play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 54px;
+    height: 38px;
+    border-radius: 10px;
+    background: #c62828;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+
+  #cat-varc .video-info {
+    padding: 15px;
+  }
+
+  #cat-varc .video-info h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+  }
+
+  #cat-varc .video-info p {
+    font-size: 14px;
+    margin: 0 0 12px;
+  }
+
+  #cat-varc .video-row:hover .video-track {
+    animation-play-state: paused;
+  }
+
+  @keyframes catVideoLeft {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  @keyframes catVideoRight {
+    from { transform: translateX(-50%); }
+    to { transform: translateX(0); }
+  }
+
+  @media (max-width: 550px) {
+    #cat-varc .video-card {
+      flex-basis: 245px;
+      width: 245px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #cat-varc .video-track {
+      animation: none;
+    }
+  }
+  /* CAT PREVIOUS PAPERS NAVIGATION */
+.colour-nav .nav-cat {
+  color: #bd9655 !important;
+  font-weight: bold;
+}
+  /* CENTRE ACADEMIC GALLERY HEADINGS */
+.gallery-category {
+  display: block;
+  width: 100%;
+  text-align: center;
+  color: var(--wine);
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  margin: 35px auto 22px;
+}
+</style>
+
+    <div class="cat-video-rows" id="catVideoRows">
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=24xTuh5dYV4" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/24xTuh5dYV4/hqdefault.jpg" alt="CAT VARC Solved Paper 1" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 01</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=pCylKYy5gyo" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/pCylKYy5gyo/hqdefault.jpg" alt="CAT VARC Solved Paper 2" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 02</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=4bXiGsuvcp4" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/4bXiGsuvcp4/hqdefault.jpg" alt="CAT VARC Solved Paper 3" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 03</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=sevm0S9CWWY" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/sevm0S9CWWY/hqdefault.jpg" alt="CAT VARC Solved Paper 4" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 04</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=irXEbiT3hXU" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/irXEbiT3hXU/hqdefault.jpg" alt="CAT VARC Solved Paper 5" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 05</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=hi5grQ1X4mw" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/hi5grQ1X4mw/hqdefault.jpg" alt="CAT VARC Solved Paper 6" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 06</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=dAuCTe2KI-g" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/dAuCTe2KI-g/hqdefault.jpg" alt="CAT VARC Solved Paper 7" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 07</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=mAZIYVg1-Zg" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/mAZIYVg1-Zg/hqdefault.jpg" alt="CAT VARC Solved Paper 8" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 08</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=0P4U6aQAT70" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/0P4U6aQAT70/hqdefault.jpg" alt="CAT VARC Solved Paper 9" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 09</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=_G1f1S6x6UI" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/_G1f1S6x6UI/hqdefault.jpg" alt="CAT VARC Solved Paper 10" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 10</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=TS3FZhbU7_Q" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/TS3FZhbU7_Q/hqdefault.jpg" alt="CAT VARC Solved Paper 11" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 11</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=-tb5-5SPI84" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/-tb5-5SPI84/hqdefault.jpg" alt="CAT VARC Solved Paper 12" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 12</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=fWKX-bPcnhY" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/fWKX-bPcnhY/hqdefault.jpg" alt="CAT VARC Solved Paper 13" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 13</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=TXXyyHwWBLc" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/TXXyyHwWBLc/hqdefault.jpg" alt="CAT VARC Solved Paper 14" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 14</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=J__gLG_xYi4" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/J__gLG_xYi4/hqdefault.jpg" alt="CAT VARC Solved Paper 15" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 15</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=NkKivFOSEfQ" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/NkKivFOSEfQ/hqdefault.jpg" alt="CAT VARC Solved Paper 16" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 16</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=89iydCq0DSc" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/89iydCq0DSc/hqdefault.jpg" alt="CAT VARC Solved Paper 17" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 17</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=8Ir0bX3s_NI" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/8Ir0bX3s_NI/hqdefault.jpg" alt="CAT VARC Solved Paper 18" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 18</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=75tBHz7uFdE" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/75tBHz7uFdE/hqdefault.jpg" alt="CAT VARC Solved Paper 19" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 19</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=Re0-J6-6ZSM" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/Re0-J6-6ZSM/hqdefault.jpg" alt="CAT VARC Solved Paper 20" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 20</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=sxKiCQHPqpg" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/sxKiCQHPqpg/hqdefault.jpg" alt="CAT VARC Solved Paper 21" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 21</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=bWhoTq5FPH0" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/bWhoTq5FPH0/hqdefault.jpg" alt="CAT VARC Solved Paper 22" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 22</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=HlM_SoSUJGc" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/HlM_SoSUJGc/hqdefault.jpg" alt="CAT VARC Solved Paper 23" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 23</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=gYsp_oFSLo4" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/gYsp_oFSLo4/hqdefault.jpg" alt="CAT VARC Solved Paper 24" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 24</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+      <article class="video-card">
+        <a class="video-thumb" href="https://www.youtube.com/watch?v=VQmDfVR0yII" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/VQmDfVR0yII/hqdefault.jpg" alt="CAT VARC Solved Paper 25" width="480" height="360" loading="lazy">
+          <span class="play-icon">▶</span>
+        </a>
+        <div class="video-info"><h3>CAT VARC Solved Paper 25</h3><p>Video Solution and Explanation</p></div>
+      </article>
+
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    const container = document.getElementById("catVideoRows");
+    if (!container || container.dataset.ready === "true") return;
+
+    const cards = Array.from(container.querySelectorAll(":scope > .video-card"));
+    if (cards.length !== 25) return;
+
+    container.dataset.ready = "true";
+
+    const groups = [
+      cards.slice(0, 7),
+      cards.slice(7, 13),
+      cards.slice(13, 19),
+      cards.slice(19, 25)
+    ];
+
+    groups.forEach((groupCards, index) => {
+      const row = document.createElement("div");
+      row.className = "video-row";
+
+      const track = document.createElement("div");
+      track.className = "video-track";
+      if (index % 2 === 1) track.classList.add("reverse");
+
+      const firstGroup = document.createElement("div");
+      firstGroup.className = "video-group";
+      groupCards.forEach(card => firstGroup.appendChild(card));
+
+      // Keep only the original cards. Horizontal scrolling replaces the
+      // visual loop, so no duplicate links or hidden interactive content exist.
+      row.tabIndex = 0;
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", "CAT VARC solved papers " +
+        String(index === 0 ? 1 : index === 1 ? 8 : index === 2 ? 14 : 20).padStart(2, "0") +
+        " to " + [7, 13, 19, 25][index] + "; scroll horizontally");
+      track.appendChild(firstGroup);
+      row.appendChild(track);
+      container.appendChild(row);
+    });
+  })();
+  </script>
+
+</section>
+
+
+
+<footer><div class="wrap"><p><strong>SHIVA Institute of English · The Reading Room</strong></p><p><a href="index.html" style="color:#f7f1e6">Return to the English Literature Reading Room</a></p></div></footer>
+</body>
+</html>
