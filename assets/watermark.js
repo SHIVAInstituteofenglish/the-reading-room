@@ -99,10 +99,10 @@
           if (node.classList.contains("correct") || node.classList.contains("wrong") ||
               node.classList.contains("good") || node.classList.contains("bad")) return;
           var color = window.getComputedStyle(node).backgroundColor;
-          var match = color.match(/^rgba?\\(\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)$/i);
-          if (!match) return;
-          var red = Number(match[1]), green = Number(match[2]), blue = Number(match[3]);
-          var alpha = match[4] === undefined ? 1 : Number(match[4]);
+          var parts = color.slice(color.indexOf("(") + 1, color.lastIndexOf(")")).split(",");
+          if (parts.length < 3) return;
+          var red = Number(parts[0]), green = Number(parts[1]), blue = Number(parts[2]);
+          var alpha = parts.length < 4 ? 1 : Number(parts[3]);
           if (alpha < 0.98 || red < 235 || green < 235 || blue < 235) return;
           node.style.setProperty("--shiva-watermark-surface-bg",
             "rgba(" + red + "," + green + "," + blue + ",0.86)");
