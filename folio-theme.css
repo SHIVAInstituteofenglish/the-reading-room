@@ -1,0 +1,93 @@
+/* SHIVA Reading Room · Folio additive theme
+   Loaded after the site's base styles. This file does not alter document URLs. */
+:root{
+  --folio-teal:#1f4d57;
+  --folio-teal-deep:#183e47;
+  --folio-sage:#eef2ec;
+  --folio-ivory:#f6f8f4;
+  --folio-paper:#fff;
+  --folio-ink:#263538;
+  --folio-muted:#667477;
+  --folio-line:#d8e1da;
+  --folio-gold:#b18b51;
+}
+body{background:var(--folio-sage);color:var(--folio-ink)}
+.folio-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:12px!important;
+  align-items:stretch;
+}
+.folio-grid>*{
+  min-width:0;
+  border:1px solid var(--folio-line)!important;
+  border-radius:10px!important;
+  background:var(--folio-paper)!important;
+  box-shadow:0 3px 13px rgba(31,77,87,.045);
+}
+.folio-feature-card{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:14px!important;
+  align-items:stretch;
+  padding:18px;
+  border:1px solid var(--folio-line);
+  border-radius:13px;
+  background:var(--folio-ivory);
+}
+.folio-feature-card>*{min-width:0}
+.folio-toc{list-style:none;padding-left:0}
+.folio-toc li{
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+  padding:7px 0;
+  border-bottom:1px dotted #bdcbc3;
+}
+.folio-toc li:after{
+  content:"";
+  flex:1;
+  order:1;
+  min-width:10px;
+  border-bottom:1px dotted #bdcbc3;
+  transform:translateY(-4px);
+}
+.folio-toc li>a{order:0;color:var(--folio-teal);text-decoration:none}
+.folio-toc li>a:hover{text-decoration:underline;text-underline-offset:3px}
+.folio-toc .new,.folio-toc em{order:2;color:var(--folio-gold);font-size:.86em;white-space:nowrap}
+.folio-toc .count,.folio-toc small{order:2;color:var(--folio-muted);white-space:nowrap}
+.resource-directory-column,.recent-resource,.nobel-mini-card{
+  border-color:var(--folio-line)!important;
+  box-shadow:0 4px 16px rgba(31,77,87,.05)!important;
+}
+.resource-directory-column h3,.recent-resource h4{color:var(--folio-teal)}
+/* Directory page: its existing searchable folder and document links remain intact. */
+#directory.folio-toc .folder{border-color:var(--folio-line)}
+#directory.folio-toc .folder h2{color:var(--folio-teal)}
+#directory.folio-toc .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#directory.folio-toc .page-link{
+  display:flex;flex-direction:column;gap:5px;
+  min-width:0;padding:12px 14px;
+  border:1px solid var(--folio-line);border-radius:8px;
+  background:#fff;color:var(--folio-teal);
+  text-decoration:none;
+}
+#directory.folio-toc .page-link span{
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:15px;line-height:1.35;color:var(--folio-teal);
+  border-bottom:1px dotted #bdcbc3;padding-bottom:5px;
+}
+#directory.folio-toc .page-link small{color:var(--folio-muted);font-size:10px;overflow-wrap:anywhere}
+#directory.folio-toc .page-link:hover{border-color:var(--folio-gold);background:var(--folio-ivory)}
+@media(min-width:1000px){
+  .folio-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .folio-feature-card{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+}
+@media(max-width:700px){
+  .folio-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .folio-feature-card{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:12px;gap:9px!important}
+  #directory.folio-toc .links{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:380px){
+  #directory.folio-toc .links{grid-template-columns:1fr}
+}
