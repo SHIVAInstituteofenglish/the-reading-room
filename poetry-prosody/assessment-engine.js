@@ -17,5 +17,15 @@ $('#submit-open').addEventListener('click',()=>$('#submit-dialog').hidden=false)
 $('#cancel-submit').addEventListener('click',()=>$('#submit-dialog').hidden=true);
 $('#confirm-submit').addEventListener('click',()=>submit(false));
 $('#retake').addEventListener('click',()=>location.reload());
+function setReviewFilter(incorrectOnly){
+ const items=$('#review .review-item');let shown=0;
+ items.forEach((item,i)=>{const isIncorrect=state.answers[i]===null||state.answers[i]!==bank[i].a;item.hidden=incorrectOnly&&!isIncorrect;if(!item.hidden)shown++;});
+ $('#review-filter-status').textContent=incorrectOnly?'Showing '+shown+' incorrect or unanswered question(s).':'Showing all '+items.length+' questions.';
+ $('#review-all').classList.toggle('primary',!incorrectOnly);
+ $('#review-incorrect').classList.toggle('primary',incorrectOnly);
+}
+$('#review-all').addEventListener('click',()=>setReviewFilter(false));
+$('#review-incorrect').addEventListener('click',()=>setReviewFilter(true));
+
 $('#timer').textContent=fmt(state.remaining);render();tick=setInterval(()=>{if(state.submitted)return;state.remaining--;$('#timer').textContent=fmt(Math.max(0,state.remaining));if(state.remaining<=300)$('#timer-wrap').classList.add('urgent');if(state.remaining<=0)submit(true);},1000);
 })();
