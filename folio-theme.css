@@ -45,14 +45,14 @@ body{background:var(--folio-sage);color:var(--folio-ink)}
   align-items:baseline;
   gap:8px;
   padding:7px 0;
-  border-bottom:1px dotted #bdcbc3;
+  border-bottom:1px dotted var(--folio-line);
 }
 .folio-toc li:after{
   content:"";
   flex:1;
   order:1;
   min-width:10px;
-  border-bottom:1px dotted #bdcbc3;
+  border-bottom:1px dotted var(--folio-line);
   transform:translateY(-4px);
 }
 .folio-toc li>a{order:0;color:var(--folio-teal);text-decoration:none}
@@ -78,7 +78,7 @@ body{background:var(--folio-sage);color:var(--folio-ink)}
 #directory.folio-toc .page-link span{
   font-family:"Playfair Display",Georgia,serif;
   font-size:15px;line-height:1.35;color:var(--folio-teal);
-  border-bottom:1px dotted #bdcbc3;padding-bottom:5px;
+  border-bottom:1px dotted var(--folio-line);padding-bottom:5px;
 }
 #directory.folio-toc .page-link small{color:var(--folio-muted);font-size:10px;overflow-wrap:anywhere}
 #directory.folio-toc .page-link:hover{border-color:var(--folio-gold);background:var(--folio-ivory)}
