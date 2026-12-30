@@ -9,7 +9,7 @@
       ? script.src
       : new URL("assets/watermark.js", document.baseURI).href;
     // Reuse the verified SHIVA logo already present in the repository.
-    var logoUrl = new URL("../SHIVA.png", scriptUrl).href;
+    var logoUrl = new URL("../assets/shiva-logo-watermark.svg", scriptUrl).href;
 
     var style = document.createElement("style");
     style.id = "shiva-watermark-style";
