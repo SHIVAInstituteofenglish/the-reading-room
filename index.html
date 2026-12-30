@@ -3175,10 +3175,10 @@ render();
       }
     </style>
 
-    <div class="video-carousel">
+    <div class="video-carousel" role="group" tabindex="0" aria-label="English literature videos; scroll horizontally">
       <div class="video-track">
 
-        <!-- ORIGINAL FOUR VIDEO CARDS -->
+        <!-- UNIQUE LITERATURE VIDEO CARDS -->
 
         <div class="video-grid">
 
@@ -3272,76 +3272,7 @@ render();
 
         </div>
 
-        <!-- DUPLICATE FOUR CARDS FOR SEAMLESS LOOP -->
-
-        <div class="video-grid" aria-hidden="true">
-
-          <article class="video-card">
-            <a class="video-thumb" href="https://www.youtube.com/watch?v=zGGJOO9zNsA"
-               tabindex="-1">
-              <img src="https://img.youtube.com/vi/zGGJOO9zNsA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
-              <span class="play-icon">▶</span>
-            </a>
-            <div class="video-info">
-              <h3>01. Abisara (The Tryst)</h3>
-              <p><strong>Rabindranath Tagore</strong><br>
-              Detailed Explanation &amp; Discussion</p>
-              <span class="btn">Watch Video</span>
-            </div>
-          </article>
-
-          <article class="video-card">
-            <a class="video-thumb" href="https://www.youtube.com/watch?v=b_McfKICOyY"
-               tabindex="-1">
-              <img src="https://img.youtube.com/vi/b_McfKICOyY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
-              <span class="play-icon">▶</span>
-            </a>
-            <div class="video-info">
-              <h3>02. Blood Knot</h3>
-              <p><strong>Athol Fugard</strong><br>
-              Discussion of the Play</p>
-              <span class="btn">Watch Video</span>
-            </div>
-          </article>
-
-          <article class="video-card">
-            <a class="video-thumb"
-               href="https://www.youtube.com/playlist?list=PLfdgd6Oj2EWHHkZeytT2VPT9wIyLiko7y"
-               tabindex="-1">
-              <div class="video-placeholder">
-                <span>▶</span>
-                <strong>BLOOD KNOT</strong>
-                <small>Complete Video Series</small>
               </div>
-              <span class="play-icon">▶</span>
-            </a>
-            <div class="video-info">
-              <h3>03. Blood Knot – Complete Series</h3>
-              <p>Watch the complete video series and select individual episodes.</p>
-              <span class="btn">Open Playlist</span>
-            </div>
-          </article>
-
-          <article class="video-card">
-            <a class="video-thumb" href="https://www.youtube.com/@TheSibabrata"
-               tabindex="-1">
-              <div class="video-placeholder">
-                <span>▶</span>
-                <strong>THE SIBABRATA</strong>
-                <small>YouTube Video Library</small>
-              </div>
-              <span class="play-icon">▶</span>
-            </a>
-            <div class="video-info">
-              <h3>04. The Sibabrata – Video Library</h3>
-              <p>Explore more lectures from the Teach &amp; Thrive channel.</p>
-              <span class="btn">Visit Channel</span>
-            </div>
-          </article>
-
-        </div>
-
-      </div>
     </div>
 
     <div class="note">
@@ -3355,6 +3286,15 @@ render();
 </section>
 
 
+<style>
+/* Accessible, non-looping video galleries: each lesson exists exactly once. */
+#videos .video-carousel,#cat-varc .video-row{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#b38a45 #f4eee4;scroll-padding-inline:12px}
+#videos .video-track,#cat-varc .video-track,#cat-varc .video-track.reverse{display:flex;width:max-content;gap:20px;animation:none;transform:none}
+#videos .video-grid,#cat-varc .video-group{display:flex;width:max-content;flex-shrink:0;gap:20px}
+#videos .video-carousel:focus-visible,#cat-varc .video-row:focus-visible{outline:2px solid #b38a45;outline-offset:3px}
+#cat-varc .video-row{padding:6px 2px 12px}
+#cat-varc .video-row:hover .video-track{animation:none}
+</style>
 <!-- CAT VARC SOLVED PAPERS -->
 <section id="cat-varc">
   <div class="wrap">
@@ -3707,8 +3647,6 @@ render();
         <div class="video-info"><h3>CAT VARC Solved Paper 25</h3><p>Video Solution and Explanation</p></div>
       </article>
 
-   </article>
-
     </div>
   </div>
 
@@ -3741,14 +3679,14 @@ render();
       firstGroup.className = "video-group";
       groupCards.forEach(card => firstGroup.appendChild(card));
 
-      const secondGroup = firstGroup.cloneNode(true);
-      secondGroup.setAttribute("aria-hidden", "true");
-      secondGroup.querySelectorAll("a").forEach(link => {
-        link.setAttribute("tabindex", "-1");
-      });
-
+      // Keep only the original cards. Horizontal scrolling replaces the
+      // visual loop, so no duplicate links or hidden interactive content exist.
+      row.tabIndex = 0;
+      row.setAttribute("role", "group");
+      row.setAttribute("aria-label", "CAT VARC solved papers " +
+        String(index === 0 ? 1 : index === 1 ? 8 : index === 2 ? 14 : 20).padStart(2, "0") +
+        " to " + [7, 13, 19, 25][index] + "; scroll horizontally");
       track.appendChild(firstGroup);
-      track.appendChild(secondGroup);
       row.appendChild(track);
       container.appendChild(row);
     });
