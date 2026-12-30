@@ -19,11 +19,11 @@ STALE_UI_EXACT = {
     "search results", "clear search", "loading", "loading...",
 }
 STALE_COUNT_PATTERNS = (
-    re.compile(r"^\d[\d,]*(?:\\+)?\s+pages?(?:\s+indexed)?$", re.I),
+    re.compile(r"^\d[\d,]*(?:\+)?\s+pages?(?:\s+indexed)?$", re.I),
     re.compile(r"^\d[\d,]*\s+pages?\s+and\s+subpages\s+listed$", re.I),
 )
 STALE_COPY_PATTERNS = (
-    re.compile(r"\b2,900\\+\s+pages?\b", re.I),
+    re.compile(r"\b2,900\+\s+pages?\b", re.I),
     re.compile(r"\b3,236\s+pages?(?:\s+indexed)?\b", re.I),
 )
 
