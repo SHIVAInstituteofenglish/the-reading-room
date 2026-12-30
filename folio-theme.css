@@ -211,3 +211,25 @@ body{background:var(--folio-sage);color:var(--folio-ink)}
   .folio-pill { align-self: flex-start; }
 }
 
+/* CORE SUBJECTS · two-column academic pathway cards */
+.folio-core-subjects{padding:clamp(30px,5vw,54px) 0;background:var(--folio-sage);border-bottom:1px solid var(--folio-line)}
+.folio-core-intro{max-width:780px;margin:0 auto 22px;text-align:center}
+.folio-core-intro h2{margin:7px 0 9px;color:var(--folio-teal);font-family:"Playfair Display",Georgia,serif;font-size:clamp(25px,3vw,34px)}
+.folio-core-intro p{margin:0;color:var(--folio-muted);font-size:14px}
+.folio-core-grid.folio-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.folio-core-grid.folio-grid>*{background:var(--folio-card)!important}
+.folio-core-card{display:flex;align-items:center;gap:14px;min-width:0;padding:17px 18px;color:var(--folio-ink)!important;text-decoration:none!important;transition:border-color .18s,transform .18s,box-shadow .18s}
+.folio-core-card:hover,.folio-core-card:focus-visible{border-color:var(--folio-accent)!important;transform:translateY(-2px);box-shadow:0 7px 18px rgba(19,44,32,.09);outline:2px solid color-mix(in srgb,var(--folio-accent) 35%,transparent);outline-offset:2px}
+.folio-core-number{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:50%;background:var(--folio-sage);color:var(--folio-teal);font:700 12px "DM Sans",Arial,sans-serif}
+.folio-core-copy{display:flex;flex:1;flex-direction:column;gap:4px;min-width:0}
+.folio-core-copy strong{color:var(--folio-teal);font:700 17px/1.25 "DM Sans",Arial,sans-serif}
+.folio-core-copy small{color:var(--folio-muted);font:13px/1.5 "DM Sans",Arial,sans-serif}
+.folio-core-arrow{flex:0 0 auto;color:var(--folio-accent);font-size:20px}
+.folio-core-directory{margin:17px 0 0;text-align:center;font:600 13px "DM Sans",Arial,sans-serif}
+.folio-core-directory a{color:var(--folio-teal);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){.folio-core-grid.folio-grid{grid-template-columns:1fr!important}.folio-core-card{padding:14px 15px}}
+
+/* Make the selected Forest Green & Cream identity authoritative over legacy editorial defaults. */
+body{background:var(--folio-sage)!important;color:var(--folio-ink)!important}
+header nav.colour-nav a{border-color:var(--folio-line)!important;background:var(--folio-paper)!important;color:var(--folio-teal)!important;box-shadow:0 3px 9px rgba(19,44,32,.08)!important}
+header nav.colour-nav a:hover,header nav.colour-nav a:focus-visible{border-color:var(--folio-accent)!important;background:var(--folio-sage)!important;color:var(--folio-teal-dark)!important;box-shadow:0 6px 15px rgba(19,44,32,.14)!important}
