@@ -395,3 +395,71 @@ th{background:var(--folio-sage);color:var(--folio-teal);font-weight:700}
   .shiva-header .brand small{font-size:8px;letter-spacing:.1em}
   .hero-logo-wrap{width:96px;height:96px}
 }
+
+
+/* SHIVA transparent logo enlargement */
+.shiva-header .header-logo-badge{
+  width:72px!important;
+  height:72px!important;
+  min-width:72px!important;
+  margin:0!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.shiva-header .header-logo-badge img,
+.shiva-header .brand-logo{
+  display:block;
+  width:72px!important;
+  height:72px!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  object-fit:contain!important;
+  transform:none!important;
+}
+.shiva-editorial-hero .hero-logo-wrap{
+  width:132px!important;
+  height:132px!important;
+  margin:0 auto 20px!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.shiva-editorial-hero .hero-logo-wrap img,
+.shiva-editorial-hero .shiva-logo-img{
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  object-fit:contain!important;
+  transform:none!important;
+}
+@media(max-width:760px){
+  .shiva-header .header-logo-badge{
+    width:60px!important;
+    height:60px!important;
+    min-width:60px!important;
+  }
+  .shiva-header .header-logo-badge img,
+  .shiva-header .brand-logo{
+    width:60px!important;
+    height:60px!important;
+  }
+}
+@media(max-width:520px){
+  .shiva-editorial-hero .hero-logo-wrap{
+    width:112px!important;
+    height:112px!important;
+  }
+}
