@@ -159,7 +159,17 @@
       "title": "Question   10",
       "description": "",
       "publishedAt": "2026-08-30T13:29:04Z",
-      "status": "pending"
+      "status": "published",
+      "facebookPosts": {
+        "THESIBABRATA": "563494620185080_122219125544802793",
+        "TEAM_TIME": "255943204862250_1647447084088942",
+        "TIME_ALUMNI": "2246286315421423_1509433637966857",
+        "MY_INSPIRATION": "391899561195313_1521794740061733",
+        "SIBABRATA_NAYAK": "868185720004127_1594609209352860"
+      },
+      "facebookPublishedAt": "2026-12-31T08:30:25.047Z",
+      "linkedinPostId": "urn:li:share:7544319037984436226",
+      "linkedinPublishedAt": "2026-12-31T08:30:25.611Z"
     },
     {
       "videoId": "mAZIYVg1-Zg",
@@ -6894,5 +6904,5 @@
   "channelId": "UCkQuqoH08mGrk3OLjdDzJfQ",
   "channelTitle": "Teach & Thrive",
   "lastSyncedAt": "2026-12-31T06:40:05.254Z",
-  "lastPublishedAt": "2026-12-30T08:28:19.951Z"
+  "lastPublishedAt": "2026-12-31T08:30:25.047Z"
 }
