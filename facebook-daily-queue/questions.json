@@ -12592,7 +12592,15 @@
       "answerIndex": 0,
       "explanation": "",
       "topic": "",
-      "status": "pending"
+      "status": "published",
+      "facebookQuestionPosts": {
+        "THESIBABRATA": "563494620185080_122219114894802793",
+        "TEAM_TIME": "255943204862250_1647314037435580",
+        "TIME_ALUMNI": "2246286315421423_1509315141312040",
+        "MY_INSPIRATION": "391899561195313_1521667770074430",
+        "SIBABRATA_NAYAK": "868185720004127_1594486956031752"
+      },
+      "publishedAt": "2026-12-31T05:40:22.533Z"
     },
     {
       "id": "685628c696cc205ec4bb4254503825f5d0a143fd861001ddabcfc3d75d1d3a79",
