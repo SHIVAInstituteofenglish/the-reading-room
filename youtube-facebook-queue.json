@@ -6,7 +6,17 @@
       "title": "PW Question   3",
       "description": "",
       "publishedAt": "2026-12-31T15:20:12Z",
-      "status": "pending"
+      "status": "published",
+      "facebookPosts": {
+        "THESIBABRATA": "563494620185080_122219230466802793",
+        "TEAM_TIME": "255943204862250_1648797940620523",
+        "TIME_ALUMNI": "2246286315421423_1510709851172569",
+        "MY_INSPIRATION": "391899561195313_1523073979933809",
+        "SIBABRATA_NAYAK": "868185720004127_1595894875890960"
+      },
+      "facebookPublishedAt": "2027-01-01T08:51:53.576Z",
+      "linkedinPostId": "urn:li:share:7544686830948970496",
+      "linkedinPublishedAt": "2027-01-01T08:51:54.287Z"
     },
     {
       "videoId": "2ADrspQlrf4",
@@ -7065,5 +7075,5 @@
   "channelId": "UCkQuqoH08mGrk3OLjdDzJfQ",
   "channelTitle": "Teach & Thrive",
   "lastSyncedAt": "2027-01-01T07:07:20.263Z",
-  "lastPublishedAt": "2026-12-31T08:30:25.047Z"
+  "lastPublishedAt": "2027-01-01T08:51:53.576Z"
 }
