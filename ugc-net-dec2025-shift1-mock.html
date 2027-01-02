@@ -61,7 +61,24 @@ function calculateResults(){let correct=0,wrong=0,dropped=0,unkeyed=0,unattempte
 /* SHIVA post-submission review. Add verified editorial explanations by question ID:
    EXPLANATIONS[id] = {correct:"...",wrong:{1:"...",2:"...",3:"...",4:"..."}};
    Never use a candidate's recorded response as an explanation or answer key. */
-const EXPLANATIONS = {};
+const EXPLANATIONS = {
+ "6119872314": {
+  correct: "Store C sold 556 laptops in February, 470 in March and 324 in April. The average is (556 + 470 + 324) ÷ 3 = 1,350 ÷ 3 = 450. Therefore, option 2 is correct.",
+  wrong: {
+   1: "390 is not the arithmetic mean of the three stated monthly figures; their sum is 1,350 and division by 3 gives 450.",
+   3: "480 is not the arithmetic mean of the three stated monthly figures; their sum is 1,350 and division by 3 gives 450.",
+   4: "410 is not the arithmetic mean of the three stated monthly figures; their sum is 1,350 and division by 3 gives 450."
+  }
+ },
+ "6119872315": {
+  correct: "For Store A, May sales were 408 and March sales were 440. The required percentage is (408 ÷ 440) × 100 = 92.727…%, or approximately 92.73%. Therefore, option 3 is correct.",
+  wrong: {
+   1: "94.39% does not result from comparing Store A's May figure (408) with its March figure (440) using May ÷ March × 100.",
+   2: "84.77% does not result from comparing Store A's May figure (408) with its March figure (440) using May ÷ March × 100.",
+   4: "88.52% does not result from comparing Store A's May figure (408) with its March figure (440) using May ÷ March × 100."
+  }
+ }
+};
 function reviewMarkup(){
  return '<section class="answer-review" id="answer-review"><h2>Detailed answer review</h2><p class="note">Answers are checked against the NTA final key. Editorial explanations are published only when verified against the original question and options.</p>'+QUESTIONS.map(q=>{
  const key=ANSWER_KEY[q.id], keys=(Array.isArray(key)?key:[key]).map(Number), chosen=state.answers[q.id], has=chosen!==undefined&&chosen!==null&&chosen!=='', dropped=key==='DROP', keyed=key!==undefined&&key!==null&&!dropped;
